@@ -6,46 +6,47 @@
       "hash": "2f0a4be6db57",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.contract-claim-elements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A contract claim is about a broken promise. The client does not have to show that the CPA was careless or dishonest. It has to show three plain things: you promised this, you did not do it, and it cost me money.\n\nThe engagement letter usually settles the first point, because it lists what the CPA agreed to do and by when. The third point is the one people forget. A broken promise that cost the client nothing leaves nothing to repay.",
+          "id": "reg-legal-duties-and-responsibilities.contract-claim-elements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A contract claim is about a broken promise. The client does not have to show that the CPA was careless or dishonest, only that something was promised, was not done, and caused a loss.\n\n1. **The contract.** The client must show what the CPA agreed to do. The engagement letter is the usual proof, because it names the services, the returns, and the periods covered. An agreement can exist without a letter, but then a court has to work out its terms from other evidence.\n2. **The breach.** The CPA did not do what was promised, such as filing by the due date or performing an agreed service. Good intentions are no defense here. A CPA who worked hard and still missed the promised date has broken the promise.\n3. **The damages.** The breach must have cost the client money. A broken promise that caused no loss leaves nothing to repay.\n\n**How it differs from negligence.** Negligence asks whether the work met the standard of a reasonably competent practitioner. Contract asks only whether the promise was kept. The same mistake can support both claims: a missed deadline may be a broken promise and careless work as well.\n\nOn the exam, check the first element before the others. If the service was never part of the agreement, the contract claim fails, however large the loss. Then check that the loss came from the breach and was not something the client would have paid anyway.",
           "followups": [
-            "How is this different from a negligence claim?",
             "What if there was no engagement letter?",
-            "Can one mistake support both kinds of claim?"
+            "Which losses count as damages from a late return?",
+            "Which defenses can the CPA raise?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.contract-claim-elements.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.contract-claim-elements.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. signs an engagement letter in which its CPA agrees to file Cub's income tax return by the due date. The CPA files five weeks late, and Cub pays a $3,000 penalty.\n\n- **Contract:** the signed letter.\n- **Breach:** the missed date.\n- **Damages:** the $3,000 penalty.\n\nCub wins. Now suppose the letter covered only the federal return, and the penalty was for a state return nobody mentioned. Cub still lost $3,000, but the CPA broke no promise, so the contract claim fails at the second step.",
+          "text": "Cub Co. signs an engagement letter in which its CPA agrees to prepare and file Cub's federal income tax return by the due date. The CPA files five weeks late, and Cub pays a $3,000 penalty.\n\n1. **Contract.** The signed letter shows the promise and the date.\n2. **Breach.** The return went in five weeks after that date.\n3. **Damages.** The $3,000 penalty would not exist if the return had been on time.\n\nAll three are proved, and Cub can recover **$3,000**. Cub does not need to show why the CPA was late.\n\n**Change one fact.** The federal return was filed on time, and the $3,000 penalty was for a state return that the letter did not mention. Cub has lost the same amount, but the CPA broke no promise, so the contract claim fails at step 2. Cub might still argue that a competent practitioner would have warned it about the state filing. That is a negligence argument, with its own elements to prove.",
           "followups": [
-            "What if the late filing led to no penalty?",
-            "Could Cub claim negligence for the state return?",
-            "Can Cub also recover the tax it owed?"
+            "What if the late return led to no penalty?",
+            "Can Cub also recover the tax it owed?",
+            "What if Cub had sent its records late?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.contract-claim-elements.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.contract-claim-elements.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wording of the engagement letter often decides who pays. If it promises \"all required returns,\" the CPA has taken on every filing the client turns out to need, including one that nobody thought about. If it promises \"the Year 1 federal return,\" a missed state filing is the client's problem.\n\nThe client has something at stake too. One who cannot point to a promise, or cannot put a figure on the harm, goes home with nothing, however late or annoying the service was. Both sides are better off settling the list before the work starts.",
+          "text": "Businesses hand their deadlines to a CPA and stop watching them. Contract law makes that safe to do, because a client can recover the cost of a broken promise without having to judge the quality of technical work.\n\nThe elements also show how much rides on a few words in a letter. Suppose Grizzly Inc. has sales in four states, and nobody files three of the state returns. The penalties come to $18,000.\n\n- **The letter says \"all required income tax returns.\"** The CPA promised every one, including returns that neither side thought about. The CPA bears the $18,000.\n- **The letter says \"the Year 1 federal return.\"** No promise covers the states. On this claim, Grizzly bears the $18,000.\n\nThe work, the mistake, and the loss are identical. Only the promise is different, and it was written on the first day, when nobody was thinking about a dispute.\n\nBoth sides lose when the promise is vague. The client pays lawyers to argue over what \"our taxes\" meant, and the CPA may be held to a larger job than the fee covered. Reading the list of services aloud with the client before signing costs a few minutes and prevents most of these fights.",
           "followups": [
             "What should an engagement letter say?",
-            "Which defenses can the CPA raise?",
-            "Does a contract claim allow punitive damages?"
+            "Does a contract claim allow punitive damages?",
+            "How does a court decide the scope without a letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.contract-claim-elements.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.contract-claim-elements.card-example": 1,
-        "reg-legal-duties-and-responsibilities.contract-claim-elements.card-matters": 1
+        "reg-legal-duties-and-responsibilities.contract-claim-elements.card-example": 2,
+        "reg-legal-duties-and-responsibilities.contract-claim-elements.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.contract-claim-elements.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "0bd3a2b7acce",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Damages are meant to put the client where it would have been if the CPA had kept the promise, and no better.\n\nSo compare two worlds. In the world where the return went in on time, the client pays $60,000 of tax. In the real world, it pays $68,000. The CPA's lateness made only the $8,000 difference. Handing over the $60,000 as well would mean that the CPA paid the client's own tax bill, and the client would end up better off because of the mistake.",
+          "id": "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Damages are meant to put the client where it would have been if the CPA had kept the promise, and no better. So compare two amounts: what the client paid, and what it would have paid if the return had been on time.\n\n- **On time:** $60,000 of tax.\n- **What happened:** $60,000 of tax and $8,000 of penalties, or $68,000.\n\nThe lateness made only the $8,000 difference. That is the loss the breach caused.\n\n**Why the tax is left out.** The client owed $60,000 to the government because of its own income. No act of the CPA created that debt. If the CPA had to pay it, the client would end up with its tax bill paid by someone else, better off than if nothing had gone wrong.\n\n**When tax can be recovered.** The rule is not that tax is never damages. If the CPA's mistake *raised* the tax, for example by missing an election that would have lowered it, the increase is a loss caused by the CPA. The question is always whether the client would have owed the amount anyway.\n\nOn the exam, wrong choices may give the total, $68,000, or the tax alone, $60,000. Another tempting answer is $0, on the theory that penalties are the client's own responsibility. The government does collect them from the client, but the client can recover them from the CPA whose breach caused them.",
           "followups": [
-            "When can extra tax count as damages?",
-            "What does the client have to prove?",
-            "Would negligence give a different amount?"
+            "What must the client prove to win this claim?",
+            "Would a negligence claim lead to the same amount?",
+            "What if the client's late records caused the delay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' CPA agrees to file its return by the due date but files a month late. Panda owes $40,000 of tax and is charged a $2,000 late-filing penalty. It sues for everything it paid, $42,000.\n\n- Filed on time, Panda would have paid $40,000.\n- Filed late, it paid $42,000.\n\nThe breach cost $42,000 - $40,000 = **$2,000**, and that is what Panda can recover. If the late return had brought no penalty at all, there would still be a breach, but no loss of this kind to collect.",
+          "text": "Panda Industries' CPA agrees to file its return by the due date but files a month late. Panda owes $40,000 of tax and is charged a $2,000 late-filing penalty. Panda sues for everything it paid, $42,000.\n\n1. **Find what Panda paid.** $40,000 + $2,000 = $42,000.\n2. **Find what it would have paid if the CPA had filed on time.** $40,000.\n3. **Take the difference.** $42,000 - $40,000 = **$2,000**. Panda can recover this and generally no more.\n\n**Change one fact.** While preparing the late return, the CPA also overlooked a deduction that would have cut Panda's tax by $5,000, and it is now too late to claim it. With proper work, Panda would have paid $35,000. The difference is now $42,000 - $35,000 = $7,000: the $2,000 penalty and the $5,000 of extra tax. The other $35,000 is still Panda's own tax, which careful work would not have removed.",
           "followups": [
-            "What if Panda gave the CPA its records late?",
-            "Could Panda recover tax from a missed election?",
-            "Is the engagement letter needed to prove this?"
+            "What if the late filing brought no penalty?",
+            "Which claim fits the overlooked deduction best?",
+            "What if Panda gave the CPA its records late?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client facing a $68,000 bill may be angry enough to sue for all of it. If its lawyer's costs were planned around $68,000, a recovery of $8,000 is a shock. Knowing what counts as damages tells the client whether the fight is worth having.\n\nIt also sets a sensible limit on what a CPA answers for. One who files a late return pays for the cost of the delay, not for the client's whole tax bill. Otherwise a small slip on a large client's return could ruin a firm over tax the government was always going to collect.",
+          "text": "A CPA answers for the harm the mistake caused, not for everything that went wrong that year. Without that limit, one late return for a large client could ruin a firm over tax the government was always going to collect, and CPAs would refuse such clients or charge for the risk.\n\nThe rule also tells a client whether a lawsuit is worth having. Suppose Kodiak Co. receives a bill for $250,000: $235,000 of tax and $15,000 of late-filing penalties. Its owner blames the CPA for the whole amount and plans to spend $40,000 on a lawsuit.\n\n- **What the owner expects:** $250,000.\n- **What the breach caused:** $15,000.\n- **Result if Kodiak wins:** $40,000 of legal costs - $15,000 recovered = $25,000 out of pocket.\n\nSomeone who understands damages would ask the CPA, or the CPA's insurer, to pay the $15,000 and stop there. Most firms would rather settle a clear $15,000 claim than fight it.\n\nThere is a cash lesson as well. Kodiak must find the $235,000 itself, and soon. An owner who counts on the CPA to pay it, and holds back the payment while the dispute goes on, runs up more interest and penalties, and may not be able to blame the CPA for those.",
           "followups": [
             "When is the tax itself recoverable?",
-            "Could punitive damages be added here?",
+            "Could punitive damages be added for a late return?",
             "How long does a client have to sue?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-example": 1,
-        "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-matters": 1
+        "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-example": 2,
+        "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.missed-deadline-damages.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "4895293f4038",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Negligence means that someone who owed you care did not take it, and you were hurt as a result. The four elements are links in one chain, and if any link is missing, the claim fails.\n\nThe yardstick is a **reasonably competent** tax practitioner, not a perfect one. A CPA can reach an answer that turns out wrong and still have done careful work. And a CPA can do sloppy work that, by luck, costs the client nothing. Neither one owes damages: the first did not breach, and the second caused no loss.",
-          "followups": [
-            "What evidence shows that a CPA breached the standard?",
-            "What does proximate cause mean here?",
-            "Which defenses answer each element?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-example.v1",
-          "preset": "card-example",
-          "text": "Riley sends the CPA a statement showing a deductible loss. The CPA overlooks it, and Riley pays $2,500 too much tax, which can no longer be claimed back.\n\nThe CPA took on the return (**duty**), missed a document that was in the file (**breach**), and that slip alone led to the overpayment (**causation**) of $2,500 (**damages**). Riley has a claim.\n\nChange one fact: Riley never sent the statement, and left the CPA's written question about losses unanswered. A competent practitioner would have done the same work, so there is no breach, and Riley bears the $2,500.",
-          "followups": [
-            "What if Riley was partly at fault?",
-            "Does ignoring Circular 230 prove a breach?",
-            "What if the error was caught before filing?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Clients usually cannot judge tax work themselves. They find out it was poor when a notice arrives, and negligence law lets them recover the loss even if the engagement letter said nothing about quality.\n\nThe four elements also keep CPAs from becoming insurers of every result. If a bad outcome were enough to win, a CPA would pay whenever the IRS disagreed with a reasonable position. As it stands, a CPA who followed Circular 230 and the firm's own procedures, and can show it from the file, has a real defense. One who skipped them has handed the client evidence of the breach.",
+          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Negligence means that someone who owed care did not take it, and a loss followed. The four elements are links in one chain. If the client cannot prove any one of them, the claim fails.\n\n1. **Duty.** By accepting the engagement, the CPA takes on a duty to work with the skill and care of a reasonably competent tax practitioner. The duty reaches as far as the agreed work.\n2. **Breach.** The CPA fell below that standard. Ignoring Circular 230, professional standards, or the firm's own procedures is good evidence.\n3. **Causation.** The failure was the proximate cause of the loss, meaning that the loss followed naturally from the failure and not from something else.\n4. **Damages.** The client lost money.\n\n**The standard is competence, not perfection.** A CPA can take a reasonable position, lose, and still have done careful work. There is no breach. The reverse also happens: sloppy work that by luck costs the client nothing is a breach without damages. Neither CPA is liable.\n\n**What the client does not have to prove.** Intent, knowledge, or bad faith. Those belong to fraud. Honest effort is no defense either, if the work was below the standard.\n\nOn the exam, look for the element that is missing. Common patterns are an error caught before it cost anything (no damages) and a loss that would have happened with perfect work (no causation).",
           "followups": [
             "How does negligence differ from constructive fraud?",
-            "Can third parties sue for negligence too?",
-            "Can contract terms limit negligence damages?"
+            "Which defenses can the CPA use?",
+            "Can someone who is not a client sue for negligence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-example.v2",
+          "preset": "card-example",
+          "text": "Riley gives the CPA a brokerage statement that shows a deductible loss. The CPA overlooks it, and Riley pays $2,500 too much tax. The error comes to light after the time for claiming a refund has passed.\n\n1. **Duty.** The CPA agreed to prepare the return, so the CPA owed Riley competent work.\n2. **Breach.** The statement was in the file. A reasonably competent practitioner would have used it.\n3. **Causation.** The slip alone led to the overpayment.\n4. **Damages.** Riley is out **$2,500** that cannot be recovered from the IRS.\n\nRiley has a claim.\n\n**Change one fact.** Riley never sent the statement, and left the CPA's written question about investment losses unanswered. The $2,500 is gone just the same. But a competent practitioner with the same information would have prepared the same return, so there is no breach, and the loss came from Riley's silence. The claim fails at step 2 and at step 3.",
+          "followups": [
+            "What if the error was found in time for a refund?",
+            "What if Riley and the CPA were both at fault?",
+            "Does ignoring Circular 230 prove a breach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Most clients cannot tell good tax work from bad. They learn the difference when a notice arrives. Negligence law gives them a remedy even if the engagement letter said nothing about quality, because the duty of care comes with the job.\n\nThe four elements also stop the CPA from becoming an insurer of every result. Suppose two clients each lose $20,000 when the IRS disallows a deduction.\n\n- **Koala Co.'s CPA** researched the question, warned Koala in writing that the position might fail, and followed the firm's review steps. Koala chose to go ahead.\n- **Polar Inc.'s CPA** claimed the same deduction without reading the rule, and no one reviewed the return.\n\nThe loss is the same, and the outcomes are not. Koala cannot show a breach, so it bears the $20,000. Polar can probably recover. The difference is in the files.\n\nFor the CPA, that makes everyday habits worth money. Research notes, a completed checklist, and a letter to the client about risk are what a court looks at years later, when nobody remembers the conversation. A CPA who did careful work and kept no record of it may lose to a client who sounds more certain.",
+          "followups": [
+            "What evidence helps show that a CPA breached the standard?",
+            "Can contract terms limit damages for negligence?",
+            "What does the client have to prove for fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.negligence-elements.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.negligence-elements.card-example": 1,
-        "reg-legal-duties-and-responsibilities.negligence-elements.card-matters": 1
+        "reg-legal-duties-and-responsibilities.negligence-elements.card-example": 2,
+        "reg-legal-duties-and-responsibilities.negligence-elements.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.negligence-elements.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "7b2228bcc0b6",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask one question about any tax the client paid: would it have been owed if the CPA had done the job properly?\n\nHere the answer is no. The client had a legal way to pay $9,000 less, and the only reason it did not is that the CPA forgot. That $9,000 is a loss the CPA caused, no different from a penalty. Tax that would have been due no matter how good the CPA was is another thing: the CPA did not cause it, so the CPA does not pay for it.",
+          "id": "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test for any tax a client paid is whether it would have been owed if the CPA had done the job properly. Here the answer is no. The client had a legal way to pay $9,000 less, and lost it only because the CPA did not make the election. The $9,000 is a loss caused by the CPA, just like a penalty.\n\n**Two kinds of tax to keep apart:**\n\n- **Tax the client owed anyway.** Careful work would not have removed it. It is not damages.\n- **Extra tax the mistake created.** Careful work would have avoided it. It is damages.\n\nMost of a client's tax bill is the first kind, which is why people say that tax is not recoverable. A missed election, an overlooked deduction, or a wrong classification produces the second kind.\n\n**What the client still has to prove.** The facts called for the election, a reasonably competent practitioner would have made it, and it can no longer be made. If the election can still be made late, the client should make it, and the loss may shrink to the cost of fixing the problem.\n\n**Choosing the claim.** This is usually brought as negligence, because the complaint is about the quality of the work. If the CPA had promised in writing to make the election, breach of contract would fit too.\n\nOn the exam, \"would have owed it anyway\" and \"would not have owed it\" are the phrases that separate the two results.",
           "followups": [
-            "Why is tax usually not counted as damages?",
-            "What must the client prove about the election?",
-            "Would the claim work under contract law too?"
+            "Why are late-filing penalties recoverable?",
+            "What if the client withheld facts about the election?",
+            "How long does the client have to bring the claim?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-example.v2",
           "preset": "card-example",
-          "text": "Ava's CPA forgets to make a time-sensitive election that Ava's facts clearly called for. Ava pays $31,000 of tax for the year. With the election, the tax would have been $24,000.\n\nAva may recover the difference, $31,000 - $24,000 = **$7,000**. The other $24,000 stays with Ava, because careful work would not have removed it.\n\nIf the CPA had explained the election and Ava had chosen not to make it, there would be nothing to recover. The extra $7,000 would come from Ava's own decision, not from careless work.",
+          "text": "Ava's CPA forgets to make a time-sensitive election that Ava's facts clearly called for. Ava pays $31,000 of tax for the year. With the election, the tax would have been $24,000.\n\n1. **Find what Ava paid.** $31,000.\n2. **Find what Ava would have paid with proper work.** $24,000.\n3. **Take the difference.** $31,000 - $24,000 = **$7,000**, which Ava may recover.\n\nThe $24,000 stays with Ava, because it was owed either way.\n\n**Change one fact.** The CPA had explained the election in an email, and Ava replied, \"I'd rather not.\" The tax is still $7,000 higher than it could have been, but Ava made that choice. The CPA did what a competent practitioner would do, so there is no breach, and Ava recovers nothing. The email is what lets the CPA prove it. Without a record, the CPA would be arguing from memory against a client who has lost $7,000.",
           "followups": [
-            "What if the election could still be made late?",
+            "What if the missed election raised tax for several years?",
             "How would Ava prove the $24,000 figure?",
-            "What if Ava had hidden a key fact?"
+            "What if Ava had also paid a penalty?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client who has heard that \"tax is never damages\" may walk away from money it is owed. The $9,000 went to the government for no reason except the CPA's mistake, and the CPA, not the client, should bear it.\n\nFor the CPA, this is often the larger exposure. A late-filing penalty is limited to a slice of the tax, while a missed election can raise the tax itself, sometimes in more than one year. That is a good reason to keep a list of elections with their deadlines, and to put in writing any that the client decided against.",
+          "text": "A client who has heard that \"you can't sue over tax\" may walk away from money it is owed. The rule draws a line between the client's own bill and the cost of the CPA's mistake, and only the first belongs to the client.\n\nFor the CPA, this is often the bigger risk. A penalty is usually a fraction of the tax. A missed election can raise the tax itself, sometimes year after year. Suppose a CPA overlooks an election for Kodiak Co. that would have saved $15,000 a year, and nobody notices for four years.\n\n- Extra tax: 4 × $15,000 = $60,000.\n- The fee for the four returns may have been $8,000.\n\nOne line in a checklist would have prevented it. The error was made once and repeated itself every year, because each return was built on the one before.\n\nIt also shows why a decision not to elect should be written down. Years later, Kodiak's new owners see a chance that was missed and blame the CPA. If the file shows that the old owners were told and declined, there is no case. If it shows nothing, the CPA may pay $60,000 for a choice that somebody else made.",
           "followups": [
-            "How do penalties compare with extra tax as damages?",
             "Does a missed election always show a breach?",
-            "When does the statute of limitations matter?"
+            "When does the statute of limitations bar a claim?",
+            "Which other mistakes create extra tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-example": 1,
-        "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-matters": 1
+        "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-example": 2,
+        "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.negligence-extra-tax.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "05cb0054d520",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Fraud is a lie that works. Someone says something false about a fact that counts, knows it is false (or does not care whether it is true), wants you to act on it, and you do, sensibly enough, and lose money.\n\nTake away any piece and it stops being fraud. An honest mistake has no **scienter**, the legal word for that guilty knowledge. A lie that nobody believed has no reliance. A lie that cost nobody anything has no damages. The state of mind is what separates fraud from ordinary bad work.",
+          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fraud is a lie about something that matters, told so that someone will act on it, and it works. Each element removes a case that is something less.\n\n1. **Material misrepresentation of fact.** The statement was false, and it was important enough to affect a decision. A trivial error does not count, and neither does an honest opinion that turns out wrong.\n2. **Scienter.** The CPA knew the statement was false, or made it with reckless disregard for whether it was true. This guilty state of mind is what separates fraud from negligence.\n3. **Intent to induce reliance.** The CPA wanted the client to act, or not act, because of it.\n4. **Justifiable reliance.** The client did rely on it, and had good reason to. A client who already knew the truth did not rely on the lie.\n5. **Damages.** The client lost money as a result.\n\n**All five are required.** Take away scienter, and the case may be negligence. Take away reliance or damages, and a lie was told but no claim follows.\n\n**Compare constructive fraud.** It replaces the guilty knowledge with gross negligence, a reckless disregard of professional duties, and needs no intent to deceive.\n\nOn the exam, a question may list the elements and ask which one is *not* needed. A contract, a specific named victim, and a violation of the tax law are popular wrong additions. When the facts say that the CPA \"believed\" the figure or \"overlooked\" a document, scienter is missing.",
           "followups": [
-            "What makes a misrepresentation material?",
-            "When is a client's reliance not justified?",
-            "How is recklessness different from carelessness?"
+            "What can a client recover for fraud beyond its loss?",
+            "Can people other than the client sue for fraud?",
+            "Does a liability limit in the contract still hold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-example.v2",
           "preset": "card-example",
-          "text": "Ben asks whether the return was filed. The CPA knows it was not, but says \"filed last week\" to avoid losing the client. Ben believes it, does nothing, and later owes $6,000 of penalties that a prompt filing would have avoided.\n\nThe statement was false and important, the CPA knew it, the CPA wanted Ben to stop asking, Ben had good reason to trust the answer, and it cost $6,000. All five elements are there.\n\nIf the CPA's software had wrongly reported the return as accepted, and the CPA passed that along in good faith, there would be no scienter and no fraud.",
+          "text": "Ben asks the CPA whether the return was filed. The CPA knows that it was not, but says \"filed last week\" to avoid losing the client. Ben does nothing more and later owes $6,000 of penalties that a prompt filing would have avoided.\n\n1. **Material misrepresentation.** The statement was false, and it was about something important.\n2. **Scienter.** The CPA knew it was false.\n3. **Intent.** The CPA wanted Ben to stop asking and take no action.\n4. **Justifiable reliance.** Ben had every reason to trust the answer.\n5. **Damages.** Ben lost **$6,000**.\n\nAll five are present, so Ben can sue for fraud.\n\n**Change one fact.** The CPA's software had wrongly shown the return as accepted, and the CPA passed that along in good faith. The statement is just as false, and Ben loses the same $6,000. But the CPA did not know, and was not reckless in trusting the report. Without scienter there is no fraud. Ben would have to ask whether a competent practitioner would have checked, which is negligence.",
           "followups": [
-            "Could Ben still claim negligence in the second case?",
+            "What if Ben already knew the return was not filed?",
             "Could Ben recover more than $6,000?",
-            "What if Ben already knew the return was not filed?"
+            "What if the CPA had ignored warnings from the software?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-matters.v2",
+          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Calling someone a fraud carries heavy results. Punitive damages become possible, a liability limit in the contract generally stops protecting the CPA, and strangers who relied on the work can sue. Courts ask for proof of a guilty state of mind before opening those doors.\n\nFor an injured client, the choice of claim matters. If the evidence shows carelessness but no lie, a suit built only on fraud fails and may leave the client with nothing. The same facts pleaded as negligence could recover the loss. The missing piece is almost always scienter, so that is where the evidence has to be strongest.",
+          "text": "A finding of fraud changes almost everything about a case. Punitive damages become possible, a liability cap in the engagement letter generally stops helping, and people the CPA never met can sue. Because so much follows, courts insist on proof of a guilty state of mind and not only of a bad result.\n\nThat matters to the injured client, who has to choose what to plead. Suppose Grizzly Inc. loses $90,000 because its return left out a large credit. Its owner is furious and sues for fraud alone.\n\n- The evidence shows that the CPA rushed the work and skipped a schedule.\n- Nothing shows that the CPA knew the credit had been left out.\n- Scienter is missing, so the fraud claim fails.\n\nHad Grizzly also claimed negligence, the same evidence would have proved the breach, and the $90,000 might have been recovered. If the time to sue runs out while Grizzly chases the wrong claim, it may end up with nothing.\n\nFor a CPA, the lesson is about small lies. An error on a return can usually be corrected or settled for its cost. Telling the client that everything is fine, when the CPA knows it is not, turns a manageable mistake into fraud.",
           "followups": [
-            "How does fraud differ from constructive fraud?",
-            "What must a client prove for negligence instead?",
-            "What are punitive damages for?"
+            "How does constructive fraud help when scienter is hard to prove?",
+            "What must the client prove for negligence?",
+            "What makes reliance unjustified?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.fraud-elements.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.fraud-elements.card-example": 1,
-        "reg-legal-duties-and-responsibilities.fraud-elements.card-matters": 2
+        "reg-legal-duties-and-responsibilities.fraud-elements.card-example": 2,
+        "reg-legal-duties-and-responsibilities.fraud-elements.card-matters": 3,
+        "reg-legal-duties-and-responsibilities.fraud-elements.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "4a1962457d55",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The line is between lying and not caring. A CPA who commits fraud knows the number is false and wants you to believe it. A CPA who commits constructive fraud has not told a deliberate lie, but did the work with such disregard for the job that the law treats the result the same way.\n\nBelow both sits ordinary negligence, where the CPA was trying and slipped. Picture three drivers: one aims at you, one drives blindfolded, and one glances away for a second.",
+          "id": "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both start with work that is badly wrong. The difference is what was in the CPA's mind.\n\n| | State of mind | Intent to deceive? |\n|---|---|---|\n| Fraud | Knew the statement was false | Yes |\n| Constructive fraud | Did not care whether the work was right (gross negligence) | No |\n| Ordinary negligence | Tried, but fell short of reasonable care | No |\n\n**Why the law treats gross negligence like fraud.** A CPA who signs a return without looking at the records has made a statement with nothing behind it. The person who relies on it is harmed just as much as by a lie. Calling it \"constructive\" fraud means that the law attaches the results of fraud without proof of intent.\n\n**Gross is more than careless.** One missed document is ordinary negligence. Ignoring the records, skipping the work altogether, or brushing aside clear warnings shows reckless disregard of professional duties.\n\n**Why the line matters for third parties.** For ordinary negligence, states limit who may sue. For fraud and constructive fraud, any third party who reasonably relied on the work and was harmed may sue, even one the CPA never heard of.\n\nOn the exam, look for words that describe attitude. \"Knew\" and \"to induce the client\" point to fraud. \"Reckless,\" \"made no attempt,\" and \"without any basis\" point to constructive fraud. \"Overlooked\" and \"failed to notice\" point to negligence.",
           "followups": [
-            "What kind of conduct counts as gross negligence?",
-            "Does constructive fraud require any intent?",
-            "Can third parties sue for ordinary negligence?"
+            "Can constructive fraud lead to punitive damages?",
+            "Who can sue for ordinary negligence?",
+            "What are the other elements of a fraud claim?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s return overstates a deduction by $50,000. How it got there decides the claim:\n\n- The CPA misread one invoice while otherwise working carefully: **ordinary negligence**.\n- The CPA never opened Kodiak's records, typed in a guess, and ignored two emails saying that the figure was wrong: **constructive fraud**.\n- The CPA knew that the expense never happened, and told Kodiak it was genuine so that Kodiak would sign: **fraud**.\n\nThe $50,000 error is the same each time. What changes is the CPA's state of mind, and with it who can sue.",
+          "text": "Kodiak Co.'s return overstates a deduction by $50,000. How the error got there decides the claim.\n\n1. **The CPA misread one invoice while otherwise working carefully.** The CPA tried and slipped: **ordinary negligence**.\n2. **The CPA never opened Kodiak's records, typed in a guess, and ignored two emails saying that the figure was wrong.** There is no proof that the CPA wanted to deceive anyone, but the disregard for the job is reckless: **constructive fraud**.\n3. **The CPA knew that the expense never happened and told Kodiak it was genuine, so that Kodiak would sign.** The CPA knew and intended reliance: **fraud**.\n\nThe return shows the same wrong number each time.\n\n**Change one fact.** In the first case, the CPA learns of the error a week later and says nothing, then assures Kodiak that the return is correct. The original slip is still negligence. The assurance is a new statement, made with knowledge that it is false, so it can support a claim of fraud.",
           "followups": [
-            "Which of the three needs proof of scienter?",
-            "Could a bank sue in each case?",
-            "Which of these can bring punitive damages?"
+            "Could Kodiak's bank sue in each case?",
+            "Which of these cases can bring punitive damages?",
+            "What if Kodiak knew the deduction was fake?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-matters.v2",
           "preset": "card-matters",
-          "text": "Proving that someone lied is hard, because people rarely write down that they are lying. Constructive fraud keeps a reckless CPA from escaping with \"I never knew.\" The victim shows how the work was done instead of what the CPA was thinking.\n\nThe payoff is largest for outsiders. In a state that follows Ultramares, a lender the CPA had never heard of cannot sue over ordinary negligence and carries the loss itself. Show gross negligence and the same lender can recover. For the CPA, skipping the work altogether is far more dangerous than making a mistake while doing it.",
+          "text": "Proving that someone lied is hard, because people rarely write down that they are lying. Without constructive fraud, a CPA who did no work at all could answer every claim with \"I had no idea.\" The doctrine lets the victim prove how the work was done instead of what the CPA was thinking.\n\nThe difference is largest for outsiders. Suppose Sloth Bear Co. shows its return to a lender the CPA has never heard of. The return overstates income, the lender advances $200,000, and Sloth Bear fails. The state follows Ultramares, the narrowest approach.\n\n- **If the CPA was careless,** the lender cannot sue for negligence, because the CPA did not know it would rely. The lender bears the $200,000.\n- **If the CPA was grossly negligent,** the limit falls away, and the lender can recover.\n\nSo the evidence about the CPA's working habits is worth $200,000 to the lender. A file with no notes, no schedules, and unanswered warnings is what turns the first case into the second.\n\nFor the CPA, skipping the work is far more dangerous than making a mistake while doing it. A busy season is no excuse. A firm that signs returns nobody reviewed has risked liability to people it will never meet.",
           "followups": [
+            "How might a CPA show that reasonable care was taken?",
             "What is the Ultramares approach?",
-            "How might a CPA show that care was taken?",
-            "Does a liability limit help against gross negligence?"
+            "Does a liability limit protect against gross negligence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-example": 1,
-        "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-matters": 1
+        "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-example": 2,
+        "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.fraud-vs-constructive-fraud.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "c415e4cbf71e",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-consequences.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ordinary damages pay you back. **Punitive** damages go further: they are extra money meant to punish the wrongdoer and warn others. The law saves them for conduct like fraud and does not add them for an honest slip.\n\nThe second consequence follows the same idea. A client may agree in advance that the CPA's liability is limited, because mistakes happen and the fee reflects the risk. Nobody agrees to be lied to. So when the CPA has committed fraud, courts generally will not let the CPA hide behind that clause.",
+          "id": "reg-legal-duties-and-responsibilities.fraud-consequences.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ordinary damages repay a loss. Fraud can cost the CPA more than the loss, and it can take away protection the CPA had bargained for.\n\n**Punitive damages.** These are an extra amount meant to punish the wrongdoer and warn others. They do not repay the client for anything. The law reserves them for conduct such as fraud, so a client who proves only negligence or breach of contract recovers its loss and no more.\n\n**No shelter in the contract.** A client may agree in the engagement letter that the CPA's liability is limited, for example to the fee. Such a clause spreads the risk of honest mistakes, and it may hold up in a negligence case. It rests on trust that the work will be honest. A CPA who deceives the client generally cannot use the clause as a shield.\n\n**What stays the same.** The client must still prove every element of fraud, including its own loss. Punitive damages come on top of a proven claim and do not replace one.\n\nA third consequence concerns outsiders. For negligence, states limit which third parties may sue. Those limits do not apply to fraud.\n\nOn the exam, a question may describe a careless CPA and offer punitive damages as an answer, or describe a deliberate lie and suggest that a liability cap still controls. Decide first whether the facts show negligence or fraud. The consequence follows from that.",
           "followups": [
-            "What does a client prove to show fraud?",
-            "Can a liability limit apply to negligence?",
-            "Does constructive fraud count as fraud here?"
+            "What must a client prove to show fraud?",
+            "How does constructive fraud compare with fraud?",
+            "Which third parties can sue for negligence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-consequences.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-consequences.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s engagement letter limits the CPA's liability to the $5,000 fee. Koala then loses $80,000 because of a wrong figure on its return.\n\nIf the figure came from a careless slip, the CPA will point to the clause, and where the clause is enforceable, Koala may collect only $5,000.\n\nIf the CPA knew the figure was false and assured Koala that it was right, the clause generally gives no protection. Koala can seek the full $80,000, and a court may add punitive damages on top.",
+          "text": "Koala Co.'s engagement letter limits the CPA's liability to the $5,000 fee. A wrong figure on Koala's return then costs it $80,000.\n\n1. **The figure came from a careless slip.** This is negligence. The CPA points to the clause, and where the clause is enforceable, Koala may collect only **$5,000**. Punitive damages are not available.\n2. **The CPA knew the figure was false and assured Koala that it was right.** This is fraud. The clause generally gives no protection, so Koala can seek the full **$80,000**. A court may add punitive damages, say $100,000, for a total of $180,000.\n\nThe loss is $80,000 both times. The CPA's state of mind moves the exposure from $5,000 to $180,000.\n\n**Change one fact.** In the second case, Koala's controller had already found the false figure and knew the truth before the return was filed. Koala did not rely on the lie, so the fraud claim fails, and the added consequences go with it.",
           "followups": [
             "How are punitive damages different from the $80,000?",
-            "What proves that the CPA knew?",
-            "Could Koala's lender also sue for the fraud?"
+            "What would show that the CPA knew?",
+            "Could Koala's lender sue for the fraud too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-consequences.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-consequences.card-matters.v2",
           "preset": "card-matters",
-          "text": "If a CPA could cap liability at a $5,000 fee even for fraud, then lying would carry a fixed, affordable price. A dishonest CPA could weigh that price against the gain. Removing the cap and adding punishment takes the bargain away.\n\nFor clients, it means a limit they signed is not the end of the story. Someone who assumes the clause always holds may accept a tiny settlement for a large loss caused by a deliberate lie. For the CPA, the exposure stops being predictable, and the firm's own assets may be at risk.",
+          "text": "If a CPA could cap liability at a small fee even for fraud, a lie would have a fixed price, and a dishonest CPA could weigh it against the gain. Removing the cap and adding punishment takes that calculation away.\n\nInjured clients need to know this before they settle. Suppose Panda Industries paid a $10,000 fee under a letter that caps liability at the fee. It then lost $300,000 because its CPA had invented a deduction and hidden warnings from the IRS. The CPA's lawyer offers $10,000 and says, \"You signed the limit.\"\n\n- If Panda believes that the clause settles everything, it takes $10,000 and absorbs $290,000.\n- If Panda has evidence of the lie, the clause generally does not hold. The full $300,000 is open, with punitive damages possible.\n\nThe offer looked final only because Panda did not know what fraud changes.\n\nFor the CPA, the exposure stops being predictable. An honest mistake has a limit that can be planned for. Punitive damages have no such figure, and the firm's reputation goes with them. A CPA who finds an error and is tempted to hide it is choosing between a known cost and an unknown one that is likely to be far larger.",
           "followups": [
             "Why can negligence liability be limited by contract?",
-            "Who else can sue once there is fraud?",
-            "What separates fraud from gross negligence?"
+            "Is gross negligence treated the same way?",
+            "What is scienter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.fraud-consequences.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.fraud-consequences.card-example": 1,
-        "reg-legal-duties-and-responsibilities.fraud-consequences.card-matters": 1
+        "reg-legal-duties-and-responsibilities.fraud-consequences.card-example": 2,
+        "reg-legal-duties-and-responsibilities.fraud-consequences.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.fraud-consequences.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "d73d5aa11458",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A CPA builds a return on what the client says. If the client hides something or gives false figures, part of the blame for the bad result belongs to the client, even if the CPA was careless too.\n\nStates divide that blame in two ways. Under **comparative** negligence, the client's recovery shrinks in line with its share of the fault. Under the older rule of **contributory** negligence, the client's own fault can wipe out the claim entirely. The same facts can bring a partial payment in one state and nothing in the next.",
+          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A CPA builds a return on what the client provides. If the client hides something or supplies false figures, part of the blame for the result belongs to the client, even if the CPA was careless as well.\n\n**How states divide the blame:**\n\n- **Comparative negligence.** The client's recovery is reduced by its share of the fault. A client who is 25% at fault loses 25% of the damages.\n- **Contributory negligence.** The client's own fault can bar recovery completely. This is the older and harsher rule.\n\nSo the same facts can bring a partial payment in one state and nothing in another.\n\n**The other defenses attack different parts of the claim:**\n\n- **No breach.** The work met the standard of a reasonably competent practitioner.\n- **No causation.** The loss came from something other than the CPA's work.\n- **Statute of limitations.** The claim may be sound, but it was filed too late.\n\nNotice how the client's own fault differs from \"no breach.\" Here the CPA may admit to careless work and still pay less, because the client was careless too.\n\nOn the exam, look for a client who left a question unanswered, withheld a document, or gave a false number. If the state is described as following comparative negligence, reduce the damages. If it follows contributory negligence, the claim may be barred. If the question names no state rule, the best answer is that recovery may be reduced *or* barred.",
           "followups": [
-            "When must a CPA question a client's figures?",
-            "What does \"no causation\" mean as a defense?",
-            "Does the client's fault matter in a fraud case?"
+            "What must the client prove in the first place?",
+            "When should a CPA question a client's figures?",
+            "Does the client's fault matter if the CPA committed fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan claims $30,000 of business travel but does not mention that much of it was personal. The CPA sees that the amount is far out of line with Jordan's income and asks nothing. The IRS disallows the deduction, and Jordan is charged a $4,000 penalty and sues.\n\nSay a court finds Jordan 40% at fault and the CPA 60%.\n\n- **Comparative negligence state:** Jordan recovers 60% × $4,000 = **$2,400**.\n- **Contributory negligence state:** Jordan's own fault bars the claim, and Jordan recovers **nothing**.",
+          "text": "Jordan claims $30,000 of business travel but does not mention that much of it was personal. The CPA sees that the amount is far out of line with Jordan's income and asks nothing. The IRS disallows the deduction and charges a $4,000 penalty. Jordan sues the CPA for it.\n\nBoth were careless. Jordan left out a key fact, and the CPA ignored a clear warning sign. Say a court finds Jordan 40% at fault and the CPA 60%.\n\n1. **Comparative negligence state.** Jordan's share comes off the damages: 60% × $4,000 = **$2,400**.\n2. **Contributory negligence state.** Jordan's own fault bars the claim: **$0**.\n\n**Change one fact.** The CPA had asked in writing, \"Was any of this travel personal?\" and Jordan had answered, \"No, all business.\" The CPA has now done what a competent practitioner would do, and Jordan has lied. The CPA has a stronger defense than shared fault: there was no breach at all. Jordan recovers nothing in either state.",
           "followups": [
-            "What if the CPA had asked and Jordan lied?",
             "Could Jordan recover the extra tax as well?",
-            "Who decides the percentages?"
+            "What if Jordan had simply forgotten to mention it?",
+            "What if Jordan sued many years later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters.v2",
+          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters.v3",
           "preset": "card-matters",
-          "text": "A client who leaves out an awkward fact often thinks the worst that can happen is a bigger tax bill. It can also cost the right to be repaid for the CPA's own mistake, in some states all of it.\n\nFor the CPA, the lesson is about proof. \"The client never told me\" is worth little without a record. Written questions, a signed organizer, and notes of what was asked turn a shouting match into a defense. A CPA who cannot show that the client was asked may end up paying for a loss the client largely caused.",
+          "text": "It would be unfair for a client to hide a fact and then collect from the CPA for not finding it. The defense puts each part of the loss on the person who caused it.\n\nClients seldom see this coming. They expect that hiding something risks a larger tax bill. It can also cost them the right to recover for the CPA's own mistake, in some states all of it.\n\nFor the CPA, everything depends on proof. Suppose Polar Inc. loses $50,000 because rental income from a second building was left off its return. The CPA says, \"They never told me about the building.\" Polar's owner says, \"I mentioned it on the phone.\"\n\n- **The CPA has a signed questionnaire** in which Polar answered \"none\" to a question about other income. The defense is strong, and Polar may recover little or nothing.\n- **The CPA has only a memory of the call.** A court may believe the owner, and the CPA may pay the $50,000 for an omission the client made.\n\nThe facts could be identical. What differs is a form that takes the client ten minutes to fill in. That is why firms send questionnaires every year and will not start a return until they come back.",
           "followups": [
-            "What must the client prove to show negligence?",
-            "Which information can a preparer accept without checking?",
-            "How does the statute of limitations protect a CPA?"
+            "What other defenses does a CPA usually have?",
+            "Is an engagement letter also useful as evidence?",
+            "What does \"no causation\" mean as a defense?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.clients-own-fault.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.clients-own-fault.card-example": 1,
-        "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters": 2
+        "reg-legal-duties-and-responsibilities.clients-own-fault.card-example": 2,
+        "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters": 3,
+        "reg-legal-duties-and-responsibilities.clients-own-fault.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "5ec79e01d7e0",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.no-engagement-letter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "With no letter, the only record of the deal is what each side remembers, and after something goes wrong they remember it differently. The CPA recalls agreeing to a small job. The client recalls someone who was \"handling everything.\"\n\nA judge then has to work out the agreement from emails, bills, and what the CPA actually did, and may decide that the job was bigger than the CPA thought. A page signed at the start replaces that guess. Its most useful line may be the one that says what the CPA is **not** doing.",
+          "id": "reg-legal-duties-and-responsibilities.no-engagement-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A CPA's duty reaches as far as the work the CPA agreed to do. Without a letter, nobody can point to a page that says what that was. After something goes wrong, each side remembers the agreement differently, and a court has to decide.\n\n**What the court uses.** Emails, invoices, conversations, past practice, and what the CPA actually did. If the CPA prepared a state return last year, for instance, that suggests the CPA had agreed to do so again. The result can be a larger job than the CPA had in mind, with a larger duty.\n\n**What a letter settles:**\n\n- The services to be performed\n- The returns and periods covered\n- What the client must provide\n- What the CPA will **not** do, such as audit the books or search for theft\n\nThe last item is often the most valuable. Clients tend to assume that a CPA who handles the books is watching for everything.\n\n**What a letter does not settle.** Even a clear letter leaves one duty in place: a CPA who notices signs of a problem during the work must tell the client.\n\nA missing letter does not mean that there is no agreement or no duty. It means that the terms are uncertain. On the exam, an answer that says \"no letter, so no liability\" is wrong, and so is one that says a CPA without a letter must do everything the client wanted. The court decides the scope from the evidence.",
           "followups": [
-            "What evidence would a court look at?",
-            "What happened in the 1136 Tenants' case?",
+            "What happened in the 1136 Tenants' Corp. case?",
+            "Must a tax-only CPA look for theft?",
+            "What does a client prove to show breach of contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-legal-duties-and-responsibilities.no-engagement-letter.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc.'s owner phones a CPA and says, \"Please take care of our taxes.\" The CPA agrees and prepares the federal return. Nobody files the state return, and Polar pays a $7,000 penalty.\n\n1. **What each side says.** The CPA says the job was federal only. Polar says \"our taxes\" meant all of them.\n2. **What a court can look at.** The CPA filed both returns last year. The invoice reads \"Year 1 tax services,\" with no mention of a limit. An email from Polar asks, \"Are we done with everything?\" and the CPA answered, \"All set.\"\n3. **Likely result.** The evidence favors the broader job, so a court could well hold the CPA responsible for the **$7,000**.\n\n**Change one fact.** At the start, the CPA had sent a letter: \"We will prepare the federal income tax return for Year 1. State returns are not included.\" Polar signed it. The scope is now written down, and the missed state return falls outside it. The penalty would probably stay with Polar.",
+          "followups": [
+            "Would Polar's claim be contract or negligence?",
+            "What must the client promise in the letter?",
+            "What if the CPA had noticed that no state return was filed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-legal-duties-and-responsibilities.no-engagement-letter.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A letter puts both sides on notice at the cheapest possible time, before any harm is done. Without one, the first serious talk about scope may take place in court.\n\nThe accountants in *1136 Tenants' Corp.* learned this. They said they had been hired only to write up a client's books. With no letter to prove it, and with missing invoices noted in their own working papers, they were held liable for theft by the client's managing agent that nobody had told the client about. Their exposure was far out of line with the fee for bookkeeping.\n\nClients are hurt by the silence as well. Suppose Bear Co. pays a CPA $300 a month and believes that someone is checking the bank statements for fraud. The CPA thinks the job is payroll only. An employee takes $60,000 over two years. Neither side acted in bad faith, yet:\n\n- Bear went without a control it thought it had.\n- The CPA faces a claim for work that was never priced.\n- Both spend money arguing over a phone call from two years ago.\n\nOne sentence, \"We are not engaged to look for errors or theft,\" would have sent Bear to find someone who would.",
+          "followups": [
+            "Did those accountants have a duty to report?",
+            "What evidence would a court use to decide scope?",
             "Can a letter remove every duty to the client?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-legal-duties-and-responsibilities.no-engagement-letter.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc.'s owner phones a CPA and says, \"Please take care of our taxes.\" The CPA prepares the federal return. Nobody files the state return, and Polar pays a $7,000 penalty.\n\nThe CPA says the job was federal only. Polar says \"our taxes\" meant all of them. With no letter, a court looks at the emails, the invoices, and the fact that the CPA filed both returns last year, and it could well side with Polar.\n\nA letter reading \"federal income tax return for Year 1; state returns are not included\" would have settled the matter before the penalty arose.",
-          "followups": [
-            "Would Polar's claim be contract or negligence?",
-            "Does an oral agreement still create duties?",
-            "What must the client promise in the letter?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-legal-duties-and-responsibilities.no-engagement-letter.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Accountants in the 1136 Tenants' Corp. case thought they had been hired only to write up a client's books. They had no letter to prove it, and a court held them liable after a managing agent's theft went unreported.\n\nThat is the risk in general: a CPA who charged for a small job can be judged as if a much larger one had been promised, and pay for losses that the fee never reflected. The client suffers as well. It may believe that someone is watching for errors or filing a return when nobody is, and learn otherwise only after the loss.",
-          "followups": [
-            "Did those accountants have a duty to report?",
-            "How does the letter limit a duty to search?",
-            "Should the letter be renewed every year?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.no-engagement-letter.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.no-engagement-letter.card-example": 1,
-        "reg-legal-duties-and-responsibilities.no-engagement-letter.card-matters": 1
+        "reg-legal-duties-and-responsibilities.no-engagement-letter.card-example": 2,
+        "reg-legal-duties-and-responsibilities.no-engagement-letter.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.no-engagement-letter.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "883658198eed",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A CPA hired to prepare a tax return is not a detective. Nobody paid for a search of the books, so the CPA is generally not at fault for theft that stayed out of sight.\n\nSeeing something is different. If missing invoices or odd payments turn up in the ordinary course of the work, the CPA cannot shrug and say it was not part of the job. A plumber who comes to fix a tap need not inspect the wiring, but one who smells smoke should tell the owner.",
+          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two duties are easy to confuse here: searching and speaking up. A CPA engaged only for tax returns has the second but generally not the first.\n\n**No duty to search.** The client did not ask for an audit or pay for one. So the CPA is generally not at fault for theft that was hidden from view and would not have come up in the return work. The scope of the engagement sets this limit.\n\n**A duty to report what is noticed.** The CPA owes the client reasonable care within the job. If missing invoices, unexplained payments, or odd records turn up along the way, a competent practitioner would say so. The client needs the warning, and may have no other way to learn of it. Staying silent because \"it was not my job\" is a failure of care.\n\n**What the duty requires.** Telling the client, and ideally in writing. It does not require the CPA to investigate, find the thief, or prove the amount. The client decides what to do next and may hire the CPA, or someone else, for that extra work.\n\n**Whom to tell.** Someone who is not part of the problem. A warning given only to the person suspected of the theft does not protect the client.\n\nOn the exam, wrong choices may go too far in one direction: the CPA must expand the work and investigate, or the CPA need do nothing because the engagement was limited.",
           "followups": [
-            "What counts as a sign worth reporting?",
-            "Must the CPA investigate once the client is told?",
-            "Can an engagement letter remove this duty?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. hires a CPA only to prepare its return. While sorting expenses, the CPA sees four payments to a supplier with no invoices, all approved by the office manager.\n\nThe CPA must tell Kodiak's owner. The CPA does not have to trace the money or prove who took it, unless Kodiak asks and they agree on that extra work.\n\nSuppose instead that the office manager had made convincing fake invoices, and nothing in the return work looked wrong. Then the CPA noticed nothing, and generally had no duty to go looking.",
-          "followups": [
-            "What if the owner tells the CPA to ignore it?",
-            "Should the CPA put the warning in writing?",
+            "How did the 1136 Tenants' Corp. case apply this duty?",
+            "Can an engagement letter remove the duty to report?",
             "Would an audit engagement change the duty?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Theft usually goes on until someone speaks up. A CPA who spots the pattern in March and says nothing until the next return has let another year of money walk out, and the client can fairly say that a single phone call would have saved it.\n\nThat is how the accountants in 1136 Tenants' Corp. lost. Their own working papers listed the missing invoices, so they could not claim ignorance. Noting a problem in the file and staying silent is the worst position to be in: it proves that the CPA knew, and that the client did not.",
+          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. engages a CPA only to prepare its return. While sorting expenses, the CPA sees four payments, $9,500 in all, to a supplier with no invoices. The office manager approved every one.\n\n1. **Is there a duty to search?** No. The engagement covers the return, not a review of the books.\n2. **Did the CPA notice a sign of a problem?** Yes. Payments without invoices, all approved by one person, are unusual.\n3. **What must the CPA do?** Tell Kodiak's owner, and not just the office manager. The CPA does not have to trace the money or accuse anyone.\n\nIf the owner wants the payments investigated, that is a new engagement with its own fee.\n\n**Change one fact.** The office manager had made convincing fake invoices, and nothing in the return work looked wrong. The theft is the same $9,500, but the CPA noticed nothing, and a competent tax practitioner would not have either. The CPA generally has no liability, because there was no duty to go looking.",
           "followups": [
-            "What if there was no engagement letter?",
-            "Who at the client should be told?",
-            "Is silence here negligence or fraud?"
+            "What if the owner tells the CPA to ignore it?",
+            "What if the CPA wrote it down but told no one?",
+            "What if there had been no engagement letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Theft from a small business usually goes on until someone speaks up, and the outside accountant is often the only person who sees the records without being involved. The duty to report uses that chance at almost no cost.\n\nSuppose a CPA preparing Panda Industries' Year 1 return notes in the file, \"Vendor payments, no support, ask someone,\" and then forgets about it. A purchasing clerk has been taking $4,000 a month.\n\n- The note is dated March of Year 2. The theft is discovered in March of Year 3.\n- Twelve more months of theft comes to 12 × $4,000 = $48,000.\n- Panda can say that one phone call would have stopped it.\n\nThe CPA's own note is the strongest evidence against the CPA. It proves that the CPA saw the problem, and nothing shows that Panda was told. That is close to what sank the accountants in *1136 Tenants' Corp.*, whose working papers listed missing invoices the client never heard about.\n\nA CPA who saw nothing would have been in a far better position than one who saw, wrote it down, and stayed silent. So each open question in a file needs an ending: who was told, when, and what they said.",
+          "followups": [
+            "Is silence here negligence or fraud?",
+            "What signs of a problem should a CPA report?",
+            "What does an engagement letter say about theft?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.signs-of-theft.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.signs-of-theft.card-example": 1,
-        "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters": 2
+        "reg-legal-duties-and-responsibilities.signs-of-theft.card-example": 2,
+        "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters": 3,
+        "reg-legal-duties-and-responsibilities.signs-of-theft.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "ec66ae03bf75",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Someone who never hired the CPA relied on the CPA's work and lost money. How far should the CPA's responsibility stretch? States draw three circles, each wider than the last.\n\nThe smallest takes in only a person the CPA knew would be relying. The middle one takes in the kind of person the CPA was told to expect, even without a name. The largest takes in anyone whom a sensible CPA could have guessed would read it. Most states use the middle circle, and only a few use the largest.",
+          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A third party has no contract with the CPA, so courts have to decide how far the duty of care should reach. The three approaches draw circles of different sizes. What changes from one to the next is what the CPA must have **known**.\n\n1. **Ultramares (privity or near privity).** The narrowest. The CPA must have known that this particular party would rely on the work, for a particular purpose. The tie has to be almost as close as a contract.\n2. **Restatement (foreseen users).** The majority approach. The CPA must have known that a person, or a limited group, would receive and rely on the work. The CPA need not know the name. \"A bank we will ask for a loan\" is enough.\n3. **Foreseeable users.** The broadest, followed by only a few states. It is enough that a reasonable CPA could have predicted that someone like this would rely.\n\n**\"Foreseen\" and \"foreseeable\" are different tests.** Foreseen means that the CPA actually knew this kind of user was coming. Foreseeable means only that the CPA could have guessed.\n\n**These limits apply only to negligence.** For fraud or constructive fraud, any third party who reasonably relied and was harmed may sue. The client itself is never limited by them, because it has a contract.\n\nOn the exam, find what the CPA was told: a specific named user, a type of user, or nothing at all. Then match it to the approach. If no state rule is named, use the Restatement.",
           "followups": [
-            "Why is liability to outsiders limited at all?",
-            "Do these limits apply to fraud?",
-            "How would a CPA know who will rely?"
+            "Can an unnamed lender win under Ultramares?",
+            "What must a third party prove besides being foreseen?",
+            "Why do most states limit these claims at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. tells its CPA that the return is for First Bank, which is considering a loan, and also for \"whichever leasing company we pick.\" Later a supplier, never mentioned, sees it too. The return has a careless error, and all three lose money.\n\n| Who relied | Ultramares | Restatement | Foreseeable users |\n|---|---|---|---|\n| First Bank | Yes | Yes | Yes |\n| Leasing company | No | Yes | Yes |\n| Supplier | No | No | Yes |\n\nThe CPA's error never changes. The answer turns on what the CPA had been told and which state's law applies.",
+          "text": "Cub Co. tells its CPA that the return is for First Bank, which is considering a loan, and for \"whichever leasing company we pick.\" Later a supplier, never mentioned, sees the return too. It has a careless error, and all three lose money.\n\n| Who relied | What the CPA knew | Ultramares | Restatement | Foreseeable |\n|---|---|---|---|---|\n| First Bank | Name and purpose | Yes | Yes | Yes |\n| Leasing company | Type of user | No | Yes | Yes |\n| Supplier | Nothing | No | No | Yes |\n\nA supplier is the kind of reader a CPA could have guessed at, which is why only the broadest approach lets it sue.\n\n**Change one fact.** The CPA put the error in on purpose, to help Cub get credit. That is fraud, and the table no longer applies. All three can sue in any state, as long as each reasonably relied on the return and was harmed. What the CPA knew about them stops mattering once the CPA has lied.",
           "followups": [
-            "What if the CPA's error had been deliberate?",
-            "Which approach do most states follow?",
-            "Must the supplier's reliance be reasonable?"
+            "What if Cub had named the leasing company at the start?",
+            "What if the supplier knew about the error?",
+            "Can Cub itself sue under any approach?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters.v2",
           "preset": "card-matters",
-          "text": "A tax return or a set of statements can be copied to hundreds of people. If every one of them could sue over a careless error, a small fee could bring unlimited liability, and CPAs would charge for that risk or turn clients away.\n\nThe other side is real too. Wherever the line is drawn, someone just outside it, often a lender or a supplier, absorbs a loss that the CPA caused. So a careful lender makes sure the CPA knows it is relying, and a careful CPA asks early on who else will see the work.",
+          "text": "A return or a set of statements can be copied to hundreds of people. If each could sue over a careless error, a $3,000 engagement could bring unlimited liability, and CPAs would raise their fees or refuse the work. If no outsider could sue, lenders would bear losses that a CPA caused. The three approaches are different answers to the same problem.\n\nThe answer decides who absorbs the loss. Suppose Koala Co. told its CPA that it would show its return to \"a bank or two.\" Kodiak Bank lent $400,000 on a return that overstated income through a careless error, and $150,000 was never repaid.\n\n- **Ultramares state:** the bank bears the $150,000.\n- **Restatement state:** the bank can sue, and the CPA may bear it.\n\nThe parties can shift that result before any money moves. A lender can write to the CPA to say that it will rely on the return for this loan. That gives it standing even in the strictest state. A CPA can ask at the start who will see the work, then price the job for that reader or limit its use in writing.\n\nA lender who assumes that it can always sue the borrower's CPA may find out too late which state it is in.",
           "followups": [
-            "How does Ultramares differ from the Restatement view?",
-            "What does \"foreseen\" mean, compared with \"foreseeable\"?",
-            "Can the client itself always sue?"
+            "Must an outsider also prove that its reliance was reasonable?",
+            "What changes if the CPA committed fraud?",
+            "What is the difference between foreseen and foreseeable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.third-party-approaches.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.third-party-approaches.card-example": 1,
-        "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters": 1
+        "reg-legal-duties-and-responsibilities.third-party-approaches.card-example": 2,
+        "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.third-party-approaches.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "1e01d68694cc",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The CPA knew that a bank would read the work, but not which bank. Is that enough to owe the bank care?\n\nThe Restatement says yes. It asks whether the CPA knew that this kind of reader, in a small and definite group, was coming. \"A bank that will consider our loan\" fits. Ultramares wants a closer tie: the CPA must have known that this particular party would be relying, for this purpose. A nameless bank does not meet that test, so it loses, however predictable it was.",
+          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The CPA knew that a bank would read the work, but not which bank. Whether that is enough to create a duty of care is exactly where the two approaches part.\n\n**Restatement: the type of user is enough.** It protects a person or limited group the CPA knew would receive and rely on the work. \"A bank that will consider our loan\" describes a small group with a known purpose. The CPA could plan the work and the fee with that reader in mind, so it is fair to hold the CPA to a duty. The name adds nothing.\n\n**Ultramares: the particular party must be known.** This approach asks for a relationship close to a contract. The CPA must have known that *this* party would rely, for a particular purpose. A bank that had not been chosen could not have been known, so it cannot sue for negligence.\n\n**When it is measured.** Look at what the CPA knew when doing the work. A client who mentions the bank only after the return is finished has told the CPA too late.\n\n**Being allowed to sue is only the first step.** The lender must still prove negligence: a breach of the standard of care, reliance, causation, and a loss.\n\nOn the exam, watch for this fact pattern because it separates the two approaches cleanly. A named bank wins under both. A bank that nobody mentioned loses under both. Only the expected but unnamed bank gets a different answer.",
           "followups": [
-            "How small must the \"limited group\" be?",
-            "Would the bank win under the foreseeable users approach?",
-            "What if the CPA later learned the bank's name?"
+            "Would the lender win under the foreseeable users approach?",
+            "What if the CPA's error was intentional?",
+            "Which approach do most states follow?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-example.v2",
           "preset": "card-example",
-          "text": "Ava is selling a business and tells the CPA, \"The returns will go to the two or three buyers who make offers.\" Grizzly Inc. makes one, relies on a careless error in the returns, and overpays by $50,000.\n\n- **Restatement:** Grizzly may sue. It was one of the few buyers the CPA was told about.\n- **Ultramares:** Grizzly may not, because the CPA never knew that Grizzly would be the one relying.\n\nHad Ava said, \"Grizzly Inc. is buying the business and will rely on these,\" Grizzly could sue under both.",
+          "text": "Ava is selling a business and tells the CPA, \"The returns will go to the two or three buyers who make offers.\" Grizzly Inc. makes one, relies on a careless error in the returns, and overpays by $50,000.\n\n1. **What did the CPA know?** A small group (serious buyers) and a purpose (pricing the business). No name.\n2. **Restatement.** Grizzly belongs to the group the CPA was told about. It **may sue** for the $50,000.\n3. **Ultramares.** The CPA never knew that Grizzly would rely. It **may not sue** for negligence.\n\n**Change one fact.** Before the work began, Ava had said, \"Grizzly Inc. is buying the business and will rely on these returns.\" The CPA now knows the party and the purpose, so Grizzly can sue under both approaches.\n\nChange it the other way: Ava never mentions a sale. Grizzly is then a stranger under both. Only a state that protects foreseeable users might let it sue, on the ground that a CPA could guess that a business may be sold.",
           "followups": [
-            "What if Ava had never mentioned any buyers?",
             "What must Grizzly prove besides being foreseen?",
-            "Would fraud change the Ultramares answer?"
+            "Could Ava sue the CPA as well?",
+            "What if Grizzly had found the error before buying?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters.v2",
           "preset": "card-matters",
-          "text": "One sentence in a planning meeting can decide who bears a loan loss. In a Restatement state, a client's passing remark that it will \"show this to a bank\" is enough to bring that bank into the CPA's circle of responsibility. A CPA who hears it should do the work, and set the fee, with that reader in mind.\n\nIn an Ultramares state, the bank bears the loss unless the CPA knew of it. A lender there protects itself by making its reliance known to the CPA before it lends, not after the borrower defaults.",
+          "text": "One sentence in a planning meeting can decide who bears a loan loss. In a Restatement state, a client's remark that it will \"show this to a bank\" brings that bank inside the CPA's responsibility.\n\nCPAs often let such remarks pass. Suppose Sloth Bear Co. tells its CPA in January, \"We'll use this return to get a loan somewhere.\" The CPA charges $2,500, works quickly, and misses an error that overstates income by $120,000. A bank lends $500,000 on the strength of the return, and Sloth Bear defaults with $200,000 unpaid.\n\n- In a Restatement state, the bank can sue. The CPA faces a claim of up to $200,000 on a $2,500 job.\n- In an Ultramares state, the bank cannot sue for negligence, and it writes off the $200,000.\n\nEach side could have protected itself. The CPA, hearing about the loan, could have checked the work with a lender in mind, set a different fee, or declined. The bank could have told the CPA its name and its purpose before lending, which would have met even the strict test.\n\nWaiting until the borrower defaults is too late for both. What counts is what the CPA knew while doing the work.",
           "followups": [
-            "Which approach do most states use?",
-            "Can the borrower sue the CPA instead?",
-            "Does a foreseen user still have to prove negligence?"
+            "How does fraud change the lender's position?",
+            "Can the borrower sue the CPA over the same error?",
+            "How small does the \"limited group\" have to be?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.unnamed-lender.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.unnamed-lender.card-example": 1,
-        "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters": 1
+        "reg-legal-duties-and-responsibilities.unnamed-lender.card-example": 2,
+        "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.unnamed-lender.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "3212ba250add",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-third-parties.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The limits on who can sue exist to protect an honest CPA who slipped. It would be harsh to make that person answer to the whole world for one careless error.\n\nA CPA who lied has no claim to that mercy. So the question \"did the CPA know that you would be reading this?\" drops away. What is left is simple: did you believe the false work, was it reasonable to believe it, and did it cost you? Even a complete stranger can say yes.",
+          "id": "reg-legal-duties-and-responsibilities.fraud-third-parties.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The limits on who can sue for negligence protect a CPA who tried and slipped. It would be harsh to make that person answer to everyone who ever saw the work. A CPA who lied has no claim to that protection, so the limits fall away.\n\n**What no longer matters:** whether the CPA knew the third party's name, knew that anyone would rely, or could have predicted it. Whether the state follows Ultramares, the Restatement, or the foreseeable users approach makes no difference.\n\n**What the third party must still show:**\n\n- **Fraud or constructive fraud.** Constructive fraud, meaning gross negligence, opens the same door.\n- **Reasonable reliance.** The third party used the false work in making a decision, and it was sensible to do so. Someone who already knew the truth, or ignored an obvious warning, did not reasonably rely.\n- **Harm.** The reliance caused a loss.\n\nSo the group is wide, but it is not everyone. A person who saw the false return and did nothing because of it has no claim.\n\nOn the exam, the clue is a stranger to the engagement, often a supplier or investor the CPA never heard of. If the facts say \"careless\" or \"failed to exercise reasonable care,\" apply the state's negligence approach, and the stranger usually loses. If they say \"knew\" or \"reckless disregard,\" the stranger can sue, provided the reliance was reasonable.",
           "followups": [
-            "Does constructive fraud open the same door?",
-            "When is a third party's reliance unreasonable?",
-            "Can a third party get punitive damages?"
+            "Which third parties can sue for ordinary negligence?",
+            "What conduct counts as constructive fraud?",
+            "Can the client itself recover punitive damages for fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-third-parties.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-third-parties.card-example.v2",
           "preset": "card-example",
-          "text": "A CPA adds $200,000 of invented income to Panda Industries' return so that Panda will look healthy. A supplier the CPA has never heard of is shown the return, ships $30,000 of goods on credit, and is never paid.\n\nEven in an Ultramares state, the supplier can sue for its $30,000, because this is fraud. Had the same figure been an honest mistake, that state would have turned the supplier away.\n\nAnother supplier had already learned that the income was fake and shipped anyway. It cannot recover, because it did not rely on the return.",
+          "text": "A CPA adds $200,000 of invented income to Panda Industries' return so that Panda will look healthy. A supplier the CPA has never heard of is shown the return, ships $30,000 of goods on credit, and is never paid. The state follows Ultramares.\n\n1. **Is it fraud?** Yes. The CPA knew that the income was false.\n2. **Do the negligence limits apply?** No, so it does not matter that the CPA had never heard of the supplier.\n3. **Did the supplier reasonably rely?** Yes. It extended credit because of the return and had no reason to doubt it.\n4. **Was it harmed?** Yes, by **$30,000**, which it can sue to recover.\n\nHad the $200,000 been an honest mistake, the supplier would have been turned away at step 2.\n\n**Change one fact.** Before shipping, the supplier heard from a former employee that the income was fake, and shipped anyway. The CPA's fraud is just as serious, but the supplier did not reasonably rely on the return, so it cannot recover.",
           "followups": [
-            "Would the Restatement let the supplier sue for negligence?",
             "What if the CPA was only reckless?",
-            "Must the CPA have intended this supplier to rely?"
+            "Would the Restatement let the supplier sue for negligence?",
+            "What if Panda had also known the income was invented?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-third-parties.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-third-parties.card-matters.v2",
           "preset": "card-matters",
-          "text": "False figures travel. A return doctored to win one loan may be shown to a landlord, an investor, and three suppliers, and each can lose money without the CPA ever hearing a name. If the negligence limits applied, the CPA could lie and leave most of those victims with no remedy.\n\nFor the CPA, there is no telling how large the bill may be. With an honest error, the engagement gives some idea of who might sue. With fraud, everyone who reasonably relied is a possible plaintiff, and a cap in the engagement letter generally will not help.",
+          "text": "False figures travel. A return doctored to win one loan may later be shown to a landlord, an investor, and several suppliers. If the negligence limits applied, a CPA could lie on paper and leave most of the victims with no remedy, just because they were strangers.\n\nSuppose a CPA falsifies Kodiak Co.'s return for First Bank. Over the next year:\n\n- First Bank loses $250,000.\n- A landlord who signed a lease because of the return loses $40,000 of rent.\n- Two suppliers lose $35,000 each.\n\nAll four can sue, for $250,000 + $40,000 + $70,000 = $360,000 in all, although the CPA had only the bank in mind. If the same error had been careless, a strict state would have limited the claims to the bank, at $250,000. A cap in the engagement letter would not help either, since these people never signed it, and such caps generally do not cover fraud.\n\nHonest mistakes have edges: the engagement gives some idea of who might be hurt. A lie has none, because nobody can say how many people will read it. For an injured outsider, evidence that the CPA knew the truth is therefore often the whole case.",
           "followups": [
-            "What are the elements of fraud?",
-            "Why are the negligence limits drawn so narrowly?",
-            "How does gross negligence compare with fraud here?"
+            "What are the five elements of fraud?",
+            "How does gross negligence compare with fraud here?",
+            "When is a third party's reliance unreasonable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.fraud-third-parties.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.fraud-third-parties.card-example": 1,
-        "reg-legal-duties-and-responsibilities.fraud-third-parties.card-matters": 1
+        "reg-legal-duties-and-responsibilities.fraud-third-parties.card-example": 2,
+        "reg-legal-duties-and-responsibilities.fraud-third-parties.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.fraud-third-parties.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "4da51e73b144",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start from the idea that what you tell your tax preparer stays with your preparer. The exceptions are the few cases where sharing is part of the job or the law insists on it.\n\nNobody can file a return without sending it to the IRS, or prepare one without the colleague who is helping. A court can order information handed over. And the profession has to be able to check a CPA's work. Everything else, however harmless it seems, waits for your signature. A nod or a phone call will not do, because the consent has to be **written**.",
+          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The starting rule is that a preparer may not disclose *or use* a client's return information without written consent. The exceptions are the cases where sharing is part of the job or the law requires it.\n\n- **Filing the return.** The client hired the CPA to send it to the IRS.\n- **A court order, or a valid subpoena or summons.** The client's wishes cannot override a legal command.\n- **Others in the firm who work on the return.** They are bound by the same duty. A colleague with no role in the work is not covered.\n- **An ethics investigation or peer review.** The profession has to be able to check a CPA's work. This one comes from the AICPA Code.\n\n**Consent must be in writing.** A phone call or a nod is not enough, even when the client plainly wants the information sent.\n\n**\"Use\" is covered as well as disclosure.** A preparer who studies return data to sell the client an investment has used it, though nothing left the office. That needs written consent too.\n\n**The penalties.** An improper disclosure or use brings a civil penalty under Section 6713 and can be a crime under Section 7216.\n\nOn the exam, the tempting wrong answer is a request that seems helpful: a lender, a family member, or the client's new accountant. Good motives are not an exception. Ask whether the disclosure is on the list, and if not, whether there is a signature.",
           "followups": [
-            "Does using client information need consent as well?",
-            "What are the penalties for an improper disclosure?",
-            "Can a client's spouse be told about the return?"
+            "Who owns the CPA's working papers?",
+            "What else must a preparer do to protect client data?",
+            "Is confidential information the same as privileged information?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example.v2",
           "preset": "card-example",
-          "text": "Three requests about Mira's tax return reach the CPA in one week.\n\n- A mortgage lender phones to confirm Mira's income. **Not allowed** yet, even if Mira said on the phone that it was fine. The CPA needs Mira's written consent.\n- A staff accountant at the firm who is preparing the return asks for Mira's brokerage statements. **Allowed.**\n- A court orders the CPA to produce the return. **Allowed**, with or without Mira's agreement.\n\nThe friendliest request is the one that has to wait for a signature.",
+          "text": "Three requests about Mira's return reach the CPA in one week.\n\n1. **A mortgage lender phones to confirm Mira's income.** Mira has said on the phone that this is fine. **Not allowed yet.** A lender is not on the list of exceptions, and consent must be written.\n2. **A staff accountant who is preparing the return asks for Mira's brokerage statements.** **Allowed.** This is sharing within the firm with someone working on the return.\n3. **A court orders the CPA to produce the return.** **Allowed**, whether or not Mira agrees.\n\nThe friendliest request is the one that has to wait.\n\n**Change one fact.** The staff accountant works in the firm's wealth management group and wants the statements to pitch Mira an investment account. It is the same firm and the same documents, but this person is not working on the return, and the purpose is sales. The firm needs Mira's written consent first.",
           "followups": [
-            "What if the lender only wants a yes or no?",
-            "Can the firm use Mira's data for marketing?",
-            "Can privilege block the court order?"
+            "What if Mira emailed a signed consent form?",
+            "Can privilege block the court order?",
+            "What if Mira's new CPA asks for the return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters.v2",
           "preset": "card-matters",
-          "text": "A tax return shows what a person earns, owes, owns, and gives away, and often details of their health and family. In the wrong hands, it can hurt them in a divorce, a business deal, or a job. If clients could not trust that it stays private, many would hold back facts, and their returns would be wrong.\n\nThe preparer pays for a slip personally. An improper disclosure brings a civil penalty and can be a **crime**. \"I was trying to help my client get the mortgage\" is not one of the exceptions, so the CPA should get the signature first.",
+          "text": "A tax return shows what a person earns, owes, and owns, and often details of health and family. People give all of it to a preparer because they must. If they could not trust that it stays there, many would hold back facts, and returns would be wrong.\n\nA slip can hurt the client in ways money does not fix. Suppose a CPA gets a friendly call from someone who claims to be helping Dana with a loan. The CPA reads out Dana's income and bank interest. The caller works for a former spouse who is suing for more support.\n\n- Dana loses control of the facts in the middle of a court case.\n- The CPA has disclosed return information without written consent, which brings a civil penalty and can be prosecuted as a crime.\n- Dana may also sue, and may complain to the state board.\n\n\"I was trying to help\" appears nowhere on the list of exceptions.\n\nThe safe habit costs a few minutes. The CPA tells the caller that a signed form is needed, then contacts Dana directly. A real lender will understand, because it hears the same answer from every preparer. Someone with no right to the information usually does not call back.",
           "followups": [
-            "Which Code sections set these penalties?",
-            "What does the AICPA Code add?",
-            "How must a preparer protect stored client data?"
+            "What does the AICPA Code add to the statute?",
+            "Can a preparer use return data for marketing?",
+            "What must happen after a data breach?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example": 1,
-        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters": 1
+        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example": 2,
+        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "f3494abc8865",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.safeguards-rule.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A tax preparer's files hold Social Security numbers, bank accounts, and incomes, which is everything a thief needs to become you on paper. In that respect the preparer is much like a bank, and federal law treats it as one.\n\nSo it is not enough to be careful. The preparer has to write down how it protects the data, in a security plan. And if someone gets hold of readable data about a large number of customers, 500 or more, it has to tell the government quickly and not hope that nobody notices.",
+          "id": "reg-legal-duties-and-responsibilities.safeguards-rule.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A tax preparer's files hold Social Security numbers, bank accounts, and incomes, everything a thief needs to pose as someone else. For that reason federal privacy law treats preparers as financial institutions, alongside banks. The Gramm-Leach-Bliley Act requires them to protect client information, and the Federal Trade Commission's Safeguards Rule says how.\n\n**The plan comes first.** A preparer must have a *written* information security plan. Being careful is not enough. The duty exists from the start, not only after something goes wrong, and it is not limited to large firms.\n\n**Notice after a breach.** All of these must be true before the FTC notice is due:\n\n- The information was **unencrypted**. Encrypted data is unreadable to the thief, so the risk is much lower.\n- It concerned **500 or more** customers.\n- The preparer has **discovered** the breach. The 30 days run from discovery, not from the day it happened.\n\n**How this differs from confidentiality.** The confidentiality rules stop a preparer from *choosing* to share information without written consent. The Safeguards Rule deals with information taken by someone else, or lost, because it was poorly protected. A preparer can break one without breaking the other.\n\nOn the exam, watch the details: 500, not 1,000, and 30 days, not 60. \"Written\" is the word that makes an answer about the security plan right or wrong.",
           "followups": [
-            "What should a written security plan cover?",
-            "Why does encryption make a difference?",
-            "Does the confidentiality rule apply here too?"
+            "When may a preparer share client information without consent?",
+            "What does the AICPA Code say about confidentiality?",
+            "What if exactly 500 customers were affected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.safeguards-rule.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.safeguards-rule.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Tax LLC discovers on March 1 that a laptop was stolen. It held unencrypted files on 620 customers.\n\nThat is over 500, and the files can be read, so Bear must notify the FTC by March 31, which is 30 days after it discovered the theft. The clock does not run from the day the laptop was taken.\n\nWith files on only 300 customers, this FTC notice would not be required. Either way, Bear should already have had a written information security plan, because that duty does not wait for a breach.",
+          "text": "Bear Tax LLC discovers on March 1 that a laptop was stolen from a car on February 10. It held unencrypted files on 620 customers.\n\n1. **Was the information readable?** Yes, it was unencrypted.\n2. **How many customers?** 620, which is at least 500.\n3. **When does the clock start?** On March 1, the day Bear discovered the theft, not February 10.\n4. **When is the notice due?** Within 30 days: by **March 31**.\n\nBear should also have had a written information security plan before any of this happened.\n\n**Change one fact.** The files were encrypted, and the key was not on the laptop. The thief has a machine but cannot read the data. No unencrypted information was exposed, so this FTC notice is not required, even with 620 customers. The same would be true if the files were unencrypted but covered only 300 customers. In both cases, Bear still needs its written plan.",
           "followups": [
-            "What if the 620 files had been encrypted?",
-            "Does a small preparer need a plan too?",
-            "Would Bear also face a claim from customers?"
+            "What if the stolen files covered 500 customers exactly?",
+            "Does a one-person tax practice need a plan?",
+            "Does this theft break the written consent rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.safeguards-rule.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.safeguards-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "Stolen tax data is used to file false returns and collect refunds in other people's names. The customer finds out when the real return is rejected, and may spend months proving who they are and waiting for the refund.\n\nA preparer without a plan has already broken the rule before anything is stolen, and has no list of what was kept, where, or who could reach it. When a laptop disappears, it cannot even say how many customers were exposed, which is the number that decides whether the 30-day notice is due.",
+          "text": "Stolen tax data is used to file false returns and collect refunds in other people's names. The real taxpayers learn of it when their own returns are rejected, and they may wait months for their money while they prove who they are.\n\nThe plan is what limits the damage. Compare two offices, each of which loses a laptop in February:\n\n- **Panda Tax** has a written plan. It lists which files are kept where, requires encryption, and names who responds to a loss. Within a day Panda knows that the laptop held 800 encrypted files. No one's data was exposed, and no FTC notice is due.\n- **Cub Tax** has no plan. It cannot say what was on the laptop. After two weeks of searching, it finds that 700 customers' records were unencrypted. More than half of its 30 days remain, but the thieves have had those two weeks to file returns.\n\nCub was in breach of the rule before the theft, because the plan was required from the start. It now faces regulators, angry customers, and possible lawsuits, all with nothing to show that it took reasonable care.\n\nThe cost of a plan and encryption is small beside that. For a small practice, one lost laptop can be the end of the business.",
           "followups": [
-            "Why are preparers treated as financial institutions?",
+            "Why are tax preparers treated like banks?",
             "When does the 30-day period start?",
-            "What privacy duty does the AICPA Code add?"
+            "Could customers sue Cub for negligence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.safeguards-rule.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.safeguards-rule.card-example": 1,
-        "reg-legal-duties-and-responsibilities.safeguards-rule.card-matters": 1
+        "reg-legal-duties-and-responsibilities.safeguards-rule.card-example": 2,
+        "reg-legal-duties-and-responsibilities.safeguards-rule.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.safeguards-rule.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "3859f5666390",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A privilege is the right to say, \"You may not make me show you that conversation.\" Clients have long had it with their lawyers. Federal law lends a small version of it to tax advice from CPAs and enrolled agents, so that asking a CPA about a tax question is as safe as asking a lawyer.\n\nThe loan has limits. It works in two places, before the IRS and in a federal court tax case, and only while the matter is **not criminal**. Anywhere else, the conversation can be demanded.",
+          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A privilege lets a client refuse to reveal a communication, even in a legal proceeding. Clients have long had one with their attorneys. Section 7525 lends part of it to tax advice from other federally authorized practitioners, so that asking a CPA a tax question is about as safe as asking a lawyer the same thing.\n\n**Whose advice.** A CPA, an enrolled agent, or an attorney. An unlicensed preparer is not on the list, so talks with one are not protected.\n\n**What kind of communication.** Tax *advice*, to the same extent it would be protected if it came from an attorney. Work on the return itself is not advice.\n\n**Which matters.** Both of these must fit:\n\n- The matter is **noncriminal**.\n- It is a tax matter before the IRS, such as an examination, or a federal tax case in federal court.\n\n**Where it does not reach.** State courts, business lawsuits, divorces, and any criminal case. The same email can be protected in an IRS examination and open to the other side in a contract suit.\n\n**Whose right it is.** The privilege protects the client, so the client decides whether to claim it.\n\nOn the exam, check three things in order: was it advice, is the matter a federal tax matter, and is it civil? A single \"no\" ends the protection. The most common distractor changes only the last one, by turning an examination into a criminal investigation.",
           "followups": [
-            "Does this cover the return itself?",
-            "Who holds the privilege, the client or the CPA?",
-            "What happens if the case turns criminal?"
+            "Which tax communications does this privilege leave out?",
+            "How does the attorney-client privilege go further?",
+            "Does a state accountant privilege help with the IRS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. asks its CPA by email whether a loss can be claimed this year, and the CPA replies with an analysis.\n\n- **IRS examination:** Kodiak can refuse to hand over the email.\n- **Federal court case over the resulting tax bill:** still protected.\n- **State court suit by a supplier over a contract:** this privilege does not help, because the case is not a federal tax matter.\n\nIt would make no difference if the advice had come from an enrolled agent or an attorney. The three outcomes would be the same under this rule.",
+          "text": "Kodiak Co. emails its CPA to ask whether a loss can be claimed this year, and the CPA replies with an analysis. The question then comes up in three places.\n\n1. **An IRS examination.** It is a noncriminal tax matter before the IRS, and the email is tax advice. Kodiak **can refuse** to hand it over.\n2. **A federal court case over the resulting tax bill.** This is a noncriminal federal tax proceeding. The email is **still protected**.\n3. **A supplier's contract suit in state court.** This is not a federal tax matter. The privilege **does not help**.\n\nThe result would be the same if an enrolled agent or an attorney had given the advice, as far as this rule goes.\n\n**Change one fact.** The person who answered Kodiak's email was a bookkeeper with no license. The words could be identical, but a bookkeeper is not a federally authorized tax practitioner. The email is not protected anywhere, not even in the IRS examination.",
           "followups": [
             "What if the IRS opened a criminal investigation?",
-            "Could a state privilege protect the email?",
-            "Would the worksheets behind the return be protected?"
+            "Would the worksheets behind the return be protected?",
+            "What if an attorney had asked the CPA for the analysis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sound advice depends on the client telling the whole story, weak points included. If every candid email could be handed to an IRS examiner, clients would stop asking, and would take positions that nobody had tested.\n\nThe danger lies in trusting it too far. A client who believes that \"anything I tell my CPA is privileged\" may put damaging facts in writing, then see them read out in a state lawsuit or used by a criminal investigator. The protection that seemed to be there vanished with the type of case, and the client has no way to take the words back.",
+          "text": "Good advice depends on the client telling the whole story, weak points included. If every candid email could be handed to an IRS examiner, clients would stop asking and would take positions that nobody had tested.\n\nThe danger is in trusting the privilege too far. Suppose Panda Industries believes that \"anything we tell our CPA is privileged.\" Its owner writes, \"We both know the consulting payments to my cousin weren't for real work.\"\n\n- **In a civil examination,** Panda may be able to withhold the email if it was part of a request for tax advice.\n- **If the case becomes criminal,** the privilege does not apply. The CPA can be made to hand over the email, and a prosecutor can read it aloud.\n- **In a lawsuit by Panda's other shareholders** in state court, this privilege never applied at all.\n\nPanda wrote one sentence for one reader and may see it used in three places. It cannot take the words back.\n\nA CPA who explains the limits before the client starts talking prevents this. The useful warning is short: this protection covers civil federal tax matters only, and if there is any chance of a criminal case, talk to an attorney first.",
           "followups": [
-            "How does attorney-client privilege go further?",
-            "What does this privilege never cover?",
-            "What is a Kovel arrangement?"
+            "What is a Kovel arrangement?",
+            "Is there a general federal accountant-client privilege?",
+            "Can the IRS summon a CPA's working papers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-example": 1,
-        "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-matters": 1
+        "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-example": 2,
+        "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "9ce9c7b00417",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The privilege protects advice, the kind of thing you could have asked a lawyer about. Each exclusion marks a place where that reason runs out.\n\nFilling in a **return** is accounting work meant to end up with the government anyway, so there is no private advice to protect. A **criminal** case is where Congress chose not to extend the lawyer's shield to other advisers. And a written pitch to join a **tax shelter** is selling, not counseling.\n\nWhat remains is narrow: advice on a tax question, in a matter that stays civil.",
+          "id": "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The privilege covers tax advice of the kind a client might seek from a lawyer. Each exclusion marks a place where that reason runs out.\n\n- **Return preparation.** A return is filled in to be sent to the government, so the figures were never meant to stay private. Preparing it is accounting work, whether a CPA or an attorney does it. Worksheets, organizers, and the talks needed to complete the return are all open to the IRS.\n- **Criminal matters.** Congress extended the protection only to noncriminal matters. Advice that was protected during an examination loses this protection if the case becomes criminal. In a criminal case, only the attorney-client privilege can help.\n- **Written promotion of a tax shelter.** A letter that urges someone to join a shelter is selling, not advising.\n\n**The background rule.** Federal law recognizes no general accountant-client privilege. So a communication starts out unprotected, and it needs to fit an exception. Many states have a privilege of their own, but it generally does not count in federal tax matters.\n\n**Confidential is not the same as privileged.** A CPA must keep client information confidential and may not hand it out at will. But a valid summons overrides confidentiality. Only a privilege can hold a document back.\n\nOn the exam, sort each document by its purpose. A memo that weighs whether a deduction is allowed is advice. A schedule that computes the deduction for the return is preparation, even if the same CPA wrote both on the same day.",
           "followups": [
-            "Where does the privilege apply?",
-            "Are notes of a planning meeting protected?",
-            "Can an attorney's involvement extend the protection?"
+            "In which proceedings does the privilege apply?",
+            "How can an attorney's involvement extend the protection?",
+            "Are an auditor's tax workpapers protected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-example.v2",
           "preset": "card-example",
-          "text": "The IRS examines Polar Inc. and asks its CPA for three documents.\n\n- A memo analyzing whether Polar could deduct a legal settlement: **protected**, as tax advice in a civil matter.\n- The depreciation worksheet used to complete the return: **not protected**, because it is return preparation.\n- A letter urging Polar to buy into a tax shelter: **not protected**, because it promotes the shelter.\n\nSix months later the case becomes a criminal investigation. Now the memo loses this protection too.",
+          "text": "The IRS examines Polar Inc. and asks for three documents from its CPA's files.\n\n1. **A memo analyzing whether Polar could deduct a legal settlement.** This is tax advice, and the examination is civil. **Protected.**\n2. **The depreciation worksheet used to complete the return.** This is return preparation. **Not protected.**\n3. **A letter urging Polar to buy into a tax shelter.** It promotes the shelter in writing. **Not protected**, even in a civil matter.\n\nPolar can hold back one of the three.\n\n**Change one fact.** Six months later, the case becomes a criminal investigation. The worksheet and the letter were open already. Now the memo loses this protection as well, although not a word of it has changed. Had Polar's attorney engaged the CPA to help with legal advice on the settlement, the attorney-client privilege could have covered the memo, and that one does apply in criminal cases. By now it is too late to rearrange who asked for it.",
           "followups": [
-            "Would attorney-client privilege have saved the memo?",
             "What if the memo discussed how to fill in a line?",
-            "Who decides whether a document is privileged?"
+            "Would the CPA breach confidentiality by handing over the worksheet?",
+            "What if the advice came from an enrolled agent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-matters.v2",
           "preset": "card-matters",
-          "text": "A CPA who tells a client \"this is privileged\" and is wrong has done real harm. The client speaks freely about a doubtful deduction, the matter turns criminal, and the CPA can be made to repeat every word.\n\nThe limits also shape how files should be kept. Advice mixed into the return worksheets is hard to separate from preparation, and may be lost along with it. A client who sees criminal trouble ahead needs an attorney before more is said to the CPA, because nothing said afterward can restore a protection that never existed.",
+          "text": "The limits keep the privilege from becoming a place to hide records. The IRS has to be able to check how a return was prepared, investigate crimes, and find those who sell abusive shelters.\n\nClients are hurt when a CPA overstates what is protected. Suppose Alex asks, \"Is this just between us?\" and the CPA says, \"Of course, it's privileged.\" Alex then explains that some cash sales were left out of the last two returns.\n\n- The talk concerned how the returns were prepared, so the privilege may not have covered it even in a civil examination.\n- When the IRS opens a criminal investigation, the privilege does not apply at all.\n- The CPA can be required to repeat what Alex said.\n\nAlex spoke because of a promise that the CPA could not keep. An attorney would have been able to hear the same facts in confidence.\n\nThe limits also affect how files should be kept. When advice is mixed into the preparation worksheets, it is hard to show which parts are advice, and all of it may have to be produced. Keeping advice in its own memo, marked as such and stored apart from the return file, gives the client the best chance of protecting it.",
           "followups": [
-            "What does a Kovel arrangement protect?",
-            "Does state law fill any of these gaps?",
-            "Can the IRS summon a CPA's working papers?"
+            "What should a client do before a criminal investigation starts?",
+            "Can the IRS summon testimony as well as documents?",
+            "Does a state privilege fill any of these gaps?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-example": 1,
-        "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-matters": 1
+        "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-example": 2,
+        "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.tax-practitioner-privilege.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "bbbba082486d",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.state-privilege.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A state can decide what its own courts may demand from an accountant. It cannot decide what the federal government may demand in a federal tax matter. So a promise of secrecy written into state law generally stops at the door of an IRS examination.\n\nIn that room only federal protections count. There are two that may help: the narrow one for tax advice in noncriminal matters, and the attorney-client privilege. If a conversation fits neither, the IRS can ask about it, whatever the client's home state says.",
+          "id": "reg-legal-duties-and-responsibilities.state-privilege.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each government sets the rules for its own proceedings. A state can decide what its own courts may demand from an accountant. It generally cannot decide what the IRS or a federal court may demand in a federal tax matter. So a privilege written into state law stops where a federal tax case begins.\n\n**In a federal tax matter,** the client has two protections to consider:\n\n- **The federal practitioner privilege (Section 7525).** It covers tax advice from a CPA, an enrolled agent, or an attorney, in noncriminal matters only. It does not cover return preparation or ordinary accounting talk.\n- **The attorney-client privilege.** It can cover a CPA's work when an attorney engages the CPA to help give legal advice. It applies in criminal matters too.\n\nIf a communication fits neither, the IRS can ask about it, whatever the client's home state says.\n\n**In a state matter,** such as a contract suit in state court, the state privilege may work as written. Its reach varies from state to state.\n\n**Why there is no federal version.** Federal law has never recognized a general privilege between accountants and clients. The limited one for tax advice was added by statute, and Congress kept it narrow.\n\nOn the exam, a question may describe a state with a very broad privilege to make it sound decisive. Look at who is asking. If it is the IRS, the breadth of the state law does not matter.",
           "followups": [
-            "Is there a general federal accountant-client privilege?",
-            "When can state privilege still be used?",
-            "What does the federal privilege leave out?"
+            "What tax advice does Section 7525 leave unprotected?",
+            "How does an attorney engage a CPA for this purpose?",
+            "Can a CPA refuse an IRS summons out of confidentiality?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.state-privilege.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.state-privilege.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s home state has a strong accountant-client privilege. Grizzly's CPA knows from their talks that some of its sales records are missing.\n\nIn a state court fight with a customer, Grizzly may be able to keep the CPA from testifying about those talks.\n\nThen the IRS examines Grizzly's return and asks the CPA the same question. The state privilege generally does not apply. The talks were about bookkeeping, not tax advice, so the federal tax practitioner privilege does not cover them either. The CPA can be required to answer.",
+          "text": "Grizzly Inc.'s home state has a strong accountant-client privilege. Grizzly's CPA knows from their talks that some of its sales records are missing.\n\n1. **A customer sues Grizzly in state court** and wants the CPA to testify about the records. State law governs, so Grizzly may be able to **keep the CPA from testifying**.\n2. **The IRS examines Grizzly's return** and asks the CPA the same question. The state privilege generally does not apply. The talks were about bookkeeping, not tax advice, so the federal practitioner privilege does not cover them either. The CPA **can be required to answer**.\n\nThe question and the talks are the same. The one asking is different.\n\n**Change one fact.** The talks were about whether Grizzly could deduct a loss it had not fully documented, and the CPA gave tax advice on that point. In a civil examination, the federal privilege can now protect the advice. The state privilege still adds nothing.",
           "followups": [
-            "What if the talks had been about a tax position?",
-            "Could Grizzly's attorney have protected these talks?",
-            "Can the IRS summon the CPA's notes?"
+            "What if the examination turned criminal?",
+            "Could Grizzly's attorney have protected the first talks?",
+            "Can the IRS ask for the CPA's notes as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.state-privilege.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.state-privilege.card-matters.v2",
           "preset": "card-matters",
-          "text": "Clients who have read that their state \"protects accountant communications\" may speak more openly than they should. They learn the limit at the worst time, when an IRS agent questions their CPA about something they said in confidence.\n\nThe CPA has a problem as well. One who refuses to answer a valid IRS summons because of the state privilege is relying on a protection that does not apply. The honest thing is to tell the client early that in a federal tax case, only federal privileges count, and that ordinary accounting talk has none.",
+          "text": "A federal tax system could not work evenly if the IRS had to follow fifty different rules about what accountants may keep private. The same facts would be open in one state and hidden in the next.\n\nThe cost falls on clients who rely on the wrong rule. Suppose the owner of Cub Co. reads that the state \"protects accountant communications\" and tells the CPA, in a talk about the books, that $70,000 of customer payments went into a personal account. A year later the IRS examines Cub and calls the CPA.\n\n- The state privilege generally does not apply.\n- The talk was about bookkeeping, so the federal practitioner privilege does not apply either.\n- The CPA must answer, and Cub now faces tax on $70,000, with penalties.\n\nThe CPA can be caught as well. One who refuses a valid summons because of state law is relying on a protection that does not exist in that setting, and a court can order the answer.\n\nAn early, plain warning would have changed the outcome. Told that ordinary accounting talk has no protection from the IRS, the owner might have gone to an attorney first, where the same facts could have been discussed in confidence.",
           "followups": [
-            "How does the attorney-client privilege reach a CPA?",
-            "What tax advice does federal law protect?",
-            "Does confidentiality prevent the CPA from answering?"
+            "Where can a state privilege still be used?",
+            "What protection does a Kovel arrangement give?",
+            "Does the Fifth Amendment protect records held by a CPA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.state-privilege.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.state-privilege.card-example": 1,
-        "reg-legal-duties-and-responsibilities.state-privilege.card-matters": 1
+        "reg-legal-duties-and-responsibilities.state-privilege.card-example": 2,
+        "reg-legal-duties-and-responsibilities.state-privilege.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.state-privilege.card-detail": 1
       }
     },
     {
@@ -852,37 +870,37 @@
       "hash": "e3bdf6e2d752",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine a lawyer whose client speaks only another language. The lawyer brings in a translator, and the talk stays private, because the translator is there only so that the lawyer can do the job. In a Kovel arrangement, the CPA is the translator and the language is the client's finances.\n\nThat explains the conditions. The lawyer has to hire the CPA, and the work has to feed the lawyer's advice. If the client really wants a return prepared or the CPA's own opinion, the CPA is no longer translating, and the privilege falls away.",
+          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Picture a lawyer whose client speaks only another language. The lawyer brings in a translator, and the talk stays private, because the translator is there only so that the lawyer can do the job. In *United States v. Kovel*, a federal appeals court treated an accountant the same way. The CPA translates the client's finances for the lawyer.\n\nThree points decide whether the privilege applies:\n\n- **Who engages the CPA.** The attorney does, usually in a separate engagement letter, and the CPA works at the attorney's direction.\n- **What the CPA does.** The work must help the attorney give *legal* advice. If the client really wants accounting work or the CPA's own opinion, the CPA is no longer translating, and the privilege does not apply.\n- **Why the communication was made.** It must be in confidence, for the purpose of getting legal advice from the attorney.\n\n**Why it is worth the trouble.** The federal practitioner privilege ends when a matter becomes criminal. This one does not, because it is the attorney-client privilege reaching through the attorney to the CPA.\n\n**Keep the roles apart.** The CPA who prepares the client's returns should stay outside the arrangement. Return preparation is not legal advice, and one person in both roles makes it hard to show which talks were for the attorney.\n\nOn the exam, the facts may fail on the first point: the client hires the CPA directly, and an attorney appears later. That order does not create the privilege.",
           "followups": [
-            "What should the attorney's engagement letter say?",
-            "Can the client's regular CPA fill this role?",
-            "How does this compare with the federal practitioner privilege?"
+            "How does the federal practitioner privilege differ from this one?",
+            "Can the IRS summon papers covered by a Kovel arrangement?",
+            "When should a taxpayer hire an attorney first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-example.v2",
           "preset": "card-example",
-          "text": "Alex learns of a possible criminal investigation into unreported income and hires an attorney. The attorney engages Dana, a CPA, to trace deposits through Alex's bank accounts and explain them, so that the attorney can advise Alex. What Alex tells Dana for that purpose is **privileged**, even in the criminal case.\n\nSuppose Alex had called Dana directly and asked for the same tracing. The attorney would have had no part in it, and nothing Alex said would be protected in a criminal matter.\n\nAlex's regular return preparer stays outside the arrangement and keeps preparing the returns.",
+          "text": "Alex learns of a possible criminal investigation into unreported income and hires an attorney.\n\n1. **The attorney engages Dana, a CPA,** in a separate letter, to trace deposits through Alex's bank accounts and explain them.\n2. **Dana reports to the attorney,** who uses the results to advise Alex.\n3. **Alex explains several deposits to Dana** for that purpose.\n\nWhat Alex told Dana is **privileged**, and it stays privileged in the criminal case. Alex's regular return preparer is not involved and goes on preparing the returns.\n\n**Change one fact.** Alex calls Dana directly, before hiring anyone, and asks for the same tracing. Dana does the same work, hears the same explanations, and writes the same report. But no attorney engaged Dana, and nothing was said to help an attorney give advice. In a criminal matter, **nothing is protected**. Hiring an attorney the following week does not go back and cover what was already said.",
           "followups": [
             "What if Dana also prepared Alex's return?",
-            "Are Dana's working papers protected too?",
-            "What if Alex pays Dana's bill directly?"
+            "What if the matter stayed civil in the second case?",
+            "Are the bank records themselves protected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters.v2",
+          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters.v3",
           "preset": "card-matters",
-          "text": "The order of two phone calls can decide what a prosecutor hears. A worried taxpayer often calls their CPA first, explains everything, and only then finds a lawyer. That first conversation has no protection in a criminal case, and the CPA can be made to describe it.\n\nHire the attorney first, let the attorney bring in the accountant, and the same explanation stays confidential. A CPA who senses criminal exposure therefore helps most by stopping the client in mid-sentence and sending them to an attorney. The facts are the same either way, but only one route keeps them private.",
+          "text": "Tax crimes are proved with numbers, and few attorneys can take apart a set of books alone. If bringing in an accountant destroyed the privilege, a client would have to choose between a lawyer who understands the finances and one who can keep a secret.\n\nThe order of two phone calls often decides what a prosecutor hears. Suppose Sam owns Sloth Bear Co. and receives a letter suggesting a criminal tax investigation.\n\n- **Sam calls the regular CPA first** and spends an hour explaining which sales were left out. No privilege covers that hour in a criminal case. The CPA can be called as a witness, and Sam's own explanation becomes evidence.\n- **Sam calls an attorney first.** The attorney engages a different CPA, and Sam gives the same explanation for the attorney's use. A prosecutor generally cannot obtain it.\n\nThe facts of the case are the same either way. The missing sales still happened, and the bank records still show them. What is protected is Sam's account of them.\n\nSo the most helpful thing the regular CPA can do is to interrupt. A CPA who senses criminal exposure should stop the client early, explain that the talk is not protected, and suggest an attorney.",
           "followups": [
             "Why does the federal practitioner privilege end in criminal cases?",
-            "Can the IRS summon a CPA with no Kovel arrangement?",
-            "Where does the name Kovel come from?"
+            "Does the Fifth Amendment protect Sam's papers at the CPA's office?",
+            "Can a CPA in a Kovel arrangement give independent advice?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -890,8 +908,9 @@
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.kovel-arrangement.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.kovel-arrangement.card-example": 1,
-        "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters": 2
+        "reg-legal-duties-and-responsibilities.kovel-arrangement.card-example": 2,
+        "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters": 3,
+        "reg-legal-duties-and-responsibilities.kovel-arrangement.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "e778a7213121",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.working-papers-ownership.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two piles of paper build up during a job. One holds the CPA's own notes: calculations, checklists, reasoning. The other holds things the client handed over: ledgers, receipts, bank statements. The first pile belongs to the CPA and the second to the client.\n\nOwning the notes does not mean that the CPA may show them around. They are full of the client's private affairs, so they stay confidential unless the client agrees or the law requires disclosure. The CPA has the right to keep them, but not the right to share them.",
+          "id": "reg-legal-duties-and-responsibilities.working-papers-ownership.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two sets of papers build up during an engagement, and they belong to different people.\n\n| | Examples | Owner |\n|---|---|---|\n| Working papers | The CPA's own schedules, notes, checklists, and analysis | The CPA |\n| Client records | Ledgers, source documents, returns already filed | The client |\n\n**Ownership of working papers.** The CPA made them to do the work and to show how it was done. The client paid for the result, such as the finished return, not for the CPA's notes. So the client cannot demand them just because the fee was paid.\n\n**The limit on ownership.** The papers are full of the client's private information. The CPA may not show or give them to anyone else without the client's consent, except as the law requires, for example under a valid subpoena or summons. Owning the papers gives the CPA the right to keep them, not the right to share them.\n\n**Client records go back on request.** This holds **even if fees are unpaid**. A CPA may not hold a client's ledger to force payment and has to collect the fee some other way.\n\nOn the exam, two mistakes are offered again and again. One gives the client ownership because the client paid. The other lets the CPA refuse to return source documents until the bill is settled. Decide first which of the two sets the document belongs to.",
           "followups": [
-            "Can the CPA hold client records until fees are paid?",
-            "Can the IRS demand the working papers?",
-            "Who gets the papers if the firm is sold?"
+            "Can the IRS summon a CPA's working papers?",
+            "Who else may see working papers without consent?",
+            "Can working papers help the CPA in a lawsuit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.working-papers-ownership.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.working-papers-ownership.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. leaves its CPA with $2,000 of fees unpaid and asks for its files.\n\n- Its general ledger and receipts: they are Koala's records, so the CPA **must return them**, even with the bill unpaid.\n- Copies of returns already filed: **returned** as well.\n- The CPA's own schedules and review notes: the CPA **may keep them**.\n\nA week later, Koala's new CPA asks the old one for those schedules. The old CPA may not send them without Koala's consent, even though they are the old CPA's property.",
+          "text": "Koala Co. owes its CPA $2,000 of fees and asks for its files.\n\n1. **The general ledger and receipts.** These are Koala's own records. The CPA **must return them**, even with the bill unpaid.\n2. **Copies of returns already filed.** These count as client records too, so they are **returned**.\n3. **The CPA's schedules and review notes.** These are working papers. The CPA **may keep them**.\n\nA week later, Koala's new CPA asks the old one for the schedules. The old CPA may not send them without Koala's consent, although they are the old CPA's property.\n\n**Change one fact.** The request comes from the IRS, as a valid summons for the schedules. Now the CPA must produce them, whether or not Koala agrees, unless a privilege applies. Ownership does not block a summons, and complying with it does not breach the duty of confidentiality.",
           "followups": [
-            "How can the CPA collect the unpaid fee?",
             "What if a lender asks to see the schedules?",
-            "Does a court order replace Koala's consent?"
+            "How could the CPA collect the $2,000?",
+            "What if Koala had paid in full and wants the notes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.working-papers-ownership.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.working-papers-ownership.card-matters.v2",
           "preset": "card-matters",
-          "text": "A business without its ledger cannot file a return, answer an auditor, or apply for a loan. If a CPA could hold the records until the bill was paid, a fee dispute could shut a client down. So the records go back, and the CPA collects the fee some other way.\n\nThe papers protect the CPA in turn. If the client sues over the work, the file is the evidence that it was done with care. A CPA who gave away the only copy, or who let an outsider read it without consent, has lost a defense or created a new claim.",
+          "text": "The two halves of the rule protect two different people. A business without its ledger cannot file a return, answer an auditor, or apply for a loan. A CPA without working papers cannot show what was done.\n\nSuppose Bear Co. disputes a $5,000 bill in March, and its CPA refuses to hand over the ledger until it is paid. Bear misses a loan deadline and a filing date. The CPA has turned a $5,000 dispute into a claim for much larger losses, and has probably broken professional rules as well. Returning the ledger and suing for the fee would have cost nothing extra.\n\nNow suppose the CPA makes the opposite mistake and gives Bear the only copy of the working papers to keep the peace. Two years later Bear sues for negligence over an omitted deduction. The papers held a note that read, \"Asked owner about this, declined.\" The CPA no longer has it, and Bear says nothing about it.\n\n- The client's records belong with the client, who needs them to run the business.\n- The CPA's papers belong with the CPA, who may need them as evidence.\n\nA firm that sorts the two sets as the work is done never has to argue about it later.",
           "followups": [
             "What counts as a client's own record?",
-            "Which laws can force the papers' release?",
-            "Do working papers help in a negligence suit?"
+            "When does the law require a CPA to release papers?",
+            "Must a CPA keep these papers confidential after the engagement ends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.working-papers-ownership.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.working-papers-ownership.card-example": 1,
-        "reg-legal-duties-and-responsibilities.working-papers-ownership.card-matters": 1
+        "reg-legal-duties-and-responsibilities.working-papers-ownership.card-example": 2,
+        "reg-legal-duties-and-responsibilities.working-papers-ownership.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.working-papers-ownership.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "dc1e9d063128",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a company takes a tax position it might lose, it sets money aside in its financial statements, and its auditor's file explains why. To the IRS, that file reads like a map of the company's weak spots.\n\nCompanies argued that it should stay private, as a lawyer's trial notes do. The Supreme Court disagreed. A lawyer works for the client alone, while an independent auditor also answers to the public that relies on the audit report. There is no special shield for the auditor's analysis, so the IRS may summon it.",
+          "id": "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a company takes a tax position it might lose, it records a reserve in its financial statements. The auditor has to judge whether the reserve is large enough, so the auditor's file lists the doubtful positions and explains what could go wrong. Those are tax accrual workpapers, and the IRS would naturally like to read them.\n\n**The argument for protection.** Lawyers have a work-product privilege for material prepared for litigation. Companies asked for the same for auditors.\n\n**Why the Supreme Court refused.** In *United States v. Arthur Young & Co.* (1984), it held that no such privilege exists for accountants. An attorney is loyal to one client. An independent auditor also has a responsibility to investors and others who rely on the audit report, so the auditor cannot be treated as the client's private adviser.\n\n**The CPA's position.** The IRS may summon books, papers, and testimony from anyone who has relevant information. The AICPA Code allows a CPA to comply with a valid summons, so doing so does not breach confidentiality. Owning the workpapers is no defense either.\n\n**What can still be held back.** Real privileges survive a summons: tax advice under Section 7525 in a noncriminal matter, and communications covered by a Kovel arrangement.\n\nOn the exam, separate the auditor's analysis of a reserve, which is never privileged as accountant work product, from a tax adviser's memo, which may be protected as advice.",
           "followups": [
-            "What are tax accrual workpapers used for?",
-            "Which case decided this?",
-            "Does the client's consent matter for a summons?"
+            "Can the Fifth Amendment stop a summons to the auditor?",
+            "When does Section 7525 protect a tax memo?",
+            "What is a Kovel arrangement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. deducts a disputed cost and sets aside $400,000 in its financial statements in case it loses. Its auditor's workpapers explain why the deduction may fail. Polar's separate tax CPA had also written it a memo of advice on the question.\n\nThe IRS, in a civil examination, summons both.\n\n- **Auditor's tax accrual workpapers:** the firm must hand them over.\n- **The tax CPA's memo:** Polar can claim the federal tax practitioner privilege, because it is tax advice in a noncriminal matter.",
+          "text": "Polar Inc. deducts a disputed cost and records a $400,000 reserve in its financial statements in case it loses. Two documents discuss the weak points: its auditor's tax accrual workpapers, and a memo of advice from a separate tax CPA. In a civil examination, the IRS summons both.\n\n1. **The auditor's workpapers.** No work-product privilege for accountants exists. The audit firm **must hand them over**, even if Polar objects that they point to its weakest positions.\n2. **The tax CPA's memo.** This is tax advice in a noncriminal matter. Polar **can claim the privilege** and hold it back.\n\nThe two documents may say almost the same thing. The purpose of each decides.\n\n**Change one fact.** The examination becomes a criminal investigation. The workpapers were already open to the IRS. The memo now loses its protection too, because the practitioner privilege covers noncriminal matters only.",
           "followups": [
-            "What if Polar had given the memo to its auditor?",
-            "Would the memo be safe in a criminal case?",
-            "Can Polar stop the auditor from complying?"
+            "What if Polar's attorney had engaged the tax CPA?",
+            "Does Polar's consent matter for the summons?",
+            "What if the IRS wants the auditor to testify?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that assumes its auditor's file is private may be surprised to have the IRS read, in plain words, which deductions it doubts and how much it set aside for them. That can turn a routine examination into a targeted one and cost real tax.\n\nThe answer cannot be to hide doubts from the auditor. The reserve would then be too low, and investors would see profits that may have to be given back. For the CPA firm, refusing a valid summons is not an option either, and complying does not breach confidentiality.",
+          "text": "Investors need auditors who will write down their honest doubts, and the IRS needs evidence about tax. The Court could not give auditors a lawyer's secrecy without weakening their duty to the public.\n\nA company that assumes its auditor's file is private may be in for a shock. Suppose Grizzly Inc. claims a $2,000,000 deduction, and the auditor's workpapers say, \"Management expects to lose about half if examined.\" The IRS summons the file.\n\n- The examiner now knows which deduction to look at and how much Grizzly itself doubts.\n- At 21%, half of the deduction is worth $1,000,000 × 21% = $210,000 of tax.\n- A routine examination has become a targeted one.\n\nHiding the doubt from the auditor is not the answer. The reserve would be too low, profit would be overstated by $210,000, and investors would be the ones misled. Grizzly would then have a financial reporting problem on top of a tax one.\n\nA better plan is to assume from the start that the auditor's file can be read by the IRS, take only positions that can be defended, and get tax advice from a separate practitioner, whose memo may be protected in a civil matter.",
           "followups": [
-            "Which privileges can still block a summons?",
-            "What else can the IRS summon?",
-            "Who owns the workpapers the IRS receives?"
+            "What else can the IRS summon besides workpapers?",
+            "Does complying with a summons breach confidentiality?",
+            "Who owns the workpapers that the IRS receives?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-example": 1,
-        "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-matters": 1
+        "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-example": 2,
+        "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.summons-for-workpapers.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "0ed0094ba6e5",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The Fifth Amendment gives you the right to stay silent. It stops the government from making **you** speak against yourself. It does not make your papers secret wherever they happen to be.\n\nOnce your records are in your accountant's office, the government can ask the accountant for them. You are not asked to say or do anything, so nothing is forced out of you, and there is nothing for your privilege to block. The right belongs to the person and does not travel with the documents.",
+          "id": "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The Fifth Amendment stops the government from forcing people to testify against *themselves*. It protects against being compelled. It does not make documents secret wherever they happen to be.\n\n**Why it fails here.** The summons is addressed to the CPA. The taxpayer is not asked to speak, sign, or hand over anything. With nothing forced from the taxpayer, there is nothing for the privilege to block. The Supreme Court reached this result in *Couch v. United States* (1973), where a taxpayer tried to stop a summons for records given to an accountant.\n\n**\"Personal\" has two effects:**\n\n- The right stays with the person and does not travel with the papers.\n- The accountant cannot claim it for the client. The records incriminate someone else, not the accountant.\n\n**Other protections are separate questions.** Losing the Fifth Amendment argument does not mean that everything in the CPA's office is open. Tax advice may be protected under Section 7525 in a noncriminal matter, and a Kovel arrangement may protect talks made to help an attorney give legal advice. Ordinary business records, such as ledgers and receipts, fit neither.\n\nOn the exam, the taxpayer may object that the records \"would incriminate me.\" That may be true, and it does not matter. Ask who is being compelled. If the answer is the accountant, the taxpayer's privilege does not apply.",
           "followups": [
-            "Which case decided this?",
-            "Could the accountant claim the privilege for me?",
-            "Would a different privilege protect the records?"
+            "Can the IRS summon a CPA's testimony too?",
+            "Does a CPA breach confidentiality by obeying the summons?",
+            "Would records held by the taxpayer be treated differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-example.v1",
+          "id": "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-example.v2",
           "preset": "card-example",
-          "text": "Sam runs a repair shop and gives the CPA a notebook of cash sales that were never reported. The IRS summons the notebook from the CPA. Sam objects that it would be self-incrimination.\n\nThe objection fails. The summons is addressed to the CPA, and Sam does not have to speak or produce anything. The CPA hands the notebook over.\n\nIf an agent instead demanded that Sam explain the missing sales in person, Sam could refuse on Fifth Amendment grounds. That would compel testimony from Sam.",
+          "text": "Sam runs a repair shop and gives the CPA a notebook of cash sales that were never reported. The IRS summons the notebook from the CPA. Sam objects that it would be self-incrimination.\n\n1. **Who is being compelled?** The CPA, who received the summons.\n2. **Is Sam forced to say or produce anything?** No.\n3. **Result.** The objection fails, and the CPA **must hand over the notebook**. Confidentiality does not stop it, because the summons is valid.\n\nIt makes no difference that the notebook belongs to Sam, or that it is damaging.\n\n**Change one fact.** An agent calls Sam in and demands an explanation of the missing sales. Now the government is trying to make Sam testify against Sam. The Fifth Amendment does apply, and Sam **may refuse to answer**. The evidence is about the same sales in both cases. The privilege depends on where the evidence is being drawn from: Sam's own mouth or someone else's files.",
           "followups": [
-            "Would tax advice about the notebook be protected?",
             "What if Sam's attorney had engaged the CPA?",
-            "Does the CPA breach confidentiality by complying?"
+            "Would tax advice about the notebook be protected?",
+            "What did the Supreme Court decide in Couch?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-matters.v2",
           "preset": "card-matters",
-          "text": "Taxpayers sometimes think that their accountant's filing cabinet is a safe place for awkward records. It is the reverse: handing them over puts them within reach of a summons, and the one person who might have objected cannot use the Fifth Amendment to stop it.\n\nThe mistake can turn a civil tax bill into evidence in a criminal case. It also puts the CPA in a hard spot, since a valid summons has to be obeyed whatever the client was led to expect. A CPA who tells a client that the records are \"safe here\" is giving false comfort.",
+          "text": "If the privilege followed the papers, anyone could make business records untouchable just by dropping them off at an accountant's office. The rule keeps the protection for people and leaves the records open to lawful investigation.\n\nTaxpayers often have it backward. Suppose Koala Co.'s owner keeps two sets of sales records and gives the true set to the CPA \"for safekeeping.\" The IRS opens a criminal investigation and summons the CPA.\n\n- The owner cannot use the Fifth Amendment to stop it.\n- The practitioner privilege does not apply, because the matter is criminal and the records are not advice.\n- The CPA must produce the records or risk being held in contempt of court.\n\nThe records are now in the hands of the prosecutor, and the owner had no chance to object in any useful way. Giving them to the CPA made them easier to reach.\n\nThe CPA is in a hard position too. A CPA who had said \"they're safe here\" gave false comfort, and one who hides or destroys the records after the summons commits a crime. An honest answer at the start serves both: \"I will keep these confidential, but if the IRS summons them, I have to hand them over.\"",
           "followups": [
-            "What did Couch v. United States decide?",
             "What protection does a Kovel arrangement give?",
-            "Can the IRS summon a CPA's testimony too?"
+            "Which privilege can block an IRS summons?",
+            "Do working papers get any more protection than records?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-example": 1,
-        "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-matters": 1
+        "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-example": 2,
+        "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.fifth-amendment-records.card-detail": 1
       }
     }
   ]

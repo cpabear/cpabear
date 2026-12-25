@@ -6,37 +6,37 @@
       "hash": "1a6be0b17397",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A car maker can say that its brakes stop the car safely, provided that the driver presses the pedal. Nobody reads that as a complaint about the brakes. It is only a statement of who does what.\n\nCustomers' own tasks are treated the same way. They are not a flaw in the service, so they do not count against the opinion. But the auditor has not visited the customers and cannot say whether they do their part. So the opinion carries an honest \"if\": the provider's controls do the job if you do yours. Checking that \"if\" is up to each reader.",
+          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A modified opinion says that something is wrong or could not be checked. Complementary user entity controls (CUECs) are neither. They are tasks that the system was always designed to leave to its customers, such as removing access for their own departed employees.\n\n**Why the \"if\" is needed.** Some control objectives or criteria take work on both sides. The service organization can build a login system that lets in only authorized users. It cannot know that a customer's employee left on Friday unless the customer says so. The service auditor can speak for the first half only, so the opinion states what it assumes about the other half.\n\n**Where they show up.**\n\n- The system description lists them.\n- The service auditor's report says that it did not evaluate them.\n- The opinion is worded with the condition.\n\n**What would modify the opinion.** If the system needs a certain CUEC and the description leaves it out, required information is missing. That is a problem with the description, and it can lead to a qualified or adverse opinion. So an undisclosed CUEC is a concern, and a disclosed one is not.\n\n**The exam trap** joins two true facts, \"the CUECs were not tested\" and \"missing evidence can modify an opinion\", into a false conclusion. The CUECs are outside the scope of the engagement, so leaving them untested is not a scope limitation.",
           "followups": [
-            "Where in the report are CUECs mentioned?",
-            "Who checks whether customers perform them?",
-            "What if a needed CUEC is left out?"
+            "Do assumed vendor controls affect the opinion the same way?",
+            "What is a scope limitation?",
+            "What does the user auditor have to do about CUECs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. hosts billing software. Its SOC 2 report lists three customer duties, among them \"User entities remove access for employees who leave.\" The service auditor's tests of Koala's own controls went well, and the opinion is **unmodified**.\n\nIt is worded with a condition: the controls operated effectively *if* user entities applied the complementary controls assumed in the design.\n\nNow two customers read it. Cub Co. removes its leavers every week, so the opinion fits its situation. Kodiak Co. never does. The report is just as clean, but for Kodiak the \"if\" is false, and former employees can still open its invoices.",
+          "text": "Sloth Bear Co. runs an online expense system. Its SOC 2® Type 2 report lists four CUECs, among them \"User entities approve each new user before access is requested.\"\n\n1. **The service auditor tests Sloth's side.** It selects 40 new users and finds that Sloth set up each one exactly as the customer requested. No exceptions.\n2. **It does not visit customers.** Whether anyone approved those requests is not examined, and the report says so.\n3. **The opinion is unmodified.** The controls operated effectively, *if* user entities applied the complementary controls assumed in the design.\n\nOne customer, Cub Co., approves every new user. For Cub, the condition is met. Another, Polar Inc., lets any employee send a request. Polar has the same clean report and no protection against an unauthorized user.\n\n**Change one fact.** The description says nothing about customers having to approve new users, although the control cannot work without it. Now the description omits something that readers need. If Sloth will not add it, the opinion on the description may be **qualified**.",
           "followups": [
-            "What should Kodiak do after reading the report?",
-            "Would many CUECs make the opinion weaker?",
-            "How are assumed vendor controls treated in the opinion?"
+            "Would twenty CUECs lead to a different opinion?",
+            "Which criterion deals with setting up and removing users?",
+            "Can Polar still rely on parts of the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters.v2",
+          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters.v3",
           "preset": "card-matters",
-          "text": "A reader who thinks that CUECs are bad news may turn down a sound provider. A reader who thinks that \"unmodified\" settles everything makes the more expensive mistake: it files the report and never does its own share.\n\nThen a dismissed bookkeeper signs in and changes bank details, and the company learns that the clean opinion had never covered that. The condition was in the opinion all along. Its purpose is to stop a customer from believing that security was handed over entirely when part of it stayed at home.",
+          "text": "The condition divides the work of protecting data between two companies, and a problem starts when one of them does not know that it has a share.\n\nTake Grizzly Inc., which moves its supplier payments to a hosted system. The finance director reads \"unmodified opinion\" and files the report. Page 31 lists the CUEC \"User entities remove access of employees who leave.\" Nobody at Grizzly reads page 31.\n\n1. A payables clerk is dismissed in March. The account stays open.\n2. In April, the former clerk signs in and changes a supplier's bank details.\n3. Grizzly pays $58,000 to the new account before the real supplier asks for its money.\n\nGrizzly still owes the supplier, so the loss is Grizzly's. It cannot blame the provider or the service auditor, since both had said in writing what they were assuming.\n\nThe opposite mistake also has a cost. A purchasing manager who takes a list of CUECs as a list of defects might reject this provider and choose one with no SOC report at all. Nearly every report has CUECs, so their presence tells a buyer nothing bad.",
           "followups": [
-            "What does a user auditor do about CUECs?",
-            "Where in the report are the CUECs listed?",
-            "What are examples of common CUECs?"
+            "How can a company keep track of its CUECs?",
+            "Who checks a customer's CUECs in its own audit?",
+            "Where in the report does the list of CUECs appear?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-plain": 1,
-        "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-example": 1,
-        "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters": 2
+        "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-example": 2,
+        "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters": 3,
+        "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "c3e330d6ef5e",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two people share the job of catching payroll errors. The provider's system prints a list of anything odd, and the client is supposed to look at it each week. The report shows that the provider prints the list. Nobody has shown that the client reads it.\n\nIf the lists pile up unread, errors go through even though the provider did everything right. So before leaning on the report, the client's auditor goes to the client and asks to see the evidence: which weeks were reviewed, by whom, and what was done about the odd items.",
+          "id": "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The control has two halves, and the SOC 1® report gives evidence on only one of them. The provider produces the exception report, and the service auditor tested that. The client reads it and acts, and nobody has tested that yet.\n\n**Why it falls to the user auditor.** The service auditor examines the provider and has no access to hundreds of clients. Its report says that it did not evaluate the CUECs. The user auditor is already at the client and is the one who wants to rely on the control.\n\n**What testing means here.** Asking the manager is not enough. Because the control is weekly, the auditor picks a sample of weeks and looks for evidence in each: the report, a sign-off with a date, and what was done about the items listed. A signature with no follow-up shows that the page was signed, not that it was reviewed.\n\n**Which CUECs to test.** Only those that matter to this audit. A CUEC about a service that the client does not use can be passed over.\n\n**If the client does not do it,** the control objective is not achieved for this client. The auditor cannot reduce its other work as planned.\n\n**What does not follow.** The service auditor's report is not wrong, and the auditor's opinion on the client's statements is not modified merely because a CUEC exists. Both appear as wrong choices on the exam.",
           "followups": [
             "What if the client skipped several weeks?",
-            "Why does the service auditor not test CUECs?",
-            "Do all CUECs in the report need testing?"
+            "Could the service auditor be asked to test the CUEC?",
+            "Does the type of SOC 1® report matter too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries uses Bear Co. for payroll. Bear Co.'s SOC 1 report is unmodified and lists a CUEC: \"User entities approve all changes to employees' pay rates before submission.\"\n\nPanda's auditor plans to rely on Bear Co.'s controls. First it picks 25 pay rate changes at Panda and looks for the approval. For 9 of them there is none.\n\nBear Co. processed all 25 exactly as sent, so its report is still right. But the objective, that only authorized rates are paid, was not achieved for Panda. The auditor cannot reduce its work on payroll expense as planned and tests more of the payments directly.",
+          "text": "Cub Co. sends its hours to a payroll provider, which returns a register after each run. The provider's SOC 1® report lists a CUEC: \"User entities reconcile the payroll register to their general ledger each pay period.\"\n\nCub's auditor, Honeycomb & Hollow LLP, plans to rely on the provider's controls over wages of $3,900,000.\n\n1. **Pick the items.** There are 26 pay periods. The auditor selects 5.\n2. **Look for evidence.** For all 5, it finds a reconciliation signed within a week.\n3. **Look for substance.** In one of them, a $2,300 difference was traced to an unrecorded bonus and corrected.\n4. **Conclude.** Cub performs the CUEC, so the auditor can rely on both halves of the control and reduce its detailed tests of wages.\n\n**Change one fact.** For 3 of the 5 periods there is no reconciliation, and the bookkeeper says, \"We got behind.\" The provider's report is just as clean, but the related control objective is not achieved for Cub. The auditor drops the planned reliance and tests more of the payroll amounts directly.",
           "followups": [
-            "Does this affect the opinion in Bear Co.'s report?",
-            "Would a Type 1 report have been enough for reliance?",
-            "What if Panda had approved all 25 changes?"
+            "Would Cub's failure change the provider's opinion?",
+            "How would the auditor test payroll directly?",
+            "What if Cub had reconciled only once, at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-matters.v2",
           "preset": "card-matters",
-          "text": "An unmodified SOC 1 report is persuasive, and it is easy to stop there. If the auditor does, and the client never looked at the exception reports, then the audit rests on half of a control. A duplicate employee or a wrong rate can run through every payroll of the year, wages expense is overstated, and money has gone to people who should not have had it.\n\nNo one else is going to catch it. The service auditor has already said, in writing, that it did not look at the client's side. That sentence hands the task to the user auditor.",
+          "text": "An unmodified SOC 1® report is persuasive, and stopping there would leave half of a control on faith.\n\nAt Kodiak Co., the payroll provider's system flags anything odd each week: two employees with one bank account, a rate that doubled. The list goes to an inbox that nobody has opened since the payroll manager left. An employee in human resources adds an invented worker, whose bank account matches the employee's own.\n\n- The provider's control works. The match appears on the exception report 40 weeks in a row.\n- Kodiak's auditor reads the SOC 1® report, sees \"unmodified\", and cuts its payroll testing.\n- Wages expense includes $36,000 for a person who does not exist, and the cash is gone.\n\nThe auditor's workpapers would show reliance on a control that was never completed. The service auditor's report had said that the CUECs were not evaluated, so there would be nobody to share the blame with.\n\nPicking a few weeks and asking to see the reviewed reports would have taken an hour. It would have led straight to the unopened inbox, and from there to the first of 40 warnings.",
           "followups": [
-            "Which financial statement amounts would be at risk?",
-            "Where does the service auditor say it did not evaluate CUECs?",
-            "What other steps precede relying on a SOC 1 report?"
+            "Which statement in the report warns about untested CUECs?",
+            "What if only some CUECs relate to payroll?",
+            "Who is responsible for Kodiak's unopened inbox?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-plain": 1,
-        "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-example": 1,
-        "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-matters": 1
+        "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-example": 2,
+        "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-matters": 2,
+        "isc-reporting-on-soc-engagements.user-auditor-and-a-cuec.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "16977f04e6a2",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A building inspector's report might say, \"The elevator is maintained by another firm. We did not inspect it, and our conclusion assumes that it works.\" That is fair, as long as you notice it. You would then ask for the elevator firm's certificate.\n\nA carve-out says the same about a vendor. The report covers the provider you hired and stops at the vendor's door. What the vendor is expected to do is listed, so that you know what to look for. Whether the vendor does it is something you have to find out elsewhere, usually from the vendor's own report.",
+          "id": "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Under the carve-out method, the service organization's report stops where its vendor's work begins. The report has to say so, because the vendor may be doing something essential, such as hosting the servers.\n\n**What each part of the report shows.**\n\n- **Description:** names or identifies the subservice organization, describes its services, and lists the complementary subservice organization controls (CSOCs) assumed to operate there.\n- **Scope:** says that the vendor's controls are excluded and were not evaluated.\n- **Opinion:** holds if the CSOCs, as well as the CUECs, operated as assumed.\n- **Tests:** cover the service organization's own monitoring of the vendor, but not the vendor's controls.\n- **Assertion:** comes only from the service organization's management.\n\n**The inclusive method** is the alternative. The vendor's controls are described, tested, and covered by the opinion, and the vendor's management gives its own assertion. It needs the vendor's cooperation, which large cloud providers rarely give to each customer. That is why carve-out is more common.\n\n**Two points that an exam question may test.** Carving out a vendor does not modify the opinion. It is a permitted way to present the system. And it does not excuse the service organization from watching its vendor, since its monitoring is within the scope.\n\nCSOCs and CUECs are easy to swap. CUECs are the customer's tasks, and CSOCs are the vendor's. Both are listed, and neither is tested.",
           "followups": [
-            "How does the inclusive method change the report?",
-            "Why is the carve-out method more common?",
-            "What does the auditor still test about the vendor?"
+            "When is the inclusive method practical?",
+            "How does a service organization monitor its vendor?",
+            "What if the vendor has no SOC report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. sells scheduling software that runs in a data center owned by another company. Polar's SOC 2 report uses the carve-out method.\n\nA clinic reading it finds three things. The scope paragraph says that the data center's controls are **excluded and were not evaluated**. The description lists what the data center is assumed to do, such as restricting entry and keeping backup power. The opinion holds only *if* those assumed controls operated.\n\nSo the clinic asks for the data center's own SOC 2 report and checks that it covers entry and power for the same months. Only with both reports does it have the whole picture.",
+          "text": "Grizzly Inc. provides claims software and keeps its data in a cloud provider's facilities. Its SOC 2® Type 2 report uses the carve-out method. A customer, Koala Co., reads it.\n\n1. **Scope.** \"The examination did not extend to controls at the cloud provider.\" Koala now knows what is missing.\n2. **Description.** The CSOCs listed are entry controls at the data centers, encryption of stored data, and backup power.\n3. **Opinion.** Unmodified, on the condition that those controls operated.\n4. **What Koala does.** It gets the cloud provider's own SOC 2® report. It checks that the report covers the same service and the same months, and that the three assumed controls were tested without a serious exception.\n\nKoala now has evidence for both halves.\n\n**Change one fact.** Grizzly's data center is run by its own sister company, which agrees to take part. Grizzly uses the **inclusive** method. The sister company's controls are described and tested, its management signs an assertion too, and the opinion covers them directly. Koala needs only the one report.",
           "followups": [
-            "What if the data center will not share its report?",
-            "Would the data center give an assertion here?",
-            "How do CSOCs differ from CUECs?"
+            "What if the two reports cover different months?",
+            "Would Koala also have CUECs in both reports?",
+            "Who decides which method is used?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "The company that holds the machines, and with them the data, may be the very one the report says nothing about. A customer who sees \"unmodified\" and moves on has checked the front office and not the vault.\n\nIf the hosting company then leaves its server room unlocked, the customer cannot say that the report misled it: the exclusion was stated in the scope and again in the opinion. Reading for those words takes a minute. Missing them leaves a hole that no one will point out until something is stolen from it.",
+          "text": "The company that holds the data may be the very one that the report says nothing about.\n\nSuppose Polar Inc. stores its customers' tax records with a document service and has checked that service's SOC 2® report. The opinion is unmodified. The scope paragraph says that the hosting company is carved out, and Polar's reviewer skips it.\n\nThe hosting company sells old disks without wiping them. A buyer finds 11,000 tax records.\n\n- The document service's controls really did work. Its report was accurate.\n- Polar has to notify 11,000 people and answer to its own customers.\n- When Polar says that it relied on a clean report, the answer is that the report excluded the hosting company, in the scope and again in the opinion.\n\nReading two sentences would have sent Polar to the hosting company's own report. It might have shown an exception on the disposal of disks, or there might have been no report at all, which is also worth knowing.\n\nThe method is fair because it is open about its limit. It protects only readers who notice the limit and go on to ask about the vendor.",
           "followups": [
-            "What should a user look for in the vendor's report?",
-            "Does carving out a vendor modify the opinion?",
-            "When is the inclusive method practical?"
+            "How do I match assumed controls to the vendor's report?",
+            "Would the inclusive method have prevented this?",
+            "Is the document service at fault for its vendor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-plain": 1,
-        "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-example": 1,
-        "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-matters": 1
+        "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-example": 2,
+        "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-matters": 2,
+        "isc-reporting-on-soc-engagements.carve-out-in-the-report.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "9d41661270a2",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine a friend reporting back on an apartment for you.\n\n\"It's fine\" is unmodified. \"It's fine except for the bathroom\" is qualified. \"Don't take it, the whole place is falling apart\" is adverse. \"I couldn't get in, so I can't tell you\" is a disclaimer.\n\nThe first three come from somebody who has seen the place. The last comes from somebody who has not. Within the first three, the step from qualified to adverse is about spread: one bad room that you can plan around, or trouble everywhere.",
+          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions sort the four. Does the service auditor have the evidence? And how far does the problem reach?\n\n**With enough evidence:**\n\n- No material problem gives an **unmodified** opinion. Small exceptions may still be listed in the results.\n- A material problem that stays in one part gives a **qualified** opinion: the criteria are met \"except for\" that matter. A reader can still use the rest.\n- A material problem that is pervasive gives an **adverse** opinion: the description or the controls as a whole fail to meet the criteria.\n\n**Without enough evidence,** the reach is again what matters. If the possible effects are confined, the opinion is qualified. If they are pervasive, the service auditor gives a **disclaimer**, which means no opinion at all.\n\n**What \"pervasive\" means.** The effects spread through the description or the controls as a whole, so there is no healthy part that a reader could separate from the rest. Several failures in one narrow area may be confined, and one failure at the center of everything may not be.\n\n**What the opinion covers.** It speaks to the description, the suitability of design, and, in a Type 2 report, operating effectiveness. A problem may affect only one of these.\n\nTwo mistakes are common. One is treating a disclaimer as the worst grade, when it is the absence of a grade. The other is thinking that any exception makes the opinion qualified.",
           "followups": [
-            "When does a scope limitation lead only to a qualification?",
-            "What does a qualified SOC 2 opinion sound like?",
-            "Can one report contain different opinions on each subject?"
+            "When does missing evidence lead only to a qualified opinion?",
+            "How is a qualified opinion worded?",
+            "What has to come before a modified opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-example.v2",
           "preset": "card-example",
-          "text": "Four companies finish their SOC 2 examinations.\n\n- **Cub Co.:** two small exceptions, every criterion met. **Unmodified.**\n- **Koala Co.:** leavers kept access for weeks, so one criterion is not met, and the rest are. **Qualified.**\n- **Grizzly Inc.:** no approval of changes, no monitoring, no access reviews. Most criteria are not met. **Adverse.**\n- **Panda Industries:** a server failure wiped out nearly all of the year's logs and tickets, and nothing else shows how the controls ran. **Disclaimer.**\n\nPanda's controls may have been excellent. The auditor cannot say, and an adverse opinion would claim to know.",
+          "text": "Panda Industries hosts payroll data. Its SOC 2® Type 2 examination covers security and availability, 36 criteria in all. Here is the same company under four sets of facts.\n\n1. **Two late approvals out of 60 tested, and all 36 criteria met.** The opinion is **unmodified**, and the two late approvals appear in the results.\n2. **Access of departed employees was removed weeks late, so 1 criterion is not met. The other 35 are.** The problem is material and confined. **Qualified.**\n3. **No approval of changes, no monitoring, and no access reviews, so 23 criteria are not met.** The failures reach most of the system. **Adverse.**\n4. **A fire destroyed nearly all of the year's records, and no other evidence exists.** The auditor cannot tell whether the controls worked. **Disclaimer.**\n\n**Change one fact in the fourth case.** Only the records for one control are lost, and nothing else shows whether it operated. The unknown now touches 1 criterion. The opinion is **qualified** for the limitation, and it still speaks for the other 35.",
           "followups": [
-            "What if only one month of Panda's logs were lost?",
-            "What must be added before a modified opinion?",
-            "Could Grizzly receive a disclaimer instead?"
+            "What if other evidence replaced the burned records?",
+            "Is there a set number of failed criteria for adverse?",
+            "Could the description be fine in the third case?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each word asks the customer to do something different. After \"qualified,\" it reads the paragraph above the opinion and decides whether that one problem touches it. After \"adverse,\" it should not rely on the controls at all. After a \"disclaimer,\" it has learned nothing about them, good or bad, and needs other evidence.\n\nA customer who treats every modified opinion alike may drop a provider over one confined lapse, or, worse, may read a disclaimer as \"nothing wrong was found\" and store its records with a company whose controls no one was able to check.",
+          "text": "Each opinion calls for a different response, so mixing them up leads a customer to the wrong decision.\n\nConsider Bear Co., which is choosing between two providers for its customer files.\n\n**Provider A** has a qualified opinion. The paragraph before the opinion explains that background checks on new hires were not completed on time. Bear can weigh that one matter and ask what has changed.\n\n**Provider B** has a disclaimer, because its records of access and changes could not be produced. Bear's manager reads \"we do not express an opinion\", sees no failure mentioned, and concludes that B is the safer choice.\n\nBear signs with B. Eight months later, files belonging to 5,000 customers are copied by someone who should not have had access. Nobody can say when the problem began, since B never had the records.\n\nThe report had warned Bear in the only way that it could: nobody had been able to check. A disclaimer is no comfort at all, while a qualified opinion is good evidence about everything except one stated matter. Reading the two the other way around cost Bear its customers' trust and the price of dealing with the breach.",
           "followups": [
-            "What do pervasive problems look like in practice?",
-            "Does a disclaimer list the deficiencies that were found?",
-            "Which causes lead to which opinions?"
+            "What should a customer do after an adverse opinion?",
+            "Can a disclaimer mention failures that were found?",
+            "Would a Type 1 report from provider B have helped?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.four-soc-opinions.card-plain": 1,
-        "isc-reporting-on-soc-engagements.four-soc-opinions.card-example": 1,
-        "isc-reporting-on-soc-engagements.four-soc-opinions.card-matters": 1
+        "isc-reporting-on-soc-engagements.four-soc-opinions.card-example": 2,
+        "isc-reporting-on-soc-engagements.four-soc-opinions.card-matters": 2,
+        "isc-reporting-on-soc-engagements.four-soc-opinions.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "206577f4a397",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"I looked, and it is bad\" and \"I was not able to look\" are very different messages, even if both are unwelcome.\n\nHere the auditor looked. The tests were done, the records were there, and they show failures all over the place. Having seen that, it would be odd, and a bit cowardly, to say \"we express no opinion.\" Readers are owed the conclusion that the evidence supports. Silence is reserved for the case in which the evidence never came and what is unknown could reach into everything.",
+          "id": "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The dividing line is what the service auditor knows, not how bad the situation is. Both opinions belong to pervasive cases, so \"pervasive\" alone never settles the choice.\n\n**Adverse: the auditor knows.** The tests were done, the evidence is sufficient, and it shows that the description or the controls fail to meet the criteria. The opinion states that conclusion outright.\n\n**Disclaimer: the auditor cannot know.** Something prevented it from getting enough evidence, such as destroyed records or management's refusal of access. The controls may have been good or bad.\n\n**Why the auditor may not choose the softer one.** When the evidence supports a conclusion, \"we do not express an opinion\" would hide it. A disclaimer is not a polite version of adverse.\n\n**How the reports differ.** Both explain the reasons in a paragraph before the opinion. A disclaimer leaves out the description of the procedures performed, since listing work might make the report look as if it gave some assurance. It still identifies any deficiencies that the auditor did find.\n\n**A quick check for exam stems.** Phrases such as \"the tests showed\" or \"sufficient evidence was obtained\" rule out a disclaimer. Phrases such as \"was unable to obtain\" or \"refused to provide\" rule out an adverse opinion based on what is unknown. After that, the word \"confined\" or \"pervasive\" decides whether the opinion is only qualified.",
           "followups": [
-            "When would the failures lead to a qualified opinion?",
-            "What can cause a scope limitation?",
-            "What does a disclaimer leave out of the report?"
+            "What are common causes of a scope limitation?",
+            "When do failures lead only to a qualified opinion?",
+            "Can both problems occur in one engagement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-example.v2",
           "preset": "card-example",
-          "text": "At Kodiak Co., the service auditor tests 30 controls. Records are complete, staff cooperate, and 21 of the 30 fail, across access, changes, monitoring, and backups. The conclusion is plain, and the opinion is **adverse**. Kodiak's request, \"Couldn't you just disclaim?\", has to be refused, because nothing prevented the auditor from finding out.\n\nAt Polar Inc., a legal dispute with a former IT contractor means that no one can open the system that holds nearly all of the control records. The auditor tests what little it can. It cannot tell whether controls worked, and the unknown touches almost every criterion, so it **disclaims** an opinion.",
+          "text": "Koala Co.'s service auditor finishes testing 24 controls. The records are complete, and the staff answered every question.\n\n1. **What the evidence shows.** 17 of the 24 controls failed, in access, change management, monitoring, and backups.\n2. **Is it material and pervasive?** Yes. The failures reach most of the criteria, and no part of the system stands apart from them.\n3. **Was anything kept from the auditor?** No.\n4. **Opinion: adverse.** A paragraph before it describes all the reasons.\n\nKoala's chief executive proposes a disclaimer, saying that the company is \"in transition\". The service auditor refuses. A transition did not stop it from seeing the records, and it knows what they show.\n\n**Change one fact.** Before testing begins, Koala's management refuses to hand over nearly all of the access, change, and monitoring records. The auditor suspects that the controls failed, but a suspicion is not evidence. The unknown reaches almost every criterion, so the opinion is a **disclaimer**.",
           "followups": [
-            "What if Polar's missing records affected one criterion only?",
-            "Would Polar's disclaimer mention failures found in the little tested?",
-            "What would the paragraph before Kodiak's opinion describe?"
+            "What if management held back records for one control?",
+            "Would the disclaimer mention the refusal?",
+            "How would a customer tell the two opinions apart?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company with failing controls would much prefer a disclaimer. \"No opinion was expressed\" sounds like a paperwork problem, and a sales team can explain it away. Customers would keep sending their data to a provider that the CPA firm *knows* is not protecting it.\n\nThe other mix-up is unfair to the company. An adverse opinion where evidence was only missing tells the world that its controls failed, which nobody has shown, and may cost it contracts that it did not deserve to lose. The opinion has to say what the auditor knows, and no more.",
+          "text": "A company whose controls have failed would much rather have a disclaimer, and its customers would pay for the difference.\n\nSloth Bear Co. hosts medical billing files. Its service auditor has solid evidence that most controls failed: former staff kept access, and nobody read the security alerts. Suppose the auditor gives in to pressure and disclaims.\n\n- Sloth's sales team tells customers, \"The auditors had a problem with paperwork this year.\"\n- Forty clinics renew their contracts and keep sending patient files.\n- When the files are stolen, the clinics learn that a CPA firm had known for months.\n\nAn adverse opinion would have given the clinics a plain reason to move their files or insist on repairs.\n\nThe opposite error harms the company. If records were lost in a flood and the auditor calls the controls ineffective, customers leave over failures that nobody has shown. The company cannot answer the charge, because the evidence that might have cleared it is gone.\n\nEach opinion therefore has to match the auditor's actual knowledge. One says \"it failed\", and the other says \"we could not find out\". Customers act very differently on the two.",
           "followups": [
-            "What makes failures pervasive?",
-            "Does fixing the controls later change an adverse opinion?",
-            "Is missing evidence for one item a scope limitation?"
+            "What should clinics do after an adverse opinion?",
+            "Could later repairs change Sloth's opinion?",
+            "How does a disclaimer treat deficiencies already found?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-plain": 1,
-        "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-example": 1,
-        "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-matters": 1
+        "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-example": 2,
+        "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-matters": 2,
+        "isc-reporting-on-soc-engagements.adverse-vs-disclaimer.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "1fb7eaa402a3",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start with *why* the auditor is unhappy. There are only two reasons: something is wrong, or something cannot be seen.\n\nIf something is wrong, the auditor knows it, so it ends in \"except for this\" or \"this fails overall.\" If something cannot be seen, the auditor does not know, so it ends in \"except for what we could not check\" or \"we cannot say anything.\" Then ask how far it spreads. \"Except for\" fits a problem that stays in one corner, whichever reason applies. The stronger wording is for a problem that reaches everywhere, and there the two reasons part ways.",
+          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The cause picks the pair of possible opinions, and the reach of the problem picks one from the pair.\n\n**Cause 1: something is wrong.** This covers three situations: a description that is misstated or leaves out required information, controls that are not suitably designed, and, in a Type 2 report, controls that did not operate well enough to achieve an objective or meet a criterion. The auditor has evidence and has reached a conclusion. If the problem is confined, the opinion is qualified. If it is pervasive, it is adverse.\n\n**Cause 2: something cannot be seen.** Records were lost, or access was refused. The auditor has no conclusion about that area. If the possible effects are confined, the opinion is qualified. If they are pervasive, it is a disclaimer.\n\n**Why \"qualified\" is in both pairs.** It means \"except for\". One version excepts a known failure, and the other excepts an unknown. The paragraph before the opinion explains which.\n\n**What never happens.** Missing evidence by itself does not produce an adverse opinion, and a known failure does not produce a disclaimer. Exam choices may include one of those cross-matches.\n\n**One condition comes first.** If other evidence fills the gap, there is no scope limitation. If another control meets the criterion despite the deviations, there may be no material problem. In both cases, the opinion can stay unmodified.",
           "followups": [
-            "What does pervasive mean in a SOC report?",
-            "What are examples of scope limitations?",
-            "Can one report have both causes?"
+            "What makes a problem pervasive?",
+            "Do Type 1 reports have fewer causes for modification?",
+            "Can management's refusal of access be a scope limitation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example.v2",
+          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example.v3",
           "preset": "card-example",
-          "text": "| What happened | Spread | Opinion |\n|---|---|---|\n| Leavers kept access; one criterion unmet | Confined | Qualified |\n| Most controls never performed | Pervasive | Adverse |\n| Tickets for one control lost | Confined | Qualified |\n| Almost all records lost | Pervasive | Disclaimer |\n\nThe first two are known failures. The last two are scope limitations, where the auditor cannot tell what happened.",
+          "text": "Polar Inc.'s service auditor works through three problems found in one SOC 2® Type 2 engagement, taking each as if it were the only one.\n\n1. **The description says that backups are encrypted, and they are not.** The description is misstated, so something is wrong. It affects one criterion. **Qualified.**\n2. **Visitor logs for the data center were thrown away.** Nothing else shows whether visitors were escorted. Evidence is missing for one criterion. **Qualified**, for a scope limitation.\n3. **Changes were released without testing all year, across every system.** The auditor sees the effect in most criteria. Something is wrong, and it is pervasive. **Adverse.**\n\n**Change one fact in the second.** Camera recordings for the whole period still exist, and they show the escorts. The auditor obtains enough evidence another way, so nothing is limited, and the opinion is **not modified** for this item.\n\nThe first two end in the same word for opposite reasons. Reading the paragraph before the opinion is how a customer learns whether Polar failed or simply could not show what it did.",
           "followups": [
-            "What if other evidence replaced the lost tickets?",
-            "Where is the reason for modification explained?",
-            "Does a design problem follow the same two rows?"
+            "What if Polar corrected the backup sentence in time?",
+            "What would make the visitor logs a pervasive matter?",
+            "Would unescorted visitors be a design or operating problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "Get the cause wrong, and the report tells the wrong story. If lost records are written up as failed controls, customers hear that a provider was careless when nobody knows. If failed controls are written up as a scope limitation, customers hear that some paperwork was missing when their data was in fact exposed.\n\nWhat the company has to do next differs as well. Failed controls have to be repaired or redesigned. A scope limitation calls for better record keeping, or for management to stop refusing access. A reader deciding whether to stay with the provider needs to know which one it is.",
+          "text": "Customers and management both act on the reason, so a report with the wrong cause sends them in the wrong direction.\n\nAt Cub Co., the tickets that show who approved access were deleted by accident in a system change. The controls may have worked. Compare two ways to report it.\n\n**Written as a control failure.** Customers read that access was not properly approved. Two of them, worth $400,000 a year, leave. Cub's managers rewrite an approval process that may never have been broken, and nobody changes the way tickets are kept.\n\n**Written as a scope limitation.** Customers read that approval of access could not be checked. They ask Cub for other evidence, or they limit what they store with it. Cub changes how long it keeps tickets, so that next year's auditor can see them.\n\nThe mistake in the other direction is worse. If approvals really were skipped and the report blames missing records, customers hear about a filing problem while unapproved users read their data.\n\nA single sentence in the report makes the difference. That is why the paragraph before a modified opinion must describe all the reasons for it.",
           "followups": [
-            "What if management itself caused the limitation?",
-            "When is a misstated description pervasive?",
-            "Do deviations always count as controls not working?"
+            "Could other evidence have replaced the lost tickets?",
+            "What if both causes are present at Cub?",
+            "How does a reader tell the two causes apart?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-plain": 1,
-        "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example": 2,
-        "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-matters": 1
+        "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example": 3,
+        "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-matters": 2,
+        "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "e519a3c8af9d",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A student can get a few answers wrong and still pass. The opinion is about passing; the exceptions are the wrong answers, listed so that you can see them.\n\nOver a whole year and hundreds of tests, something nearly always slips. What the auditor asks is whether the goal was still reached. Perhaps the slips were rare. Perhaps a second control was covering the same risk the whole time. If so, the goal was reached, and the opinion can be clean while the slips are printed a few pages later. Both are true at once.",
+          "id": "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An exception is a finding about one test. The opinion is a conclusion about whether the objectives or criteria were met. The first feeds into the second and does not decide it.\n\n**What the service auditor considers.**\n\n1. **How many and how serious.** One late approval in 40 differs from twelve missing ones. The auditor compares the rate with what it had planned to accept.\n2. **The cause.** A single slip means less than a step that was skipped every time someone was on vacation.\n3. **Other controls.** If a second control addresses the same criterion and it worked all period, the criterion may still be met. That control must have been described and tested, not merely mentioned by management after the exception came to light.\n\n**What happens to the exception.** It is reported in the results either way. A clean opinion does not remove it, and the auditor does not drop it because it seems small. Users decide what it means for them.\n\n**What does not count.** Correcting the problem after the period does not undo the deviations that occurred during it.\n\nThis applies to Type 2 reports, since a Type 1 report has no tests of operation. On the exam, watch for absolute choices here, such as \"any exception requires a qualified opinion\" or \"an unmodified opinion means that no exceptions were found\". Both are false.",
           "followups": [
-            "What makes the auditor conclude the criterion was not met?",
-            "Are exceptions listed even with a clean opinion?",
+            "What deviation rate is too high?",
+            "How is an exception worded in the results?",
             "What is a compensating control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s SOC 2 Type 2 report lists two exceptions.\n\nFor 1 of 40 changes tested, approval came a day after release. The cause was a one-time slip, the rate was within what the auditor had planned to accept, and the criterion is met.\n\nFor 1 of 2 quarterly access reviews, nothing was done. That control failed. But an automatic daily check removes anyone who has left, and it was described, tested, and effective all year, so the criterion on access is met as well.\n\nThe opinion is **unmodified**, with both exceptions in the results. If the daily check had not existed, the second exception could have led to a qualified opinion.",
+          "text": "Bear Co.'s SOC 2® Type 2 examination turns up two exceptions.\n\n**Exception 1.** For 1 of 45 new users, the approval was signed a day after access was given. The auditor traces it to a single mix-up, and the rate is within what it had planned to accept. The criterion is met.\n\n**Exception 2.** One of the four quarterly access reviews was never done. That control did not operate as described. But a separate automatic check compares active accounts with the employee list every night. It is in the description, and the auditor tested it with no exceptions. The criterion on access is still met.\n\n**Result:** the opinion is **unmodified**, and both exceptions appear in the results.\n\n**Change one fact.** There is no nightly check. The missed review now leaves three months in which nobody would have noticed accounts that should have been closed. The auditor may conclude that the criterion was not met. If the problem is confined to it, the opinion is **qualified**.",
           "followups": [
-            "What rate of deviation is too high?",
-            "Why did one missed review mean the control failed?",
-            "May Cub Co. respond to the exceptions in the report?"
+            "Why must the nightly check have been tested?",
+            "Can Bear comment on the exceptions in the report?",
+            "What if the 45 users had 9 late approvals?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two kinds of customers go wrong here. One sees \"exception noted\" and rejects a provider whose controls did what they had to. The other sees \"unmodified\" and never turns to the results, where it says that access for some departed employees was removed late, which might matter a good deal to a bank.\n\nThe report is written to be read in both places. If one slip forced a modified opinion, nearly every provider would have one, and customers could no longer tell a company with a stray late ticket from one that left its doors open.",
+          "text": "Reading only the opinion or only the exceptions gives half the story, and each half misleads in its own way.\n\nKodiak Co., a bank supplier, reviews two hosting companies.\n\n- **Host A** has an unmodified opinion and three exceptions, all small. Kodiak's manager sees the word \"exception\" and strikes A from the list. A's controls did what they had to.\n- **Host B** has an unmodified opinion too. The manager, now in a hurry, reads no further. The results say that access of 2 of 30 departed employees was removed late. The criterion was still met. For most customers that is acceptable, but Kodiak has promised its bank that nobody keeps access for even a day.\n\nKodiak signs with B and is in breach of its own promise from the start. When the bank reviews its suppliers, Kodiak loses the contract, over a fact that was printed in the report.\n\nIf every exception forced a modified opinion, the opinion could not separate Host A from a company with no working controls. Because it does not, the results have to be read as well, with the reader's own needs in mind.",
           "followups": [
-            "How should a user read the exceptions?",
-            "Does an exception ever require incident disclosure?",
-            "Who evaluates whether the criterion was still met?"
+            "Which section lists the exceptions?",
+            "What should Kodiak have asked Host B?",
+            "Does \"criterion met\" mean the risk is gone?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-plain": 1,
-        "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-example": 1,
-        "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-matters": 1
+        "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-example": 2,
+        "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-matters": 2,
+        "isc-reporting-on-soc-engagements.exceptions-and-the-opinion.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "11051a726b1f",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose a seller says, \"The roof leaks,\" and an inspector reports, \"The seller's statement is accurate.\" True, and useless: a hurried buyer sees the word \"accurate\" and hears good news.\n\nThe same trap appears when management honestly admits that a control failed. An opinion on the admission would be clean, since the admission is true. So the auditor speaks about the thing itself instead: the controls did not work, for these reasons. Honesty is welcome, but it does not turn a failure into a pass.",
+          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An opinion can be aimed at one of two targets: the thing itself or management's statement about it. When the description or the controls are materially wrong, the auditor has to aim at the thing itself.\n\n**The problem it prevents.** Suppose management's assertion says, \"Our controls were effective, except that backups failed.\" The statement is true. An opinion that \"management's assertion is fairly stated\" would be clean, and a reader could miss the failure completely.\n\n**What the standard requires.** Under AT-C section 205, a qualified or adverse opinion caused by a misstatement is expressed directly on the subject matter, even if management revises its assertion to admit the problem.\n\n**What the subject matter is.** In a SOC report, it is the description, the suitability of design, and, in a Type 2 report, operating effectiveness.\n\n**What the reader sees.** First comes a paragraph that describes all the reasons for the modification. The opinion follows, with wording such as \"except for the effects of the matter ... described in the preceding paragraph\".\n\n**What the admission does change.** It keeps the assertion honest, so management's section and the auditor's agree with each other. It does not change the kind of opinion. That still depends on whether the failure is confined (qualified) or pervasive (adverse). A choice that says \"unmodified, because the assertion disclosed the matter\" is the usual trap.",
           "followups": [
-            "What are the subject matters in a Type 2 report?",
-            "What does the paragraph before the opinion contain?",
-            "What does management's assertion normally say?"
+            "What does management's assertion normally state?",
+            "Does a disclaimer follow the same pattern?",
+            "How is this different from an emphasis-of-matter paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s access removal failed for most of the year. Once it hears the result, management rewrites its assertion: \"Controls operated effectively, except that access of departed employees was not removed on time.\"\n\nOne could now write, \"In our opinion, management's assertion is fairly stated.\" The service auditor may not. It writes a paragraph describing the failure and then gives its opinion on the controls: except for that matter, they operated effectively.\n\nA customer who reads only the opinion learns that access removal failed. With the first wording, the customer would have had to turn to the assertion to discover it.",
+          "text": "Polar Inc.'s backup control did not run for four of the twelve months in its SOC 2® Type 2 period, and the related criterion is not met. Management is open about it and changes its assertion: \"The controls operated effectively, except that backups were not performed from May through August.\"\n\n1. **Is the assertion now true?** Yes.\n2. **May the opinion say that the assertion is fairly stated?** No. The failure is material, so the opinion must speak directly about the controls.\n3. **What the auditor writes.** A paragraph describes the missing backups. The opinion says that, except for that matter, the controls operated effectively throughout the period. It is **qualified**.\n\nA customer who reads only the opinion learns that something went wrong and where to read about it.\n\n**Change one fact.** Management refuses to change its assertion and still claims that every control worked. The opinion is the same: qualified, on the controls. The admission was never what decided it. The report now also contains two statements that disagree, and readers can see which one is the auditor's.",
           "followups": [
-            "When would Kodiak's opinion be adverse instead?",
-            "Does the same rule apply to a misstated description?",
-            "Would Kodiak's design opinion be modified too?"
+            "What if the backups had failed all year?",
+            "Would the opinion on design be modified as well?",
+            "Does fixing the backups in September change anything?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-matters.v2",
           "preset": "card-matters",
-          "text": "If an honest assertion could earn a clean opinion, a company could buy one with a confession. It would admit the failure in its own section, where few people look, and the CPA's paragraph, the one that everybody reads, would sound favorable. Readers would come away reassured by a report about failed controls.\n\nSpeaking directly about the controls leaves nowhere for the bad news to hide. A lender or customer who reads a single page of the report, the opinion, gets the same message as one who reads all of it.",
+          "text": "If an honest admission could earn a clean opinion, a confession would be the cheapest repair available.\n\nSuppose Grizzly Inc. leaves its customer database open to former employees for most of the year. It writes the failure into its assertion, in Section II, on page 6. The auditor's opinion on page 3 says that the assertion is fairly stated.\n\n- Grizzly's sales team sends out page 3. It is genuine, and it sounds favorable.\n- Panda Industries reads it and moves 90,000 customer records to Grizzly.\n- Former employees can still open the database, and some of Panda's records are sold.\n\nPanda had a CPA's report in hand and was misled by a true sentence. The failure was disclosed three pages later, in a part that most buyers do not read closely.\n\nAn opinion on the controls themselves puts the news on page 3. It would say that access controls did not operate effectively, and that sentence cannot be separated from the auditor's signature.\n\nThe rule also protects the auditor. Nobody can later say that the firm knew of the failure and arranged its words so that readers would not notice.",
           "followups": [
-            "How does a disclaimer differ in what it describes?",
-            "Which readers look at the opinion first?",
-            "How is a qualified opinion phrased?"
+            "Which section do most readers turn to first?",
+            "What does the paragraph before the opinion contain?",
+            "Would this failure be qualified or adverse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-plain": 1,
-        "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-example": 1,
-        "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-matters": 1
+        "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-example": 2,
+        "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-matters": 2,
+        "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "433822d89ac9",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An emphasis paragraph is a highlighter pen. It draws the eye to something already printed on the page. You cannot highlight a sentence that is not there.\n\nIf the company left a big change out of its description, there is nothing to point at, and the description is wrong as it stands. The auditor first asks management to put the change in. If management will not, the auditor has to say that the description falls short, by means of a qualified or adverse opinion. A polite pointer would leave readers thinking that everything was in order.",
+          "id": "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An emphasis-of-matter paragraph needs something to point to. Its purpose is to say, \"This is already in the description, and it is important.\" If the change was never described, there is nothing there.\n\n**Two separate conditions.** The matter must be appropriately presented or disclosed, and the service auditor must judge it fundamental to users' understanding. An omitted change fails the first, however important it is.\n\n**What the omission is instead.** A SOC 2® description must meet the description criteria, and for a Type 2 report those require relevant changes during the period to be described. Without the change, the description does not meet its criteria. That is a misstatement of the subject matter.\n\n**The order of steps.**\n\n1. Ask management to add the disclosure.\n2. If it does, the problem is gone. The auditor may then add an emphasis paragraph if the matter deserves one.\n3. If it refuses, modify the opinion on the description: qualified if the effect is confined, adverse if it is pervasive.\n\n**Why the auditor cannot simply supply the missing fact.** The description is management's. A remark in the auditor's report would leave it incomplete while the opinion called it complete.\n\nAn other-matter paragraph does not work either. It is for matters that do not belong in the description. Here the matter does belong there, which is the whole problem.",
           "followups": [
-            "When is an emphasis-of-matter paragraph appropriate?",
-            "What decides between qualified and adverse here?",
-            "Which changes must a SOC 2 description disclose?"
+            "Which changes must a description disclose?",
+            "What makes an omission pervasive?",
+            "When is an emphasis paragraph the right choice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-example.v2",
           "preset": "card-example",
-          "text": "In August, Grizzly Inc. moved all of its customers' data to a new hosting company. Its draft description never mentions the move. Management offers a compromise: \"Leave our text alone, and put a note about it in your report.\"\n\nThe service auditor cannot do it that way. The criteria require the change to be described, so without it the description is misstated. Either Grizzly adds the date and the before and after, or the opinion on the description is modified.\n\nSuppose Grizzly adds it. The auditor may *then* use an emphasis-of-matter paragraph to point readers to the disclosure, if it judges the move fundamental to their understanding. The opinion stays unmodified.",
+          "text": "Kodiak Co. replaced its login system in July, during its SOC 2® Type 2 period. The draft description explains only the new system. Nothing says that a different one was in use from January to June.\n\n1. **Is the omission a problem?** Yes. The change is significant, and the criteria require it to be described.\n2. **Kodiak suggests** that the service auditor mention it in an emphasis-of-matter paragraph. The auditor declines, because the description contains no disclosure to emphasize.\n3. **Kodiak then adds** the date and a description of the controls before and after. The description now meets the criteria.\n4. **The auditor decides** that the change is fundamental to reading the report and adds an emphasis paragraph pointing to the new text. The opinion is **unmodified**.\n\n**Change one fact.** Kodiak refuses to add anything. Users would believe that one login system ran all year. The opinion on the description is **qualified**, with a paragraph before it that explains what was left out. The opinions on the design and operation of the controls are considered separately.",
           "followups": [
-            "Would the new hosting company also need disclosure?",
-            "Is the emphasis paragraph required once Grizzly adds it?",
-            "Could an other-matter paragraph be used instead?"
+            "Would the auditor have to test both login systems?",
+            "Is the emphasis paragraph required in step 4?",
+            "What if the change happened after the period ended?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two paragraphs look alike on the page, and that is the danger. Along with an emphasis paragraph comes an unmodified opinion, so a customer concludes that the company told the whole story and the auditor merely added a remark. In truth, the company refused to tell it.\n\nIt would also give management an easy way out: say nothing, let the CPA slip in a sentence, and keep the clean opinion for the sales team. Requiring a modified opinion gives management a strong reason to write the disclosure itself, which is what customers need.",
+          "text": "To a reader, the two paragraphs look much alike, but one comes with a clean opinion and the other does not.\n\nSuppose Bear Co. moved all of its customers' files to a new hosting company in October and left that out of its description. It asks the service auditor to \"just mention it\". The auditor adds a short emphasis paragraph and signs an unmodified opinion.\n\n- Cub Co., a customer, sees \"presented in accordance with the description criteria\" and assumes that it has the whole story.\n- The description says nothing about what the new host is supposed to do, so Cub does not know which controls to ask about.\n- In December the new host loses files belonging to Cub, and it turns out that it had no recent backups.\n\nA qualified opinion would have told Cub that the description was incomplete, and why. More likely, Bear would never have let it come to that. Faced with a modified opinion, most managements write the missing paragraph, and then every customer gets the information.\n\nThe rule puts the pressure where the facts are. Bear knows what changed, and Bear has to say so.",
           "followups": [
-            "What happens to most omissions in practice?",
-            "Does an emphasis paragraph ever modify the opinion?",
-            "Which opinion in the report would be affected?"
+            "What should the added disclosure say about the host?",
+            "Would the host be a subservice organization?",
+            "What if the omitted change was minor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-plain": 1,
-        "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-example": 1,
-        "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-matters": 1
+        "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-example": 2,
+        "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-matters": 2,
+        "isc-reporting-on-soc-engagements.emphasis-for-an-omission.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "ea2d79e92b99",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both are the auditor tapping the reader on the shoulder. They differ in where the finger points.\n\nAn emphasis-of-matter paragraph points into the company's own pages: \"Look at what they told you there. It is important.\" An other-matter paragraph points to something those pages do not contain, and need not contain: \"There is one more thing you should know about this engagement or this report.\" Neither says that something is wrong. If something were wrong or missing, a tap on the shoulder would not be enough, and the opinion itself would have to change.",
+          "id": "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is where the information is, not how important it is.\n\n**Emphasis-of-matter.** The fact is already in the description or the assertion, and it is presented correctly. The service auditor judges it so important that it is fundamental to users' understanding, and it refers readers to it. The paragraph may refer only to what is already there. Example: a new change management system halfway through the period, which management has described.\n\n**Other-matter.** The fact is not in the description or the assertion, and it does not need to be. It helps readers understand the engagement, the service auditor's responsibilities, or the report itself.\n\n**Why neither modifies the opinion.** Neither one says that something is wrong or could not be checked. The auditor is satisfied on both counts and is only adding a pointer.\n\n**The boundary to watch.** What if the fact is missing from the description and *should* be there? Then neither paragraph is the answer. The description is misstated, and the remedy is a qualified or adverse opinion unless management corrects it.\n\nSo ask two questions in order. Should the matter be in the description? If yes, is it there? \"Yes, and it is there\" allows emphasis. \"Yes, but it is not there\" leads to a modified opinion. \"No\" leaves room for an other-matter paragraph. Exam stems may turn on that middle case.",
           "followups": [
-            "Can an emphasis paragraph replace a missing disclosure?",
-            "When is a matter fundamental to users' understanding?",
-            "What does a modifying paragraph look like instead?"
+            "What makes a matter fundamental to users' understanding?",
+            "Is an emphasis paragraph ever required?",
+            "How does a paragraph explaining a modification differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP reports on two companies.\n\nKoala Co.'s description explains that in May it replaced its entire login system. The auditor wants every reader to notice, because controls before and after May are so different. It adds an **emphasis-of-matter** paragraph that refers to Koala's disclosure.\n\nFor Cub Co., the auditor wants readers to know that another CPA firm performed last year's examination. Cub Co.'s description does not say so and has no need to. That goes in an **other-matter** paragraph.\n\nBoth opinions are unmodified, and both would have been unmodified without the paragraphs.",
+          "text": "Honeycomb & Hollow LLP is finishing Grizzly Inc.'s SOC 2® Type 2 report and has three matters to place.\n\n1. **Grizzly moved to a new data center in April.** The description explains the move and the controls before and after it. The auditor thinks that readers must not miss this. It adds an **emphasis-of-matter** paragraph that points to the description.\n2. **Another CPA firm examined Grizzly last year.** The description does not say so and has no reason to. The auditor thinks that readers should know. It adds an **other-matter** paragraph.\n3. **Grizzly had a serious security incident in May.** It caused Grizzly to miss its service commitments, the criteria require it to be described, and it is not in the description.\n\nThe third gets neither paragraph. The auditor asks Grizzly to add the incident. If Grizzly refuses, the opinion on the description is **modified**.\n\n**Change one fact.** Grizzly adds a full account of the incident. The description now meets the criteria. The auditor may point to the incident with an emphasis paragraph, and the opinion can be unmodified.",
           "followups": [
-            "What if Koala had not disclosed the May change?",
-            "Does the emphasis paragraph repeat the disclosure in full?",
-            "Is either paragraph a sign of trouble?"
+            "What must a description say about an incident?",
+            "Can one report contain both kinds of paragraph?",
+            "Would the data center move need tests on both sites?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reader who sees an extra paragraph often assumes that it is a warning. A nervous customer might drop a provider over an emphasis paragraph about a well-run system change, when the auditor meant only, \"Please read this part.\"\n\nMixing up the two causes a different problem. If the auditor uses an other-matter paragraph for something that the description should have contained, readers learn it from the auditor while the description stays incomplete, and the clean opinion suggests that it was complete. Keeping them apart keeps the company answerable for its own story.",
+          "text": "Extra paragraphs make readers nervous, and choosing the wrong one gives them a real reason to be.\n\n**Reading one wrongly.** Koala Co. sees an emphasis paragraph in its provider's report about a new login system. Its manager takes it as a warning and moves to a competitor at a cost of $80,000. The auditor had found nothing wrong. The paragraph only said, in effect, \"read page 14\".\n\n**Using one wrongly.** Another provider had a two-day outage that its description should have disclosed. Its auditor mentions the outage in an other-matter paragraph and leaves the opinion unmodified.\n\n- Customers read that the description meets the criteria, when it does not.\n- The account of the outage is one sentence long. What failed and what was done about it are nowhere to be found.\n- A hospital that relies on the service plans as if it had been available all year, and it has no backup arrangement when the next outage comes.\n\nIn the second case, a modified opinion, or more likely the threat of one, would have put the full account into the description. The two paragraphs are useful pointers, and they stop being useful when they stand in for a disclosure that management owes.",
           "followups": [
-            "What is the remedy for an omitted disclosure?",
-            "Where do management's own comments go?",
-            "Do these paragraphs apply to Type 1 reports too?"
+            "How does a customer recognize a modified opinion?",
+            "Which incidents must a SOC 2® description include?",
+            "Where can management add its own comments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-plain": 1,
-        "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-example": 1,
-        "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-matters": 1
+        "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-example": 2,
+        "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-matters": 2,
+        "isc-reporting-on-soc-engagements.emphasis-vs-other-matter.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "af6c7c4c0d83",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A Type 2 report covers a stretch of time, and the opinion says what was true during it. The goal was missed in that time, and customers' data was being handled in that time.\n\nA repair helps the customers of next month. It cannot reach back and protect the ones whose data was already exposed. So the opinion describes the period as it was, however good the new process is. The repair is not ignored: management can tell readers about it in its own section, and next year's examination will test it and give it the credit it earns.",
+          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A Type 2 opinion makes a claim about a stretch of time: the controls operated effectively **throughout the period**. A repair made after the period, or late in it, cannot make that claim true for the months before.\n\n**What the auditor reports.** The deviations stay in the results. The criterion was not met, so the opinion is modified: qualified if the problem is confined to that criterion, adverse if it is pervasive.\n\n**Where the repair can appear.** Management may describe it in the section of other information, usually Section V. The service auditor reads that section for inconsistencies, and the opinion does not cover it. The repair does not go into the auditor's test results.\n\n**When the repair counts.** Next year's Type 2 examination will test the new process over its own period. If it operated effectively, that report can say so.\n\n**Do not confuse two situations.**\n\n- *Repair:* the control failed, the criterion was missed, and something was fixed later. The opinion is still modified.\n- *Compensating control:* another control was working during the period and met the criterion anyway. The opinion can be unmodified.\n\nThe difference is timing. A compensating control protected customers' data while the first control was failing, and a later repair did not. When an exam stem says that management \"has since\" corrected something, treat it as information for users and not as a reason to change the opinion.",
           "followups": [
-            "Where can management tell readers about the fix?",
-            "Would a Type 1 report after the fix be different?",
-            "What if the fix came early in the period?"
+            "Would a Type 1 report after the fix look different?",
+            "What if the fix came in the middle of the period?",
+            "Must the auditor test the new process before reporting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s period ends September 30. The service auditor finds that 12 of 40 departed users kept access for days, and the criterion is not met. On October 15, before the report is issued, Bear Co. installs an automatic removal tool and shows that it works.\n\nThe opinion is still **qualified**. The 12 users had access during the period, and the tool did not exist then. Bear Co. may describe the tool in the section of other information, which the opinion does not cover.\n\nNext year's examination will test the tool. If it runs all year, that report can say so.",
+          "text": "Panda Industries' SOC 2® Type 2 period is the year ended December 31. The service auditor tests 50 departed employees and finds that 14 kept access for more than a week. No other control addressed the risk, and the criterion is not met.\n\n1. **January 20:** Panda installs a tool that removes access within the hour and shows the auditor that it works.\n2. **February 10:** the report is issued. The opinion is **qualified**, because the 14 employees had access during the year and the tool did not exist then.\n3. **In the results:** the auditor reports the 14 of 50 and says nothing of the tool.\n4. **In Section V:** Panda describes the tool in its own words. The opinion does not extend to it.\n\n**Change one fact.** A nightly check that closed any account of a departed employee had been running since the previous year. It was in the description, and the auditor tested it without exceptions. Then the 14 late tickets did little harm, and the criterion could have been met all along. The opinion could be **unmodified**, with the 14 still reported.",
           "followups": [
-            "Should the results mention the new tool?",
-            "When would the 12 failures lead to an adverse opinion?",
-            "Is the tool a change to disclose next year?"
+            "What will next year's report say about the tool?",
+            "Could 14 of 50 lead to an adverse opinion?",
+            "What if the tool had started in July?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-matters.v2",
           "preset": "card-matters",
-          "text": "Auditors are often shown the fix within days of finding the failure, with a hopeful look. If a fix could restore the clean opinion, no company would need to run its controls during the year. It could wait for the auditor to find what was broken, repair it, and collect the same report as a company that had been careful all along.\n\nCustomers would be the losers. One whose confidential files were open to former staff in the spring would read \"operated effectively throughout the period\" and never think to check what had been downloaded.",
+          "text": "Service auditors are often shown a repair within days of finding a failure. If it could restore a clean opinion, the reward for careful work all year would disappear.\n\nCompare two providers. Polar Inc. removes departed users' access every day of the year. Sloth Bear Co. forgets for ten months, hears from its auditor, and buys a tool in a week. If both receive \"operated effectively throughout the period\", customers cannot tell them apart, and Sloth has saved ten months of effort.\n\nThe customers bear the risk. Cub Co. kept its price lists with Sloth. In the spring, a former Sloth employee who still had access copied them for a competitor.\n\n- With a clean report, Cub has no reason to look into those months. It loses bids all year and never learns why.\n- With a qualified opinion, Cub reads that access was removed late, checks the login records for its files, and finds the copying.\n\nThe repair is still worth making and worth mentioning. Sloth can describe it in Section V, and customers can ask about it. It simply does not answer the question that the opinion is about, which is what happened last year.",
           "followups": [
-            "What does \"throughout the period\" mean in the opinion?",
-            "Does a fixed exception still appear in the results?",
-            "Can the opinion be unmodified despite deviations?"
+            "How can customers check a repair described in Section V?",
+            "What does \"throughout the period\" require of a control?",
+            "Would Sloth's description have to mention the new tool?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.process-fixed-afterward.card-plain": 1,
-        "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example": 1,
-        "isc-reporting-on-soc-engagements.process-fixed-afterward.card-matters": 1
+        "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example": 2,
+        "isc-reporting-on-soc-engagements.process-fixed-afterward.card-matters": 2,
+        "isc-reporting-on-soc-engagements.process-fixed-afterward.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "fa92c16bd8ef",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.test-result-columns.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each row tells a short story in four steps. What is the goal? What does the company do about it? What did the auditor do to check? What did the auditor find?\n\nLeave one out and the story breaks. Without the goal, you do not know why the control matters. Without the control, you do not know what was checked. Without the test, \"no exceptions\" could mean that the auditor looked at a hundred items or asked one question. Without the result, you have a list of activities. With all four, a stranger can follow the reasoning and judge how much weight it bears.",
+          "id": "isc-reporting-on-soc-engagements.test-result-columns.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each part answers a question that the reader would otherwise have to guess at.\n\n1. **Criterion: what is this control for?** It names the Trust Services criterion, such as CC6.2. In a SOC 1® report, a control objective takes its place.\n2. **Control: what does the company say it does?** It is worded as the description words it, so that readers can match the two. If the test used a stricter or looser version, the result would be about some other control.\n3. **Test performed: what did the service auditor do?** It gives the nature of the test (inquiry, observation, inspection, or reperformance), what was examined, and how many items.\n4. **Results: what did it find?** Either \"No exceptions noted\" or a factual account of each exception.\n\n**Who writes which part.** The control is management's statement. The test and the results are the service auditor's. Management's comments on an exception belong in neither, so they go elsewhere in the report.\n\n**Where it appears.** The entries sit in Section IV of a Type 2 report. A Type 1 report lists the criteria and controls and has no tests or results.\n\n**What is deliberately not there.** An entry does not say whether the criterion was met overall. That conclusion rests on all the related controls together, and it appears in the opinion. Exam choices that add \"the effect on the opinion\" or \"management's corrective action\" as a fifth part are wrong.",
           "followups": [
-            "What should the results say when there are no exceptions?",
-            "What details belong in the test performed?",
-            "Does a Type 1 report have all four parts?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-reporting-on-soc-engagements.test-result-columns.card-example.v1",
-          "preset": "card-example",
-          "text": "Here is one row for Kodiak Co.:\n\n- **Criterion:** CC6.2.\n- **Control:** Access is removed within 24 hours of an employee's termination.\n- **Test performed:** Inspected access removal records for a sample of 25 employees terminated during the period.\n- **Results:** No exceptions noted.\n\nA reviewer sends back another row. It says \"Tested password settings. OK.\" There is no criterion, the control is not stated as the description states it, the reader cannot tell whether the auditor inspected the settings or only asked about them, and \"OK\" is not a result anyone can use. All four parts have to be written before it can go in the report.",
-          "followups": [
-            "How would the row look with two exceptions?",
             "What are the four kinds of tests?",
-            "Where does the wording of the control come from?"
+            "How is an exception worded?",
+            "Which details of the sample should be given?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.test-result-columns.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.test-result-columns.card-example.v2",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP, the service auditor, writes one entry for Polar Inc.'s report:\n\n| Part | Entry |\n|---|---|\n| Criterion | CC8.1 |\n| Control | Changes are approved by the change manager before release |\n| Test performed | Inspected approval records for a sample of 40 changes released during the period |\n| Results | No exceptions noted |\n\nA reader learns the goal, the control, the kind of evidence, the size of the sample, and the outcome, without calling anyone.\n\nThe first draft had said \"Reviewed changes. Fine.\" It named no criterion and no control. \"Reviewed\" could mean that someone read 40 records or asked one question. \"Fine\" says nothing about what was found.\n\n**Change one fact.** Of the 40 changes, 3 were released before approval. Only the last part changes: \"Exception noted: For 3 of the 40 changes sampled, the change was released before it was approved.\" The criterion, the control, and the test stay as they were. The entry still does not say whether CC8.1 was met, since other controls may bear on that.",
+          "followups": [
+            "Why must the control match the description's wording?",
+            "Where would Polar explain the 3 early releases?",
+            "Would a Type 1 report contain this table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-reporting-on-soc-engagements.test-result-columns.card-matters.v2",
           "preset": "card-matters",
-          "text": "Readers of a SOC 2 report were not there. This table is all they have for judging whether the opinion rests on solid work. A bank's security team will go through it row by row and match the controls to its own worries.\n\nIf the test column says only \"tested,\" the bank cannot tell a sample of 25 from a single question to a manager. It may lean on a control that was barely looked at, or repeat work that was done thoroughly. Either way it pays for a gap in the writing, not in the testing.",
+          "text": "The opinion is one sentence about a hundred controls. This table is the only place where a customer can check the ones that it cares about.\n\nTake Bear Co., which will store its employees' medical claims with a new provider. Its security manager turns to the entries on access.\n\n- One says, \"Tested user access. No exceptions.\" It gives no kind of test and no sample.\n- The manager assumes a proper sample. In fact, the service auditor had asked the provider's supervisor a question and looked at one form.\n- Bear relies on the control and does no checking of its own. A year later, it learns that access was often given without approval, and that strangers had read its employees' claims.\n\nIf the entry had said, \"Inquired of the supervisor and inspected 1 access form\", the manager would have asked for more.\n\nA full entry also protects a good auditor. \"Inspected approval records for a sample of 40\" shows careful work and answers a customer's doubts before they are raised. So the column is worth writing well even when nothing went wrong, because \"no exceptions\" means only as much as the test behind it.",
           "followups": [
             "Why is inquiry alone never enough?",
-            "Which section of the report holds this table?",
-            "Where would management's comments on a row go?"
+            "How large a sample should a reader expect?",
+            "What should Bear do if an entry is unclear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.test-result-columns.card-plain": 1,
-        "isc-reporting-on-soc-engagements.test-result-columns.card-example": 1,
-        "isc-reporting-on-soc-engagements.test-result-columns.card-matters": 1
+        "isc-reporting-on-soc-engagements.test-result-columns.card-example": 2,
+        "isc-reporting-on-soc-engagements.test-result-columns.card-matters": 2,
+        "isc-reporting-on-soc-engagements.test-result-columns.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "119502bd7762",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.naming-the-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You want to know whether a friend really bakes bread every Sunday. You could stand in the kitchen and watch (observation). You could look at the dated photos and the flour receipts (inspection). You could follow the recipe yourself and see whether you get the same loaf (reperformance). Or you could just ask (inquiry).\n\nEach tells you something different. Watching proves today. Records speak for past Sundays. Doing it yourself shows whether the result is right. Asking is the easiest and the weakest, so an auditor never stops there.",
+          "id": "isc-reporting-on-soc-engagements.naming-the-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "To name a test, ask what the auditor's own hands and eyes were doing.\n\n- **Observation:** watching someone else perform the control as it happens. It shows how the control works at that moment. It says little about other days, and people tend to be careful while they are watched.\n- **Inspection:** examining something that already exists, such as signed forms, logs, or a system setting. It can reach back over the whole period. A signature shows that a form was signed, not that the work behind it was good.\n- **Reperformance:** doing the control again, independently, and comparing the outcome. It is the only one of the four that tests whether the result was right.\n- **Inquiry:** asking people how the control works. It helps the auditor understand what to look for. It is never enough by itself to conclude that a control operated effectively, so another test must go with it.\n\n**Pairs that are easily confused.**\n\n- *Inspection or reperformance?* Reading the client's completed comparison is inspection. Making the comparison again from the original lists is reperformance.\n- *Observation or inspection?* Watching a review meeting is observation. Reading its minutes afterward is inspection.\n\nSeveral tests are often combined for one control: ask how it works, inspect a sample, and reperform a few. The report then names each one, since each supports a different part of the conclusion.",
           "followups": [
-            "Which test gives evidence about the whole period?",
-            "Can several tests be combined for one control?",
-            "How is the kind of test written in the report?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-reporting-on-soc-engagements.naming-the-test.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc. compares its list of employees with its list of active accounts every month. The service auditor could test that in four ways:\n\n- Ask the security manager how the comparison is done: **inquiry**.\n- Sit beside the analyst during June's comparison: **observation**.\n- Pull the signed comparison for 2 of the 12 months: **inspection**.\n- Take both lists for March, compare them itself, and see whether it finds the same mismatches: **reperformance**.\n\nOnly the last would reveal that the analyst had been missing accounts with misspelled names. The signed forms for those months look perfect.",
-          "followups": [
-            "What does observation fail to show?",
             "Which test suits an automated setting?",
-            "What would the results say about the misspelled names?"
+            "How does the report word these tests?",
+            "Why does watching a control prove so little?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.naming-the-test.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The name of the test tells a reader how strong the evidence is. \"Inquired of the manager\" and \"reperformed the comparison for 20 terminations\" are worlds apart, and a customer deciding how far to trust a control needs to know which one was done.\n\nUse the wrong word, and the report overstates its own work. If the auditor watched one review in November and wrote \"inspected reviews for the year,\" a customer would believe that twelve months were checked. When a review from May turns out never to have happened, the customer has a fair complaint against the CPA.",
+          "id": "isc-reporting-on-soc-engagements.naming-the-test.card-example.v2",
+          "preset": "card-example",
+          "text": "Every quarter, a manager at Koala Co. compares the list of system administrators with the approved list and signs the result. The service auditor does four things.\n\n1. It asks the manager how the comparison is made. That is **inquiry**.\n2. It sits in on the fourth-quarter comparison. That is **observation**.\n3. It reads the signed comparisons for the first and third quarters. That is **inspection**. Both are signed, with \"no differences\" written on them.\n4. It takes the two lists for the third quarter and compares them itself. That is **reperformance**. It finds an administrator who is not on the approved list.\n\nThe first three tests raised no concern. Only the fourth showed that the manager had missed a name, so the signature on the third-quarter form was true and the conclusion on it was wrong.\n\n**Change one fact.** Koala's manager keeps no signed form. Inspection of the review is no longer possible. Observing one quarter says nothing about the other three, and the manager's word is not enough. The auditor may be unable to show that the control operated during the period.",
           "followups": [
-            "When is inquiry useful at all?",
-            "What sample details accompany the test's name?",
-            "Is watching a control once enough to rely on it?"
+            "How would the auditor report the missed administrator?",
+            "What evidence could replace a signed form?",
+            "Would this control be tested in a Type 1 engagement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-reporting-on-soc-engagements.naming-the-test.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The verb in the \"test performed\" column tells a customer how much evidence stands behind \"No exceptions noted\".\n\nSuppose Cub Co.'s provider restores a backup every month to check that it works. The service auditor watched one restoration in November, and the report says, \"Inspected restoration records for the year.\"\n\n- Cub reads that a year of records was examined and drops its plan to keep its own copy.\n- In fact, no restoration was done from February to June. The November one went well because people knew that the auditor was coming.\n- A failure in January destroys Cub's orders. The backup cannot be restored, and Cub spends $90,000 rebuilding the data by hand.\n\nThe control may well have failed for five months, and the wrong word hid that nobody had looked. \"Observed the November restoration\" would have told Cub that eleven months were unexamined.\n\nThe right word also exposes a weak plan before the report is issued. A reviewer at the CPA firm who sees only \"inquired\" and \"observed\" for a control that runs every month can send the team back for records while there is still time to get them.",
+          "followups": [
+            "What should be tested for a monthly control?",
+            "How would the missing months be reported?",
+            "When is inquiry useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.naming-the-test.card-plain": 1,
-        "isc-reporting-on-soc-engagements.naming-the-test.card-example": 1,
-        "isc-reporting-on-soc-engagements.naming-the-test.card-matters": 1
+        "isc-reporting-on-soc-engagements.naming-the-test.card-example": 2,
+        "isc-reporting-on-soc-engagements.naming-the-test.card-matters": 2,
+        "isc-reporting-on-soc-engagements.naming-the-test.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "157d7e5522e2",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.writing-an-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Tell the reader what you saw, as if reading it off a tally sheet: we looked at 40, and 2 went out before anyone approved them. That is all.\n\nThere is no \"only,\" no \"minor,\" and no \"but it has been fixed.\" Those words tell readers how to feel, and different readers have different reasons to care. Leave out the 40, and they cannot tell a rare slip from a habit. Leave out what happened, and they cannot tell a late signature from a change that nobody approved. The plain sentence gives them both.",
+          "id": "isc-reporting-on-soc-engagements.writing-an-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The entry has one job: to give readers the facts, so that each can judge what they mean for it.\n\n**What goes in.**\n\n- **\"Exception noted\"**, so that nobody overlooks it.\n- **The number tested:** 40.\n- **The number of deviations:** 2.\n- **Their nature:** the change was deployed before it was approved. If timing matters, the entry says how early or how late.\n\n**Why both numbers.** \"Two changes were deployed early\" could be 2 of 2 or 2 of 400. 2 ÷ 40 is 5%, and a reader can work that out only if both figures are there.\n\n**What stays out.**\n\n- *Words that shrink it*, such as \"only\", \"minor\", or \"isolated\".\n- *Management's explanation or repair.* That is management's statement, and the service auditor did not test it in this row.\n- *The effect on the opinion.* The auditor weighs that separately, using every control that addresses the criterion.\n\n**What it does not decide.** Two exceptions do not modify the opinion by themselves. The auditor looks at the cause, the rate it had planned to accept, and any other control that covers the same risk.\n\nAn exam question may offer four versions of the sentence. The wrong ones leave out the sample size, add \"management has corrected this\", or describe the exceptions as not significant. Choose the one that sounds like a tally.",
           "followups": [
-            "Should the cause of the deviations be included?",
-            "Does this exception modify the opinion?",
-            "What would the entry say with no exceptions?"
+            "When would 2 of 40 affect the opinion?",
+            "Where does management's explanation belong?",
+            "What does an entry with no exceptions say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.writing-an-exception.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.writing-an-exception.card-example.v2",
           "preset": "card-example",
-          "text": "At Koala Co., the control says that customers are told of planned downtime at least 48 hours ahead. The service auditor inspects 25 notices and finds 3 sent late: 30, 20, and 6 hours ahead.\n\nA weak entry: \"Some notices were slightly late, which did not affect customers.\"\n\nA proper one: \"Exception noted: For 3 of the 25 planned downtime notices sampled, the notice was sent between 6 and 30 hours before the downtime, rather than at least 48 hours.\"\n\nThe second gives the **number tested**, the **number of deviations**, and their **nature**, including how late they were. Whether customers were affected is for readers to say.",
+          "text": "Sloth Bear Co.'s control says that a security alert is reviewed within 4 hours. The service auditor inspects 30 alerts and finds that 2 were reviewed after 9 hours and 26 hours.\n\n1. **Number tested:** 30.\n2. **Number of deviations:** 2.\n3. **Nature:** reviewed late, 9 and 26 hours after the alert, against a limit of 4.\n4. **Entry:** \"Exception noted: For 2 of the 30 alerts sampled, the alert was reviewed 9 hours and 26 hours after it was raised, rather than within 4 hours.\"\n\nSloth asks for a friendlier version: \"Two alerts were reviewed slightly late due to a holiday.\" It has no sample size, 26 hours is not \"slightly\", and the holiday is management's explanation. The auditor keeps its own sentence.\n\n**Change one fact.** The 2 alerts were never reviewed at all. The count is the same, and the nature is different, so the entry has to change: \"the alert was not reviewed.\" For a customer, a late look and no look are far apart. Counts alone would have made them seem equal.",
           "followups": [
-            "Would these three deviations fail the control?",
-            "Can the entry mention why the notices were late?",
-            "What if Koala disputes the finding?"
+            "What if the two alerts turned out to be harmless?",
+            "May the auditor mention the holiday anywhere?",
+            "How would the auditor judge these two deviations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.writing-an-exception.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.writing-an-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wording decides whether a customer acts. \"Two changes were deployed before approval, out of 40\" may prompt a customer to look at its own records around those dates, or to ask whether either change touched its data. \"Minor timing differences were noted\" prompts nothing.\n\nIt can come back to the auditor too. If one of the two changes had opened a hole that was later used to steal data, the word \"minor\" would be quoted in every complaint. The auditor could not have known how important each change was to each customer, and the plain sentence does not pretend otherwise.",
+          "text": "A customer can act on facts, and a softened sentence gives it nothing to act on.\n\nSuppose the 2 early changes were made in March and August by a provider that Panda Industries uses. The report could say either of two things.\n\n- **\"Minor timing differences were noted in change approvals.\"** Panda's controller reads it and turns the page.\n- **\"For 2 of the 40 changes sampled, the change was deployed before it was approved.\"** The controller asks which two. One of them altered the sales tax calculation. Panda checks its March invoices and finds that $31,000 of tax was not charged.\n\nWith the first wording, Panda learns about the tax from a state auditor two years later and pays it from its own pocket, with interest.\n\nThe service auditor could not have known that this change mattered to Panda. It has many readers with different needs, and that is the reason for leaving out words such as \"minor\".\n\nThere is a cost to the CPA firm as well. If a loss follows, the adjective will be quoted in the complaint, and the firm will be asked how it knew. A plain count is easy to defend, because it is simply what the workpapers show.",
           "followups": [
-            "What other phrases should results avoid?",
-            "Where can management describe its fix?",
-            "How does the auditor evaluate 2 of 40?"
+            "Can a customer ask for details beyond the report?",
+            "What should happen if management objects to the wording?",
+            "Does a 5% deviation rate mean the control failed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.writing-an-exception.card-plain": 1,
-        "isc-reporting-on-soc-engagements.writing-an-exception.card-example": 1,
-        "isc-reporting-on-soc-engagements.writing-an-exception.card-matters": 1
+        "isc-reporting-on-soc-engagements.writing-an-exception.card-example": 2,
+        "isc-reporting-on-soc-engagements.writing-an-exception.card-matters": 2,
+        "isc-reporting-on-soc-engagements.writing-an-exception.card-detail": 1
       }
     },
     {
@@ -664,37 +678,37 @@
       "hash": "e4cfefdacb14",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Think of a restaurant review with a reply from the owner printed underneath. The review is the critic's. The reply is the owner's. Readers want both, as long as nobody mistakes one for the other.\n\n\"We fixed it in September\" may be true, but the auditor did not test it. If the sentence sat in the auditor's own results, readers would take it as something the auditor had confirmed. So it goes in a separate section at the back, under management's name, and the auditor says that its opinion does not extend to it.",
+          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every section of a SOC report has an author, and readers trust each one accordingly. The test results are the service auditor's own findings. A response is management's, and putting it among the findings would blur whose word it is.\n\n**What the service auditor does with Section V.** It reads the information and looks for anything materially inconsistent with the description or the test results. If something is wrong, it asks management to correct it. Reading is not testing. The auditor's report says that it expresses no opinion on this section.\n\n**What may go there.** Responses to exceptions, plans for future changes, and other information that management wants readers to have. The section is optional.\n\n**What may not.** Section V is not a place to move something that the description must contain. A significant change during the period belongs in Section III, where the opinion covers it.\n\n**What the response cannot do.** It does not remove the exception from the results, and it does not change the opinion.\n\nOn the exam, wrong choices put the response in the results column beside the exception, in the service auditor's report, or in management's assertion. Another says that responses are not allowed in the report. They are allowed, provided that they are kept apart and labeled as management's. Whose statement is it, and did the auditor test it? Those two questions settle the location.",
           "followups": [
-            "Does the auditor read management's response at all?",
             "What if the response contradicts the test results?",
-            "What else can go in that section?"
+            "What does the auditor's report say about Section V?",
+            "Does the same rule apply to SOC 1® reports?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' report shows an exception: for 2 of 25 departed employees, access was removed late. Panda's managers want to add, \"We installed automatic removal on September 1.\"\n\n**Section IV**, the auditor's results, keeps only the finding: the 25 tested, the 2 late, and how late. **Section V**, Panda's other information, carries the sentence about September 1.\n\nThe service auditor reads Section V to see whether it clashes with the results. If November's tests still showed late removals, \"all late removals ended on September 1\" would be inconsistent, and the auditor would ask Panda to correct it.",
+          "text": "Cub Co.'s SOC 2® Type 2 report covers the year ended December 31. The service auditor finds that 4 of 60 access requests had no approval. Cub's managers want readers to know that they have since retrained the staff and added a required approval box.\n\n1. **Section IV** says: \"Exception noted: For 4 of the 60 access requests sampled, no approval was documented.\" It stops there.\n2. **Section V** says: \"In January, we retrained all staff and made approval a required field.\" It carries Cub's name.\n3. **Section I** says that the service auditor expresses no opinion on Section V.\n4. The auditor reads Section V. It does not clash with the results, so nothing needs correction.\n\n**Change one fact.** Cub writes in Section V, \"All access requests during the year were approved.\" That contradicts the 4 of 60. The auditor asks Cub to correct it. If Cub refuses, the opinion does not change on that account, but the auditor may describe the inconsistency in its own report, hold the report back, or withdraw.",
           "followups": [
-            "Is Section V required in every report?",
-            "What if Panda refuses to correct the sentence?",
-            "Would the new tool also belong in the description?"
+            "Would the required field belong in the description too?",
+            "What if Cub had added the field in October?",
+            "When will an auditor test the new approval box?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-matters.v2",
+          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-matters.v3",
           "preset": "card-matters",
-          "text": "Place the response beside the result, and it borrows the auditor's credibility. Suppose the exception was that former employees kept their access. A customer reads \"issue corrected,\" assumes that a CPA verified the correction, and stops asking. If nothing was corrected, its data is still open to those people, and it has a CPA's report that seems to say otherwise.\n\nKeeping it apart also leaves management free to speak for itself. It can explain and make its case, in its own words, without the auditor having to test or soften any of it.",
+          "text": "Beside an auditor's finding, a manager's promise reads like an auditor's finding.\n\nSuppose Grizzly Inc.'s service provider let former employees keep their access. Next to the exception, in the results column, stands the line \"Corrected as of October 1.\"\n\n- Grizzly's IT manager sees it in a table written by a CPA firm and takes it as verified.\n- Nothing has been corrected. The person responsible left before doing it.\n- In February, a former employee of the provider signs in and downloads Grizzly's customer list.\n\nWith the line in Section V, under management's name and outside the opinion, the IT manager would have known to ask, \"Can you show us?\"\n\nSeparation serves the provider as well. In its own section, it can explain what happened, describe its plans, and say it in its own words. In the auditor's table, every sentence would have to be tested or taken out.\n\nIt also keeps the service auditor honest about its limits. It tested the control as it was during the period. It did not test the promise, and nothing on the page should suggest that it did.",
           "followups": [
-            "What does the auditor's report say about other information?",
-            "How might a customer verify the claimed fix?",
-            "Does a fix change the exception or the opinion?"
+            "How could Grizzly check that a fix is real?",
+            "What else do companies put in Section V?",
+            "Would next year's report cover the correction?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.managements-response-location.card-plain": 1,
-        "isc-reporting-on-soc-engagements.managements-response-location.card-example": 1,
-        "isc-reporting-on-soc-engagements.managements-response-location.card-matters": 2
+        "isc-reporting-on-soc-engagements.managements-response-location.card-example": 2,
+        "isc-reporting-on-soc-engagements.managements-response-location.card-matters": 3,
+        "isc-reporting-on-soc-engagements.managements-response-location.card-detail": 1
       }
     },
     {
@@ -711,37 +726,37 @@
       "hash": "ca58944b771c",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.report-sections.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The report is a conversation among three voices, in a sensible order. First the auditor gives the verdict (I). Then management states its claim (II) and describes its system in detail (III). Next comes the evidence: the goals, the controls, and, in a Type 2, what was tested and found (IV). Last, management may add anything else it wants to say (V).\n\nKnowing whose voice you are hearing is half of reading it well. Sections II, III, and V are the company talking. The auditor has examined III, but it makes no promise about V.",
-          "followups": [
-            "Which section should a reader open first?",
-            "Are the section numbers required?",
-            "What does a Type 1 report leave out of Section IV?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-reporting-on-soc-engagements.report-sections.card-example.v1",
-          "preset": "card-example",
-          "text": "A manager at Cub Co. receives a 90-page SOC 2 Type 2 report from a hosting company and has an hour. The sections show where to look.\n\n- Is the opinion clean? **Section I.**\n- Does the report cover the service that Cub Co. uses, and what must Cub Co. do itself? **Section III**, under the services and the CUECs.\n- Were any controls on access found wanting? **Section IV**, in the results column.\n- The company says that it fixed one of them. Where, and is that verified? **Section V**, and no.\n\nThat leaves Section II, management's assertion, which the manager reads to see what the company itself claims.",
-          "followups": [
-            "How does a SOC 1 description differ from this one?",
-            "What belongs in Section V?",
-            "Does a SOC 3 report have the same sections?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-reporting-on-soc-engagements.report-sections.card-matters.v2",
-          "preset": "card-matters",
-          "text": "A reader who does not know the layout mistakes one voice for another. The usual case is Section V. A line there, such as \"we plan to encrypt all backups by spring,\" sits inside a document with a CPA's name on the front, and a customer takes it as examined fact. It was not examined at all.\n\nThe other usual case is stopping after Section I. The opinion may be unmodified while Section III says that the company handling the backups was carved out, and Section IV lists three late access removals. A customer who never turned those pages has missed the parts that concern it.",
+          "id": "isc-reporting-on-soc-engagements.report-sections.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The order runs from conclusion to support, and each section has its own author.\n\n- **I. Service auditor's report.** The CPA firm's voice. It gives the scope, the responsibilities, the inherent limitations, the opinion, and the restriction on use.\n- **II. Management's assertion.** Management's formal claim about the description and the controls.\n- **III. Description of the system.** Also management's. It covers the services, the CUECs, any subservice organizations, and, in a Type 2 report, relevant changes. The opinion covers it.\n- **IV. Objectives or criteria, controls, and tests.** The controls are management's. The tests and results are the service auditor's.\n- **V. Other information.** Management's, optional, and outside the opinion.\n\n**How SOC 1® and SOC 2® differ inside the same frame.** Section III of a SOC 1® report describes classes of transactions and control objectives. In a SOC 2® report, it describes service commitments, system requirements, and the five system components. Section IV lists control objectives in one and Trust Services Criteria in the other.\n\n**How Type 1 differs.** Section IV has the objectives or criteria and the controls, with no tests or results.\n\n**Two cautions.** The numbering is convention, not a requirement, though the content is consistent. And the CUECs are in Section III, not in the test results, because nobody tested them. An exam question may ask where a particular item belongs, so learn the contents along with the titles.",
           "followups": [
             "What does management state in its assertion?",
-            "Whose words are in the system description?",
-            "What does Section IV of a Type 1 contain?"
+            "Which section names the specified parties?",
+            "Does a SOC 3® report follow this layout?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-reporting-on-soc-engagements.report-sections.card-example.v2",
+          "preset": "card-example",
+          "text": "A manager at Koala Co. has a 110-page SOC 2® Type 2 report from a hosting company and a list of questions. The five sections tell the manager where to go.\n\n1. \"Did the CPA firm find the controls effective?\" **Section I**, the opinion.\n2. \"Does it cover our service, and what are we expected to do?\" **Section III**, the services and the CUECs.\n3. \"Is anyone else holding our data?\" **Section III** again, under subservice organizations.\n4. \"Did anything go wrong with backups?\" **Section IV**, the results column.\n5. \"What is the company doing about it?\" **Section V**, in management's words and not examined.\n6. \"What does the company itself claim?\" **Section II**.\n\n**Change one fact.** The report is a Type 1. The first three answers are in the same places, but the opinion speaks only of the description and the design on one date. For question 4, Section IV lists the backup controls and no results. Finding no exceptions there would mean that nobody had tested, not that all was well.",
+          "followups": [
+            "What if the backup exception affects a criterion Koala needs?",
+            "How does the reader know which period is covered?",
+            "Is Section V always present?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-reporting-on-soc-engagements.report-sections.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A reader who cannot tell the sections apart will sooner or later credit the auditor with something that the company said.\n\nPanda Industries is choosing a provider for its payroll records. Its reviewer opens the report at the back and finds, \"All records are encrypted, and our recovery time is under one hour.\" It is in a document with a CPA firm's name on the front, so the reviewer writes, \"Encryption and recovery confirmed by auditor.\"\n\n- The sentence is in Section V. The opinion does not cover it, and the auditor's report says so.\n- Section IV, which the reviewer did not reach, shows that the one recovery test of the year took nine hours.\n- Four months later, the provider's system fails on a payday. Panda's 800 employees are paid a day late, and Panda pays the bank fees and answers the complaints.\n\nKnowing that the results are in Section IV and that Section V is management's own space would have changed the decision, or at least the contract.\n\nThe layout saves time too. A user auditor who needs the CUECs and the exceptions can find both within minutes, whichever CPA firm wrote the report, because nearly all of them follow the same order.",
+          "followups": [
+            "Should the auditor have noticed the recovery claim?",
+            "How does the auditor's report describe Section V?",
+            "Which section would list a carved-out host?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -749,8 +764,9 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.report-sections.card-plain": 1,
-        "isc-reporting-on-soc-engagements.report-sections.card-example": 1,
-        "isc-reporting-on-soc-engagements.report-sections.card-matters": 2
+        "isc-reporting-on-soc-engagements.report-sections.card-example": 2,
+        "isc-reporting-on-soc-engagements.report-sections.card-matters": 3,
+        "isc-reporting-on-soc-engagements.report-sections.card-detail": 1
       }
     },
     {
@@ -758,37 +774,37 @@
       "hash": "b83f344a8733",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A SOC 1 report is written for people who already have numbers flowing through the service: the clients and the auditors checking their books. A company that is only thinking of signing up has no numbers there yet, so it has no use for it as intended.\n\nA SOC 2 report answers a question that people ask *before* signing: can this provider be trusted with our data? So it makes sense that likely customers may read it. \"With enough knowledge\" still matters, because the report is technical, and someone who misreads it can draw the wrong comfort from it.",
+          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each report is restricted to the people whose question it answers, and a prospective customer's question is the SOC 2® question.\n\n**SOC 1®.** It is about controls that affect user entities' financial statements. Its readers are management of the service organization, user entities that used the system, and the auditors of those entities' statements. A company that has not signed up has no transactions in the system and so no statements that the controls could affect. The report would not serve its purpose for such a reader.\n\n**SOC 2®.** It is about security, availability, and similar matters, which people want to know about *before* they hand over data. The specified parties in the AICPA's illustrative report therefore include **prospective user entities and business partners**.\n\n**The condition still applies.** A SOC 2® reader must have enough knowledge of the service, internal control and its limits, and the criteria to understand the report. \"Prospective\" does not mean \"anyone who asks\".\n\n**For everyone else,** there is the SOC 3® report. It is general use, so a company can put it on its website.\n\nTwo wrong ideas appear on the exam. One is that SOC 2® reports are open to the public because their circle is wider. They are restricted too. The other is that a Type 1 report can be shared more freely than a Type 2. The type changes what is covered, not whether use is restricted.",
           "followups": [
-            "Who else may receive a SOC 2 report?",
-            "What can be given to the general public?",
-            "What knowledge must a SOC 2 reader have?"
+            "Who else is a specified party of a SOC 2® report?",
+            "What does a SOC 3® report leave out?",
+            "Where in the report is the restriction stated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example.v2",
+          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. offers payroll services and has both reports. Its client Panda Industries gets the **SOC 1** report for its auditor. Koala Co., a prospective customer with a knowledgeable security manager, may get the **SOC 2** report but not the SOC 1. A student gets neither.",
+          "text": "Grizzly Inc. processes employee benefits and has a SOC 1® Type 2 and a SOC 2® Type 2 report. Three requests arrive.\n\n1. **The auditor of Polar Inc., a client all year.** Polar's benefit expense runs through Grizzly's system. The auditor may have the **SOC 1®** report.\n2. **Kodiak Co., which is comparing providers.** Its security team wants to know how employee data is protected. It understands such reports, so it may have the **SOC 2®** report, as a prospective user entity. It may not have the SOC 1® report.\n3. **A blogger writing about benefit providers.** Neither report. The blogger has no connection with the system. A SOC 3® report, if Grizzly has one, is meant for this.\n\n**Change one fact.** Kodiak signs the contract, and its benefits run through Grizzly's system from March. It is now a user entity. Its auditor may receive the **SOC 1®** report covering that period, since Grizzly's controls now affect Kodiak's financial statements.",
           "followups": [
-            "May a former client receive the SOC 1 report?",
-            "Why is a SOC 1 report restricted so narrowly?",
-            "What does a SOC 3 report leave out?"
+            "What if Kodiak lacks the knowledge to read a SOC 2® report?",
+            "Could Kodiak's auditor use the SOC 2® report instead?",
+            "May Grizzly post either report on its website?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters.v2",
+          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters.v3",
           "preset": "card-matters",
-          "text": "Sales staff like to send whatever is at hand. A prospective customer who receives a SOC 1 report learns about controls over transaction amounts and may read the clean opinion as proof that its data will be secure, which is not what was examined. If a breach follows, the provider has handed out a report beyond its stated use, and the customer has relied on assurance that was never given.\n\nRefusing a serious prospect the SOC 2 report has a cost as well. It signs elsewhere, or signs without looking, though the report may properly be given to it.",
+          "text": "The wrong report in the wrong hands gives comfort about something that nobody examined.\n\nA salesperson at Sloth Bear Co. wants to close a deal and emails the SOC 1® report to a prospect, Bear Co. It covers whether payroll amounts are complete and accurate. The opinion is unmodified.\n\n- Bear's managers read \"controls operated effectively\" and take it to mean that their employees' personal data will be safe.\n- Nothing in the report's objectives was about protecting that data from outsiders.\n- Bear signs. Within the year, 2,400 Social Security numbers are stolen through an unpatched server.\n\nSloth has shared a report beyond its stated use, and Bear has relied on assurance that was never given. Each will blame the other.\n\nThe SOC 2® report would have answered the real question. If it showed exceptions in the way that servers were updated, Bear could have asked about them or gone elsewhere.\n\nRefusing a serious prospect the SOC 2® report is a mistake too. The restriction allows for prospects with enough knowledge, and a provider that says \"clients only\" sends good customers to a competitor that reads its own report more carefully.",
           "followups": [
-            "Where does the report state its restriction?",
-            "Which SOC report may be posted on a website?",
-            "What does a SOC 1 report actually cover?"
+            "What knowledge must a SOC 2® reader have?",
+            "What does a SOC 1® report's scope cover?",
+            "Why restrict SOC reports at all?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -796,8 +812,9 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-plain": 1,
-        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example": 2,
-        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters": 2
+        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example": 3,
+        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters": 3,
+        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "e131bd7cc5c9",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.inconsistent-other-information.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company has added a page of its own at the back, and something on it does not agree with what the auditor found. The opinion never vouched for that page, so there is nothing in the opinion to change.\n\nDoing nothing is not an option either. The page is bound together with the auditor's work, and readers will notice only that both came in one document. So the auditor asks for a correction first. If that fails, it can warn readers in its own report, hold the report back, or leave, depending on how serious the matter is.",
+          "id": "isc-reporting-on-soc-engagements.inconsistent-other-information.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The opinion covers the description and the controls. Section V is management's own space, and the service auditor's report says that no opinion is expressed on it. So an error there leaves the opinion as it was.\n\n**What the auditor must do.** It has to read the other information. If it finds something materially inconsistent with the description or the test results, or a material misstatement of fact, it asks management to correct it. Most cases end there.\n\n**If management refuses,** the auditor picks a response that fits the case, usually after consulting legal counsel.\n\n- *Describe the inconsistency* in its own report. Readers are warned, and the report still goes out.\n- *Withhold the report* until the information is corrected or removed. Nobody can be misled by a report that has not been issued.\n- *Withdraw.* This suits the most serious cases, such as when management's conduct makes the auditor doubt its honesty in general.\n\n**What \"opinion not modified\" does not mean.** It does not mean that the auditor ignores the page, and it does not mean that the opinion is clean. If the test results themselves show that a criterion was not met, the opinion is modified for *that* reason.\n\nThe exam trap is to answer \"qualified\" because something in the document is wrong. Ask first whether the wrong part is something the opinion covers. A false statement in Section III, the description, would be a different matter.",
           "followups": [
+            "What if the same false statement were in Section III?",
             "What usually goes in Section V?",
-            "When would withdrawing be the right step?",
             "Does the auditor test the claims in Section V?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.inconsistent-other-information.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.inconsistent-other-information.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s test results show that 2 of 4 quarterly recovery tests were never done. In Section V, Kodiak writes: \"Our recovery plan is tested every quarter without fail.\"\n\nThe service auditor points out the clash and asks Kodiak to correct the sentence. Suppose Kodiak refuses. The opinion on recovery was already decided by the test results, and Section V does not alter it. The auditor adds a paragraph to its own report saying that the statement is inconsistent with the results in Section IV.\n\nIf Section V were full of such claims, the auditor might refuse to release the report until they were removed, after talking to its lawyer.",
+          "text": "Bear Co.'s SOC 2® test results say that 5 of 40 security alerts were never reviewed. In Section V, Bear writes, \"Every alert during the year was reviewed by our team.\"\n\n1. **The service auditor reads Section V** and sees the clash with Section IV.\n2. **It asks Bear to correct the sentence.** Bear refuses, because the brochure for next year has already been printed with the same words.\n3. **Does the opinion change?** Not because of the sentence. The auditor had already judged what the 5 unreviewed alerts mean for the criterion.\n4. **What the auditor does.** After talking to legal counsel, it adds a paragraph to its own report saying that the statement in Section V is inconsistent with the results in Section IV.\n\n**Change one fact.** Bear puts the same sentence in its description of the system, in Section III. The opinion covers the description, so the description is now misstated. If Bear does not correct it and the misstatement is material, the opinion on the description is **qualified or adverse**.",
           "followups": [
-            "What if Kodiak agrees to delete the sentence?",
-            "How does the missed testing affect the opinion itself?",
-            "Is a plan for future improvements also inconsistent?"
+            "When would the auditor withhold the report instead?",
+            "What if Bear deletes Section V altogether?",
+            "How might the 5 unreviewed alerts affect the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.inconsistent-other-information.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.inconsistent-other-information.card-matters.v2",
           "preset": "card-matters",
-          "text": "Customers do not always keep track of which page is covered. If the results say that recovery was tested twice and the last page says every quarter \"without fail,\" many will remember the more confident sentence and plan as though recovery were certain.\n\nThe auditor's name is on the cover, so silence looks like agreement. Yet modifying the opinion would send another false signal: that something in the description or the controls was found wrong, when the trouble lies in an unexamined page. The other remedies deal with the page itself and leave the opinion meaning what it should.",
+          "text": "Readers remember the most confident sentence in a document, and it is often one that management wrote.\n\nSuppose a provider's results show that one of its two recovery tests failed. The last page says, \"Our recovery capability is fully proven.\" Cub Co., an online shop, reads both and settles on the second.\n\n- Cub decides that it does not need its own standby system.\n- The provider goes down in the busiest week of the year and is back after four days.\n- Cub loses $210,000 of sales. It points out that the claim was in \"the audited report\".\n\nIf the service auditor had said nothing, that complaint would be hard to answer. Its name is on the cover, and it had read the page.\n\nChanging the opinion would have been the wrong tool. A qualification says that the description or the controls failed in some respect. Readers would look for a problem in the wrong place, and a sound opinion would have been damaged by a brochure sentence.\n\nThe other steps deal with the page itself. A paragraph that points to the contradiction, or a report held back until the sentence is gone, corrects what is wrong and leaves the opinion meaning what it says.",
           "followups": [
             "What counts as materially inconsistent?",
-            "How does the auditor's report describe other information?",
-            "Why is management's response kept out of the results?"
+            "What would the added paragraph say?",
+            "Why does the opinion not cover Section V?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.inconsistent-other-information.card-plain": 1,
-        "isc-reporting-on-soc-engagements.inconsistent-other-information.card-example": 1,
-        "isc-reporting-on-soc-engagements.inconsistent-other-information.card-matters": 1
+        "isc-reporting-on-soc-engagements.inconsistent-other-information.card-example": 2,
+        "isc-reporting-on-soc-engagements.inconsistent-other-information.card-matters": 2,
+        "isc-reporting-on-soc-engagements.inconsistent-other-information.card-detail": 1
       }
     },
     {
@@ -852,37 +870,37 @@
       "hash": "0d04c5a79702",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You order the standard meal and add a side dish. The meal does not get smaller to make room; you simply get more on the plate.\n\nSOC 2 has its own fixed set of criteria. Some customers want one more thing checked at the same time, such as the security rules that apply to health records. Instead of paying for two separate examinations, the company has the extra set added to this one. Everything widens to include it: what the company describes, what it claims, what the auditor tests, and what the opinion says. Nothing from the original set is dropped.",
+          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-detail.v1",
+          "preset": "card-detail",
+          "text": "SOC 2+ adds to a SOC 2® examination and takes nothing away. The common criteria, and the criteria for each category in scope, still apply in full.\n\n**Two kinds of addition.**\n\n- **Additional criteria:** the same system is also measured against another set of requirements, such as the HIPAA Security Rule or the Cloud Security Alliance's Cloud Controls Matrix.\n- **Additional subject matter:** something beyond the usual description and controls is examined too.\n\n**What has to widen.** Management's description covers the addition or shows how the controls relate to the added criteria. Its assertion addresses them. The service auditor's procedures test against them, and the results show them. The opinion covers them. If any link is missing, the addition is only mentioned, not examined.\n\n**What the added criteria must be.** Suitable and available to users, like any criteria. A private checklist that readers cannot see would not do.\n\n**Why companies choose it.** One set of evidence can serve both purposes. The access log that supports a Trust Services criterion may also support a HIPAA requirement, so the same work is not done twice.\n\n**What an exam question may test.** Wrong choices say that the added framework *replaces* the Trust Services Criteria, that a separate report is always needed, or that only the test results change. The name itself is informal. The report is still a SOC 2® report.",
           "followups": [
-            "What makes additional criteria acceptable?",
-            "What is additional subject matter, as opposed to criteria?",
-            "Is SOC 2+ still a restricted-use report?"
+            "What makes criteria suitable?",
+            "Is a SOC 2+ report still restricted in use?",
+            "What if a control fails only the added criteria?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. hosts software for shops, and its biggest customer wants to know how Koala's controls measure up to the Cloud Security Alliance's Cloud Controls Matrix.\n\nKoala's SOC 2 examination covers security and availability. It adds the matrix as **additional criteria**. Its description shows which of its controls relate to each item, its assertion covers them, the service auditor tests with both sets in mind, and one opinion addresses both.\n\nKoala asks whether it can now skip the availability criteria that \"overlap\" with the matrix. It cannot. Every criterion for the categories in scope still has to be met.",
+          "text": "Kodiak Co. processes insurance claims. A hospital asks for assurance that Kodiak meets the HIPAA Security Rule as well as the usual SOC 2® criteria.\n\nKodiak engages Honeycomb & Hollow LLP for one SOC 2® Type 2 examination of security and confidentiality, with the HIPAA requirements as **additional criteria**.\n\n1. **Description:** shows which of Kodiak's controls relate to each set.\n2. **Assertion:** management claims that its controls meet both.\n3. **Procedures:** the quarterly access review is tested once, and the evidence is used for CC6.2 and for the related HIPAA requirement.\n4. **Opinion:** one report addresses both.\n\nKodiak then asks to leave out the confidentiality criteria, since \"HIPAA covers that\". It may not, as long as confidentiality is in scope.\n\n**Change one fact.** Kodiak only adds a page to Section V saying, \"Our controls also comply with HIPAA.\" The assertion, the tests, and the opinion do not mention it. This is an ordinary SOC 2® report with an unexamined claim at the back, and the hospital has no assurance about HIPAA.",
           "followups": [
-            "What if Koala meets the matrix but fails a SOC 2 criterion?",
-            "Could Koala use a list of its own as criteria?",
-            "How would the test results show both sets?"
+            "Who else might ask Kodiak for additional criteria?",
+            "How would the results show a control under both sets?",
+            "Could the opinion differ between the two sets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-matters.v2",
+          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-matters.v3",
           "preset": "card-matters",
-          "text": "Without this option, a claims processor with hospital customers would go through one examination for SOC 2 and another for the health security rules, with the same staff showing the same access logs twice. The cost ends up in its prices.\n\nThe danger is in the plus sign. A customer may see \"SOC 2+ HIPAA\" on a website and assume that the added rules were examined, when the description merely mentions them. Unless the assertion, the tests, and the opinion all extend to the addition, nobody has given assurance on it, and a hospital relying on that label is relying on nothing.",
+          "text": "The plus sign can save a company a second examination, and it can also mislead a customer who does not check what was added.\n\n**The saving.** Without this option, a claims processor would go through one examination for SOC 2® and another for the health security rules. The same employee would pull the same access logs twice, and the cost would end up in the price.\n\n**The danger.** Polar Inc. runs clinics and buys a service whose website says \"SOC 2+ HIPAA\". Polar does not open the report.\n\n- The report mentions HIPAA once, in the description. The criteria tested are the Trust Services Criteria for security alone.\n- Polar tells its regulator that the vendor's HIPAA controls have been independently examined.\n- After a loss of patient records, the regulator asks for the report. Polar has given a false statement in good faith and has no other evidence that it checked its vendor.\n\nThree places settle the question in minutes: the assertion, the test results, and the opinion. If the added criteria appear in all three, they were examined. If they appear only in the description or in management's own section, they were not.",
           "followups": [
-            "What other criteria can be added to a SOC 2?",
-            "Who usually asks for a SOC 2+ report?",
-            "What must be true of the added criteria?"
+            "What should the opinion say in a real SOC 2+ report?",
+            "What must be true of the added criteria?",
+            "What other frameworks can be added?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -890,8 +908,9 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.soc-2-plus.card-plain": 1,
-        "isc-reporting-on-soc-engagements.soc-2-plus.card-example": 1,
-        "isc-reporting-on-soc-engagements.soc-2-plus.card-matters": 2
+        "isc-reporting-on-soc-engagements.soc-2-plus.card-example": 2,
+        "isc-reporting-on-soc-engagements.soc-2-plus.card-matters": 3,
+        "isc-reporting-on-soc-engagements.soc-2-plus.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "8f5ffae5800d",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A SOC 2 report is like a detailed medical file. It is useful to the doctor and to the specialist, and easily misread by a stranger.\n\nA regulator oversees the company, and a business partner connects its own systems to it. Both deal with the system and have the background to understand the report. An investor's interest is in the company as a whole, and nothing about owning shares brings knowledge of its access controls. For readers like that there is a shorter report with the conclusion and none of the detail, the SOC 3, which can go to anyone.",
+          "id": "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things make someone a proper reader: a connection to the system and enough knowledge to understand the report.\n\n**Who qualifies in the AICPA's illustrative report.**\n\n- Management of the service organization\n- User entities during the period, or as of the date in a Type 1 report\n- Business partners exposed to risks from interacting with the system\n- Practitioners who provide services to those user entities and business partners\n- Prospective user entities and business partners\n- Regulators\n\n**What they must understand.** The service, how the system interacts with others, internal control and its limits, the CUECs, any assumed vendor controls (CSOCs), the applicable criteria, and the risks that the controls address.\n\n**Why the investor fails.** An investor's stake is in the company's profits and prospects, not in the system. Owning shares involves no data in the system and no connection to it. The same goes for journalists and the general public.\n\n**What they can have instead.** A SOC 3® report is general use. It has the service auditor's opinion, management's assertion, and a brief description of the system, with no detailed description and no test results.\n\n**A point to know for the exam.** The regulator looks like an outsider and is on the list. The investor looks like an insider and is not. Judge by the connection with the system, not by how important the reader seems.",
           "followups": [
-            "What must specified parties understand?",
+            "How does the SOC 1® list differ?",
             "Where does the restriction appear in the report?",
-            "What does a SOC 3 report contain?"
+            "Can an investor who is also a customer read it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. gets four requests for its SOC 2 report:\n\n- A bank that uses Grizzly's service: **yes**, a user entity.\n- The CPA firm that audits that bank: **yes**, a practitioner providing services to a user entity.\n- A shipping company whose system exchanges data with Grizzly's: **yes**, a business partner exposed to its risks.\n- A newspaper writing about data security: **no**. It has no connection with the system.\n\nIf Grizzly also has a SOC 3 report, it can send the newspaper that one, or publish it on its website for anybody to read.",
+          "text": "Polar Inc. runs a platform for pharmacies and has a SOC 2® Type 2 report. Four parties ask for a copy.\n\n1. **A pharmacy that used the platform all year.** A user entity: **yes**.\n2. **A drug distributor whose ordering system is linked to Polar's.** A business partner exposed to risks from the connection: **yes**.\n3. **The state agency that oversees pharmacy platforms.** A regulator: **yes**.\n4. **A fund that is thinking of buying Polar's shares.** It uses nothing, connects to nothing, and does not regulate Polar: **no**.\n\nIf Polar has a SOC 3® report, it can give that to the fund, or simply point to it on its website.\n\n**Change one fact.** The fund also owns a chain of 30 pharmacies that is comparing platforms and has a knowledgeable security team. The chain may receive the SOC 2® report, because it is a prospective user entity. The reason is that it might use the system, not that its owner might buy shares. The report is still not meant to help the fund value Polar.",
           "followups": [
-            "May a prospective customer receive it?",
-            "Would the bank's auditor prefer a SOC 1 report?",
-            "What makes a business partner a specified party?"
+            "What must the chain's security team understand?",
+            "Would the pharmacy's CPA firm qualify too?",
+            "Is a Type 1 SOC 2® report restricted in the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-matters.v2",
           "preset": "card-matters",
-          "text": "A SOC 2 report describes who has access, which tools watch the network, and where controls failed. In a customer's hands, that helps protect data. Posted on a website, it helps someone looking for a way in.\n\nReaders without the background can also be misled by the report itself. An investor may see \"exception noted\" and sell, or see \"unmodified\" and assume that the business is sound, though the report says nothing about profits or prospects. The restriction keeps the detail with people who can use it and sends everyone else to a report they can understand.",
+          "text": "A SOC 2® report holds details that help the right reader and can hurt when they reach the wrong one.\n\nSuppose Koala Co. is proud of its unmodified opinion and posts all 95 pages on its website.\n\n- Section III explains which tools watch the network and how staff sign in from home.\n- Section IV shows that access of 3 of 35 departed employees was removed late.\n- An attacker reads both, guesses that some old accounts are still open, and tries the names of recent leavers. One works, and records of 12,000 customers are taken.\n\nInvestors are hurt in a quieter way. One reads \"exception noted\" five times, sells at a loss, and later learns that every criterion was met. Another sees \"unmodified\" and buys, taking it as a sign of a healthy business. The report says nothing about sales, debts, or cash.\n\nRestricting use keeps the detail with readers who need it and know how to weigh it. Everyone else can be told the conclusion by means of a SOC 3® report, which gives an attacker little to work with and an investor little to misread.",
           "followups": [
-            "How does the SOC 1 circle of users compare?",
-            "Is a Type 1 SOC 2 report restricted as well?",
-            "Why are prospective customers allowed to see it?"
+            "What does a SOC 3® report contain?",
+            "May Koala give the report to a prospective customer?",
+            "Why would a regulator need the detail?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-plain": 1,
-        "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-example": 1,
-        "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-matters": 1
+        "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-example": 2,
+        "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-matters": 2,
+        "isc-reporting-on-soc-engagements.soc-2-specified-parties.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "747a3e36cd35",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.earliest-report-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You cannot sign off on a document that you have not yet received. The auditor had finished its tests in October and its review on November 4. But its opinion is partly about the description, and it goes hand in hand with management's signed claim. Until both arrive in final form, there is something the auditor has not seen.\n\nSo the last piece to arrive sets the date. The date also tells readers how far the auditor kept watch: anything important that came to light up to November 9 should have been considered. What happened afterward was not.",
+          "id": "isc-reporting-on-soc-engagements.earliest-report-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report cannot be dated before the last piece of evidence is in, and here the last piece came from management on November 9.\n\n**What counts as evidence.** Three things have to be complete: the tests, the service auditor's review of its own documentation, and management's final description and written assertion. The opinion addresses the same matters as the assertion, and one of its subjects is the description. The auditor cannot give an opinion on a text that might still change.\n\n**So the rule is \"the latest of the three\".** The order can differ from one engagement to another. If the review had finished last, its date would control.\n\n**\"No earlier than\" is not \"on\".** The report may be dated later than November 9, but the auditor then remains responsible for considering events up to that later date.\n\n**What the date tells readers.** It marks how far the auditor's responsibility for subsequent events runs. Management's written representations carry the same date, so that they cover the same time.\n\n**Dates that are only distractors.**\n\n- *The end of the period* says what the report covers.\n- *The end of testing* is too early if anything else is still open.\n- *The day the report is delivered* does not set the earliest date.\n\nIn an exam question, list the three dates, choose the latest, and ignore the end of the period, even when it is the most prominent date in the stem.",
           "followups": [
             "What are subsequent events?",
-            "Can the report be dated later than November 9?",
-            "Does the end of the period affect the date?"
+            "What if management changes the description after November 9?",
+            "Does the same rule apply to a Type 1 report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.earliest-report-date.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.earliest-report-date.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s SOC 2 Type 2 period ends March 31. Events fall in this order:\n\n- April 20: Polar delivers its final description and signed assertion.\n- May 6: the service auditor completes its tests.\n- May 12: the auditor finishes reviewing its documentation.\n\nThe earliest report date is **May 12**. This time management's documents came first, and the auditor's own review came last. The rule is the same: the date cannot come before *all* the evidence is in.\n\nMarch 31 says what the report covers, not when it is dated. The representation letter carries the date of the report as well, so an April letter would not do.",
+          "text": "Cub Co.'s SOC 2® Type 2 period ends June 30. Here is how the engagement closes:\n\n| Event | Date |\n|---|---|\n| Tests completed | August 14 |\n| Final description and signed assertion received | August 20 |\n| Service auditor's review of its documentation finished | August 27 |\n\n1. **Which dates matter?** The three in the table. June 30 only says what the report covers.\n2. **Which is latest?** August 27.\n3. **Earliest report date:** **August 27**.\n4. **Representation letter:** the same date as the report.\n\nHere the auditor's own review came last, so management's documents did not set the date.\n\n**Change one fact.** On August 30, before the report is issued, Cub finds an error in its description and sends a corrected version with a new assertion on September 2. The auditor now has to consider the new text. Its evidence is complete no earlier than September 2, so the report and the representation letter move to that date or later. An August 27 letter would leave the last few days uncovered.",
           "followups": [
-            "Why must the representation letter match the report date?",
-            "What if Polar revises its description on May 15?",
-            "Which date limits the auditor's subsequent event work?"
+            "What if a data breach is discovered on August 29?",
+            "Could the auditor date the report in October?",
+            "Why must the review of documentation come first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.earliest-report-date.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.earliest-report-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "A date that is too early makes a false statement: it says that on October 28 the auditor had what it needed, although management had not yet committed itself to the final description. If that description then changed, say, to disclose another vendor, the opinion would be dated before the text it is about.\n\nIt also shortens the watch. Suppose a serious breach came to light on November 6. A report dated October 28 would suggest that this was after the auditor's responsibility had ended, and customers might never be told. With a date of November 9, the auditor has to consider the breach before signing.",
+          "text": "The date is a statement to readers: up to this day, the service auditor was still looking.\n\nSuppose Panda Industries' service auditor finishes its tests on October 28 and dates the report that day, though the final description arrives on November 9. On November 3, Panda discovers that an intruder has been in its system since August, during the period.\n\n- The report suggests that the auditor's work ended before the discovery, so nobody asks why it is silent.\n- The description that customers read says nothing of the intruder.\n- Sixty customers renew their contracts in December on the strength of the report. Their records had already been copied.\n\nWith a date of November 9, the auditor has to consider what came to light on November 3. The breach happened during the period, so the description, the test results, and perhaps the opinion would need another look before anything was issued.\n\nAn early date is also untrue in a simpler way. It says that on October 28 the auditor had what it needed, when management had not yet given its final word on the very text that the opinion is about.",
           "followups": [
-            "What evidence must be complete by the report date?",
+            "What does the auditor do about subsequent events?",
             "How are the period end and report date different?",
-            "What does the auditor do about subsequent events?"
+            "Which incidents must the description disclose?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.earliest-report-date.card-plain": 1,
-        "isc-reporting-on-soc-engagements.earliest-report-date.card-example": 1,
-        "isc-reporting-on-soc-engagements.earliest-report-date.card-matters": 1
+        "isc-reporting-on-soc-engagements.earliest-report-date.card-example": 2,
+        "isc-reporting-on-soc-engagements.earliest-report-date.card-matters": 2,
+        "isc-reporting-on-soc-engagements.earliest-report-date.card-detail": 1
       }
     },
     {
@@ -993,37 +1014,37 @@
       "hash": "0e69b19edf39",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The report openly says what it did not do: \"We did not test whether these controls worked over time, and we have no opinion on it.\"\n\nIt could have stayed quiet about this. But readers used to seeing test results might assume that a clean report means working controls. So the gap is written down. The later section has only half of what a Type 2 would show: the goals and the controls, without the columns for tests and results. If you turn to that page looking for exceptions and find none, it is because nobody was looking for them.",
+          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A Type 1 engagement covers the description and the suitability of design on one date. Operating effectiveness is outside it, and the report says so in plain terms, so that nobody reads the silence as approval.\n\n**What it does show.** The controls were described properly, were in place on that date, and would achieve the objectives or meet the criteria *if* they operated as designed.\n\n**What it cannot show.** Whether people performed them, on that date or any other. A review designed to happen every quarter may never have happened.\n\n**Is this a disclaimer?** No. In a disclaimer, the auditor was supposed to give an opinion and could not get the evidence. Here, operation was never part of the engagement. The opinion on the description and design can be fully unmodified in the same report.\n\n**How Section IV looks.** It has the control objectives or criteria and the related controls. The columns for tests and results are not there.\n\n**What a user auditor can do with it.** Understand the service organization's controls and their design. It gives no basis for reducing control risk below the maximum, which takes evidence that controls operated. For that, the auditor needs a Type 2 report covering a period that overlaps the client's year.\n\nA trap to watch for is a Type 1 report with a clean opinion and a choice that says the auditor may reduce substantive testing. It may not on that basis.",
           "followups": [
-            "What does a Type 1 opinion cover?",
             "When is a Type 1 report useful?",
-            "Is \"no procedures\" the same as a disclaimer?"
+            "What makes a design unsuitable?",
+            "What other evidence of operation could a user auditor obtain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-example.v2",
+          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries' auditor hopes a Type 1 SOC 1 report from Cub Co. will reduce testing. It lists controls but no tests, and says no opinion is given on operating effectiveness. So it helps the auditor understand the process, but relying on controls needs a Type 2 report.",
+          "text": "Grizzly Inc.'s new claims processor supplies a SOC 1® Type 1 report as of October 31, with an unmodified opinion. Grizzly's year ends December 31, and its auditor reads the report.\n\n1. **Section IV** lists a control: \"A supervisor approves every claim over $10,000.\" There is no test and no result beside it.\n2. **The auditor's report** says that no procedures were performed on operating effectiveness and that no opinion on it is expressed.\n3. **What the auditor gains:** an understanding of how claims are processed and which controls were designed to prevent errors.\n4. **What it does not gain:** evidence that any claim was approved. Control risk stays at the maximum on the strength of this report, and the auditor tests claims expense in detail.\n\n**Change one fact.** The processor supplies a Type 2 report for January 1 to October 31, which says that 40 large claims were inspected and all had approval. That is evidence of operation for ten months. If Grizzly also performs the related CUECs, the auditor can reduce its testing, after considering the last two months of the year.",
           "followups": [
-            "What other evidence could Panda's auditor obtain?",
-            "Would a SOC 2 Type 2 report help Panda's auditor?",
-            "Can a Type 1 report still have a modified opinion?"
+            "How would the auditor cover November and December?",
+            "Could the Type 1 opinion have been modified?",
+            "Would a SOC 2® Type 2 report have helped instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters.v2",
+          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters.v3",
           "preset": "card-matters",
-          "text": "A customer who asks \"Do you have a SOC 2?\" and hears \"yes\" may not ask which type. If it is a Type 1, the access reviews and backups in it are arrangements that existed on one day. Whether anyone carried them out is unknown, and the report says so in a sentence that few people read.\n\nFor an auditor the cost is more direct. Reducing work on a client's balances on the strength of a Type 1 means relying on controls that no one has tested. If those controls were not working, a misstatement gets through with nothing left to catch it.",
+          "text": "\"We have a SOC report\" is true of a company whose controls were tested all year and of one whose controls were described on a single day.\n\nSuppose Koala Co. asks a storage provider whether it has a SOC 2® report and hears \"yes\". Nobody asks which type. The report is a Type 1 as of June 30.\n\n- It describes a weekly backup and says that the design is suitable.\n- The backup job stopped in July, and nobody has looked at it since.\n- In November, a disk failure destroys Koala's product files. The newest copy is from June, and redoing the drawings costs $75,000.\n\nThe report was accurate. It said that operating effectiveness had not been tested, on a page that Koala did not read.\n\nFor an auditor, the cost shows up in the financial statements. An auditor who cuts testing because of a Type 1 report relies on controls that nobody has tested. If claims were paid without approval all year, expense is misstated, and the audit step that would have found it was removed.\n\nTwo words on the cover, \"Type 1\" or \"Type 2\", decide how much a reader may conclude.",
           "followups": [
             "Which report shows that controls worked over time?",
-            "How should the Type 2 period relate to the client's year?",
-            "Can a Type 1 report help a user auditor at all?"
+            "Why would a company start with a Type 1 report?",
+            "How should a Type 2 period relate to Koala's needs?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1031,8 +1052,9 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.type-1-on-operation.card-plain": 1,
-        "isc-reporting-on-soc-engagements.type-1-on-operation.card-example": 2,
-        "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters": 2
+        "isc-reporting-on-soc-engagements.type-1-on-operation.card-example": 3,
+        "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters": 3,
+        "isc-reporting-on-soc-engagements.type-1-on-operation.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "c8e35c6e4f8b",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor's question is narrow: can I trust the numbers that this outside company put into my client's books? The SOC 1 report was built to answer that. Its goals are about amounts being complete, accurate, and authorized.\n\nThe SOC 2 report answers another question: does this company keep data safe and its service running? That matters a great deal to the client's IT and security people. But a provider can guard its data well and still calculate the wrong amounts, and a SOC 2 report was not designed to tell the auditor whether it does.",
+          "id": "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An auditor of financial statements needs evidence about the amounts in them, so the useful report is the one whose controls are aimed at those amounts.\n\n**SOC 1®.** Its control objectives concern user entities' internal control over financial reporting. Typical ones are that transactions are authorized, complete, and calculated correctly. A Type 2 report also shows whether those controls operated, which is what allows the auditor to reduce other testing.\n\n**SOC 2®.** It measures controls against the Trust Services Criteria for security and any other categories chosen. A customer's IT or security team uses it to judge a provider. Some of its controls, such as those over access and program changes, look familiar to an auditor. But the report was not written around financial statement amounts and does not say whether they are right.\n\n**What the reports have in common.** Both can be Type 1 or Type 2, both are restricted, both follow the same five sections, and both may list CUECs. None of these tells them apart. The purpose does.\n\n**Two traps on the exam.** The first is a SOC 2® report that covers *processing integrity*, which sounds like accurate amounts. It is still not designed for the financial statement audit. The second is a SOC 1® *Type 1* report. It is the right subject, but it gives no evidence that the controls operated, so it does not support reliance.",
           "followups": [
-            "What if the provider has only a SOC 2 report?",
-            "What does the auditor check before relying on SOC 1?",
-            "Who else uses a SOC 1 report?"
+            "What if the provider has only a SOC 2® report?",
+            "What must the auditor check before relying on SOC 1®?",
+            "What is a typical SOC 1® control objective?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. uses an online system that calculates commissions for its 300 salespeople and sends the totals to its ledger. The provider supplies two reports.\n\nKodiak's external auditor takes the **SOC 1**. It has a control objective that commissions are calculated completely and accurately, with tests of the calculation and of changes to the program. That bears directly on commission expense.\n\nKodiak's security manager takes the **SOC 2**. It shows how salespeople's personal data is protected and how quickly the service can be restored.\n\nThat SOC 2 covers security, availability, and confidentiality. It would tell the auditor nothing about whether a 5% commission is worked out as 5%.",
+          "text": "Polar Inc. uses an outside system to calculate depreciation on 4,000 assets. The provider sends two Type 2 reports.\n\n1. **Who needs what?** Polar's external auditor wants evidence about depreciation expense of $6,200,000. Polar's IT director wants to know whether the asset data is safe.\n2. **The SOC 1® report** has a control objective that depreciation is calculated accurately and completely. The tests include recalculations and approvals of changes to the formulas. It goes to the **auditor**.\n3. **The SOC 2® report** covers security and availability: who can sign in, how attacks are detected, and how fast service can be restored. It goes to the **IT director**.\n4. **Before relying,** the auditor checks that Polar performs the CUECs in the SOC 1® report, such as reviewing the useful lives that it enters.\n\n**Change one fact.** The provider has only the SOC 2® report. It does not show that depreciation is worked out correctly. The auditor needs other evidence, and it can recalculate depreciation itself for a sample of assets.",
           "followups": [
-            "Must the SOC 1 be a Type 2 report?",
-            "Do both reports list CUECs for Kodiak?",
-            "Which report covers changes to the program?"
+            "Could the auditor visit the provider and test controls?",
+            "What if the SOC 1® report were a Type 1?",
+            "Would both reports be restricted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Both reports look alike: same layout, same kind of opinion, sometimes from the same CPA firm. It is easy to put the wrong one in the audit file. An auditor who relies on a SOC 2 for commission or payroll amounts has no tested control behind those numbers, and a wrong formula at the provider can run through the client's income statement all year.\n\nThe security team has the opposite problem. A clean SOC 1 may say little about recovery after an outage or protection of personal data, so a company that settles for it learns about those weaknesses when the service goes down.",
+          "text": "The two reports can look almost the same on a desk, sometimes with the same CPA firm's name on them, and the wrong one can end up in the audit file.\n\nSuppose Sloth Bear Co. pays sales commissions through an outside system. Its auditor asks for \"the SOC report\" and receives a SOC 2® Type 2 with an unmodified opinion. The auditor reduces its testing of commission expense.\n\n- The provider had set one rate to 6% instead of 5% in February. Nothing in the report's scope would have caught it.\n- On the $30,000,000 of sales from then to year-end, commissions come to $1,800,000 instead of $1,500,000.\n- Expense is overstated by $300,000, and salespeople have been paid money that Sloth may have trouble getting back.\n\nThe opinion was right about what it covered. Data was protected, and the system was available, while it calculated the wrong amount every month.\n\nThe opposite mistake hurts operations. A company that collects only the SOC 1® report learns that commissions are calculated properly. It learns little about how quickly the system could be restored, and it finds out during an outage on the last day of the quarter.",
           "followups": [
-            "How do the criteria of the two reports differ?",
-            "Is either report meant for the general public?",
-            "What standards govern each type of report?"
+            "Which control objective would have covered the 6% rate?",
+            "When does a company need both reports?",
+            "What does Sloth's security team look for in a SOC 2®?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-plain": 1,
-        "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-example": 1,
-        "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-matters": 1
+        "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-example": 2,
+        "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-matters": 2,
+        "isc-reporting-on-soc-engagements.which-report-for-the-audit.card-detail": 1
       }
     }
   ]

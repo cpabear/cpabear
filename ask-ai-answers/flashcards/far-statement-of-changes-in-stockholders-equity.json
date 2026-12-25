@@ -6,46 +6,47 @@
       "hash": "8c63fdeb239d",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The owners' share of a company is made of several piles: money they put in, profits kept, gains that have not reached income yet, and shares the company bought back. A balance sheet shows how big each pile is on one day. It does not say how it got that way.\n\nSo the company has to tell the story of each pile from the start of the year to the end. Explaining only the profits pile would be like showing one of your four bank accounts. It also has to count the shares, because what each owner has depends on how many there are.",
+          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company has to explain how each part of its equity moved during the year, because the balance sheet shows only where each part ended.\n\n**Each separate component.** Equity is made of several balances with different sources:\n\n- Preferred stock, common stock, and additional paid-in capital (APIC): what owners put in\n- Retained earnings: profits kept\n- Accumulated other comprehensive income (AOCI): gains and losses that have not reached net income\n- Treasury stock: shares the company bought back\n\nIn consolidated statements, noncontrolling interest is a component too. A statement of retained earnings covers one of these and is silent about the rest. That is why it does not meet the requirement, even if every figure in it is right.\n\n**The number of shares.** Dollars alone do not show what each owner's piece is worth. Shares outstanding change with new issues, buybacks, stock dividends, and splits, and a split changes nothing in dollars at all.\n\n**When it applies.** The requirement arises when a company presents both a balance sheet and an income statement.\n\n**Where it goes.** Most companies use a separate statement, with a column for each component and a row for each kind of change. GAAP also accepts the same information in the notes. What matters is that all of it is there.\n\nThe exam's usual trap is an answer that says a statement of retained earnings is enough, or that a separate statement is always required. Both are wrong.",
           "followups": [
-            "What are the columns in the usual statement?",
-            "When does this requirement apply?",
-            "How do shares issued and outstanding differ?"
+            "How do shares issued and shares outstanding differ?",
+            "Which transactions change more than one column?",
+            "How is noncontrolling interest shown in the statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-example.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. gives its shareholders only a statement of retained earnings: $200,000 at the start, plus $50,000 of net income, less $20,000 of dividends, for an ending balance of $230,000.\n\nEvery number is right, and it is **not enough**. During the year, Koala also sold 10,000 new shares for $150,000 and spent $40,000 buying back others. Neither one touches retained earnings, so a reader would never learn of them.\n\nKoala needs to show the changes in common stock, APIC, retained earnings, AOCI, and treasury stock, along with the change in the number of shares. It could use a separate statement or put the same information in the notes.",
+          "text": "Koala Co. gives its shareholders only a statement of retained earnings: $200,000 at the start, plus $50,000 of net income, less $20,000 of dividends, for an ending balance of $230,000.\n\nEvery number is right, and it is **not enough**. During the year, Koala also:\n\n- Sold 10,000 new shares for $150,000. That changes common stock and APIC.\n- Spent $40,000 buying back 2,500 shares. That changes treasury stock.\n- Had a $6,000 unrealized gain on available-for-sale bonds, net of tax. That changes AOCI.\n\nTotal equity rose by $50,000 - $20,000 + $150,000 - $40,000 + $6,000 = $146,000, and the statement Koala gave explains only $30,000 of it. Shares outstanding rose by 10,000 - 2,500 = 7,500, which it does not mention.\n\n**Change one fact.** Koala prepares no separate statement of changes in equity. Its notes include a table with the changes in all five components and in the number of shares. That meets the requirement. The place is optional, and the content is not.",
           "followups": [
-            "Which columns does the stock issue change?",
-            "How does the buyback affect shares outstanding?",
-            "How much does total equity change in all?"
+            "How is the $150,000 split between the two columns?",
+            "What if Koala had also declared a stock dividend?",
+            "Which of these events appear in the statement of cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-matters.v2",
           "preset": "card-matters",
-          "text": "Equity can grow while a company loses money, if it keeps selling new shares. It can shrink in a very profitable year, if the company spends more than it earned on buybacks. The two totals on the balance sheet cannot tell a shareholder which happened.\n\nThe share count matters just as much. Someone who owned 1% last year may own less now, because new shares were issued. If the company leaves out the changes in shares or in one of the components, that owner cannot see why their stake shrank, and a lender cannot see how much of the owners' cushion was paid out.",
+          "text": "Total equity can rise or fall for very different reasons, and owners need to know which one is at work.\n\nSuppose Cub Co.'s equity goes from $5,000,000 to $5,600,000. The increase looks healthy. In fact, Cub lost $900,000 and sold $1,500,000 of new shares. If it shows only the two totals, or only retained earnings without the stock sale, readers are left to guess.\n\n- **A shareholder** who owned 10,000 of 100,000 shares, or 10%, now owns 10,000 of 150,000, less than 7%. Without the share count, nothing says so.\n- **A lender** sees a larger cushion and assumes that the business built it. The cushion came from investors, who may not contribute again next year.\n\nIf the lender extends the loan on that belief, it is relying on profits that do not exist. When Cub loses another $900,000 and no one buys more shares, equity drops to $4,700,000, and the lender finds out how the first figure was reached.\n\nWith the full disclosure, the loss and the stock sale each have a row. The reader sees at once that owners' money, not earnings, held the company up.",
           "followups": [
-            "Which events change total equity?",
-            "What belongs in the AOCI column?",
-            "How does the statement tie to the balance sheet?"
+            "Which events leave total equity unchanged?",
+            "How does the statement tie to the balance sheet?",
+            "What belongs in the AOCI column?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-example": 1,
-        "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-example": 2,
+        "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "c2ef7b804539",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two counts are being kept. One is every share the company has ever handed out and not canceled. The other is how many are in the hands of outside owners today.\n\nNew shares raise both. A two-for-one split cuts every share in half, so there are twice as many pieces, and both counts double. A buyback is different. The shares have come home and sit in a drawer, so outsiders hold fewer, but the company did hand them out once and has not canceled them. That is why 90,000 have been issued and only 84,000 are outstanding.",
+          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two counts answer different questions. **Issued** is every share the company has sold or distributed and not retired. **Outstanding** is how many are in the hands of owners outside the company.\n\nTake the three events in turn.\n\n- **The new issue** raises both counts by 5,000. The shares have been issued, and outsiders hold them.\n- **The split** doubles both. It changes every existing share into two and cuts par value in half, so no dollar amount in equity moves.\n- **The buyback** lowers only the outstanding count. The company holds the 6,000 shares as treasury stock. It has not canceled them, and it can sell them again, so they are still issued.\n\n**What would lower the issued count?** Retiring the shares. If the company canceled the 6,000, issued and outstanding would both be 84,000.\n\n**Why timing matters.** A split affects the shares that exist on the day it happens. The 6,000 treasury shares were bought afterward, so they are already post-split shares. If the company had bought 6,000 shares before the split, they would have become 12,000, and 78,000 would be outstanding.\n\nStock dividends work on shares **outstanding**, while a split changes the issued shares in proportion. Cash dividends and earnings per share also use shares outstanding.\n\nA simple check at the end: issued less treasury shares always equals outstanding.",
           "followups": [
-            "Which count is used for dividends?",
-            "What if the buyback came before the split?",
-            "What if the company retired the 6,000 shares?"
+            "How would a 10% stock dividend change these counts?",
+            "What if some treasury shares were reissued?",
+            "Where is treasury stock shown in equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Add the new shares.** 40,000 + 5,000 = 45,000 issued and outstanding.\n2. **Apply the split.** Two for one doubles both counts: 45,000 × 2 = 90,000.\n3. **Take off the buyback from outstanding only.** 90,000 - 6,000 = 84,000.\n\nResult: **90,000 issued, 84,000 outstanding**.\n\nOrder matters. The split reaches the shares that exist when it happens, so the 5,000 new shares double too, while the 6,000 treasury shares were bought afterward and are already counted in post-split shares.\n\nThe usual slips are splitting only the original 40,000, which gives 85,000, and subtracting treasury shares from the issued count as well.",
+          "text": "1. **Add the new shares.** 40,000 + 5,000 = 45,000. No treasury shares exist yet, so this is both issued and outstanding.\n2. **Apply the split.** Two for one doubles every share that exists on that day: 45,000 × 2 = 90,000 for both counts.\n3. **Take the buyback off the outstanding count only.** 90,000 - 6,000 = 84,000. The issued count stays at 90,000, because the shares have not been retired.\n4. **Check.** Issued 90,000 - treasury 6,000 = outstanding 84,000.\n\nThe result is **90,000 issued and 84,000 outstanding**.\n\nThe usual mistake is to split only the original 40,000 shares: 40,000 × 2 + 5,000 = **85,000** issued. The 5,000 new shares were issued before the split, so they double as well.\n\nAnother is to subtract the treasury shares from both counts and report 84,000 issued. A third doubles the treasury shares, 90,000 - 12,000 = 78,000, which would be right only if they had been bought before the split.",
           "followups": [
+            "What if the company retired the 6,000 shares?",
             "What dollar amounts change in the split?",
-            "What if 2,000 treasury shares were reissued?",
-            "How would a 10% stock dividend be counted?"
+            "What if the 5,000 shares were issued after the split?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters.v2",
+          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters.v3",
           "preset": "card-matters",
-          "text": "Dividends go only to shares that are outstanding. A company that used the 90,000 issued shares to plan a $1 dividend would set aside $90,000, when it owes $84,000. Earnings per share figured on issued shares would come out too low for the same reason.\n\nInvestors rely on the count as well. A person with 8,400 shares owns 10% of the 84,000 outstanding, but would seem to own less if the count included shares sitting in the treasury. The statement lists each change on its own row, so a reader can follow how the number got from 40,000 to 84,000.",
+          "text": "Many figures are stated per share, and each one is wrong if it starts from the wrong count.\n\nSuppose Panda Industries has 1,000,000 shares issued and 800,000 outstanding. The board wants to pay $2,000,000 of dividends, and the treasurer divides by the issued shares to get $2 a share.\n\n- **Cash paid** is only 800,000 × $2 = $1,600,000, because treasury shares receive nothing. The owners get $400,000 less than the board intended.\n- **Earnings per share** worked out the same way on $4,000,000 of net income would be $4 instead of $5. The company looks 20% less profitable per share than it is.\n\nAn investor comparing Panda with a competitor sees a low figure and buys the competitor's shares. A current owner may sell for less than the shares are worth.\n\nControl is affected too. A person with 160,000 shares holds 20% of the shares outstanding, which may be enough to influence the board. Measured against issued shares, the stake seems to be 16%, and nobody pays attention.\n\nThe statement gives each event its own row, in shares and in dollars, so a reader can follow every step from the opening count to the closing one.",
           "followups": [
             "Why does a split change no dollar amounts?",
-            "Where is treasury stock shown in equity?",
-            "What makes shares issued go down?"
+            "Do treasury shares receive a stock dividend?",
+            "Which transactions reduce shares issued?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps": 1,
-        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters": 2
+        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps": 2,
+        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters": 3,
+        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "9c0166121a5e",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In a stock dividend, a company gives its owners more shares and no cash. Nothing leaves the building, so the owners together have just what they had before, cut into more pieces.\n\nThe books still record it, by moving an amount out of kept profits and into paid-in capital. The size of the move depends on the size of the dividend. With a small one, owners tend to think of the new shares as worth their market price, so the full market value moves. With a large one, the share price clearly drops, so only the small legal amount printed on the shares, par, moves.",
+          "id": "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A stock dividend gives owners more shares and nothing else, so it can only move amounts around within equity. What changes with size is how much moves and where it lands.\n\n**Small dividend.** The usual dividing line is about 20% to 25% of the shares outstanding, and anything below it is small. A few extra shares hardly affect the market price, so owners tend to see them as worth their market value. The full fair value leaves retained earnings. Common stock takes the par value, and additional paid-in capital (APIC) takes the rest.\n\n**Large dividend.** So many new shares push the price down, much as a split would. Market value is no longer a sensible measure of what owners received. Only par moves, from retained earnings to common stock. APIC does not change, because nothing is recorded above par.\n\n**What stays the same.** Total equity, assets, liabilities, and net income. In the Total column, the row adds to zero.\n\n**What to compare it with.**\n\n- A **cash dividend** lowers retained earnings and total equity, because assets leave.\n- A **stock split** changes no column at all. The number of shares goes up, and par per share goes down.\n\nThe shares used are those outstanding, since treasury shares receive nothing.\n\nA trap to watch for is a 40% or 50% stock dividend with a tempting market price in the facts. The price is there to be ignored. Work out the percentage first.",
           "followups": [
-            "What percentage separates small from large?",
-            "How does a stock split differ?",
-            "Do treasury shares receive a stock dividend?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-example.v1",
-          "preset": "card-example",
-          "text": "Cub Co. has 100,000 shares of $1 par stock outstanding, trading at $15.\n\n**A 10% stock dividend** is small: 10,000 new shares at fair value, $150,000. Retained earnings falls by $150,000, common stock rises by $10,000, and APIC rises by $140,000.\n\n**A 50% stock dividend** is large: 50,000 new shares at par, $50,000. Retained earnings falls by $50,000, and common stock rises by $50,000. APIC does not move.\n\nThe smaller dividend moves three times as much out of retained earnings. In both cases, the changes add up to zero, so the Total column shows nothing.",
-          "followups": [
-            "What journal entries record these two?",
-            "What if Cub had paid a $1 cash dividend?",
-            "What if the stock split two for one instead?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A stock dividend can feel like a payout, but the company is no poorer and the owners no richer. If the statement showed total equity falling, shareholders would think that value had left. If it showed nothing at all, they could not see that some past profits have been locked into paid-in capital.\n\nMixing up the two measures can be costly. Recording a large stock dividend at market value would take far too much out of retained earnings, and in many states that balance limits the cash dividends a company may pay. Owners could be told that there is no room for a dividend when there is.",
-          "followups": [
+            "How is a stock split shown in the statement?",
             "When is retained earnings reduced for a dividend?",
-            "What happens to par value in a split?",
-            "Why does APIC stay the same in a large one?"
+            "How do property dividends affect equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. has 100,000 shares of $1 par stock outstanding, trading at $15.\n\n**A 10% stock dividend is small.** Cub issues 10,000 shares and records them at fair value: 10,000 × $15 = $150,000.\n\n- Retained earnings: down $150,000\n- Common stock: up 10,000 × $1 = $10,000\n- APIC: up $140,000\n\n**A 50% stock dividend is large.** Cub issues 50,000 shares and records them at par: 50,000 × $1 = $50,000.\n\n- Retained earnings: down $50,000\n- Common stock: up $50,000\n- APIC: no change\n\nThe smaller dividend takes three times as much out of retained earnings. In both rows, the changes add up to zero.\n\n**Change one fact.** Cub holds 20,000 of its shares in the treasury, so 100,000 are issued and only 80,000 are outstanding. The 10% dividend now covers 8,000 shares. Retained earnings falls by 8,000 × $15 = $120,000, common stock rises by $8,000, and APIC rises by $112,000. Computing it on all issued shares would overstate the row by $30,000.",
+          "followups": [
+            "What journal entry records the 10% dividend?",
+            "What if Cub paid a $1 cash dividend instead?",
+            "What if the stock split two for one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Owners look at retained earnings to judge how much profit is still available to them, and a stock dividend changes that figure without anyone receiving cash.\n\nSuppose Grizzly Inc. has $3,000,000 of retained earnings and declares a 40% stock dividend: 400,000 new shares of $1 par stock, trading at $6. It should record $400,000. The accountant uses the market price and records $2,400,000.\n\n- **Retained earnings** falls to $600,000 instead of $2,600,000.\n- **APIC** rises by $2,000,000 that should not be there.\n- **Total equity** is unchanged, so checking the total finds nothing.\n\nIn many states, the law ties cash dividends to retained earnings. Grizzly's board looks at $600,000 and cancels a planned $1,000,000 cash dividend, though there was room for it. Retired shareholders who count on that income go without, and some sell their shares.\n\nLeaving the dividend out entirely hurts in another way. The share count jumps by 400,000 with no explanation, and earnings per share falls. Owners would not know whether new investors had come in or whether they themselves held more shares of the same company.",
+          "followups": [
+            "Why does total equity stay the same?",
+            "What percentage separates small from large?",
+            "How does a stock dividend affect shares outstanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-example": 1,
-        "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-example": 2,
+        "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.stock-dividend-columns.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "bedf19f81001",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In both cases, someone swaps what they hold for common stock. What matters is whether they were already an owner.\n\nA preferred shareholder is an owner with a different kind of ticket. Trading it in moves money from one owners' pile to another, and the owners' total stays the same. A bondholder is not an owner at all. The company owes them money. When they trade the debt for stock, the company no longer has to repay it, so what the lenders had now belongs on the owners' side. No cash moves in either swap.",
+          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Total equity changes only if something crosses the line between equity and the rest of the balance sheet. A preferred shareholder is already on the equity side. A bondholder is not.\n\n**Preferred stock converts.** The carrying amount, par plus any additional paid-in capital (APIC) from issuing the preferred stock, leaves the preferred columns. The same amount enters common stock and APIC. The row in the statement adds to zero.\n\n**Bonds convert on their original terms.** The company no longer owes the debt. Its carrying amount moves from liabilities into common stock and APIC, so total equity rises by that amount. Carrying amount means face value less any unamortized discount, or plus any unamortized premium. The market price of the stock is not used.\n\n**No gain or loss.** Neither conversion touches net income. The holders are using a right they had from the start, so the company has not made or lost anything.\n\n**No cash.** Both are left out of the body of the statement of cash flows. Swapping debt or preferred stock for common stock is still a real change in financing, so it is disclosed as a noncash activity.\n\n**A close relative.** Retiring treasury stock also moves amounts between equity columns and leaves the total alone.\n\nOn the exam, watch for bonds with a discount or premium. Using the face amount instead of the carrying amount is the usual wrong answer.",
           "followups": [
-            "What amount is used in each conversion?",
-            "Is there a gain or loss on either one?",
-            "Where are these conversions disclosed?"
+            "How does retiring treasury stock move between columns?",
+            "What other noncash activities are disclosed?",
+            "What happens to interest expense after bonds convert?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-example.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. issues 10,000 shares of $1 par common stock in each case.\n\n**Preferred stock carried at $120,000 converts.** Preferred stock and its APIC fall by $120,000. Common stock rises by $10,000 and APIC by $110,000. Total equity: **no change**.\n\n**Bonds with a face of $120,000 and an unamortized premium of $5,000 convert.** The carrying amount is $125,000, so common stock rises by $10,000 and APIC by $115,000. Total equity rises by **$125,000**, and liabilities fall by $125,000.\n\nThe common stock column looks the same both times. The difference is where the money came from: another equity column or a liability.",
+          "text": "Kodiak Co. issues 10,000 shares of $1 par common stock in each case.\n\n**Preferred stock carried at $120,000 converts.** Preferred stock and its APIC fall by $120,000. Common stock rises by $10,000 and APIC by $110,000. Total equity: **no change**.\n\n**Bonds convert instead.** Their face is $120,000, with an unamortized premium of $5,000, so the carrying amount is $125,000:\n\n```journal\nDr. Bonds payable[l] 120,000\nDr. Premium on bonds payable[l] 5,000\nCr. Common stock[e] 10,000\nCr. Additional paid-in capital[e] 115,000\n```\n\nTotal equity rises by **$125,000**, and liabilities fall by the same amount.\n\n**Change one fact.** The bonds have an unamortized discount of $5,000 instead. Their carrying amount is $120,000 - $5,000 = $115,000, so APIC rises by $105,000 and total equity by $115,000. The number of shares, the par value, and the face of the bonds are all the same as before. The amount that enters equity follows what the bonds were carried at, not what they promised to repay.",
           "followups": [
-            "What if the bonds had a discount instead?",
-            "What if the holders were offered extra shares?",
-            "Why is the stock's market price not used?"
+            "Why is the stock's market price not used?",
+            "How does each conversion affect the debt-to-equity ratio?",
+            "Where would Kodiak disclose the bond conversion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company with too much debt can improve its balance sheet by having bonds converted. Lenders watching debt-to-equity will see both halves of the ratio improve, and shareholders should see why: new shares now split the profits. Reporting it as a shuffle within equity would hide that liabilities fell.\n\nTreating a preferred conversion like a bond conversion is wrong the other way. Total equity would be overstated by the full amount, as if owners had put in new money. And since neither swap uses cash, a reader who looks only at the statement of cash flows itself will miss both unless the noncash disclosure is there.",
+          "text": "Both conversions end with the same new shares, but they say different things about the company's debts, and creditors need to know which happened.\n\nSuppose Polar Inc. has $8,000,000 of liabilities and $4,000,000 of equity. Holders of $2,000,000 of bonds convert.\n\n- **Correctly reported:** liabilities are $6,000,000 and equity is $6,000,000. Debt to equity falls from 2.0 to 1.0.\n- **Reported as a shuffle within equity:** the bonds seem to be outstanding still, or the balance sheet does not balance.\n\nA bank that lends only when the ratio is 1.5 or less would turn Polar away because of an error in one row.\n\nThe opposite mistake flatters the company. If $2,000,000 of preferred stock converts and the statement shows equity rising by $2,000,000, it looks as if owners had put in new money. A lender could rely on a cushion that is $2,000,000 too large.\n\nExisting shareholders have an interest too. In both cases, more common shares now divide the profits. And since no cash moved, someone who reads only the main body of the statement of cash flows would never learn why their share of the company became smaller. The noncash disclosure tells them.",
           "followups": [
-            "How does retiring treasury stock affect total equity?",
+            "Which columns change when treasury stock is reissued?",
             "What is a noncash financing activity?",
-            "Which columns change when treasury stock is reissued?"
+            "What changes shares outstanding besides conversions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-example": 1,
-        "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-example": 2,
+        "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "b37f6eaf0440",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask of each event, \"Did the owners as a group end up with more or less?\" Profit gives them more. An OCI loss, a buyback, and a cash dividend leave them with less, because value has gone down or cash has gone out the door.\n\nA stock dividend does neither. The company prints more shares and hands them to the people who already own it. It is like cutting a pizza into more slices: everyone has more pieces, but the pizza is the same size. So its $30,000 moves from one part of equity to another and never touches the total.",
+          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For each event, ask whether the owners as a group ended up with more or less. If they did, the total changes. If something only moved from one part of equity to another, it does not.\n\n- **Net income, up $80,000.** The business earned it, through retained earnings.\n- **OCI loss, down $5,000.** It is not in net income, but it still lowers equity, through accumulated other comprehensive income (AOCI).\n- **Treasury stock, down $20,000.** Cash went to the owners who sold their shares. The cost is a deduction in equity.\n- **Cash dividends, down $15,000.** Assets go to the owners. The reduction comes when the dividend is declared, because the company owes the money from then on.\n- **Stock dividend, no effect on the total.** Retained earnings falls by $30,000, and common stock and additional paid-in capital rise by $30,000.\n\nA stock split would not change the total either, and it would not move anything between columns.\n\nThe answer can be checked against the balance sheet, where assets less liabilities must also be $540,000.\n\nIt helps to sort the events into two groups. Net income and OCI together are comprehensive income, here $75,000: what the company earned or lost with everyone except its owners. The buyback and the cash dividends are dealings with the owners, here $35,000 paid out. The change in equity is $75,000 - $35,000 = $40,000.",
           "followups": [
-            "What is ending retained earnings here?",
-            "What if some treasury stock were resold?",
-            "What if the dividends were declared but not yet paid?"
+            "What is ending retained earnings in this case?",
+            "How would reissuing treasury stock change the total?",
+            "How do I check the statement in both directions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the opening total.** $500,000.\n2. **Add what raises it.** Net income: $500,000 + $80,000 = $580,000.\n3. **Subtract what lowers it.** OCI loss $5,000, treasury stock $20,000, and cash dividends $15,000 come to $40,000: $580,000 - $40,000 = **$540,000**.\n4. **Leave out the stock dividend.** Retained earnings falls by $30,000 and paid-in capital rises by $30,000, for a net effect of zero.\n\nThe common slip is to subtract the stock dividend and get $510,000, because the word \"dividend\" sounds like a payout. Another is to skip the OCI loss since it is not in net income. It still reduces equity, through AOCI.",
+          "text": "1. **Start with the opening total.** $500,000.\n2. **Add net income.** $500,000 + $80,000 = $580,000.\n3. **Subtract the OCI loss.** $580,000 - $5,000 = $575,000. It reduces equity even though it is not in net income.\n4. **Subtract the treasury stock.** $575,000 - $20,000 = $555,000.\n5. **Subtract the cash dividends.** $555,000 - $15,000 = **$540,000**.\n6. **Leave out the stock dividend.** Retained earnings falls by $30,000 and paid-in capital rises by $30,000, for a net effect of zero.\n\nThe usual mistake is to subtract the stock dividend and get **$510,000**, because the word \"dividend\" sounds like a payout. Nothing was paid out. The owners received more shares of the same company.\n\nTwo other mistakes give answers that are too high. Skipping the OCI loss gives $545,000. Treating the treasury stock as an investment, which belongs among the assets, gives $560,000.",
           "followups": [
             "What if the company also issued $40,000 of stock?",
-            "How would a stock split affect the total?",
-            "Which columns does each item belong in?"
+            "Which column does each item belong in?",
+            "How would a net loss change the steps?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-matters.v2",
           "preset": "card-matters",
-          "text": "Total equity is the owners' cushion, the amount by which assets exceed debts. Subtracting the stock dividend would report $510,000, a cushion $30,000 thinner than it is. A bank with a limit on debt-to-equity could think that the company had broken its agreement.\n\nAn error here also shows up at once, because the total has to match the balance sheet, where assets less liabilities is $540,000. A preparer who gets $510,000 may be tempted to \"find\" $30,000 somewhere to make it fit. Knowing which events never reach the total points straight to the real mistake.",
+          "text": "Total equity is the owners' cushion, the amount by which assets exceed debts. Lenders measure their risk against it, so it matters which events reach it.\n\nSuppose Sloth Bear Co. has liabilities of $1,050,000 and true equity of $540,000. Its loan agreement says that debt may not exceed twice equity, or $1,080,000, so it complies.\n\nThe bookkeeper subtracts a $30,000 stock dividend from the total and reports $510,000. Now the limit seems to be $1,020,000, and Sloth Bear appears to have broken the agreement. The bank may raise the interest rate or demand repayment, and managers may sell assets quickly to bring debt down. The owners lose money over an event that cost the company nothing.\n\nThe opposite error is just as harmful. If the bookkeeper left out a $20,000 buyback, equity would look larger than it is, and a lender would count on cash that has already gone to former shareholders.\n\nThe balance sheet gives a warning in both cases, because assets less liabilities will not match. The danger is a preparer who adds a line to make them agree. Someone who knows that a stock dividend never reaches the total will go straight to the real mistake.",
           "followups": [
-            "How do I check the statement in both directions?",
-            "What was comprehensive income this year?",
-            "Which transactions with owners raise equity?"
+            "Which transactions with owners increase equity?",
+            "Why is a dividend deducted before it is paid?",
+            "What does the AOCI column contain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps": 1,
-        "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps": 2,
+        "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "1e983a5e9115",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Retained earnings is the profit a company has made over its life and not given back to its owners. Each year, add what it earned and take away what it promised to hand out.\n\n\"Promised\" is the key. When the board declares a $25,000 dividend, the owners are owed that money from that moment, even if $5,000 of it will be paid next month. The stock dividend counts too. No cash is involved, but the company has chosen to turn $10,000 of kept profits into permanent capital, so that amount is no longer in this account.",
+          "id": "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Retained earnings is the profit the company has kept since it began. Each year it grows by net income and shrinks by what the board has decided to distribute.\n\n**Net income, up $90,000.** Only net income goes here. Other comprehensive income has its own column.\n\n**Cash dividends, down $25,000.** The date of declaration controls. From that day, the company owes its shareholders the money, so the amount moves out of retained earnings and into dividends payable. Paying $20,000 later settles part of that liability. It uses cash and has no further effect on retained earnings. The unpaid $5,000 is a current liability at year-end.\n\n**Stock dividend, down $10,000.** No cash is involved, but the company has chosen to turn that much of its kept profits into paid-in capital. Total equity stays the same, and this column does not.\n\n**What else can appear.** Correcting an error in earlier statements changes the **opening** balance, net of tax. A shortfall on reissuing treasury stock can also be charged here, if there is not enough paid-in capital to absorb it. Buying treasury stock does not touch this column.\n\nAn exam question may give two dividend figures, declared and paid, to see which you choose. Find out which statement you are preparing. Retained earnings uses declared, and the statement of cash flows uses paid.",
           "followups": [
-            "Where does the unpaid $5,000 appear?",
-            "Does the stock dividend change total equity?",
-            "What if there were a net loss?"
+            "How is a prior period adjustment presented?",
+            "Do property dividends reduce retained earnings?",
+            "Which stock dividends are recorded at fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-steps.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Begin with the opening balance.** $300,000.\n2. **Add net income.** $300,000 + $90,000 = $390,000.\n3. **Subtract cash dividends declared.** $390,000 - $25,000 = $365,000.\n4. **Subtract the stock dividend.** $365,000 - $10,000 = **$355,000**.\n\nThe $20,000 paid belongs in the statement of cash flows. The other $5,000 is in dividends payable at year-end.\n\nEach distractor has its own wrong answer. Using dividends paid gives $360,000. Leaving out the stock dividend gives $365,000. Doing both gives $370,000. If your answer is one of these, you know which step went missing.",
+          "text": "1. **Begin with the opening balance.** $300,000. No error correction is mentioned, so it needs no adjustment.\n2. **Add net income.** $300,000 + $90,000 = $390,000.\n3. **Subtract cash dividends declared.** $390,000 - $25,000 = $365,000. The $20,000 paid goes in the statement of cash flows.\n4. **Subtract the stock dividend.** $365,000 - $10,000 = **$355,000**.\n5. **Account for the difference.** $25,000 declared - $20,000 paid = $5,000, which is in dividends payable at year-end.\n\nEach mistake has its own wrong answer, which helps you find the missing step:\n\n- Using dividends paid gives $390,000 - $20,000 - $10,000 = **$360,000**. This is the most common one.\n- Leaving out the stock dividend gives $365,000.\n- Doing both gives $370,000.\n- Subtracting both the declared and the paid amounts gives $335,000, which counts the same dividend twice.",
           "followups": [
             "What if last year's dividends were paid this year?",
-            "How would an error correction fit in?",
-            "Where does OCI go?"
+            "How would an error found this year fit in?",
+            "What if there were a net loss of $90,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-matters.v2",
           "preset": "card-matters",
-          "text": "Using the $20,000 paid would overstate retained earnings by $5,000 and leave out a debt of $5,000 to the company's own shareholders. Someone comparing the equity statement with the balance sheet would find that the two do not agree.\n\nThe rule also stops a company from picking its year. If payment were what counted, a board could declare a large dividend in December, pay it in January, and show year-end retained earnings as if nothing had been promised. A lender whose agreement limits dividends would learn too late that the money was already committed.",
+          "text": "A dividend becomes a debt when the board declares it, and the timing rule makes sure that readers see the debt.\n\nSuppose Bear Co. declares a $600,000 dividend on December 20 and pays it on January 15. Someone waits for the payment before recording anything.\n\n- **Retained earnings** at December 31 is overstated by $600,000.\n- **Current liabilities** leave out $600,000 owed to shareholders.\n- **Working capital** looks $600,000 better than it is.\n\nA bank studies the year-end statements in early January and approves a loan. It sees plenty of cash and few near-term debts. On January 15, $600,000 of that cash leaves. The bank has lent to a weaker company than the one it examined, and it had no way of knowing.\n\nIf payment were what counted, a board could also choose the year that shows the reduction simply by choosing when to send the checks. Using the declaration date removes that choice.\n\nThe column is also a history. Someone who adds the declared dividends over the years can see how much of the company's profit has gone to owners. Mixing in payments would count some dividends in the wrong year and make a steady policy look erratic.",
           "followups": [
-            "What effect does paying a dividend have?",
-            "Do property dividends reduce retained earnings?",
-            "What else changes the opening balance?"
+            "What effect does paying a declared dividend have?",
+            "What besides an error changes the opening balance?",
+            "How do declared dividends tie to the cash flow statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-steps": 1,
-        "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-steps": 2,
+        "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.ending-retained-earnings.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "dcf84521a60d",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Change the opening balance only when past reporting no longer stands. An error made it wrong. A new accounting principle generally means redoing old years so they compare. When an estimate changes, such as a truck lasting longer, the old one was fair at the time, so only current and future years change.",
+          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The opening balance is adjusted only when earlier years have to be reported differently. The three kinds of change differ in what they say about the past.\n\n**An error: the past was wrong.** The company misused facts it had, made a mathematical mistake, or misapplied GAAP. The earlier statements are restated, and the effect on years before those shown goes to opening retained earnings, net of tax.\n\n**A change in principle: the past was right under the old method.** The company moves from one acceptable method to another, such as from average cost to FIFO. Earlier years are generally redone under the new method so that all years can be compared. That changes the opening balance too.\n\n**A change in estimate: the past was a fair judgment.** New information arrives, such as evidence that a machine will last longer. The earlier figure was reasonable when it was made, so it stands. The new estimate affects this year and later ones, through net income.\n\n**Two cases that look like one thing and are another.** A change in depreciation method sounds like a principle, but it is treated as a change in estimate, so it is prospective. Moving from a method that GAAP does not allow to one that it does is an error correction.\n\nA third, rarer change also adjusts opening balances: a change in the reporting entity, where all years are restated for the new group of companies.\n\nOn the exam, name the change before you compute anything.",
           "followups": [
-            "What about a change in depreciation method?",
-            "Is the adjustment shown net of tax?",
-            "Which period's opening balance is adjusted?"
+            "Which period's opening balance is adjusted in comparative statements?",
+            "How is a restated opening balance presented?",
+            "Where do errors in years shown get corrected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example.v2",
+          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. presents only Year 3, with a 25% tax rate.\n\n- **Error:** $16,000 of Year 1 rent was never recorded. Opening retained earnings falls $16,000 × 75% = $12,000.\n- **Change in principle:** average cost to FIFO. Recompute earlier years and adjust the opening balance for the after-tax effect.\n- **Change in estimate:** trucks now last eight years, not five. The opening balance stays; depreciation falls from Year 3 on.",
+          "text": "Grizzly Inc. presents only Year 3, with a 25% tax rate, and three things come up.\n\n1. **Error.** $16,000 of Year 1 rent was never recorded. Opening retained earnings falls by $16,000 × 75% = **$12,000**.\n2. **Change in principle.** Grizzly moves from average cost to FIFO. Under FIFO, its income before Year 3 would have been $40,000 higher in total. Opening retained earnings rises by $40,000 × 75% = **$30,000**.\n3. **Change in estimate.** Trucks that cost $100,000 at the start of Year 1 were expected to last five years and will now last eight. Their book value is $100,000 - $40,000 = $60,000, spread over the six years left. The opening balance does **not** change. Depreciation falls from $20,000 to $10,000 a year, starting in Year 3.\n\nTogether, opening retained earnings rises by $30,000 - $12,000 = $18,000.\n\n**Change one fact.** The trucks were always known to have an eight-year life, and someone typed \"five\" by mistake. That is an error, not a new estimate. Depreciation of $20,000 a year should have been $12,500, so opening retained earnings rises by $15,000 × 75% = $11,250.",
           "followups": [
             "What if Year 2 were presented as well?",
-            "What entry corrects the unrecorded rent?",
-            "How is the new truck depreciation computed?"
+            "How would a change in depreciation method be handled?",
+            "What entry corrects the unrecorded rent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters.v2",
           "preset": "card-matters",
-          "text": "If companies could send estimate changes back to opening retained earnings, bad news would never reach net income. A company that had guessed too low on warranty costs could charge the shortfall to the past, and investors would see a clean income statement year after year.\n\nRunning a real error through this year's income is just as misleading. This year's profit would take a hit that belongs to an earlier one, and the earlier statements, which people relied on, would never be marked as wrong. A change in the opening balance is a flag: it tells readers that something they were shown before has been revised.",
+          "text": "The rule decides whether a cost shows up in a year's profit or passes quietly through equity. Managers would often prefer the second.\n\nSuppose Koala Co. set its warranty estimate too low, and in Year 3 it learns that claims will cost $400,000 more than expected. That is a change in estimate, so Year 3's income should bear it. Koala charges it to opening retained earnings instead, as if it were an old error.\n\n- **Year 3 net income** is overstated by $400,000 before tax.\n- **Total equity** is right, so the balance sheet raises no alarm.\n\nAn investor sees a clean year and buys the shares. If Koala does this every time an estimate goes bad, its income statement never shows the true cost of its warranties, and the investor keeps overpaying.\n\nThe reverse also harms readers. If a real error from Year 1 is run through Year 3's income, Year 3 looks worse than it was. And nobody is told that the Year 1 statements, which a lender may have used, were wrong.\n\nAn adjusted opening balance is a signal that something shown before has been revised. It keeps its meaning only if it is saved for errors and changes that rewrite earlier years.",
           "followups": [
-            "Where is a prior period adjustment shown?",
             "What is a change in reporting entity?",
-            "Which changes in principle are not retrospective?"
+            "Is the opening adjustment shown net of tax?",
+            "What does accounted for prospectively mean?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-plain": 2,
-        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example": 2,
-        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example": 3,
+        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "05d58ba1db77",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company is showing two years side by side, and it has found mistakes in two years. Each mistake is fixed where the reader can see it, if possible.\n\nYear 2 is on the page, so its mistake is fixed right there: Year 2's profit is lowered. Year 1 is not on the page, so there is nowhere to fix it directly. Its effect is folded into the starting point of the story, the balance at the beginning of Year 2. After that, everything flows forward correctly on its own, and Year 3 opens with the right number without any more help.",
+          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each error is corrected in the place where the reader can see its year. If the year is shown, fix it there. If it is not, fix the starting balance.\n\n**Year 2 is shown.** Its income statement is on the page, so the expense is raised by $8,000 and net income falls by $6,000 after tax. The Year 2 column is labeled as restated.\n\n**Year 1 is not shown.** There is no income statement in which to fix it. Its effect is already buried in the balance that Year 2 starts from. So the January 1, Year 2, balance is shown as previously reported, then reduced by $15,000, then as restated.\n\n**Year 3 needs nothing extra.** It opens with whatever Year 2 ends with. Both corrections are already in that figure, so the opening balance for Year 3 is $21,000 lower than first reported. A second adjustment there would count the errors twice.\n\n**Why after tax?** The missed expenses would have lowered taxable income as well as pretax income. At 25%, each dollar of expense costs the company 75 cents of net income.\n\n**The number of years shown decides the split.**\n\n- Years 2 and 3 shown: $15,000 to the opening balance, $6,000 in Year 2.\n- Only Year 3 shown: all $21,000 to the January 1, Year 3, balance.\n- Years 1 to 3 shown: nothing to an opening balance. Each error is fixed in its own year.\n\nSo on the exam, look first for how many years are presented.",
           "followups": [
-            "Why are the corrections net of tax?",
-            "What if only Year 3 were presented?",
-            "What happens if Year 1 were presented too?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps.v2",
-          "preset": "card-steps",
-          "text": "1. **Find the earliest year presented:** Year 2.\n2. **Year 1 error, net of tax:** $20,000 × (1 - 25%) = **$15,000**. Reduce January 1, Year 2, retained earnings.\n3. **Year 2 error, net of tax:** $8,000 × 75% = **$6,000**. Restate Year 2 net income down.\n4. **Check.** Year 3 opens $15,000 + $6,000 = $21,000 lower.\n\nDo not also adjust January 1, Year 3, which counts both errors twice.",
-          "followups": [
-            "How is the restated opening balance presented?",
-            "What if the expense had been overstated?",
-            "What accounts change besides retained earnings?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Readers use side-by-side years to see a trend. If the $8,000 were charged to the opening balance instead of Year 2, Year 2's profit would stay $6,000 too high, and Year 3 would look like a drop that never happened. If both errors were charged to Year 3, its profit would take the blame for two earlier years.\n\nPutting each correction where it belongs gives investors a fair comparison and one clear notice that earlier numbers were wrong. Adjusting twice would undo the repair: retained earnings would go from $21,000 too high to $21,000 too low.",
-          "followups": [
-            "What is a prior period adjustment?",
             "Would a change in estimate be handled this way?",
-            "How is a change in principle shown in comparative statements?"
+            "How is a change in principle shown in comparative statements?",
+            "What is a prior period adjustment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Find the earliest year presented.** Year 2. Errors from before it go to its opening balance.\n2. **Find the after-tax rate.** 100% - 25% = 75%.\n3. **Year 1 error.** $20,000 × 75% = **$15,000**. Reduce January 1, Year 2, retained earnings.\n4. **Year 2 error.** $8,000 × 75% = **$6,000**. Restate Year 2 net income down.\n5. **See what Year 3 starts with.** $15,000 + $6,000 = $21,000 lower than first reported. This follows from steps 3 and 4 and needs no adjustment of its own.\n\nThe usual mistake is to put both errors in the opening balance: $28,000 × 75% = **$21,000** at January 1, Year 2. That is the answer when Year 3 is presented alone, at January 1, Year 3. Here it would leave Year 2's net income $6,000 too high.\n\nAnother is to forget the tax and use $20,000 and $8,000. A third makes a further $21,000 adjustment at January 1, Year 3, which corrects everything twice.",
+          "followups": [
+            "What if Year 1 were presented too?",
+            "What if the expenses had been overstated?",
+            "How is the restated opening balance laid out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Companies show several years together so that readers can see a trend, and a correction in the wrong place creates a trend that never happened.\n\nSuppose Kodiak Co. earned $500,000 in Year 2 and $500,000 in Year 3, as first computed. It then finds that Year 2 left out $80,000 of expense, or $60,000 after tax.\n\n- **Fixed in Year 2:** income is $440,000, then $500,000. The business improved.\n- **Charged to Year 3:** income is $500,000, then $440,000. The business seems to be slipping.\n- **Charged to the opening balance:** income is $500,000 in both years, and the bad news from Year 2 appears nowhere in income.\n\nA buyer negotiating for the company reads the second version and lowers the offer, when the true direction was up. With the third version, a buyer pays too much, because Year 2's costs are hidden.\n\nThe people who relied on the original statements have a stake too. A lender that approved a loan on Year 2's $500,000 needs to be told that the figure was wrong. A column marked as restated says so plainly. An extra charge in Year 3 leaves the lender thinking that its earlier information was sound.",
+          "followups": [
+            "Which kinds of change adjust an opening balance?",
+            "Why are corrections shown net of tax?",
+            "What happens to Year 3 when Year 2 is restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps": 2,
-        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps": 3,
+        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "d192c9178bce",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Outside investors own 30% of the subsidiary. So their balance goes up by 30% of its income and OCI and down by 30% of its dividends. The other 70% of the dividends goes to the parent, which does not touch their share.",
+          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The noncontrolling interest is the outside owners' stake in the subsidiary, so it moves by 30% of whatever changes the subsidiary's own equity.\n\n**Net income, up $15,000.** Consolidated statements include all of the subsidiary's income, though the parent owns only 70%. The outsiders' 30% is credited to their column.\n\n**OCI, up $3,000.** Other comprehensive income is shared in the same proportion. It is easy to forget because it is not in net income.\n\n**Dividends, down $6,000.** Of the $20,000 paid, $6,000 went to the outside owners. That cash left the group, so their stake is smaller. The other $14,000 went from the subsidiary to the parent. Within the group, it only moved from one pocket to another, and consolidation eliminates it.\n\n**Where it is shown.** In equity, in a column of its own, apart from the parent's equity. It is not a liability, because the group has no duty to pay the outside owners back.\n\n**What is on the other side.** The parent's 70% of income, $35,000, goes to the parent's retained earnings. That is why the retained earnings column of a consolidated statement shows only net income attributable to the parent.\n\nIf the subsidiary had a loss, the outsiders would bear 30% of it, and their balance would fall.\n\nAn exam question may give the total dividends, or only the part paid to outsiders. Read which one it is before you multiply by 30%.",
           "followups": [
-            "Where is noncontrolling interest shown on the balance sheet?",
-            "What happens if the subsidiary has a loss?",
-            "How is the parent's 70% reported?"
+            "What does net income attributable to the parent mean?",
+            "How does the equity statement tie to consolidated net income?",
+            "Which statement shows total OCI for the group?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Share of net income.** $50,000 × 30% = $15,000, added.\n2. **Share of OCI.** $10,000 × 30% = $3,000, added.\n3. **Share of dividends.** $20,000 × 30% = $6,000, subtracted.\n4. **Roll the balance forward.** $60,000 + $15,000 + $3,000 - $6,000 = **$72,000**.\n\nThe slip is to subtract the full $20,000 of dividends, which gives $58,000. Of that, $14,000 went to the parent and is eliminated in consolidation. Only the $6,000 paid to the outside owners leaves the group. The other slip is to skip the OCI, which gives $69,000.",
+          "text": "1. **Share of net income.** $50,000 × 30% = $15,000, added.\n2. **Share of OCI.** $10,000 × 30% = $3,000, added.\n3. **Share of dividends.** $20,000 × 30% = $6,000, subtracted.\n4. **Roll the balance forward.** $60,000 + $15,000 + $3,000 - $6,000 = **$72,000**.\n5. **Check in one step.** The subsidiary's own equity rose by $50,000 + $10,000 - $20,000 = $40,000, and 30% of that is $12,000. $60,000 + $12,000 = $72,000.\n\nThe usual mistake is to subtract all $20,000 of dividends, which gives **$58,000**. Of that, $14,000 went to the parent and is eliminated in consolidation. Only the $6,000 paid to outside owners leaves the group.\n\nAnother is to skip the OCI, which gives $69,000. A third applies 70%, the parent's share, instead of 30%.",
           "followups": [
             "What if the subsidiary paid no dividends?",
-            "How much net income goes to the parent?",
-            "What if OCI were a $10,000 loss?"
+            "What if the subsidiary had a $50,000 net loss?",
+            "How much of the net income belongs to the parent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-matters.v2",
           "preset": "card-matters",
-          "text": "Outside owners need to see what part of the group is theirs. If their column absorbed the whole $20,000 dividend, it would show $58,000 instead of $72,000, and $14,000 of their stake would seem to have vanished, although they were never paid it.\n\nThe parent's shareholders are affected too. Leave out the outsiders' share of income, and all $50,000 would appear to belong to the parent. An investor would then think that each of the parent's shares had more profit behind it than it did. A separate column keeps the two groups of owners from being credited with each other's money.",
+          "text": "A consolidated group reports all of the subsidiary's income, so readers need to see how much of it belongs to someone else.\n\nSuppose Polar Inc. owns 60% of a subsidiary that earned $2,000,000. Polar earned $1,000,000 by itself. If the outsiders' share is ignored, all $3,000,000 appears to belong to Polar's shareholders. Their real share is $1,000,000 + 60% × $2,000,000 = $2,200,000.\n\n- **Retained earnings** is overstated by $800,000.\n- **Noncontrolling interest** is understated by $800,000.\n- **Total equity** is unchanged, so the balance sheet still balances.\n\nAn investor divides $3,000,000 by Polar's shares and pays for earnings that belong to other people. The price is about 36% higher than the parent's earnings support.\n\nThe outside owners are harmed as well. They use this column to follow their stake in a company that they do not control. If the group also charged them with dividends paid to the parent, the balance would shrink for money they never received. An outside owner who wants to sell would start from a figure that is too low.\n\nA separate column, moved by the right percentage of each item, protects both groups.",
           "followups": [
             "Is noncontrolling interest a liability or equity?",
-            "What does \"attributable to the parent\" mean?",
-            "Why are dividends to the parent eliminated?"
+            "Why are dividends to the parent eliminated?",
+            "What other columns appear in a consolidated equity statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-plain": 2,
-        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps": 1,
-        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps": 2,
+        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "d0ba79ca8ec2",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The equity statement is a bridge. One end stands on this year's results, and the other on the year-end balance sheet. If the bridge is built correctly, both ends fit.\n\nSo the profit it shows has to be the same profit the income statement shows. The other gains and losses have to match the statement that reports those. And whatever it ends with has to be what the balance sheet says the owners have. None of these are new numbers. Each is the same number, seen again in another place, which makes them an easy way to check the work.",
+          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each tie works because the same amount is reported in two places. The equity statement does not create new figures. It collects results from two statements and passes the ending balances to a third.\n\n**Coming in.**\n\n- Net income arrives from the income statement and goes in the retained earnings column.\n- OCI arrives from the statement of comprehensive income and goes in the column for accumulated other comprehensive income (AOCI).\n\n**Going out.** The bottom row, column by column, becomes the equity section of the balance sheet. Check each column and not only the total, because an amount in the wrong column leaves the total right.\n\n**Across to cash.** Stock sold for cash, treasury stock bought, and dividends paid also appear as financing activities. Dividends **declared** are the exception to watch. They reduce retained earnings at once and reach the statement of cash flows only when they are paid. A stock dividend never reaches it.\n\n**With a noncontrolling interest.** Consolidated net income covers the whole group. The retained earnings column takes only the part attributable to the parent, and the outside owners' part goes to their own column. The same applies to OCI. Together, the columns still account for the group's full amounts.\n\nWhen a tie fails, the size of the difference is the best clue. Look for an item of that amount, such as an OCI gain, an unpaid dividend, or an outside owner's share of income.",
           "followups": [
-            "Which amounts tie to the statement of cash flows?",
-            "Do unpaid dividends appear in both statements?",
-            "Where should I look first when totals disagree?"
+            "What changes the noncontrolling interest column?",
+            "How do the rows and columns of the statement check each other?",
+            "Where should I look first if a set will not tie?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-example.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s equity statement shows net income of $94,000 in the retained earnings column. Its income statement shows $90,000, so the first tie **fails** by $4,000.\n\nThe second tie explains why. The statement of comprehensive income reports a $4,000 unrealized gain on available-for-sale debt securities, but the AOCI column shows no change. Someone put the gain in retained earnings.\n\nTotal equity is still right, because the $4,000 is in equity either way. A check of the total alone would have found nothing. Moving the gain fixes both columns: $90,000 of net income in retained earnings and $4,000 in AOCI.",
+          "text": "Cub Co.'s equity statement shows net income of $94,000 in the retained earnings column. Test the ties:\n\n1. **Net income.** The income statement shows $90,000. The tie **fails** by $4,000.\n2. **OCI.** The statement of comprehensive income shows a $4,000 unrealized gain on available-for-sale bonds. The AOCI column shows no change. This tie fails by $4,000 as well.\n3. **Ending balances.** Total equity agrees with the balance sheet, because the $4,000 is in equity either way.\n\nThe two failures are the same size and point to one mistake: the gain was put in retained earnings. Moving it leaves $90,000 there and $4,000 in AOCI. A check of the total alone would have found nothing.\n\n**Change one fact.** The equity statement shows $90,000, but the statement of cash flows lists $25,000 of dividends, and the retained earnings column shows $30,000. This is not necessarily an error. If Cub declared $30,000 and paid $25,000, both figures are right, and the balance sheet should show $5,000 more in dividends payable. The difference is explained by timing, and the third statement confirms it.",
           "followups": [
-            "Would the balance sheet total have shown the error?",
-            "What if the difference were an unpaid dividend?",
-            "How does the check change with a noncontrolling interest?"
+            "What if the balance sheet showed no dividends payable?",
+            "How does the net income tie change in a consolidated group?",
+            "How would a stock issue tie to cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters.v2",
+          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters.v3",
           "preset": "card-matters",
-          "text": "When these numbers disagree, at least one published statement is wrong, and a reader has no way to tell which. An investor who sees $94,000 of net income in one place and $90,000 in another will doubt every other figure in the report.\n\nThe noncontrolling interest is where honest preparers slip. If the group earned $100,000 and outside owners have $10,000 of it, only $90,000 belongs in retained earnings. Posting the full $100,000 there credits the parent's shareholders with other people's profit, and total equity ends up $10,000 too high if the outsiders' column gets its share as well.",
+          "text": "The ties let anyone with a set of statements test it, and a failed tie means that at least one figure readers rely on is wrong.\n\nSuppose Panda Industries controls a subsidiary with outside owners. The group earned $5,000,000, and $1,000,000 of it belongs to the outsiders. The preparer posts all $5,000,000 to retained earnings and also gives the outsiders' column its $1,000,000.\n\n- **Income added to equity** is $6,000,000, though the group earned only $5,000,000.\n- **Total equity** in the statement is $1,000,000 more than the balance sheet can support.\n\nIf someone checks the ties, the error is found in minutes. Retained earnings should take only net income attributable to the parent, $4,000,000.\n\nIf nobody checks, the statement goes to a bank with the loan application. The loan officer notices that equity is $1,000,000 higher on one page than on another. Even if the correct figure would have been good enough, the officer now has reason to doubt the inventory, the receivables, and everything else in the report. The loan is delayed or refused.\n\nAn auditor uses the same links for the same reason. A set that ties can still contain errors, but a set that does not tie certainly has one.",
           "followups": [
-            "What changes the noncontrolling interest column during the year?",
-            "How do the rows and columns check each other?",
-            "Where do stock issues tie in the cash flow statement?"
+            "Does a set that ties have to be right?",
+            "Which cash flow lines tie to this statement?",
+            "What belongs in each column of the statement?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-example": 1,
-        "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters": 2
+        "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-example": 2,
+        "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters": 3,
+        "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-detail": 1
       }
     }
   ]

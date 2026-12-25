@@ -6,46 +6,47 @@
       "hash": "95a1aff9cc0f",
       "answers": [
         {
-          "id": "bar-working-capital-management.days-ratio-denominators.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A days ratio asks, \"How many days' worth is sitting there?\" To answer, the pile and the daily amount have to be priced the same way.\n\nWhat customers owe is written down at the price they agreed to pay, profit included. So compare it with a day of sales, which includes the same profit. Stock in the warehouse is written down at what it cost, and so is most of what is owed to suppliers. Compare those with a day of cost.\n\nDividing a pile at cost by a day at selling price is like measuring a room in feet and the carpet in meters.",
+          "id": "bar-working-capital-management.days-ratio-denominators.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each balance is divided by a daily amount measured the same way as the balance itself. Otherwise the result is not a number of days.\n\n**Receivables use sales.** A customer owes the selling price, which includes the profit. A day of sales includes the same profit, so the two match.\n\n**Inventory uses cost of goods sold.** Goods sit in the records at what the company paid for them. No profit is added until they are sold. The daily amount leaving the warehouse has to be at cost as well.\n\n**Payables use cost of goods sold.** Most of what a company owes its suppliers is for goods, recorded at their cost. Purchases would be an even closer match, but cost of goods sold is the usual figure and the one that this chapter uses.\n\n**What a mismatch does.** Sales are normally larger than cost of goods sold. Dividing inventory or payables by daily sales therefore gives too few days, and the error grows with the profit margin.\n\n**Which sales?** Only credit sales create receivables. If a question splits sales into cash and credit, use the credit part.\n\nThe same pairing works in reverse when days are turned into dollars. A day of receivables is worth a day of sales. A day of inventory or payables is worth a day of cost of goods sold. On the exam, both daily figures may be given, and one wrong choice comes from using daily sales for all three.",
           "followups": [
-            "How is cost of goods sold per day calculated?",
-            "Should cash sales count in the receivables figure?",
-            "How do these three days combine into one cycle?"
+            "How do these three days combine into one cycle?",
+            "Which of the three is subtracted in the cycle?",
+            "How much cash does one less day of inventory free?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.days-ratio-denominators.card-example.v1",
+          "id": "bar-working-capital-management.days-ratio-denominators.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. sells $7,300,000 a year on credit, and those goods cost it $3,650,000. That is $20,000 of sales a day and $10,000 of cost a day.\n\n- Receivables of $600,000 ÷ $20,000 = 30 days\n- Inventory of $400,000 ÷ $10,000 = 40 days\n- Payables of $300,000 ÷ $10,000 = 30 days\n\nDivide inventory by the $20,000 of sales and you would get 20 days, half the truth. Cub's stock would seem to fly off the shelf when it really sits there for almost six weeks.",
+          "text": "Koala Co. sells $7,300,000 of goods a year, all on credit. They cost $3,650,000. It has receivables of $600,000, inventory of $400,000, and payables of $300,000.\n\n1. **Daily figures.** Sales are $7,300,000 ÷ 365 = $20,000 a day. Cost of goods sold is $3,650,000 ÷ 365 = $10,000 a day.\n2. **Receivables.** $600,000 ÷ $20,000 = **30 days**.\n3. **Inventory.** $400,000 ÷ $10,000 = **40 days**.\n4. **Payables.** $300,000 ÷ $10,000 = **30 days**.\n\nIf inventory were divided by daily sales, it would show 20 days, half the real time that goods sit in the warehouse.\n\n**Change one fact.** Koala raises its prices, so the same goods sell for $10,950,000 a year, or $30,000 a day. The three balances are still the same. Receivables drop to $600,000 ÷ $30,000 = 20 days. Inventory stays at 40 days and payables at 30, because their cost did not change. A price increase says nothing about how fast goods move, and only the right denominator keeps it out of the inventory figure.",
           "followups": [
-            "What is Cub's cash conversion cycle?",
-            "What if only some of Cub's sales were on credit?",
-            "How much is one day of inventory worth here?"
+            "What is Koala's cash conversion cycle?",
+            "How much cash would five fewer inventory days free?",
+            "What if receivables grew faster than sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.days-ratio-denominators.card-matters.v1",
+          "id": "bar-working-capital-management.days-ratio-denominators.card-matters.v2",
           "preset": "card-matters",
-          "text": "The higher the profit margin, the larger the error. A jeweler that marks goods up to three times cost and divides inventory by sales will think it holds 100 days of stock when it holds 300. It keeps buying, the bank keeps lending, and nobody sees that most of a year's purchases are gathering dust until the cash is gone.\n\nIt also breaks comparisons. A lender setting one company's 60 days, worked out from sales, against another's 60 days, worked out from cost, is comparing two different things and may refuse the better borrower.",
+          "text": "With the wrong denominator, slow inventory looks fast, and the company goes on buying goods it cannot sell.\n\nSuppose Bear Co. runs a jewelry store that sells at three times cost. Its sales are $30,000 a day, its cost of goods sold is $10,000 a day, and it holds $3,000,000 of inventory.\n\n- **Divided by daily sales:** $3,000,000 ÷ $30,000 = 100 days.\n- **Divided by daily cost:** $3,000,000 ÷ $10,000 = 300 days.\n\nAn owner who reads 100 days thinks that the stock turns over more than three times a year and orders more. In fact, most of a year's supply is already in the safe. Cash goes into pieces that may go out of style before anyone buys them, and the store borrows to pay its rent.\n\nA lender is misled as well. If it compares this store's 100 days with another jeweler's 200, worked out from cost, it lends to the slower business and turns down the faster one.\n\nThe margin decides how bad the error is. At a small markup, the two methods give similar answers, and the mistake can go unnoticed for years. It then does the most harm in the businesses with the highest margins, where inventory is often the largest asset.",
           "followups": [
-            "What do rising inventory days usually signal?",
-            "How do analysts use these days figures together?",
-            "What is a day of receivables worth in dollars?"
+            "What do rising inventory days suggest?",
+            "What are the risks of holding too little inventory?",
+            "How do more inventory days affect the cash cycle?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.days-ratio-denominators.card-plain": 1,
-        "bar-working-capital-management.days-ratio-denominators.card-example": 1,
-        "bar-working-capital-management.days-ratio-denominators.card-matters": 1
+        "bar-working-capital-management.days-ratio-denominators.card-example": 2,
+        "bar-working-capital-management.days-ratio-denominators.card-matters": 2,
+        "bar-working-capital-management.days-ratio-denominators.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "782603969c93",
       "answers": [
         {
-          "id": "bar-working-capital-management.paying-payables-with-cash.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You have $600 and owe $300. Pay off $100 of it, and you have $500 and owe $200. You are no richer: the difference is $300 both times. But you now have two and a half dollars for each dollar owed, where before you had two.\n\nTaking the same bite from both numbers hurts the smaller one more. Here the debt is the smaller number, so it shrinks by a third while the assets shrink by only a sixth, and the ratio goes up.\n\nIf the company owed more than it had, the assets would be the smaller number, and the ratio would drop.",
+          "id": "bar-working-capital-management.paying-payables-with-cash.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Paying a bill with cash lowers current assets and current liabilities by the same amount. Working capital is a difference, so equal cuts cancel out. The current ratio is a division, so they do not.\n\n**Why this ratio rises.** The $100,000 is a third of the liabilities but only a sixth of the assets. The smaller number shrinks faster. When liabilities are the smaller number, which means a ratio above 1.0, there are more dollars of assets left for each dollar owed.\n\n**When it falls.** If liabilities are larger than assets, the ratio is below 1.0, and the assets are the smaller number. The same payment then lowers the ratio.\n\n**When nothing changes.** At exactly 1.0, both numbers shrink at the same rate, and the ratio stays at 1.0.\n\n**The quick ratio follows its own level.** Cash is a quick asset, so the payment reduces quick assets too. A company can have a current ratio of 2.0 and a quick ratio of 0.9. Paying a supplier then raises the first and lowers the second.\n\n**Not the same as other uses of cash.** Buying inventory with cash leaves current liabilities alone, so the current ratio does not move.\n\nOn the exam, first note whether the ratio is above or below 1.0. That gives you the direction without any arithmetic and usually removes half of the choices.",
           "followups": [
-            "What happens when the ratio is exactly 1.0?",
-            "How does this payment affect the quick ratio?",
-            "What if the company borrowed the $100,000 to pay?"
+            "What does buying inventory on credit do to the ratio?",
+            "Does collecting a receivable change the current ratio?",
+            "Why might a company pay bills early at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.paying-payables-with-cash.card-steps.v1",
+          "id": "bar-working-capital-management.paying-payables-with-cash.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Before.** Working capital is $600,000 - $300,000 = $300,000. The current ratio is $600,000 ÷ $300,000 = 2.0.\n2. **Take the payment off both sides.** Cash falls, so current assets are $500,000. Payables fall, so current liabilities are $200,000.\n3. **After.** Working capital is $500,000 - $200,000 = **$300,000**, unchanged. The current ratio is $500,000 ÷ $200,000 = **2.5**.\n\nIt is easy to assume that both measures must move together. Working capital is a difference, so equal cuts cancel. The ratio is a division, so they do not. Another is to say that the ratio always rises: with $200,000 of assets and $400,000 of liabilities, paying $100,000 takes it from 0.5 to 0.33.",
+          "text": "1. **Start with the figures before payment.** Working capital is $600,000 - $300,000 = $300,000. The current ratio is $600,000 ÷ $300,000 = 2.0.\n2. **Record the payment on both sides.** Cash falls, so current assets are $600,000 - $100,000 = $500,000. Payables fall, so current liabilities are $300,000 - $100,000 = $200,000.\n3. **Compute working capital again.** $500,000 - $200,000 = **$300,000**. It has not changed.\n4. **Compute the ratio again.** $500,000 ÷ $200,000 = **2.5**. It has gone up.\n\nThe usual mistake is to reduce only the liabilities, because the question says that the company \"pays payables\". That gives $600,000 ÷ $200,000 = 3.0 and working capital of $400,000. The cash that made the payment was a current asset, so it has to leave as well. If your working capital changes after a bill is paid with cash, one side of the payment is missing.",
           "followups": [
-            "What if it bought inventory on credit instead?",
-            "What happens to the ratio when receivables are collected?",
-            "How large a payment would bring it to 3.0?"
+            "What if current liabilities had been $800,000?",
+            "How large a payment would raise the ratio to 3.0?",
+            "What if a short-term loan paid the supplier?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.paying-payables-with-cash.card-matters.v1",
+          "id": "bar-working-capital-management.paying-payables-with-cash.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company near a loan covenant can lift its current ratio without improving anything. By paying a stack of supplier bills on the last day of the year, it reports 2.5 in place of 2.0, then builds the bills up again in January. A lender who looks only at the year-end figure is reassured by a number that lasted one day.\n\nThe same move can backfire. A struggling firm whose ratio is already under 1.0 pushes it lower by paying bills, and may break a covenant by doing the right thing. Knowing which side of 1.0 it stands on tells it what to expect.",
+          "text": "A company can improve its current ratio on a chosen day without improving its business, and a reader who knows how will not be fooled.\n\nSuppose Grizzly Inc. has a loan that requires a current ratio of at least 2.2 at year-end. All year, it runs at about 2.0, with $600,000 of current assets and $300,000 of current liabilities. On the last day of December, it pays $100,000 of supplier bills early.\n\n- **Ratio reported:** $500,000 ÷ $200,000 = 2.5. The covenant is met.\n- **Working capital:** $300,000, the same as before.\n- **In January:** the bills build up again, and the ratio returns to about 2.0.\n\nThe bank relies on 2.5 and leaves the loan as it is. It would have asked questions at 2.0. If Grizzly later runs short, the bank finds out that its warning system was switched off for a day each year.\n\nThe same payment works against a weak company. With $400,000 of assets and $500,000 of liabilities, the ratio is 0.8. After a $100,000 payment, it is $300,000 ÷ $400,000 = 0.75. A firm that is already below 1.0 can move closer to breaking a covenant by paying what it owes. Its managers need to know that before they choose the date.",
           "followups": [
-            "How can a lender detect this kind of window dressing?",
-            "What is a covenant on the current ratio?",
-            "Is a high current ratio always good?"
+            "What is a current ratio covenant for?",
+            "What does the quick ratio add here?",
+            "Is a very high current ratio always good?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.paying-payables-with-cash.card-plain": 1,
-        "bar-working-capital-management.paying-payables-with-cash.card-steps": 1,
-        "bar-working-capital-management.paying-payables-with-cash.card-matters": 1
+        "bar-working-capital-management.paying-payables-with-cash.card-steps": 2,
+        "bar-working-capital-management.paying-payables-with-cash.card-matters": 2,
+        "bar-working-capital-management.paying-payables-with-cash.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "ce71096234f0",
       "answers": [
         {
-          "id": "bar-working-capital-management.buying-inventory-with-cash.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company trades one short-term asset for another of the same value. The total has not changed, and neither has what it owes, so any measure built on the total stays put.\n\nThe quick ratio looks at something narrower: what could pay the bills **right now**? Cash can. Goods on a shelf cannot, because someone has to buy them first, and the customer may then take a month to pay. By turning cash into goods, the company has moved money from the \"ready\" pile to the \"not ready\" pile, and the ratio that counts only the ready pile drops.",
+          "id": "bar-working-capital-management.buying-inventory-with-cash.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The purchase exchanges one current asset for another of the same amount. The current ratio does not react because it counts both. The quick ratio reacts because it counts only one of them.\n\n**Working capital and the current ratio.** Cash goes down and inventory goes up by the same number. Total current assets are the same, and current liabilities are not involved. Neither measure has anything to respond to.\n\n**The quick ratio.** Its top line is cash, short-term investments, and receivables. Inventory is left out because it is two steps from cash: someone must buy it, and that customer may then take weeks to pay. When cash becomes inventory, it leaves the top line.\n\n**It always falls,** whatever its level. Only the top of the fraction changes, so there is no need to check whether the ratio is above or below 1.0. That check matters when both parts change, as when a payable is paid.\n\n**If the inventory is bought on credit,** the result is different. Inventory and payables rise together. The current ratio moves toward 1.0: a ratio above 1.0 falls, and one below 1.0 rises. The quick ratio falls, because its bottom line grows while its top line stays put.\n\nOn the exam, \"for cash\" or \"on account\" is the detail that decides the answer, so read for it before you think about the ratios.",
           "followups": [
-            "Which assets count as quick assets?",
-            "What if the inventory were bought on credit?",
-            "What happens to both ratios when the inventory is sold?"
+            "What happens to both ratios when the inventory is sold?",
+            "Why do receivables count as quick assets?",
+            "What does a wide gap between the ratios suggest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.buying-inventory-with-cash.card-example.v1",
+          "id": "bar-working-capital-management.buying-inventory-with-cash.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has $200,000 of cash, $300,000 of receivables, $100,000 of inventory, and $250,000 of current liabilities. It spends $100,000 of cash on inventory.\n\n| | Before | After |\n|---|---:|---:|\n| Current assets | $600,000 | $600,000 |\n| Current ratio | 2.4 | 2.4 |\n| Quick assets | $500,000 | $400,000 |\n| Quick ratio | 2.0 | 1.6 |\n\nWorking capital is $350,000 both times. Someone watching only the current ratio would say that nothing happened, though Grizzly now has half as much cash to meet its bills.",
+          "text": "Grizzly Inc. has $200,000 of cash, $300,000 of receivables, $100,000 of inventory, and $250,000 of current liabilities. It buys $100,000 of inventory for cash.\n\n| | Before | After |\n|---|---:|---:|\n| Current assets | $600,000 | $600,000 |\n| Current ratio | 2.4 | 2.4 |\n| Quick assets | $500,000 | $400,000 |\n| Quick ratio | 2.0 | 1.6 |\n\nWorking capital is $600,000 - $250,000 = $350,000 both times. Only the quick ratio shows that Grizzly has half as much cash to meet its bills.\n\n**Change one fact.** Grizzly buys the goods **on credit**. Cash stays at $200,000, and payables go up instead. Current assets are $700,000 and current liabilities $350,000, so the current ratio falls to 2.0. Quick assets are still $500,000, and the quick ratio falls to $500,000 ÷ $350,000 = about 1.43. Working capital is still $350,000. Buying on credit moved both ratios, while buying for cash moved only one.",
           "followups": [
-            "What if Grizzly sold that inventory at a profit?",
-            "What if it borrowed short term to buy it?",
-            "How low can the quick ratio safely go?"
+            "What if Grizzly sold the goods on credit at a profit?",
+            "Which purchase leaves Grizzly safer in the short run?",
+            "How would the purchase affect days of inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.buying-inventory-with-cash.card-matters.v2",
+          "id": "bar-working-capital-management.buying-inventory-with-cash.card-matters.v3",
           "preset": "card-matters",
-          "text": "A retailer can stock up for the holidays, show the same healthy current ratio as before, and be two weeks from missing payroll. The warning is in the quick ratio, and only someone who computes both will see it.\n\nThe gap between the two ratios tells its own story. When it widens year after year, cash is turning into goods that are not selling. A supplier who checks only the current ratio goes on shipping on credit and joins the line of unpaid creditors, waiting for a clearance sale to bring in whatever it can.",
+          "text": "The current ratio gives no warning when a company turns its cash into goods. Someone who watches only that ratio can miss a cash shortage until a bill cannot be paid.\n\nSuppose Panda Industries has $500,000 of cash, $300,000 of receivables, $400,000 of inventory, and $600,000 of current liabilities. In October, it spends $450,000 of the cash on holiday stock.\n\n- **Current ratio:** $1,200,000 ÷ $600,000 = 2.0, before and after.\n- **Quick ratio:** from $800,000 ÷ $600,000 = 1.33 to $350,000 ÷ $600,000 = about 0.58.\n- **Cash on hand:** $50,000.\n\nThe controller reports \"no change in liquidity\". Two weeks later, a payroll of $120,000 is due, and the stock has not begun to sell. Panda has to ask its bank for an emergency loan, at a rate that reflects the hurry, or pay its staff late.\n\nSuppliers are hurt too. One that approves new credit because the ratio is 2.0 ships more goods to a customer that has $50,000 in the bank.\n\nThe purchase itself may have been sensible, since a store needs stock for its best season. What was missing was the second ratio, which would have told Panda to arrange a seasonal loan in September, before it needed one.",
           "followups": [
-            "What other current assets does the quick ratio leave out?",
-            "Which strategy holds the most inventory?",
-            "How do days of inventory help here?"
+            "How should holiday inventory be financed?",
+            "Which strategy holds the least inventory?",
+            "What does a quick ratio below 1.0 mean?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "bar-working-capital-management.buying-inventory-with-cash.card-plain": 1,
-        "bar-working-capital-management.buying-inventory-with-cash.card-example": 1,
-        "bar-working-capital-management.buying-inventory-with-cash.card-matters": 2
+        "bar-working-capital-management.buying-inventory-with-cash.card-example": 2,
+        "bar-working-capital-management.buying-inventory-with-cash.card-matters": 3,
+        "bar-working-capital-management.buying-inventory-with-cash.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "b0280084e02a",
       "answers": [
         {
-          "id": "bar-working-capital-management.permanent-vs-temporary-current-assets.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Current\" makes these assets sound short-lived, but part of them never goes away. A grocery store always has food on its shelves. Each can is sold within weeks and replaced at once, so the **shelf** is never empty. The money tied up in it is as permanent as the money in the building.\n\nBefore Thanksgiving, the store brings in extra. That part really is temporary: it arrives, it sells, and the cash comes back.\n\nSo look at the slowest month. Whatever is still there is permanent, and whatever comes on top in busier months is temporary.",
+          "id": "bar-working-capital-management.permanent-vs-temporary-current-assets.card-detail.v1",
+          "preset": "card-detail",
+          "text": "\"Current\" describes each item, and \"permanent\" describes the level. A can of paint on a shelf is sold within weeks, but the store replaces it at once. The shelf never empties, so the money in it never comes back while the business is running.\n\n**How to find the permanent part.** Look at the slowest month of the year. The cash, receivables, and inventory still there are what the business needs just to operate. Anything above that level in other months is temporary.\n\n**What makes the rest temporary.** It has a natural end. Goods are built up before a season, sold during it, and collected on after it. At the end, the extra has become cash again.\n\n**Why the difference matters for financing.** A loan has to be repaid with cash. The temporary part produces that cash by itself. The permanent part does not, because its cash goes straight back into new stock. The matching principle therefore finances the permanent part with long-term debt and equity, like a building, and the seasonal part with short-term borrowing.\n\n**Growth is not seasonal.** When sales move to a higher level and stay there, the slowest month needs more current assets too. That increase is permanent.\n\nBalance sheets do not label the two kinds, and both appear as current assets. On the exam, you may get monthly or quarterly totals, and the lowest one is the permanent level.",
           "followups": [
-            "How should each kind be financed?",
-            "How would I estimate the permanent level?",
-            "What happens to permanent assets as a company grows?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-working-capital-management.permanent-vs-temporary-current-assets.card-example.v1",
-          "preset": "card-example",
-          "text": "Koala Co. sells swimwear. Its cash, receivables, and inventory add up to $3,000,000 in its quietest month, October. They climb to $5,000,000 in March and $7,000,000 in May, then slide back as summer sales are collected.\n\n- **Permanent:** $3,000,000, there every month of the year.\n- **Temporary:** nothing in October, $2,000,000 in March, and $4,000,000 in May.\n\nIf Koala asks its bank for a loan to be repaid in October, $4,000,000 is the most it can promise to return. The other $3,000,000 will still be sitting in stock and unpaid bills when October comes.",
-          "followups": [
-            "Which kind of loan suits the $3,000,000?",
-            "What if Koala's sales grow every year?",
-            "How would an aggressive strategy treat these amounts?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-working-capital-management.permanent-vs-temporary-current-assets.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Borrowers get into trouble by believing the word \"current\". They take a 90-day loan to fund their basic stock, reasoning that inventory turns into cash. It does, and the cash goes straight back into new inventory. On day 90 the money is not there, because it never comes out while the business is running.\n\nThe reverse mistake costs less but goes on longer. A company that funds its holiday peak with a ten-year loan pays interest all year on money it needs for three months. Sorting the two kinds first is what makes every later financing choice sensible.",
-          "followups": [
-            "What is the matching principle?",
+            "How does the aggressive strategy finance the permanent part?",
             "Why is a seasonal loan called self-liquidating?",
-            "What does refinancing risk mean here?"
+            "Does the conservative strategy ever borrow short term?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-working-capital-management.permanent-vs-temporary-current-assets.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. sells swimwear. Its cash, receivables, and inventory total $3,000,000 in October, its quietest month. They rise to $5,000,000 in March and $7,000,000 in May, and fall back as summer sales are collected.\n\n1. **Permanent:** **$3,000,000**, the lowest level of the year.\n2. **Temporary:** $5,000,000 - $3,000,000 = $2,000,000 in March, and $7,000,000 - $3,000,000 = **$4,000,000** in May.\n\nIf Koala asks its bank for a loan that ends in October, $4,000,000 is the most that its season can repay. The other $3,000,000 will still be in stock and receivables.\n\n**Change one fact.** Koala opens stores in two more states. The peak is still $7,000,000, but in October it now holds $4,000,000. The permanent level is $4,000,000, and the temporary part at the peak is only $3,000,000. The total at the peak looks the same as before, yet Koala needs $1,000,000 more of long-term money and $1,000,000 less from its bank line.",
+          "followups": [
+            "How would a conservative Koala finance the May peak?",
+            "What if Koala borrowed $5,000,000 until October?",
+            "Which current liabilities already finance some of these assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-working-capital-management.permanent-vs-temporary-current-assets.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Companies get into trouble when they take the word \"current\" at face value and expect all their current assets to turn into spare cash.\n\nSuppose Sloth Bear Co. keeps $800,000 of basic stock all year. Its owner finances it with a 90-day bank loan, reasoning that inventory is a current asset and will be sold by then. It is sold. But the store cannot run with empty shelves, so the cash buys the next $800,000 of goods. On day 90, the loan is due, and the money is on the shelves again.\n\n- **If the bank renews,** nothing happens, and the owner believes that the plan works.\n- **If it does not,** the owner has to sell the stock at clearance prices. At 60% of cost, it brings in $480,000, and the store still owes $320,000 with nothing left to sell.\n\nThe bank loses too, because it lent against cash that was never going to be free.\n\nThe opposite mistake is less dramatic. A company that finances a three-month holiday peak with a ten-year loan pays interest for nine months of every year on money it does not need. Owners give up that return each year without seeing a single bad event that would make them ask why.",
+          "followups": [
+            "What is refinancing risk?",
+            "How would matching have financed Sloth Bear's stock?",
+            "What can a company do with idle long-term funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.permanent-vs-temporary-current-assets.card-plain": 1,
-        "bar-working-capital-management.permanent-vs-temporary-current-assets.card-example": 1,
-        "bar-working-capital-management.permanent-vs-temporary-current-assets.card-matters": 1
+        "bar-working-capital-management.permanent-vs-temporary-current-assets.card-example": 2,
+        "bar-working-capital-management.permanent-vs-temporary-current-assets.card-matters": 2,
+        "bar-working-capital-management.permanent-vs-temporary-current-assets.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "800e75a69415",
       "answers": [
         {
-          "id": "bar-working-capital-management.matching-principle-financing.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A loan should last about as long as what it pays for. A company uses long-term money for factories and the stock it always needs. Extra inventory for a busy season turns back into cash in months, so a short loan fits: it is repaid as goods sell and customers pay.",
+          "id": "bar-working-capital-management.matching-principle-financing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A loan should last about as long as the asset it pays for takes to produce the cash to repay it. The matching strategy applies that idea to each layer of a company's assets.\n\n**Fixed assets and permanent current assets.** A plant earns its cost back over many years. Basic inventory and receivables never come free at all while the business runs. Neither can repay a loan due in 90 days, so both are financed with long-term debt and equity.\n\n**Seasonal current assets.** Extra goods bought in the summer are sold in the fall and collected by winter. That cash repays the bank loan without any new borrowing, which is why the loan is called **self-liquidating**. At the slowest point of the year, short-term borrowing should be zero.\n\n**Why \"hedging\".** Matching the two dates protects the company from having to renew a loan at a bad time or at a higher rate.\n\n**Between the other two strategies.** A conservative company uses long-term money even for the season. An aggressive one uses short-term debt for part of the permanent layer. Matching falls in the middle on return, risk, and the current ratio.\n\nIt is a starting point, not a law. A company with stable demand and reliable bank credit can lean toward aggressive, and one with uneven sales can lean toward conservative.\n\nOn the exam, look at whether short-term debt falls to zero in the off-season. If it does, and the company borrows for the peak, the strategy is matching.",
           "followups": [
-            "How does the conservative strategy differ?",
-            "What are permanent current assets?",
-            "Why is it also called hedging?"
+            "How do I tell permanent from seasonal current assets?",
+            "What does the aggressive strategy gain by not matching?",
+            "What risks are left under a matching strategy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.matching-principle-financing.card-example.v1",
+          "id": "bar-working-capital-management.matching-principle-financing.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries has $10,000,000 of equipment, $4,000,000 of inventory and receivables that it always needs, and $1,500,000 of extra tents that it builds up every spring.\n\nMatching, it raises $14,000,000 from shareholders and ten-year bonds, and borrows $1,500,000 from its bank in March. The tents sell in June, customers pay by August, and the bank loan is at zero in September.\n\nIf Panda had borrowed $3,000,000 from the bank in March, only $1,500,000 of cash would come back from the tents by September. The rest of the loan would be sitting in stock and equipment, and Panda would have to ask for more time.",
+          "text": "Polar Inc. has $10,000,000 of equipment, $4,000,000 of inventory and receivables that it always needs, and $1,500,000 of extra tents that it builds up every spring.\n\n1. **Long-term layer.** Equipment and permanent current assets are $10,000,000 + $4,000,000 = $14,000,000. Polar raises this from shareholders and ten-year bonds.\n2. **Seasonal layer.** It borrows $1,500,000 from its bank in March for the tents.\n3. **Repayment.** The tents sell in June, customers pay by August, and the bank loan is at **$0** in September.\n\n**Change one fact.** Polar raises only $12,500,000 of long-term money and borrows $3,000,000 from the bank in March. The tents still bring back $1,500,000 by September. The other $3,000,000 - $1,500,000 = $1,500,000 is in stock and equipment, which will not turn into spare cash. Polar has to ask for a renewal every year. Its assets are the same as before, but the strategy is now **aggressive**, and its survival depends in part on its bank.",
           "followups": [
-            "What if the tents do not sell?",
-            "What would a conservative Panda do with idle money?",
-            "How would accounts payable fit into this picture?"
+            "What would a conservative Polar do with idle money?",
+            "What if the tents did not sell?",
+            "How would each plan change the current ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.matching-principle-financing.card-matters.v1",
+          "id": "bar-working-capital-management.matching-principle-financing.card-matters.v2",
           "preset": "card-matters",
-          "text": "When maturities do not match, a healthy company can be destroyed by a calendar. If five-year equipment is funded with a one-year note, the company needs its bank's goodwill four more times before the equipment has paid for itself. One credit squeeze is enough: the bank says no, and a firm with good customers and good products sells its assets to repay a loan.\n\nMatching the other way wastes money. Long-term funds usually cost more, and the surplus sits in low-yield investments in the off-season, so the owners give up return for safety they may not need.",
+          "text": "When a loan comes due before its asset has earned the money back, a company with good products and good customers can fail because of a date.\n\nSuppose Kodiak Co. buys equipment for $1,000,000. It will bring in about $250,000 a year. Kodiak finances it with a one-year note, because the note costs 6% and a five-year loan costs 8%.\n\n- **Saved in the first year:** $1,000,000 × 2% = $20,000.\n- **Cash from the equipment by the due date:** about $250,000.\n- **Still needed:** about $750,000, from a renewal or somewhere else.\n\nUsually the bank renews. In a year when it does not, Kodiak must find $750,000 in weeks. It may have to sell the equipment for less than it is worth, and with it the income that was to repay the loan. The owners saved $20,000 and put the business at risk for it.\n\nA mismatch in the other direction costs money rather than safety. If Kodiak borrowed for five years at 8% to cover a three-month peak, the money would sit in Treasury bills at perhaps 4% for the rest of each year. On $1,000,000, that gap is $40,000 a year, or about $30,000 for the nine idle months.",
           "followups": [
-            "Which strategy earns the highest return?",
-            "What makes the bank loan self-liquidating?",
-            "When is it sensible to depart from matching?"
+            "When does a company sensibly depart from matching?",
+            "What if short-term rates were higher than long-term rates?",
+            "Which strategy avoids renewal risk entirely?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.matching-principle-financing.card-plain": 2,
-        "bar-working-capital-management.matching-principle-financing.card-example": 1,
-        "bar-working-capital-management.matching-principle-financing.card-matters": 1
+        "bar-working-capital-management.matching-principle-financing.card-example": 2,
+        "bar-working-capital-management.matching-principle-financing.card-matters": 2,
+        "bar-working-capital-management.matching-principle-financing.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "9a19d2b66d16",
       "answers": [
         {
-          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Permanent current assets never turn into spare cash while the business runs. Financing them with 90-day notes means relying on new loans every 90 days, which is a bet, so it is aggressive. The test: does short-term debt fund anything still there at the slowest point of the year?",
+          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The question that names the strategy is what short-term debt is paying for. Here it pays for part of the **permanent** current assets, so the strategy is aggressive.\n\n**Why that is a bet.** Permanent current assets do not turn into spare cash. When the 90 days are over, the company has no money from them to repay the notes, so it issues new ones. That is called rolling over. It works as long as the lender agrees each time, at a rate the company can afford.\n\n**The clearest sign.** Look at the slowest point of the year. If short-term borrowing is still there, it is financing something permanent.\n\n- **Zero in the slow season, with borrowing at the peak:** matching.\n- **Zero all year, with Treasury bills between peaks:** conservative.\n- **Still owed in the slow season:** aggressive.\n\n**Payables do not count here.** Every company owes suppliers and has accrued liabilities all year. The test is about short-term **borrowing**.\n\n**What usually comes with it.** An aggressive company also tends to hold little cash and thin inventory, so its current ratio is the lowest of the three. A question may describe either feature.\n\nA common trap is a company that borrows short term for its holiday stock. That alone is matching, however large the loan, because the stock will be sold and the loan repaid. The word \"permanent\" or the phrase \"rolls over\" points to aggressive.",
           "followups": [
-            "What if all seasonal needs are financed long term?",
-            "What does \"rolling over\" a note mean?",
-            "How would the company move back toward matching?"
+            "How could the company move back to matching?",
+            "Why would a company choose this strategy?",
+            "What happens if the bank refuses to roll over the notes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-example.v1",
+          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-example.v2",
           "preset": "card-example",
-          "text": "Three toy makers each need $6,000,000 of current assets all year and $9,000,000 in November. Look at what each owes its bank on short-term notes in the slowest month:\n\n- **Bear Co.: $0.** It borrows $3,000,000 before November and repays it by February. That is matching.\n- **Polar Inc.: $2,000,000.** It borrows for the peak too, and part of its year-round stock is on 90-day notes. That is aggressive.\n- **Kodiak Co.: $0, all year.** It raised $9,000,000 of long-term money and holds Treasury bills when it is quiet. That is conservative.\n\nOnly Polar has to go back to its bank with nothing sold to show for the loan.",
+          "text": "Three toy makers each need $6,000,000 of current assets all year and $9,000,000 in November. Each one's short-term notes in July, the slowest month, name its strategy:\n\n1. **Bear Co.: $0.** It borrows $3,000,000 for the November peak and repays it by February. Only the seasonal part is financed short term, so this is **matching**.\n2. **Polar Inc.: $2,000,000.** It borrows $5,000,000 at the peak, $3,000,000 for the season and $2,000,000 for stock it always holds. This is **aggressive**.\n3. **Kodiak Co.: $0, in every month.** It raised $9,000,000 of long-term money and holds Treasury bills when it is quiet. This is **conservative**.\n\nIn July, only Polar has to ask a lender for more time.\n\n**Change one fact.** Polar replaces the $2,000,000 of notes with a five-year loan. It still borrows $3,000,000 every November. Its notes are now $0 in July, so the strategy is matching. Its toys, its sales, and its total debt are the same. Only the due date of $2,000,000 has changed.",
           "followups": [
-            "Which of the three earns the highest return?",
-            "What happens to Polar if rates rise sharply?",
-            "What does Kodiak's safety cost it?"
+            "Which of the three has the highest expected return?",
+            "What does Kodiak's safety cost it?",
+            "What if short-term rates rose sharply for Polar?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-matters.v1",
+          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label warns a lender or investor about what is not obvious from the profit figure. An aggressive company often shows **better** earnings than its rivals, because its debt is cheap. A buyer of its shares who sees only that will pay extra for what is partly a gamble on the bank's mood.\n\nThen credit tightens. Within 90 days the company must repay money that is tied up in stock and unpaid invoices. It dumps inventory at a loss, cuts staff, or sells shares cheaply. The cheap debt turns out to have been paid for after all, by the owners and the employees.",
+          "text": "The name of the strategy tells a lender or investor something that the profit figure hides. An aggressive company can look better than its rivals because its debt is cheaper, not because it is better run.\n\nSuppose Panda Industries and Grizzly Inc. have the same sales and the same operating income. Panda finances $5,000,000 of its permanent current assets with 90-day notes at 6%. Grizzly uses long-term debt at 8%.\n\n- **Panda's interest:** $5,000,000 × 6% = $300,000.\n- **Grizzly's interest:** $5,000,000 × 8% = $400,000.\n\nPanda earns $100,000 more before tax, and an investor pays more for its shares. Then credit tightens, and Panda's lender will not renew. Within 90 days, Panda needs $5,000,000 that is sitting in stock and unpaid invoices. It sells inventory below cost and turns away orders that it can no longer fill. Grizzly's loan is not due for years, and it takes the customers.\n\nThe investor paid extra for a risk without knowing it. One question would have brought it out: how much short-term debt does the company owe in its slowest month? The answer for Panda was $5,000,000, and it was there to see before anything went wrong.",
           "followups": [
-            "How can I spot this in a balance sheet?",
-            "What loan covenants does this strategy strain?",
-            "What kind of company can afford to be aggressive?"
+            "Which kind of company can afford to be aggressive?",
+            "Which loan covenant does this strategy strain?",
+            "Does an aggressive company also hold less inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.rolled-over-notes-strategy.card-plain": 2,
-        "bar-working-capital-management.rolled-over-notes-strategy.card-example": 1,
-        "bar-working-capital-management.rolled-over-notes-strategy.card-matters": 1
+        "bar-working-capital-management.rolled-over-notes-strategy.card-example": 2,
+        "bar-working-capital-management.rolled-over-notes-strategy.card-matters": 2,
+        "bar-working-capital-management.rolled-over-notes-strategy.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "37f120f4fc28",
       "answers": [
         {
-          "id": "bar-working-capital-management.strategy-rankings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Safety costs money, and everything in this table follows from that.\n\nThe careful company keeps lots of cash and stock and borrows long, so it can handle a surprise. But the extra assets earn little, and long loans usually cost more, so its return is the lowest. The bold company runs with thin stock and cheap short loans. It earns the most in a normal year and has the least to fall back on in a bad one.\n\nThe current ratio shows the difference at a glance: plenty of current assets over little short-term debt for the careful one, the reverse for the bold one.",
+          "id": "bar-working-capital-management.strategy-rankings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "All three columns follow from two choices: how much a company holds in current assets, and how much of its financing is short term.\n\n**Return.** Extra cash and inventory earn little, and the money that pays for them has a cost. Long-term debt also usually costs more than short-term debt. A conservative company accepts both costs, and an aggressive one avoids both. With the same sales, the aggressive company reports the higher profit on a smaller asset base.\n\n**Risk.** The aggressive company has to renew loans that its assets cannot repay, pays more as soon as short-term rates rise, and runs out of stock more easily. The conservative company faces none of these to any great extent.\n\n**Current ratio.** The conservative company has more current assets over fewer current liabilities, so its ratio is the highest. Working capital in dollars ranks the same way.\n\n**What the ranking assumes.** It is about **expected** return, with short-term rates below long-term rates. If the yield curve is inverted, or thin inventory loses sales, the aggressive plan can come out behind.\n\n**No column names a winner.** Matching is the usual starting point. Stable demand and dependable credit favor leaning aggressive. Uneven sales, a weak balance sheet, or tight covenants favor leaning conservative.\n\nOn the exam, one trap is a choice that pairs the highest return with the highest current ratio. Those two are at opposite ends of the table. Another calls the strategy with the highest return the best, with no mention of risk.",
           "followups": [
-            "Which strategy is best for a seasonal business?",
-            "Does working capital rank the same way as the current ratio?",
-            "When does the aggressive strategy lose its return advantage?"
+            "Where does the aggressive plan's extra return come from?",
+            "What are the four risks of the aggressive plan?",
+            "How does an inverted yield curve change the ranking?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.strategy-rankings.card-example.v1",
+          "id": "bar-working-capital-management.strategy-rankings.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. compares three plans with the same sales and the same operating income:\n\n| | Conservative | Matching | Aggressive |\n|---|---:|---:|---:|\n| Current assets | $9,000,000 | $8,000,000 | $6,000,000 |\n| Current liabilities | $3,000,000 | $4,000,000 | $5,000,000 |\n| Current ratio | 3.0 | 2.0 | 1.2 |\n| Net income | $1,100,000 | $1,200,000 | $1,350,000 |\n\nEvery step toward aggressive adds profit and takes away cushion. If Grizzly's bank requires a current ratio of at least 1.5, the most profitable plan is not available at all, and matching becomes the best it can do.",
+          "text": "Grizzly Inc. compares three plans with the same sales and operating income:\n\n| | Conservative | Matching | Aggressive |\n|---|---:|---:|---:|\n| Current assets | $9,000,000 | $8,000,000 | $6,000,000 |\n| Current liabilities | $3,000,000 | $4,000,000 | $5,000,000 |\n| Current ratio | 3.0 | 2.0 | 1.2 |\n| Net income | $1,100,000 | $1,200,000 | $1,350,000 |\n\nFrom left to right, working capital falls from $6,000,000 to $4,000,000 to $1,000,000, while net income rises. The aggressive plan earns $250,000 more than the conservative one, and that is what Grizzly would be paid for running with $5,000,000 less of a cushion.\n\n**Change one fact.** Grizzly's bank requires a current ratio of at least 1.5. The aggressive plan, at 1.2, would put Grizzly in default from the start. The ranking in the table is the same, but the most profitable plan is no longer available. Matching becomes the best choice that Grizzly can really make, and it gives up $150,000 of expected income to keep its loan in good standing.",
           "followups": [
-            "What makes net income differ if sales are the same?",
-            "What if a recession cut Grizzly's sales?",
-            "How would thin inventory affect sales?"
+            "What if a slow year cut Grizzly's sales by a tenth?",
+            "How do thin inventories put sales at risk?",
+            "Which plan suits a company with very uneven sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.strategy-rankings.card-matters.v1",
+          "id": "bar-working-capital-management.strategy-rankings.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone will always ask, \"Why did our competitor earn more than we did?\" If the answer is that it runs on thin stock and short-term notes, copying it means copying its risk. A board that ranks companies by return alone pushes managers toward the bold plan, and learns what it bought in the first bad year.\n\nThe table is also a check on the opposite habit. A cautious manager who is praised for a current ratio of 3.5 may be costing shareholders real money every year. The useful question is what the cushion costs and which danger it guards against.",
+          "text": "A company that is ranked on one column alone will be pushed to the wrong end of the table.\n\n**On return alone.** Suppose the board of Polar Inc. asks why a rival earned 20% on equity and Polar earned 18%. If the rival holds thin stock and rolls over short-term notes, the extra 2 points are payment for risk. Polar's managers copy the plan and earn more for two years. Then a slow season comes, the bank does not renew, and Polar gives up far more than the extra profit. The board had never been told that it was buying a risk.\n\n**On the current ratio alone.** The opposite habit is quieter. Suppose Koala Co. is proud of a current ratio of 3.5, and it holds $4,000,000 of Treasury bills that earn 4%, paid for with debt at 8%.\n\n- **Interest paid:** $4,000,000 × 8% = $320,000.\n- **Interest earned:** $4,000,000 × 4% = $160,000.\n- **Cost of the cushion:** $160,000 a year before tax.\n\nThat may be a fair price for safety, or a waste if Koala's sales are steady and its credit is good. Shareholders cannot judge unless someone states the figure.\n\nBoth boards need the same two numbers side by side: what the cushion costs each year, and which event it protects against.",
           "followups": [
-            "How does each strategy fare if rates rise?",
-            "What signs suggest a company is too conservative?",
-            "Which covenant does an aggressive plan put at risk?"
+            "What makes matching the usual starting point?",
+            "Which covenant does the aggressive plan endanger?",
+            "How much would lost sales cost an aggressive company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.strategy-rankings.card-plain": 1,
-        "bar-working-capital-management.strategy-rankings.card-example": 1,
-        "bar-working-capital-management.strategy-rankings.card-matters": 1
+        "bar-working-capital-management.strategy-rankings.card-example": 2,
+        "bar-working-capital-management.strategy-rankings.card-matters": 2,
+        "bar-working-capital-management.strategy-rankings.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "9e657d4c894a",
       "answers": [
         {
-          "id": "bar-working-capital-management.refinancing-risk.card-plain.v2",
-          "preset": "card-plain",
-          "text": "If a car loan came due every three months, you would be stuck the day the bank said no, because the money is in the car. An aggressive company does this with assets it cannot sell without shrinking. A seasonal loan is repaid when the goods sell, so no renewal is needed.",
+          "id": "bar-working-capital-management.refinancing-risk.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Refinancing risk is the danger that a loan comes due and cannot be replaced, or only on poor terms. It depends on whether the assets behind the loan will produce the cash to repay it.\n\n**Under matching,** the short-term loan pays for seasonal goods. They are sold, customers pay, and the loan is repaid from that cash. By the slow season, the company owes the bank nothing. It will borrow again next year, but it is not forced to ask for a renewal while it owes money that it does not have.\n\n**Under aggressive financing,** part of the loan pays for assets the business always needs. No sale frees that money. At the due date, the only way to repay is a new loan. If the bank says no, the company has to find long-term funds quickly or sell assets and shrink.\n\n**Not the same as interest rate risk.** Interest rate risk means that renewal costs more. Refinancing risk means that there may be no renewal at all. Short-term debt brings both.\n\n**What reduces it.** Moving the permanent part to long-term debt or equity removes most of the risk, at the price of a higher rate in normal times. A strong credit rating and access to several lenders help, but they do not make a bank's agreement certain.\n\nOn the exam, look at the debt outstanding at the **seasonal low**. That amount, and not the peak, is what the company cannot repay from its own cycle.",
           "followups": [
-            "How does interest rate risk differ from refinancing risk?",
-            "What can a company do to lower this risk?",
-            "Does a good credit rating remove it?"
+            "How does the conservative strategy handle this risk?",
+            "What other risks does an aggressive plan carry?",
+            "What does the company save by taking this risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.refinancing-risk.card-example.v1",
+          "id": "bar-working-capital-management.refinancing-risk.card-example.v2",
           "preset": "card-example",
-          "text": "Two garden shops each owe their bank $1,000,000 in June.\n\nCub Co. used the money for this summer's plants and furniture. By September they are sold and customers have paid, so Cub pays the bank and owes nothing.\n\nKoala Co. used $600,000 for this summer's goods and $400,000 for its basic stock and new shelving. By September it can repay $600,000. The other $400,000 is still on the shelves. That autumn, the bank decides to lend less to retailers. Cub does not notice. Koala has 30 days to find $400,000 or close a shop.",
+          "text": "Two garden shops each owe their bank $1,000,000 in June, due in September.\n\n1. **Kodiak Co. is matched.** It spent all the money on this summer's plants and furniture. By September, they are sold, customers have paid, and the loan is repaid in full. It owes **$0**.\n2. **Koala Co. is aggressive.** It spent $600,000 on summer goods and $400,000 on its basic stock and new shelving. The season brings back $600,000. The other **$400,000** is still in the shops.\n\nThat autumn, the bank decides to lend less to retailers. Kodiak is not affected. Koala has 30 days to find $400,000, or it has to close a shop and sell what is in it.\n\n**Change one fact.** It rains all summer, and Kodiak collects only $700,000 on its seasonal goods. In September, it is $300,000 short and has to ask the bank for more time, just like Koala. Matching ties repayment to the season's sales. It removes the need to renew only if those sales happen.",
           "followups": [
             "How should Koala have financed the $400,000?",
-            "What if Cub's summer goods had not sold?",
-            "What options does Koala have in 30 days?"
+            "Would a larger cash balance have helped Koala?",
+            "What would a conservative garden shop have done?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.refinancing-risk.card-matters.v1",
+          "id": "bar-working-capital-management.refinancing-risk.card-matters.v2",
           "preset": "card-matters",
-          "text": "Banks tend to refuse renewals at the same time, to everyone, in a crisis. That is when a company can least replace the loan, when buyers for its assets are scarce, and when its own sales are weak. Businesses that never missed a payment have failed for this reason alone.\n\nAnyone lending to or investing in a company can measure the danger: how much short-term debt does it still owe at the **slowest** point of the year? A year-end balance sheet may not show it. If the number is large next to the cash on hand, the company's survival depends on somebody else's decision.",
+          "text": "Lenders tend to refuse renewals at the same time, in a crisis. That is when a company's own sales are weak and buyers for its assets are hard to find, so the risk arrives at the worst possible moment.\n\nSuppose Sloth Bear Co. has never missed a payment. In its slowest month, it owes $3,000,000 on short-term notes and has $400,000 of cash. The bank cuts its lending and will not renew.\n\n- **Needed:** $3,000,000 - $400,000 = $2,600,000 in a few weeks.\n- **Offers for inventory that cost $4,000,000:** half of cost, or $2,000,000.\n- **Still missing:** $600,000, with no goods left to sell.\n\nA business that was profitable a month ago closes. The owners lose their investment, employees lose their jobs, and the suppliers are left with unpaid bills.\n\nAn outsider can see this coming with one comparison: short-term debt at the slowest point of the year against cash on hand. A year-end balance sheet may not show it, because year-end can fall at any point of the season. A supplier or an investor should ask for the monthly figures. If the debt never falls to zero, the company's future depends on a decision that someone else will make.",
           "followups": [
-            "How does a revolving credit line help?",
-            "What is a self-liquidating loan?",
-            "Which strategy removes refinancing risk almost entirely?"
+            "What does moving to long-term debt cost?",
+            "Which companies can live with this risk?",
+            "How do covenants make the problem worse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.refinancing-risk.card-plain": 2,
-        "bar-working-capital-management.refinancing-risk.card-example": 1,
-        "bar-working-capital-management.refinancing-risk.card-matters": 1
+        "bar-working-capital-management.refinancing-risk.card-example": 2,
+        "bar-working-capital-management.refinancing-risk.card-matters": 2,
+        "bar-working-capital-management.refinancing-risk.card-detail": 1
       }
     },
     {
@@ -382,93 +390,95 @@
       "hash": "92b6e84dc498",
       "answers": [
         {
-          "id": "bar-working-capital-management.short-term-rate-increase.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Short-term debt is renewed every few months, at whatever the rate is then. So when rates go up, the company starts paying more almost at once. Two more cents a year on each of $4,000,000 borrowed dollars is $80,000.\n\nThe full $80,000 does not reach the bottom line, though. Interest lowers taxable income, so the tax bill drops by a quarter of it, $20,000. The owners feel the other $60,000.\n\nA company that borrowed long at a fixed rate has a contract that says otherwise. The market can do what it likes, and its interest stays the same.",
+          "id": "bar-working-capital-management.short-term-rate-increase.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A higher rate on short-term debt raises interest expense almost at once, because the debt is renewed every few months at whatever the market charges. The effect on net income is smaller than the added interest, because interest is deductible.\n\n**The added interest.** It is the balance times the **change** in the rate: $4,000,000 × 2% = $80,000. The old rate is not needed. Neither is the company's income, as long as it has enough taxable income to use the deduction.\n\n**The tax effect.** Taxable income is $80,000 lower, so the company pays $20,000 less tax. The owners bear the remaining 75%, or $60,000.\n\n**Who is exposed.** The more short-term debt, the larger the effect. An aggressive company has the most, a matching company has some during its season, and a conservative company has none. Fixed-rate long-term debt keeps its rate until it matures.\n\n**A balance that changes during the year.** Seasonal borrowing goes up and down. Use the **average** short-term debt, not the peak. A company that owes $4,000,000 for half the year and nothing for the other half has an average of $2,000,000, and half the effect.\n\n**The same method works for a decrease.** A 2-point drop would add $60,000 to net income.\n\nOn the exam, check which figure is asked for: added interest, the drop in pretax income (the same number), or the drop in **net** income, which needs the tax step.",
           "followups": [
-            "When does fixed-rate debt become exposed to rates?",
-            "How could the company protect itself?",
-            "What if rates fell 2 points instead?"
+            "What if the debt were seasonal, with a lower average?",
+            "How does this risk differ from refinancing risk?",
+            "How would the company reduce its exposure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.short-term-rate-increase.card-steps.v1",
+          "id": "bar-working-capital-management.short-term-rate-increase.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Added interest.** $4,000,000 × 2% = $80,000 a year.\n2. **Tax saved on it.** $80,000 × 25% = $20,000.\n3. **Drop in net income.** $80,000 - $20,000 = **$60,000**.\n\nTwo slips. One is to stop at $80,000: that is the drop in pretax income. The other is to apply the 25%, instead of the 75% that is left, and answer $20,000, which is the tax saved.\n\nNotice what you were not given. The old rate does not matter, because only the **change** affects the answer. This also assumes that the $4,000,000 is outstanding all year and reprices right away.",
+          "text": "1. **Find the added interest.** Short-term debt times the change in the rate: $4,000,000 × 2% = $80,000 a year. Pretax income falls by this amount.\n2. **Find the tax saved.** Interest is deductible: $80,000 × 25% = $20,000.\n3. **Find the drop in net income.** $80,000 - $20,000 = **$60,000**. The short way is $80,000 × 75%.\n\nThe figures assume that the $4,000,000 is outstanding all year and that it reprices right away.\n\nThe usual mistake is to stop at $80,000, which is the drop in **pretax** income. The government shares the cost through a lower tax bill, so the owners lose less than that. Another wrong answer is $20,000, from multiplying by the tax rate instead of by what is left after tax. A quick check: the answer has to be smaller than the added interest, but at a 25% tax rate it is still most of it.",
           "followups": [
-            "What if the debt averaged $4,000,000 but varied by season?",
-            "How would this change return on equity?",
-            "What rise in rates would cost $150,000 after tax?"
+            "What if short-term debt averaged only $1,500,000?",
+            "What if rates fell by 1 percentage point?",
+            "How would the drop change return on equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.short-term-rate-increase.card-matters.v1",
+          "id": "bar-working-capital-management.short-term-rate-increase.card-matters.v2",
           "preset": "card-matters",
-          "text": "For an aggressive borrower, a rise in rates is a pay cut that it did nothing to cause. A company earning $300,000 a year would lose a fifth of it here, with the same sales and the same staff. If its loan agreement requires earnings to cover interest a certain number of times, it can break the promise from two sides at once: profit down, interest up.\n\nA budget built on today's short-term rate hides this. Running the numbers for a two-point rise, before the money is borrowed, shows whether the saving from cheap debt is worth what it exposes the owners to.",
+          "text": "A company that relies on short-term debt can lose a large part of its profit without losing a single customer. Working out the amount before borrowing shows whether the cheaper debt is worth it.\n\nSuppose Bear Co. has this $4,000,000 of short-term debt and net income of $300,000. Short-term debt costs it 6%, and long-term debt would have cost 8%.\n\n- **What it saves in a normal year:** $4,000,000 × 2% = $80,000 before tax, or $60,000 after tax.\n- **What a 2-point increase takes away:** $60,000 after tax, which is the whole saving.\n- **Net income after the increase:** $240,000, a fifth lower.\n\nAt a 3-point increase, Bear would have been better off with long-term debt. If its loan agreement requires income to cover interest a certain number of times, the increase hurts twice, because income falls while interest rises.\n\nA budget built on today's rate shows none of this. The owners see higher earnings each year and assume that they come from good management. When rates go up, they cut staff or dividends to make up for something that was a financing choice.\n\nWith the two-line computation in front of them, they could have fixed the rate on part of the debt while it was still cheap.",
           "followups": [
-            "How does a matching strategy fare in the same rise?",
-            "What does the aggressive strategy save in a normal year?",
+            "How would the matching strategy do in the same year?",
+            "What if long-term rates rose at the same time?",
             "Which other risks come with short-term debt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.short-term-rate-increase.card-plain": 1,
-        "bar-working-capital-management.short-term-rate-increase.card-steps": 1,
-        "bar-working-capital-management.short-term-rate-increase.card-matters": 1
+        "bar-working-capital-management.short-term-rate-increase.card-steps": 2,
+        "bar-working-capital-management.short-term-rate-increase.card-matters": 2,
+        "bar-working-capital-management.short-term-rate-increase.card-detail": 1
       }
     },
     {
       "question": "bar-working-capital-management.inverted-yield-curve",
-      "hash": "0a854b639560",
+      "hash": "785927c5b0cf",
       "answers": [
         {
-          "id": "bar-working-capital-management.inverted-yield-curve.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Short loans usually cost less than long ones, and an aggressive company borrows short again and again to pocket the difference. When the yield curve inverts, short loans cost more. The company still must keep renewing them, so it takes the same risk but gets no saving.",
+          "id": "bar-working-capital-management.inverted-yield-curve.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An aggressive company finances permanent needs with short-term debt because it is usually cheaper. The rate difference is what it is paid for taking the risk. If the difference disappears, the risk is still there.\n\n**Normal conditions.** Lenders usually ask for a higher rate when they commit money for longer. A company that keeps borrowing for 90 days pays the lower rate each time and saves the gap.\n\n**An inverted yield curve** means that short-term rates are above long-term rates. Rolling over notes now costs more than a long-term loan would. The company still depends on its lender to renew, so it pays extra for a weaker position.\n\n**What the rate does not change.** An aggressive company also saves money by holding fewer current assets, since it has less to finance. That part of its advantage does not depend on the yield curve. It also does not require short-term debt: a company can run lean and borrow long.\n\n**What a company can do.** When the curve is inverted, moving the permanent part to long-term debt lowers both the cost and the risk.\n\n**The trap.** \"Short-term debt is always cheaper\" is false. The statement is only usually true, and exam choices with \"always\" test exactly that.\n\nIf a question gives both rates, compare them before you say which plan has the higher return. If short-term is higher, the usual ranking on interest cost is reversed.",
           "followups": [
-            "Is short-term debt always cheaper?",
-            "What should an aggressive company do when this happens?",
-            "Does the aggressive plan have any other saving?"
+            "What other risks come with rolling over notes?",
+            "Does the matching strategy suffer in an inverted year?",
+            "How does holding fewer current assets raise return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.inverted-yield-curve.card-example.v1",
+          "id": "bar-working-capital-management.inverted-yield-curve.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. keeps $5,000,000 of its year-round needs on short-term notes.\n\n**Normal year:** notes cost 5% and long-term bonds 7%. The notes save 2% × $5,000,000 = $100,000 a year.\n\n**Inverted year:** the notes renew at 8%, while bonds are still at 7%. Now the notes **cost** Polar 1% × $5,000,000 = $50,000 a year more than bonds would.\n\nPolar could switch to bonds at 7%. That would end both the extra cost and the need to renew. Had it locked in bonds earlier, it would have given up some savings and never faced the 8%.",
+          "text": "Polar Inc. finances $5,000,000 of its permanent current assets with short-term notes.\n\n1. **Normal year.** Notes cost 5%, and long-term bonds would cost 7%. Polar saves $5,000,000 × 2% = **$100,000** of interest.\n2. **Inverted year.** The notes renew at 8%, while new bonds cost 7%. Polar now pays $5,000,000 × 1% = **$50,000 more** than it would on bonds.\n\nIn the second year, Polar has the higher cost and still has to renew its notes. Issuing bonds at 7% would end both problems.\n\n**Change one fact.** In the second year, long-term rates also rise, to 9%. Notes at 8% are again the cheaper choice, and Polar saves $5,000,000 × 1% = $50,000. Its interest bill is just as high as in the inverted year, $400,000. What decides the advantage is the **gap** between the two rates and not the level of either. A year of high rates is not the same as an inverted curve.",
           "followups": [
-            "Would you advise Polar to switch now?",
-            "How much would the change cost Polar after tax?",
-            "What if long-term rates also rose to 9%?"
+            "How much would the inverted year cost after tax?",
+            "What would a conservative company pay in each year?",
+            "When is it sensible to lock in long-term debt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.inverted-yield-curve.card-matters.v1",
+          "id": "bar-working-capital-management.inverted-yield-curve.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Short-term money is cheaper\" is right most of the time, so it hardens into a rule that nobody checks. Then the curve inverts, and a treasurer goes on rolling notes out of habit, paying more interest **and** leaving the company open to a refused renewal. The shareholders are charged twice.\n\nFor anyone comparing companies, it explains why the bold one suddenly stops outperforming. Its managers did nothing different. The condition that made the plan pay went away, and a record built on cheap short-term debt says little about the years when that debt is dear.",
+          "text": "\"Short-term money is cheaper\" is true so often that companies stop checking it. When it stops being true, they pay more for a riskier plan out of habit.\n\nSuppose Grizzly Inc. has rolled over $6,000,000 of notes for years and saved about 2% a year. The curve inverts. Notes now cost 8.5% and long-term debt 7%.\n\n- **Old saving:** $6,000,000 × 2% = $120,000 a year.\n- **New extra cost:** $6,000,000 × 1.5% = $90,000 a year.\n- **Swing in pretax income:** $210,000, with the same sales and the same operations.\n\nThe treasurer goes on renewing, because that is the policy. The owners pay $90,000 a year for nothing and could still be refused at the next renewal.\n\nInvestors can be misled as well. In the good years, Grizzly earned more than its careful rivals, and its managers were praised for it. Part of that came from the rate gap. Someone who paid a high price for the shares on the strength of that record was paying for a market condition that has now ended.\n\nA policy that names the condition avoids this: finance permanent needs short term only while the gap is wide enough to pay for the risk, and compare the two rates before every renewal.",
           "followups": [
-            "How much does short-term borrowing save in normal times?",
-            "Which strategy benefits when short-term rates are high?",
-            "How do Treasury bills fit into the conservative plan?"
+            "What would switching to long-term debt do to the risk?",
+            "Which strategy earns more when Treasury bill rates are high?",
+            "What would refinancing risk mean for Grizzly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.inverted-yield-curve.card-plain": 2,
-        "bar-working-capital-management.inverted-yield-curve.card-example": 1,
-        "bar-working-capital-management.inverted-yield-curve.card-matters": 1
+        "bar-working-capital-management.inverted-yield-curve.card-example": 2,
+        "bar-working-capital-management.inverted-yield-curve.card-matters": 2,
+        "bar-working-capital-management.inverted-yield-curve.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "a30b1e0de5d7",
       "answers": [
         {
-          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine that you buy a bike to resell. It sits in your garage for a while, then you sell it to a friend who pays you a month later. The whole stretch, from the day the bike arrived to the day your friend pays, is the **operating cycle**.\n\nNow suppose the shop you got it from let you pay after three weeks. For those three weeks, the shop's money was in the bike, not yours. Take them away, and what remains is how long **your** cash was gone: the **cash conversion cycle**.\n\nThe first measures the process. The second measures what you have to fund.",
+          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The operating cycle measures how long the business takes to turn goods into cash. The cash conversion cycle measures how much of that time the company has to pay for itself. The difference between them is supplier credit.\n\n**Operating cycle.** It starts when inventory arrives and ends when the customer pays. It has two parts: the days goods wait to be sold and the days customers take to pay. How the goods were financed has no effect on it.\n\n**Cash conversion cycle.** When a supplier waits 40 days for payment, the supplier's money is in the goods for those 40 days. The company's own cash goes out only when it pays. So days payables are subtracted.\n\n**Why it can be negative.** If suppliers wait longer than the whole operating cycle, the company collects from its customers before it pays for the goods. The operating cycle itself can never be negative.\n\n**Different levers.** Selling faster or collecting faster shortens both cycles. Paying suppliers later shortens only the cash conversion cycle.\n\n**Which one shows the need for financing?** The cash conversion cycle. Each of its days has to be covered by the company's own cash or a loan.\n\nOn the exam, read which cycle is asked for. When payables days are given in a question about the **operating** cycle, they are there to tempt you to subtract them.",
           "followups": [
-            "Can the cash conversion cycle be negative?",
-            "Which of the two does supplier credit affect?",
-            "How do I turn these days into dollars?"
+            "How do I turn these days into dollars?",
+            "What does paying suppliers later cost?",
+            "How does sales growth change the financing need?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-example.v1",
+          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. receives a load of chairs on March 1.\n\n- **March 26** (25 days): it pays the supplier.\n- **April 30** (60 days): it sells the chairs on credit.\n- **May 30** (90 days): the customer pays.\n\nThe operating cycle is 60 + 30 = **90 days**. The cash conversion cycle is 90 - 25 = **65 days**, from March 26 to May 30, the only stretch when Kodiak's own money is out.\n\nIf the supplier agreed to wait 45 days, the chairs would sell no faster and the operating cycle would still be 90. Kodiak's cash would be tied up for just 45.",
+          "text": "Kodiak Co. receives a load of chairs on March 1.\n\n- **March 26,** day 25: it pays the supplier.\n- **April 30,** day 60: it sells the chairs on credit.\n- **May 30,** day 90: the customer pays.\n\n1. **Operating cycle.** 60 days in stock and 30 days to collect: 60 + 30 = **90 days**, from March 1 to May 30.\n2. **Cash conversion cycle.** 90 - 25 = **65 days**, from March 26 to May 30. Only then is Kodiak's own money in the chairs.\n\n**Change one fact.** The supplier agrees to wait 45 days. The chairs sell no faster, and the customer pays no sooner, so the operating cycle is still 90 days. The cash conversion cycle drops to 90 - 45 = 45 days. Kodiak needs financing for 20 fewer days, although nothing in its own warehouse or sales office has improved. If the supplier later takes the longer terms back, the 20 days return.",
           "followups": [
-            "How much cash does each day tie up?",
-            "What if the customer paid in 15 days?",
-            "What would late payment do to supplier relations?"
+            "What if the customer paid in 15 days instead?",
+            "Which would help more, faster sales or later payment?",
+            "When would Kodiak's cash cycle be negative?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters.v2",
+          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each cycle points to a different fix. A long operating cycle means that goods or customers are slow, a job for buyers and salespeople. A short operating cycle with a long cash cycle means that the company pays its suppliers too soon, a job for whoever approves the bills.\n\nMix them up and the financing comes out wrong. A company that asks its bank for money to cover its whole operating cycle borrows for time that its suppliers already cover, free of charge, and pays interest it did not need. One that counts on supplier credit it does not have will be short of cash instead.",
+          "text": "The two cycles point to different problems and different amounts of money, so mixing them up leads a company to borrow the wrong sum and fix the wrong thing.\n\nSuppose Panda Industries has an operating cycle of 90 days and pays its suppliers on day 25. Its goods cost $10,000 a day, and for a rough estimate the owner values every day at that cost.\n\n- **Loan based on the operating cycle:** 90 × $10,000 = $900,000.\n- **Loan based on the cash conversion cycle:** 65 × $10,000 = $650,000.\n\nThe owner asks for $900,000. At 6%, the extra $250,000 costs $15,000 a year to cover days that the suppliers already finance at no charge.\n\nThe wrong diagnosis can cost more than the interest. If the operating cycle is long, goods are sitting or customers are slow, and buyers and salespeople have work to do. If the operating cycle is normal for the industry and the cash cycle is almost as long, the company is paying its bills too early, and the fix is in the accounts payable office.\n\nA manager who sees only \"our cycle is too long\" may press customers for faster payment and lose some of them. All the company needed was to stop paying 60-day invoices on day 25.",
           "followups": [
-            "Is a longer payables period always better?",
-            "What does a rising operating cycle suggest?",
-            "How does growth change the cash that is needed?"
+            "Is paying suppliers later always a good idea?",
+            "What does a negative cash cycle mean?",
+            "Why aren't all days worth the same dollars?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-plain": 1,
-        "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-example": 1,
-        "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters": 2
+        "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-example": 2,
+        "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters": 3,
+        "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "f393704e5bb0",
       "answers": [
         {
-          "id": "bar-working-capital-management.what-shortens-the-cycle.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The cycle is the time your own money is away from home. For each change, ask: does my money come home sooner, or leave later? Either one makes the trip shorter.\n\nCustomers who pay sooner bring it home sooner. Goods that sit longer keep it away longer, because they have to sell before anyone pays. Paying suppliers later means that it leaves later.\n\nThe one that trips people up is the supplier. It feels as though taking longer to pay should make a \"days\" number bigger. It does, but that number is subtracted, because it counts days on somebody else's money.",
+          "id": "bar-working-capital-management.what-shortens-the-cycle.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For each change, ask whether the company's own cash comes back sooner or goes out later. Either one shortens the cycle, and the opposite lengthens it.\n\n**Collecting faster: shorter.** The customer's payment ends the cycle. If it comes a day sooner, the cycle ends a day sooner.\n\n**Slower inventory: longer.** Goods must be sold before anyone can pay for them, so each extra day on the shelf delays the cash by a day.\n\n**Paying suppliers later: shorter.** This is the one that feels wrong, because days payables get larger. But they are **subtracted** in the formula: days inventory + days sales outstanding - days payables. A larger number to subtract gives a smaller result.\n\n**Several changes at once.** Add and subtract the days. The total can hide opposite movements, so look at each part.\n\n**Shorter is not always better.** A cycle that shrinks because customers are happy to pay sooner is healthy. One that shrinks because the company cannot pay its suppliers is a warning. Each improvement also has a price: discounts for faster payment, a greater chance of running out of stock, or lost supplier goodwill.\n\n**Days are not dollars.** One day of receivables is worth a day of sales, and one day of inventory or payables a day of cost of goods sold. Two changes of five days each can free very different amounts of cash.\n\nExam choices may reverse the payables effect, so check that one first.",
           "followups": [
-            "How is the cash conversion cycle computed?",
-            "What does it cost to stretch payments to suppliers?",
-            "Which of the three changes frees the most cash?"
+            "Which of the three changes frees the most cash per day?",
+            "Can the cycle ever fall below zero?",
+            "Does paying later also shorten the operating cycle?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.what-shortens-the-cycle.card-example.v1",
+          "id": "bar-working-capital-management.what-shortens-the-cycle.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s cycle is 50 days of inventory + 40 days to collect - 30 days to pay = 60 days. Three things happen in one year:\n\n- It starts emailing invoices at once, and customers pay in 35 days: the cycle drops by 5.\n- A new line of kayaks sells slowly, and inventory days go to 62: up by 12.\n- It arranges 34-day terms with suppliers: down by 4.\n\nThe new cycle is 62 + 35 - 34 = **63 days**. Two improvements were outweighed by one bad product, and Bear has to fund three more days than before.",
+          "text": "Bear Co.'s cycle is 50 days of inventory + 40 days to collect - 30 days to pay = 60 days. In one year, three things change:\n\n1. **Faster collection.** It sends invoices by email, and customers pay in 35 days. The cycle drops by 5.\n2. **Slower inventory.** A new line of kayaks sells poorly, and inventory days rise to 62. The cycle grows by 12.\n3. **Later payment.** Suppliers agree to 34 days. The cycle drops by 4.\n\nThe new cycle is 62 + 35 - 34 = **63 days**. Two improvements together were worth 9 days, and one bad product took 12.\n\n**Change one fact.** Bear drops the kayaks, and inventory stays at 50 days. The cycle is 50 + 35 - 34 = 51 days, which is 9 days better than at the start. The difference between 63 and 51 is entirely the kayaks. Someone who saw only that the cycle went from 60 to 63 might have blamed the credit department, which had in fact done its job.",
           "followups": [
-            "Why can't I value all three changes at one daily rate?",
-            "What should Bear do about the kayaks?",
-            "What if suppliers offered a discount for early payment?"
+            "What is Bear's operating cycle before and after?",
+            "How would I turn the 12 kayak days into dollars?",
+            "What might suppliers ask for in return for 34 days?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.what-shortens-the-cycle.card-matters.v1",
+          "id": "bar-working-capital-management.what-shortens-the-cycle.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every added day has to be paid for by borrowing or by using cash that could have gone elsewhere. For a company with $50,000 of cost going into goods each day, ten more days in the warehouse ties up half a million dollars. Nobody approves that amount. It just happens, one slow shipment at a time.\n\nKnowing the direction of each change also stops false celebrations. A shorter cycle looks like good management, but if it comes from not paying suppliers, it may be the first sign of trouble. The suppliers will notice before the shareholders do, and ask for cash on delivery.",
+          "text": "A longer cycle ties up cash without anyone having decided to spend it. Knowing which way each change works lets managers notice it and find the cause.\n\nSuppose Sloth Bear Co. sells goods that cost it $50,000 a day. Over a year, inventory slows by 10 days.\n\n- **Extra cash in the warehouse:** 10 × $50,000 = $500,000.\n- **Interest at 6%:** $500,000 × 6% = $30,000 a year.\n\nNo one signed for $500,000. It built up one slow shipment at a time, and the company learns about it when its credit line is full.\n\nNow suppose that the treasurer hides the problem by paying suppliers 10 days later. The cycle is back where it was, and the report to the board says \"unchanged\". The board sees no reason to act. The suppliers do notice. One stops giving discounts, another asks for cash on delivery, and the 10 days of supplier credit disappear just when the unsold goods are losing value.\n\nThe owners then need the $500,000 after all, plus whatever the old stock has lost. The parts of the cycle would have told them early: one number got worse, and the other only covered it up. A total that has not changed is not proof that nothing has.",
           "followups": [
-            "How do I tell a healthy shorter cycle from an unhealthy one?",
-            "What price does each improvement carry?",
-            "Can the cycle ever be negative?"
+            "What does each improvement usually cost?",
+            "How does a growing company's cycle use up cash?",
+            "Which part of the cycle should be checked first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.what-shortens-the-cycle.card-plain": 1,
-        "bar-working-capital-management.what-shortens-the-cycle.card-example": 1,
-        "bar-working-capital-management.what-shortens-the-cycle.card-matters": 1
+        "bar-working-capital-management.what-shortens-the-cycle.card-example": 2,
+        "bar-working-capital-management.what-shortens-the-cycle.card-matters": 2,
+        "bar-working-capital-management.what-shortens-the-cycle.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "3989b0e5c439",
       "answers": [
         {
-          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Turn each pile of dollars into time. Customers owe $400,000, and the company sells $10,000 a day, so they are 40 days behind. The warehouse holds $350,000 of goods, and $5,000 worth leaves each day, so stock lasts 70 days. The company itself owes suppliers 35 days' worth.\n\nNow follow one item. It waits 70 days to be sold and 40 more for the customer to pay: 110 days. For the first 35, the supplier is still waiting for its money, so the company is not out of pocket. That leaves 75 days in which its own cash is tied up.",
+          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The cycle is 75 days because the company's money goes out on day 35 and comes back on day 110. Following one item through the company shows where those dates come from.\n\n- **Day 0:** the goods arrive, and the supplier has not been paid.\n- **Day 35:** the company pays the supplier. Its own cash is now out.\n- **Day 70:** the goods are sold on credit.\n- **Day 110:** the customer pays, 40 days after the sale.\n\nFrom day 35 to day 110 is 75 days.\n\n**Two daily figures.** Receivables are recorded at selling price, so they are divided by daily sales, $10,000. Inventory and payables are recorded at cost, so they are divided by daily cost of goods sold, $5,000.\n\n**The sign of each part.** Days in inventory and days to collect are added, because the company waits through both. Days payables are subtracted, because someone else's money is in the goods for that time.\n\n**The dollars behind the days.** The company has $400,000 + $350,000 - $175,000 = $575,000 tied up in receivables and inventory, net of payables. To get dollars, use the balances themselves. Multiplying 75 days by one daily figure does not work, because the parts are measured on different scales.\n\nIf the question gives annual amounts, divide each by 365 first. If it asks for the **operating** cycle, stop at 110 days and leave payables out.",
           "followups": [
-            "What is the operating cycle here?",
-            "What would shorten this cycle the most?",
-            "Why is the daily figure for inventory only $5,000?"
+            "What would the cycle be if collection took 30 days?",
+            "How much cash would ten fewer inventory days free?",
+            "What would 10% growth do to the $575,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-steps.v1",
+          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Days to collect.** Receivables ÷ daily sales: $400,000 ÷ $10,000 = 40.\n2. **Days in stock.** Inventory ÷ daily cost of goods sold: $350,000 ÷ $5,000 = 70.\n3. **Days to pay.** Payables ÷ daily cost of goods sold: $175,000 ÷ $5,000 = 35.\n4. **Combine.** 70 + 40 - 35 = **75 days**.\n\nDividing everything by daily sales is the common mistake. That turns inventory into 35 days and payables into 17.5, for a cycle of 57.5 days. Inventory and payables are recorded at cost, so they need the daily cost. The other slip is to add the payables days instead of subtracting them.",
+          "text": "1. **Days sales outstanding.** Receivables ÷ daily sales: $400,000 ÷ $10,000 = 40 days. Customers take this long to pay.\n2. **Days in inventory.** Inventory ÷ daily cost of goods sold: $350,000 ÷ $5,000 = 70 days. Goods wait this long to be sold.\n3. **Days payables.** Payables ÷ daily cost of goods sold: $175,000 ÷ $5,000 = 35 days. Suppliers finance this part.\n4. **Combine them.** 70 + 40 - 35 = **75 days**.\n\nThe most common mistake is to divide all three balances by daily sales. Inventory becomes $350,000 ÷ $10,000 = 35 days, payables become $175,000 ÷ $10,000 = 17.5 days, and the cycle comes out at 35 + 40 - 17.5 = 57.5 days. Inventory and payables hold no profit, so they need the daily cost.\n\nAnother is to add payables: 70 + 40 + 35 = 145. As a check, the cash conversion cycle can never be longer than the operating cycle, which is 110 days here.",
           "followups": [
-            "What are the net dollars tied up here?",
-            "What if the company paid suppliers in 45 days?",
-            "How do I get daily figures from annual amounts?"
+            "What if payables were $225,000?",
+            "How do I get daily figures from annual amounts?",
+            "Which 10-day improvement would free the most cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-matters.v2",
+          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Seventy-five days says that this company has to find money for two and a half months of its own operations before it sees a return. Knowing it in advance decides how large a credit line to ask for. Divide all three by sales, get 57.5 days, and the line will be too small; the shortage will show up in the first busy month.\n\nIt also gives managers something to watch. If the figure was 60 last year, cash is going somewhere: slower customers, fuller shelves, or quicker payments. The three parts show which one, well before the bank balance does.",
+          "text": "The figure tells a company how long its own money is gone each time it buys goods, and how it compares with others in the same business. A wrong denominator can turn a weak position into an apparent strength.\n\nSuppose Koala Co. has these balances, and its closest rival reports a cycle of 65 days, computed properly.\n\n- **Koala's true cycle:** 75 days, which is 10 days longer than the rival's.\n- **With daily sales in every ratio:** 57.5 days, which looks 7.5 days shorter.\n\nKoala's managers read the second figure, congratulate the warehouse, and leave everything as it is. Closing the 10-day gap by holding less inventory would have freed 10 × $5,000 = $50,000. Instead, the money stays on the shelves, and Koala goes on paying interest to finance it.\n\nA bank that knows the industry will compute the figure correctly and ask why Koala is slower than its rival. The managers will not have an answer, because their own report says the opposite.\n\nThe three parts matter as much as the total. If the cycle was 60 days last year, something added 15. Slower customers, fuller shelves, and earlier payments to suppliers are fixed by different people, and only the separate figures show whom to ask.",
           "followups": [
-            "How much cash would a ten-day cut free up?",
-            "Which part of this cycle looks easiest to cut?",
-            "What happens to cash needs if sales double?"
+            "What usually makes inventory days rise?",
+            "What is the operating cycle here?",
+            "What does it cost to collect faster?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "bar-working-capital-management.cash-conversion-cycle-computation.card-plain": 1,
-        "bar-working-capital-management.cash-conversion-cycle-computation.card-steps": 1,
-        "bar-working-capital-management.cash-conversion-cycle-computation.card-matters": 2
+        "bar-working-capital-management.cash-conversion-cycle-computation.card-steps": 2,
+        "bar-working-capital-management.cash-conversion-cycle-computation.card-matters": 3,
+        "bar-working-capital-management.cash-conversion-cycle-computation.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "8185b683d0de",
       "answers": [
         {
-          "id": "bar-working-capital-management.value-of-a-day.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Speeding up is worth money, but the amount depends on what you speed up.\n\nWhen customers pay a day sooner, a day of **sales** comes in: $20,000. When the warehouse holds a day less, the company avoids buying a day of **goods**, and goods cost it $12,000 a day. The $8,000 between them is profit and other costs, which were never paid for the stock.\n\nSo five faster days at the cash register and ten leaner days in the warehouse are worth different amounts apiece. Price each at its own rate, then add.",
+          "id": "bar-working-capital-management.value-of-a-day.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Cutting days releases cash because the company needs a smaller balance to support the same sales. How much depends on what one day of that balance is worth.\n\n**A day of receivables is a day of sales.** Customers owe the selling price. Collecting 5 days sooner means that five days of sales, 5 × $20,000 = $100,000, are in the bank instead of in receivables.\n\n**A day of inventory is a day of cost of goods sold.** Goods are carried at what they cost. Holding 10 fewer days means that 10 × $12,000 = $120,000 of goods do not have to be bought and stored.\n\n**Payables work at cost too.** Paying suppliers later leaves a day of cost of goods sold in the bank for each day.\n\n**It happens once.** The balances drop to a new level, and $220,000 comes out. It does not come out again each year. What repeats is the benefit of having it, such as the interest saved. At 6%, that is $220,000 × 6% = $13,200 a year.\n\n**It is not free.** Faster collection may require a discount, and lower inventory means more frequent orders and a greater chance of running out. Compare those annual costs with the annual benefit, not with the $220,000.\n\nIf a question gives the total cut in the cycle, such as \"15 days\", look for how it splits between receivables, inventory, and payables. Without the split, the cash freed cannot be computed.",
           "followups": [
-            "What is the freed cash worth in yearly interest?",
-            "What does it cost to collect faster?",
-            "Is this cash freed once or every year?"
+            "What if the company also paid suppliers 5 days later?",
+            "Why is a day of receivables worth more than a day of inventory?",
+            "What does it take to hold less inventory safely?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.value-of-a-day.card-steps.v1",
+          "id": "bar-working-capital-management.value-of-a-day.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Faster collection.** A day of receivables is a day of sales: 5 × $20,000 = $100,000.\n2. **Less inventory.** A day of inventory is a day of cost of goods sold: 10 × $12,000 = $120,000.\n3. **Add.** $100,000 + $120,000 = **$220,000**.\n\nThe trap is to say that the cycle is 15 days shorter and use one rate for all of it. At daily sales, 15 × $20,000 = $300,000, which is too much. At daily cost, 15 × $12,000 = $180,000, which is too little. Keep the two parts apart until the last step.",
+          "text": "1. **Value the faster collection.** Receivables are carried at selling price, so use daily sales: 5 × $20,000 = $100,000.\n2. **Value the lower inventory.** Inventory is carried at cost, so use daily cost of goods sold: 10 × $12,000 = $120,000.\n3. **Add the two.** $100,000 + $120,000 = **$220,000**.\n\nThe usual mistake is to add the days first and use one rate. The cycle is 5 + 10 = 15 days shorter, and 15 × $20,000 = $300,000 is too much, because it values inventory at selling price. Using cost for everything, 15 × $12,000 = $180,000, is too little, because it leaves the profit out of receivables. Both amounts tend to appear among the choices. The right answer has to fall between them, since it uses one rate for some days and the other rate for the rest.",
           "followups": [
-            "What if it also paid suppliers 5 days later?",
-            "How much interest does $220,000 save at 6%?",
-            "Which change is more valuable per day?"
+            "What if inventory rose by 3 days instead?",
+            "What annual interest would $220,000 save at 5%?",
+            "What if it also paid suppliers 4 days sooner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.value-of-a-day.card-matters.v1",
+          "id": "bar-working-capital-management.value-of-a-day.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose a treasurer promises the board $300,000 from \"cutting 15 days\", and the company signs for a new truck on the strength of it. Only $220,000 turns up. The missing $80,000 has to be borrowed in a hurry, and nobody can say where it went, because it was never there.\n\nThe right rates also show where to put the effort. At $20,000 against $12,000, a day off collections is worth more than a day off the shelves. If the credit department and the warehouse want the same consultant, that settles who should get one first, provided the cost of each improvement is similar.",
+          "text": "Managers make commitments on the strength of the cash that a plan is supposed to release. If the days are valued at the wrong rate, part of that cash does not exist.\n\nSuppose Polar Inc.'s treasurer tells the board that cutting 15 days will free 15 × $20,000 = $300,000. The board uses the figure to pay for a new delivery truck and a smaller credit line. The plan works exactly as intended, and $220,000 comes in.\n\n- **Missing:** $300,000 - $220,000 = $80,000.\n- **Where it went:** nowhere. It was the profit on goods that were still in the warehouse, counted as if it were cash.\n\nPolar has to borrow $80,000 in a hurry, after telling its bank that it needed less. The credit and warehouse managers, who met their targets, are asked to explain a shortfall that they did not cause.\n\nThe two rates also show where effort pays most. A day off receivables frees $20,000, and a day off inventory frees $12,000. If either can be had for the same cost and trouble, Polar should start with collections. With one rate for both, the two look equally good, and the company may spend its time on the smaller one.",
           "followups": [
-            "What might customers do if pushed to pay sooner?",
-            "What risks come with holding less inventory?",
-            "What does each lever usually cost?"
+            "What might customers do if pressed to pay sooner?",
+            "How is the cost of a cash discount compared with this?",
+            "Is the $220,000 freed once or every year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.value-of-a-day.card-plain": 1,
-        "bar-working-capital-management.value-of-a-day.card-steps": 1,
-        "bar-working-capital-management.value-of-a-day.card-matters": 1
+        "bar-working-capital-management.value-of-a-day.card-steps": 2,
+        "bar-working-capital-management.value-of-a-day.card-matters": 2,
+        "bar-working-capital-management.value-of-a-day.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "b0cfb4c414c1",
       "answers": [
         {
-          "id": "bar-working-capital-management.growth-and-cash-needs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Selling more means buying more stock and waiting on more unpaid invoices before the extra money shows up. Suppliers help by extending more credit too, but the company still has to put in the difference. If it had $2,000,000 tied up before, 10% more business ties up 10% more.\n\nThe surprise is that this happens even when each sale is profitable. The profit is real, but it is sitting in the warehouse and in customers' unpaid bills.\n\nAnd the money does not come back while sales stay at the new level. That is why a short loan is the wrong tool for it.",
+          "id": "bar-working-capital-management.growth-and-cash-needs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "If days stay the same, each balance rises in step with sales. The net investment does too, so 10% more business needs 10% more money, or $200,000.\n\n**Why profit does not cover it at once.** A sale can be profitable and still bring no cash for weeks. In the meantime, the company has paid for the goods and must already buy the next ones. The profit is in the records, while the cash is in inventory and receivables.\n\n**Suppliers carry a part.** Payables grow by 10% as well, which is why the calculation starts from the **net** figure.\n\n**Why long-term money.** The added inventory and receivables are there as long as sales stay at the higher level. They are permanent current assets. A short-term loan would come due with nothing to repay it, so the matching principle calls for long-term debt or equity, which includes profits kept in the business.\n\n**If the growth is seasonal,** the answer changes. A holiday increase turns back into cash, and short-term borrowing fits.\n\n**When the shortcut fails.** Multiplying the net investment by the growth rate works only when sales and cost of goods sold grow at the same rate and all three days figures stay the same. If anything differs, compute each balance: days × the new daily amount.\n\nA company with a negative cash cycle can see the reverse. Growth increases what suppliers provide by more than its own needs.",
           "followups": [
-            "What if the company also collected faster as it grew?",
-            "Can profits pay for this added investment?",
-            "What happens when sales shrink?"
+            "How could the company grow without raising new money?",
+            "What happens to the $2,000,000 if sales shrink?",
+            "What if days sales outstanding rose as sales grew?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.growth-and-cash-needs.card-steps.v2",
+          "id": "bar-working-capital-management.growth-and-cash-needs.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **What grows:** with days unchanged, receivables follow sales, and inventory and payables follow cost of goods sold, each up 10%.\n2. **Added financing:** $2,000,000 × 10% = **$200,000**.\n3. **Type:** the need lasts while sales stay higher, so use **long-term** debt or equity.\n\nDo not forget that payables grow too.",
+          "text": "1. **Check what grows.** With days unchanged, receivables follow sales, and inventory and payables follow cost of goods sold. Both grow 10%, so the net investment does too.\n2. **Find the added financing.** $2,000,000 × 10% = **$200,000**. The new net investment is $2,200,000.\n3. **Choose the kind.** The need lasts as long as the higher sales do, so it is permanent: **long-term** debt or equity.\n\nThe usual mistake is to forget that payables grow as well. Suppose the $2,000,000 is made up of $1,200,000 of receivables and $1,500,000 of inventory, less $700,000 of payables. Counting only the assets gives $2,700,000 × 10% = $270,000. Suppliers provide $700,000 × 10% = $70,000 of that, which leaves $200,000. Another wrong choice has the right amount with \"short-term\" beside it, on the reasoning that inventory and receivables are current assets.",
           "followups": [
-            "What if sales grew 10% but cost did not?",
-            "How is each balance worked out after growth?",
-            "How much would 30% growth need?"
+            "What if sales grew 25% with the same days?",
+            "What if suppliers cut their payment terms as well?",
+            "How would a holiday-only increase be financed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.growth-and-cash-needs.card-matters.v1",
+          "id": "bar-working-capital-management.growth-and-cash-needs.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies go broke on good news. A large order arrives, the owner hires and buys to fill it, and the bills come due months before the customer pays. The income statement shows a record profit in the month that the payroll check bounces.\n\nWorking out the $200,000 first gives the owner choices: raise long-term money, ask the customer for a deposit, or grow more slowly. Finding out later leaves only bad ones. Lenders look for this as well, because fast growth with no plan to pay for it is one of the more reliable signs of a customer in trouble.",
+          "text": "Growth can put a profitable company out of business, because the cash is needed before the profit arrives.\n\nSuppose Sloth Bear Co. earns $120,000 a year after tax and has $2,000,000 tied up in receivables and inventory, net of payables. A new customer raises sales by 10%.\n\n- **Added investment:** $200,000.\n- **A year's profit, all of it kept in the business:** $120,000.\n- **Gap:** $80,000, in a year that the income statement calls the best ever.\n\nIf the owner has not planned for the gap, the company fills it with whatever is available: late payments to suppliers, an overdraft, or a 90-day loan. The loan is the trap. When it is due, the money is still in stock and unpaid invoices, and the new sales level needs it to stay there.\n\nComputing the $200,000 before signing the contract gives the owner real choices, such as a long-term loan, a deposit from the new customer, or slower growth. Afterward, the only choices left are expensive.\n\nLenders look for exactly this. A bank that sees sales up sharply and no plan to finance the extra working capital expects an urgent call within months. It is more willing to lend to the owner who asks first.",
           "followups": [
-            "Why can a retailer grow without needing cash?",
-            "How does the cash conversion cycle predict this need?",
-            "What if the growth is only seasonal?"
+            "Why can some retailers grow without new financing?",
+            "How would faster collection reduce the $200,000?",
+            "What is the danger of using short-term debt here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.growth-and-cash-needs.card-plain": 1,
-        "bar-working-capital-management.growth-and-cash-needs.card-steps": 2,
-        "bar-working-capital-management.growth-and-cash-needs.card-matters": 1
+        "bar-working-capital-management.growth-and-cash-needs.card-steps": 3,
+        "bar-working-capital-management.growth-and-cash-needs.card-matters": 2,
+        "bar-working-capital-management.growth-and-cash-needs.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "493f024c39e1",
       "answers": [
         {
-          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Shoppers pay at the register almost at once. The supplier of the goods they bought will not be paid for weeks. In between, the store is holding the supplier's money and can use it.\n\nOn average here, goods arrive, sell on day 15, and turn into cash on day 18. The bill is due on day 40. For 22 days, the store has the cash and has not yet paid for what it sold.\n\nThat is what the minus sign says: money comes home before it ever left. The more the store sells, the more of its suppliers' cash it has on hand.",
+          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A negative cycle means that the company has its customers' money before it has to pay for the goods they bought. Here that lead is 22 days.\n\n**The timeline.** Goods arrive on day 0, are sold on day 15, and turn into cash on day 18. The supplier is paid on day 40. Between day 18 and day 40, the store holds cash that it will owe later.\n\n**Why it is a source of financing.** With enough supplier credit, payables are larger than receivables and inventory together. The extra is money that suppliers have in effect lent to the store, normally without interest.\n\n**Why growth releases cash.** A company with a positive cycle must invest more as it grows. With a negative cycle, each increase in sales adds more to payables than to receivables and inventory, so cash builds up.\n\n**Who has one.** Retailers that are paid by card within days, move goods quickly, and are large enough to get long terms from suppliers. All three parts help.\n\n**What can go wrong.** The money is borrowed, not earned. If sales fall, payables shrink by more dollars than the other two balances, and cash flows out. A cycle can also look negative because the company cannot pay its suppliers, which is a bad sign.\n\nOn the exam, do not \"correct\" a negative answer to a positive one. If days payables are more than days inventory plus days sales outstanding, the result has to be negative.",
           "followups": [
-            "What kinds of businesses have a negative cycle?",
-            "What happens if sales fall?",
-            "Is a negative cycle always a good sign?"
+            "How would the store's current ratio look?",
+            "What if suppliers shortened their terms to 20 days?",
+            "What is the operating cycle here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-steps.v1",
+          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Operating cycle.** Days in stock plus days to collect: 15 + 3 = 18 days.\n2. **Take off supplier credit.** 18 - 40 = **-22 days**.\n3. **Read the sign.** Customers pay on day 18, and suppliers are paid on day 40, so the cash arrives 22 days before it is needed.\n\nThe usual slip is to report 22 days, on the feeling that a length of time cannot be negative. That would reverse the meaning, from suppliers financing the store to the store financing itself. Another is to add all three figures, 58, which counts supplier credit as a burden.",
+          "text": "1. **Add the days the store waits.** 15 days in inventory and 3 days to collect: 15 + 3 = 18 days. This is the operating cycle.\n2. **Subtract the days suppliers wait.** 18 - 40 = **-22 days**.\n3. **Read the sign.** Cash from customers arrives on day 18, and suppliers are paid on day 40. The store has the money for 22 days before it owes it.\n\nThe usual mistake is to report 22 days, because a negative number of days looks like an error. That reverses the meaning: a positive 22 would say that the store has to finance its own goods for three weeks. Another is to add all three figures, 15 + 3 + 40 = 58, which treats supplier credit as a delay that the store pays for. Check the sign by asking who is paid first. If the store is paid before its supplier is, the cycle is negative.",
           "followups": [
-            "What if suppliers demanded payment in 15 days?",
-            "How much cash does the 22 days represent?",
-            "Which number should the store watch most closely?"
+            "What if inventory slowed to 45 days?",
+            "What if the store paid suppliers in 18 days?",
+            "How would growth affect the store's cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-matters.v1",
+          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-matters.v2",
           "preset": "card-matters",
-          "text": "A store in this position can open new branches largely on its suppliers' money. It borrows less than a rival with a long cycle, and its rapid growth brings cash in where others run dry.\n\nIt works in reverse just as smoothly. When sales fall, the old bills still come due, and there are fewer new customers whose money can pay them. Retailers that looked rich in cash have emptied out within months this way, and their suppliers, who had been the lenders all along without charging for it, took the loss. The cash on such a balance sheet is partly theirs.",
+          "text": "A negative cycle fills a company's bank account with money that belongs, in a sense, to its suppliers. Owners who take it for profit can be caught out when sales fall.\n\nSuppose Panda Industries runs stores with these days. Sales are $14,000 a day, and cost of goods sold is $10,000 a day.\n\n- **Owed to suppliers:** 40 × $10,000 = $400,000.\n- **In inventory:** 15 × $10,000 = $150,000.\n- **In receivables:** 3 × $14,000 = $42,000.\n- **Net supplier money in the business:** $400,000 - $150,000 - $42,000 = $208,000.\n\nThe owner sees the cash balance grow with each new store and spends $200,000 on renovations. Then a competitor opens, and sales fall by half. With the same days, supplier money falls by half as well, to $104,000. Old bills of $104,000 have to be paid from cash that is no longer there.\n\nSuppliers get nervous and shorten their terms, which takes out still more. A chain that never borrowed from a bank can run out of money within weeks, and its suppliers, who were its lenders all along, take the loss.\n\nThe advantage is real, and it pays for fast growth without interest. It is safe only if the company remembers that the money has to go back when growth stops.",
           "followups": [
-            "How does this affect the current ratio?",
             "Why do suppliers agree to such long terms?",
-            "How does growth affect a company with a positive cycle?"
+            "How does a positive cycle behave when sales fall?",
+            "Does a negative cycle make the current ratio low?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.negative-cash-conversion-cycle.card-plain": 1,
-        "bar-working-capital-management.negative-cash-conversion-cycle.card-steps": 1,
-        "bar-working-capital-management.negative-cash-conversion-cycle.card-matters": 1
+        "bar-working-capital-management.negative-cash-conversion-cycle.card-steps": 2,
+        "bar-working-capital-management.negative-cash-conversion-cycle.card-matters": 2,
+        "bar-working-capital-management.negative-cash-conversion-cycle.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "cd5a731807bb",
       "answers": [
         {
-          "id": "bar-working-capital-management.collection-vs-disbursement-float.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A check spends a few days in limbo between the person who wrote it and the bank account it is headed for. Whether that helps or hurts depends on which end you are at.\n\nIf a customer is paying you, those are days when the money is yours and you cannot touch it. If you are the one paying, they are days when you have sent the money and it is still in your account, earning for you.\n\nSo a company wants its incoming checks to travel fast. Its outgoing ones can take their time.",
+          "id": "bar-working-capital-management.collection-vs-disbursement-float.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Float is the time between when a payment is sent and when the money can be used. The same delay hurts the one who receives it and helps the one who pays it.\n\n**Collection float** has three parts:\n\n- **Mail time,** while the check travels.\n- **Processing time,** while the company opens the envelope, records the check, and deposits it.\n- **Clearing time,** while the bank waits to make the money available.\n\nDuring all three, the customer has paid, and the company cannot use the money. A lockbox attacks the first two. Electronic payment removes most of all three.\n\n**Disbursement float** is the time from when the company writes a check until the check clears its bank. The company's books show the money as gone, but it is still in the account.\n\n**In dollars,** float is the number of days times the daily amount. A company that receives $40,000 a day with 4 days of collection float has $160,000 on its way at any moment.\n\n**Limits on using it.** A company may keep a smaller book balance if its checks reliably take longer to clear than its deposits. It may not create false balances by moving checks between banks. That is check kiting, which is fraud.\n\nOn the exam, first decide whether the company is receiving or paying. Mail delay on a customer's check is collection float, and it is bad news. Mail delay on the company's own check to a supplier is disbursement float.",
           "followups": [
-            "What are the three parts of collection float?",
-            "How do electronic payments change float?",
-            "What is net float?"
+            "What is net float?",
+            "When is a lockbox worth its cost?",
+            "How has electronic clearing changed float?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.collection-vs-disbursement-float.card-example.v1",
+          "id": "bar-working-capital-management.collection-vs-disbursement-float.card-example.v2",
           "preset": "card-example",
-          "text": "On Monday, a customer mails Panda Industries a $30,000 check. It arrives Wednesday, Panda's staff process it Thursday, and the bank makes the money available on Friday. That is 4 days of **collection float**. Panda might borrow $30,000 in the meantime, though its customer has already \"paid\".\n\nAlso on Monday, Panda mails a $20,000 check to a supplier. It clears Panda's bank the following Monday. For those 7 days of **disbursement float**, Panda's books say that the $20,000 is gone, while the bank still shows it.\n\nIf the customer had paid electronically, Panda could have had its money at the start of the week.",
+          "text": "Two checks go into the mail on Monday.\n\n1. **A customer sends Panda Industries $30,000.** It arrives on Wednesday, Panda processes it on Thursday, and the bank makes the money available on Friday. That is **4 days of collection float**. Panda cannot use the $30,000 until Friday, although its customer has already \"paid\".\n2. **Panda sends a supplier $20,000.** The check clears Panda's bank the following Monday. That is **7 days of disbursement float**. Panda's books show the $20,000 as spent, while the bank still has it.\n\n**Change one fact.** The customer mails the check to a lockbox in its own city. It arrives on Tuesday, the bank deposits it the same day, and the money is available on Wednesday. Collection float falls from 4 days to 2, because the mail trip is shorter and Panda's own processing day is gone. The supplier's check is not affected. A lockbox speeds up money coming in and does nothing for money going out.",
           "followups": [
-            "Which part of the 4 days would a lockbox cut?",
-            "Can Panda spend the $20,000 before it clears?",
-            "Which of the two is larger in dollars?"
+            "How much cash would 2 days free on $30,000 daily?",
+            "Can Panda spend the $20,000 before the check clears?",
+            "What if the customer had paid electronically?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.collection-vs-disbursement-float.card-matters.v1",
+          "id": "bar-working-capital-management.collection-vs-disbursement-float.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that receives $100,000 a day and waits five days for it has half a million dollars out of reach at all times. It pays interest to borrow what it already owns. Noticing that is what makes lockboxes and electronic payments worth paying for.\n\nFloat also tempts people. Leaning on checks that have not cleared works until a supplier deposits one early and it bounces, taking the company's good name with it. And moving checks between two banks to create balances that do not exist is **check kiting**, a form of bank fraud, whatever the person doing it calls it.",
+          "text": "Collection float is money that the company has earned and must still borrow against. Because it never appears as an expense, it is easy to overlook.\n\nSuppose Grizzly Inc. receives $100,000 a day by check, and it takes 5 days for the money to become usable.\n\n- **On its way at any moment:** 5 × $100,000 = $500,000.\n- **Interest on an equal bank loan at 6%:** $500,000 × 6% = $30,000 a year.\n\nNo line in the income statement says \"slow mail, $30,000\". The owners see ordinary interest expense and assume that it is the cost of doing business. A manager who puts the number on paper can compare it with the price of a lockbox or a discount for electronic payment.\n\nDisbursement float carries the opposite danger, because it makes a company look richer than it is. Suppose Grizzly's bank shows $90,000, and $80,000 of its checks have not cleared. If the treasurer spends $50,000 on the strength of the bank balance, some of those checks bounce. A supplier that had always shipped on credit now wants cash first.\n\nIn both cases, the harm comes from treating a payment in transit as if it had arrived. Knowing which side of the payment it is on tells the company what to speed up and what to leave alone.",
           "followups": [
-            "How does a lockbox reduce collection float?",
-            "Why has disbursement float shrunk?",
-            "How do I put a dollar value on float?"
+            "Which parts of collection float does a lockbox cut?",
+            "What is check kiting?",
+            "Which balance is higher when net float is positive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.collection-vs-disbursement-float.card-plain": 1,
-        "bar-working-capital-management.collection-vs-disbursement-float.card-example": 1,
-        "bar-working-capital-management.collection-vs-disbursement-float.card-matters": 1
+        "bar-working-capital-management.collection-vs-disbursement-float.card-example": 2,
+        "bar-working-capital-management.collection-vs-disbursement-float.card-matters": 2,
+        "bar-working-capital-management.collection-vs-disbursement-float.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "764383b2b532",
       "answers": [
         {
-          "id": "bar-working-capital-management.lockbox-decision.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Getting money two days sooner does not make the company $400,000 richer. The customers were going to pay anyway. What changes is that $400,000 that was always in the mail is now always in the bank, where it can earn 5% or pay down a loan.\n\nSo the gain is what the money earns in a year, $20,000. The bank charges $12,000 for the service. Paying $12,000 to make $20,000 is a good deal, by $8,000.\n\nIt is like renting out a spare room: what you gain is the rent, not the price of the room.",
+          "id": "bar-working-capital-management.lockbox-decision.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A lockbox is worth using when what the freed cash earns in a year is more than the service costs in a year. Here that is $20,000 against $12,000.\n\n**What a lockbox does.** Customers mail their checks to a post office box near them. The bank empties it several times a day and deposits the checks at once. Mail time is shorter, and the company's own processing time drops out.\n\n**Why $400,000 is not the benefit.** The customers would have paid anyway. The lockbox moves $400,000 from \"in the mail\" to \"in the bank\" one time, and it stays there as long as the service is used. The company is not $400,000 richer. It gains the use of the money.\n\n**What the money is worth.** It can earn interest or pay down a loan. Use the rate that fits what the company would really do with it. The question gives 5%.\n\n**Costs that a question may add.** Many banks charge for each check on top of a fixed fee. Multiply the fee by the number of checks a year and add the two. A company with many small checks may find that a lockbox costs too much, even with high daily receipts.\n\n**The decision rule in one line:** days saved × daily receipts × rate must be greater than the annual cost.\n\nOn the exam, compare a yearly amount with a yearly amount. Setting $400,000 against $12,000 mixes a balance with an annual cost.",
           "followups": [
-            "How does a lockbox speed up the mail?",
-            "What if interest rates fell to 3%?",
-            "Which companies gain the most from a lockbox?"
+            "What if the bank charged $0.30 for each check?",
+            "How do I find the break-even number of days?",
+            "Which part of float does the lockbox not remove?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.lockbox-decision.card-steps.v1",
+          "id": "bar-working-capital-management.lockbox-decision.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Cash freed.** 2 × $200,000 = $400,000. This happens once and stays freed.\n2. **What it earns each year.** $400,000 × 5% = $20,000.\n3. **Take off the fee.** $20,000 - $12,000 = **$8,000 net gain a year**, so use it.\n\nTo see the break-even, turn it around: $12,000 ÷ 5% = $240,000 must be freed, and $240,000 ÷ $200,000 = 1.2 days. The bank's estimate of 2 days leaves some room for error.\n\nThe usual slip is to compare the $12,000 fee with the $400,000 itself. That makes nearly any lockbox look wonderful, even one that loses money every year.",
+          "text": "1. **Find the cash freed.** Days saved × daily receipts: 2 × $200,000 = $400,000.\n2. **Find what it earns in a year.** $400,000 × 5% = $20,000.\n3. **Subtract the annual fee.** $20,000 - $12,000 = **$8,000** net gain, so the lockbox is worth using.\n4. **Test how safe the answer is.** The fee is covered when $12,000 ÷ 5% = $240,000 is freed. That takes $240,000 ÷ $200,000 = 1.2 days. The bank's estimate of 2 days could be too high by 0.8 days before the company lost money.\n\nThe usual mistake is to compare the fee with the freed cash: $400,000 - $12,000 = $388,000. That treats a one-time shift in timing as income. By that test, almost any lockbox would look good, even one whose freed cash earns less than its fee. The rate has to come in before the fee is subtracted.",
           "followups": [
-            "What if the bank also charged per check?",
             "What if the lockbox saved only 1 day?",
-            "Which rate should be used, 5% or the borrowing rate?"
+            "What if freed cash could earn only 2%?",
+            "What if daily receipts were $100,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.lockbox-decision.card-matters.v1",
+          "id": "bar-working-capital-management.lockbox-decision.card-matters.v2",
           "preset": "card-matters",
-          "text": "Banks sell this service with the big number: \"We will free $400,000 for you.\" A small company with $20,000 of receipts a day hears a similar pitch, and for it, two days free $40,000, worth $2,000 a year. Signing the same $12,000 contract would lose $10,000 every year, and nobody would notice, because the fee is spread over twelve bank statements.\n\nThe benefit also depends on the rate. A lockbox that paid for itself at 5% loses money at 2%, so a contract signed when rates were high deserves another look when they fall.",
+          "text": "The large number in the offer is the cash freed, and the small one is what it earns. A company that decides on the large number can sign a contract that loses money every year.\n\nSuppose Koala Co. receives $20,000 a day. Its bank offers a lockbox that saves 2 days, for the same $12,000 a year.\n\n- **Cash freed:** 2 × $20,000 = $40,000.\n- **What it earns at 5%:** $2,000 a year.\n- **Net result:** $12,000 - $2,000 = $10,000 **lost** each year.\n\nThe offer says \"free up $40,000 of your cash\", and the owner signs. The fee is taken from the account at $1,000 a month and looks like any other bank charge. No report compares it with $2,000 of interest, so the loss can continue for years.\n\nThe decision can also go bad later. For the company with $200,000 a day, a drop in rates from 5% to 2% cuts the benefit to $400,000 × 2% = $8,000, which is $4,000 less than the fee. As more customers pay electronically, fewer checks go through the box, and the benefit shrinks again.\n\nSo the arithmetic is worth repeating whenever rates or payment habits change. Owners pay for a service that was a good idea once, unless someone checks that it still is.",
           "followups": [
-            "How do electronic payments change this decision?",
-            "What is the break-even formula for a lockbox?",
-            "What other ways speed up collections?"
+            "Which companies gain the most from a lockbox?",
+            "What are other ways to speed up collections?",
+            "Does a lockbox change disbursement float?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.lockbox-decision.card-plain": 1,
-        "bar-working-capital-management.lockbox-decision.card-steps": 1,
-        "bar-working-capital-management.lockbox-decision.card-matters": 1
+        "bar-working-capital-management.lockbox-decision.card-steps": 2,
+        "bar-working-capital-management.lockbox-decision.card-matters": 2,
+        "bar-working-capital-management.lockbox-decision.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "fe40740c4887",
       "answers": [
         {
-          "id": "bar-working-capital-management.net-float.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company's own records and the bank's never quite agree, because each hears news at a different time.\n\nWhen the company writes a check, its books drop at once, but the bank hears about it 5 days later. Until then, the bank shows more. When it makes a deposit, its books rise at once, but the bank holds the money back for 2 days. Until then, the bank shows less.\n\nThe checks run further behind than the deposits here, so the bank's figure is higher overall. Net float is simply how much higher, once the two delays are set against each other.",
+          "id": "bar-working-capital-management.net-float.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net float is the gap between what the bank says is available and what the company's books say. It exists because the two records hear about the same payment at different times.\n\n**Checks written.** The company deducts a check from its books on the day it writes it. The bank deducts it when it clears, 5 days later here. So 5 days of checks, $250,000, are still in the bank balance but not in the books. This pushes the bank balance **up** compared with the books.\n\n**Checks deposited.** The company adds a deposit to its books at once. The bank makes it available 2 days later. So 2 days of deposits, $120,000, are in the books but not yet available. This pushes the available bank balance **down**.\n\n**The net.** The first effect is larger, so the available balance is $130,000 above the books. If collection float were larger, net float would be negative, and the books would show more than the bank would let the company use.\n\n**What is left out.** Mail and processing time on customers' checks does not count here. Until the company records a check, it is in neither balance, so it cannot cause a difference between them.\n\nOn the exam, \"days to clear\" goes with checks the company writes, and \"days until available\" goes with deposits. Positive net float always means that the bank balance is the higher one.",
           "followups": [
-            "What would negative net float mean?",
-            "Can the company safely spend its net float?",
-            "Why is mail time left out here?"
+            "Can the company run on a smaller book balance?",
+            "What would faster check clearing do to net float?",
+            "How does check kiting differ from using net float?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.net-float.card-steps.v2",
+          "id": "bar-working-capital-management.net-float.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Disbursement float:** checks not yet cleared: 5 × $50,000 = $250,000. The bank balance is higher than the books.\n2. **Collection float:** deposits not yet available: 2 × $60,000 = $120,000. The bank balance is lower.\n3. **Net:** $250,000 - $120,000 = **$130,000**, with the available bank balance higher.\n\nDo not add the two floats.",
+          "text": "1. **Find disbursement float.** Checks written but not yet cleared: 5 × $50,000 = $250,000. The bank still shows this money, and the books do not.\n2. **Find collection float.** Deposits recorded but not yet available: 2 × $60,000 = $120,000. The books show this money, and the bank does not release it yet.\n3. **Take the difference.** $250,000 - $120,000 = **$130,000**.\n4. **Say which balance is higher.** Disbursement float is larger, so the **available bank balance** is $130,000 above the book balance.\n\nThe usual mistake is to add the two: $250,000 + $120,000 = $370,000. They pull in opposite directions, so one has to be subtracted from the other. A second trap is to compare the daily amounts and conclude that the books must be higher, because deposits of $60,000 are more than checks of $50,000. The number of days matters just as much, and checks take longer.",
           "followups": [
             "What if checks cleared in only 2 days?",
-            "What if the company wrote fewer checks?",
-            "What if deposits were available the same day?"
+            "What if deposits were available the same day?",
+            "What if mail time on customers' checks were given too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.net-float.card-matters.v1",
+          "id": "bar-working-capital-management.net-float.card-matters.v2",
           "preset": "card-matters",
-          "text": "A treasurer who reads only the bank's figure will think there is $130,000 to spare. If it is spent, and the outstanding checks come in on schedule, they bounce. The company then pays fees, upsets its suppliers, and looks insolvent when it was only careless.\n\nRead properly, the same number is useful. A company whose float is steady and positive can run with a smaller balance on its books and put the difference to work. The word to watch is \"steady\". Clearing times have been getting shorter, and a cushion that depends on slow checks can vanish without warning.",
+          "text": "A treasurer who looks only at the bank balance sees money that is already promised to someone. Net float says how much.\n\nSuppose Kodiak Co. has $40,000 in its books, and its bank shows $170,000 available. The $130,000 difference is net float. A manager checks the bank's website, sees $170,000, and approves $100,000 for new equipment.\n\n- **Really free:** $40,000, by the company's own books.\n- **Spent beyond that:** $60,000.\n\nChecks written last week arrive at the bank on schedule. Some of them bounce, the bank charges fees, and a supplier who was not paid stops a shipment. Kodiak had enough business and enough customers. It ran into trouble because it spent the same money twice.\n\nUsed carefully, the number is helpful. If net float is steady, a company can keep a smaller balance in its books and use the rest to pay down a loan. At 6%, $130,000 saves $7,800 a year.\n\nThe condition is \"steady\". If banks begin to clear Kodiak's checks in 2 days instead of 5, disbursement float drops to $100,000. Net float becomes $100,000 - $120,000 = -$20,000, and the cushion is gone. A company that had come to depend on it needs $150,000 from somewhere else.",
           "followups": [
-            "How does electronic clearing affect net float?",
-            "What separates using float from check kiting?",
-            "How do zero-balance accounts help manage this?"
+            "Why has float been shrinking?",
+            "How is using net float different from check kiting?",
+            "How could zero-balance accounts help Kodiak?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.net-float.card-plain": 1,
-        "bar-working-capital-management.net-float.card-steps": 2,
-        "bar-working-capital-management.net-float.card-matters": 1
+        "bar-working-capital-management.net-float.card-steps": 3,
+        "bar-working-capital-management.net-float.card-matters": 2,
+        "bar-working-capital-management.net-float.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "b7cbebbc383f",
       "answers": [
         {
-          "id": "bar-working-capital-management.concentration-banking-vs-zba.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both fight the same waste: small sums of money lying idle in many accounts. They work at opposite ends.\n\nMoney comes in at many places, like coins dropped in jars around the house. **Concentration banking** empties all the jars into one big one each evening, so the total can be put to use.\n\nMoney also goes out from many places: payroll, each division, rent. Keeping a cushion in every one wastes cash. A **zero-balance account** keeps nothing in them. When a check comes in to be paid, the bank tops the account up by exactly that amount from the main one.",
-          "followups": [
-            "Can a company use both together?",
-            "Why not pay everything from one account?",
-            "How does a lockbox differ from these two?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-working-capital-management.concentration-banking-vs-zba.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. has shops in six cities, and each shop deposits at a local bank. Every evening, the banks send whatever is over a small minimum to Bear's main account in Chicago. That is **concentration banking**. The treasurer now has $900,000 in one place in the evening instead of $150,000 in each of six.\n\nBear pays its staff from a separate payroll account. On Friday, $210,000 of paychecks come in. The bank moves exactly $210,000 from the main account, pays them, and the payroll account is at zero again. That is a **zero-balance account**.",
-          "followups": [
-            "What can Bear do with the $900,000?",
-            "What if the main account ran short on Friday?",
-            "How much could the pooled cash earn in a year?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-working-capital-management.concentration-banking-vs-zba.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Scattered balances are easy to overlook, since each one is small. Ten branches with $80,000 apiece add up to $800,000 that earns nothing, while the head office borrows $500,000 at 7%. The company pays its bank $35,000 a year to lend it less than it already had.\n\nKeeping separate accounts still has its uses. If payroll runs through its own account, its checks can be reconciled on their own, and a strange payment stands out. Zero balances keep that benefit without the idle cash, so a company does not have to choose between order and economy.",
+          "id": "bar-working-capital-management.concentration-banking-vs-zba.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both techniques deal with the same waste, small amounts of idle cash in many bank accounts. One works where money comes in, and the other where it goes out.\n\n**Concentration banking** is for companies that collect in many places. Each store or region deposits at a local bank. Every day, an automated transfer moves those deposits into one central account. The treasurer then has one balance to invest, or to use for paying down a loan.\n\n**A zero-balance account** is for companies that pay from many accounts, such as payroll or separate divisions. Without it, each account needs a cushion in case checks arrive. With it, the account holds nothing. When checks are presented, the bank moves in the exact amount from the master account.\n\n**Why keep separate accounts at all?** Each one gives a clear record of a single purpose. Payroll can be reconciled by itself, and an unusual payment stands out.\n\n**They work together.** Deposits are swept into the central account, and that account feeds the zero-balance accounts. All the cash sits in one place in between.\n\n**What neither one does.** They do not make customers' checks arrive sooner. That is the job of a lockbox.\n\nOn the exam, look for the direction. \"Gathered\", \"swept\", or \"pooled\" from several banks points to concentration banking. \"Funded when checks are presented\" points to a zero-balance account.",
           "followups": [
             "How do I value the cash freed by pooling?",
-            "What fees come with daily sweeps?",
-            "Which one speeds up customers' payments?"
+            "Which kind of float does a lockbox reduce?",
+            "Where should the pooled cash be invested?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-working-capital-management.concentration-banking-vs-zba.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. has shops in six cities. Each shop deposits its receipts at a local bank.\n\n1. **Concentration banking.** Every evening, each bank sends its $150,000 to Bear's main account. The treasurer now has 6 × $150,000 = **$900,000** in one place.\n2. **Zero-balance account.** Bear pays its staff from a separate payroll account that holds nothing. On Friday, $210,000 of paychecks are presented. The bank moves exactly **$210,000** from the main account and pays them, and the payroll account is at zero again. The main account has $690,000 left.\n\n**Change one fact.** Bear uses neither one. The six banks keep $150,000 each, and the payroll account holds a cushion of $250,000 to be safe. That is $900,000 + $250,000 = $1,150,000 in seven accounts, none of it earning anything. At 4%, it could bring in $46,000 a year. Bear's sales and payroll are the same as before, and only the location of its cash is different.",
+          "followups": [
+            "What if the main account ran short on Friday?",
+            "What can Bear do with the $690,000?",
+            "How would a lockbox change step 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-working-capital-management.concentration-banking-vs-zba.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Scattered balances let a company be short of cash and rich in cash at the same time. Each account looks too small to matter, and nobody adds them up.\n\nSuppose Polar Inc. has ten branches, each with about $80,000 in a local account. The head office pays its bills from a credit line and owes $500,000 at 7%.\n\n- **Idle in the branches:** 10 × $80,000 = $800,000.\n- **Interest on the credit line:** $500,000 × 7% = $35,000 a year.\n\nPolar pays $35,000 a year to borrow less than it already has. With a daily sweep, it could repay the loan and still have $300,000. The owners lose the interest, and the bank that holds the deposits and makes the loan earns on both.\n\nTaking the saving too far has a cost of its own. If Polar closed its payroll account and paid everything from one account, its staff would have to sort paychecks, rent, and supplier payments out of one long list. A false paycheck would be easier to hide. A zero-balance account keeps payroll separate without leaving money in it.\n\nSo the first technique brings back cash that was sitting where it came in, and the second keeps it from being parked where it goes out. A company with many locations usually needs both.",
+          "followups": [
+            "How much could the $300,000 earn in Treasury bills?",
+            "How would repaying the loan change Polar's current ratio?",
+            "Which technique speeds up customers' payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.concentration-banking-vs-zba.card-plain": 1,
-        "bar-working-capital-management.concentration-banking-vs-zba.card-example": 1,
-        "bar-working-capital-management.concentration-banking-vs-zba.card-matters": 1
+        "bar-working-capital-management.concentration-banking-vs-zba.card-example": 2,
+        "bar-working-capital-management.concentration-banking-vs-zba.card-matters": 2,
+        "bar-working-capital-management.concentration-banking-vs-zba.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "fef5d8fcf1b2",
       "answers": [
         {
-          "id": "bar-working-capital-management.surplus-cash-priorities.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Surplus cash is only resting. It has a job to do soon: a tax payment, a payroll, a supplier's bill. So the first question is, \"Will all of it be there on the day I need it?\" The second is, \"Can I get at it quickly?\" What it earns in the meantime comes last.\n\nA higher rate is usually a warning label. It means the money is locked up longer or is less certain to come back. Earning an extra percent on next month's payroll is a poor trade for even a small chance of not making payroll.",
+          "id": "bar-working-capital-management.surplus-cash-priorities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Surplus cash has a purpose already: taxes, payroll, or a supplier's bill in the near future. An investment is suitable only if the full amount will be there on that date. That puts safety and liquidity ahead of yield.\n\n**Safety** means that the issuer will pay and the value will not drop much. **Liquidity** means that the investment can be turned into cash quickly, at or near its full value. **Yield** decides only among choices that pass the first two tests.\n\n**Why the four instruments fit.**\n\n- **Treasury bills:** backed by the U.S. government and easy to sell.\n- **Commercial paper:** short-term notes of large, strong companies.\n- **Money market funds:** pools of short-term, high-quality instruments.\n- **Negotiable certificates of deposit:** bank deposits that can be sold before they mature.\n\nAll are short term, so their prices move little when interest rates change.\n\n**What a higher yield says.** It usually means more risk, a longer wait, or a harder sale. For cash that is needed next month, none of those is acceptable.\n\n**What reduces the gain.** Fees for buying and selling count against the interest. If the company would have to sell often to pay its bills, it may be better to leave more in the bank.\n\nOn the exam, be careful with a choice that recommends long-term bonds or stocks because they yield more. The purpose of the cash rules them out.",
           "followups": [
-            "What is commercial paper?",
-            "How much cash should be kept uninvested?",
-            "How do taxes affect the choice of investment?"
+            "How do taxes affect the comparison of yields?",
+            "How much cash should a company keep uninvested?",
+            "Why does a conservative strategy hold Treasury bills?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.surplus-cash-priorities.card-example.v1",
+          "id": "bar-working-capital-management.surplus-cash-priorities.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has $2,000,000 that it will need in 90 days to pay its taxes. It is offered two homes for the money:\n\n- Treasury bills at 4%, which would earn about $20,000 over the 90 days.\n- A small company's bonds at 9%, which would earn about $45,000.\n\nThe bonds would bring in $25,000 more, if nothing goes wrong. But if their price slips by just 3% before Grizzly has to sell, it loses $60,000 and comes up short on the tax bill. Grizzly buys the bills.\n\nFor money that it will not need for ten years, the answer could be different.",
+          "text": "Grizzly Inc. has $2,000,000 that it needs in 90 days to pay its taxes. It has two offers:\n\n1. **Treasury bills at 4%.** They would earn about $2,000,000 × 4% × 90/360 = **$20,000**, and the full amount is there on the date.\n2. **A small company's ten-year bonds at 9%.** They would earn about $2,000,000 × 9% × 90/360 = **$45,000**, but Grizzly would have to sell them in 90 days.\n\nThe bonds offer $25,000 more. If their price falls by only 3%, Grizzly loses $60,000 and is short on its tax payment. It buys the Treasury bills.\n\n**Change one fact.** The second offer is commercial paper of a large, strong company. It yields 4.6% and matures in exactly 90 days. It would earn about $23,000, and Grizzly does not have to sell it, because it is repaid on the date the cash is needed. Both choices are now safe and liquid enough, so yield can decide, and the commercial paper is reasonable for $3,000 more.",
           "followups": [
-            "Would commercial paper work for Grizzly here?",
-            "What if the tax date moved up by a month?",
+            "Would taxes change Grizzly's choice?",
+            "What if the payment date moved up by a month?",
             "How would a money market fund compare?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.surplus-cash-priorities.card-matters.v1",
+          "id": "bar-working-capital-management.surplus-cash-priorities.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treasurers have lost their jobs, and companies their payrolls, reaching for an extra half percent. A product with a safe-sounding name pays a little more than Treasury bills, and in a crisis it turns out that nobody will buy it back. The company is wealthy on paper and cannot pay its staff on Friday.\n\nThe lure is understandable, because the extra yield shows up every month and the danger does not show at all until it arrives. Putting safety and liquidity first, in a written policy, keeps a quiet month's interest from being paid for with a year's profit.",
+          "text": "The extra yield on a risky choice is small and shows up every month. The loss is large and shows up once, usually when the cash is needed.\n\nSuppose Panda Industries keeps $5,000,000 of surplus cash for its suppliers and its payroll. A broker offers a fund that pays half a percent more than Treasury bills.\n\n- **Extra income:** $5,000,000 × 0.5% = $25,000 a year.\n- **If the fund stops repaying investors for a month:** all $5,000,000 is out of reach.\n\nIn a calm year, the treasurer looks clever. Then markets freeze, and the fund cannot sell what it owns. Panda's $5,000,000 still appears on its statement, but a payroll of $700,000 is due on Friday. Employees are paid late, and suppliers hear about it and ask for cash. The company borrows at whatever rate a lender will give to a customer in a panic. Even one emergency loan can cost more than the extra income of several years.\n\nThe owners never agreed to take that risk. They thought that the money was \"in cash\".\n\nA written policy that puts safety and liquidity first protects the treasurer as well as the owners. It settles the question before a broker calls, at a time when nobody is tempted by last month's return.",
           "followups": [
-            "What makes an investment liquid?",
-            "Which costs reduce the gain from short-term investing?",
-            "Why does a conservative company hold Treasury bills?"
+            "When is it not worth investing surplus cash?",
+            "Which short-term investments are tax-exempt?",
+            "What makes Treasury bills so liquid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.surplus-cash-priorities.card-plain": 1,
-        "bar-working-capital-management.surplus-cash-priorities.card-example": 1,
-        "bar-working-capital-management.surplus-cash-priorities.card-matters": 1
+        "bar-working-capital-management.surplus-cash-priorities.card-example": 2,
+        "bar-working-capital-management.surplus-cash-priorities.card-matters": 2,
+        "bar-working-capital-management.surplus-cash-priorities.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "235a88e2d35c",
       "answers": [
         {
-          "id": "bar-working-capital-management.taxable-equivalent-yield.card-plain.v1",
-          "preset": "card-plain",
-          "text": "What counts is the interest you keep. The commercial paper pays 4.6%, but a quarter of that goes to the federal government, which leaves 3.45%. The municipal fund pays only 3.6%, and the company keeps all of it. So the lower number on the label is the higher number in the pocket.\n\n\"Taxable-equivalent\" answers the question from the other side: how much would a taxable investment have to pay to leave you with 3.6%? It would have to pay 4.8%. The paper pays 4.6%, so it falls short.",
+          "id": "bar-working-capital-management.taxable-equivalent-yield.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What counts is the interest that is left after tax. The municipal fund pays less, but its interest is exempt from federal income tax, so the company keeps all 3.6%. The commercial paper pays 4.6%, and a quarter of it goes to the government.\n\n**Two ways to compare.**\n\n- **Bring the paper down to after-tax:** 4.6% × 75% = 3.45%, below 3.6%.\n- **Bring the fund up to pretax:** 3.6% ÷ 75% = 4.8%, above 4.6%. This is the yield that a taxable investment would need to leave 3.6% after tax.\n\nThey always agree, because each one does the same thing to both sides.\n\n**When the answer turns around.** The fund's advantage comes from the tax rate. The two are equal at 1 - 3.6 ÷ 4.6, or about 21.7%. Above that rate, the fund wins, and below it, the paper does. An investor who pays no tax gets nothing from the exemption.\n\n**Which is which.** Interest on most state and local government securities is exempt. Interest on commercial paper, certificates of deposit, and most money market funds is taxable.\n\n**Compare like with like.** The question says that the two are similar. If one were riskier or tied the money up for longer, a higher after-tax yield might only be payment for that.\n\nOn the exam, adjust only one of the two yields. Adjusting both, or neither, leads to the wrong choice.",
           "followups": [
-            "Which short-term investments are tax-exempt?",
-            "At what tax rate would the two be equal?",
-            "What if the commercial paper were riskier?"
+            "What if the company's tax rate were 20%?",
+            "Why do safety and liquidity still come first?",
+            "How much would each earn on $1,000,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.taxable-equivalent-yield.card-steps.v1",
+          "id": "bar-working-capital-management.taxable-equivalent-yield.card-steps.v2",
           "preset": "card-steps",
-          "text": "**Compare before tax:**\n\n1. Raise the tax-exempt yield to its taxable equivalent: 3.6% ÷ (1 - 25%) = 3.6% ÷ 0.75 = 4.8%.\n2. Set it against the paper's 4.6%. The **municipal fund** is higher.\n\n**Or compare after tax:**\n\n1. Take tax off the paper: 4.6% × 75% = 3.45%.\n2. Set it against the fund's 3.6%. The fund is higher again.\n\nUse one way or the other, never half of each. The usual slips are comparing 3.6% with 4.6% as printed, and multiplying the fund's yield by 75% as if it were taxed. Dividing by 25% rather than 75% is another.",
+          "text": "1. **Sort the two by tax treatment.** Municipal interest is exempt from federal income tax. Commercial paper interest is taxable.\n2. **Convert the exempt yield.** 3.6% ÷ (1 - 25%) = 3.6% ÷ 0.75 = **4.8%**. A taxable investment would have to pay this much to match the fund.\n3. **Compare with the taxable yield.** 4.8% is more than 4.6%, so the **municipal fund** is better.\n4. **Check the other way.** After tax, the paper leaves 4.6% × 75% = 3.45%, which is less than 3.6%.\n\nThe usual mistake is to compare the two yields as printed and choose the paper, because 4.6% is more than 3.6%. Another is to multiply where you should divide: 3.6% × 75% = 2.7%. That takes tax off the one yield that is not taxed. A taxable-equivalent yield is always **higher** than the tax-exempt yield, so 2.7% cannot be right.",
           "followups": [
-            "How much would each earn on $1,000,000?",
-            "What if the tax rate were only 15%?",
-            "Are money market funds usually taxable?"
+            "What if the fund yielded only 3.3%?",
+            "What if the tax rate were 15%?",
+            "At what tax rate do the two break even?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.taxable-equivalent-yield.card-matters.v1",
+          "id": "bar-working-capital-management.taxable-equivalent-yield.card-matters.v2",
           "preset": "card-matters",
-          "text": "On $5,000,000 of surplus cash, choosing the 4.6% paper because it looks better costs this company $7,500 a year after tax. Pretax reports hide the loss: they show more interest income, and the larger tax bill turns up on another line.\n\nThe right choice depends on who is asking. A company with a tax loss this year, or a tax-exempt charity, keeps the entire 4.6% and would be foolish to take 3.6%. Advice copied from one investor to another can be wrong for the second one, so the tax rate has to come into the comparison every time.",
+          "text": "Reports usually show interest income before tax, so the worse choice can look like the better one. The cost appears later, as part of a tax bill that nobody connects with the investment.\n\nSuppose Bear Co. has $5,000,000 of surplus cash and a 25% tax rate. Its treasurer chooses the commercial paper.\n\n- **Commercial paper:** $5,000,000 × 4.6% = $230,000 of interest, less $57,500 of tax, leaves $172,500.\n- **Municipal fund:** $5,000,000 × 3.6% = $180,000, with no federal tax.\n- **Lost:** $180,000 - $172,500 = $7,500 a year.\n\nThe monthly report praises the treasurer for $50,000 more of interest income. The owners have $7,500 less.\n\nThe same advice would harm a different investor in the other direction. A charity that pays no income tax keeps all of the $230,000. If its board copies Bear and buys the municipal fund, it gives up $50,000 a year for a tax exemption it cannot use. A company with losses that wipe out its taxable income is in a similar position.\n\nThat is why no list of \"best yields\" can answer the question for everyone. The investor's own tax rate has to be in the comparison, and it has to be checked again when the rate or the company's income changes.",
           "followups": [
-            "How is the break-even tax rate worked out?",
-            "Which matters more here, yield or safety?",
-            "What if the fund yielded only 3.3%?"
+            "How is the break-even tax rate computed?",
+            "Are money market funds usually taxable?",
+            "What besides tax should Bear compare?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.taxable-equivalent-yield.card-plain": 1,
-        "bar-working-capital-management.taxable-equivalent-yield.card-steps": 1,
-        "bar-working-capital-management.taxable-equivalent-yield.card-matters": 1
+        "bar-working-capital-management.taxable-equivalent-yield.card-steps": 2,
+        "bar-working-capital-management.taxable-equivalent-yield.card-matters": 2,
+        "bar-working-capital-management.taxable-equivalent-yield.card-detail": 1
       }
     },
     {
@@ -1040,37 +1062,37 @@
       "hash": "ca0c780f9c4a",
       "answers": [
         {
-          "id": "bar-working-capital-management.naming-cash-techniques.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Follow the money along its route, and each name falls into place.\n\nFirst it has to **arrive**. A post office box emptied by the bank cuts out the days a check would spend at the company's own office: a lockbox. Then it has to be **gathered**, since it has landed in several local accounts. A daily sweep into one is concentration. Finally it has to go **out**. An account that holds nothing until a check shows up is, plainly, a zero-balance account.\n\nSo arrival, gathering, and payment. Ask which stage the description is about, and the name follows.",
+          "id": "bar-working-capital-management.naming-cash-techniques.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each technique removes idle time from a different stage of a payment: arriving, being gathered, or going out.\n\n**(a) Lockbox: arriving.** Customers mail checks to a post office box near them. The bank empties it several times a day and deposits the checks at once. The clue is that the **bank**, not the company, receives the mail. It cuts mail and processing time, two parts of collection float.\n\n**(b) Concentration banking: being gathered.** The money has arrived but is spread over several local accounts. An automatic transfer moves it into one central account each day. The clue is several accounts flowing into **one**.\n\n**(c) Zero-balance account: going out.** The payroll account holds nothing until checks are presented. Then the bank moves in the exact amount from the master account. The clue is an account that is funded only **as it is needed**.\n\n**Easy to confuse.** Techniques (b) and (c) both move money between a company's own accounts by automatic transfer. The direction tells them apart. In (b), money moves toward the center, and in (c), it moves away from it.\n\n**They can be used together.** A company with customers and offices in many states might use all three, one after another.\n\nA description of moving checks between two banks to create balances that do not exist is none of these. It is check kiting, a fraud. An exam question may include it to see whether you can tell it from proper cash management.",
           "followups": [
-            "Which of the three reduces collection float?",
-            "Does each technique cost something?",
-            "Do electronic payments make these unnecessary?"
+            "How do I decide whether a lockbox pays?",
+            "What is disbursement float?",
+            "Where does the gathered cash get invested?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.naming-cash-techniques.card-example.v1",
+          "id": "bar-working-capital-management.naming-cash-techniques.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. describes three problems to its bank:\n\n1. \"Our customers in Texas mail checks to our office in Maine. We lose a week.\" The bank suggests a Dallas post office box that it empties itself: a **lockbox**.\n2. \"We have money in nine local banks and never know how much.\" It suggests moving it all to one account each night: **concentration banking**.\n3. \"We keep $80,000 in our payroll account just in case.\" It suggests an account that is topped up only as paychecks come in: a **zero-balance account**.\n\nThe first makes money arrive sooner. The other two put money to work that had already arrived.",
+          "text": "Koala Co. describes three problems to its bank, which suggests a technique for each:\n\n1. **\"Customers in Texas mail checks to our office in Maine, and it takes a week.\"** A post office box in Dallas that the bank empties itself: a **lockbox**. The checks arrive sooner.\n2. **\"We have about $60,000 in each of nine local banks.\"** A transfer of all of it to one account every night: **concentration banking**. Koala has 9 × $60,000 = $540,000 to use in one place.\n3. **\"We keep $80,000 in the payroll account just in case.\"** An account that is filled only when paychecks are presented: a **zero-balance account**. The $80,000 stays in the main account.\n\n**Change one fact.** Koala's Texas customers start to pay electronically. The first problem is gone, because there is no mail to shorten, and a lockbox would be a fee for nothing. The other two problems are unchanged. Money still lands in nine banks, and payroll still needs an account. The way customers pay affects only the first technique.",
           "followups": [
-            "How would Koala decide if the lockbox is worthwhile?",
-            "Which should Koala do first?",
-            "What happens to the $80,000 afterward?"
+            "How would Koala compute the lockbox's break-even?",
+            "How much could the $540,000 earn at 4%?",
+            "Could Koala use the second and third techniques together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.naming-cash-techniques.card-matters.v2",
+          "id": "bar-working-capital-management.naming-cash-techniques.card-matters.v3",
           "preset": "card-matters",
-          "text": "Buying the wrong cure is easy, since banks offer all three. A company with slow-paying mail that signs up for nightly sweeps has tidied its accounts and still waits a week for its checks. One with quick electronic receipts gains nothing from a lockbox and pays for it each month.\n\nEach also touches a different control. With a lockbox, checks never pass through employees' hands, which removes a chance to steal them. A zero-balance payroll account keeps payroll separate and easy to check. A manager who knows which problem each one solves can ask the bank for that one and turn down the rest.",
+          "text": "Banks sell all three services, and each one solves only its own problem. A company that buys the wrong one pays a fee and keeps the problem.\n\nSuppose Sloth Bear Co. receives $50,000 a day in checks that spend 3 days longer than necessary in the mail and on a clerk's desk. It borrows at 6% to cover the delay. The owner hears that \"cash management\" will help and signs up for nightly sweeps at $5,000 a year.\n\n- **Cost of the delay:** 3 × $50,000 = $150,000 out of reach, or $9,000 a year at 6%.\n- **What the sweeps change:** nothing. Sloth Bear has only one bank account, so there is nothing to gather.\n- **Result:** $9,000 of interest and $5,000 of fees, for $14,000 a year.\n\nA lockbox aimed at the mail would have been the right thing to price.\n\nThe techniques also affect who handles money. With a lockbox, checks go straight to the bank, so no employee has the chance to take one. A separate payroll account makes a false paycheck easier to find. An owner who understands what each one does can choose for control as well as for interest.\n\nThe first step is to find where the cash is waiting: in the mail, in scattered accounts, or in a cushion for payments.",
           "followups": [
-            "How do I decide whether a lockbox is worth its fee?",
-            "What does the company still record itself?",
-            "What is a master account?"
+            "What would a lockbox have to cost to be worthwhile?",
+            "How does a zero-balance account help prevent errors?",
+            "When is it not worth using any of the three?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1078,8 +1100,9 @@
       ],
       "versions": {
         "bar-working-capital-management.naming-cash-techniques.card-plain": 1,
-        "bar-working-capital-management.naming-cash-techniques.card-example": 1,
-        "bar-working-capital-management.naming-cash-techniques.card-matters": 2
+        "bar-working-capital-management.naming-cash-techniques.card-example": 2,
+        "bar-working-capital-management.naming-cash-techniques.card-matters": 3,
+        "bar-working-capital-management.naming-cash-techniques.card-detail": 1
       }
     }
   ]

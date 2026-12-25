@@ -6,37 +6,37 @@
       "hash": "e88c83122532",
       "answers": [
         {
-          "id": "far-comprehensive-income.pufi.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nearly every gain and loss goes through profit. A few are held back because they jump with markets and estimates and may well reverse before anyone collects or pays anything. Run them through profit, and they could drown out how the business did.\n\nSo GAAP sets them aside in OCI. The list is short and closed. A company cannot add an item because it is unrealized or inconvenient: other unrealized gains, such as those on shares of stock, go straight to profit. That is why it helps to know the list by heart.",
+          "id": "far-comprehensive-income.pufi.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These are the few gains and losses that change equity without passing through net income. Most are unrealized, and many reverse before anyone collects or pays anything. In net income, they could drown out how the business did.\n\n- **Pension.** Two amounts: prior service cost, from plan changes that give credit for past work, and net actuarial gains and losses. Both move into pension expense over later years.\n- **Unrealized gains and losses on AFS debt securities, and cash flow hedges.** Only the parts not caused by credit losses count for the bonds. A credit loss goes to net income through an allowance.\n- **Foreign currency translation.** Only the adjustment from translating a foreign subsidiary's statements. Gains and losses on receivables and payables in a foreign currency go to net income.\n- **Instrument-specific credit risk.** When a company measures its own debt at fair value by choice, part of the change comes from its own credit getting better or worse. That part goes to OCI.\n\n**The list is closed.** Being unrealized is not enough. Unrealized gains on equity securities with a readily determinable fair value go to net income, and so do those on trading debt securities. Those two are tempting distractors.\n\nPUFI covers what a company produces itself. An investor using the equity method also reports its share of the investee's OCI.",
           "followups": [
-            "Do unrealized gains on stock go to OCI?",
-            "Do these items ever reach net income?",
-            "What is instrument-specific credit risk?"
+            "When do OCI items reach net income?",
+            "How is the tax on an OCI item recorded?",
+            "Where does OCI go on the balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.pufi.card-example.v1",
+          "id": "far-comprehensive-income.pufi.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. has four changes in value this year, before tax:\n\n- A $5,000 net actuarial loss on its pension plan: **OCI** (P)\n- An $8,000 unrealized gain on AFS bonds: **OCI** (U)\n- A $12,000 rise in shares of a listed company it owns: **net income**\n- A $3,000 fall in its trading bonds: **net income**\n\nOCI is $8,000 - $5,000 = $3,000, and net income gets $12,000 - $3,000 = $9,000. All four are unrealized. What sends an item to OCI is being on the list.",
+          "text": "Bear Co. has five changes in value this year, before tax. Test each against the list:\n\n| Item | Amount | Goes to |\n|---|---:|---|\n| Net actuarial loss on its pension plan | ($5,000) | OCI (P) |\n| Unrealized gain on AFS bonds | $8,000 | OCI (U) |\n| Translation loss on a French subsidiary | ($2,000) | OCI (F) |\n| Rise in shares of a listed company | $12,000 | Net income |\n| Fall in its trading bonds | ($3,000) | Net income |\n\n1. **OCI.** -$5,000 + $8,000 - $2,000 = **$1,000**.\n2. **Net income.** $12,000 - $3,000 = **$9,000** from these items.\n\nAll five are unrealized. What sends an item to OCI is being on the list.\n\n**Change one fact.** Suppose $1,500 of a fall in the AFS bonds' value came from the issuer's credit problems. That part would be a credit loss, recorded in net income through an allowance, even though the bonds are AFS. The letter U covers only the changes that are not credit losses.",
           "followups": [
-            "What if the AFS bonds had a credit loss?",
-            "What happens when Bear sells the AFS bonds?",
-            "Is OCI shown before or after tax?"
+            "What happens to the $8,000 when Bear sells the bonds?",
+            "What if Bear reclassified the bonds as trading?",
+            "Would a change in the value of Bear's own debt count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.pufi.card-matters.v2",
+          "id": "far-comprehensive-income.pufi.card-matters.v3",
           "preset": "card-matters",
-          "text": "The line between OCI and net income decides what people see when they look at profit. Send a loss on ordinary shares to OCI, and net income is too high, because a real drop in value has been moved to a place that fewer readers check.\n\nThe opposite error makes profit jumpy. If a parent ran translation adjustments through net income, its earnings would rise and fall with exchange rates even in a year when its foreign subsidiary did exactly as planned, and investors would react to noise.",
+          "text": "Net income is the number people act on. The list decides which changes in value are in it and which are reported just below, so putting an item on the wrong side changes what readers believe about the business.\n\nIgnore taxes, and suppose Kodiak Co. earns $500,000 from operations. Its shares in listed companies fall by $300,000 during the year. The shares are equity securities, but Kodiak reports the loss in OCI.\n\n- **Net income** shows $500,000 instead of $200,000, **overstated** by $300,000.\n- **OCI** shows a $300,000 loss it should not have.\n- **Comprehensive income** is right, so the total gives no warning.\n\nA bonus plan based on net income pays out in full. An investor who multiplies earnings to value the company pays more than twice what it should.\n\nThe opposite error adds noise. If a parent ran translation adjustments through net income, its profit would rise and fall with exchange rates, even when its foreign subsidiary did just as planned. Managers might be praised for a weaker dollar and blamed for a stronger one. Keeping the list short and fixed stops companies from choosing where bad news goes.",
           "followups": [
-            "Where do changes in trading securities go?",
-            "Where does OCI end up on the balance sheet?",
-            "Does an investee's OCI count too?"
+            "How do translation and transaction gains differ?",
+            "What are the two ways to present OCI?",
+            "What is the difference between OCI and AOCI?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "far-comprehensive-income.pufi.card-plain": 1,
-        "far-comprehensive-income.pufi.card-example": 1,
-        "far-comprehensive-income.pufi.card-matters": 2
+        "far-comprehensive-income.pufi.card-example": 2,
+        "far-comprehensive-income.pufi.card-matters": 3,
+        "far-comprehensive-income.pufi.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "d847a673da2d",
       "answers": [
         {
-          "id": "far-comprehensive-income.pension-items-in-oci.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A pension is a promise that runs for decades, and sometimes its cost jumps in one day. The company makes the plan more generous and gives credit for years already worked. Or the actuaries decide that people will live longer, or the plan's investments earn less than expected.\n\nCharging the whole jump to one year would swamp that year's profit with something that concerns the next twenty. So it goes to OCI first and is then moved into pension expense a piece at a time.",
+          "id": "far-comprehensive-income.pension-items-in-oci.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both are large, sudden changes in a promise that will be paid over decades. Charging either one to a single year would swamp that year's profit, so it is recorded in OCI first and reaches pension expense in pieces.\n\n**Prior service cost.** The company amends the plan and gives employees credit for years they have already worked. The obligation rises on the day of the amendment. The company does this to get something in return over the years ahead, such as a more loyal workforce, so the cost is spread over later years.\n\n**Net actuarial gains and losses.** These come from estimates that changed or did not come true. Two sources matter:\n\n- New assumptions, such as longer lives or a different discount rate.\n- Plan assets that earn more or less than expected.\n\nThey can go either way, and gains in one year often offset losses in another.\n\n**How they get to net income.** Prior service cost is amortized into pension expense over later years. Actuarial amounts are amortized only once they grow large enough. Each amortization is a reclassification: expense goes up, and the same amount leaves accumulated OCI.\n\n**What does not go to OCI.** The ordinary cost of the year, such as the pension that employees earned by working this year, is in pension expense from the start.\n\nAn exam question may describe a plan amendment and ask where its cost goes in the year it happens. The answer is OCI, not expense and not a restatement of earlier years.",
           "followups": [
-            "When are actuarial gains and losses amortized?",
-            "What does the amortization entry look like?",
-            "Can either amount be a gain?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-comprehensive-income.pension-items-in-oci.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. improves its pension plan, which adds $100,000 for work its employees have already done. In the same year, the plan's investments earn $35,000 when $50,000 was expected.\n\n- Prior service cost: $100,000\n- Net actuarial loss: $50,000 - $35,000 = $15,000\n\nBoth go to **OCI**, a $115,000 loss before tax. If Kodiak later amortizes $10,000 of the prior service cost in a year, pension expense rises by $10,000, and the same amount comes out of accumulated OCI.",
-          "followups": [
+            "What entry records the amortization of prior service cost?",
             "How does amortization affect comprehensive income?",
-            "What if the plan had earned $60,000?",
-            "Is the $115,000 shown net of tax?"
+            "Which other items are recognized first in OCI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.pension-items-in-oci.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Charge these amounts to expense at once, and one year's net income collapses over a promise that will be paid over decades. An investor might take a plan improvement for a failing business.\n\nLeave them out altogether, and equity is too high: the company has made a larger promise, and nothing shows it. OCI strikes the balance. The cost counts in comprehensive income and equity right away, where a lender can see it, and it reaches net income gradually.",
+          "id": "far-comprehensive-income.pension-items-in-oci.card-example.v2",
+          "preset": "card-example",
+          "text": "In Year 1, Kodiak Co. improves its pension plan and gives employees credit for past work, which adds $100,000 to its obligation. In the same year the plan's investments earn $35,000, when $50,000 was expected. Ignore taxes.\n\n1. **Prior service cost.** The amendment adds **$100,000**, recognized in OCI.\n2. **Net actuarial loss.** The shortfall is $50,000 - $35,000 = **$15,000**, also in OCI.\n3. **Year 1 OCI.** A loss of $115,000. None of it is in Year 1 pension expense.\n4. **Year 2.** Kodiak amortizes $10,000 of the prior service cost. Pension expense rises by $10,000, and OCI has a $10,000 increase. The pension loss left in accumulated OCI is $115,000 - $10,000 = $105,000.\n\n**Change one fact.** Suppose the plan's investments had earned $60,000 instead. That is $10,000 more than expected, so there would be a net actuarial gain of $10,000. Year 1 OCI would be a loss of $100,000 - $10,000 = $90,000. The prior service cost would be the same, because it comes from the amendment and not from the markets.",
           "followups": [
+            "How would a 25% tax rate change the $115,000?",
+            "When does the $15,000 loss begin to be amortized?",
+            "Why does OCI increase when expense is recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-comprehensive-income.pension-items-in-oci.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A pension promise can change by millions in a day, and readers need to know about it without taking it for a bad year of business. OCI puts the full amount in equity at once and lets it into profit slowly.\n\nSuppose Grizzly Inc. earns $900,000 and grants a pension improvement that costs $1,000,000 for past service. Ignore taxes.\n\n- **All in expense:** Grizzly reports a loss of $100,000. A lender may think that the business is failing, in a year when sales and margins were the same as ever.\n- **Left out altogether:** net income is $900,000, and equity is **overstated** by $1,000,000, because Grizzly has made a promise that appears nowhere.\n- **In OCI:** net income is $900,000, and comprehensive income is a loss of $100,000. The reader sees that operations did well and that the owners took on a large cost.\n\nThe second error does the most damage. A buyer of the company would pay for equity that the retirees already have a claim on, and would find out when the plan asks for cash. With the amount in accumulated OCI, the buyer sees it before signing.",
+          "followups": [
+            "Where do these amounts sit on the balance sheet?",
             "What is a reclassification adjustment?",
-            "Which other items are reported in OCI?",
-            "Where do these amounts sit in equity?"
+            "Are pension items shown net of tax?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "far-comprehensive-income.pension-items-in-oci.card-plain": 1,
-        "far-comprehensive-income.pension-items-in-oci.card-example": 1,
-        "far-comprehensive-income.pension-items-in-oci.card-matters": 2
+        "far-comprehensive-income.pension-items-in-oci.card-example": 2,
+        "far-comprehensive-income.pension-items-in-oci.card-matters": 3,
+        "far-comprehensive-income.pension-items-in-oci.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "5c7df4d767cd",
       "answers": [
         {
-          "id": "far-comprehensive-income.cash-flow-hedge.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company worried about a price it will pay next year buys protection today. If the price goes up, the protection gains value now, but the higher cost has not arrived yet.\n\nPut that gain in this year's profit, and next year is left with the higher cost and nothing against it. The protection would seem to have done nothing. So the gain waits in OCI. When the cost finally reaches the income statement, the gain is moved there to meet it, and the reader sees the two side by side.",
+          "id": "far-comprehensive-income.cash-flow-hedge.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The gain or loss waits in OCI so that it can meet the cost it was meant to protect against. A cash flow hedge covers a risk in future cash flows, such as the price of copper the company will buy next spring. The hedging instrument, often a futures contract, changes value now. The purchase happens later.\n\n**Why not net income at once.** The gain would land in one year and the higher cost in the next. The hedge was bought to steady results, and reporting it early would make them swing.\n\n**What goes to OCI.** The change in the hedging instrument's fair value that is included in the assessment of whether the hedge works. Older books split it into an effective part for OCI and an ineffective part for earnings. Since ASU 2017-12 that split no longer applies.\n\n**When it leaves.** When the hedged transaction affects earnings. That is not always when the transaction takes place. Buying copper puts its cost in inventory, which is not yet in earnings. Earnings are affected when the goods are sold and the cost reaches cost of goods sold. The gain moves on that date, and to the same line.\n\n**Losses work the same way.** They wait in accumulated OCI and are reclassified in the same period as the cheaper cost they offset.\n\nExam choices may offer the date of the purchase, the date the hedge is settled, or the balance sheet date. Look for when the hedged item reaches the income statement.",
           "followups": [
-            "What does \"affects earnings\" mean?",
-            "Is a hedge loss treated the same way?",
-            "Is part of the gain ineffective?"
+            "What does reclassifying the gain do to comprehensive income?",
+            "Which other items does PUFI include?",
+            "Where are amounts waiting to be reclassified reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.cash-flow-hedge.card-example.v1",
+          "id": "far-comprehensive-income.cash-flow-hedge.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. plans to buy copper in March for goods it will sell in June. In November, it hedges the price. By December 31, copper has gone up, and the hedge has gained $20,000.\n\n- **December 31:** the $20,000 goes to OCI. None of it is in Year 1 net income.\n- **March:** Polar buys the copper. The higher price is in inventory, not yet in earnings, so the gain stays in accumulated OCI.\n- **June:** the goods are sold, and the higher cost reaches cost of goods sold. The $20,000 is reclassified to earnings in the same period and offsets it.",
+          "text": "Polar Inc. plans to buy copper in March for goods it will sell in June. In November of Year 1 it hedges the price at $200,000. By March the copper costs $220,000, and the hedge has gained $20,000, all of it before December 31.\n\n1. **December 31, Year 1.** The $20,000 gain goes to **OCI**. Year 1 net income shows none of it.\n2. **March, Year 2.** Polar pays $220,000 for the copper. The cost is in inventory, so earnings are not affected, and the gain stays in accumulated OCI.\n3. **June, Year 2.** The goods are sold, and $220,000 reaches cost of goods sold. Polar reclassifies the $20,000 gain in the same period.\n4. **Result.** The net cost in earnings is $220,000 - $20,000 = **$200,000**, the price Polar locked in.\n\n**Change one fact.** Suppose copper had fallen to $185,000, and the hedge had lost $15,000. The loss would wait in OCI too. In June it would be added to the lower cost: $185,000 + $15,000 = $200,000. The locked-in cost is the same whichever way the price moves.",
           "followups": [
-            "What if the hedge had lost $20,000?",
-            "Why not reclassify when the copper is bought?",
-            "How would the reclassification appear in OCI?"
+            "What if the goods were sold half in June, half in September?",
+            "How would the June reclassification appear in OCI?",
+            "Why not reclassify when the copper is bought?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.cash-flow-hedge.card-matters.v2",
+          "id": "far-comprehensive-income.cash-flow-hedge.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose a company hedges the copper it will use in Year 2, and the hedge gains $20,000 in Year 1. Report the gain at once, and Year 1 profit is $20,000 too high, with Year 2 too low by the same amount. The company bought the hedge to steady its results, and the accounting would make them jump.\n\nOCI holds the gain without hiding anything: the $20,000 is in comprehensive income and equity all along. Readers should not treat it as profit already earned, because a higher copper cost is on its way.",
+          "text": "A company hedges to make its results steadier, and the accounting should show whether it worked. Matching the gain with the cost lets it do that.\n\nSuppose Panda Industries earns $100,000 in a normal year. In Year 1 it hedges fuel it will use in Year 2, and the hedge gains $60,000. Fuel then costs $60,000 more in Year 2, as feared.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Net income if the gain is reported at once | $160,000 | $40,000 |\n| Net income with the gain held in OCI | $100,000 | $100,000 |\n\nReported at once, a perfect hedge looks like a wild swing. An investor pays a high price after Year 1 and sees profit fall by three-quarters in Year 2. The board may even stop hedging, because it seems to cause the trouble it prevents.\n\nNothing is hidden in the meantime. The $60,000 is in comprehensive income and in accumulated OCI at the end of Year 1. A lender can see it there, and its place tells the lender not to count it as profit, because a cost of about the same size is on its way.",
           "followups": [
-            "Which other gains and losses start in OCI?",
-            "Where are gains waiting in OCI kept?",
-            "How are reclassified amounts disclosed?"
+            "How do readers find amounts reclassified out of accumulated OCI?",
+            "Why are most OCI items unrealized?",
+            "When does a gain on AFS bonds reach net income?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "far-comprehensive-income.cash-flow-hedge.card-plain": 1,
-        "far-comprehensive-income.cash-flow-hedge.card-example": 1,
-        "far-comprehensive-income.cash-flow-hedge.card-matters": 2
+        "far-comprehensive-income.cash-flow-hedge.card-example": 2,
+        "far-comprehensive-income.cash-flow-hedge.card-matters": 3,
+        "far-comprehensive-income.cash-flow-hedge.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "f1e2a7ec3f89",
       "answers": [
         {
-          "id": "far-comprehensive-income.translation-vs-transaction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If you owe a supplier 1,000 euros and the euro gets more expensive, you will pay more dollars. That is real money, so it goes to net income.\n\nTranslation is different. A French subsidiary earns and spends euros all day. Once a year, the parent converts its statements into dollars to combine them with its own, much like converting kilometers to miles. A new rate changes the dollar figures, but nobody has gained or lost any cash, and the rate may swing back. So that difference waits in OCI.",
+          "id": "far-comprehensive-income.translation-vs-transaction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What decides is whether an exchange rate has changed the company's own cash flows or only the dollar size of a business that runs in another currency.\n\n**Translation goes to OCI.** A French subsidiary that earns and spends euros has the euro as its functional currency, the main currency of its daily business. At year-end the parent restates its statements in dollars to combine them with its own. If the rate has moved, the numbers no longer balance, and the difference is the translation adjustment. The parent has not received or paid anything, and the rate may move back.\n\n**Transactions go to net income.** If a company owes a supplier in euros and the euro rises, it will need more dollars to pay. That cost is real and close at hand.\n\n**Remeasurement goes to net income.** Some subsidiaries keep their books in a local currency, though their real business runs in the parent's currency, the dollar. Their books are restated as if they had been kept in dollars all along. The effect is like the parent's own foreign transactions, so it goes to income.\n\n**How to sort them on the exam.** Ask two questions:\n\n1. Is it a receivable, a payable, or another single item in a foreign currency? If so, net income.\n2. Is it a subsidiary's whole set of statements? Then look at its functional currency. A foreign functional currency means translation and OCI. The parent's currency means remeasurement and net income.",
           "followups": [
-            "What is a functional currency?",
-            "When is remeasurement used?",
-            "Does a translation adjustment have a tax effect?"
+            "What does functional currency mean in practice?",
+            "Which other gains and losses belong in OCI?",
+            "Where does the translation adjustment build up over time?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.translation-vs-transaction.card-example.v1",
+          "id": "far-comprehensive-income.translation-vs-transaction.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. reports in dollars and has three currency effects this year:\n\n- It owes a supplier €10,000. The euro went from $1.10 to $1.15, a $500 loss: **net income** (transaction).\n- Its French subsidiary's functional currency is the euro. Translating its statements gives a $40,000 gain: **OCI** (translation).\n- Its Mexican subsidiary keeps its books in pesos, but its functional currency is the U.S. dollar. Converting them gives a $6,000 loss: **net income** (remeasurement).\n\nNet income takes $6,500 of losses, and OCI takes the $40,000 gain.",
+          "text": "Grizzly Inc. reports in dollars and has three currency effects this year:\n\n- It owes a supplier €10,000, unpaid at year-end. The euro went from $1.10 to $1.15.\n- Its French subsidiary's functional currency is the euro. Translating its statements gives a $40,000 gain.\n- Its Mexican subsidiary keeps its books in pesos, but its functional currency is the U.S. dollar. Restating them gives a $6,000 loss.\n\n1. **Payable.** €10,000 × $0.05 = $500 more to pay, a transaction loss in **net income**.\n2. **French subsidiary.** A translation gain of $40,000 in **OCI**.\n3. **Mexican subsidiary.** A remeasurement loss of $6,000 in **net income**.\n4. **Totals.** Net income takes $6,500 of losses, and OCI takes a $40,000 gain.\n\n**Change one fact.** Suppose the French subsidiary mainly sold in dollars, and its functional currency were the U.S. dollar. Its statements would be remeasured, not translated, and the gain or loss would go to net income. The country and the books would be the same. The currency it really does business in would have changed the answer.",
           "followups": [
-            "Why does the Mexican subsidiary's loss go to income?",
-            "What if Grizzly paid the supplier in dollars?",
-            "Where does the $40,000 go on the balance sheet?"
+            "What if Grizzly had paid the supplier before year-end?",
+            "Is the $40,000 gain ever taxed?",
+            "What is comprehensive income from these three items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.translation-vs-transaction.card-matters.v1",
+          "id": "far-comprehensive-income.translation-vs-transaction.card-matters.v2",
           "preset": "card-matters",
-          "text": "Run translation through net income, and a parent's profit moves with exchange rates even when its foreign business had a perfectly ordinary year. Investors could reward it for a weaker dollar.\n\nMove transaction losses to OCI, and the harm is worse. A company that buys in euros and keeps losing on its bills would report steady profit, while the cost of its currency risk collected in equity, out of the line that everyone reads. Its owners would not know to ask why it does not protect itself.",
+          "text": "Currency rates move every day, and readers need to know which moves cost the company money. Each kind of gain or loss therefore goes where its meaning is clear.\n\nSuppose Koala Co. buys most of its goods in euros and pays 60 days later. This year the euro rises, and Koala loses $250,000 on its payables. It reports the loss in OCI, calling it a translation adjustment.\n\n- **Net income** is **overstated** by $250,000.\n- **Accumulated OCI** carries a loss that will never reverse, because the bills have been paid.\n- **The cost of buying in euros** is hidden from anyone who reads only the income statement.\n\nShareholders see steady profit and have no reason to ask why Koala does not hedge or raise its prices. The loss repeats the next year. By the time someone asks, it has cost Koala twice as much cash.\n\nThe opposite error harms a different reader. If a parent put a $250,000 translation gain in net income, an investor would take it for good trading. The foreign business might have sold no more than last year. The gain would vanish as soon as the dollar strengthened.",
           "followups": [
-            "What else goes to OCI?",
-            "How is a transaction loss recorded?",
-            "Do gains on equity securities go to OCI?"
+            "How are transaction losses different from credit losses?",
+            "When does a translation adjustment leave accumulated OCI?",
+            "Does an equity method investee's translation gain count too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-comprehensive-income.translation-vs-transaction.card-plain": 1,
-        "far-comprehensive-income.translation-vs-transaction.card-example": 1,
-        "far-comprehensive-income.translation-vs-transaction.card-matters": 1
+        "far-comprehensive-income.translation-vs-transaction.card-example": 2,
+        "far-comprehensive-income.translation-vs-transaction.card-matters": 2,
+        "far-comprehensive-income.translation-vs-transaction.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "14f071fee0b4",
       "answers": [
         {
-          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The tax follows the gain. The gain is not in net income, so the tax on it cannot be there either.\n\nAnd the tax is not due yet. The bonds have gone up in value, but they have not been sold, so there is no bill to pay. What the company has is a tax it expects to pay when it sells, a deferred tax liability.\n\nOf the $40,000, then, a quarter is already spoken for. The owners' share of the good news is $30,000.",
+          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Tax follows the item that caused it. The gain is in OCI, so its tax goes to OCI as well, and net income has neither.\n\n**The debit, OCI (tax effect).** It takes a quarter of the gain back out of OCI, so OCI ends with $30,000. That amount flows into accumulated OCI and equity. If the debit went to income tax expense, net income would bear the tax on a gain it never reported.\n\n**The credit, Deferred tax liability.** The bonds have gone up in value, but the company has not sold them, so the tax law has not taxed the gain yet. The company owes nothing now. It expects to pay when it sells, so the liability is deferred, not a current tax payable.\n\n**If it were a loss.** Everything turns around. A $40,000 loss would reduce future tax by $10,000. The company would debit a deferred tax asset and credit OCI, and the net loss in OCI would be $30,000.\n\n**On the statement.** The company can show each OCI item net of tax, $30,000 here, or show the items before tax with one line for the total tax effect. Either way, the tax on each item must appear on the statement or in the notes.\n\nWatch the wording of a question. \"Amount recorded in OCI\" may want the $40,000 before tax or the $30,000 after it, so look for \"net of tax\". Entries for the gain itself use the full $40,000.",
           "followups": [
-            "What if this were a $40,000 loss?",
-            "What if these were trading securities instead?",
-            "Can OCI items be shown before tax?"
+            "What entry records the $40,000 gain itself?",
+            "What happens to the deferred tax when the bonds are sold?",
+            "Would trading securities be treated the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-steps.v1",
+          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Compute the tax.** $40,000 × 25% = $10,000.\n2. **Pick the credit.** The bonds have not been sold, so nothing is payable now. Credit a deferred tax **liability** for $10,000.\n3. **Pick the debit.** The gain is in OCI, so its tax goes there too. Debit OCI for $10,000.\n4. **Net effect.** $40,000 - $10,000 = **$30,000** added to OCI and, through accumulated OCI, to equity.\n\nThe slip is to debit income tax expense. That would charge net income for tax on a gain it never reported.",
+          "text": "1. **Compute the tax.** The gain will be taxed when the bonds are sold: $40,000 × 25% = **$10,000**.\n2. **Choose the credit.** No sale has taken place, so no tax is due now. Credit **Deferred tax liability** for $10,000.\n3. **Choose the debit.** The gain was credited to OCI, so its tax goes to the same place. Debit **OCI** for $10,000.\n4. **Find the net effect.** OCI gets $40,000 - $10,000 = **$30,000**, and that is what reaches equity through accumulated OCI.\n5. **Check it against the balance sheet.** Assets rose by $40,000, the bonds' gain. Liabilities rose by $10,000 and equity by $30,000, so the two sides match.\n\nThe most common mistake is to debit Income tax expense. Net income would be $10,000 too low, and OCI would show $40,000 instead of $30,000. Another is to credit Income taxes payable, which reports a bill the government has not sent. An unrealized gain points to deferred tax.",
           "followups": [
-            "What entry recorded the $40,000 gain itself?",
-            "How would the statement show this gain?",
-            "What if some of the gain is later realized?"
+            "What would the entry be for a $40,000 loss?",
+            "What if the tax rate were 30%?",
+            "How would the statement show this gain before tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-matters.v1",
+          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-matters.v2",
           "preset": "card-matters",
-          "text": "Debit income tax expense, and net income is $10,000 too low while OCI is $10,000 too high. Total equity is right, so nothing looks out of balance.\n\nBut anyone who divides tax by pretax income gets a rate that makes no sense, because the tax belongs to a gain that is not there. An analyst might think that the company had lost a tax advantage. Leave the tax out altogether, and equity is overstated by $10,000 that will one day go to the government.",
+          "text": "Readers compare tax expense with pretax income to learn what rate a company pays and whether that will last. A tax charge that belongs to something else ruins the comparison.\n\nSuppose Polar Inc. has pretax income of $200,000 and a 25% rate, so tax expense should be $50,000. It also has this $40,000 unrealized gain, and it charges the $10,000 of tax on it to income tax expense.\n\n- **Tax expense** is $60,000, an apparent rate of 30%.\n- **Net income** is $140,000 instead of $150,000, **understated** by $10,000.\n- **OCI** is $10,000 too high. Total equity is right, so nothing looks out of balance.\n\nAn analyst who sees the rate jump from 25% to 30% assumes that Polar has lost a tax break and lowers the forecast for every later year. The share price falls over an entry in the wrong account.\n\nLeaving the tax out completely is a different problem. Equity is **overstated** by $10,000, money that will go to the government when the bonds are sold. A lender who counts the whole $40,000 as a cushion is counting on something that is not all Polar's.",
           "followups": [
-            "Must each component's tax be disclosed?",
-            "What are the two ways to present OCI's tax?",
-            "Do pension items have tax effects too?"
+            "Must the tax on each OCI component be disclosed?",
+            "Can an OCI item have no tax effect?",
+            "Do pension items in OCI have tax effects?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-comprehensive-income.tax-on-an-oci-gain.card-plain": 1,
-        "far-comprehensive-income.tax-on-an-oci-gain.card-steps": 1,
-        "far-comprehensive-income.tax-on-an-oci-gain.card-matters": 1
+        "far-comprehensive-income.tax-on-an-oci-gain.card-steps": 2,
+        "far-comprehensive-income.tax-on-an-oci-gain.card-matters": 2,
+        "far-comprehensive-income.tax-on-an-oci-gain.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "b9596f0ec855",
       "answers": [
         {
-          "id": "far-comprehensive-income.investee-oci-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Kodiak owns 40% of Koala, so it takes 40% of whatever happens to Koala's equity, apart from what passes between Koala and its owners.\n\nKoala had two kinds of good news: profit that it earned, and an OCI gain that may still reverse. Owning a slice of them through an investment does not change what they are. Koala's profit reaches Kodiak as profit, and its OCI reaches Kodiak as OCI. Both make the investment worth more on Kodiak's books, so both go into the same asset.",
+          "id": "far-comprehensive-income.investee-oci-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Under the equity method, Kodiak takes 40% of every change in Koala's equity that comes from nonowner sources, and each piece stays what it was.\n\n**Net income stays net income.** Koala earned $100,000, so $40,000 is Kodiak's. It is reported in Kodiak's own net income as Equity in earnings of Koala.\n\n**OCI stays OCI.** Koala's $20,000 may be, for example, an unrealized gain on its bonds. Koala does not count it as profit. Holding a share of it through an investment does not turn it into profit for Kodiak, so $8,000 goes to Kodiak's OCI. At year-end it joins Kodiak's own items in accumulated OCI.\n\n**One debit for both.** The investment account follows Kodiak's share of Koala's equity. Both kinds of good news raised that equity, so the account rises by the total, $48,000.\n\n**Dividends are neither.** When Koala pays a dividend, its equity goes down. Kodiak receives part of its investment back in cash. If Koala paid $30,000, Kodiak would debit Cash and credit the investment for $12,000, with no income.\n\n**What if there were losses?** A net loss or an OCI loss reduces the investment, and each goes to its own statement in the same way.\n\nAn exam question may ask for one of three figures: the effect on net income ($40,000), on OCI ($8,000), or on the investment account. For the last one, check whether there were dividends.",
           "followups": [
-            "What if Koala had an OCI loss?",
-            "How are Koala's dividends recorded?",
-            "Where does the $8,000 sit in Kodiak's equity?"
+            "Why is an investee's OCI not part of PUFI?",
+            "How do dividends from Koala change comprehensive income?",
+            "Where does Kodiak report its $8,000 on the balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.investee-oci-entry.card-steps.v1",
+          "id": "far-comprehensive-income.investee-oci-entry.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Share of net income.** 40% × $100,000 = $40,000, credited to equity in earnings of Koala, in net income.\n2. **Share of OCI.** 40% × $20,000 = $8,000, credited to Kodiak's own OCI.\n3. **The investment.** Both raise it: $40,000 + $8,000 = **$48,000**, debited to investment in Koala.\n\nThe slip is to credit all $48,000 to earnings, because it all comes from one investee. The other is to record only the $40,000 and forget that the investee's OCI belongs to its owners too.",
+          "text": "1. **Take the share of net income.** 40% × $100,000 = **$40,000**. Credit Equity in earnings of Koala, which is part of Kodiak's net income.\n2. **Take the share of OCI.** 40% × $20,000 = **$8,000**. Credit Kodiak's own OCI, because the item keeps its character.\n3. **Add them for the investment.** Both raised Koala's equity: $40,000 + $8,000 = **$48,000**. Debit Investment in Koala.\n4. **Look for dividends.** The question gives none. A dividend would reduce the investment and would not touch either credit.\n5. **Check with comprehensive income.** Koala's is $120,000, and 40% × $120,000 = $48,000, which agrees with the debit.\n\nThe most common mistake is to credit all $48,000 to earnings, because it all comes from one company. Net income would then be $8,000 too high. The other is to stop after step 1 and debit only $40,000. The investment and accumulated OCI would both be $8,000 too low.",
           "followups": [
-            "What if Koala paid $30,000 of dividends?",
-            "What is Kodiak's comprehensive income from Koala?",
-            "What if Kodiak owned 75% instead?"
+            "What if Koala had an OCI loss of $20,000?",
+            "What if Koala also paid dividends of $30,000?",
+            "What if Kodiak owned 25% instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.investee-oci-entry.card-matters.v1",
+          "id": "far-comprehensive-income.investee-oci-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Credit all $48,000 to earnings, and Kodiak's net income contains $8,000 that not even Koala counted as profit. A small unrealized gain in another company's bonds would turn into earnings for Kodiak's shareholders.\n\nLeave the $8,000 out, and the investment account falls behind: it no longer reflects Kodiak's share of Koala's equity, and Kodiak's accumulated OCI is too low as well. The gap can grow every year that Koala has OCI.",
+          "text": "An equity method investment is meant to show the investor's real stake in another company. Leaving out the investee's OCI lets that stake drift away from the truth.\n\nSuppose Grizzly Inc. owns 30% of an insurance company, carried at $6,000,000. The insurer earns $1,000,000, but interest rates rise, and its AFS bonds lose $4,000,000, reported in its OCI. Grizzly records its $300,000 share of earnings and does not mention the rest.\n\n- **The investment** is $1,200,000 too high (30% × $4,000,000).\n- **Equity** is **overstated** by the same amount, in accumulated OCI.\n- **Net income** is right, so the income statement gives no hint.\n\nA bank lends to Grizzly with the investment as security, at $6,300,000. The insurer's own statements would put Grizzly's stake at $5,100,000. If Grizzly defaults, the bank finds that part of its security was never there.\n\nPutting the loss in Grizzly's earnings would be wrong in another way. Net income would show a $900,000 loss from an investee that made a profit, and investors might sell over a fall in bond prices that could reverse.",
           "followups": [
-            "Why do dividends reduce the investment account?",
-            "Is an investee's OCI part of PUFI?",
-            "What if Koala's OCI gain later reversed?"
+            "What is the difference between net income and OCI for an investee?",
+            "What happens to Grizzly's share if the bonds recover?",
+            "How do dividends affect the investment account?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-comprehensive-income.investee-oci-entry.card-plain": 1,
-        "far-comprehensive-income.investee-oci-entry.card-steps": 1,
-        "far-comprehensive-income.investee-oci-entry.card-matters": 1
+        "far-comprehensive-income.investee-oci-entry.card-steps": 2,
+        "far-comprehensive-income.investee-oci-entry.card-matters": 2,
+        "far-comprehensive-income.investee-oci-entry.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "d8611b5d1a75",
       "answers": [
         {
-          "id": "far-comprehensive-income.oci-vs-aoci.card-plain.v1",
-          "preset": "card-plain",
-          "text": "OCI is this year's rainfall. AOCI is the water level in the tank.\n\nThe rainfall covers a period, so it belongs in a statement that covers a period, the statement of comprehensive income. The level is what has built up by a certain day, so it belongs on the balance sheet, in equity. You already know a pair like this: net income is one year's profit, and retained earnings is what has collected over all the years. The two tanks are kept apart, so readers can tell which gains have been through profit.",
+          "id": "far-comprehensive-income.oci-vs-aoci.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One is a flow and the other is a balance. OCI measures what happened during the period. AOCI measures what has built up by the end of it.\n\n| | OCI | AOCI |\n|---|---|---|\n| Covers | One period | One date |\n| Found in | Statement of comprehensive income | Equity on the balance sheet |\n| Similar to | Net income | Retained earnings |\n\n**How they connect.** Beginning AOCI, plus this year's OCI, equals ending AOCI. OCI for the year is made up of new gains and losses, less amounts reclassified to net income because they were realized.\n\n**Why AOCI is kept apart from retained earnings.** Retained earnings holds amounts that have been through net income. AOCI holds amounts that have not. The separate line tells readers that the gains and losses in it are mostly unrealized, and that they may reverse or may reach net income later.\n\n**It can be negative.** A company with pension losses or fallen bond prices may have a debit balance, shown as accumulated other comprehensive loss. It reduces total equity.\n\n**It has parts.** Companies track AOCI by component, such as AFS securities, pensions, and translation, and the notes show how each one moved.\n\nOn the exam, \"reported for the year\" means OCI, and \"reported at December 31\" means AOCI. If a question gives a beginning balance and asks for the year's figure, leave the beginning balance out.",
           "followups": [
-            "Can AOCI be negative?",
             "What takes amounts out of AOCI?",
-            "Is AOCI part of retained earnings?"
+            "Which items make up the components of AOCI?",
+            "Is AOCI shown net of tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.oci-vs-aoci.card-example.v1",
+          "id": "far-comprehensive-income.oci-vs-aoci.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. starts the year with AOCI of $25,000, a credit balance. During the year it has an unrealized gain on AFS bonds of $10,000 and a translation loss of $4,000, both net of tax.\n\n- **OCI for the year:** $10,000 - $4,000 = **$6,000**, in the statement of comprehensive income\n- **AOCI at year-end:** $25,000 + $6,000 = **$31,000**, in equity on the balance sheet\n\nCub's net income of $90,000 never touches AOCI. It goes to retained earnings.",
+          "text": "Koala Co. starts Year 2 with a $25,000 credit balance in AOCI. During the year it has a $10,000 unrealized gain on AFS bonds and a $4,000 translation loss, both net of tax. Net income is $90,000.\n\n1. **OCI for Year 2.** $10,000 - $4,000 = **$6,000**, in the statement of comprehensive income.\n2. **AOCI at year-end.** $25,000 + $6,000 = **$31,000**, in equity on the balance sheet.\n3. **Comprehensive income.** $90,000 + $6,000 = $96,000. The opening $25,000 plays no part, because it was counted in earlier years.\n4. **Net income** goes to retained earnings and never touches AOCI.\n\n**Change one fact.** Suppose Koala also sold some bonds during the year, and $2,000 of gains recorded in OCI in earlier years was realized and is included in the $90,000. That $2,000 would be reclassified. OCI would be $6,000 - $2,000 = $4,000, and AOCI would end at $25,000 + $4,000 = $29,000. Comprehensive income would be $94,000.",
           "followups": [
-            "What is Cub's comprehensive income?",
-            "What if Cub had sold some of the bonds?",
-            "How does the note break AOCI down?"
+            "What would a $40,000 translation loss do to AOCI?",
+            "How does the note show AOCI by component?",
+            "Why does reclassifying a gain reduce OCI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.oci-vs-aoci.card-matters.v2",
+          "id": "far-comprehensive-income.oci-vs-aoci.card-matters.v3",
           "preset": "card-matters",
-          "text": "Mix them up, and old gains are reported as new. Take a company with $31,000 in AOCI, only $6,000 of it from this year. Report $31,000 as this year's OCI, and $25,000 is old news.\n\nAOCI also works as an early warning. A large negative balance on AFS bonds means losses that have never been through net income. If the company runs short of cash and has to sell those bonds, the losses will land in profit all at once. A lender who reads only net income will not see that coming.",
+          "text": "The balance and the year's change answer different questions, and a reader who confuses them misjudges both the past year and the risk ahead.\n\nSuppose a bank reports net income of $2,000,000. Its AOCI is a debit of $30,000,000, from bonds that lost value as interest rates rose. This year's OCI is a gain of only $500,000.\n\n- **Someone who reads only net income and OCI** sees a good year: comprehensive income of $2,500,000.\n- **Someone who also reads AOCI** sees $30,000,000 of losses that have never been through net income.\n\nThe losses may fade if the bank can hold the bonds until they mature. But if depositors withdraw their money and the bank must sell, the losses are realized. They move into net income all at once, fifteen times a normal year's profit. The depositors and shareholders who never looked at equity are taken by surprise.\n\nThe reverse mistake reports old news as new. A company with $31,000 in AOCI, only $6,000 of it from this year, would **overstate** the year's OCI by $25,000 if it put the balance in the statement of comprehensive income.",
           "followups": [
-            "How do losses move from AOCI to net income?",
-            "Where is the AOCI rollforward shown?",
-            "Which items make up AOCI?"
+            "When do unrealized losses move into net income?",
+            "Which statement shows the year's change in AOCI?",
+            "Does moving a loss out of AOCI change total equity?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "far-comprehensive-income.oci-vs-aoci.card-plain": 1,
-        "far-comprehensive-income.oci-vs-aoci.card-example": 1,
-        "far-comprehensive-income.oci-vs-aoci.card-matters": 2
+        "far-comprehensive-income.oci-vs-aoci.card-example": 2,
+        "far-comprehensive-income.oci-vs-aoci.card-matters": 3,
+        "far-comprehensive-income.oci-vs-aoci.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "e4cd80b0b2ad",
       "answers": [
         {
-          "id": "far-comprehensive-income.aoci-rollforward.card-plain.v1",
-          "preset": "card-plain",
-          "text": "AOCI holds gains and losses that have not been through net income yet. This year two things reduced it.\n\nNew losses of $12,000 came in. And $5,000 of old gains went out, because they were realized and are now in net income. A gain that has moved to net income cannot also stay here.\n\nIt is the word \"gain\" that misleads people. The gain is good news in net income, but for AOCI it is an amount leaving, so the balance goes down.",
+          "id": "far-comprehensive-income.aoci-rollforward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things happened to the balance this year, and both reduced it.\n\n**New losses, $12,000.** These are this year's unrealized losses on items such as AFS bonds or translation. AOCI had a credit balance, meaning net gains, so losses pull it down.\n\n**Reclassified gain, $5,000.** This gain arose in an earlier year and has been waiting in AOCI. It has now been realized, perhaps because bonds were sold, and it is in this year's net income. It cannot be in both places, so it leaves AOCI.\n\n**Why the word \"gain\" misleads.** In net income the $5,000 is good news. In AOCI it is an amount going out. The direction depends on what is leaving:\n\n- A gain leaving AOCI makes a credit balance smaller.\n- A loss leaving AOCI makes a credit balance larger, or a debit balance smaller.\n\n**How it looks on the statement of comprehensive income.** OCI for the year is both together: -$12,000 - $5,000 = -$17,000. So \"OCI for the year\" may mean the full $17,000 loss, while \"current OCI\" or \"OCI before reclassifications\" means only the $12,000. Then $30,000 - $17,000 = $13,000 again.\n\n**Net of tax.** All three figures here are after tax. If a question mixes them, convert the pretax ones first.\n\nExam choices may include $23,000, from adding the gain, and $18,000, from forgetting it.",
           "followups": [
-            "What would reclassifying a loss do?",
-            "What is OCI for the year in total?",
-            "Does the reclassification change total equity?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-comprehensive-income.aoci-rollforward.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** $30,000 credit, meaning net gains.\n2. **Bring in this year's OCI.** A $12,000 loss reduces it: $30,000 - $12,000 = $18,000.\n3. **Take out what was reclassified.** The $5,000 gain is now in net income: $18,000 - $5,000 = **$13,000 credit**.\n\nThe slip is to add the $5,000 because it is a gain, which gives $23,000. Ask which way the amount is moving, not whether it is good news. A gain on its way out makes the balance smaller, and a loss on its way out makes it larger.",
-          "followups": [
-            "What if a $5,000 loss were reclassified instead?",
             "What entry reclassifies the $5,000?",
-            "How is the rollforward shown by component?"
+            "Does the reclassification change total equity?",
+            "How do the notes show this rollforward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.aoci-rollforward.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Forget the reclassification, and AOCI ends at $18,000, including $5,000 for something the company no longer has, such as bonds it has sold. The same gain would be in retained earnings and in AOCI, so equity would be $5,000 too high.\n\nAdd it instead of subtracting, and the overstatement doubles to $10,000. An investor would read the balance as gains still to come. A company does not get to look forward to a gain that it has already reported.",
+          "id": "far-comprehensive-income.aoci-rollforward.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Start with the opening balance.** $30,000 credit, which means net gains so far.\n2. **Bring in this year's new amounts.** A $12,000 loss reduces the balance: $30,000 - $12,000 = $18,000.\n3. **Take out what was reclassified.** The $5,000 gain is now in net income, so it leaves: $18,000 - $5,000 = **$13,000 credit**.\n4. **Check with OCI for the year.** The statement shows -$12,000 - $5,000 = -$17,000, and $30,000 - $17,000 = $13,000.\n\nThe most common mistake is to add the $5,000 because it is a gain, which gives $23,000. That treats an amount on its way out as if it were coming in. Ask where the item is going: to net income means out of AOCI. If the $5,000 had been a loss, moving it out would have raised the balance to $23,000, so read the word \"gain\" or \"loss\" before choosing a sign.",
           "followups": [
-            "Which realized items cause reclassifications?",
-            "How does pension amortization move AOCI?",
-            "Which statement shows the changes in AOCI?"
+            "What if AOCI had started with a debit balance?",
+            "What if the figures were before tax at 25%?",
+            "What could have caused the reclassification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-comprehensive-income.aoci-rollforward.card-matters.v3",
+          "preset": "card-matters",
+          "text": "AOCI should hold only gains and losses that have not been through net income yet. The rollforward keeps it clean, year by year.\n\nSuppose Panda Industries sold bonds this year and reported a $50,000 gain in net income. The gain had built up in AOCI in earlier years, and Panda forgets to take it out.\n\n- **AOCI** is $50,000 too high.\n- **Retained earnings** has the same $50,000, through net income.\n- **Total equity** is **overstated** by $50,000, and so are assets, where an adjustment remains for bonds that Panda no longer owns.\n\nA lender who tests debt against equity sees a stronger cushion than there is. An investor makes a second mistake and reads the AOCI balance as gains still to come. Those gains have already been reported and spent.\n\nAdding the $50,000 instead of subtracting it doubles the error to $100,000.\n\nThe rollforward also shows how a year's profit was made. If net income is $80,000 and $50,000 of gains came out of AOCI, most of the profit was earned in earlier years. A reader who sees that will not expect it to happen again next year.",
+          "followups": [
+            "Which OCI items leave AOCI gradually?",
+            "What must a company disclose about reclassified amounts?",
+            "How do AOCI and retained earnings differ?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "far-comprehensive-income.aoci-rollforward.card-plain": 1,
-        "far-comprehensive-income.aoci-rollforward.card-steps": 1,
-        "far-comprehensive-income.aoci-rollforward.card-matters": 2
+        "far-comprehensive-income.aoci-rollforward.card-steps": 2,
+        "far-comprehensive-income.aoci-rollforward.card-matters": 3,
+        "far-comprehensive-income.aoci-rollforward.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "6763b899d126",
       "answers": [
         {
-          "id": "far-comprehensive-income.comprehensive-income-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The owners' stake in a business can grow in two ways. The owners can put in more money, or the business can do well. Comprehensive income is everything of the second kind.\n\nNet income is most of it, but not all. A few gains and losses, such as a drop in the value of AFS bonds, count for the owners without passing through profit. Comprehensive income adds those back in. What it always leaves out is dealing between the company and its owners: selling shares, buying them back, and paying dividends.",
+          "id": "far-comprehensive-income.comprehensive-income-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Comprehensive income asks how much better or worse off the business made its owners this period, apart from money the owners put in or took out themselves.\n\n**The two parts.** Net income holds most of what happened: sales, expenses, and most gains and losses. OCI holds a short list of items kept out of net income, such as unrealized gains on AFS debt securities, translation adjustments, and pension adjustments. Both change equity, and both come from nonowner sources.\n\n**What is left out: dealings with owners.**\n\n- Selling stock raises equity, but the owners supplied the money.\n- Buying treasury stock and declaring dividends lower equity, but the owners received the money.\n\n**What does not matter at all.** Stock dividends and stock splits. They move amounts between equity accounts, or only change the number of shares, and total equity stays the same.\n\n**What changes equity but not this year's figure.** Correcting an error from an earlier year, and the cumulative effect of a change in accounting principle. Both adjust beginning retained earnings, because they belong to earlier years.\n\n**Why two formulas.** You can build comprehensive income from net income and OCI, or work back from the change in equity. They give the same answer, so one checks the other.\n\nA common trap lists dividends among the year's items and waits for you to subtract them. A dividend reduces retained earnings, not comprehensive income. Another trap offers net income as the answer when an OCI item is hidden in the facts.",
           "followups": [
-            "Do stock splits affect comprehensive income?",
             "Which items make up OCI?",
+            "How do I find comprehensive income from the change in equity?",
             "Must every company report comprehensive income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.comprehensive-income-definition.card-example.v1",
+          "id": "far-comprehensive-income.comprehensive-income-definition.card-example.v2",
           "preset": "card-example",
-          "text": "This year Panda Industries earns net income of $120,000 and has a $15,000 unrealized loss on AFS bonds, net of tax. It also sells new shares for $200,000 and pays dividends of $40,000.\n\n**Comprehensive income: $120,000 - $15,000 = $105,000**\n\nEquity goes up by more than that: $105,000 + $200,000 - $40,000 = $265,000. The other $160,000 is owners' money moving in and out. Panda did not earn it.",
+          "text": "In Year 2, Panda Industries earns net income of $120,000 and has a $15,000 unrealized loss on AFS bonds, net of tax. It also sells new shares for $200,000 and pays $40,000 of dividends.\n\n1. **Pick out the nonowner items.** Net income and the unrealized loss.\n2. **Add them.** $120,000 - $15,000 = **$105,000** of comprehensive income.\n3. **Set aside the owner items.** The shares and the dividends are dealings with owners: $200,000 - $40,000 = $160,000 net from owners.\n4. **Tie it to equity.** Total equity rises by $105,000 + $160,000 = $265,000. Panda earned only the first part.\n\n**Change one fact.** Suppose Panda sold no shares and instead bought back $50,000 of its own. Equity would rise by only $105,000 - $50,000 - $40,000 = $15,000. Comprehensive income would still be **$105,000**. The business did just as well. The owners simply took more out, so a small rise in equity can go with a good year.",
           "followups": [
-            "Where would the $15,000 loss appear?",
-            "What if Panda bought back some shares?",
-            "How do I work backward from equity?"
+            "Where would the $15,000 loss appear in the statements?",
+            "What if Panda also declared a stock dividend?",
+            "What if Panda corrected an error from Year 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.comprehensive-income-definition.card-matters.v1",
+          "id": "far-comprehensive-income.comprehensive-income-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "Net income can look fine while the owners are losing ground. Suppose that a bank earns $120,000 while its AFS bonds lose $300,000 of value. Its comprehensive income is a loss of $180,000, and a depositor or shareholder who stopped at net income would miss it.\n\nThe \"nonowner\" part matters as much. If money from selling shares counted as income, a company could look successful just by finding new investors, however badly the business itself was doing.",
+          "text": "Net income alone can miss large losses, and the change in equity alone can hide them behind new money. Comprehensive income avoids both problems.\n\nSuppose Sloth Bear Co. earns net income of $400,000. Its AFS bonds lose $900,000 of value, net of tax, and it raises $1,000,000 by selling shares.\n\n- **Net income** says the owners gained $400,000.\n- **Total equity** rises by $500,000, which looks even better.\n- **Comprehensive income** is $400,000 - $900,000 = a **$500,000 loss**.\n\nOnly the last figure says what the business did to its owners' stake. An investor who read just the first two might buy into the share sale, thinking the company was growing. In fact the new shareholders' money was covering a loss on old investments.\n\nThe word \"nonowner\" does the work here. If money raised from owners counted as income, any company could look successful by finding new investors, however badly it ran. The earliest investors would be told that all was well for as long as the next ones kept arriving, and the last ones in would lose the most.",
           "followups": [
-            "Where is comprehensive income presented?",
             "Why are some losses kept out of net income?",
-            "Do dividends paid reduce comprehensive income?"
+            "Where is comprehensive income presented?",
+            "Do dividends declared reduce comprehensive income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-comprehensive-income.comprehensive-income-definition.card-plain": 1,
-        "far-comprehensive-income.comprehensive-income-definition.card-example": 1,
-        "far-comprehensive-income.comprehensive-income-definition.card-matters": 1
+        "far-comprehensive-income.comprehensive-income-definition.card-example": 2,
+        "far-comprehensive-income.comprehensive-income-definition.card-matters": 2,
+        "far-comprehensive-income.comprehensive-income-definition.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "ffc9493c4e78",
       "answers": [
         {
-          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Equity grew by $100,000, but some of that came from the owners' own pockets. They put in $60,000 by buying new shares and took out $40,000, through the buyback and the dividends. On balance, the owners added $20,000.\n\nSo $20,000 of the growth is their own money, and the business itself must have produced the other $80,000. That is comprehensive income: whatever is left once you take the owners out of the picture.",
+          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Total equity changes for only two reasons: the business did well or badly, or the owners put money in or took it out. Remove the second, and the first is left. That is comprehensive income.\n\n**What owners put in.** The $60,000 of stock raised equity without any effort by the business. It is part of the $100,000 increase, so subtract it.\n\n**What owners took out.** The $10,000 of treasury stock and the $30,000 of dividends lowered equity. The business had to produce enough to cover them as well as the increase you can see, so add them back.\n\n**On balance.** Owners put in $60,000 and took out $40,000, a net $20,000. The other $80,000 of the increase came from the business.\n\n**Two details about dividends.** They count when declared, because that is when equity falls, even if they are paid next year. Only dividends in cash or other assets count. A stock dividend moves amounts from retained earnings to paid-in capital, so total equity does not change.\n\n**Other adjustments to look for.** A correction of an error in a prior period, or the cumulative effect of a change in principle, adjusts opening retained earnings. If the question includes one, remove it too.\n\n**Going one step further.** If the question gives net income, OCI is the difference. With net income of $70,000, OCI would be $80,000 - $70,000 = $10,000. An exam question may ask for that second step.",
           "followups": [
-            "How do I find OCI from this?",
-            "What if a stock dividend had been declared?",
-            "What if a prior period error was corrected?"
+            "What is the definition of comprehensive income?",
+            "What if a stock split happened during the year?",
+            "Which items could make up the $10,000 of OCI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-steps.v1",
+          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Change in equity.** $500,000 - $400,000 = $100,000.\n2. **Take out what owners put in.** $100,000 - $60,000 = $40,000.\n3. **Add back what owners took out.** Treasury stock: $40,000 + $10,000 = $50,000. Dividends: $50,000 + $30,000 = **$80,000**.\n4. **Check it forward.** $400,000 + $80,000 + $60,000 - $10,000 - $30,000 = $500,000.\n\nThe slip is in the signs. Dividends and treasury stock pulled equity **down**, so the business must have earned that much more to reach $500,000. Add them back.",
+          "text": "1. **Find the change in total equity.** $500,000 - $400,000 = **$100,000** increase.\n2. **Subtract what owners put in.** The stock issue raised equity but was not earned: $100,000 - $60,000 = $40,000.\n3. **Add back treasury stock.** Buying it lowered equity, so the business earned that much more than the change shows: $40,000 + $10,000 = $50,000.\n4. **Add back cash dividends** for the same reason: $50,000 + $30,000 = **$80,000**.\n5. **Check it forward.** $400,000 + $80,000 + $60,000 - $10,000 - $30,000 = $500,000, the ending equity.\n\nThe most common mistake is in the signs. Subtracting the treasury stock and the dividends along with the stock issue gives $100,000 - $60,000 - $10,000 - $30,000 = $0. If you are not sure of a sign, ask what the item did to equity and then do the opposite. You are removing its effect, not recording it again.",
           "followups": [
-            "What is OCI if net income was $70,000?",
-            "What if the dividends were declared but unpaid?",
-            "What if equity had fallen to $350,000?"
+            "What is OCI if net income was $95,000?",
+            "What if equity had fallen to $350,000?",
+            "What if the dividends had been a stock dividend?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-matters.v2",
+          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-matters.v3",
           "preset": "card-matters",
-          "text": "Take the whole $100,000 as performance, and the business looks $20,000 better than it was. The gap can be far larger. A company can lose money all year, sell enough new shares to cover it, and still show equity going up. A shareholder who looks only at the total would think that all was well.\n\nThe same steps make a good check. If the answer does not match net income plus OCI, something is missing, often a gain or loss that was recorded in equity and never reported.",
+          "text": "A growing equity figure is easy to take for success. Working back to comprehensive income shows how much of the growth the business produced.\n\nSuppose Kodiak Co. tells its shareholders that equity rose from $2,000,000 to $2,600,000 in a year. During the year it sold $900,000 of new shares and declared no dividends.\n\n- **The headline:** equity up by $600,000, or 30%.\n- **The computation:** $600,000 - $900,000 = a comprehensive **loss of $300,000**.\n\nThe new shareholders put in $900,000, and a third of it went to cover losses. Someone deciding whether to buy the next issue of shares needs to know that, and the total alone does not say it.\n\nThe method is a check on the statements too. Suppose net income and OCI, as reported, add up to a loss of $180,000, but the change in equity implies $300,000. The missing $120,000 has reduced equity without being reported anywhere. It may be a loss charged straight to retained earnings to keep it out of sight. An auditor who runs this one line of arithmetic finds it, and the shareholders learn about it in time.",
           "followups": [
-            "Which changes in equity come from owners?",
-            "Do accounting changes affect this calculation?",
-            "What if a dividend is declared but not yet paid?"
+            "Which adjustments go directly to beginning retained earnings?",
+            "Why does treasury stock not affect comprehensive income?",
+            "Where can readers see all changes in equity?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "far-comprehensive-income.comprehensive-income-from-equity.card-plain": 1,
-        "far-comprehensive-income.comprehensive-income-from-equity.card-steps": 1,
-        "far-comprehensive-income.comprehensive-income-from-equity.card-matters": 2
+        "far-comprehensive-income.comprehensive-income-from-equity.card-steps": 2,
+        "far-comprehensive-income.comprehensive-income-from-equity.card-matters": 3,
+        "far-comprehensive-income.comprehensive-income-from-equity.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "0496dfe2ec15",
       "answers": [
         {
-          "id": "far-comprehensive-income.two-presentation-formats.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The point is to keep net income and OCI next to each other, so that anyone who reads the first will run into the second.\n\nA company can do it on one page: go down to net income, keep going through OCI, and end at comprehensive income. Or it can use two pages, as long as the second follows right after the first and picks up at net income. The numbers are the same.\n\nWhat it cannot do is leave OCI only in the statement that lists changes in equity, where many readers never look.",
+          "id": "far-comprehensive-income.two-presentation-formats.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both formats give the same numbers. The rule is that OCI must come right after net income, so that someone who reads one will see the other.\n\n**One statement.** It runs from revenue to net income, continues with the OCI items, and ends with comprehensive income.\n\n**Two statements.** The income statement ends at net income. The statement of comprehensive income comes next, with nothing in between. It opens with that same net income, adds the OCI items, and ends at the same total.\n\n**What is not allowed.** Leaving OCI only in the statement of changes in stockholders' equity. A company still shows AOCI there, but not instead of a statement of comprehensive income.\n\n**The tax choice is separate.** In either format, OCI items may be shown net of tax, or before tax with one line for the total tax effect. The tax on each component must be on the statement or in the notes.\n\n**Who does not have to do it.** An entity with no OCI items does not report comprehensive income, and not-for-profit entities are not required to.\n\n**With a noncontrolling interest,** the statement also shows how much of comprehensive income belongs to the parent and how much to the outside shareholders.\n\nExam choices to watch for: \"in the notes only\", \"in the statement of changes in equity\", and \"two statements that need not be consecutive\". All three are wrong. So is any choice that gives a different comprehensive income under each format.",
           "followups": [
-            "Can OCI be shown before tax?",
-            "What if a company has no OCI?",
-            "Where is comprehensive income's NCI share shown?"
+            "What does OCI look like before tax?",
+            "Where are reclassification adjustments shown?",
+            "How is comprehensive income split with a noncontrolling interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.two-presentation-formats.card-example.v1",
+          "id": "far-comprehensive-income.two-presentation-formats.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. has net income of $70,000 and an OCI loss of $10,000, net of tax.\n\n- **One statement:** revenues and expenses lead to net income of $70,000. It then goes on to OCI of ($10,000) and ends at comprehensive income of **$60,000**.\n- **Two statements:** the income statement ends at $70,000. The next statement begins with that $70,000, takes off $10,000, and ends at **$60,000**.\n\nShowing the ($10,000) only as a column in the statement of changes in stockholders' equity would not be allowed.",
+          "text": "Koala Co. has revenue of $500,000, expenses including tax of $430,000, and a $12,000 pretax unrealized loss on AFS bonds. The tax rate is 25%, so the OCI loss is $9,000 net of tax.\n\n1. **One statement.** $500,000 - $430,000 = $70,000 of net income. The statement goes on to OCI of ($9,000) and ends at comprehensive income of **$61,000**.\n2. **Two statements.** The income statement ends at $70,000. The next statement begins with $70,000, subtracts $9,000, and ends at **$61,000**.\n3. **Not allowed.** Ending the income statement at $70,000 and showing the ($9,000) only in the statement of changes in stockholders' equity.\n\n**Change one fact.** Suppose Koala prefers to show OCI before tax. The OCI section would list the loss of ($12,000), then a line for the income tax effect of $3,000, for total OCI of ($9,000). Net income and comprehensive income do not change. The choice between before-tax and net-of-tax lines works with either format.",
           "followups": [
-            "Which lines appear under OCI?",
-            "How would the $10,000 look before tax?",
-            "Do not-for-profit entities report this?"
+            "What would Koala report if it had no OCI?",
+            "Must the $3,000 of tax be disclosed in every case?",
+            "How would a sale of the bonds appear next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.two-presentation-formats.card-matters.v1",
+          "id": "far-comprehensive-income.two-presentation-formats.card-matters.v2",
           "preset": "card-matters",
-          "text": "GAAP once let companies show OCI only in the statement of changes in equity. A company whose bonds had lost a great deal could report a good net income up front and leave the loss in a column of a statement that many people skip.\n\nNow the loss follows directly after net income, on the same page or the next. A shareholder who sees $70,000 of profit also sees that $10,000 of it was offset by something else, and can ask what it was.",
+          "text": "Where a loss is shown decides who sees it. GAAP once let companies report OCI only in the statement of changes in equity, a table many readers never open.\n\nSuppose Grizzly Inc. reports net income of $700,000 and has a $2,000,000 loss on AFS bonds in OCI.\n\n- **Hidden in the equity statement,** the loss is one figure in one column. A shareholder reads the income statement, sees $700,000, and moves on.\n- **In either permitted format,** the loss follows net income directly, and the last line reads: comprehensive loss, $1,300,000. Nobody can reach the end of the statement without seeing it.\n\nThe shareholder who missed the loss might hold on, or buy more, just as rising interest rates are eating into what the company owns. If Grizzly later has to sell the bonds, the loss arrives in net income, and that shareholder is the last to know.\n\nA shared layout also makes companies comparable. An analyst looking at ten companies can find the same line in the same place, instead of searching through ten equity statements to learn which of them had losses that did not reach profit.",
           "followups": [
-            "Does comprehensive income differ between the formats?",
-            "Must tax be shown for each OCI item?",
-            "Where are reclassifications shown?"
+            "What kinds of losses are reported in OCI?",
+            "How does comprehensive income relate to total equity?",
+            "Are not-for-profit entities required to report it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-comprehensive-income.two-presentation-formats.card-plain": 1,
-        "far-comprehensive-income.two-presentation-formats.card-example": 1,
-        "far-comprehensive-income.two-presentation-formats.card-matters": 1
+        "far-comprehensive-income.two-presentation-formats.card-example": 2,
+        "far-comprehensive-income.two-presentation-formats.card-matters": 2,
+        "far-comprehensive-income.two-presentation-formats.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "5130e6166f80",
       "answers": [
         {
-          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The outside shareholders own a quarter of Grizzly. They do not own any of Bear.\n\nSo they get a quarter of everything that Grizzly's owners gained, profit and OCI alike, and nothing of what happened inside Bear. Bear's $30,000 is good news for Bear's own shareholders only.\n\nThe consolidated statement adds the two companies together as if they were one. This split comes afterward and says whose gains they were.",
+          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The outside shareholders own a quarter of Grizzly, so they get a quarter of everything Grizzly gained for its owners. They own nothing in Bear, so Bear's results are not theirs.\n\n**What they share in.** All of Grizzly's comprehensive income, not just its profit. A $20,000 OCI gain made Grizzly's owners better off, and 25% of its owners are outsiders. Their $25,000 is $20,000 of net income and $5,000 of OCI.\n\n**What they do not share in.** Bear's own $30,000 of OCI, or Bear's own net income. The same is true of any subsidiary that Bear owns completely.\n\n**How the statement shows it.** Consolidated net income and OCI include all of Grizzly's amounts, 100%, because Bear controls Grizzly. After the totals, the statement divides them. Consolidated OCI is $50,000: $5,000 for the noncontrolling interest and $45,000 for Bear.\n\n**It is not an expense.** The outsiders' share does not reduce consolidated net income or comprehensive income. It only says whose they are.\n\n**What can change the base.** Fair value adjustments from the acquisition, or unrealized profit on sales from Grizzly to Bear, would change Grizzly's income before the 25% is applied. The question here has neither.\n\nExam questions place the parent's own OCI next to the subsidiary's on purpose. Circle the subsidiary's figures first, and use only those.",
           "followups": [
-            "What is Bear's share of comprehensive income?",
-            "Is the NCI's share an expense?",
-            "What if Bear owned all of Grizzly?"
+            "What is Bear's share of Grizzly's comprehensive income?",
+            "What if Grizzly were wholly owned?",
+            "Where does the noncontrolling interest appear in equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps.v1",
+          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the outsiders' percentage.** 100% - 75% = 25%.\n2. **Find Grizzly's comprehensive income.** $80,000 + $20,000 = $100,000.\n3. **Multiply.** 25% × $100,000 = **$25,000**, made up of $20,000 of net income and $5,000 of OCI.\n4. **Leave out Bear's own $30,000.** The outsiders hold no shares in Bear.\n\nTwo slips: taking 25% of all the OCI, Bear's included, which gives $20,000 + 25% × $50,000 = $32,500, and stopping at net income, which gives $20,000 and forgets that OCI is shared too.",
+          "text": "1. **Find the outside percentage.** Bear owns 75%, so others own 100% - 75% = **25%**.\n2. **Find Grizzly's comprehensive income.** Both parts belong to its shareholders: $80,000 + $20,000 = $100,000.\n3. **Multiply.** 25% × $100,000 = **$25,000**.\n4. **Split it if asked.** 25% × $80,000 = $20,000 of net income, and 25% × $20,000 = $5,000 of OCI.\n5. **Leave out Bear's $30,000.** The outside shareholders hold no shares in Bear.\n\nThe most common mistake is to apply 25% to all the OCI in the group, Bear's included: 25% × ($20,000 + $30,000) = $12,500, for a total of $32,500. That gives the outsiders $7,500 of a gain that belongs to Bear's shareholders. The other is to stop at net income, which gives $20,000 and forgets that OCI is shared too.",
           "followups": [
-            "What if Grizzly had an OCI loss?",
-            "Does this split change consolidated comprehensive income?",
-            "What if Bear's net income were $300,000?"
+            "What if Grizzly had an OCI loss of $20,000?",
+            "What is total consolidated OCI?",
+            "What if Bear owned 60% of Grizzly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-matters.v2",
+          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-matters.v3",
           "preset": "card-matters",
-          "text": "Someone who buys shares in Bear wants to know what belongs to Bear's shareholders. Give the outsiders a quarter of Bear's own OCI, and Bear's owners are shown $7,500 too little.\n\nForget the outsiders' $5,000 share of Grizzly's OCI, and the error runs the other way: the parent claims a gain that belongs to somebody else, and the noncontrolling interest in equity is too low. The total for the group is right in every case, so only the split gives the mistake away.",
+          "text": "Two groups of owners stand behind one set of consolidated numbers, and each needs to know what is its own. The split is the only place the statements tell them.\n\nSuppose Polar Inc. owns 60% of a subsidiary. The subsidiary has net income of $1,000,000 and an OCI loss of $800,000. Polar divides net income correctly but gives the outside shareholders none of the OCI loss.\n\n- **Outsiders** are shown $400,000 instead of 40% × $200,000 = $80,000. Their interest in equity is **overstated** by $320,000.\n- **Polar's shareholders** are shown a comprehensive result $320,000 worse than theirs.\n- **The group's totals** are right, so nothing looks wrong on the last line.\n\nNow an outside shareholder wants to sell its stake, and the price is based on the reported interest. The buyer pays for $320,000 that the bond losses have already taken. Meanwhile, Polar's own shareholders think they are poorer than they are, and some may sell.\n\nBecause only the split is wrong, checking the consolidated totals will not catch it. Someone has to go back to the subsidiary's own figures and multiply.",
           "followups": [
-            "Where does the split appear on the statement?",
-            "What is Bear's own share of comprehensive income?",
-            "How is net income divided the same way?"
+            "Is the noncontrolling interest's share an expense?",
+            "How is consolidated net income attributed?",
+            "What if the OCI loss had arisen in Polar itself?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "far-comprehensive-income.nci-share-of-comprehensive-income.card-plain": 1,
-        "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps": 1,
-        "far-comprehensive-income.nci-share-of-comprehensive-income.card-matters": 2
+        "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps": 2,
+        "far-comprehensive-income.nci-share-of-comprehensive-income.card-matters": 3,
+        "far-comprehensive-income.nci-share-of-comprehensive-income.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "f1ba24a56b7b",
       "answers": [
         {
-          "id": "far-comprehensive-income.why-reclassify.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The same gain gets announced twice. The first time is when the value goes up: it is reported in OCI. The second time is when the company sells, and now it is a realized gain in net income.\n\nBut there was only one gain. Since comprehensive income adds net income and OCI together, the gain would count twice unless something takes it out. So in the year of the sale, OCI shows the same amount as a minus. The gain moves from one place to the other, and the total does not change.",
+          "id": "far-comprehensive-income.why-reclassify.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A single gain passes through the statements twice, so one of the two appearances has to be offset. The first is when the value goes up and the gain is reported in OCI. The second is when the item is realized and the gain goes into net income. Comprehensive income adds net income and OCI, so without an adjustment it would include the same gain in both years.\n\n**What the adjustment does.** In the year of realization, OCI shows the amount with the opposite sign. A $10,000 gain in net income goes with a $10,000 reduction in OCI. The two cancel, so comprehensive income does not change that year. Total equity does not change either: the gain moves from accumulated OCI to retained earnings.\n\n**What sets it off.** It depends on the item:\n\n- **AFS debt securities:** a sale.\n- **Cash flow hedges:** the hedged transaction affects earnings.\n- **Pension amounts:** yearly amortization into pension expense, a part at a time.\n\n**Losses reverse the signs.** A realized loss lowers net income, and the adjustment raises OCI.\n\n**What readers are told.** Companies disclose the amounts reclassified out of accumulated OCI, by component and by the income statement line affected.\n\nAn exam question may test the direction. Think of the adjustment as moving something out of OCI: a gain leaving makes OCI smaller, and a loss leaving makes it larger. A choice that says comprehensive income rises in the year of sale has counted the gain twice.",
           "followups": [
-            "What if the item had been a loss?",
-            "Does reclassification change total equity?",
-            "How do pension amounts get reclassified?"
+            "What entry records the adjustment for a bond sale?",
+            "How are pension amounts reclassified over time?",
+            "What does accumulated OCI show after the item is sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.why-reclassify.card-example.v1",
+          "id": "far-comprehensive-income.why-reclassify.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. buys an AFS bond for $50,000. It is worth $56,000 at the end of Year 1, and Grizzly sells it for $56,000 in Year 2. Ignoring tax:\n\n| | Net income | OCI | Comprehensive income |\n|---|--:|--:|--:|\n| Year 1 | $0 | $6,000 | $6,000 |\n| Year 2 | $6,000 | ($6,000) | $0 |\n| Total | $6,000 | $0 | $6,000 |\n\nGrizzly made $6,000, once, and the total says so. Without the ($6,000) in Year 2, it would say $12,000.",
+          "text": "Grizzly Inc. buys an AFS bond for $50,000. It is worth $56,000 at the end of Year 1, and Grizzly sells it for $56,000 in Year 2. Ignore taxes.\n\n| | Net income | OCI | Comprehensive income |\n|---|---:|---:|---:|\n| Year 1 | $0 | $6,000 | $6,000 |\n| Year 2 | $6,000 | ($6,000) | $0 |\n| Total | $6,000 | $0 | **$6,000** |\n\n1. **Year 1.** The gain is unrealized, so it is in OCI.\n2. **Year 2.** The sale puts $6,000 in net income, and the adjustment takes $6,000 out of OCI.\n3. **Both years.** Grizzly made $6,000 once, and the total says so. Without the adjustment it would say $12,000.\n\n**Change one fact.** Suppose the bond had risen again and Grizzly sold it for $58,000. Net income in Year 2 would be $8,000, the whole gain over cost. Only $6,000 was ever in OCI, so the adjustment would still be ($6,000), and Year 2 comprehensive income would be $2,000, the part that was new that year.",
           "followups": [
-            "What if Grizzly had sold for $58,000?",
-            "What entry makes the Year 2 adjustment?",
-            "What is AOCI after the sale?"
+            "What if the bond had fallen to $47,000 in Year 1?",
+            "What is accumulated OCI after the sale?",
+            "How would a 25% tax rate change the table?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.why-reclassify.card-matters.v1",
+          "id": "far-comprehensive-income.why-reclassify.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the adjustment out, and accumulated OCI goes on showing a gain on something the company no longer owns. The same gain is in retained earnings too, so equity is overstated, and a lender counts it twice.\n\nShowing the adjustment also tells readers something about timing. A company can choose when to sell and so when old gains reach net income. If profit rises in a weak year, the amounts reclassified out of accumulated OCI show whether it came from this year's work or from gains saved up earlier.",
+          "text": "The adjustment keeps comprehensive income honest over time, and it lets readers separate this year's results from gains saved up earlier.\n\nSuppose Bear Co. usually earns $500,000. In Year 3 its business weakens and earns only $200,000. Bear then sells AFS bonds that had gained $300,000 over the years before. Net income is $500,000 again.\n\n- **Without the reclassification,** comprehensive income is also $500,000 for the year, and accumulated OCI still shows the $300,000. Equity counts the gain twice, so it is **overstated** by $300,000.\n- **With it,** OCI shows ($300,000), and comprehensive income is $200,000.\n\nThe second version tells the truth: the owners became $200,000 better off this year, not $500,000. An investor who sees the ($300,000), and the note that names the line it went to, knows that the steady profit came from selling old winners, which can be done only once.\n\nAn investor who does not see it pays the usual price for a business that has lost more than half of its earning power, and finds out in Year 4, when there are no more bonds to sell.",
           "followups": [
-            "Which OCI items get reclassified?",
             "Where are reclassified amounts disclosed?",
-            "When does a cash flow hedge gain move?"
+            "Which OCI items get reclassified, and when?",
+            "Does the reclassification change total equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-comprehensive-income.why-reclassify.card-plain": 1,
-        "far-comprehensive-income.why-reclassify.card-example": 1,
-        "far-comprehensive-income.why-reclassify.card-matters": 1
+        "far-comprehensive-income.why-reclassify.card-example": 2,
+        "far-comprehensive-income.why-reclassify.card-matters": 2,
+        "far-comprehensive-income.why-reclassify.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "729603e99176",
       "answers": [
         {
-          "id": "far-comprehensive-income.afs-sale-reclassification.card-plain.v1",
-          "preset": "card-plain",
-          "text": "While the company held the bonds, their $8,000 gain sat in equity, outside profit. Selling them made the gain real, and it is now in net income. This entry removes it from the place where it had been waiting.\n\nThe credit side tidies up the asset. The bonds were recorded at cost, with a separate $8,000 adjustment to bring them up to fair value. With the bonds gone, that adjustment has nothing left to adjust, so it goes too.",
+          "id": "far-comprehensive-income.afs-sale-reclassification.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The entry removes two leftovers once the bonds are gone: a gain waiting in accumulated OCI, and an adjustment to an asset the company no longer owns.\n\n**What the books held before the sale.** The bonds had an amortized cost of $50,000 and a Fair value adjustment of $8,000, for a carrying amount of $58,000. The other side of that $8,000 was the unrealized gain in OCI.\n\n**The sale entry, recorded first.** Debit Cash for $58,000, credit the AFS securities for their $50,000 cost, and credit a realized gain of $8,000. The gain is measured from cost, not from carrying amount, so it is the whole $8,000 even though the bonds sold for exactly what the balance sheet said.\n\n**The debit to OCI.** The gain is in net income now. It was in OCI in an earlier year, so OCI takes the same amount back out.\n\n**The credit to Fair value adjustment.** With the bonds sold, there is nothing left to adjust.\n\n**The year's totals.** Net income is up by $8,000 and OCI down by $8,000, so comprehensive income does not change. It counted the gain in the year the value rose.\n\nThe trap is the phrase \"sold at its carrying amount\". It suggests that there is no gain at all, and a wrong choice will say so. For AFS debt, compare the price with amortized cost to find the realized gain.",
           "followups": [
-            "What is the entry for the sale itself?",
-            "What was the bonds' amortized cost?",
-            "What if the sale price had been $60,000?"
+            "What if the bonds had been sold for $60,000?",
+            "How would a deferred tax liability change this entry?",
+            "What happens to accumulated OCI after the sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.afs-sale-reclassification.card-example.v1",
+          "id": "far-comprehensive-income.afs-sale-reclassification.card-example.v2",
           "preset": "card-example",
-          "text": "Take a loss this time. Polar Inc. holds AFS bonds with an amortized cost of $90,000. In an earlier year they fell to $84,000 because interest rates rose, and the $6,000 loss went to OCI. Now Polar sells them for $84,000, so a $6,000 realized loss goes to net income.\n\nThe reclassification, ignoring taxes:\n\n```journal\nDr. Fair value adjustment (AFS)[a] 6,000\nCr. OCI (reclassification adjustment)[oci] 6,000\n```\n\nNet income falls by $6,000 and OCI rises by $6,000. Comprehensive income this year is unchanged, because the loss was counted when the bonds fell.",
+          "text": "Take a loss. Polar Inc. holds AFS bonds with an amortized cost of $90,000. In Year 1 interest rates rose, the bonds fell to $84,000, and the $6,000 loss went to OCI. In Year 2 Polar sells them for $84,000. Ignore taxes.\n\n1. **Realized loss.** $90,000 - $84,000 = $6,000, in Year 2 net income.\n2. **Reclassify it.** The loss leaves OCI, so OCI is credited:\n\n```journal\nDr. Fair value adjustment (AFS)[a] 6,000\nCr. OCI (reclassification adjustment)[oci] 6,000\n```\n\n3. **Year 2 totals.** Net income falls by $6,000 and OCI rises by $6,000, so comprehensive income does not change. The loss was counted in Year 1.\n\n**Change one fact.** Suppose Polar sold for $82,000. The realized loss would be $90,000 - $82,000 = $8,000. The amount waiting in OCI is still $6,000, so the entry above would be the same. Year 2 comprehensive income would fall by $2,000, the part of the loss that happened in Year 2.",
           "followups": [
             "What entry records the sale of these bonds?",
-            "What if the bonds had sold for $82,000?",
-            "Why did the loss first go to OCI?"
+            "Why did the Year 1 loss go to OCI?",
+            "What if the fall had been a credit loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.afs-sale-reclassification.card-matters.v1",
+          "id": "far-comprehensive-income.afs-sale-reclassification.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skip the entry, and the $8,000 is in two places at once: in net income for this year and still in accumulated OCI from before. Equity is too high by $8,000. So are assets, because an $8,000 adjustment remains for bonds that belong to someone else now.\n\nWith the entry in place, a reader can also see that this year's $8,000 gain was not this year's work. The bonds went up earlier, and only the sale was new. That is a reason not to expect the same again next year.",
+          "text": "A sale does not create a gain that built up over years. It only decides when that gain reaches net income. The reclassification shows the reader which of the two happened.\n\nSuppose Koala Co. sells bonds and records the $80,000 realized gain, but nobody makes the reclassification entry.\n\n- **Net income** is right.\n- **Accumulated OCI** still shows $80,000 for bonds that belong to someone else, so equity is **overstated** by $80,000.\n- **Assets** are overstated by $80,000 too, because the fair value adjustment is still on the books.\n- **Comprehensive income** for the year is $80,000 too high.\n\nThe balance sheet balances, so no alarm goes off. A lender with a limit on debt compared with equity lets Koala borrow more than the real equity supports.\n\nThe mistake grows if it is repeated. After several years of sales, Koala could show a large balance of \"unrealized gains\" with no securities behind it. When an auditor finally asks which bonds the balance refers to, it has to be written off in one year, and the lenders and shareholders who relied on the old figures bear the shock.",
           "followups": [
-            "How does the sale affect comprehensive income?",
-            "Is the reclassified $8,000 disclosed anywhere?",
-            "What if the bonds were not sold?"
+            "How does the sale affect comprehensive income when recorded correctly?",
+            "What must a company disclose about the reclassified amount?",
+            "How do pension reclassifications differ from this one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-comprehensive-income.afs-sale-reclassification.card-plain": 1,
-        "far-comprehensive-income.afs-sale-reclassification.card-example": 1,
-        "far-comprehensive-income.afs-sale-reclassification.card-matters": 1
+        "far-comprehensive-income.afs-sale-reclassification.card-example": 2,
+        "far-comprehensive-income.afs-sale-reclassification.card-matters": 2,
+        "far-comprehensive-income.afs-sale-reclassification.card-detail": 1
       }
     }
   ]

@@ -6,37 +6,37 @@
       "hash": "b4ec00841149",
       "answers": [
         {
-          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Tests of controls ask whether the client's safeguards work. Substantive procedures check the results themselves for errors.\n\nIn a bakery, that means counting the rolls in the box, not watching staff count them. \"Assertion level\" means each test looks for a specific error, such as a fake sale or a left-out debt.",
+          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two kinds of tests answer different questions, and an auditor needs to know which one a given step answers.\n\n**Substantive procedures** ask whether an amount or a disclosure is right. The result is stated in dollars: this sale is recorded $27,000 too high. \"At the assertion level\" means that each test looks for one kind of error. Confirming a receivable tests whether it exists. Searching payments after year-end tests whether a liability was left out. No single test covers everything about an account.\n\n**Tests of controls** ask whether a safeguard operated. The result is stated as a rate of deviation: 2 of 40 invoices lacked the required match. A deviation does not mean that an amount is wrong, and a wrong amount can sit on an invoice that carries every signature.\n\nThey are linked through risk. If controls prove effective, the auditor may assess risk lower and do less substantive work. If they do not, substantive work grows.\n\nThey also differ in whether they are required. Substantive procedures are performed in every audit for each material class of transactions, account balance, and disclosure. Tests of controls are performed when the auditor plans to rely on controls, or when substantive procedures alone cannot provide enough evidence.\n\nOn the exam, look at what the step examines. \"Inspected invoices for the manager's approval\" tests a control. \"Compared the invoiced price with the contract\" tests an amount.",
           "followups": [
-            "Which comes first, control tests or substantive tests?",
-            "What are the assertions for an account balance?",
-            "Can one test serve both purposes?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-example.v1",
-          "preset": "card-example",
-          "text": "Koala Co. records $18 million of purchases a year. Its rule is that no invoice is paid until a clerk has matched it to a receiving report.\n\n**Test of controls:** the auditor picks 40 paid invoices and looks for the clerk's match on each. Two have none. That says something about the clerk's work, and nothing yet about dollars.\n\n**Substantive procedure:** the auditor picks 40 recorded purchases and compares amounts and dates with supplier invoices and receiving reports. One is recorded at $52,000, but the invoice says $25,000. That is a $27,000 misstatement, whether or not the clerk had matched it.",
-          "followups": [
-            "What should happen with the $27,000 error?",
-            "How would the two unmatched invoices change the plan?",
-            "Which assertion did the $52,000 item fail?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Investors do not buy shares in a set of procedures. They rely on revenue, debt, and cash being right, and only substantive work looks at those figures. An auditor who has a full folder on how well the client's approvals work, and little on whether the balances are correct, cannot say whether receivables are overstated by $3 million.\n\nThe confusion runs the other way too. Someone who finds a wrong amount in a test of details and files it as \"a control issue\" may never correct the number, and it goes out in the statements.",
-          "followups": [
-            "Are substantive procedures required in every audit?",
             "What are the two kinds of substantive procedures?",
-            "How does control risk change the amount of this work?"
+            "Can strong controls remove the need for substantive work?",
+            "What does a misstatement say about the related control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. records $18,000,000 of purchases a year. Its rule is that no invoice is paid until a clerk has matched it to a receiving report. The auditor does two tests.\n\n1. **Test of controls.** The auditor picks 40 paid invoices and looks for evidence of the clerk's match. Two have none. The deviation rate in the sample is 2 ÷ 40 = 5%. That says something about the clerk's work, and nothing yet about dollars.\n2. **Substantive procedure.** The auditor picks 40 recorded purchases and compares each with the supplier's invoice and the receiving report. One is recorded at $52,000, but the invoice says $25,000. That is a misstatement of $52,000 - $25,000 = **$27,000**.\n\n**Change one fact.** Suppose the auditor learns that the $52,000 invoice did carry the clerk's match. The purchase is still misstated by $27,000, so the substantive result does not change. But now the clerk approved an invoice without noticing a wrong amount. The control was performed and still failed, which the auditor must consider in deciding how far to rely on it.",
+          "followups": [
+            "Which assertion did the $52,000 purchase fail?",
+            "How would the auditor project the $27,000 misstatement?",
+            "What if the substantive test had found no errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The audit opinion is about the financial statements, so some of the evidence has to be about the figures in them. Work on controls supports that evidence. It cannot take its place.\n\nSuppose an auditor tests Panda Industries' billing controls thoroughly, finds them good, and does almost nothing on receivables. The sales manager had arranged $3,000,000 of year-end sales with a side letter that lets the customer return everything. Each invoice went through billing exactly as designed.\n\n- The control tests find nothing, because no control was broken.\n- Receivables and revenue are overstated by $3,000,000.\n- A bank lends on those receivables, and in January the goods come back.\n\nAsking the customer to confirm the terms, a substantive procedure, would have gone straight to the problem.\n\nThe confusion can also run the other way. An auditor who finds a wrong amount and files it as \"a control issue\" may report the weakness and never ask for the correction. The control gets fixed next year, and this year's statements go out wrong. Knowing which question each test answers tells the auditor what to do with the result: correct the amount, reconsider the control, or both.",
+          "followups": [
+            "Which assertion does a receivable confirmation test?",
+            "What two substantive steps does the closing process require?",
+            "When must the response to a risk include tests of details?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain": 2,
-        "aud-substantive-procedures.purpose-of-substantive-procedures.card-example": 1,
-        "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters": 2
+        "aud-substantive-procedures.purpose-of-substantive-procedures.card-example": 2,
+        "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters": 3,
+        "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "809ce40f1914",
       "answers": [
         {
-          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A car with excellent brakes still has seat belts. The brakes make an accident less likely, not impossible, and you might be wrong about how good they are.\n\nGood controls are the brakes. The auditor's opinion of them comes from samples and judgment, so it could be mistaken. And the people at the top can switch them off: a chief executive who tells the bookkeeper to add a sale is not stopped by a rule that applies to clerks. So for anything material, the auditor looks at some of the numbers directly. Strong controls mean fewer items to look at, never zero.",
+          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both reasons come down to the same point: strong controls lower the risk of a misstatement, but they never bring it to zero.\n\n**The assessment is a judgment.** The auditor decides that controls are good after testing samples and talking to people. The sample may have missed the failures, or the people may have described the process as it should work. If the judgment is wrong and no one looks at the numbers, nothing will show it.\n\n**Controls have inherent limitations.** People make mistakes, employees can work together to get around a check, and senior management can override a control that applies to everyone else. No amount of testing the control removes that risk.\n\nSo the rule is firm. Whatever the assessed risk, the auditor performs substantive procedures for the relevant assertions of each **material** class of transactions, account balance, and disclosure. PCAOB standards say the same about each relevant assertion of each **significant** account and disclosure.\n\nWhat strong controls do allow is less work: smaller samples, more analytical procedures, or some testing at an interim date.\n\nThe word \"material\" matters. The rule does not require substantive work on every small balance.\n\nA typical wrong choice says that substantive procedures may be omitted when control risk is assessed as low. Another says that tests of controls may be omitted in every audit. An exam question may want you to know which of the two is always required.",
           "followups": [
-            "How far can strong controls reduce the work?",
-            "What if the account is not material?",
-            "Does the PCAOB have the same rule?"
+            "What does a significant risk add to this requirement?",
+            "What two closing steps apply in every audit?",
+            "When may the auditor test at an interim date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-example.v1",
+          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. has $22 million of inventory and the best controls its auditor has seen. The auditor tests them and assesses control risk as low.\n\nIt still goes to the count, but it makes 30 test counts rather than 90 and tests prices for 25 items.\n\nOne item, a pump listed at $4,100, cost $1,400 on its invoice. The purchasing manager had changed the price in December, using a senior login that skips the usual approval. Every control in the system worked as designed, and none of them applied to that person. The low-risk assessment was reasonable. It was the direct test that found the error.",
+          "text": "Polar Inc. has $22,000,000 of inventory and the best controls its auditor has seen. The auditor tests them, finds them effective, and assesses control risk as low.\n\n1. **Can it skip inventory?** No. Inventory is material.\n2. **Can it do less?** Yes. It makes 30 test counts at the physical count instead of 90, and checks prices for 25 items instead of 80.\n3. **What does it find?** One pump is listed at $4,100, but its invoice shows $1,400. The purchasing manager had raised the price in December, using a senior login that skips the usual approval.\n\nEvery control worked as designed. None of them applied to that person. The low-risk assessment was reasonable, and it took a direct test to find the error.\n\n**Change one fact.** Suppose Polar's prepaid expenses are $15,000, far below what could matter to a reader. The auditor is not required to perform substantive procedures on that balance, because it is not material. The rule covers material balances, not every line in the ledger.",
           "followups": [
-            "What else should the auditor test after finding this?",
-            "Is the senior login a control deficiency?",
-            "Which assertion does the price test address?"
+            "What does the pump error suggest about the price controls?",
+            "How would the auditor project the pump's misstatement?",
+            "What would poor controls have done to the sample sizes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-matters.v1",
+          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "The largest frauds are often carried out by people who can overrule the controls. An auditor who skips the numbers because the system is excellent has removed the only check that senior management does not run. Invented revenue then passes through a well-documented process, and the shareholders are told that it is fairly stated.\n\nThe rule also protects against the auditor's own mistake. Risk is assessed in the autumn on the basis of samples and interviews. If that judgment was too kind, a small amount of direct testing gives a second chance to find out before the report is signed.",
+          "text": "The most damaging misstatements often come from people who can overrule the controls. Substantive work is the check that senior management does not run.\n\nSuppose Grizzly Inc. has excellent sales controls, tested and effective. Its chief executive is $2,500,000 short of a profit target and tells the controller to record a sale to a friendly company. The controller enters it with all the usual documents. The auditor, impressed by the system, performs no substantive procedures on revenue.\n\n- The false sale looks like every other sale in the records.\n- Revenue, receivables, and income before tax are overstated by $2,500,000.\n- Shareholders buy at a price based on a target that was never met.\n\nOne confirmation to that customer, or one look for a delivery record, could have exposed it.\n\nThe rule also protects auditors from their own mistakes. Risk is often assessed months before year-end, on the basis of samples and interviews. If that judgment was too kind, a modest amount of direct testing gives a second chance to find out before the report is signed. An audit that rests entirely on one judgment has no second chance.",
           "followups": [
-            "What procedures address management override directly?",
-            "What are the inherent limitations of controls?",
-            "Must significant risks always get tests of details?"
+            "Why must some responses to risk include tests of details?",
+            "Does finding no errors prove that the controls work?",
+            "How do strong controls change the timing of testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.skipping-substantive-procedures.card-plain": 1,
-        "aud-substantive-procedures.skipping-substantive-procedures.card-example": 1,
-        "aud-substantive-procedures.skipping-substantive-procedures.card-matters": 1
+        "aud-substantive-procedures.skipping-substantive-procedures.card-example": 2,
+        "aud-substantive-procedures.skipping-substantive-procedures.card-matters": 2,
+        "aud-substantive-procedures.skipping-substantive-procedures.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "63c4f76261c3",
       "answers": [
         {
-          "id": "aud-substantive-procedures.closing-process-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "All year, sales and bills go through the ordinary system. Then, in a few days after year-end, a small group of people turns the ledger into financial statements. They group accounts, make late adjustments, and write the notes, often in a spreadsheet and in a hurry.\n\nAn error can enter at that last step even if everything before it was right. So the auditor does two things. It checks that the numbers in the finished statements really are the numbers in the books. And it looks at the big entries made along the way and asks for a reason for each.",
+          "id": "aud-substantive-procedures.closing-process-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The closing process is the last stretch between the ledger and the published statements. A small group of people combines accounts, makes late adjustments, and writes the notes, often in spreadsheets and under a deadline. An error can enter there even if every transaction during the year was recorded correctly.\n\nEach step covers a different way that can happen.\n\n1. **Agreeing or reconciling the statements to the records** catches differences between the books and the page: a mistyped total, an account left out, or a note that does not match the ledger. It covers the disclosures as well as the figures on the face of the statements.\n2. **Examining material journal entries and other adjustments** catches changes made on the way. Ordinary controls over sales and purchases often do not apply to these entries. The auditor asks what each one is for and looks at the support.\n\n\"Other adjustments\" includes changes that never reach the ledger, such as reclassifications made only in the draft statements or in a consolidation spreadsheet.\n\nBoth steps are required in **every** audit, whatever the assessed risk and however good the controls. They are substantive procedures, not tests of controls.\n\nOn the exam, the wrong choices may make one of them optional: only when risk is high, only for issuers, or only when controls over closing are weak. None of those conditions exists.",
           "followups": [
-            "Is this required when controls are strong?",
-            "What makes a closing entry look suspicious?",
-            "Does the first step include the notes?"
+            "Why are substantive procedures needed when controls are strong?",
+            "What must the auditor do about a significant risk?",
+            "What are the two kinds of substantive procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.closing-process-procedures.card-example.v1",
+          "id": "aud-substantive-procedures.closing-process-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s ledger shows receivables of $5,150,000. The draft balance sheet shows **$5,510,000**.\n\nThe auditor is agreeing the statements to the ledger when it notices. The accountant typed the figure into the draft and swapped two digits. Cash collections, invoices, and confirmations had all been tested and were fine, and a $360,000 error still got in at the very end.\n\nThe auditor then reads the closing entries. One, for $800,000, moves \"repairs\" into equipment with the note \"per CFO\". It asks what was repaired, reads the invoices, and finds that most of it was ordinary maintenance.",
+          "text": "Cub Co.'s ledger shows receivables of $5,150,000. The draft balance sheet shows $5,510,000.\n\n1. **Agree the statements to the records.** The auditor compares the two and finds a difference of $5,510,000 - $5,150,000 = **$360,000**. The accountant had swapped two digits when typing the draft. Invoices, confirmations, and collections had all been tested and were fine. The error came in at the very end.\n2. **Examine material closing entries.** One entry of $800,000 moves repairs expense into equipment, with the note \"per CFO.\" The auditor asks what was repaired and reads the invoices. It finds that $650,000 was ordinary maintenance, so that part belongs in expense. Equipment and income before tax are overstated by **$650,000**, before any depreciation.\n\n**Change one fact.** Suppose Cub's controls over closing had been tested and found effective. Both steps are still required. The auditor may be less surprised to find nothing, but it cannot leave either one out, because they apply in every audit.",
           "followups": [
-            "What does the $800,000 entry do to profit?",
-            "How could Cub have caught the typo itself?",
-            "Which journal entries count as material here?"
+            "Which assertion does the $800,000 entry put at risk?",
+            "What does the $360,000 error say about Cub's controls?",
+            "Would the auditor compare the notes with the records too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.closing-process-procedures.card-matters.v1",
+          "id": "aud-substantive-procedures.closing-process-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Tested accounts are of little use if the published figures are different ones. Nobody outside the company sees the ledger. They see the statements, and a wrong total there misleads a lender no matter how carefully the invoices behind it were checked.\n\nThe late entries matter for another reason. This is where a manager who is short of a target can fix the result in one line, after the ordinary controls have finished for the year. An auditor who stops at the trial balance never sees that line, and the owners receive profit that was written in.",
+          "text": "Readers never see the ledger. They see the statements. If the two do not agree, all of the careful testing behind the ledger describes figures that nobody receives.\n\nLate entries carry a second danger. After year-end, management knows how close the results came to the target, and one line in a spreadsheet can close the gap.\n\nSuppose Bear Co. must show $5,000,000 of income to earn its managers a bonus. The ledger, fully tested, supports $4,600,000. While preparing the statements, the controller moves $500,000 from accrued expenses to \"other income,\" with no explanation. The auditor stops at the trial balance and never looks at that adjustment.\n\n- **Liabilities** are understated by $500,000.\n- **Income** is reported as $4,600,000 + $500,000 = $5,100,000, just over the line.\n- **Shareholders** pay bonuses on income that was typed in, and a lender sees less debt than there is.\n\nThe entry did not pass through purchasing, billing, or payroll, so none of the controls the auditor tested would have caught it. Asking for the support behind one large, late, unexplained adjustment would have. That is why the requirement applies in every audit and not only when something already looks wrong.",
           "followups": [
-            "How does this relate to journal entry testing for fraud?",
-            "Who usually prepares closing adjustments?",
-            "What counts as an adjustment made in preparing statements?"
+            "Which tests of details would support an accrued expense?",
+            "Does this requirement depend on the assessed risk?",
+            "What should the auditor decide about an exception it finds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.closing-process-procedures.card-plain": 1,
-        "aud-substantive-procedures.closing-process-procedures.card-example": 1,
-        "aud-substantive-procedures.closing-process-procedures.card-matters": 1
+        "aud-substantive-procedures.closing-process-procedures.card-example": 2,
+        "aud-substantive-procedures.closing-process-procedures.card-matters": 2,
+        "aud-substantive-procedures.closing-process-procedures.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "51aa69380ac7",
       "answers": [
         {
-          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You want to check your grocery spending for the month. You can go through the receipts one at a time. Or you can say, \"Four of us, about $60 each a week, four weeks, so around $960,\" and see whether the bank shows something close.\n\nGoing through receipts is a test of details: slow, exact, about specific items. The estimate is an analytical procedure: quick, broad, and only as good as your assumptions. If the bank says $970, you relax. If it says $1,500, you get out the receipts, because an estimate tells you that something is off without telling you what.",
+          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both kinds aim at the same thing, a material misstatement in an amount or disclosure. They come at it from opposite ends.\n\n**Tests of details** start with single items. The auditor confirms a balance, inspects a machine, vouches a sale, or recomputes an accrual. The evidence is direct and specific, and it shows exactly what is wrong with the item. It also takes time, and a sample covers only part of the account.\n\n**Substantive analytical procedures** start with the whole. The auditor works out what the total should be from other data, compares that with the recorded amount, and investigates a difference larger than it can accept. This is quick and covers the whole account, but it depends on three things:\n\n- The relationship is plausible and **predictable**.\n- The data behind the expectation are **reliable**.\n- The expectation is **precise** enough to reveal a material misstatement.\n\nA difference in an analytical procedure is a signal and not an answer. It says that something may be wrong. The auditor must then find out what, often with tests of details.\n\nThe auditor may use either kind or both. One limit is tested often: if the response to a **significant risk** consists only of substantive procedures, it must include tests of details. For issuers, tests of details are part of the response to every significant risk.\n\nDo not confuse these with the analytical procedures used to plan an audit. Those identify risks. They are not evidence about an amount.",
           "followups": [
-            "When is each kind the better choice?",
-            "Can the auditor use both on one account?",
-            "What makes an expectation precise enough?"
+            "When are tests of details the better choice?",
+            "What analytical procedure suits payroll expense?",
+            "What must follow an exception in a test of details?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-example.v1",
+          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. records rental income of $1,215,000 on an apartment building.\n\n**Substantive analytical procedure:** 80 apartments × $1,300 a month × 12 = $1,248,000. After allowing for the 2% of units that stood empty, the auditor expects about $1,223,000. The recorded amount is $8,000 lower, within what it had decided to accept. Done in an hour.\n\n**Test of details:** for legal fees, there is no such pattern. Bear had one lawsuit and three small matters. The auditor reads the invoices behind the $410,000 and agrees each to the ledger.",
+          "text": "Bear Co. owns an apartment building with 100 units that rent for $1,000 a month. The auditor tests rental income of $1,130,000 and legal fees of $410,000.\n\n1. **Rental income: analytical procedure.** Full rent would be 100 × $1,000 × 12 = $1,200,000. Records from the building manager show that 5% of the units stood empty, or $60,000. The expectation is $1,200,000 - $60,000 = $1,140,000. The recorded amount differs by $1,140,000 - $1,130,000 = $10,000, and the auditor had decided to accept up to $25,000. No more work is needed.\n2. **Legal fees: tests of details.** Bear had one lawsuit and three small matters. No pattern would predict the total, so the auditor reads the invoices and agrees each one to the ledger.\n\n**Change one fact.** Recorded rent is $1,045,000. The difference is now $1,140,000 - $1,045,000 = $95,000, well over $25,000. That equals one month of expected rent ($1,140,000 ÷ 12). The auditor turns to details, looks at the monthly entries, and finds that December's rent was never recorded.",
           "followups": [
-            "Where would the auditor get the vacancy rate?",
-            "What if recorded rent had been $1,100,000?",
-            "Why not estimate legal fees from last year?"
+            "Why check that the building manager's data are reliable?",
+            "Could the auditor test rent with tests of details instead?",
+            "What would the auditor do about the missing month's control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-matters.v1",
+          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choosing between them decides what an error has to look like to be found. An overall estimate of payroll will notice $2 million too much, but not a single ghost employee paid $40,000. Testing a sample of employees may miss that a whole extra pay period was recorded.\n\nAn auditor who uses only the comfortable method for every account leaves the matching kind of error in place, and the readers of the statements carry it. Time matters too. Vouching 12 equal interest payments, when one multiplication would do, is work that the client pays for and learns nothing from.",
+          "text": "Each kind sees some errors well and others badly. Using the wrong one leaves its blind spot uncovered.\n\nSuppose Sloth Security records $20,000,000 of payroll. Two errors are in it: a supervisor added a fake employee paid $40,000, and one whole pay period of $800,000 was recorded twice.\n\n- **An overall estimate** of headcount times average pay gives about $19,200,000. The $800,000 stands out at once. The $40,000 is lost in the rounding.\n- **A test of 50 employees' pay** might pick the fake one, or might not. It could easily miss the double recording, because each person's pay for the periods examined is right.\n\nAn auditor who chooses only the habitual method leaves one of the errors in place. If it is the $800,000, expenses are overstated, income is understated by the same amount, and an owner who sells shares that month gets too little for them.\n\nCost matters too. Vouching 260 daily bus fares when one multiplication would do is work that the client pays for and learns nothing from. The point of having two kinds is to put exact, slow work where errors hide in single items, and quick, broad work where a pattern would show them.",
           "followups": [
-            "Can analytical procedures alone cover a significant risk?",
-            "Which kind gives stronger evidence?",
-            "What data does an analytical procedure need?"
+            "What makes an expectation precise enough to rely on?",
+            "Can analytical procedures alone answer a significant risk?",
+            "What does a payroll misstatement suggest about payroll controls?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-plain": 1,
-        "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-example": 1,
-        "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-matters": 1
+        "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-example": 2,
+        "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-matters": 2,
+        "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "2558ce8d2183",
       "answers": [
         {
-          "id": "aud-substantive-procedures.when-tests-of-details-fit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An estimate is a fine tool when things follow a pattern and a small miss does no harm. Take away either, and you have to look at the items themselves.\n\nHigh risk takes away the second: when a mistake is likely, you want direct evidence and not \"about right\". A few large items take away the need for shortcuts, since looking at five purchases is no trouble. And with no steady pattern, there is nothing to base an estimate on. You can guess a month's rent from the lease. You cannot guess what a company won or lost in lawsuits.",
+          "id": "aud-substantive-procedures.when-tests-of-details-fit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Analytical procedures work when a pattern lets the auditor predict the total and a small miss would do no harm. Each of the three situations takes one of those away.\n\n1. **High risk.** When a misstatement is more likely, the auditor needs more persuasive evidence. Looking at the contract, the asset, or the customer's reply is more direct than saying that the total seems about right.\n2. **A few large items.** The saving from an analytical procedure disappears, because reading four contracts takes little time. The risk also sits in those few items, so the auditor can cover nearly the whole balance by examining them.\n3. **No predictable relationship.** An expectation is only as good as the pattern behind it. Rent follows a lease, and interest follows the loan balance. Lawsuit costs and storm repairs follow nothing.\n\nAny one of the three is enough. They are signs of which tool fits, not a checklist to complete.\n\nA **significant risk** turns the first one into a rule. If the auditor's response consists only of substantive procedures, tests of details must be among them. PCAOB standards require them for every significant risk, even when controls are also tested.\n\nThe exam may describe an account and ask for the best approach. Many small, steady amounts, such as monthly rent, point to an analytical procedure. Three major equipment purchases point to tests of details, even at low risk.",
           "followups": [
-            "What makes a relationship predictable?",
-            "Can analytics still be used alongside?",
-            "What if an account has both large and small items?"
+            "When do analytical procedures work best?",
+            "Does a larger sample make up for a weak procedure?",
+            "Which test of details fits major equipment additions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.when-tests-of-details-fit.card-example.v1",
+          "id": "aud-substantive-procedures.when-tests-of-details-fit.card-example.v2",
           "preset": "card-example",
-          "text": "Three accounts at Grizzly Inc., and what its auditor does:\n\n- **Equipment additions**, $9 million in four purchases: it reads all four contracts and inspects the machines. A **few large items**.\n- **Revenue recognized on contracts near year-end**, a significant risk: it examines contracts and delivery evidence. **High risk**.\n- **Repairs**, which jump from $90,000 to $600,000 and back with storms and breakdowns: it vouches the larger invoices. **No predictable relationship**.\n\nCompare interest on a fixed-rate loan. The risk is low, and rate × balance gives the answer. There the auditor makes one calculation and moves on.",
+          "text": "Grizzly Inc.'s auditor chooses an approach for four accounts.\n\n1. **Equipment additions, $9,000,000 in four purchases.** It reads all four contracts and inspects the machines: **a few large items**.\n2. **Revenue on contracts signed near year-end, a significant risk.** It examines the contracts and delivery evidence: **high risk**.\n3. **Storm repairs, $90,000 last year and $600,000 this year.** It vouches the larger invoices: **no predictable relationship**.\n4. **Interest on a $5,000,000 loan at a fixed 6%, outstanding all year.** None of the three applies. The auditor computes $5,000,000 × 6% = $300,000, compares it with the recorded amount, and moves on.\n\n**Change one fact.** Suppose the loan were a credit line. Grizzly borrows and repays every few days, and the bank changes the rate each month. The simple calculation no longer predicts the expense. The auditor could build a more detailed expectation from average monthly balances and rates. If those are too erratic, it examines the bank's interest statements themselves, which is a test of details.",
           "followups": [
-            "What if the loan had a variable rate?",
-            "Would depreciation suit an analytical procedure?",
-            "How many repair invoices should be vouched?"
+            "What data would a more detailed interest estimate need?",
+            "How should the auditor handle an exception in the repairs?",
+            "Could analytical procedures be used alongside the contract testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.when-tests-of-details-fit.card-matters.v1",
+          "id": "aud-substantive-procedures.when-tests-of-details-fit.card-matters.v2",
           "preset": "card-matters",
-          "text": "An analytical procedure on the wrong account looks like work and finds nothing. Say that the auditor compares legal expense with last year, sees that both are about $300,000, and moves on. Nothing about legal costs says that they should be the same. This year's figure should have included a $2 million settlement, and its absence made the numbers look reassuringly alike.\n\nInvestors learn of the settlement from the news. When there is no pattern to rely on, \"similar to last year\" is a coincidence, and only the lawyer's letters and invoices would have told the auditor the truth.",
+          "text": "An analytical procedure on the wrong account looks like work and finds nothing. The danger is that a comfortable result comes from chance.\n\nSuppose the auditor of Kodiak Co. compares legal expense with last year. Both are about $300,000, so the file says \"consistent with prior year.\" Nothing about legal costs says that two years should match. Last year had a patent dispute. This year had routine advice, plus a $2,000,000 settlement signed in December that no one recorded.\n\n- **Expenses and liabilities** are understated by $2,000,000.\n- **Income before tax** is overstated by the same amount.\n- **Shareholders** learn of the settlement from the news, after buying on the reported income.\n\nThe missing settlement is what made the two years look alike. The comparison rewarded the error.\n\nReading the lawyers' invoices and correspondence would have shown the settlement in an afternoon. That is the practical meaning of \"not predictable enough.\" When there is no reason for an amount to follow a pattern, agreement with an estimate tells the auditor nothing, and only the documents behind the items can show whether the amount is right.",
           "followups": [
-            "What does the standard require for significant risks?",
-            "How does precision affect this choice?",
-            "When are analytical procedures the more efficient choice?"
+            "Which assertion did Kodiak's legal expense fail?",
+            "What three things make an analytical procedure work well?",
+            "Must every significant risk include tests of details?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.when-tests-of-details-fit.card-plain": 1,
-        "aud-substantive-procedures.when-tests-of-details-fit.card-example": 1,
-        "aud-substantive-procedures.when-tests-of-details-fit.card-matters": 1
+        "aud-substantive-procedures.when-tests-of-details-fit.card-example": 2,
+        "aud-substantive-procedures.when-tests-of-details-fit.card-matters": 2,
+        "aud-substantive-procedures.when-tests-of-details-fit.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "6c018cc54805",
       "answers": [
         {
-          "id": "aud-substantive-procedures.evaluating-an-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You find a wrong number. Before you correct it and move on, ask three things.\n\n**Why did it happen?** Someone's typing slip is one thing. A price list that has been wrong since June is another, since it will have spoiled every sale since. Someone doing it on purpose is another again. **Is it really wrong?** A payment mailed on December 30 and received on January 2 makes two records differ for a few days, and no one made a mistake. **How much?**\n\nThe first question usually matters most, because it tells you how many more there are likely to be.",
+          "id": "aud-substantive-procedures.evaluating-an-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An exception is a difference between what was recorded and what the evidence supports. It is where the work starts.\n\n**Cause** comes first because it tells the auditor how far the problem may reach.\n\n- A **one-time slip** may affect one item.\n- A **systematic** cause, such as a wrong price in the system, affects every item it touched. The auditor can have the client identify them all.\n- **Possible fraud** changes everything, even at a small amount, because someone was trying to hide it.\n\n**Misstatement or not** separates real errors from differences that explain themselves. A payment mailed on December 30 and received on January 2 makes the customer's records and the client's records differ, and neither is wrong.\n\n**Amount** feeds the evaluation. The auditor adds every misstatement to a running list. If it came from a sample, the auditor projects it, because the sample stands for items that were not tested.\n\nOne trap is tested often. A misstatement that looks like a freak event, such as a duplicate created in a power failure, is still projected. U.S. standards allow no exception for an error that seems isolated. Finding the cause shows where else to look, but it does not take the error out of the projection.\n\nThe auditor also asks what the exception says about the controls and about the original risk assessment.",
           "followups": [
-            "How is a sample misstatement projected?",
-            "What if the misstatement seems to be isolated?",
-            "What does an exception say about the controls?"
+            "How is a projected misstatement calculated?",
+            "What does a misstatement say about the related control?",
+            "What if unexpected misstatements appear at an interim date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.evaluating-an-exception.card-example.v1",
+          "id": "aud-substantive-procedures.evaluating-an-exception.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' auditor sends confirmations, and two customers disagree.\n\n**Customer A** says that it owes $20,000 less. It mailed that payment on December 30, and Panda received it on January 3. That is a **timing difference**, not a misstatement. The auditor checks the January deposit and closes it.\n\n**Customer B** says that it was charged $58,000 for goods priced at $50,000. The cause: a discount agreed in August was never entered. That is a **misstatement of $8,000**, and it is **systematic**, because every sale to B since August is affected. The auditor asks Panda for the full list, and projects the $8,000 along with any others found in the sample.",
+          "text": "Panda Industries' auditor confirms $800,000 of receivables, a sample drawn from a balance of $8,000,000. Two customers disagree.\n\n1. **Customer A says that it owes $20,000 less.** It mailed that amount on December 30, and Panda received it on January 3. The auditor checks the January deposit. This is a **timing difference**, not a misstatement.\n2. **Customer B says that it was billed $58,000 for goods priced at $50,000.** A price agreed in August was never entered in the system. This is a **misstatement** of $58,000 - $50,000 = $8,000, and the cause is **systematic**.\n3. **Project it.** $8,000 ÷ $800,000 = 1%, and 1% × $8,000,000 = **$80,000**.\n4. **Follow the cause.** The auditor asks Panda to identify every sale to Customer B since August, so the full amount can be measured.\n\n**Change one fact.** Suppose the January records show no $20,000 deposit from Customer A, though the customer has proof that its check was cashed in early January. Now it is not timing. The money arrived and was not recorded, and the auditor has to consider theft.",
           "followups": [
-            "Why check the January deposit?",
-            "Could other customers have the same missing discount?",
-            "Who decides whether the statements are adjusted?"
+            "What if the $8,000 error had seemed to be isolated?",
+            "Does Customer B's error suggest a control deficiency?",
+            "Which assertion does a customer confirmation test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.evaluating-an-exception.card-matters.v1",
+          "id": "aud-substantive-procedures.evaluating-an-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "A $300 error is easy to wave away. If it came from a tax rate typed wrong into the system in March, it sits in 11,000 other invoices. An auditor who records \"$300, trivial\" and asks no more has held the thread and let go, and customers have been overcharged all year.\n\nTreating every difference as an error is costly as well. A client asked to book adjustments for payments in the mail loses confidence in the audit and begins to argue about all of them, including the real ones. The three questions sort one from the other.",
+          "text": "A small exception is easy to wave away, and the amount found is often the least important thing about it.\n\nSuppose the auditor of Cub Co. tests 50 sales invoices and finds one overcharged by $300. The auditor writes \"trivial\" and moves on. The cause was a tax rate typed into the billing system incorrectly in March. The same error is in 11,000 other invoices.\n\n- If each is wrong by about $300, the total is 11,000 × $300 = $3,300,000.\n- Customers were charged that much too much, and Cub owes it back.\n- Cub's statements show no such liability, and its lender does not know that it exists.\n\nOne question, \"Why did this happen?\", would have led to the billing table.\n\nThe opposite error has a cost as well. If the auditor treats every payment in the mail as a misstatement, the client is asked to correct records that are right. It spends time arguing, and starts to doubt the real findings along with the false ones. Asking about cause, nature, and amount sorts the harmless differences from the ones that reach far beyond the sample.",
           "followups": [
-            "When does an exception suggest fraud?",
-            "How are misstatements accumulated through the audit?",
-            "What if management refuses to correct it?"
+            "Why is a misstatement in a sample projected?",
+            "What should the auditor do when the cause may be fraud?",
+            "How does the auditor use the cause to extend its procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.evaluating-an-exception.card-plain": 1,
-        "aud-substantive-procedures.evaluating-an-exception.card-example": 1,
-        "aud-substantive-procedures.evaluating-an-exception.card-matters": 1
+        "aud-substantive-procedures.evaluating-an-exception.card-example": 2,
+        "aud-substantive-procedures.evaluating-an-exception.card-matters": 2,
+        "aud-substantive-procedures.evaluating-an-exception.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "83bda6104cbf",
       "answers": [
         {
-          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A misstatement that a control should have caught shows the control did not work that time. So the auditor corrects the number and also reconsiders how much to trust the control.\n\nFor an issuer, a material misstatement the company's own controls would not have caught points to a material weakness.",
+          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Controls exist to prevent errors or to catch them in time. When the auditor finds a misstatement that a control should have stopped, the control did not do its job for that item. So one finding leads to two actions: propose the correction, and reconsider the control.\n\n**In any audit,** the auditor asks whether it was relying on that control. If it was, control risk may need to go up, and the substantive work planned on the strength of the control may no longer be enough. The deficiency is also evaluated for how serious it is.\n\n**In an integrated audit of an issuer,** the auditor also gives an opinion on internal control. There, a material misstatement found by the auditor is an indicator of a material weakness, on one condition: the circumstances show that the company's own controls would not have detected it. If a later control, such as a year-end reconciliation, would have caught the error, the conclusion may differ.\n\n\"Indicator\" is a careful word. It calls for an evaluation and does not settle the result by itself.\n\nThe inference works in **one direction only**. A misstatement is evidence that a control failed. The absence of misstatements is not evidence that a control works, since there may have been nothing to catch. Exam questions may offer the reverse statement as a wrong choice, so check which way the reasoning runs.",
           "followups": [
-            "Does every misstatement mean a control failed?",
-            "What is a material weakness?",
-            "What if the company found the error first?"
+            "How does the auditor get evidence that a control works?",
+            "What happens to control risk after such a finding?",
+            "Is a projected misstatement needed when the cause is known?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-example.v1",
+          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. is a public company, and its auditor performs an integrated audit with materiality of $1 million. Testing inventory, the auditor finds that a whole warehouse was counted twice, which overstates inventory by $2.4 million.\n\nKodiak's controller had reviewed the count summary and signed it. Nothing in the company's process would have caught the error before the statements went out.\n\nSo the auditor asks for the correction **and** treats the error as an **indicator of a material weakness**. Kodiak corrects the number, and the financial statements can be right, but the opinion on internal control may still have to say that the controls were not effective.",
+          "text": "Kodiak Co. is a public company, and its auditor performs an integrated audit. Materiality is $1,000,000. Testing inventory, the auditor finds that one warehouse was counted twice, which overstates inventory by $2,400,000.\n\n1. **Is it a misstatement?** Yes, and it is material.\n2. **Should a control have caught it?** Yes. The controller reviewed the count summary and signed it.\n3. **Would another control have caught it before the statements went out?** No. Nothing else in Kodiak's process compared the count with the records.\n4. **What follows?** The auditor asks for the correction **and** treats the error as an **indicator of a material weakness**. Correcting the number does not make the review effective.\n\n**Change one fact.** Kodiak's accounting staff compare the count with the perpetual records before closing the books. They find the double count and correct it before the auditor starts. The first review failed, but a later control worked, and the auditor did not have to find the error. The finding no longer points to a material weakness in the same way.",
           "followups": [
-            "Can the statement opinion be clean and the control opinion adverse?",
-            "What if Kodiak fixed the control before year-end?",
-            "How would this differ for a private company?"
+            "Could Kodiak's statements still receive a clean opinion?",
+            "What if the auditor had found no errors in inventory?",
+            "Which assertion does double counting affect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-matters.v1",
+          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "Correcting the error and stopping there leaves the cause in place. The billing review that missed one duplicate sale of $70,000 is the same review that watched over every other sale, and the auditor may still be relying on it. Further duplicates stay in revenue, tested lightly.\n\nFor a public company, investors are owed the second message as well. A corrected statement tells them that this year's number is right. The news that the controls would not have caught it tells them how much to trust the quarterly figures, which no auditor has audited.",
+          "text": "Correcting the number and stopping there leaves the cause in place. The control that missed one error is the same control that watched over every other item, and the auditor may still be relying on it.\n\nSuppose the auditor of Grizzly Inc. finds a $70,000 sale recorded twice. The monthly review of billing exceptions should have caught it. Grizzly corrects the sale. The auditor leaves its plan alone: a small sample of sales, because the billing review is \"effective.\"\n\n- The review had in fact stopped in August, when its owner changed jobs.\n- Four more duplicates, worth $900,000 in all, are among the sales that were not tested.\n- Revenue and receivables go out overstated by $900,000, and the lender's formula counts receivables that do not exist.\n\nHad the auditor asked why the review missed the first one, it would have raised control risk and tested more billing.\n\nFor a public company, investors need the second message as well. A corrected statement says that this year's figure is right. A report of a material weakness says that the process that produced it cannot yet be trusted, which matters for the next quarter's figures.",
           "followups": [
-            "What other indicators point to a material weakness?",
-            "How does this change control risk?",
-            "Who must be told about the deficiency?"
+            "What should the auditor do about a systematic cause?",
+            "Does this reasoning apply to private companies too?",
+            "Why don't clean results prove that a control works?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.misstatement-as-control-evidence.card-plain": 2,
-        "aud-substantive-procedures.misstatement-as-control-evidence.card-example": 1,
-        "aud-substantive-procedures.misstatement-as-control-evidence.card-matters": 1
+        "aud-substantive-procedures.misstatement-as-control-evidence.card-example": 2,
+        "aud-substantive-procedures.misstatement-as-control-evidence.card-matters": 2,
+        "aud-substantive-procedures.misstatement-as-control-evidence.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "80dbd60181d5",
       "answers": [
         {
-          "id": "aud-substantive-procedures.clean-results-and-controls.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You left your front door unlocked all week and nothing was stolen. That does not mean that the lock works. It means that nobody tried the door.\n\nCorrect numbers can come about in the same way. Perhaps nobody made a mistake this year. Perhaps a careful clerk noticed the errors and fixed them, though the control itself never ran. Perhaps the mistakes were in items that the auditor did not pick. All three give clean results, and none of them is the control's doing. To learn about the lock, you have to test the lock.",
+          "id": "aud-substantive-procedures.clean-results-and-controls.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Correct amounts can have many causes, and only one of them is a working control.\n\n- **No errors occurred.** A control that never faced an error was never put to the test.\n- **Someone caught them another way.** A careful clerk may fix mistakes out of habit while the required review is not done at all. The amounts are right, but not because of the control.\n- **The testing missed them.** The auditor tests a sample, and the errors may sit in the items it did not pick.\n\nA substantive test looks at the amount. It does not look at whether anyone performed the review, compared the documents, or approved the change. To learn that, the auditor has to test the control: inspect evidence that it was performed, ask the people who perform it, observe it, or perform it again.\n\nThis matters most when the auditor wants to rely on the control. Reliance reduces substantive work, so it needs evidence of its own. Without a test of the control, the auditor cannot assess control risk below the maximum on the strength of clean amounts.\n\nThe rule runs in one direction. A misstatement that a control should have caught **is** evidence that it failed. No misstatement is evidence of nothing about the control.\n\nOn the exam, watch for the word \"therefore.\" \"No misstatements were found; therefore, controls are effective\" is the wrong conclusion each time.",
           "followups": [
-            "What would testing the control involve?",
-            "Why does the inference work in the other direction?",
-            "What control risk applies if controls weren't tested?"
+            "What does a misstatement say about the related control?",
+            "Do effective controls remove the need for substantive tests?",
+            "Can one procedure test both an amount and a control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.clean-results-and-controls.card-example.v1",
+          "id": "aud-substantive-procedures.clean-results-and-controls.card-example.v2",
           "preset": "card-example",
-          "text": "Honey Entertainment's auditor recalculates pay for 60 employees and finds every amount correct. The payroll supervisor is supposed to approve each rate change, but the auditor did not test that.\n\nA junior writes, \"No errors, so payroll controls are effective.\" The senior crosses it out.\n\nThey then look at 25 rate changes. **Nine have no approval.** The rates happened to be right, because one experienced clerk checked them against the contracts out of habit. That clerk retires in March.\n\nThe $6 million of payroll was fairly stated, and the control was not working. Both are true at once.",
+          "text": "Honey Entertainment's auditor recomputes pay for 60 employees and finds every amount correct. The payroll supervisor is supposed to approve each rate change, but the auditor has not tested that.\n\n1. **What do the 60 correct amounts show?** That payroll expense appears to be fairly stated. This is good substantive evidence.\n2. **What do they show about the approvals?** Nothing.\n3. **Test the control.** The auditor inspects 25 rate changes for the supervisor's approval. Nine have none, a deviation rate of 9 ÷ 25 = 36%.\n4. **Why were the amounts right?** One experienced clerk compared each new rate with the employee's contract. No one had asked for it.\n\nPayroll was fairly stated and the control was not working. Both are true.\n\n**Change one fact.** The 60 recomputations turn up two employees paid at rates that no one approved. Now the substantive test does say something about the control. The approval should have stopped those rates and did not, so the misstatements are evidence that it is **not** operating effectively.",
           "followups": [
-            "What would the auditor report about the nine changes?",
-            "Does the clerk's habit count as a control?",
-            "What happens to next year's testing plan?"
+            "What would the auditor do about the two wrong rates?",
+            "Which analytical procedure would also fit payroll?",
+            "How do control results affect the amount of payroll testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.clean-results-and-controls.card-matters.v1",
+          "id": "aud-substantive-procedures.clean-results-and-controls.card-matters.v2",
           "preset": "card-matters",
-          "text": "The false inference travels into next year's plan. \"Controls worked, no errors found\" becomes a reason to assess control risk low and cut the samples. The control never worked, so the first year in which mistakes do occur is also the year in which fewer items are tested.\n\nIt misleads the client as well. An owner who is told that approvals are effective has no reason to fix them. When an employee later raises their own pay, the owner asks, fairly, why the auditor said that all was well, on the strength of a test of something else.",
+          "text": "A wrong conclusion here does its damage later. \"No errors, so the controls work\" goes into the file and becomes a reason to test less.\n\nSuppose the auditor of Panda Industries finds no errors in Year 1 purchases and notes that purchasing controls are effective. No one tested them. In Year 2 the auditor assesses control risk as low because of that note and cuts its sample from 100 items to 25.\n\n- The required match of invoices to receiving reports had never been done. Year 1 was clean because one careful buyer noticed mistakes.\n- That buyer leaves in Year 2, and $1,200,000 of invoices are paid for goods that never arrived.\n- The smaller sample misses them. Inventory is overstated, and the money is gone.\n\nThe first year in which errors occurred was also the first year in which the auditor looked at fewer items.\n\nPanda's owners are misled as well. They were told that the match was working, so they had no reason to fix it. A sentence that said only what the evidence showed, \"no misstatements found; controls not tested,\" would have kept the sample at 100 and left the owners asking the right question.",
           "followups": [
-            "Can one sample test both controls and amounts?",
-            "When must the auditor test controls?",
-            "What does a misstatement say about controls?"
+            "What evidence would show that the match was performed?",
+            "Why can controls reduce but never eliminate substantive work?",
+            "What if the auditor had found one duplicate payment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.clean-results-and-controls.card-plain": 1,
-        "aud-substantive-procedures.clean-results-and-controls.card-example": 1,
-        "aud-substantive-procedures.clean-results-and-controls.card-matters": 1
+        "aud-substantive-procedures.clean-results-and-controls.card-example": 2,
+        "aud-substantive-procedures.clean-results-and-controls.card-matters": 2,
+        "aud-substantive-procedures.clean-results-and-controls.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "6f3cb6d37f7e",
       "answers": [
         {
-          "id": "aud-substantive-procedures.nature-timing-extent-high-risk.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you have more reason to worry, you can improve your check in three ways. Use a **better kind** of check. Do it at a **better moment**. Do **more** of it.\n\nIf you suspect that the cash box is short, you do not ask the cashier how much is in it. You count it yourself (kind), at closing time rather than at noon (moment), and every note rather than a handful (amount).\n\nPeople reach first for the last one, since doing more is easy to plan. But asking the cashier forty times is still only asking. The kind of evidence does the most work.",
+          "id": "aud-substantive-procedures.nature-timing-extent-high-risk.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Higher risk calls for more **persuasive** evidence, and there are three ways to get it.\n\n**Nature** is the kind of procedure, and it matters most. A customer's written reply is stronger than a manager's explanation. A test of details is usually stronger than an analytical procedure. If the kind of evidence is weak, neither of the other two can fix it.\n\n**Timing** is when the work is done. Testing at year-end gives direct evidence about the balance in the statements. Interim work leaves a gap that must be covered, and the higher the risk, the less the auditor can rely on nothing going wrong in that gap.\n\n**Extent** is how much is tested. A larger sample leaves less room for error to hide. It is also the easiest to plan, which is why people reach for it first.\n\nThe order explains the classic trap. An auditor who suspects false sales and doubles the number of internal invoices examined has changed the extent and nothing else. Two hundred documents from the person who may have invented the sales are no better than one hundred.\n\nThe three can be changed together or separately. No rule says that all must move, only that the evidence as a whole must match the risk.\n\nAt lower risk, everything runs the other way: more analytical procedures, some interim testing, and smaller samples. It never runs down to nothing for a material balance.",
           "followups": [
-            "Why does nature matter most?",
-            "What would the low-risk version look like?",
-            "Must all three change when risk rises?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-substantive-procedures.nature-timing-extent-high-risk.card-example.v1",
-          "preset": "card-example",
-          "text": "Two clients have receivables of $8 million.\n\n**Polar Inc.**, low risk: long-standing customers who pay on time and good controls. The auditor confirms 25 balances at October 31 and uses analytical procedures along with some control tests to reach December 31.\n\n**Cub Co.**, high risk: many new customers, and a sales manager whose bonus depends on the last quarter. The auditor confirms **70** balances (extent) at **December 31** (timing). It also confirms the **sales terms** directly with the largest customers and examines their payments in January (nature).\n\nThe balances are the same size. The evidence is not, because the risk is not.",
-          "followups": [
-            "Why confirm sales terms as well as balances?",
-            "What would lower the risk at Cub next year?",
-            "Could Cub's work be done at an interim date?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-substantive-procedures.nature-timing-extent-high-risk.card-matters.v1",
-          "preset": "card-matters",
-          "text": "When a risk is rated \"high\" and the work stays as it was last year, the rating did nothing. The more common half-measure is to double the sample and keep the same weak test: 200 internal invoices in place of 100, all supplied by the person who may have invented the sales.\n\nThe misstatement passes through the larger sample as easily as through the smaller one. The bank relying on year-end receivables would have been better served by ten answers straight from customers, dated December 31.",
-          "followups": [
-            "How does detection risk connect these three?",
+            "When is interim substantive testing acceptable?",
             "Which procedures give the most direct evidence?",
             "What if the risk is a significant risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-substantive-procedures.nature-timing-extent-high-risk.card-example.v2",
+          "preset": "card-example",
+          "text": "Two clients each have $8,000,000 of receivables.\n\n**Polar Inc., low risk.** Its customers are long-standing and pay on time, and its controls are good.\n\n- Nature: confirmations of a small sample, with analytical procedures for the rest.\n- Timing: October 31, with further work to reach December 31.\n- Extent: 25 balances.\n\n**Cub Co., high risk.** It has many new customers, and its sales manager's bonus depends on the last quarter.\n\n- Nature: confirmations of the **sales terms** as well as the balances with the largest customers, plus a check of cash received in January.\n- Timing: December 31.\n- Extent: 70 balances.\n\nThe balances are the same size. The evidence is not, because the risk is not.\n\n**Change one fact.** Suppose the auditor of Cub, short of time, keeps Polar's plan and only raises the sample from 25 to 70 at October 31. Extent has changed, but the test still comes two months before the sales that worry it, and it does not ask about terms. The larger sample does not answer the risk.",
+          "followups": [
+            "What work would connect October 31 with December 31 for Polar?",
+            "Why ask Cub's customers about sales terms?",
+            "What if Cub's confirmations reveal unexpected errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-substantive-procedures.nature-timing-extent-high-risk.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A risk assessment is only useful if it changes the work. An auditor who writes \"high\" in the file and then repeats last year's program has noticed the danger and done nothing about it.\n\nSuppose Bear Co.'s auditor believes that a new sales manager may be recording false sales at year-end. It responds by examining 200 sales invoices instead of 100, all printed by the sales office.\n\n- $1,800,000 of the December sales are invented. Each has a neat invoice, because the sales manager made it.\n- All 200 invoices agree with the ledger, so the auditor is reassured.\n- The bank lends against $1,800,000 of receivables that no customer owes.\n\nTen confirmations sent to the new December customers would have been stronger than all 200 invoices, because the answers come from outside the company. The auditor spent more time and learned less.\n\nGetting this right also saves work where risk is low. If a steady account can be covered with one analytical procedure and a small sample, the hours go to the account that needs them. An audit has a limited number of hours, and the three dimensions are how the auditor decides where they do the most good.",
+          "followups": [
+            "What makes a balance suitable for interim testing?",
+            "Which other assertion might be at risk for these receivables?",
+            "Do strong controls ever remove substantive testing entirely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.nature-timing-extent-high-risk.card-plain": 1,
-        "aud-substantive-procedures.nature-timing-extent-high-risk.card-example": 1,
-        "aud-substantive-procedures.nature-timing-extent-high-risk.card-matters": 1
+        "aud-substantive-procedures.nature-timing-extent-high-risk.card-example": 2,
+        "aud-substantive-procedures.nature-timing-extent-high-risk.card-matters": 2,
+        "aud-substantive-procedures.nature-timing-extent-high-risk.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "f4e6194daca4",
       "answers": [
         {
-          "id": "aud-substantive-procedures.covering-the-remaining-period.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You counted the money in the till at 3 p.m., and the question is how much was there at closing. You can go through the sales and payouts after 3 p.m. Or you can go through a few of them and also make sure that the till was locked and handled properly for the rest of the day.\n\nWhat you cannot do is only look at the lock. Testing the safeguards may support the numbers, but it does not replace looking at them. That is why both ways include substantive work, and only the second adds tests of controls.",
+          "id": "aud-substantive-procedures.covering-the-remaining-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The opinion concerns the year-end balance, so evidence from October has to be carried forward to December. The transactions in between are what could break the link.\n\n**Further substantive procedures alone.** The auditor rolls the balance forward: interim balance, plus increases, less decreases, equals the year-end balance. It then tests those increases and decreases, analytically or in detail, and usually checks cutoff at year-end.\n\n**Substantive procedures combined with tests of controls.** If the auditor has evidence that the controls kept working through year-end, misstatements in the gap are less likely, and it can do less substantive work on the period.\n\nWhat is missing from the list is the point an exam question may test: **tests of controls alone are not enough**. Good controls make errors less likely, but someone still has to look at the numbers. Doing nothing is not an option either, however clean the interim results were.\n\nHow much work the gap needs depends on its length, the risk, and how steady the balance is. Two quiet months take less than four busy ones.\n\nIf the interim tests find misstatements the auditor did not expect, the plan for the gap has to be reconsidered. The risk assessment that allowed early testing may have been wrong, so the auditor evaluates whether to extend the work or repeat it at year-end.",
           "followups": [
-            "Why aren't tests of controls enough by themselves?",
-            "How much work does the remaining period need?",
-            "What if the interim tests found surprises?"
+            "Which accounts suit interim substantive testing?",
+            "What would replace an analytical rollforward if errors appear?",
+            "Why is year-end testing stronger evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.covering-the-remaining-period.card-example.v1",
+          "id": "aud-substantive-procedures.covering-the-remaining-period.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor confirms receivables of $6,400,000 at October 31. At December 31 the balance is $7,000,000.\n\nIt rolls the balance forward: $6,400,000 + $5,900,000 of sales - $5,300,000 of collections = $7,000,000.\n\n**First way:** vouch a sample of the two months' sales and collections, and test cutoff at year-end.\n\n**Second way:** test that Grizzly's billing and cash controls worked in November and December, and vouch fewer of the sales and collections.\n\nGrizzly's controls have a good record, so the auditor takes the second. If they were weak, it would take the first, or confirm at December 31 to begin with.",
+          "text": "Grizzly Inc.'s auditor confirms receivables of $6,400,000 at October 31. At December 31 the balance is $7,000,000.\n\n1. **Roll the balance forward.** $6,400,000 + $5,900,000 of sales - $5,300,000 of collections = $7,000,000. The balance agrees with the ledger, so the question is whether the two months of activity are real.\n2. **First way: substantive procedures alone.** The auditor vouches a sample of the November and December sales and collections, and tests cutoff at year-end.\n3. **Second way: add tests of controls.** The auditor tests that billing and cash receipts controls worked through December, and vouches fewer of the sales and collections.\n\nGrizzly's controls have a good record, so the auditor chooses the second.\n\n**Change one fact.** The October confirmations show $90,000 of returns that were never recorded, which the auditor did not expect. It now has to reconsider its assessment of the risk. It might examine all large returns in November and December and confirm a further sample of balances at December 31, instead of relying on the lighter plan.",
           "followups": [
-            "What if the roll forward did not reach $7,000,000?",
-            "Could analytical procedures be used for these two months?",
-            "When is interim testing a poor idea?"
+            "What if the rollforward did not agree with the ledger?",
+            "Could the auditor test only the controls for these months?",
+            "What makes some receivables unsuitable for October testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.covering-the-remaining-period.card-matters.v1",
+          "id": "aud-substantive-procedures.covering-the-remaining-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "The opinion is about December 31, not October 31. If nothing links the two dates, the evidence describes a balance that is not in the statements. Two months are plenty of time for a company that is behind on its targets to record sales that did not happen, and it knows that the auditor has already been and gone.\n\nLenders look at the year-end figure. An auditor who files clean October confirmations and stops has left the most tempting stretch of the year unwatched, and the overstatement lands in exactly the number that is published.",
+          "text": "An interim test describes a balance that nobody will publish. If nothing connects it to year-end, the auditor has good evidence about the wrong number.\n\nThe gap is also a tempting time for misstatement. The people at the client know that the auditor has already been and gone, and they know by then how far the year is from its target.\n\nSuppose Koala Co.'s auditor confirms $4,000,000 of receivables at September 30 with no exceptions and marks the account \"complete.\" At December 31 the balance is $6,500,000.\n\n- Of the $6,500,000 - $4,000,000 = $2,500,000 increase, $1,500,000 came from sales recorded in late December for goods that were not shipped until January.\n- Receivables and revenue are overstated by $1,500,000 at year-end.\n- A lender who relies on the year-end figure advances money against sales that had not yet happened.\n\nEvery confirmation in the file is genuine, and none of them concerns the balance the lender is reading. Vouching a sample of the fourth quarter's sales to shipping documents would have found the problem. So the work on the remaining period is not a formality added to the real test. It is what makes the real test count.",
           "followups": [
-            "What makes the period after an interim test risky?",
-            "How does account stability affect this work?",
-            "Is the same idea used for tests of controls?"
+            "Which assertion does early recording of sales affect?",
+            "When is it better to test at year-end from the start?",
+            "How do effective controls reduce the work on the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.covering-the-remaining-period.card-plain": 1,
-        "aud-substantive-procedures.covering-the-remaining-period.card-example": 1,
-        "aud-substantive-procedures.covering-the-remaining-period.card-matters": 1
+        "aud-substantive-procedures.covering-the-remaining-period.card-example": 2,
+        "aud-substantive-procedures.covering-the-remaining-period.card-matters": 2,
+        "aud-substantive-procedures.covering-the-remaining-period.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "5bca1de4d6cc",
       "answers": [
         {
-          "id": "aud-substantive-procedures.interim-vs-year-end.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Checking early is convenient, but then you have to be able to say that nothing important changed afterward. The three factors are reasons to believe that.\n\nIf errors are unlikely, fewer will appear in the months left. If the controls keep working, they catch what does appear. If the balance barely moves, October's answer is close to December's.\n\nTurn each around, and early checking loses its value. A balance that swings every week, or that depends on somebody's opinion on the last day of the year, has to be looked at on that day.",
+          "id": "aud-substantive-procedures.interim-vs-year-end.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Testing early only works if the auditor can later say that the conclusion still holds on December 31. Each factor is a reason to expect that it will.\n\n1. **Lower assessed risk.** Few misstatements are expected at all, so few should appear in the months after the test.\n2. **Effective controls.** If they keep working, they prevent or catch most errors that do arise. Controls that are weak, or that the auditor has not tested, give no such comfort.\n3. **Predictable, stable balances.** If little moves between the two dates, there is little to test in the gap. A balance that swings from week to week in October tells you almost nothing about December.\n\nA judgmental balance is a special case. The year-end fair value of a rarely traded investment depends on conditions at year-end, so an October estimate answers the wrong question.\n\nInterim testing brings an obligation with it. The auditor must cover the **remaining period**, with further substantive procedures alone or with substantive procedures combined with tests of controls.\n\nThe factors are weighed together. One favorable factor does not settle it. A stable account at a company with weak controls may still belong at year-end.\n\nOn the exam, be careful with an account that is described as both \"material\" and \"high risk.\" The size of an account does not rule out interim work. The risk is what points to year-end.",
           "followups": [
-            "What must follow interim testing?",
-            "Is one of these factors enough by itself?",
-            "Which accounts are usually tested at year-end?"
+            "What if interim tests uncover unexpected misstatements?",
+            "How do nature and extent change with higher risk?",
+            "Can tests of controls alone cover the remaining period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.interim-vs-year-end.card-example.v1",
+          "id": "aud-substantive-procedures.interim-vs-year-end.card-example.v2",
           "preset": "card-example",
-          "text": "At Koala Co., the auditor decides account by account.\n\n- **Property and equipment:** $12 million, only three purchases a year, good controls. It tests the balance at September 30 and looks at the few later additions.\n- **Fair value of its investments that rarely trade:** depends on estimates made at December 31. **Year-end.**\n- **Inventory at a store with no perpetual records and repeated shortages:** higher risk and weak controls. **Year-end.**\n\nDoing the first in the autumn frees days in January for the other two, where the time is really needed.",
+          "text": "Koala Co.'s auditor decides account by account in September.\n\n1. **Property and equipment, $12,000,000.** Three purchases a year, low risk, good controls. It tests the balance at September 30 and later looks at any fourth-quarter additions. **Interim.**\n2. **Investments that rarely trade, $3,000,000.** Their value depends on estimates made with December 31 information. **Year-end.**\n3. **Inventory at a store with no perpetual records and repeated shortages.** Higher risk, weak controls, and a balance that changes daily. **Year-end.**\n\nDoing the first in the autumn frees days in January for the other two.\n\n**Change one fact.** Suppose Koala's new controller takes over in October, and the person who approved every equipment purchase leaves without being replaced. The second factor is gone for the remaining period, because the control the auditor relied on may no longer operate. The September work is not wasted, but the auditor needs more substantive work on the fourth quarter: it might examine every addition and disposal instead of a few.",
           "followups": [
-            "What if a fourth, large purchase came in December?",
-            "Can part of an account be tested early?",
-            "How would better records change the store's inventory?"
+            "What if one large purchase came in December?",
+            "Which substantive procedure fits the store's inventory?",
+            "How would the auditor carry the September balance to December 31?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.interim-vs-year-end.card-matters.v1",
+          "id": "aud-substantive-procedures.interim-vs-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "January is crowded, and moving work into the autumn helps everyone. The danger is moving the wrong work. Test a risky receivable balance in September, and three months follow in which returns, bad debts, and late sales can change it, while the file already says \"tested\".\n\nA misstatement that builds up in December then reaches the owners and the bank. If the auditor discovers in February that the early work cannot be extended, it has to do the whole thing again at the worst time, and the client's report is late.",
+          "text": "January is the crowded month, so moving work into the autumn helps the auditor and the client. The harm comes from moving the wrong work.\n\nSuppose Sloth Bear Co. sells to many new customers on easy credit, and its controls over returns are weak. To save time, the auditor tests its $5,000,000 of receivables at August 31 and finds little wrong. Four months follow.\n\n- Customers return $700,000 of goods in the fourth quarter, and no one records the credits.\n- Two large customers stop paying in November.\n- At year-end, receivables and income before tax are overstated by at least the $700,000 of returns, before the cost of any goods put back into stock.\n\nIf the auditor relies on the August work, a lender receives the wrong balance. If it notices in February that the work cannot be extended, it has to test the account again at the busiest time, and Sloth Bear's report is late.\n\nA quick look at the three factors in August would have placed this account at year-end. The same look would have shown which accounts could safely be done early. The choice is about where a surprise after the test is unlikely, not about which account is easiest to reach.",
           "followups": [
-            "What happens if interim tests reveal unexpected errors?",
-            "How can the auditor cover the remaining months?",
-            "Does this logic apply to controls testing?"
+            "Which procedure would have found the unrecorded returns?",
+            "What must the auditor do after any interim test?",
+            "What if the August work had already turned up errors?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.interim-vs-year-end.card-plain": 1,
-        "aud-substantive-procedures.interim-vs-year-end.card-example": 1,
-        "aud-substantive-procedures.interim-vs-year-end.card-matters": 1
+        "aud-substantive-procedures.interim-vs-year-end.card-example": 2,
+        "aud-substantive-procedures.interim-vs-year-end.card-matters": 2,
+        "aud-substantive-procedures.interim-vs-year-end.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "e7ff8b9b84b6",
       "answers": [
         {
-          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Each test answers one question best. Confirming asks whether a debt is real (**existence**), not whether it will be paid. Searching later bills finds liabilities left out (**completeness**). Aging shows what is likely to be collected (**valuation**).\n\nSo decide which risk worries you, then pick the test.",
+          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each procedure answers one question well, so start with the question.\n\n**Confirming receivables** asks a customer whether it owes the amount. A reply is strong evidence that the receivable is real, which is **existence**. It says little about whether the customer will pay. A customer near bankruptcy may agree that it owes every dollar.\n\n**The search for unrecorded liabilities** starts outside the payables ledger, with cash paid and invoices received after year-end, and asks whether each item was owed on December 31. It can find what the books left out, which is **completeness**. Confirming recorded payables cannot do that as well, because it starts from what is already there.\n\n**Aging analysis** sorts receivables by how long they have been outstanding. Older balances are less likely to be collected, so it tests the allowance, which is **valuation**.\n\nThe direction of the likely error helps. Assets and revenue are more often overstated, so existence and occurrence are the usual worries. Liabilities are more often understated, so completeness is.\n\nExam questions may offer a famous procedure that does not match the assertion. If the worry is that customers cannot pay, \"confirm the balances\" is the tempting wrong answer. Name the assertion in your own words first (\"Is it real?\", \"Is anything missing?\", \"Is it worth this much?\"), and the right procedure usually stands out.",
           "followups": [
-            "Which assertion fits observing inventory?",
-            "What tests completeness of revenue?",
-            "Can confirmations help with valuation at all?"
+            "Which assertion does observing an inventory count test?",
+            "Which test shows whether all shipments were recorded as sales?",
+            "How would the auditor test who owns a building?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-example.v1",
+          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-example.v2",
           "preset": "card-example",
-          "text": "Honey Entertainment owes money to stage crews, and its auditor worries that some December bills are not recorded. Three procedures are suggested:\n\n- Confirm the ten largest recorded payables. These start from what is already in the books: mostly **existence**.\n- Read January and February payments and compare the invoice dates with December's payables. Anything unpaid at year-end and not recorded shows up: **completeness**. This is the one.\n- Compare the age of payables with last year. Useful background, no more.\n\nThe second turns up $95,000 of crew invoices for a December 28 show. The first would never have found them.",
+          "text": "Honey Entertainment owes money to stage crews, and its auditor worries that some December bills are not recorded. In its own words, the worry is \"Is anything missing?\" That is **completeness**. Three procedures are suggested.\n\n1. **Confirm the ten largest recorded payables.** This starts from what is already in the books. It mostly tests existence, so it does not fit.\n2. **Compare total payables with last year.** Useful background, but it would not show which bills are missing.\n3. **Examine January and February payments and the invoices behind them.** Anything that was owed on December 31 and is not in payables shows up. This **fits**.\n\nThe third turns up $95,000 of crew invoices for a December 28 show. Payables and expenses are understated by $95,000.\n\n**Change one fact.** The auditor worries instead that Honey recorded bills for shows that never took place. The question is now \"Is it real?\" The direction reverses. The auditor starts from the recorded payables and looks for invoices and evidence of the work, and the first procedure becomes useful.",
           "followups": [
-            "What entry records the $95,000?",
-            "Could confirming suppliers with small balances work?",
-            "Why are payables more often understated?"
+            "Which assertion is at risk when customers may not pay?",
+            "What does the $95,000 say about Honey's controls?",
+            "How would the auditor project errors found in a sample?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-matters.v1",
+          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-matters.v2",
           "preset": "card-matters",
-          "text": "An audit can include every well-known procedure and still miss the problem, because the procedure and the problem never met. Say that a company's customers are struggling. The auditor sends 100 confirmations, gets 100 agreements, and feels good about receivables. Every customer owes the money, and a third of them cannot pay it.\n\nThe allowance stays too small, profit too high, and the lender finds out through the defaults. Naming the worry first would have sent the auditor to the aging and to cash received after year-end instead.",
+          "text": "An audit can include every well-known procedure and still miss the problem, because the procedure and the problem never met.\n\nSuppose Kodiak Co. sells to small retailers, and a third of them are failing. The auditor sends 100 confirmations and receives 100 agreements. The file says that receivables of $6,000,000 are supported.\n\n- Every customer does owe the money, so existence is fine.\n- About $2,000,000 of the balance will never be collected, and the allowance is $200,000.\n- The allowance is too small by $2,000,000 - $200,000 = $1,800,000, and income before tax is too high by the same amount.\n\nKodiak's lender finds out through the defaults, months after reading a clean opinion.\n\nThe auditor did good work on the wrong question. An aging of the balances, and a look at cash received after year-end, would have shown which customers had stopped paying.\n\nNaming the assertion first costs a minute. It also keeps the auditor from taking comfort in results that do not bear on the risk. One hundred positive replies feel like a great deal of evidence, and for valuation they are close to none.",
           "followups": [
-            "What does cash received after year-end show?",
-            "How does direction of testing fit in here?",
-            "Which assertions matter most for debt?"
+            "Which assertion does the search for unrecorded liabilities test?",
+            "Why does nature matter more than extent here?",
+            "What tests of details fit Kodiak's notes to the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.match-procedure-to-assertion.card-plain": 2,
-        "aud-substantive-procedures.match-procedure-to-assertion.card-example": 1,
-        "aud-substantive-procedures.match-procedure-to-assertion.card-matters": 1
+        "aud-substantive-procedures.match-procedure-to-assertion.card-example": 2,
+        "aud-substantive-procedures.match-procedure-to-assertion.card-matters": 2,
+        "aud-substantive-procedures.match-procedure-to-assertion.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "88847c38e9cb",
       "answers": [
         {
-          "id": "aud-substantive-procedures.existence-tests-by-account.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Each test starts with something recorded and checks that it is real: ask the customer about the debt, watch inventory being counted, inspect the machine, and trace a sale to shipping documents.\n\nOnly the type of evidence changes, since you can touch a machine but not a debt.",
+          "id": "aud-substantive-procedures.existence-tests-by-account.card-detail.v1",
+          "preset": "card-detail",
+          "text": "All four tests run in the same direction. They start from something in the records and look for proof outside them. That is the direction for overstatement: if the item is not real, the proof will not be there.\n\nThe kind of proof fits the kind of asset.\n\n- **Receivables** cannot be touched, so the auditor asks the person who owes the money.\n- **Inventory** and **equipment** can be seen. For inventory, the auditor observes the client's count and makes test counts from the count sheets to the floor. For equipment, it inspects major additions and matches serial numbers.\n- **Sales** are events, not things, so the auditor looks for the record that the goods left: shipping documents.\n\n\"Existence\" is the word for balances at a date. \"Occurrence\" is the word for transactions during a period, which is why sales use it.\n\nReversing the direction tests something else. Going from shipping documents to the sales journal asks whether every shipment was recorded, which is **completeness**. Counting items on the floor and looking for them on the count sheets does the same for inventory. An exam question may give the documents and change only the starting point.\n\nThese tests also stop short of other assertions. Seeing a machine does not prove that the company owns it. A customer's agreement that it owes $50,000 does not prove that it can pay.",
           "followups": [
-            "Which of these also gives evidence on completeness?",
-            "What if a customer does not reply?",
-            "Does seeing a machine show who owns it?"
+            "Which procedure shows who owns the equipment?",
+            "Which assertion does an aging of receivables test?",
+            "Why are confirmations stronger than internal records?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.existence-tests-by-account.card-example.v1",
+          "id": "aud-substantive-procedures.existence-tests-by-account.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. shows a strong December. Its auditor tests whether what is recorded is real:\n\n- Of 30 customers asked, one replies, \"We have no account with Bear\": $140,000 of **receivables** in doubt.\n- At the count, the auditor sees 12 pallets on the list and only 9 on the floor: **inventory**.\n- The new $300,000 press, with a matching serial number, is running in the plant: **equipment** is there.\n- The $140,000 **sale** has an invoice but no shipping document.\n\nThe first and last fit together. Two different tests point to the same invented sale, and the auditor now treats it as possible fraud.",
+          "text": "Bear Co. reports a strong December. Its auditor tests whether what is recorded is real.\n\n1. **Receivables.** Of 30 customers asked, one replies, \"We have no account with Bear.\" The recorded balance is **$140,000**.\n2. **Inventory.** The count sheet lists 12 pallets in one row. The auditor finds 9. At $5,000 a pallet, the overstatement is (12 - 9) × $5,000 = **$15,000**.\n3. **Equipment.** A new $300,000 press is running in the plant, and its serial number matches the invoice. It exists.\n4. **Sales.** One December sale of $140,000 has an invoice but no shipping document.\n\nThe first and last fit together. Two separate tests point to the same invented sale, and the auditor now treats it as possible fraud.\n\n**Change one fact.** The auditor starts instead from the shipping documents and traces each to the sales journal. Every shipment is recorded, and no exception appears. The invented sale has no shipping document, so a test that begins with those documents never reaches it. The direction decides what can be found.",
           "followups": [
-            "What should the auditor do about the three pallets?",
-            "Why compare the serial number?",
-            "Who should be told about the suspected sale?"
+            "What three things should the auditor determine about the missing pallets?",
+            "What does the invented sale say about Bear's controls?",
+            "Which assertion does tracing from shipping documents test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.existence-tests-by-account.card-matters.v1",
+          "id": "aud-substantive-procedures.existence-tests-by-account.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies that want to look better add things more often than they leave them out: customers who do not exist, stock that is not there. A lender counting on $4 million of inventory as security loses real money if a quarter of it is empty boxes.\n\nAn auditor who tests these assets from inside the office, comparing one company record with another, finds that they agree, since the same person made both. Asking the customer, standing in the warehouse, and looking for the delivery record bring in facts that the company did not write.",
+          "text": "Companies that want to look better tend to add assets and sales more often than they leave them out. An auditor who compares one company record with another will find that they agree, since the same person may have made both. These four tests bring in facts that the company did not write.\n\nSuppose Panda Industries borrows against $4,000,000 of inventory. A quarter of it is empty boxes stacked at the back of the warehouse. The auditor agrees the inventory list to the ledger and to purchase records in the accounting system, but does not attend the count.\n\n- The list, the ledger, and the system agree with one another.\n- Inventory is overstated by $4,000,000 × 25% = $1,000,000, and so is income before tax if the missing cost was never charged.\n- When Panda defaults, the bank takes the warehouse and finds $3,000,000 of goods.\n\nOpening a few boxes would have ended it.\n\nThe same applies to a sale with no delivery record and a customer who has never heard of the company. Each fraud needs someone outside the accounting department not to be asked. Confirming, observing, inspecting, and vouching to shipping documents ask them.",
           "followups": [
-            "What supports existence when confirmation isn't possible?",
-            "How is occurrence different from existence?",
-            "What tests the opposite risk, missing sales?"
+            "Which procedure tests whether the remaining goods are priced correctly?",
+            "Which of these tests also applies to cash balances?",
+            "When should these tests be done if risk is high?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.existence-tests-by-account.card-plain": 2,
-        "aud-substantive-procedures.existence-tests-by-account.card-example": 1,
-        "aud-substantive-procedures.existence-tests-by-account.card-matters": 1
+        "aud-substantive-procedures.existence-tests-by-account.card-example": 2,
+        "aud-substantive-procedures.existence-tests-by-account.card-matters": 2,
+        "aud-substantive-procedures.existence-tests-by-account.card-detail": 1
       }
     }
   ]

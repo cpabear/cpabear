@@ -6,46 +6,47 @@
       "hash": "d745e0c2db86",
       "answers": [
         {
-          "id": "far-conceptual-framework.objective-and-primary-users.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Financial statements are written for people who are deciding whether to put money into a company and cannot simply walk in and ask questions. A bank thinking about a loan, a supplier about to ship on credit, and someone about to buy shares all depend on what the company publishes.\n\nManagers are not the audience, because they already have the company's internal records. Regulators can order whatever they need. The people with money at stake and no inside access are the ones the reports have to serve, so \"useful\" means useful to them.",
+          "id": "far-conceptual-framework.objective-and-primary-users.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Financial reports are written for people who may put money into a company and cannot order it to answer their questions. Everything else in the framework follows from that choice.\n\n**The decisions.** Investors decide whether to buy, sell, or hold shares. Lenders decide whether to lend and on what terms. Suppliers decide whether to ship on credit. \"Existing and potential\" matters: someone who has not invested yet needs the reports as much as someone who has.\n\n**What they need to assess.** Two things: the company's prospects for future net cash inflows, and how well management has looked after the resources it was given, which is called stewardship. So the reports show resources and the claims against them, and how both changed.\n\n**Why the others are not primary users.** Managers have the internal records. Regulators can demand what they need. The public may read the reports, but they are not designed for it. An exam question may put these three in the choices, because all of them do use financial statements.\n\n**What the objective does not promise.**\n\n- The reports do not give investors everything. They also need news about the economy and the industry.\n- They do not state what the company is worth. They help users estimate it.\n- They are not exact. They depend on estimates and judgments.\n\nA choice that says the objective is \"to report the value of the entity\" or \"to comply with regulations\" is wrong for these reasons.",
           "followups": [
-            "What do these users need to assess?",
-            "Do financial reports show what a company is worth?",
-            "What is stewardship in this context?"
+            "Why can equity differ from a company's market value?",
+            "What makes information useful to these users?",
+            "Are the Concepts Statements part of GAAP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.objective-and-primary-users.card-example.v1",
+          "id": "far-conceptual-framework.objective-and-primary-users.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. wants to borrow $400,000 and to sell some new shares. Four people ask it for information:\n\n- a banker, who wants to know whether its cash flows can cover the payments\n- an investor, who wants to know whether its profits are likely to last\n- its own plant manager, who wants the weekly cost of each production line\n- a city inspector, who wants its safety records\n\nIts published statements are designed for the **first two**. The plant manager uses internal reports, and the inspector can ask for the records directly. If either of them finds the statements helpful, that is a bonus, not the purpose.",
+          "text": "Koala Co. wants a $400,000 loan and plans to sell new shares. Four people ask it for information:\n\n1. **A banker** wants to know whether Koala's cash flows can cover the payments. This is a decision about providing resources, so the banker is a **primary user**.\n2. **An investor who owns no shares yet** wants to know whether profits will last. Potential investors count, so this is a **primary user** too.\n3. **Koala's plant manager** wants the weekly cost of each production line. Internal reports give that. **Not a primary user.**\n4. **A city inspector** wants safety records. The inspector can require them directly. **Not a primary user.**\n\nIf the statements also help the last two, that is a bonus, not the purpose.\n\n**Change one fact.** Suppose a supplier asks for the statements before shipping $50,000 of goods on 60 days' credit. The supplier is not lending cash, but it would be giving Koala resources and waiting to be paid. That makes it one of the \"other creditors\", so it is a primary user.",
           "followups": [
-            "Are employees among the primary users?",
-            "What other sources should the investor consult?",
-            "What does decision-usefulness mean?"
+            "What would the banker look at first?",
+            "Are Koala's employees primary users?",
+            "Where else should the investor look for information?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.objective-and-primary-users.card-matters.v1",
+          "id": "far-conceptual-framework.objective-and-primary-users.card-matters.v2",
           "preset": "card-matters",
-          "text": "The audience decides what goes in. Written to suit managers, the statements would play down a loan that is hard to repay. Written for the people lending the money, they put it in plain view.\n\nKnowing the purpose also saves readers from asking the wrong thing of the reports. They are not a price tag. A company's equity might be $4 million while its shares sell for $10 million, and neither figure is a mistake. An investor who reads equity as \"what the company is worth\" could turn down a good business, or sell one for far too little.",
+          "text": "Someone has to decide what goes into financial statements, and the answer depends on whom they serve. Naming the people with money at stake settles it in favor of plain facts.\n\nSuppose Grizzly Inc. has a $2,000,000 loan due in ten months. Its managers would rather mention the loan in passing and stress a new product. Statements written for creditors show the loan as a current liability, beside $300,000 of cash.\n\n- **A supplier** about to ship $150,000 of goods on credit sees the gap and asks for cash first.\n- **Without it,** the supplier ships, Grizzly fails to refinance, and the supplier is left waiting behind the bank.\n\nThe objective also tells readers what not to expect. A company with equity of $4,000,000 may sell for $10,000,000. An owner who takes equity as the price could sell for $6,000,000 too little, though the statements were correct. They were meant to help the owner judge the value, along with the outlook for the business and its industry.",
           "followups": [
-            "Why is equity different from market value?",
-            "Which resources never appear on a balance sheet?",
-            "Who sets these concepts, and are they GAAP?"
+            "What are the limits of general purpose reports?",
+            "What does stewardship mean here?",
+            "Which resources never appear on a balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.objective-and-primary-users.card-plain": 1,
-        "far-conceptual-framework.objective-and-primary-users.card-example": 1,
-        "far-conceptual-framework.objective-and-primary-users.card-matters": 1
+        "far-conceptual-framework.objective-and-primary-users.card-example": 2,
+        "far-conceptual-framework.objective-and-primary-users.card-matters": 2,
+        "far-conceptual-framework.objective-and-primary-users.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "f28e40cf0e03",
       "answers": [
         {
-          "id": "far-conceptual-framework.fundamental-characteristics.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Information has to pass two tests before it is any use. Does it matter to the decision? And is it true to what it describes?\n\nSuppose you are packing for a trip tomorrow. An accurate record of last year's rainfall in some other city is true, but it does not help you. A forecast for the right place that somebody made up is about the right thing, but it is false. You need both. The first test is relevance, and the second is faithful representation. Failing either one is enough to make the information worthless.",
+          "id": "far-conceptual-framework.fundamental-characteristics.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Information must matter to the decision, and it must be true to what it describes. Failing either test makes it useless, however well it does on the other.\n\n**Relevance** asks whether information can change a decision.\n\n- **Predictive value:** it helps users form a view of the future.\n- **Confirmatory value:** it tells them whether an earlier view was right. One figure can do both. This year's sales confirm last year's forecast and shape next year's.\n- **Materiality:** it is discussed with relevance, but depends on the company. The same amount may matter for a small company and not for a large one.\n\n**Faithful representation** asks whether the words and numbers match what happened.\n\n- **Complete:** nothing needed to understand it is left out.\n- **Neutral:** no tilt in either direction. Being deliberately cautious is a tilt too, so conservatism is not part of the framework.\n- **Free from error:** no mistakes in the description or the process. It does not mean exact. An estimate qualifies if it is called an estimate and was worked out properly.\n\n**What the exam does with this.** It mixes up the two lists. \"Verifiability\" and \"timeliness\" sound basic but are enhancing. \"Reliability\" is the old name that faithful representation replaced in 2010. It also gives you a trait, such as neutrality, and asks which characteristic it belongs to. Learn each part with its parent.",
           "followups": [
-            "What is confirmatory value?",
-            "Does free from error mean exact?",
-            "What does neutral mean here?"
+            "What are the four enhancing characteristics?",
+            "When is a misstatement material?",
+            "Why is conservatism left out of the framework?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.fundamental-characteristics.card-example.v1",
+          "id": "far-conceptual-framework.fundamental-characteristics.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is applying for a loan, and its receivables are $900,000. Its credit manager expects that $45,000 will not be collected.\n\nIf Polar reports expected losses of $10,000 to help the loan along, the figure is about something the bank cares about, but it is **biased**. It is relevant and not faithful, so it is not useful.\n\nIf Polar reports the $45,000, says that it is an estimate, and has worked it out with care, the figure is both. It may turn out to be $42,000 or $48,000. That does not matter: an estimate can be free from error without being exact.",
+          "text": "Polar Inc. is applying for a loan. Its receivables are $900,000, and its credit manager's best estimate is that $45,000 will not be collected.\n\n1. **Polar reports expected losses of $10,000** to help the loan along. The figure is about something the bank cares about, so it is relevant. It is biased, so it is **not faithful**, and it is not useful.\n2. **Polar reports the exact number of invoices it printed.** That is true, but it does not help the bank decide anything. It is faithful and **not relevant**, so it is not useful either.\n3. **Polar reports $45,000,** calls it an estimate, and explains how it was made. It passes both tests. Actual losses may turn out to be $42,000 or $48,000, and that does not make it an error.\n\n**Change one fact.** Suppose Polar reported $70,000 \"to be safe\". The bank would not be misled into lending too much, but the figure is still biased, this time downward. Neutrality rules it out just as it rules out the $10,000.",
           "followups": [
-            "What if Polar reported $70,000 to be safe?",
-            "What makes information complete?",
-            "How does materiality relate to relevance?"
+            "What if Polar left out the largest unpaid customer?",
+            "How would later years be affected by the $70,000?",
+            "Could the $45,000 also have confirmatory value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.fundamental-characteristics.card-matters.v1",
+          "id": "far-conceptual-framework.fundamental-characteristics.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each test guards against a different kind of bad report. Without relevance, a company could bury investors in exact figures that say nothing about its future. Without faithful representation, it could give them exactly the figure they were looking for, bent to look good. The second is more dangerous, because the reader acts on it with confidence.\n\nTreating \"faithful\" as \"exact\" causes trouble too. Uncollectible accounts and warranty costs can only be estimated. Leave them out for lack of precision, and assets are too high, liabilities are too low, and a lender believes that every customer will pay.",
+          "text": "Each test stops a different kind of bad report, and without both of them a reader can be misled by numbers that look perfectly good.\n\nSuppose Panda Industries wants investors to buy its shares. It expects to pay $600,000 of warranty claims on goods it has sold. It could go wrong in two ways:\n\n- **It records nothing,** saying the amount cannot be known exactly. Liabilities are **understated** by $600,000 and income is **overstated** by the same amount. Panda has confused \"free from error\" with \"exact\".\n- **It records $200,000,** knowing that $600,000 is the best estimate. This is worse, because a reader sees a warranty liability and assumes that the matter has been dealt with.\n\nAn investor pays for earnings that include the missing $400,000. The claims arrive over the next year, income falls, and the investor carries the loss.\n\nThe two tests also keep reports short enough to use. Hundreds of true facts that no one would act on can hide the one that counts. Relevance asks for the fact that matters, and faithful representation asks that it be told straight.",
           "followups": [
-            "What replaced the older term reliability?",
-            "Is conservatism part of faithful representation?",
-            "What do the enhancing characteristics add?"
+            "What did faithful representation replace?",
+            "Can an understated asset be a neutral estimate?",
+            "What does complete mean for a note disclosure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.fundamental-characteristics.card-plain": 1,
-        "far-conceptual-framework.fundamental-characteristics.card-example": 1,
-        "far-conceptual-framework.fundamental-characteristics.card-matters": 1
+        "far-conceptual-framework.fundamental-characteristics.card-example": 2,
+        "far-conceptual-framework.fundamental-characteristics.card-matters": 2,
+        "far-conceptual-framework.fundamental-characteristics.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "959d220d6e7d",
       "answers": [
         {
-          "id": "far-conceptual-framework.materiality-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Picture a sensible person about to lend to the company or buy its shares. Would knowing about the mistake probably have changed what they thought? If so, it is material. If they would shrug, it is not.\n\nA friend who sells you a car and forgets to mention a small scratch has not misled you. Forgetting to mention that the car was once under water is another matter. No single dollar figure separates the two, because the same amount can be a scratch for a large company and a flood for a small one.",
+          "id": "far-conceptual-framework.materiality-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A mistake or omission is material if fixing it would probably have changed a sensible reader's mind. Each part of the definition adds something.\n\n**\"In light of the surrounding circumstances.\"** Size alone does not decide. The same amount can matter more when it turns a loss into a profit or lets a company meet the terms of a loan.\n\n**\"Probable.\"** The reader's judgment must be likely to change. A mere chance that someone might care is too low a bar.\n\n**\"A reasonable person relying on the report.\"** Not the most nervous reader, and not the company's own managers.\n\n**\"Changed or influenced.\"** The reader need not have made the opposite decision. It is enough if the information would have weighed in the judgment.\n\n**\"Including or correcting.\"** Leaving something out counts as much as getting it wrong.\n\n**Entity specific.** An error of $50,000 may be serious for a small company and trivial for a huge one. So the framework gives no dollar amount and no percentage.\n\n**How it differs from relevance.** Relevance is about the type of information. Warranty costs are a relevant type for a manufacturer. Materiality asks whether this company's amount is large enough to matter.\n\nWrong choices on the exam offer a fixed rule, such as 5% of income, or a weaker test, such as \"could possibly influence\". The framework's word is **probable**, and it has no cutoff.",
           "followups": [
-            "How does materiality differ from relevance?",
-            "Can leaving something out be material?",
-            "Does materiality affect which items are recognized?"
+            "How does materiality affect which items are recognized?",
+            "What are the other parts of relevance?",
+            "Is the cost constraint the same idea as materiality?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.materiality-test.card-example.v1",
+          "id": "far-conceptual-framework.materiality-test.card-example.v2",
           "preset": "card-example",
-          "text": "Two companies each leave out $50,000 of expense.\n\nCub Co. reported income of $120,000. The right figure is $70,000, over 40% lower. A bank that lent on the strength of $120,000 would probably have thought again, so the error is **material**.\n\nGrizzly Inc. reported $80 million. Correcting $50,000 changes that by less than a tenth of 1%, and hardly any reader would act differently, so it is probably **not material**.\n\nCircumstances can still tip it. If the $50,000 is what let Grizzly report that it had met the terms of a loan, its lender might care a great deal.",
+          "text": "Two companies each leave out $50,000 of expense.\n\n1. **Koala Co.** reported income of $120,000. The right figure is $70,000, which is $50,000 ÷ $120,000 = about 42% lower. A bank that relied on $120,000 would probably have thought again, so the error is **material**.\n2. **Grizzly Inc.** reported income of $80,000,000. The correction is $50,000 ÷ $80,000,000 = about 0.06%. Hardly any reader would act differently, so it is probably **not material**.\n\nThe error is the same size. The companies are not.\n\n**Change one fact.** Suppose Grizzly's loan agreement required income of at least $79,980,000, and the bank could demand repayment if Grizzly fell short. Correct income is $79,950,000, so Grizzly missed the limit, and the error hid that. The bank would very much want to know, and so would shareholders. In those circumstances the $50,000 could well be material, though it is still less than a tenth of 1% of income.",
           "followups": [
-            "What if the error were repeated for five years?",
-            "Whose judgment counts as a reasonable person's?",
-            "Why not use a fixed percentage?"
+            "What if Koala's error had been $1,000?",
+            "What if Grizzly made the same error five years running?",
+            "Does it matter whether the error was an omission?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.materiality-test.card-matters.v2",
+          "id": "far-conceptual-framework.materiality-test.card-matters.v3",
           "preset": "card-matters",
-          "text": "A fixed cutoff would be easy to abuse. Announce that anything under $100,000 is too small to matter, and a manager who is $90,000 short of a target knows just how far the numbers can be pushed. Asking whether a reasonable reader would care leaves no safe zone.\n\nThe test works the other way as well. A company that chased every $20 difference would spend heavily, publish late, and fill its notes with trivia that hides what counts. Investors are best served when the errors that would change their minds are fixed and the rest are let go.",
+          "text": "Asking about a reasonable reader leaves managers no safe zone. A fixed cutoff would give them one.\n\nSuppose a rule said that errors under $100,000 never matter. Bear Co. is $90,000 short of the income it promised investors. Its controller leaves out a $90,000 expense, which the rule allows.\n\n- **Income** is **overstated** by $90,000, and the target seems to be met.\n- **The share price** holds, because investors believe the promise was kept.\n- **Next year** starts $90,000 behind, and the shortfall is harder to hide.\n\nUnder the framework's test, the same $90,000 is judged by what it did. It turned a missed target into a met one, which could well have influenced a reasonable investor. The people who bought shares after the report are protected.\n\nThe test also protects readers from too much detail. If Bear had to find and report every $20 difference, its statements would come out months later, cost more, and bury the important notes among trivial ones. A reader looking for one large risk could miss it. Letting small errors go is part of making the report useful.",
           "followups": [
-            "How does the cost constraint compare?",
-            "How does materiality differ from relevance?",
-            "When was this definition last changed?"
+            "Whose judgment counts as reasonable?",
+            "What does timeliness add to useful information?",
+            "Why is there no dollar threshold?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "far-conceptual-framework.materiality-test.card-plain": 1,
-        "far-conceptual-framework.materiality-test.card-example": 1,
-        "far-conceptual-framework.materiality-test.card-matters": 2
+        "far-conceptual-framework.materiality-test.card-example": 2,
+        "far-conceptual-framework.materiality-test.card-matters": 3,
+        "far-conceptual-framework.materiality-test.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "2beaa7dfe72e",
       "answers": [
         {
-          "id": "far-conceptual-framework.enhancing-characteristics-list.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start with information that matters and is true. These four make it work better, the way good lighting and clear labels improve a good museum.\n\nCan you set it beside last year's figures or a rival's? Could someone else check it and come to about the same answer? Did it reach you while you could still use it? Can you follow it without a decoder? The more of these are true, the more the information helps. But they cannot rescue something false or beside the point. A clear, prompt, well-organized lie is still a lie.",
+          "id": "far-conceptual-framework.enhancing-characteristics-list.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These four make useful information more useful. They come second: information must already be relevant and faithfully represented, and no amount of clarity or speed can rescue it if it is not.\n\n- **Comparability.** It needs at least two items: two companies, or two periods of one company. Consistency, using the same method each time, helps to reach it but is not the same thing. Nor is uniformity, since things that differ should look different.\n- **Verifiability.** Different knowledgeable and independent people could reach consensus that the information is faithful. They do not have to agree on every dollar, so an estimate can be verifiable.\n- **Timeliness.** It arrives before the decision, while it can still change it.\n- **Understandability.** It is classified and presented clearly and concisely. That does not mean leaving out difficult matters, which would make the report incomplete.\n\n**They can pull against each other.** Waiting for more evidence makes a figure easier to verify and later to arrive. Preparers have to balance them.\n\n**What is not on the list.** Relevance and faithful representation are fundamental. Materiality belongs with relevance, and neutrality with faithful representation. Cost is a constraint on all reporting, not a characteristic. Consistency is not on the list either, though it is the most tempting wrong answer.\n\nAn exam question may describe a situation and ask for the characteristic. \"Two appraisers agree\" is verifiability, and \"same method as competitors\" points to comparability.",
           "followups": [
-            "Which characteristic needs at least two items?",
             "How does consistency differ from comparability?",
-            "What are the two fundamental characteristics?"
+            "What are the two fundamental characteristics?",
+            "How does the cost constraint work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.enhancing-characteristics-list.card-example.v1",
+          "id": "far-conceptual-framework.enhancing-characteristics-list.card-example.v2",
           "preset": "card-example",
-          "text": "A bank will decide on March 1 whether to lend to Panda Industries. Panda's new statements use the same inventory method as last year's, so the bank could compare the two years. Two outside appraisers, working separately, came to nearly the same value for Panda's investment property. The notes are short and clear.\n\nBut Panda sends the statements on April 15.\n\nThey are comparable, verifiable, and understandable, and they fail on **timeliness**. The bank has already decided using older figures. Nothing in the statements is wrong, but they came too late to help.",
+          "text": "A bank will decide on March 1 whether to lend to Panda Industries. Test Panda's new statements one characteristic at a time:\n\n1. **Comparability.** Panda used the same inventory method as last year, so the bank can compare the two years. **Yes.**\n2. **Verifiability.** Two outside appraisers, working apart, valued a property at $1,000,000 and $1,020,000. They reached close to the same answer. **Yes.**\n3. **Understandability.** The notes are short, and items are clearly labeled. **Yes.**\n4. **Timeliness.** Panda sends the statements on April 15. The bank has already decided. **No.**\n\nNothing in the statements is wrong, and they are still less useful than they could have been.\n\n**Change one fact.** Suppose Panda had sent them on February 10 but switched its inventory method, which raised income by $200,000, without saying so. They would be timely. The bank would compare this year with last year and see growth that came from the switch. Now comparability is missing, and so is completeness, which is part of a fundamental characteristic.",
           "followups": [
-            "What if Panda had switched inventory methods?",
-            "Can estimates be verifiable?",
-            "Can information be useful without all four?"
+            "What if the appraisers had been far apart?",
+            "When may a company change its inventory method?",
+            "Would the statements be useful to anyone in April?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.enhancing-characteristics-list.card-matters.v1",
+          "id": "far-conceptual-framework.enhancing-characteristics-list.card-matters.v2",
           "preset": "card-matters",
-          "text": "These qualities often pull against each other, and somebody has to choose. Wait for every estimate to be confirmed, and the report is easier to verify, but it arrives after investors have already bought or sold. Rush it out, and more of it rests on guesses.\n\nComparability does the most harm when it is quietly missing. If a company's profit rises 15% because it changed a method, and nobody says so, investors will credit management with an improvement that happened on paper. They may then pay a higher price for the shares because of it.",
+          "text": "A true and important fact helps no one who gets it too late, cannot compare it, or cannot follow it. These qualities decide whether good information reaches the decision.\n\nSuppose Kodiak Co. and Polar Inc. each earn $1,000,000 of real profit. Kodiak uses straight-line depreciation and Polar uses a faster method, so Polar's reported income is $800,000. Polar does not explain the difference.\n\n- **An investor** sees $1,000,000 against $800,000 and buys Kodiak at a higher price.\n- **In truth** the two did equally well. Polar's income is not wrong. It is just not comparable with Kodiak's.\n- **Polar's owners** suffer, because their shares sell for less than they should. The investor suffers too, having paid extra for a difference that will reverse as Polar's depreciation falls.\n\nA clear note on accounting policies would have put it right in one sentence.\n\nThe balance between the four has a cost as well. If Polar waited three extra months to have every estimate confirmed, its report would be easier to verify. But investors would have traded all that time on old numbers, and some would have lost money that an earlier, rougher report would have saved.",
           "followups": [
-            "When may a company change its accounting method?",
-            "Is comparability the same as uniformity?",
-            "Is the cost constraint one of these characteristics?"
+            "Where do companies disclose their accounting methods?",
+            "Why is uniformity not the goal?",
+            "Is an estimate ever verifiable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.enhancing-characteristics-list.card-plain": 1,
-        "far-conceptual-framework.enhancing-characteristics-list.card-example": 1,
-        "far-conceptual-framework.enhancing-characteristics-list.card-matters": 1
+        "far-conceptual-framework.enhancing-characteristics-list.card-example": 2,
+        "far-conceptual-framework.enhancing-characteristics-list.card-matters": 2,
+        "far-conceptual-framework.enhancing-characteristics-list.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "3c2f58c8bde6",
       "answers": [
         {
-          "id": "far-conceptual-framework.asset-and-liability-definitions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The word that does the work is **present**. An asset is something of value that you already have a right to. A liability is something of value that you already have to hand over. Hopes and plans are neither, since nothing has happened yet that gives you a right or ties your hands.\n\nThe older definitions talked about what would \"probably\" happen, and people took that as a test of how likely the money was to arrive. The current ones ask something simpler: does the right or the duty exist today? How sure you are of the amount is a separate question.",
+          "id": "far-conceptual-framework.asset-and-liability-definitions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The key word in both is **present**. The right or the obligation must exist on the balance sheet date, not merely be expected.\n\n**Asset: a present right.** The company already has a claim on something of value: cash, goods it owns, a customer's debt, insurance it has paid for. Hoping that an advertising campaign will bring in sales is not a right.\n\n**Liability: a present obligation.** Something has already happened that commits the company: it received goods, borrowed money, took a deposit, or declared a dividend. A plan or a budget is not enough, because the company can still change its mind. Expected operating losses are not a liability for the same reason.\n\n**What does not matter.** The amount can be an estimate. The payment can be years away. Neither stops an obligation from being present.\n\n**What changed.** The older statement, SFAC No. 6, described \"probable\" future benefits and sacrifices. Readers took that as a test of how likely the money was. SFAC No. 8, Chapter 4, asks whether the right or obligation exists now, and leaves doubt about the amount to recognition and measurement. A choice with \"probable future economic benefits\" is the old definition.\n\n**Equity** is what is left: assets less liabilities. It has no separate test, so a mistake about either one is a mistake about equity too.\n\nTo classify an item, ask what has happened already, and whether the company could still walk away.",
           "followups": [
-            "What makes an obligation present?",
-            "Does a liability need a due date?",
-            "How is equity defined?"
+            "Is a budget approved by the board a liability?",
+            "What are the ten elements?",
+            "What else does an item need to be recognized?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.asset-and-liability-definitions.card-example.v1",
+          "id": "far-conceptual-framework.asset-and-liability-definitions.card-example.v2",
           "preset": "card-example",
-          "text": "On December 31, Cub Co. looks at four items:\n\n- It has paid $12,000 for next year's insurance. **Asset:** it already has the right to be covered.\n- It has sold $5,000 of gift cards that nobody has used. **Liability:** it already has to provide goods.\n- It plans to buy a $300,000 machine in March but has signed nothing. **Neither:** it can still change its mind.\n- It expects a new product to sell well. **Neither:** a hope is not a right.\n\nThe $300,000 is the largest amount of the four, and it is the one that does not appear at all.",
+          "text": "On December 31, Year 1, Panda Industries looks at five items:\n\n1. **It has paid $12,000 for Year 2 insurance.** It already has the right to be covered. **Asset.**\n2. **It has sold $5,000 of gift cards that nobody has used.** It has the cash and must provide goods. **Liability.**\n3. **Its employees earned $8,000 of wages in late December,** payable January 5. The work is done. **Liability**, though it is not due yet.\n4. **It plans to buy a $300,000 machine in March** and has signed nothing. It can still change its mind. **Neither.**\n5. **It expects a new store to lose $40,000 in Year 2.** Nothing obliges it to run the store. **Neither.**\n\nThe largest amount on the list is one that does not appear at all.\n\n**Change one fact.** Suppose the machine had been delivered on December 28, with payment due in February. Panda now has a present right to use it and a present obligation to pay. It reports a $300,000 asset and a $300,000 liability at December 31.",
           "followups": [
-            "What if Cub had already received the machine?",
-            "Is next year's advertising budget a liability?",
-            "When do the gift cards stop being a liability?"
+            "What if Panda had signed an order but received nothing?",
+            "When does the $5,000 stop being a liability?",
+            "Would a deposit paid to a supplier be an asset?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.asset-and-liability-definitions.card-matters.v1",
+          "id": "far-conceptual-framework.asset-and-liability-definitions.card-matters.v2",
           "preset": "card-matters",
-          "text": "If plans counted as liabilities, a company having a great year could record a $2 million \"obligation\" for repairs that it only intends to make. This year's income would drop, and in a bad year it could cancel the plan and bring the $2 million back as profit. Investors would see steady earnings that never existed.\n\nIf hopes counted as assets, the balance sheet would hold whatever management believed about the future. A lender needs to know what the company has and owes now. The word \"present\" keeps both kinds of wishful thinking out.",
+          "text": "If intentions counted, a balance sheet would show whatever management wanted to believe. \"Present\" ties it to what has happened.\n\nSuppose Bear Co. has an excellent year and earns $5,000,000. It records a $2,000,000 \"liability\" for repairs it only intends to make.\n\n- **Year 1 income** is **understated** by $2,000,000, and liabilities are overstated.\n- **In Year 2** business is poor, and Bear earns $1,000,000. It cancels the plan and takes the $2,000,000 into income.\n- **Investors** see $3,000,000 each year. The real figures were $5,000,000 and $1,000,000, a fall of 80%.\n\nAnyone who bought shares at the end of Year 2, on the strength of steady earnings, paid for a business that does not exist. The true drop shows up in Year 3, when there is nothing left to release.\n\nCounting hopes as assets does the same harm in the other direction. If Bear recorded $1,000,000 for the sales it expects from a new product, a bank might lend against it. If the product failed, there would be nothing to sell, because Bear never had a right to anything.",
           "followups": [
-            "Are expected future losses a liability?",
             "Can an estimated amount still be a liability?",
-            "Which older statement had the \"probable\" wording?"
+            "Which items commonly create a present obligation?",
+            "How does the definition of equity depend on these two?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.asset-and-liability-definitions.card-plain": 1,
-        "far-conceptual-framework.asset-and-liability-definitions.card-example": 1,
-        "far-conceptual-framework.asset-and-liability-definitions.card-matters": 1
+        "far-conceptual-framework.asset-and-liability-definitions.card-example": 2,
+        "far-conceptual-framework.asset-and-liability-definitions.card-matters": 2,
+        "far-conceptual-framework.asset-and-liability-definitions.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "810921bc96b1",
       "answers": [
         {
-          "id": "far-conceptual-framework.recognition-criteria.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Getting onto the face of the financial statements is like getting through three doors. Is this thing one of the items the statements are made of, such as an asset or an expense? Can we put a meaningful number on it? Would the words and the number tell the truth about it?\n\nIf all three open, it goes into the totals. If one stays shut, it stays out, though the notes may still need to mention it. Relevance used to be a fourth door. It was dropped because anything that gets through these three is already relevant.",
+          "id": "far-conceptual-framework.recognition-criteria.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An item gets into the totals only if it passes all three tests. Failing one keeps it out, though the notes may still need to mention it.\n\n**Definition.** It must be an element: an asset, a liability, revenue, an expense, and so on. A company's skilled staff fail here. They are valuable, but the company has no present right to their future work.\n\n**Measurability.** There must be a suitable way to put a number on it, called a measurement attribute, such as historical cost or fair value.\n\n**Faithful representation.** The words and the number must describe the item truthfully. A figure that is only a guess, with no sound basis, fails this test. An estimate made properly passes.\n\n**The limits.** Cost and materiality apply to all three. A stapler meets every test and is still charged to expense, because tracking it as an asset is not worth it.\n\n**Relevance is no longer a separate test.** The older statement, SFAC No. 5, had four criteria. Chapter 5 of SFAC No. 8 dropped relevance, because anything that meets the three is already relevant. An exam choice with four criteria is out of date.\n\n**What recognition means.** The item is shown in words and numbers, and its amount is included in the totals. A note is not a substitute.\n\n**Derecognition is the reverse.** When an item stops meeting any one of the three, it is removed. A receivable that has been collected is no longer an asset.",
           "followups": [
-            "What is derecognition?",
-            "Does note disclosure count as recognition?",
-            "What is a measurement attribute?"
+            "What are the ten elements of financial statements?",
+            "What are the main measurement attributes?",
+            "Are the Concepts Statements authoritative GAAP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.recognition-criteria.card-example.v1",
+          "id": "far-conceptual-framework.recognition-criteria.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. considers two items.\n\nA bank has lent it $200,000. Polar has to repay the money, the amount is known, and reporting $200,000 describes the debt fairly. It meets all three criteria, so it is **recognized**.\n\nPolar's chief executive says that its skilled staff are \"worth $5 million\" and should be an asset. But employees can resign tomorrow, so Polar has no present right to their future work, and the item fails the definition. The $5 million is also one person's guess, not a faithful measure. It is **not recognized**, however valuable the staff may be.",
+          "text": "Polar Inc. tests three items at December 31:\n\n1. **A $200,000 bank loan.** It is a present obligation. The amount is known, and $200,000 describes the debt fairly. It meets all three criteria, so it is **recognized**.\n2. **\"Our staff are worth $5,000,000.\"** Employees can resign tomorrow, so Polar has no present right to their future work. It fails the **definition**. It is **not recognized**, however good the staff are.\n3. **A warranty obligation, estimated at $30,000** from years of claims. The obligation exists, since the goods have been sold. An estimate based on good data can be faithful. It is **recognized**.\n\n**Change one fact.** Suppose Polar collects a $15,000 receivable on January 10. Until then the receivable met all three tests. Once the customer has paid, Polar has no right to collect anything more, so the item no longer meets the definition of an asset. Polar **derecognizes** the receivable, taking it off the balance sheet and recording cash in its place.",
           "followups": [
-            "When would Polar derecognize the loan?",
-            "Why can a company be worth more than its equity?",
-            "What if an item cannot be measured?"
+            "When would Polar derecognize the bank loan?",
+            "What if the warranty cost could not be estimated?",
+            "Why may Polar sell for more than its equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.recognition-criteria.card-matters.v1",
+          "id": "far-conceptual-framework.recognition-criteria.card-matters.v2",
           "preset": "card-matters",
-          "text": "An amount in the notes is not in any total. If a company owes $3 million and mentions it only on page 40, its balance sheet shows too little debt, and every ratio a lender works out from it is wrong. Recognition decides whether the figure is counted.\n\nLoose criteria would do harm on the asset side. A company could record its \"reputation\" at $10 million, and nobody could prove it wrong. That is also why many companies sell for much more than their equity: some of what buyers pay for does not get through the three doors.",
+          "text": "Totals drive decisions, and recognition decides what is in the totals. An amount that appears only in the notes is missing from every ratio a reader works out.\n\nSuppose Grizzly Inc. has equity of $4,000,000 and recorded debt of $3,000,000. It also has a $3,000,000 obligation that meets all three criteria, but management mentions it only in a note.\n\n- **Debt to equity** seems to be $3,000,000 ÷ $4,000,000 = 0.75. With the obligation and the matching expense recorded, it is $6,000,000 ÷ $1,000,000 = 6.\n- **Liabilities** are **understated** by half, and equity is overstated by $3,000,000.\n\nA bank whose software reads the balance sheet, and not the notes, approves a new loan. When the obligation falls due, Grizzly cannot pay both, and the bank finds the note too late.\n\nThe criteria hold the line on the asset side too. If Grizzly could record its \"reputation\" at $10,000,000, no one could check the figure or prove it wrong. Any company could cover its losses by raising its opinion of itself, and lenders would be asked to rely on assets that could never be sold.",
           "followups": [
-            "How do cost and materiality limit recognition?",
-            "What did the older list of criteria include?",
-            "Which chapter of SFAC No. 8 covers recognition?"
+            "When is disclosure in the notes the right treatment?",
+            "How does materiality limit recognition?",
+            "What does it mean to derecognize a liability?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.recognition-criteria.card-plain": 1,
-        "far-conceptual-framework.recognition-criteria.card-example": 1,
-        "far-conceptual-framework.recognition-criteria.card-matters": 1
+        "far-conceptual-framework.recognition-criteria.card-example": 2,
+        "far-conceptual-framework.recognition-criteria.card-matters": 2,
+        "far-conceptual-framework.recognition-criteria.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "75e2a897785b",
       "answers": [
         {
-          "id": "far-conceptual-framework.measurement-attributes.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Different items raise different questions, so they get different kinds of numbers.\n\nYou will use the equipment, not sell it, so the useful fact is what it cost. You could sell the shares this afternoon at a known price, so that price tells you more than what you paid. Your customers owe you a total, but some will not pay, so you show what you really expect to receive. And a bond is a promise of payments over many years, so on the day it is issued you ask what all those payments are worth today.",
+          "id": "far-conceptual-framework.measurement-attributes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each attribute answers the question a reader would ask about that item.\n\n**Equipment: historical cost.** The company will use it, not sell it, so what it paid is the useful starting point. Later the cost is spread over the years of use as depreciation.\n\n**Equity securities: fair value.** They can be sold today at a price anyone can look up. Fair value is an exit price: what a sale would bring in an orderly transaction between market participants. They are remeasured at each reporting date.\n\n**Receivables: net realizable value.** Customers owe a total, and some will not pay. The balance sheet shows what the company expects to collect.\n\n**Bonds payable at issuance: present value.** A bond is a set of payments spread over many years. Their value today is the price investors pay for it. Afterward the bond is carried at amortized cost, not measured again at current rates.\n\n**Two systems behind the list.** In an entry price system, an item starts at cost, and the cost is allocated over time, as with equipment and bonds. In an exit price system, the item is measured again at its current price each period, as with traded shares.\n\n**The one not in the table: current (replacement) cost.** It is what an equivalent asset would cost today, and it serves as \"market\" in the lower of cost or market rule for LIFO and retail inventory.\n\nAn exam question may swap net realizable value and fair value. NRV is after selling costs, and fair value is not.",
           "followups": [
             "What is the difference between entry and exit prices?",
-            "How is equipment measured after the first day?",
-            "When is current cost used?"
+            "When are assets written down below cost?",
+            "What are the three levels of fair value inputs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.measurement-attributes.card-example.v1",
+          "id": "far-conceptual-framework.measurement-attributes.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. has four items to measure:\n\n- a delivery truck it has just bought for $50,000: **$50,000**\n- shares that cost $20,000 and now trade for $26,000: **$26,000**\n- $80,000 owed by customers, of which it expects to lose $3,000: **$77,000**\n- a bond it has just issued with a $100,000 face, whose payments are worth $96,000 today: **$96,000**\n\nAfter this, the truck is depreciated and the bond moves gradually toward $100,000. The shares are measured again at each reporting date. One balance sheet, four different kinds of number.",
+          "text": "Bear Co. measures four items at December 31, Year 1:\n\n1. **A delivery truck bought that day for $50,000.** Historical cost: **$50,000**. A dealer's higher list price does not matter.\n2. **Shares that cost $20,000 and now trade for $26,000.** Fair value: **$26,000**. The $6,000 gain is in net income.\n3. **$80,000 owed by customers, of which $3,000 is not expected to be collected.** Net realizable value: $80,000 - $3,000 = **$77,000**.\n4. **A bond issued that day with a $100,000 face.** Its payments are worth $96,000 at the market rate. Present value: **$96,000**.\n\n**Change one fact.** Move ahead one year, with no new transactions. The truck is depreciated: with a five-year life and no salvage value, it is carried at $40,000, whatever it would sell for. The shares have fallen to $23,000, so they are shown at $23,000. The bond has moved a little closer to $100,000 through amortization of its discount. Two items follow a schedule, and one follows the market.",
           "followups": [
-            "Where does the $6,000 rise in the shares go?",
-            "Why are the bonds not shown at $100,000?",
-            "How is inventory measured?"
+            "Why is the bond not shown at $100,000 at first?",
+            "What if market interest rates changed after the bond was issued?",
+            "How would the truck be measured if it were impaired?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.measurement-attributes.card-matters.v1",
+          "id": "far-conceptual-framework.measurement-attributes.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reader who takes total assets for what everything would sell for is adding up amounts that mean different things. A plant bought long ago may be shown for a fraction of its price today, while the shares next to it are up to date to the day.\n\nThe wrong attribute misleads in its own way. Show receivables at the full amount billed, and a lender counts on cash that will never arrive. Show shares at what they cost, and a fall in the market stays hidden. Show equipment at its resale price, and a new machine produces a loss the day it is delivered.",
+          "text": "A balance sheet adds together numbers that mean different things, and each one is chosen to answer the right question. Using the wrong one hides just what the reader is looking for.\n\nSuppose Koala Co. asks for a loan and shows two items on the wrong basis:\n\n- **Receivables at the full $900,000 billed,** though $120,000 will probably never be paid. Assets and income are **overstated** by $120,000.\n- **Shares at their cost of $500,000,** though they now trade for $350,000. Assets and income are overstated by another $150,000.\n\nThe bank sees $1,400,000 of assets it thinks can soon become cash. The real figure is $780,000 + $350,000 = $1,130,000. If Koala stops paying, the bank comes up $270,000 short.\n\nIt would be just as wrong to show Koala's machines at what they would fetch at auction. A new $400,000 machine might bring $250,000 the day after delivery. Koala would report a $150,000 loss for buying equipment that it plans to use for ten years, and investors would think that a sound purchase had been a disaster.",
           "followups": [
-            "What are the two measurement systems?",
-            "What is fair value?",
-            "When are assets written down below cost?"
+            "Why is total assets not what a company would sell for?",
+            "Which items are measured again every period?",
+            "What limit applies to every asset's carrying amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.measurement-attributes.card-plain": 1,
-        "far-conceptual-framework.measurement-attributes.card-example": 1,
-        "far-conceptual-framework.measurement-attributes.card-matters": 1
+        "far-conceptual-framework.measurement-attributes.card-example": 2,
+        "far-conceptual-framework.measurement-attributes.card-matters": 2,
+        "far-conceptual-framework.measurement-attributes.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "a2a45f68524b",
       "answers": [
         {
-          "id": "far-conceptual-framework.four-assumptions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Every set of statements rests on a few things that nobody says out loud. When a balance sheet says \"Building, $200,000\", you quietly accept four of them. The building is the company's, not the owner's. The company will be around to use it, so its cost makes sense. A dollar is a dollar, whatever year it was spent. And the date at the top is only a convenient place to stop and take a picture.\n\nNone of these is perfectly true. Prices do rise, and businesses do fail. But without them, no statement could be prepared at all.",
+          "id": "far-conceptual-framework.four-assumptions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every set of statements depends on these four, though no one states them on the page.\n\n**Economic entity.** The statements describe one economic unit, kept apart from its owners. An owner's personal bill paid by the business is a distribution to the owner, not an expense. The boundary is not always the legal one. A sole proprietorship is separate from its owner for accounting but not in law. A parent and its subsidiaries are separate in law but reported as one.\n\n**Going concern.** The business will last long enough to carry out its commitments. That is why equipment can be shown at cost less depreciation and not at what a rushed sale would bring.\n\n**Monetary unit.** Amounts are in a stable currency, so inflation is ignored. Land bought for $100,000 forty years ago is still $100,000.\n\n**Periodicity.** A business does not really stop on December 31. Cutting its life into years and quarters makes regular reports possible, and it is why adjusting entries and estimates are needed at each cutoff.\n\n**When one fails.** Going concern is the one that is tested in practice. Management evaluates it every period. If liquidation becomes imminent, the assumption is dropped and the basis of accounting changes.\n\n**What does not belong on the list.** Historical cost, matching, revenue recognition, and full disclosure are principles. Accrual is the basis of accounting. An exam question may mix these into its choices, so learn the four assumptions as a closed set.",
           "followups": [
-            "What is a withdrawal by an owner?",
-            "What happens when going concern is in doubt?",
-            "Can an economic entity include several companies?"
+            "When does going concern come into doubt?",
+            "What are the principles of financial reporting?",
+            "How does the accrual basis relate to periodicity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.four-assumptions.card-example.v1",
+          "id": "far-conceptual-framework.four-assumptions.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. has one owner. In its December 31 statements:\n\n- The company paid the owner's $3,000 home electric bill. It is a payment to the owner, not an expense, because the two are separate (**economic entity**).\n- Its shop is shown at cost less depreciation, not at what a rushed sale would bring (**going concern**).\n- The shop cost $200,000 twenty years ago. It is not restated for inflation (**monetary unit**).\n- A two-year service contract is halfway through, so half of the revenue is counted by year-end (**periodicity**).\n\nNobody at Cub decided these one by one. They come with preparing statements at all.",
+          "text": "Logan owns Honey Shop, a sole proprietorship, and prepares statements at December 31, Year 5:\n\n1. **The shop paid Logan's $3,000 home electric bill.** It is a withdrawal that reduces Logan's capital, not an expense (**economic entity**).\n2. **The shop building cost $200,000 in Year 1 and is depreciated over 40 years.** After five years it is carried at $200,000 - $25,000 = $175,000. A rushed sale would bring $120,000, but Logan plans to stay open (**going concern**).\n3. **Prices have risen 20% since Year 1.** The $200,000 cost is not restated (**monetary unit**).\n4. **A two-year delivery contract for $10,000 began on January 1, Year 5.** Half of the service has been provided, so $5,000 is Year 5 revenue (**periodicity**).\n\n**Change one fact.** Suppose Logan had decided in December to close, had approved a plan to sell everything, and nothing was likely to stop it. Going concern would no longer hold. The building would be reported at about what Logan expects to collect, near $120,000, and not at $175,000.",
           "followups": [
-            "What if Cub were about to close?",
-            "How is the $3,000 recorded?",
-            "Does the same apply to a sole proprietorship?"
+            "What if Logan moved a personal van into the business?",
+            "What entry records the $3,000 payment?",
+            "What if Logan were only worried about the shop's future?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.four-assumptions.card-matters.v1",
+          "id": "far-conceptual-framework.four-assumptions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each assumption matters most when it stops holding. Let an owner's personal bills run through the company, and profit looks too low, so someone buying the business would offer too little for it. Go on assuming that the business will survive when it will not, and creditors see machines at $400,000 that would bring $150,000 at auction.\n\nThe stable dollar misleads more slowly. Land bought forty years ago and land bought last month are added together as if the dollars were the same. Readers who remember that will not mistake a small number for a small asset.",
+          "text": "Nobody checks an assumption that everyone takes for granted, so the harm comes when one of them quietly stops being true.\n\n**Economic entity.** Suppose the owner of Kodiak Co. runs $80,000 of personal costs through the company as expenses. Kodiak reports income of $120,000 when it really earned $200,000. A buyer who pays five times earnings offers $600,000 instead of $1,000,000. The owner saved some trouble and lost $400,000.\n\n**Going concern.** Kodiak's supplier sees machines at $400,000 and ships goods on credit. Kodiak is about to close, and the machines will bring $150,000 at auction. Assets are **overstated** by $250,000 for anyone hoping to be paid from them.\n\n**Monetary unit.** This one misleads slowly. Kodiak adds land bought forty years ago for $50,000 to land bought last month for $900,000 and reports $950,000. The older plot may be worth more than the new one. A shareholder who takes the total at face value could accept far too little for the company.\n\nKnowing the four tells a reader where to be careful: check for dealings with owners, look for warnings about survival, and ask how old the numbers are.",
           "followups": [
-            "When does the liquidation basis replace going concern?",
-            "What does periodicity make possible?",
-            "How do consolidated statements reflect the entity assumption?"
+            "What must the notes say about going concern?",
+            "How does consolidation follow from the entity assumption?",
+            "Why does GAAP keep historical cost for land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.four-assumptions.card-plain": 1,
-        "far-conceptual-framework.four-assumptions.card-example": 1,
-        "far-conceptual-framework.four-assumptions.card-matters": 1
+        "far-conceptual-framework.four-assumptions.card-example": 2,
+        "far-conceptual-framework.four-assumptions.card-matters": 2,
+        "far-conceptual-framework.four-assumptions.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "7f0a4ddde034",
       "answers": [
         {
-          "id": "far-conceptual-framework.substantial-doubt-threshold.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management has to ask itself an uncomfortable question: over the year after these statements go out, will we probably run out of money to pay what we owe when it falls due?\n\n\"Probably\" means likely, not just possible. Almost any company could fail in some bad story, and that is not enough. And the signs are weighed together. A lost customer might be survivable, and so might a loan coming due. A lost customer, falling cash, and a loan coming due in the same year may not be.",
+          "id": "far-conceptual-framework.substantial-doubt-threshold.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management asks one question: over the year after these statements go out, will the company probably be unable to pay what it owes when it falls due?\n\n**Probable.** It means likely to occur, the same meaning as in the rules for contingencies. A possible failure is not enough, since almost any company could fail in some bad story.\n\n**In the aggregate.** Signs are weighed together. Losing a customer might be survivable alone, and so might a large loan coming due. Both in one year may not be.\n\n**Obligations as they become due.** The test is about cash and timing, not profit. A company can lose money for years without doubt if it has plenty of cash. A profitable one can fail it if a large debt falls due and it cannot refinance.\n\n**One year after issuance.** The period starts when the statements are issued, or are available to be issued, which is the date for most private companies. It does not start at the balance sheet date.\n\n**Who and when.** Management does it for every annual and interim period, not only when trouble is obvious. Auditors make their own evaluation as well.\n\n**What comes next.** If conditions raise substantial doubt, management looks at whether its plans remove it. Disclosure is required either way, though its content differs.\n\nAn exam question may change one word at a time: \"reasonably possible\" for probable, or \"balance sheet date\" for issuance date.",
           "followups": [
-            "What if management has a plan to fix it?",
-            "What must the notes say?",
-            "Does the look-ahead start at the balance sheet date?"
+            "When do management's plans count?",
+            "What must be disclosed if the doubt remains?",
+            "Does substantial doubt change how assets are measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.substantial-doubt-threshold.card-example.v1",
+          "id": "far-conceptual-framework.substantial-doubt-threshold.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. will issue its statements on March 1, Year 2. It has lost its biggest customer and has $300,000 of cash. It expects to use $50,000 a month, and a $600,000 loan is due on November 1, Year 2.\n\nThe cash runs out in about six months, and the loan falls due after that, well inside the year ahead. It is **probable** that Kodiak cannot pay, so conditions raise substantial doubt. Management must then ask whether its plans would fix it.\n\nPanda Industries also lost money last year, but it has $5 million of cash and no debt due for three years. A loss alone does not create the doubt.",
+          "text": "Kodiak Co. will issue its Year 1 statements on March 1, Year 2. It has just lost its biggest customer.\n\n1. **Period to look at.** March 1, Year 2, to March 1, Year 3.\n2. **Cash.** Kodiak has $300,000 and expects to use $50,000 a month. It runs out in 6 months, around September 1.\n3. **Debts falling due.** A $600,000 loan is due November 1, Year 2, inside the period.\n4. **Conclusion.** With no cash by then and no way to repay, it is **probable** that Kodiak cannot meet its obligations. Conditions raise substantial doubt, and management must consider its plans.\n\n**Change one fact.** Suppose Kodiak had $2,000,000 of cash and everything else were the same. It would use $600,000 over the 12 months and repay the $600,000 loan, leaving $800,000. Losing the customer hurts, and Kodiak may report a loss, but it can pay what falls due. There would be no substantial doubt. Losses are a warning sign, not the test.",
           "followups": [
             "What if the loan were due in Year 4?",
-            "What if Kodiak's owner promised to lend money?",
-            "Are Kodiak's assets written down now?"
+            "What if the bank agreed in writing to extend the loan?",
+            "Would Kodiak write down its assets now?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.substantial-doubt-threshold.card-matters.v2",
+          "id": "far-conceptual-framework.substantial-doubt-threshold.card-matters.v3",
           "preset": "card-matters",
-          "text": "A warning like this has effects of its own. Suppliers may ask for cash, and banks may refuse to renew loans. If it were required whenever failure was merely possible, healthy companies would carry it too, readers would stop noticing, and some businesses would be pushed under by the words alone.\n\nSet the bar too high, and the warning arrives after the damage. A supplier who ships $80,000 of goods on credit, or an employee who turns down another job, needs to know while there is still time to choose. \"Probable within a year\" is meant to sit between the two.",
+          "text": "A going concern warning can hurt the company that gives it, so the bar has to be high enough to mean something and low enough to come in time.\n\n**If \"possible\" were enough.** Suppose Polar Inc. has $5,000,000 of cash and one disappointing year. It would have to publish a warning. Suppliers might ask for cash, and its bank might refuse to renew a loan. A healthy company would be pushed toward the failure it was warning about. Readers would see so many warnings that they would stop noticing the real ones.\n\n**If the warning is missing when it is due.** Suppose Koala Co. will probably run out of cash in five months and says nothing.\n\n- **A supplier** ships $80,000 of goods on 90 days' credit and is never paid.\n- **An investor** buys shares at a price that assumes the business will go on.\n- **An employee** turns down another job.\n\nNone of Koala's reported totals may be wrong. Its machines are properly at cost, and its debts are all listed. What is missing is the sentence that would have told all three to stop and ask. That is why the evaluation is required every period, even when managers would rather not make it.",
           "followups": [
-            "What must the notes say when substantial doubt exists?",
-            "What if management's plans remove the doubt?",
-            "What does available to be issued mean?"
+            "Why does the period start at issuance?",
+            "What if the plans remove the doubt?",
+            "When does a company stop using the going concern basis?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "far-conceptual-framework.substantial-doubt-threshold.card-plain": 1,
-        "far-conceptual-framework.substantial-doubt-threshold.card-example": 1,
-        "far-conceptual-framework.substantial-doubt-threshold.card-matters": 2
+        "far-conceptual-framework.substantial-doubt-threshold.card-example": 2,
+        "far-conceptual-framework.substantial-doubt-threshold.card-matters": 3,
+        "far-conceptual-framework.substantial-doubt-threshold.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "15696a26c2fc",
       "answers": [
         {
-          "id": "far-conceptual-framework.going-concern-look-forward.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Think about who picks up the statements on April 10, Year 2. They want to know whether the company will last through the year ahead of **them**, not a year that began back in January.\n\nSo the clock starts on the day the statements go out. One year from April 10, Year 2, is April 10, Year 3. The loan is due on March 31, Year 3, a few days before that, so it counts. Starting the clock at December 31 would have used up more than three months before anyone could read a word.",
+          "id": "far-conceptual-framework.going-concern-look-forward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The loan is inside the period because the clock starts when the statements go out, on April 10, Year 2, and runs one full year. March 31, Year 3, comes ten days before the end.\n\n**Why the issuance date.** Readers cannot act on the statements until they have them. A year counted from December 31 would be more than three months old when the statements appeared, and readers would be told about less than nine months ahead.\n\n**Two versions of the date.** Companies that file with the SEC, and a few others, use the date the statements are issued. Other companies use the date the statements are available to be issued: complete, in GAAP form, with all approvals obtained.\n\n**What being inside the period means.** The loan must be counted among the obligations that management weighs. It does not prove that there is substantial doubt. A company with enough cash to repay, or a refinancing already in place, may have no problem at all.\n\n**What being outside means.** A loan due May 1, Year 3, would not count in this evaluation. Management evaluates again for the next interim report, and the period moves forward, so the loan would come into view then.\n\n**A different rule nearby.** Whether the loan is a current or noncurrent liability is measured from the balance sheet date. Due 15 months after December 31, Year 1, it is noncurrent, and it is still inside the going concern period. An exam question may use that contrast to tempt you to say \"No\".",
           "followups": [
-            "What if the loan were due May 1, Year 3?",
-            "What if the statements were issued in February?",
-            "What does management do after finding this loan?"
+            "When does an obligation inside the period create substantial doubt?",
+            "Can a plan to refinance the loan be counted?",
+            "How often is this evaluation made?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.going-concern-look-forward.card-example.v1",
+          "id": "far-conceptual-framework.going-concern-look-forward.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. has a June 30, Year 1, year-end and issues its statements on September 15, Year 1. It looks ahead through **September 15, Year 2**.\n\n- A bond due August 1, Year 2, is inside, although it is 13 months after the balance sheet date.\n- A loan due October 1, Year 2, is outside, for now.\n\nWhen Polar issues its next quarterly report on November 10, Year 1, it makes the evaluation again and looks ahead through November 10, Year 2. The October loan is now inside. The window moves forward with every report.",
+          "text": "Polar Inc. has a June 30, Year 1, year-end and issues its statements on September 15, Year 1.\n\n1. **Find the period.** One year from issuance: through **September 15, Year 2**.\n2. **A bond due August 1, Year 2.** It is 13 months after the balance sheet date but before September 15, Year 2, so it is **inside**.\n3. **A loan due October 1, Year 2.** It is after the period ends, so it is **outside** for now.\n4. **Next report.** Polar issues its quarterly statements on November 10, Year 1, and evaluates again. The new period runs through November 10, Year 2, so the October loan is now **inside**.\n\n**Change one fact.** Suppose Polar had been late and issued its annual statements on October 5, Year 1. The period would run through October 5, Year 2, and the October 1 loan would already count in the annual report. A company cannot shorten the period by delaying. The later the statements come out, the further ahead management must look.",
           "followups": [
-            "What if Polar delayed issuing its statements?",
-            "Does falling inside the period mean substantial doubt?",
-            "Can Polar's plans to refinance the bond count?"
+            "Would the bond be a current liability at June 30, Year 1?",
+            "What if Polar had enough cash to repay the bond?",
+            "What date applies if Polar is a private company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.going-concern-look-forward.card-matters.v2",
+          "id": "far-conceptual-framework.going-concern-look-forward.card-matters.v3",
           "preset": "card-matters",
-          "text": "Counting from the balance sheet date would end the window on December 31, Year 2, and miss the loan. No warning would be given, and a supplier extending credit would not know a large payment is less than a year away.",
+          "text": "The starting date decides which debts readers are warned about. Start too early, and the most dangerous one can fall just past the end.\n\nSuppose Grizzly Inc. has a December 31, Year 1, year-end and issues its statements on March 20, Year 2. A $3,000,000 loan is due on February 15, Year 3. Grizzly will probably not be able to repay it, and it has no approved plan. Its controller counts one year from the balance sheet date and stops at December 31, Year 2.\n\n- **The controller's answer:** no obligation is a problem, so there is nothing to disclose.\n- **The right answer:** the period runs to March 20, Year 3, the loan is inside, and the notes must state that there is substantial doubt.\n\nThe amounts on the balance sheet are the same in both versions. Only the warning is missing. A supplier reads the statements in April and signs a contract to deliver $400,000 of parts through the winter, paid each quarter. Grizzly fails in February, and the last deliveries are never paid for. The supplier had read the report carefully. It just did not say that a loan Grizzly could not repay was ten months away.",
           "followups": [
-            "What makes a doubt substantial?",
-            "When do management's plans remove the doubt?",
-            "Is the evaluation made for interim reports?"
+            "What does available to be issued mean?",
+            "What must management disclose if its plans fail?",
+            "Does the warning change the balance sheet amounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.going-concern-look-forward.card-plain": 1,
-        "far-conceptual-framework.going-concern-look-forward.card-example": 1,
-        "far-conceptual-framework.going-concern-look-forward.card-matters": 2
+        "far-conceptual-framework.going-concern-look-forward.card-example": 2,
+        "far-conceptual-framework.going-concern-look-forward.card-matters": 3,
+        "far-conceptual-framework.going-concern-look-forward.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "5c33b4c4cb71",
       "answers": [
         {
-          "id": "far-conceptual-framework.management-plans-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Say you cannot make next month's rent and tell your landlord, \"I'll sell my bike.\" Two questions follow. Are you really going to sell it, with a buyer and a price? And would the money cover the rent? If either answer is no, the landlord is right to worry.\n\nA company's rescue plan is judged in the same way. It has to be likely to happen, which usually means that the people in charge have already approved it. And it has to be big enough to solve the problem. A good idea nobody has approved is only a hope.",
+          "id": "far-conceptual-framework.management-plans-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A plan removes the doubt only if it will probably happen and will probably work. Both tests must be met at the probable level, and a plan that fails either one is ignored.\n\n**Test 1: effectively implemented.** Will the company be able to carry it out within one year of issuance? Generally, management or the board, whoever has the authority, must have approved the plan before the statements are issued. Some plans also depend on outsiders. A stock sale needs investors, and a refinancing needs a bank. If they have not committed, the company cannot say that the plan will probably happen.\n\n**Test 2: mitigate the conditions.** Is it enough, and in time? Saving $50,000 does not solve a $2,000,000 shortfall. Selling a building in 18 months does not pay a loan due in six.\n\n**What follows.**\n\n- **Both tests met:** the doubt is alleviated. The notes still describe the conditions and the plans that removed the doubt.\n- **Either test failed:** the doubt remains. The notes must also state that there is substantial doubt about the company's ability to continue as a going concern.\n\n**The order matters.** Management first decides whether conditions raise substantial doubt without looking at its plans. Only then does it consider them. So a company with an excellent plan still has something to disclose, and that is the point exam questions may test.",
           "followups": [
-            "What is disclosed if the plans pass?",
-            "What is disclosed if the plans fail?",
-            "Who has to approve the plan?"
+            "What conditions raise substantial doubt in the first place?",
+            "Does failing the tests change the basis of accounting?",
+            "How far ahead must management look?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.management-plans-test.card-example.v1",
+          "id": "far-conceptual-framework.management-plans-test.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. expects to be $2 million short when a loan falls due. It has three plans:\n\n- Sell a warehouse for $2.5 million. The board has approved it and a buyer has signed. **Passes both tests.**\n- Sell new stock. The board has not voted, and no investor has committed. **Fails the first.**\n- Cut travel, saving $50,000. It is approved and will happen, but it hardly dents the problem. **Fails the second.**\n\nThe warehouse sale is enough, so the doubt is alleviated. The notes still describe the shortfall and the plan, but they do not have to say that substantial doubt exists.",
+          "text": "Koala Co. will be $2,000,000 short when a loan falls due in eight months. It lists three plans:\n\n1. **Sell a warehouse for $2,500,000.** The board has approved it, a buyer has signed, and the sale closes in four months. It will probably happen, and it covers the shortfall. **Passes both tests.**\n2. **Sell new stock for $3,000,000.** The board has not voted, and no investor has committed. The amount would be enough, but there is no basis for saying it will happen. **Fails the first test.**\n3. **Cut travel by $50,000.** It is approved and will happen. It covers 2.5% of the shortfall. **Fails the second test.**\n\nThe warehouse sale is enough, so the doubt is alleviated. The notes describe the shortfall and the sale, without stating that substantial doubt exists.\n\n**Change one fact.** Suppose the warehouse sale would close in 11 months. The money would still come within the year, but three months after the loan is due. The plan would not prevent the default, so it would fail the second test, and the notes would have to state that there is substantial doubt.",
           "followups": [
-            "What if the warehouse sale closes after two years?",
-            "What if only the stock sale were planned?",
-            "Could several small plans together be enough?"
+            "What if several small plans together covered $2,000,000?",
+            "What if the lender agreed in writing to extend the loan?",
+            "Would Koala need to disclose anything without the shortfall?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.management-plans-test.card-matters.v1",
+          "id": "far-conceptual-framework.management-plans-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "Managers in trouble nearly always believe that something will turn up. If belief were enough, every company on the edge would have a plan and no reader would ever be warned. A bank could renew a loan because of a stock sale that never had a single buyer.\n\nThe two tests change what gets published. If the plans pass, the notes describe the problem and how it is being solved. If they fail, the notes must say in plain terms that there is substantial doubt. For lenders and suppliers, those are very different messages about whether they will be paid.",
+          "text": "Managers in trouble nearly always believe that something will turn up. The two tests replace belief with evidence, and so readers can rely on what the notes say.\n\nSuppose Panda Industries needs $5,000,000 within the year. Its chief executive is sure that a stock sale will raise it, but the board has not approved the sale, and no investor has agreed to buy. Panda tells readers that its plan alleviates the doubt.\n\n- **What the notes should say:** there is substantial doubt about Panda's ability to continue as a going concern.\n- **What they say:** the company has a plan.\n\nA bank reading the second version renews a $1,000,000 credit line that it would have closed. The stock sale never happens, Panda fails, and the bank is one of many creditors sharing what is left. The amounts on the balance sheet were right all along.\n\nThe tests are fair to companies with real solutions too. A firm with a signed refinancing does not have to publish the harshest sentence in financial reporting, which might scare away customers for a problem that has been solved. Its notes explain the problem and the solution, and readers can judge both.",
           "followups": [
-            "How likely must the plan's success be?",
-            "Does substantial doubt change the asset values?",
-            "What conditions raise substantial doubt?"
+            "Why must a plan usually be approved before issuance?",
+            "What must be disclosed even when the plans work?",
+            "What does probable mean in this test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.management-plans-test.card-plain": 1,
-        "far-conceptual-framework.management-plans-test.card-example": 1,
-        "far-conceptual-framework.management-plans-test.card-matters": 1
+        "far-conceptual-framework.management-plans-test.card-example": 2,
+        "far-conceptual-framework.management-plans-test.card-matters": 2,
+        "far-conceptual-framework.management-plans-test.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "f082cdec8d80",
       "answers": [
         {
-          "id": "far-conceptual-framework.liquidation-basis-trigger.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A doctor's warning is not a death certificate. Substantial doubt is the warning: the company may not make it. But it is still open, its machines are still running, and it may yet recover. Reporting what everything would bring in a closing-down sale would describe something that has not happened.\n\nSo the numbers stay as they are, and the warning goes in the notes. Only when the end is really at hand, and liquidation is imminent, do the statements change over to what the assets will bring and what will have to be paid.",
+          "id": "far-conceptual-framework.liquidation-basis-trigger.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Substantial doubt is a warning about what will probably happen. Liquidation is something that is happening. The basis of accounting changes only for the second.\n\n**Under substantial doubt.** The company is still operating and may recover. Equipment is still being used, so cost less depreciation still describes it. The doubt appears in the notes, and the amounts on the balance sheet stay as GAAP normally requires them.\n\n**When liquidation is imminent.** Either of two events does it:\n\n- A plan to liquidate has been approved by those with the authority, and it is only remotely likely that others will block it or that the company will come back.\n- Outsiders impose a plan, such as a forced bankruptcy, and there is only a remote chance of recovery.\n\n**What changes then.** Assets are shown at the cash the company expects to collect, and the statements include the costs it expects to pay while it winds up. Readers now want to know how much will be left to share out.\n\n**Bankruptcy is not always liquidation.** A company that enters bankruptcy to reorganize and carry on is not liquidating, so it stays on the going concern basis.\n\n**Normal impairment rules still apply.** Doubt about the future can be a sign that assets are impaired, and those tests have their own rules. That is a write-down within the going concern basis, not a change to the liquidation basis.\n\nOn the exam, \"substantial doubt\", \"recurring losses\", and \"loan default\" do not change the basis. Look for \"imminent\" or an approved plan to liquidate.",
           "followups": [
-            "What does the going concern basis assume?",
-            "What must the notes say about the doubt?",
-            "Can a company recover from substantial doubt?"
+            "What must the notes say when substantial doubt exists?",
+            "Why does going concern justify reporting at cost?",
+            "How do management's plans affect the disclosure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.liquidation-basis-trigger.card-example.v1",
+          "id": "far-conceptual-framework.liquidation-basis-trigger.card-example.v2",
           "preset": "card-example",
-          "text": "In March, Cub Co. issues statements that disclose substantial doubt. Its equipment is shown at $400,000, cost less depreciation, although a quick sale would bring about $150,000. That is right, because Cub is still using the equipment and trying to survive.\n\nIn September the owners approve a plan to close the business and sell everything, and nothing is likely to stop it. **Liquidation is now imminent**, so Cub changes to the liquidation basis. From then on the equipment is reported at the $150,000 or so that Cub expects to collect.",
+          "text": "Panda Industries has equipment carried at $400,000, cost less depreciation. A quick sale would bring about $150,000.\n\n1. **March.** Panda issues statements that disclose substantial doubt. It is still using the equipment and looking for a lender. The equipment stays at **$400,000**, and the warning is in the notes.\n2. **September.** The owners approve a plan to close the business and sell everything. Nobody is likely to block it, and there is little chance of a rescue. **Liquidation is imminent**, so Panda changes to the liquidation basis.\n3. **From September on.** The equipment is reported at about **$150,000**, the cash Panda expects to collect.\n\n**Change one fact.** Suppose that in September Panda had filed for bankruptcy to reorganize its debts, planning to keep running. It would be in deeper trouble than in March, but it would not be liquidating. It would stay on the going concern basis, with the equipment at cost less depreciation, unless an impairment test required a write-down.",
           "followups": [
-            "What if a lender had agreed to rescue Cub?",
+            "What if a lender had rescued Panda in August?",
             "Why is cost the right basis in March?",
-            "Could doubt alone have changed the $400,000?"
+            "Which costs would Panda add in September?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.liquidation-basis-trigger.card-matters.v1",
+          "id": "far-conceptual-framework.liquidation-basis-trigger.card-matters.v2",
           "preset": "card-matters",
-          "text": "Switch too soon, and a struggling company marks its assets down to auction prices. Its equity might vanish on paper, lenders might call their loans, and a business that could have recovered is finished off by its own accounting.\n\nSwitch too late, and creditors see $400,000 of equipment when they will be sharing $150,000. There is a lesson for readers here too. While there is only doubt, the balance sheet looks quite ordinary, and the warning is in the notes. Anyone who reads just the numbers will miss the most important fact about the company.",
+          "text": "The two kinds of statements answer different questions: how is this business doing, and how much will be left? Giving the wrong answer at the wrong time can hurt the company or its creditors.\n\n**Too soon.** Suppose Grizzly Inc. has assets carried at $2,000,000, debts of $1,200,000, and substantial doubt about its future. If it marked its assets to auction prices of $700,000, its equity would go from $800,000 to a deficit of $500,000. Its loans might require positive equity, so its banks could demand repayment. A company that was close to finding a buyer would be finished by its own balance sheet.\n\n**Too late.** Suppose instead that Grizzly's owners have voted to close and it still reports $2,000,000. Assets are **overstated** by $1,300,000 for creditors, who expect to be paid in full. In fact they will share $700,000, about 58 cents for each dollar owed. A supplier might turn down a settlement at 65 cents that it should have taken.\n\nFor readers, the time in between is the one to watch. While there is only doubt, the balance sheet looks ordinary, and the most important fact about the company is in the notes.",
           "followups": [
             "When does substantial doubt exist?",
-            "How do management's plans affect the disclosure?",
-            "Which assumption does the liquidation basis abandon?"
+            "Which assumption stops applying in liquidation?",
+            "Does bankruptcy always mean liquidation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.liquidation-basis-trigger.card-plain": 1,
-        "far-conceptual-framework.liquidation-basis-trigger.card-example": 1,
-        "far-conceptual-framework.liquidation-basis-trigger.card-matters": 1
+        "far-conceptual-framework.liquidation-basis-trigger.card-example": 2,
+        "far-conceptual-framework.liquidation-basis-trigger.card-matters": 2,
+        "far-conceptual-framework.liquidation-basis-trigger.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "c83aef90b6ab",
       "answers": [
         {
-          "id": "far-conceptual-framework.expense-recognition-approaches.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When does a cost become an expense? Work through three questions.\n\nCan I tie it to a particular sale? The cost of a shirt goes with the sale of that shirt. If not, does it help for several years? A delivery van does, but nobody can say which delivery used up which part of it, so spread the cost in some sensible, regular way. If it does neither, or there is no fair way to spread it, charge it now. The boss's salary supports everything and nothing in particular, so it is this year's expense.",
+          "id": "far-conceptual-framework.expense-recognition-approaches.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The aim is to show the cost of earning each period's revenue. The approach depends on how closely a cost can be tied to that revenue, so try them in this order.\n\n**1. Direct association.** The cost belongs to a particular sale. The cost of a shirt becomes an expense when that shirt is sold, and not when it is bought or paid for. Sales commissions are another example.\n\n**2. Systematic and rational allocation.** The cost helps for several periods, but no one can say which sale used up which part. A van is used for thousands of deliveries, so its cost is spread in a regular way over its life. Depreciation, amortization of a patent, and prepaid insurance work like this.\n\n**3. Immediate recognition.** The cost has no future benefit that can be identified, or there is no reasonable way to allocate it. The CEO's salary supports the whole business and no sale in particular. Advertising may bring in customers for years, but nobody can measure how many or when.\n\n**What does not decide it.** When cash is paid. Under the accrual basis, a salary earned in December and paid in January is a December expense.\n\n**The trap.** Management may hope for future benefits from advertising or training. Hope is not enough to use approach 2. Another trap is to call depreciation \"direct association\". It is linked to revenue only through the passage of time or use, so it is allocation.",
           "followups": [
-            "What is the matching principle?",
-            "Which approach covers amortization of a patent?",
-            "How does the cash basis treat these costs?"
+            "When is revenue recognized under ASC 606?",
+            "How do I convert cash paid into accrual expense?",
+            "Is depreciation meant to show an asset's value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.expense-recognition-approaches.card-example.v1",
+          "id": "far-conceptual-framework.expense-recognition-approaches.card-example.v2",
           "preset": "card-example",
-          "text": "In Year 1, Bear Co. spends $68,000:\n\n- $10,000 on 1,000 units of goods, of which it sells 600\n- $50,000 on a van that will last five years, with no salvage value\n- $8,000 on radio advertising\n\nIts expenses are:\n\n- Goods sold: 600 × $10 = $6,000 (direct association)\n- Van: $50,000 ÷ 5 = $10,000 (allocation)\n- Advertising: $8,000 (immediate)\n\nThe total is **$24,000**. The other $44,000 is still on the balance sheet, as 400 units of inventory worth $4,000 and a van carried at $40,000.",
+          "text": "In Year 1, Bear Co. spends $68,000: $10,000 on 1,000 units of goods, $50,000 on a van with a five-year life and no salvage value, and $8,000 on radio advertising. It sells 600 units. It bought the van on January 1.\n\n1. **Goods: direct association.** Only the units sold are an expense: 600 × $10 = **$6,000**.\n2. **Van: allocation.** $50,000 ÷ 5 years = **$10,000**.\n3. **Advertising: immediate recognition.** All **$8,000**.\n4. **Total expense.** $6,000 + $10,000 + $8,000 = **$24,000**.\n5. **What is left.** $68,000 - $24,000 = $44,000 on the balance sheet: $4,000 of inventory and a van at $40,000.\n\n**Change one fact.** Suppose Bear had sold all 1,000 units. Cost of goods sold would be $10,000, and total expense $28,000. The van and the advertising would not change, because neither depends on how many units are sold. Only the directly associated cost moves with sales.",
           "followups": [
             "When do the other 400 units become an expense?",
-            "What if the advertising runs next year?",
-            "Why not spread the advertising over several years?"
+            "What if Bear had bought the van on July 1?",
+            "What would expense be on the cash basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-conceptual-framework.expense-recognition-approaches.card-matters.v1",
+          "id": "far-conceptual-framework.expense-recognition-approaches.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wrong choice moves profit from one year to another. Charge a $50,000 van at once, and Year 1 looks terrible while the next four years seem to get their deliveries for free. An owner might cancel a sound expansion after seeing that first year.\n\nSpreading costs that should go now is the more tempting mistake. A company that treats $500,000 of advertising as an \"asset\" reports higher income today and holds something it could never sell or pin down. Investors believe that the campaign has paid off, when all that has happened is that its cost has been put off.",
+          "text": "Choosing the wrong approach does not change total cost over the years. It changes which year looks good, and people make decisions one year at a time.\n\nSuppose Polar Inc. earns $300,000 before the cost of a $500,000 advertising campaign. Management calls the campaign an asset and spreads it over five years, $100,000 a year.\n\n- **Reported Year 1 income:** $300,000 - $100,000 = $200,000.\n- **Correct Year 1 income:** $300,000 - $500,000 = a **$200,000 loss**.\n- **Assets** are **overstated** by $400,000, for something that Polar could not sell and nobody could measure.\n\nA bank lends on the strength of the profit. If the campaign fails, Polar has to write off what is left, and the bank learns that Year 1 had been a loss.\n\nThe opposite mistake harms sound plans. If Polar charged a $500,000 machine with a ten-year life to expense at once, the first year would show a large loss and the next nine would seem to get their production for free. A board looking at that first year might cancel an expansion that was working, and then praise later managers for profits that the machine had made possible.",
           "followups": [
-            "How do accrual and cash basis expenses differ?",
-            "Is depreciation a way of valuing an asset?",
-            "When is revenue recognized?"
+            "What is the matching principle?",
+            "How does the accrual basis differ from the cash basis?",
+            "What makes a cost an asset instead of an expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.expense-recognition-approaches.card-plain": 1,
-        "far-conceptual-framework.expense-recognition-approaches.card-example": 1,
-        "far-conceptual-framework.expense-recognition-approaches.card-matters": 1
+        "far-conceptual-framework.expense-recognition-approaches.card-example": 2,
+        "far-conceptual-framework.expense-recognition-approaches.card-matters": 2,
+        "far-conceptual-framework.expense-recognition-approaches.card-detail": 1
       }
     }
   ]

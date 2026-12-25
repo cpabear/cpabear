@@ -6,37 +6,37 @@
       "hash": "00d53f503b45",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A public company tells the market how it did three times a year between its annual reports. Auditing each of those quarters would take so long that the news would be stale. Letting them out with no outside look at all would invite trouble.\n\nThe rule settles in the middle. An independent accountant takes a lighter look, called a review, and does so before the numbers go out, not afterward. The company marks the statements \"unaudited\", which is true: a review is mostly questions and comparisons, not testing.\n\nSo \"unaudited\" on a 10-Q does not mean that nobody outside has looked.",
+          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The SEC requires an outside look at each quarter, but a lighter one than an audit. A public company files a Form 10-Q for each of its first three quarters. Auditing every one would take so long that the news would be old by the time it arrived. Releasing the figures with no outside look would leave investors unprotected for most of the year.\n\nThe rule has three parts.\n\n- **What work.** A review of the interim financial statements under PCAOB AS 4105. The accountant compares the figures with other periods and expectations, asks management about them, reads minutes, and obtains written representations. It gives limited assurance, not an opinion.\n- **By whom.** An independent accountant, under SEC and PCAOB independence rules. In practice this is the firm that audits the annual statements.\n- **When.** **Before filing.** A review finished after investors have the numbers cannot protect them.\n\nThe statements in a 10-Q are condensed and labeled **unaudited**. The label is accurate, because a review is not an audit. It does not mean that nobody outside the company has looked.\n\nThe review covers the interim financial statements, not the whole filing. The accountant reads the rest, such as management's discussion and analysis, for material inconsistencies but gives no assurance on it.\n\nOn the exam, watch for two wrong choices: that the interim statements must be **audited**, and that they need **no** outside work because they are marked unaudited.",
           "followups": [
-            "What does the accountant do in the review?",
-            "Does the review report have to be filed?",
-            "Which PCAOB standard covers the review?"
+            "Does the review report have to be filed with the 10-Q?",
+            "Which standard covers interim reviews for private companies?",
+            "How does the accountant treat an inconsistency in the MD&A?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company, and its first-quarter 10-Q is due in the middle of May. On May 6 its accountant is still waiting for Polar to explain why margins jumped. The CFO suggests filing now and finishing the review next week.\n\nThat does not work. The interim statements have to be **reviewed before the filing**, so the open question must be cleared up first. The accountant asks its questions, reads the contract behind the margin jump, and finishes on May 9. Polar files on May 10, with the statements labeled unaudited.\n\nThe accountant sent out no confirmations and counted no inventory. None was needed for a review.",
+          "text": "Polar Inc. is a public company, and its first-quarter Form 10-Q is due in mid-May. On May 6 the accountant is still waiting to hear why gross margin rose from 35% to 44%. The CFO suggests filing now and finishing the review next week.\n\n1. **Can Polar file?** No. The interim statements must be reviewed before the filing, and the review has an open question.\n2. **What happens next?** Management explains that a new contract has higher prices. The accountant reads the contract, finds that the explanation fits, and completes the review on May 9.\n3. **What does Polar file?** On May 10 it files the 10-Q, with the statements labeled unaudited.\n\nThe accountant sent no confirmations and counted no inventory, because a review does not call for them.\n\n**Change one fact.** Polar is a private company that sends quarterly statements to its bank. The SEC rule no longer applies. A review happens only if Polar or its bank wants one, and the auditor would follow AU-C 930.",
           "followups": [
-            "What if the accountant cannot finish the review?",
-            "Would Polar have to include the review report?",
-            "Do private companies face the same rule?"
+            "What if Polar's management refused to explain the margin?",
+            "Would Polar's 10-Q have to mention the review?",
+            "Why might a bank ask a private company for quarterly reviews?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters.v2",
+          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters.v3",
           "preset": "card-matters",
-          "text": "Stock prices move within minutes of a quarterly report. If a company booked $20 million of fake sales in its first quarter and nobody outside looked until the year-end audit, people would have bought shares at the wrong price for months. A correction in February does not give them their money back.\n\nReviewing first puts a knowledgeable outsider between the draft and the market. It also changes the year-end conversation. A disputed accounting method comes up in April, when it can still be fixed quietly, rather than after three quarters have been reported on it.",
+          "text": "Share prices react to quarterly results within minutes. If nobody outside looked at those results until the annual audit, a mistake in the first quarter could mislead investors for most of a year.\n\nSuppose Grizzly Inc. records $20,000,000 of first-quarter sales on goods that customers have not agreed to buy.\n\n- **With no review,** the figure goes out in May. Investors buy at the higher price. The annual audit finds the problem in February, and Grizzly restates three quarters. Those who bought in May and sold in January at a lower price do not get their money back.\n- **With a review first,** the accountant sees receivables jump while cash collections stay flat. It asks why, does not accept an answer that conflicts with what it knows, and reads the contracts. The sales come out before anyone has relied on them.\n\nA review can miss things, because it does little checking with outsiders. But it puts someone who knows the company between the draft and the market.\n\nIt also helps the company. A disagreement over an accounting method comes up in April, when only one quarter is affected. Without the review, it would come up at year-end, after three quarters had been published on the wrong basis.",
           "followups": [
-            "How do quarterly reviews affect the annual audit?",
-            "Can a review miss a material misstatement?",
-            "What happens if an error is found after filing?"
+            "How do quarterly reviews feed into the annual audit?",
+            "What kinds of misstatements can a review miss?",
+            "What does the accountant do when an explanation does not fit?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "aud-review-of-interim-financial-information.form-10-q-review-timing.card-plain": 1,
-        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-example": 1,
-        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters": 2
+        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-example": 2,
+        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters": 3,
+        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "2cfc62f8bf5d",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.assurance-and-conclusion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Compare two answers to \"Is this restaurant any good?\" One person says, \"Yes, it is excellent.\" Another says, \"I looked in, and I didn't notice anything wrong.\" The second is useful, but it commits to less.\n\nA review report is the second kind of answer. The auditor asked questions and compared numbers. It did not dig for proof, so it cannot say that the statements are right. It can say that nothing it saw calls for a significant change.\n\nThat is why the sentence is built around \"not aware of\". It describes the limits of what the auditor knows, not the quality of the numbers.",
+          "id": "aud-review-of-interim-financial-information.assurance-and-conclusion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The wording matches the work. The auditor compared numbers and asked questions, and it did not gather the evidence that would show that the statements are right. So the conclusion is about the auditor's own knowledge: we are **not aware** of anything that needs a material change. This is often called negative assurance.\n\nCompare the two reports:\n\n| | Audit | Interim review |\n|---|---|---|\n| Assurance | Reasonable | Limited |\n| What is expressed | An opinion | A conclusion |\n| Key words | \"Present fairly, in all material respects\" | \"Not aware of any material modifications\" |\n\n**\"Material modifications\"** means changes that the statements would need in order to follow the framework, such as GAAP. Small errors do not matter to the conclusion.\n\n**The conclusion is not empty.** The auditor must have a basis for it. If something suggests that the information is wrong, the auditor makes more inquiries or performs other procedures until it can say whether a material change is needed. It cannot stay \"not aware\" by looking away.\n\n**The review is not designed to find every material misstatement.** The report makes this clear by saying that a review is substantially less in scope than an audit.\n\nOn the exam, any choice that says the interim information is \"presented fairly\", or that the auditor gives an \"opinion\", describes an audit. \"Reasonable assurance\" in a review report is also wrong. So is \"no assurance\", which describes other services, such as a compilation.",
           "followups": [
-            "How does an audit report word its opinion?",
-            "What does \"material modifications\" mean here?",
-            "What if the auditor is aware of a problem?"
+            "What procedures support this conclusion?",
+            "How does the wording change when there is a departure?",
+            "When does the auditor issue no report at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.assurance-and-conclusion.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.assurance-and-conclusion.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, gives its bank reviewed statements for the June quarter. The auditor compares them with last year's, asks the controller about the changes, and finds nothing that does not fit.\n\nIt writes: \"Based on our review, we are **not aware of any material modifications** that should be made to the accompanying interim financial information for it to be in accordance with accounting principles generally accepted in the United States of America.\"\n\nThe loan officer asks whether that means that the quarter was \"presented fairly\". It does not. Those words belong to an audit opinion, and nobody has done the work that would support them for this quarter.",
+          "text": "Kodiak Co., a private company, gives its bank reviewed statements for the June quarter. The auditor compares the figures with the same quarter last year and with the budget, asks the controller about the changes, and finds nothing that does not fit.\n\nIt concludes: \"Based on our review, we are **not aware of any material modifications** that should be made to the accompanying interim financial information for it to be in accordance with accounting principles generally accepted in the United States of America.\"\n\nThe loan officer asks, \"So the quarter is presented fairly?\" The auditor cannot say that. No customer was asked to confirm a balance, and nobody watched an inventory count.\n\n**Change one fact.** The auditor learns that Kodiak left out a $400,000 accrual that is material to the quarter. If Kodiak records it, the same conclusion can be given on the corrected statements. If Kodiak refuses, the auditor is now aware of a material modification, so the plain sentence would be untrue and the report has to be modified.",
           "followups": [
-            "What would the auditor do differently in an audit?",
-            "Could the bank ask for an audit of the quarter?",
-            "What else must the review report say?"
+            "What would the modified report say about the accrual?",
+            "What could Kodiak's bank ask for if it wants more?",
+            "What else must the review report include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.assurance-and-conclusion.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.assurance-and-conclusion.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender who mistakes limited assurance for an opinion takes on risk without knowing it. Suppose that receivables include $900,000 from a customer who has disputed the bill. An audit would likely have written to that customer. A review asks the controller, who may not mention it. The lender advances money against the $900,000 and finds out later.\n\nThe cautious wording is the warning label. If an auditor softened it to \"the statements appear fair\", it would be promising audit-level comfort for a fraction of the work, and it could be held to that promise when the loan went bad.",
+          "text": "The cautious wording works like a warning label. It tells readers how much of the risk is still theirs.\n\nSuppose Koala Co. gives a lender reviewed statements for the September quarter. Receivables include $900,000 from a customer who has refused to pay because the goods were faulty.\n\n- In an audit, the auditor would probably have written to that customer, and the dispute would have come out.\n- In the review, the auditor asks the controller about collections. The controller says that everything is on track and does not mention the dispute. Nothing in the comparisons looks odd.\n- The report says that the auditor is not aware of any material modifications. That is true.\n\nA lender who reads this as \"the auditor checked the receivables\" advances 80% of the balance, or $900,000 × 80% = $720,000, on money that may never arrive. A lender who understands limited assurance asks for an aging or calls the largest customers.\n\nIf the auditor had written \"the statements appear fair\", it would have promised the comfort of an audit for a fraction of the work. The lender would have been misled by the wording itself, and the auditor would be answering for a promise it had no evidence to support.",
           "followups": [
-            "Which misstatements is a review likely to miss?",
-            "What does the report say about its scope?",
-            "Why choose a review over an audit?"
+            "Why would a lender accept a review rather than an audit?",
+            "What makes an answer from the controller unacceptable?",
+            "How does the report describe its own scope?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.assurance-and-conclusion.card-plain": 1,
-        "aud-review-of-interim-financial-information.assurance-and-conclusion.card-example": 1,
-        "aud-review-of-interim-financial-information.assurance-and-conclusion.card-matters": 1
+        "aud-review-of-interim-financial-information.assurance-and-conclusion.card-example": 2,
+        "aud-review-of-interim-financial-information.assurance-and-conclusion.card-matters": 2,
+        "aud-review-of-interim-financial-information.assurance-and-conclusion.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "921d04432fcb",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.main-procedures.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A review mainly looks for odd numbers and asks people why.\n\nThe auditor compares results with earlier periods and the budget, then asks management about surprises and about events numbers may miss, such as lawsuits. It generally does not confirm with outsiders or count inventory. Those costly steps belong to an audit.",
+          "id": "aud-review-of-interim-financial-information.main-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two procedures work as a pair. The comparisons show what is odd, and the questions find out why.\n\n**Analytical procedures.** The auditor compares the quarter with the same quarter last year, with the quarter just before it, and with budgets or forecasts. It also looks at relationships that should hold, such as gross margin or payroll expense for each employee. Unexpected results are followed up.\n\n**Inquiries.** The auditor asks the people responsible for financial and accounting matters. Some questions come from the comparisons. Others cover things that numbers may not show: changes in accounting policies, unusual or related party transactions, lawsuits, events after the quarter, going concern, and known or suspected fraud.\n\nOther steps support these two. The auditor reads minutes, agrees the information to the accounting records, obtains reports from other auditors who reviewed significant components, and obtains written representations.\n\nWhat is generally **missing** is evidence from outside the entity or from direct inspection: confirming receivables, watching an inventory count, examining suppliers' invoices. Those take time and belong to an audit.\n\n\"Generally\" matters. If the auditor learns something that makes it believe the information may be materially wrong, it does more, and that may include reading a contract or a lawyer's letter. The extra work is aimed at the problem and does not turn the review into an audit.\n\nOn the exam, confirming receivables or testing controls is the wrong answer to \"which procedure is ordinarily performed in a review?\"",
           "followups": [
-            "What else is done besides these two?",
-            "Which comparisons does the auditor make?",
-            "When does the auditor go beyond the usual procedures?"
+            "Must the auditor corroborate management's answers?",
+            "What does the auditor need to know before choosing procedures?",
+            "What happens if management will not answer key questions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.main-procedures.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.main-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s third-quarter sales rose 4%, but its advertising expense fell from $600,000 to $150,000 compared with the same quarter last year. The comparison is the **analytical procedure**, and it turns up something odd.\n\nSo the auditor makes an **inquiry**. The marketing director says that the big campaign moved to the fourth quarter this year. The budget shows the same shift, and the board minutes from June mention it. The answer fits what the auditor already sees, and it stops there.\n\nIn an audit, it might also have looked at the agency's invoices, or asked the agency to confirm what Koala owes it.",
+          "text": "Koala Co.'s third-quarter sales rose 4%, but advertising expense fell from $600,000 in the same quarter last year to $150,000.\n\n1. **Analytical procedure.** The comparison shows a drop of $600,000 - $150,000 = $450,000, or 75%, while sales went up. That is not what the auditor expected.\n2. **Inquiry.** The marketing director says that the big campaign moved to the fourth quarter this year.\n3. **Does it fit?** The approved budget shows the same shift, and the June board minutes mention it. The answer is consistent, so the auditor accepts it.\n\nIn an audit, the auditor might also have examined the agency's invoices or asked the agency to confirm what Koala owes. Neither is needed here.\n\n**Change one fact.** The budget shows the campaign in the third quarter, and the auditor has seen the advertisements running since August. The answer no longer fits. The auditor now asks further and may read the agency contract, because $450,000 of expense may have been left out of the quarter.",
           "followups": [
-            "What if the budget had shown no shift?",
-            "Why does the auditor read board minutes?",
-            "Does management have to sign representations?"
+            "Which periods does the auditor compare with the quarter?",
+            "Why does the auditor read the board minutes?",
+            "What if Koala refuses to record the missing expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.main-procedures.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.main-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Knowing what a review leaves out tells you what it can miss. An invented customer whose numbers are smooth and plausible will pass. So will inventory that is not in the warehouse, if the total looks like last quarter's. Neither shows up as an odd trend, and no one checks with an outsider.\n\nThat is a fair trade for speed when everybody understands it. The trouble starts when an auditor skimps even on the two things a review does: accepts a 14-point drop in margin with no question, for example. Then the report on which a bank relies has almost nothing beneath it.",
+          "text": "Knowing which procedures are used tells you what a review is likely to catch and what it can miss.\n\nA review is good at finding figures that **move oddly**. A margin that drops 14 points or receivables that grow three times as fast as sales will stand out and lead to a question.\n\nIt is weak against false figures that **look normal**. Suppose Panda Industries reports $1,200,000 of inventory each quarter, and $500,000 of it was scrapped in the spring without being written off.\n\n- The total looks like the last quarter's, so the comparison raises nothing.\n- The auditor asks about inventory, and the manager says that there are no problems.\n- Nobody goes to the warehouse, because a review does not call for it.\n\nInventory and income are overstated by $500,000. A lender who thinks that a review includes a count lends against goods that are not there.\n\nThat is a fair trade for speed when everyone understands it. The harm comes when someone expects more, or when the auditor does less. Accepting a 14-point fall in margin with no question skips the core of the service. The report would then rest on almost nothing, and the lender would not be able to tell.",
           "followups": [
-            "What makes an analytical result worth a question?",
-            "Can an auditor accept an answer without evidence?",
-            "How does this compare with audit procedures?"
+            "How would an audit have found the scrapped inventory?",
+            "Can what is learned in a review change the annual audit?",
+            "What written statements does management give the auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.main-procedures.card-plain": 2,
-        "aud-review-of-interim-financial-information.main-procedures.card-example": 1,
-        "aud-review-of-interim-financial-information.main-procedures.card-matters": 1
+        "aud-review-of-interim-financial-information.main-procedures.card-example": 2,
+        "aud-review-of-interim-financial-information.main-procedures.card-matters": 2,
+        "aud-review-of-interim-financial-information.main-procedures.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "07306cacdcbb",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The interim reviewer is the company's own auditor. It already knows the company's controls and weak spots, so it keeps that knowledge current and uses it to plan.\n\nA SSARS accountant may never have audited the client. Studying controls would add cost to a modest service, so it is not required.",
+          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference comes from who does the work. An interim review under AU-C 930 is done by the entity's **own annual auditor**. For issuers, AS 4105 is the standard. That auditor already understands the entity and its internal control from the audit, so the standard expects the auditor to use the knowledge and keep it current. \"Updated for changes\" means asking what is new since the audit: a different billing system, a departed manager, a new product.\n\nA review under the **SSARSs** is done by a CPA who is not the entity's auditor. That accountant needs knowledge of the client's industry and business, but is **not required** to understand its internal control. For a private company with no audit, studying controls would add cost to a modest service.\n\n**What the understanding is for.** It tells the interim reviewer which misstatements could occur, and so which comparisons and questions to choose.\n\n**What it is not for.** The auditor does not test whether controls work, and it gives no assurance on them. If a significant deficiency or a material weakness comes to its attention, it still has to communicate it.\n\nBoth services give limited assurance and rest mainly on inquiry and analytical procedures, so an exam question may blur them. Two questions keep them apart. Is the CPA the annual auditor? That points to AU-C 930. Does the engagement require an understanding of internal control? That is true of the interim review only. \"Test the operating effectiveness of controls\" is wrong for both.",
           "followups": [
-            "Why is the annual auditor the one who reviews?",
-            "What if a CPA who is not the auditor reviews?",
-            "What does \"updated for changes\" involve?"
+            "When exactly does AU-C 930 apply?",
+            "What control deficiencies must the auditor communicate?",
+            "Which inquiries cover changes in internal control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor is reviewing the second quarter. From last year's audit it knows that credit notes are approved by one manager. In April, that manager left, and nobody took over the approvals. The auditor updates its understanding and asks extra questions about returns and credits.\n\nAcross town, a CPA firm reviews Cub Co.'s annual statements under the **SSARSs**. Cub has no auditor. The firm compares the figures, asks about unusual items, and gets signed representations. It is **not required** to find out who approves Cub's credit notes.\n\nBoth reports give limited assurance, but only the first reviewer had to look at how the numbers are controlled.",
+          "text": "Two firms are doing reviews this month.\n\n**Grizzly Inc.**, a private company, has its annual auditor review the second quarter under AU-C 930. From last year's audit, the auditor knows that one manager approves every credit memo. The auditor asks what has changed and learns that the manager left in April and was not replaced. The kinds of errors that could occur are now different, so the auditor asks more about returns and compares credits by month.\n\n**Panda Industries**, a private company with no auditor, hires a CPA to review its annual statements under the SSARSs. The accountant compares the figures, asks about unusual items, and obtains signed representations. It is not required to find out who approves Panda's credit memos.\n\nBoth reports give limited assurance.\n\n**Change one fact.** Grizzly hires a different CPA for the quarter, one who does not audit its annual statements. AU-C 930 no longer applies, and that CPA would follow the SSARSs. The requirement to understand internal control falls away with it.",
           "followups": [
-            "Must the auditor report the control gap?",
-            "Could the SSARS accountant look at controls anyway?",
-            "Does the interim review test controls?"
+            "Must Grizzly's auditor report the missing approval to anyone?",
+            "Does either review include tests of controls?",
+            "What would the auditor compare to spot unusual credits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-matters.v2",
           "preset": "card-matters",
-          "text": "Questions are only as good as the knowledge behind them. If a billing system was replaced in May, the errors most likely to occur in June are not the ones that were likely in March. An auditor who never asks about the change will compare totals that look normal and miss sales that were billed twice.\n\nIt also explains a difference that readers rarely see. A lender choosing between reviewed interim statements from the annual auditor and a SSARS review is not buying the same thing twice. One comes from someone who has already been inside the company's controls, and one may not.",
+          "text": "Good questions depend on knowing where errors are likely. An auditor who does not ask how the figures are controlled is left with comparing totals, and totals can look normal when the details are wrong.\n\nSuppose Bear Co. replaced its billing system in May. During the first weeks, some orders were billed twice, for $650,000 in all.\n\n- Bear's second-quarter sales are $650,000 too high. Sales had been expected to grow, so the total does not look strange.\n- An auditor who updates its understanding of controls learns about the new system, asks how the change was tested, and compares the number of invoices with the number of shipments.\n- An auditor who skips that step sees a plausible total and moves on.\n\nIn the second case, income is overstated, and the bank renews a credit line on a quarter that never happened.\n\nThe difference matters to someone buying the service, too. A lender might think that reviewed statements are all alike. An interim review by the annual auditor draws on an understanding of the company's controls. A review under the SSARSs may not. Both are useful, but they do not start from the same knowledge, and the lender may want to ask which one it is getting.",
           "followups": [
-            "What control changes should the auditor ask about?",
-            "When does AU-C 930 apply?",
-            "Does a review give assurance on controls?"
+            "What makes the annual auditor suited to interim reviews?",
+            "What other changes should the auditor ask about?",
+            "Does the review report say anything about internal control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-plain": 2,
-        "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-example": 1,
-        "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-matters": 1
+        "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-example": 2,
+        "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-matters": 2,
+        "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "e5037e701201",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.corroborating-inquiries.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a friend says that he is late because the bridge was closed, you do not call the highway office. But if you just drove over that bridge, you do not nod along either.\n\nA review works like that. The auditor may take management's answer without collecting documents to back it up. It does have to ask itself whether the answer makes sense next to everything else it knows. An answer that fits is enough. One that does not fit has to be followed up, sometimes by reading a contract or a lawyer's letter.\n\nSo \"no need to corroborate\" never means \"believe anything\".",
+          "id": "aud-review-of-interim-financial-information.corroborating-inquiries.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two ideas have to be held together. The auditor does not need documents to back up each answer, and it may not accept an answer that does not make sense.\n\n**Why no corroboration?** In an audit, an answer from management is a starting point, and other evidence has to support it. If a review worked the same way, it would become an audit, with the same cost and delay every quarter. A review gives only limited assurance, so inquiry can carry more of the weight.\n\n**What the auditor does do.** It holds each answer up against three things:\n\n- the results of the comparisons and other review procedures\n- what it knows about the business, mostly from the annual audit\n- what it knows about internal control\n\nAn answer that fits all three can stand.\n\n**What happens when an answer does not fit.** If the auditor becomes aware of information that leads it to believe that the statements may be materially wrong, it makes additional inquiries or performs other procedures. These can go beyond the usual ones, such as reading a sales contract or letters from lawyers. The auditor cannot issue a review report over a problem that it has seen and not resolved.\n\nAn exam question may test both edges. \"The auditor must obtain documents to support management's responses\" is too much. \"The auditor may rely on management's responses without further consideration\" is too little. The right choice contains \"reasonable and consistent\".",
           "followups": [
-            "What does the auditor do when an answer conflicts?",
-            "How is this different in an audit?",
-            "Are inquiry answers put in writing?"
+            "What if management will not answer at all?",
+            "How does the auditor use knowledge from the annual audit?",
+            "Whom does the auditor tell about a needed correction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.corroborating-inquiries.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.corroborating-inquiries.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s freight cost doubled in the quarter while sales were flat. The CFO says, \"Fuel surcharges.\"\n\nIf fuel prices had soared and the budget had been revised for them, the auditor could accept that and move on, with **no invoices needed**.\n\nBut the auditor knows from the annual audit that Polar has a fixed-price contract with its carrier through next year. The answer **is not consistent** with that. So the auditor asks again and reads the carrier's June bills. They include $300,000 for moving a whole warehouse, a one-time cost that Polar had not mentioned and may need to show more clearly.",
+          "text": "Polar Inc.'s freight cost doubled in the quarter, from $400,000 to $800,000, while sales were flat. The auditor asks the CFO why, and the CFO says, \"Fuel surcharges.\"\n\n1. **Compare the answer with what the auditor knows.** From the annual audit, it knows that Polar has a fixed-price contract with its carrier through next year. Fuel surcharges do not fit.\n2. **Do more.** The auditor asks again and reads the carrier's bills for June.\n3. **Find the cause.** The bills include $400,000 for moving a whole warehouse to a new site, a one-time cost that nobody had mentioned. The auditor now considers whether it is properly classified and disclosed.\n\n**Change one fact.** Polar's carrier contract lets the price move with the cost of fuel, and fuel prices doubled that spring. The CFO's answer is reasonable and agrees with everything else the auditor knows. The auditor accepts it and moves on, with no invoices examined.",
           "followups": [
-            "Should the auditor doubt the CFO's other answers?",
-            "Could the auditor finish without an explanation?",
-            "What other procedures might it have used?"
+            "What if the CFO could not explain the bills?",
+            "Which analytical procedure brought up the freight cost?",
+            "Would an audit accept the fuel answer without documents?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.corroborating-inquiries.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.corroborating-inquiries.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two mistakes are possible, and different people pay for each. If the auditor collected proof for every answer, the company would pay for four audits a year and get its quarterly numbers late.\n\nIf the auditor writes down whatever it hears, the bank and the investors pay. Take an explanation such as \"customers are paying slowly\", accepted without thought, when the real cause is sales recorded before the goods left the building. The revenue is overstated, the auditor had the facts to see it, and its report says that it is not aware of anything wrong.",
+          "text": "The rule balances two costs, and different people pay them. If every answer needed proof, companies would pay for four audits a year and publish their quarters late. If any answer would do, the review would only repeat what management says.\n\nTake the second danger. Koala Co.'s receivables grew 60% in a quarter while sales grew 5%. The controller says that customers are paying slowly.\n\n- The auditor's own aging report shows that most of the growth is in balances less than 30 days old. Slow payment would show up in the **old** balances.\n- An auditor who writes the answer down and stops has the conflicting fact in its own file.\n- The real cause is $3,000,000 of June sales on goods still in Koala's warehouse, recorded too early.\n\nRevenue and income are overstated, and the report says that the auditor is not aware of anything that needs a material change. A bank renews Koala's credit line on that quarter. When the sales are reversed, the bank asks how the auditor could have missed it, and the answer is that it did not weigh what it already had.\n\nComparing the answer with the aging would have cost a few minutes and no confirmations at all.",
           "followups": [
-            "What makes a response unreasonable?",
-            "Whom does the auditor tell about a real problem?",
-            "Is skepticism required in a review?"
+            "What procedures would follow the conflicting answer?",
+            "What if Koala refuses to correct the revenue?",
+            "Why are June sales on undelivered goods a concern?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.corroborating-inquiries.card-plain": 1,
-        "aud-review-of-interim-financial-information.corroborating-inquiries.card-example": 1,
-        "aud-review-of-interim-financial-information.corroborating-inquiries.card-matters": 1
+        "aud-review-of-interim-financial-information.corroborating-inquiries.card-example": 2,
+        "aud-review-of-interim-financial-information.corroborating-inquiries.card-matters": 2,
+        "aud-review-of-interim-financial-information.corroborating-inquiries.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "de0dc4927b90",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.report-title.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A title is the first thing that tells a reader what kind of document this is and who stands behind it.\n\nPrivate companies' reports follow the AICPA's standard, and the title spells out the service: this is a **review** report, from an auditor who is independent.\n\nPublic companies' reports follow the PCAOB's standard. The title there says who is reporting: an independent firm that is registered with the PCAOB. It is the same title used on that firm's audit report, so the word \"review\" appears only once you start reading.\n\nBoth titles contain \"independent\", because without independence there can be no review report.",
+          "id": "aud-review-of-interim-financial-information.report-title.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The title follows the standard behind the report, and the standard follows the kind of entity.\n\n**Nonissuer: Independent Auditor's Review Report.** The AICPA's AU-C 930 applies. The title names the service, so the reader knows from the first line that this is a review.\n\n**Issuer: Report of Independent Registered Public Accounting Firm.** The PCAOB's AS 4105 applies. \"Registered\" means registered with the PCAOB. The title names the reporter and not the service, and it is the **same title** that the firm uses on an audit report. The reader has to go into the text to learn that this is a review.\n\nBoth titles include **independent**. Independence is a condition for issuing a review report, and not only a word in the heading. For nonissuers, the AICPA Code sets the rules. For issuers, the SEC and PCAOB rules apply, and they are stricter in many places.\n\nBelow the title, the two reports say much the same: management is responsible, the review consists principally of analytical procedures and inquiries, it is substantially less in scope than an audit, and no opinion is expressed. Each names its own standards.\n\nExam choices may drop the word \"independent\", use \"Accountant's\" where AU-C 930 says \"Auditor's\", or give an issuer's report the AICPA title. A report by an accountant who is not the entity's auditor is a different service, a SSARS review, with its own title: Independent Accountant's Review Report.",
           "followups": [
-            "Which independence rules apply to each?",
-            "What else must a review report contain?",
-            "How can a reader tell it is not an audit?"
+            "What are the other differences between the two standards?",
+            "What other elements must a review report contain?",
+            "Must an issuer file this report with its Form 10-Q?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.report-title.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.report-title.card-example.v2",
           "preset": "card-example",
-          "text": "A firm reviews the March quarter for two clients. Cub Co. is private and needs the statements for its bank. Polar Inc. is listed on a stock exchange.\n\nFor Cub, the report is headed **Independent Auditor's Review Report**. For Polar, it is headed **Report of Independent Registered Public Accounting Firm**.\n\nAn assistant copies Cub's heading onto Polar's draft. The reviewer catches it: Polar's review is done under the PCAOB's standard, and that title belongs to the AICPA's. The bodies differ too. One says that the review followed the AICPA's standards, and the other says that it followed the PCAOB's.",
+          "text": "Honeycomb & Hollow LLP reviews the March quarter for two of its audit clients. Bear Co. is private and needs the statements for its bank. Polar Inc. is listed on a stock exchange.\n\n1. **Which standard?** Bear is a nonissuer, so AU-C 930 applies. Polar is an issuer, so AS 4105 applies.\n2. **Which title?** Bear's report is headed **Independent Auditor's Review Report**. Polar's is headed **Report of Independent Registered Public Accounting Firm**.\n3. **What else changes?** Bear's report says that the review followed the AICPA's standards. Polar's says that it followed the PCAOB's.\n\nA staff member copies Bear's heading onto Polar's draft. The partner in charge corrects it, because the title would point to standards that do not govern Polar's review.\n\n**Change one fact.** Bear sells shares to the public and becomes an issuer. Its next quarterly review follows AS 4105, so the title changes, and the firm must meet SEC and PCAOB independence rules. The procedures stay much the same.",
           "followups": [
-            "Does the conclusion wording differ between the two?",
-            "Would Polar have to file this report?",
-            "What if the firm is not registered with the PCAOB?"
+            "Is an engagement quality review needed for both clients?",
+            "Who receives communications at a public company?",
+            "Would Bear need a review of every quarter as an issuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.report-title.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.report-title.card-matters.v2",
           "preset": "card-matters",
-          "text": "With an issuer's report, the title alone does not warn you. An investor who sees \"Report of Independent Registered Public Accounting Firm\" attached to a 10-Q has seen the same words above an audit opinion in the 10-K, and may assume the same level of work. The first paragraphs say otherwise, so they need to be read.\n\nFor the firm, the wrong title points to the wrong rulebook. It tells a public company's readers that the work was done under standards that do not apply to it, which raises the question of whether the right ones were followed at all.",
+          "text": "The title is the first signal of what a report is and which rules stand behind it. With an issuer's report, that signal is weaker than readers may think.\n\nSuppose an investor in Panda Industries, a public company, opens the first-quarter Form 10-Q and sees a page headed \"Report of Independent Registered Public Accounting Firm\". The same words stood above the audit opinion in last year's annual report.\n\n- The investor assumes the same amount of work and stops reading there.\n- The report's text says that this was a review, much smaller than an audit, with no opinion. The investor does not see it.\n- The investor puts another $50,000 into the shares, thinking that the quarter was audited.\n\nWhen the annual audit later corrects first-quarter revenue, the investor feels misled by a report that said exactly what it was, just not in the title.\n\nA **wrong** title does a different kind of harm. If the firm heads Panda's report with the AICPA title, it tells readers that the work followed standards that do not apply to a public company. Regulators would ask whether the firm also followed the wrong independence rules, and Panda might have to have the review redone before it could rely on it for its filing.",
           "followups": [
-            "Where does the report say it is a review?",
-            "What are the main AICPA and PCAOB differences?",
-            "Is a quality review required for both?"
+            "Which sentences in the report show that it is a review?",
+            "When does the 10-Q have to include this report?",
+            "Which independence rules apply to Panda's reviewer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.report-title.card-plain": 1,
-        "aud-review-of-interim-financial-information.report-title.card-example": 1,
-        "aud-review-of-interim-financial-information.report-title.card-matters": 1
+        "aud-review-of-interim-financial-information.report-title.card-example": 2,
+        "aud-review-of-interim-financial-information.report-title.card-matters": 2,
+        "aud-review-of-interim-financial-information.report-title.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "9f2c0b5a07ef",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These three statements answer the questions a careful reader would ask: what did you do, how much is that, and what are you telling me?\n\nWhat we did was mostly compare numbers and ask questions. How much is that? Far less than an audit. What are you telling me? Not an opinion.\n\nThey come before the conclusion for a good reason. Someone who reads only \"not aware of any material modifications\" could take it as praise. With the three statements first, the reader knows how lightly the ground was covered, and can give the conclusion the weight it deserves and no more.",
+          "id": "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each statement answers a question that a careful reader would ask before relying on the conclusion.\n\n1. **What did you do?** \"Principally analytical procedures and inquiries\" tells the reader that the auditor compared figures and asked questions. \"Principally\" is there because a review also includes some other steps, such as reading minutes and agreeing the information to the records.\n2. **How much is that?** \"Substantially less in scope than an audit\" gives a yardstick that most readers know. An audit has the objective of expressing an opinion on the statements as a whole, and a review does not.\n3. **What are you telling me?** \"No opinion is expressed\" stops the reader from treating the conclusion as a verdict on whether the statements are fairly presented.\n\nThey come **before** the conclusion in meaning. Someone who has read them knows how much weight to put on \"not aware of any material modifications\".\n\nThe report also says that management is responsible for the interim information, and that the review was conducted in accordance with the applicable standards. It does **not** list the procedures performed or describe what each one found. That would be the style of an agreed-upon procedures report.\n\nOn the exam, read the choices for words borrowed from an audit report: \"reasonable assurance\", \"examining evidence on a test basis\", \"presents fairly\". None of them belongs here. The phrase \"less in scope\" is also sometimes changed to \"the same in scope but at an interim date\", which is wrong.",
           "followups": [
-            "What does the conclusion itself say?",
-            "Does the report describe management's responsibility?",
-            "Why not list every procedure performed?"
+            "What are the exact words of the conclusion?",
+            "What does the report say about management's responsibility?",
+            "How is the report changed for a GAAP departure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-example.v2",
           "preset": "card-example",
-          "text": "A supplier is deciding whether to ship $400,000 of parts to Panda Industries on credit. Panda sends its reviewed statements for the September quarter.\n\nThe supplier's credit manager reads the report. It says that the review consisted **principally of analytical procedures and inquiries**, so nobody wrote to Panda's customers. It says that this is **substantially less in scope than an audit**. And it says that **no opinion** is expressed.\n\nShe decides that this is enough for the first $150,000, and asks for last year's audited statements before shipping the rest. The report did its job: it told her how far to lean on it.",
+          "text": "A supplier is deciding whether to ship $400,000 of parts to Grizzly Inc. on credit. Grizzly sends its reviewed statements for the September quarter, and the supplier's credit manager reads the report with care.\n\n1. The review consisted **principally of analytical procedures and inquiries**. So nobody wrote to Grizzly's customers to confirm the $1,100,000 of receivables.\n2. It is **substantially less in scope than an audit**. So the quarter deserves less trust than last year's audited figures.\n3. **No opinion** is expressed. So the auditor has not said that the quarter is fairly presented.\n\nThe credit manager ships $150,000 of parts now and asks for the audited annual statements before sending the other $250,000.\n\n**Change one fact.** Grizzly sends the audited statements first. The credit manager now has an opinion, based on reasonable assurance, about the year. The reviewed quarter becomes a useful update on top of it, not the main support for a $400,000 decision.",
           "followups": [
-            "What would the audited statements add?",
-            "Does the review cover Panda's internal control?",
-            "What if the report had left out a statement?"
+            "What evidence would an audit add about receivables?",
+            "Would the report mention Grizzly's internal control?",
+            "What does the report say if the auditor found no problems?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-matters.v2",
           "preset": "card-matters",
-          "text": "Take one away and see who is hurt. Drop the description of the work, and a buyer assumes that inventory was counted. Drop the comparison with an audit, and a lender treats a quarter's figures as if they had been tested like the year's. Drop \"no opinion\", and the auditor may be asked in court why its opinion was wrong, when it never gave one.\n\nReviewed numbers are often used by people who never spoke to the auditor and cannot ask what was done. For them, those sentences are the only description of the work they will ever get.",
+          "text": "Reviewed statements are often used by people who never speak to the auditor. For them, these three statements are the only description of the work that they will ever see.\n\nSuppose the report on Kodiak Co.'s June quarter left them out and gave only the conclusion.\n\n- **Without the first,** a buyer assumes that the auditor counted the $2,500,000 of inventory. Nobody did.\n- **Without the second,** a lender gives the quarter the same weight as the audited year and sets a credit limit on it.\n- **Without the third,** both think that an auditor has given an opinion.\n\nIf $700,000 of the inventory turns out to be obsolete, the buyer has overpaid and the lender has lent too much. Each can say that the report never told them how little had been checked.\n\nThe auditor is exposed as well. In a dispute, it would be asked why its \"opinion\" was wrong, and it would have nothing in the report to show that it never gave one.\n\nThe statements do not make the review any weaker. They let readers decide what else they need, such as an inventory listing, a site visit, or an audit, while there is still time to ask for it.",
           "followups": [
-            "Are these statements the same under both standards?",
-            "Can the auditor restrict who uses the report?",
-            "What is the engagement letter's role here?"
+            "What assurance does the conclusion give?",
+            "How does the engagement letter explain these limits?",
+            "Would a review be likely to find obsolete inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-plain": 1,
-        "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-example": 1,
-        "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-matters": 1
+        "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-example": 2,
+        "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-matters": 2,
+        "aud-review-of-interim-financial-information.how-the-report-describes-a-review.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "ddd8735cf717",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.review-report-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The date tells readers how far the auditor's knowledge goes. Up to that day, it was still asking questions and could have learned something. After it, the work was over.\n\nThat is why it is not the last day of the quarter: on June 30 the review had not even begun. Nor is it the day the report was printed or mailed, which has nothing to do with what the auditor knew.\n\nSo the date is a line drawn at the end of the work. Something that happened a week later was outside the auditor's view, and the reader can tell.",
+          "id": "aud-review-of-interim-financial-information.review-report-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The date marks the end of the auditor's work, and so the end of what it can be expected to know. Until that day, the auditor was still asking questions, including questions about events after the quarter closed. After it, the auditor was no longer looking.\n\nThree other dates are tempting, and each one means something else.\n\n- **The last day of the quarter** is the date of the balance sheet. The review has usually not even begun.\n- **The day the report is typed or signed** may be days later, and depends on office work.\n- **The day it is delivered or filed** depends on the client's plans.\n\n**What counts as completed.** All the procedures needed for the conclusion must be done. That includes management's written representations, because without them the review is incomplete and no report may be issued. So the report cannot be dated before the auditor has them.\n\n**Why the date helps the reader.** The auditor asks about subsequent events as part of the review. The report date shows how far those inquiries reached. An event a week later was outside the auditor's view, and its absence from the report says nothing about it.\n\nAn exam question may give a list of dates: quarter-end, last inquiry answered, report drafted, report mailed. Choose the one on which the last review procedure was finished. The idea is close to the date of an audit report, which follows the obtaining of sufficient appropriate evidence, though a review needs less.",
           "followups": [
-            "What if something happens after that date?",
-            "Is an audit report dated the same way?",
-            "Do subsequent events matter in a review?"
+            "What subsequent events does the auditor ask about?",
+            "What if management delays its written representations?",
+            "What else must appear in the review report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.review-report-date.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.review-report-date.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is private, and its second quarter ends June 30. The auditor begins its comparisons on July 14. On July 25 it gets the last answer it was waiting for, along with management's signed representations. The report is typed on July 28 and emailed to the bank on August 2.\n\nThe report is dated **July 25**, when the review procedures were completed.\n\nOn July 31, a fire destroys one of Bear's warehouses. A banker who sees July 25 on the report knows that the auditor's inquiries about later events stopped before the fire, so its silence about it means nothing.",
+          "text": "Bear Co. is private, and its second quarter ends on June 30. The auditor's calendar looks like this:\n\n- **July 14:** begins the comparisons\n- **July 25:** receives the last answer from management and the signed representations\n- **July 28:** types the report\n- **August 2:** emails it to Bear and its bank\n\nThe report is dated **July 25**, because that is when the review procedures were completed.\n\nOn July 31, a fire destroys a warehouse holding $900,000 of goods. A banker who sees July 25 on the report knows that the auditor's questions about later events ended before the fire, so the report's silence about it means nothing.\n\n**Change one fact.** On July 25, one question about a large June sale is still open, and management answers it on July 29. The procedures are now completed on July 29, so that is the report date. The typing on July 28 does not matter, since a drafted report is not a finished review.",
           "followups": [
-            "When should the representation letter be dated?",
-            "Should Bear tell the bank about the fire?",
-            "What if one inquiry were still open on July 25?"
+            "Should the auditor ask about events up to July 25?",
+            "What if the July 29 answer showed a material error?",
+            "What if management never answered the open question?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.review-report-date.card-matters.v2",
+          "id": "aud-review-of-interim-financial-information.review-report-date.card-matters.v3",
           "preset": "card-matters",
-          "text": "A date that is too early claims less than was done, and the reader may think the auditor missed news it had considered. A date that is too late is worse. It says that the auditor was still alert on a day when its staff had already moved on to another client.\n\nIf a customer owing $2 million went bankrupt in between, readers would think that the auditor knew and saw no problem. The auditor would then be answering for a week in which it did no work, because of a date on a page.",
+          "text": "A wrong date tells readers that the auditor knew something it did not, or did not know something it did.\n\n**Too late.** Suppose the auditor of Koala Co. finishes on July 20 but dates the report August 3, the day it goes to the lender. On July 27, a customer that owes Koala $2,000,000 files for bankruptcy.\n\n- The lender sees a report dated a week after the bankruptcy and assumes that the auditor considered it.\n- The report says that the auditor is not aware of any material modifications. The lender takes the $2,000,000 receivable to be sound and extends the loan.\n- In fact, the auditor's staff had moved to another client and had not asked a question since July 20.\n\nThe lender loses money on a comfort that was never given, and the auditor has to answer for two weeks in which it did no work.\n\n**Too early.** A date of June 30 would suggest that the auditor asked nothing about events in July. A reader might discount the report or ask Koala questions that the auditor had already covered.\n\nA date that matches the end of the work lets the reader draw the line in the right place: covered up to here, and ask management about anything after.",
           "followups": [
-            "What later events does the auditor ask about?",
-            "Who decides when the procedures are complete?",
-            "Can the report be dated before representations arrive?"
+            "Would the bankruptcy have changed Koala's statements?",
+            "What does the lender need to ask about later events?",
+            "When are the written representations obtained?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "aud-review-of-interim-financial-information.review-report-date.card-plain": 1,
-        "aud-review-of-interim-financial-information.review-report-date.card-example": 1,
-        "aud-review-of-interim-financial-information.review-report-date.card-matters": 2
+        "aud-review-of-interim-financial-information.review-report-date.card-example": 2,
+        "aud-review-of-interim-financial-information.review-report-date.card-matters": 3,
+        "aud-review-of-interim-financial-information.review-report-date.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "a242fc7adc33",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The review found something wrong, and management will not fix it. The auditor cannot say, \"I noticed nothing,\" because it did. But everything else looked fine, and that is worth saying too.\n\nSo the report does both. One paragraph tells the reader what is wrong and, if it can be worked out, how much it changes the numbers. The conclusion then says: apart from that, we are not aware of anything.\n\nIt resembles a qualified opinion in an audit. When the problems are so big that \"apart from that\" would be silly, the auditor should think about leaving the engagement instead.",
+          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Once the auditor knows of a material departure, the plain conclusion would be false. The auditor **is** aware of a modification that should be made. The report has to say so, and still say what it can about the rest.\n\n**First, try to get it fixed.** The auditor tells the appropriate level of management. If management does not act within a reasonable time, the auditor tells those charged with governance. The report changes only if the misstatement stays.\n\n**Then modify the report in two places.**\n\n1. A **separate paragraph** describes the departure and its effects on the information, if it is practicable to work them out.\n2. The **conclusion** begins \"Based on our review, with the exception of the matter described in the following paragraph, we are not aware of any material modifications\".\n\n**What counts as a departure.** A wrong amount, a wrong accounting method, and **inadequate disclosure** all count. So do several smaller uncorrected misstatements that are material together, including ones left over from earlier quarters.\n\n**When \"with the exception of\" is not enough.** If the problems are so significant that a modified report would still mislead, the auditor considers withdrawing from the review, and may also consider resigning from the annual audit.\n\nThis looks like a qualified opinion, but the auditor is still giving a conclusion, not an opinion. On the exam, reject \"qualified opinion\", \"adverse opinion\", and \"disclaimer\" as names for the report. Also keep it apart from an incomplete review, which leads to no report at all.",
           "followups": [
-            "Who hears about the departure before the report?",
-            "What if the effect cannot be worked out?",
-            "Does inadequate disclosure count as a departure?"
+            "How does the auditor judge whether misstatements are material?",
+            "What if management will not provide representations?",
+            "How is a going concern disclosure problem handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-example.v2",
+          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-example.v3",
           "preset": "card-example",
-          "text": "Private Kodiak Co. did not record $800,000 of quarterly rent, a material amount, and will not fix it.\n\nThe review report adds a separate paragraph explaining that expenses and liabilities are understated by $800,000. The conclusion says that, **with the exception of the matter described**, the auditor is not aware of any material modifications.",
+          "text": "Kodiak Co., a private company, did not record $800,000 of rent for the June quarter. Its income before tax for the quarter is reported as $2,000,000, so the amount is material.\n\n1. **Tell management.** The controller says that the landlord will bill it later and refuses to accrue it. The auditor goes to the board, which does not act.\n2. **Add a paragraph.** It says that rent was not accrued, that expenses and liabilities are understated by $800,000, and that income before tax would be $2,000,000 - $800,000 = $1,200,000.\n3. **Change the conclusion.** \"With the exception of the matter described in the following paragraph, we are not aware of any material modifications.\"\n\n**Change one fact.** Kodiak records the rent before the report is issued. The interim information now follows GAAP, so the report has the ordinary conclusion and no extra paragraph. The auditor still remembers what happened and plans more work on accrued liabilities in the annual audit.",
           "followups": [
-            "What if Kodiak had recorded the rent after all?",
-            "Could several small errors lead to the same report?",
-            "When would the auditor withdraw instead?"
+            "What if the effect of the departure cannot be determined?",
+            "Could two smaller errors lead to the same report?",
+            "When would the auditor withdraw from the review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender testing a covenant for the quarter needs the number, not a hint. If the report only said \"some matters came to our attention\", the lender could not tell whether income was off by $10,000 or by half. Describing the departure and its effect lets readers correct the figures themselves.\n\nIt also takes away management's reward for refusing. A company that leaves out a $5 million write-down to look better for one quarter finds the write-down printed in its own review report. If the auditor signed the ordinary conclusion instead, it would be saying that it knew of nothing wrong when it did.",
+          "text": "Readers need the size of the problem, not only a hint that there is one. The separate paragraph gives them a figure they can use.\n\nSuppose Grizzly Inc. refuses to record a $5,000,000 inventory write-down in its second quarter. Its loan requires net income of at least $3,000,000 for the six months. Reported net income is $6,000,000, and the write-down, ignoring tax, would take it to $6,000,000 - $5,000,000 = $1,000,000.\n\n- **With the paragraph,** the bank sees the effect, does the subtraction, and knows that the covenant is really broken. It can ask for more security.\n- **With a vague line** such as \"certain matters came to our attention\", it cannot tell $10,000 from $5,000,000.\n- **With the ordinary conclusion,** the bank believes that all is well. The auditor would be saying that it knew of nothing wrong when it knew of $5,000,000.\n\nThe modification also removes the reward for refusing. Management wanted to keep the write-down out of sight for a quarter or two. It finds the write-down printed in the review report, next to a sentence that excepts it. That prospect often persuades a company to record the adjustment, which is the best result for every reader.",
           "followups": [
-            "How does the auditor judge whether it is material?",
-            "What about an error left over from last quarter?",
-            "Is this the same as an adverse conclusion?"
+            "Who should the auditor talk to before modifying the report?",
+            "How will this write-down affect the annual audit?",
+            "Does a modified review report give an opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.departure-from-framework.card-plain": 1,
-        "aud-review-of-interim-financial-information.departure-from-framework.card-example": 2,
-        "aud-review-of-interim-financial-information.departure-from-framework.card-matters": 1
+        "aud-review-of-interim-financial-information.departure-from-framework.card-example": 3,
+        "aud-review-of-interim-financial-information.departure-from-framework.card-matters": 2,
+        "aud-review-of-interim-financial-information.departure-from-framework.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "340de527dfa9",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.incomplete-review.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A review is already limited work, mainly questions and analysis. Without management's written representations, there is not enough to support any conclusion.\n\nAn audit can sometimes be qualified for a missing area, but a review cannot. So the auditor issues no report and tells management and the board why.",
+          "id": "aud-review-of-interim-financial-information.incomplete-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A review stands on a narrow base: comparisons, answers from management, and management's written representations. Take one of these away and too little is left to support even limited assurance.\n\n**Why representations matter so much.** The auditor does not have to corroborate management's answers. The written representations are where management confirms its responsibility for the interim information and stands behind what it said. If it will not, the auditor is left with answers that the speaker will not sign.\n\n**Why no modified report.** An audit gathers a great deal of evidence of its own. If one area is out of reach, the auditor may still have enough on the rest to give a qualified opinion. In a review, a report that said \"except for the representations\" would give comfort based on what is missing. So there is no scope-qualified review report, and no disclaimer in its place.\n\n**What the auditor does.** It issues no report and tells management and those charged with governance why the review could not be completed. It may also consider what the refusal means for its other work, such as the annual audit.\n\nRefusing to answer **key inquiries** has the same effect as refusing to sign.\n\nKeep the two kinds of problem apart, because an exam question may mix them:\n\n| Problem | Result |\n|---|---|\n| Known departure from the framework, not corrected | Modified report |\n| Review cannot be completed | No report |\n\nIn the first case, the auditor knows what is wrong. In the second, it cannot find out.",
           "followups": [
-            "What else can make a review incomplete?",
-            "Which representations does management give?",
-            "Can the auditor stay on for the annual audit?"
+            "What do the written representations cover?",
+            "What happens to a public company's 10-Q if this occurs?",
+            "How is a known GAAP departure reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.incomplete-review.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.incomplete-review.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a private company, wants a review of its June quarter for a bank. The auditor finishes its comparisons and asks about a lawsuit that it saw mentioned in the minutes. The CEO says, \"Our lawyer told me not to discuss it,\" and also refuses to sign the representation letter.\n\nThe auditor cannot write, \"Except for the lawsuit, we are not aware of any modifications.\" The review is **incomplete, so no report is issued**. It writes to the CEO and the board to explain why.\n\nThe bank gets no report, which tells it something too. If the CEO signs and answers next week, the review can be finished and reported on.",
+          "text": "Panda Industries, a private company, wants a review of its June quarter for a bank. The auditor finishes its comparisons and asks about a lawsuit mentioned in the board minutes.\n\n1. **The refusal.** The chief executive says, \"I won't discuss it\", and also declines to sign the representation letter.\n2. **What the auditor cannot write.** \"Except for the lawsuit, we are not aware of any material modifications\" is not available, because the review was never completed.\n3. **What it does.** It issues **no report** and writes to the chief executive and the board to explain why.\n\nThe bank receives nothing, which tells it something as well.\n\n**Change one fact.** The chief executive answers fully and signs. The answers show that a $700,000 loss is probable and was not accrued, and Panda refuses to record it. The review is now complete, but the information has a known, material departure. The auditor issues a report with a separate paragraph on the lawsuit and a conclusion that excepts it.",
           "followups": [
-            "What if the CEO signs but still avoids the lawsuit?",
-            "How does this affect the year-end audit?",
-            "Would a GAAP departure be handled the same way?"
+            "What if the chief executive signs but still avoids the question?",
+            "Could the auditor continue with Panda's annual audit?",
+            "What other missing evidence would make a review incomplete?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.incomplete-review.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.incomplete-review.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose that a report said \"except for management's representations, which were not provided\". A busy lender would see a review report, file it, and make the loan. The fact that management refused to stand behind its own numbers would be buried in a clause.\n\nNo report means no such comfort. The lender has to ask why, which is the right question. It also protects the auditor, who would otherwise be giving limited assurance on answers that the people who gave them will not sign. And a management that wants the loan has a strong reason to cooperate.",
+          "text": "A report that hides a gap in a clause can do more harm than no report. Issuing nothing forces the question into the open.\n\nSuppose Polar Inc., a private company, asks its bank for $1,500,000 and supports the request with a review of the September quarter. Its management will not sign the representations, because it knows that $600,000 of sales were made up.\n\n- **If the auditor wrote** \"except for management's representations, which were not provided\", a busy loan officer might see the words \"review report\", check the box, and approve the loan.\n- **With no report,** the box stays empty. The loan officer has to ask Polar why, and \"our management would not sign for the numbers\" is hard to explain away.\n\nIn the first case, the bank lends $1,500,000 on sales that do not exist, with an auditor's name near them. In the second, it holds the money until it gets an answer.\n\nThe rule protects the auditor from lending its name to statements that management will not stand behind. It also gives management a strong reason to cooperate. An honest company that wants the loan has nothing to lose by signing, so most refusals are settled quickly or turn out to mean something.",
           "followups": [
-            "Must a public company file without a review?",
-            "What does the auditor tell the board?",
-            "Why can an audit opinion be qualified instead?"
+            "Who else must be told about Polar's refusal?",
+            "What would the auditor do if it suspected fraud?",
+            "Why can an audit opinion be qualified for a limitation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.incomplete-review.card-plain": 2,
-        "aud-review-of-interim-financial-information.incomplete-review.card-example": 1,
-        "aud-review-of-interim-financial-information.incomplete-review.card-matters": 1
+        "aud-review-of-interim-financial-information.incomplete-review.card-example": 2,
+        "aud-review-of-interim-financial-information.incomplete-review.card-matters": 2,
+        "aud-review-of-interim-financial-information.incomplete-review.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "88f4e1fa1469",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.when-report-is-filed.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Doing the review and showing the report are two separate things. Every 10-Q's interim statements must be reviewed, so readers can assume that it happened. The report itself usually stays in the drawer.\n\nThat changes when the company brings it up. If the filing says, \"Our independent accountant has reviewed these statements,\" it is using the accountant's name to add weight to the numbers. Then readers get to see exactly what the accountant said, limits and all.\n\nSo the rule is simple: mention it, and you must include it. Say nothing, and you need not.",
+          "id": "aud-review-of-interim-financial-information.when-report-is-filed.card-detail.v1",
+          "preset": "card-detail",
+          "text": "There are two separate duties, and only one of them depends on what the company writes.\n\n**The review: always.** The interim financial statements in every Form 10-Q must be reviewed by an independent accountant before filing. Saying nothing about it in the filing does not remove the duty.\n\n**The report: only if mentioned.** If the filing states that the statements were reviewed by the independent accountant, the review report must be included. If the filing is silent, the report can stay in the file.\n\n**Why the trigger is a mention.** \"Reviewed by our accountants\" borrows the accountant's name to add weight to the numbers. Many readers would hear \"checked and approved\". Once the company makes use of that, readers are entitled to see what the accountant said: that the review was substantially less in scope than an audit, and that no opinion was expressed. The limits come with the claim.\n\nThe statements are labeled **unaudited** in either case. That label is not a statement that they were reviewed, so it does not trigger the requirement.\n\nThe rule covers the report on the **interim statements**. The accountant's reading of the rest of the 10-Q is not mentioned in the report and gives no assurance.\n\nExam choices may merge the two duties. \"The report must be filed with every 10-Q\" is wrong, and so is \"a review is required only if the filing mentions it\". Ask which duty the question is about before you choose.",
           "followups": [
-            "Why must the review happen in either case?",
-            "What does the review report say?",
-            "Are the interim statements audited?"
+            "What does the review report say about its scope?",
+            "Why must the review be finished before filing?",
+            "What does the accountant do with the MD&A?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.when-report-is-filed.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.when-report-is-filed.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. and Grizzly Inc. are both public companies, and both had their March quarters reviewed before filing.\n\nPolar's 10-Q has unaudited statements and says nothing about a review. It files **no report**, and that is fine.\n\nGrizzly's draft 10-Q has a sentence in the notes: \"These statements have been reviewed by our independent registered public accounting firm.\" With that sentence, Grizzly **must include the review report**. Its lawyer gives it a choice: add the report, or take out the sentence. Taking it out does not get Grizzly out of the review, which had to be done anyway.",
+          "text": "Polar Inc. and Grizzly Inc. are both public companies, and both had the March quarter reviewed before filing.\n\n1. **Polar's 10-Q** contains statements labeled \"unaudited\" and says nothing about a review. It files **no report**. The rule is met, because the review was done.\n2. **Grizzly's draft 10-Q** has this sentence in the notes: \"These statements have been reviewed by our independent registered public accounting firm.\" With that sentence, Grizzly **must include the report**.\n\nGrizzly has a choice. It can add the report, or it can take out the sentence. Either is fine.\n\n**Change one fact.** Grizzly takes out the sentence and suggests skipping the June review to save the fee, since nobody will see a report. That is not allowed. The sentence decides only whether the report is included. The review of each quarter's interim statements is required whether or not the filing mentions it.",
           "followups": [
-            "Would a modified report also have to be included?",
-            "What if a press release mentions the review?",
-            "Who signs the report that is filed?"
+            "Would a report with an exception also have to be included?",
+            "What title would Grizzly's report carry?",
+            "What if Grizzly's review could not be completed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.when-report-is-filed.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.when-report-is-filed.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Reviewed by our accountants\" sounds reassuring, and many investors would hear \"checked and approved\". A company could enjoy that effect while leaving out the part that says no opinion is expressed. Requiring the report whenever the review is mentioned puts the limits next to the claim.\n\nThere is a point for readers in the other direction as well. An investor who finds no review report in a 10-Q may think that the company skipped the review and mark the shares down for it. It did not skip anything: the review is required, and only the paper is optional.",
+          "text": "A company could gain trust from the words \"reviewed by our accountants\" and leave out how little a review promises. The rule puts the limits beside the claim.\n\nSuppose Koala Co. reports a jump in quarterly income to $12,000,000 and adds that the figures \"were reviewed by our independent accountants\", with no report attached.\n\n- An investor takes this as approval and pays $30 a share.\n- The report, if included, would have said that no opinion was expressed and that the work was much smaller than an audit.\n- It might have said more. If the accountant had excepted a $4,000,000 write-down that Koala refused to record, the investor would have learned that income should be about $8,000,000 before any tax effect.\n\nWithout the rule, a company could mention a review and stay silent about an exception in the report. The investor would pay for $4,000,000 of income that the accountant had already questioned.\n\nThere is also a trap for the careful reader. An investor who finds **no** report in a 10-Q may think that the company skipped the review and mark the shares down. A missing report is normal. The review itself is required either way, so its absence says nothing about the quality of the numbers.",
           "followups": [
-            "What happens if the report has an exception in it?",
-            "Does the auditor read the rest of the 10-Q?",
-            "What is limited assurance?"
+            "How would the exception be worded in the report?",
+            "What level of assurance does a review give?",
+            "Why are 10-Q statements labeled unaudited?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.when-report-is-filed.card-plain": 1,
-        "aud-review-of-interim-financial-information.when-report-is-filed.card-example": 1,
-        "aud-review-of-interim-financial-information.when-report-is-filed.card-matters": 1
+        "aud-review-of-interim-financial-information.when-report-is-filed.card-example": 2,
+        "aud-review-of-interim-financial-information.when-report-is-filed.card-matters": 2,
+        "aud-review-of-interim-financial-information.when-report-is-filed.card-detail": 1
       }
     }
   ]

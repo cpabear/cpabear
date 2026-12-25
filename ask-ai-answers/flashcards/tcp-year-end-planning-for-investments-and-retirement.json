@@ -6,46 +6,47 @@
       "hash": "3c796c5d9d02",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A capital loss works like a coupon: its value depends on what you use it on. Selling a losing investment saves no tax by itself. It cancels a gain you already have, so it saves whatever tax that gain was about to cost.\n\nCancel a short-term gain taxed at 32%, and each $1,000 of loss saves $320. Cancel a long-term gain that would have been taxed at 0%, and it saves nothing, because no tax was due. You also used up a loss that might have helped in a better year.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A harvested loss is worth the tax rate on whatever it cancels. The loss itself saves nothing. So the first question is not how big the loss is, but what income it will meet.\n\nFrom most to least valuable:\n\n1. **Short-term gains.** These are taxed at ordinary rates, which run up to 37%, plus the 3.8% net investment income tax (NIIT) for clients above its threshold.\n2. **Long-term gains at 15% or 20%,** plus the NIIT if it applies: 18.8% or 23.8% in all.\n3. **Ordinary income,** at the client's bracket, but only $3,000 of it a year and only after all gains are used up.\n4. **Long-term gains in the 0% band.** Cancelling them saves nothing.\n\n**You cannot skip a line.** Losses must offset the year's gains first. A client whose gains fall in the 0% band cannot save the loss for a better year. It is used up against income that was free of tax anyway.\n\n**Part of the saving is a delay.** The client usually reinvests in something similar, at today's lower price. That lower basis means a larger gain later. The saving is permanent only to the extent that the later gain is taxed at a lower rate, or not at all.\n\nThe exam trap is to multiply the loss by the client's bracket. Match it to the gains first.",
           "followups": [
-            "Does harvesting a loss lower my basis in the replacement?",
-            "How long can an unused loss be carried forward?",
-            "What if I have no gains this year?"
+            "How does the NIIT change the value of a loss?",
+            "How do I avoid a wash sale when I reinvest?",
+            "Should a client in the 0% band harvest gains instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-example.v2",
           "preset": "card-example",
-          "text": "Ava and Ben each sell a fund in December at a $10,000 loss.\n\n- **Ava** is in the 32% bracket, and Ava's only gain this year is a $10,000 short-term gain. The loss wipes it out and saves 32% × $10,000 = **$3,200**.\n- **Ben** is retired, and Ben's only gain is a $10,000 long-term gain that fits entirely in the 0% band. The loss wipes that out too, but the tax on it was already zero. It saves **$0**.\n\nBen is even a little worse off. The replacement fund has a basis $10,000 lower than the old one, so a later sale will show a bigger gain.",
+          "text": "Riley is in the 24% bracket, pays 15% on long-term gains, and is under the NIIT threshold. Riley has a $20,000 long-term gain and sells a fund in December at a $27,000 long-term loss.\n\n1. **Against the gain:** $20,000 of loss saves 15% × $20,000 = $3,000.\n2. **Against wages:** the next $3,000 saves 24% × $3,000 = $720.\n3. **Carried forward:** $27,000 - $20,000 - $3,000 = $4,000 saves nothing yet.\n\nThis year's saving is $3,000 + $720 = **$3,720**.\n\n**Change one fact.** Riley took most of the year off, so the bracket is 12% and the whole gain fits in the 0% band. The loss still has to meet the gain first, and that part saves $0. Only the $3,000 against ordinary income helps: 12% × $3,000 = **$360**. The same sale is worth about a tenth as much, and $20,000 of the loss is gone.",
           "followups": [
-            "Should Ben have harvested gains instead?",
-            "What if Ava's gain had been long-term?",
-            "Would Ava also save the 3.8% NIIT?"
+            "What if Riley's gain had been short-term?",
+            "What if Riley also owed the NIIT?",
+            "How is the $4,000 used next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors often sell their losers every December out of habit. For someone taxed at 15% plus the 3.8% NIIT, a $10,000 loss saves $1,880. For a retiree in the 0% band, the same sale saves nothing and gives up $10,000 of basis, which can turn into taxable gain in a later, higher-income year.\n\nEven the good result is partly a loan. The replacement investment starts with a lower basis, so some of the tax saved now may be paid when it is sold. An adviser who quotes the first saving and leaves out the second is overselling the move.",
+          "text": "\"Sell your losers in December\" is good advice for some clients and bad advice for others. The rate on the gain tells them apart.\n\nSuppose a retired couple has $15,000 of long-term gains that fit in the 0% band. Their adviser has them sell a bond fund at a $15,000 loss and buy a similar one. Their tax was zero before the sale and is zero after it. But the new fund has a basis $15,000 lower. Two years later, with required withdrawals pushing them into the 15% rate, they sell it. The extra $15,000 of gain costs $2,250. The harvest did not save tax. It created some.\n\nThe missed harvest hurts too. A client in the 35% bracket with a $15,000 short-term gain owns a stock that is down $15,000 and does nothing. Selling it by December 31 would have saved $5,250. On January 2, the gain belongs to a closed year, and a loss taken now cannot reach back to it.",
           "followups": [
-            "When does the saving become permanent?",
-            "How does a wash sale undo the harvest?",
-            "Which loss should be sold first?"
+            "Which clients have gains in the 0% band?",
+            "What if there are two losing positions to choose from?",
+            "Can a harvested loss reduce the NIIT?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "e64c2884489c",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The year's gains and losses go into one pot, and only what is left at the bottom counts. Here the losses beat the gains by $7,000.\n\nThe law is wary of letting investors wipe out their salary with stock losses, since they choose when to sell. So it lets only $3,000 a year reach income such as wages. The rest is not lost. It waits, keeping its short-term character, and goes to work next year against new gains first, and then against another $3,000 of other income.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Capital losses can wipe out any amount of capital gain, but only $3,000 a year of other income. That is why the answer has two parts: what helps now and what waits.\n\n**Netting comes first.** Each kind of loss meets gains of its own kind. The long-term gain of $12,000 less the $8,000 loss leaves $4,000. Then the two sides are combined. The $11,000 short-term loss absorbs that $4,000 and leaves $7,000.\n\n**The limit applies only to what is left.** $3,000 comes off wages this year, saving tax at the ordinary rate.\n\n**The character survives.** The $7,000 came from the short-term side, because the long-term side ended in a gain. So the $4,000 carried forward is short-term. Next year, it meets short-term gains first, which are the most heavily taxed.\n\n**Why there is a limit at all.** Investors choose when to sell. Without a cap, they could sell their losing positions each year, keep the winners, and wipe out their salaries.\n\n**A planning point.** This client could realize up to $4,000 more gain before December 31 without any added tax, because it would only absorb the loss that is about to be carried forward.\n\nTwo wrong answers appear often: deducting all $7,000 against wages, and applying the $3,000 limit to each kind of loss separately.",
           "followups": [
-            "Why does the carryforward stay short-term?",
-            "Does the carryforward ever expire?",
-            "What if next year brings a large gain?"
+            "What if the client had no gains at all?",
+            "Should the client sell another losing position this year?",
+            "Which kind of gain is the best use for the carryforward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Net the long-term items.** Losses first meet gains of their own kind: $12,000 - $8,000 = $4,000 long-term gain.\n2. **Cross over to the short-term side.** There is no short-term gain, so the $11,000 short-term loss absorbs the long-term gain: $11,000 - $4,000 = $7,000 net loss, and it is short-term.\n3. **Deduct what the limit allows.** Only **$3,000** may be used against wages.\n4. **Carry the rest forward.** $7,000 - $3,000 = **$4,000**, still a short-term loss.\n\nA common slip is to stop at step 1, report a $4,000 long-term gain, and treat the short-term loss separately. All capital gains and losses must be netted before the $3,000 limit applies.",
+          "text": "1. **Net the long-term items with each other.** $12,000 - $8,000 = $4,000 net long-term gain.\n2. **Net the short-term items.** There is only the $11,000 loss, so the short-term side is an $11,000 loss.\n3. **Combine the two sides.** One is a gain and one is a loss, so they offset: $11,000 - $4,000 = $7,000 net loss, all short-term.\n4. **Deduct up to the limit.** **$3,000** comes off wages.\n5. **Carry forward the rest.** $7,000 - $3,000 = **$4,000**, still short-term.\n\nThe most common mistake is to add up only the losses, $8,000 + $11,000 = $19,000, deduct $3,000, and carry forward $16,000. That leaves the $12,000 gain to be taxed on its own. Gains and losses must be fully netted before the limit is applied, and here the netting uses up $12,000 of the losses.",
           "followups": [
-            "What if the leftover loss had been long-term?",
-            "How is the $4,000 used next year?",
-            "Would more gains this year have been free of tax?"
+            "What if the $11,000 loss had been long-term?",
+            "What if there were a $5,000 short-term gain too?",
+            "How much tax does $3,000 save at 24%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters.v2",
           "preset": "card-matters",
-          "text": "The $3,000 cap decides whether more selling in December is worth anything. This taxpayer already has more loss than the year can use. Selling another losing position for a $5,000 loss would add nothing to this year's deduction, only to the carryforward.\n\nIt can point the other way, too. With $4,000 of unused loss, the taxpayer could realize $4,000 of gain before year end and pay no tax on it. And a preparer who forgets the carryforward next year costs the client real money: $4,000 of short-term loss against a gain taxed at 32% is worth $1,280.",
+          "text": "The limit decides how far a December harvest can help. Beyond it, more selling only adds to next year's carryforward.\n\nOn the return, the usual error is to let the whole net loss through. Suppose a client in the 24% bracket deducts all $7,000 against wages. Taxable income is understated by $4,000 this year. The IRS bills $960 with interest. Worse, the client believes that the loss is used up and carries nothing forward, so next year's gain is taxed in full. One mistake makes two returns wrong, in opposite directions.\n\nThe other error is forgetting. A new preparer who does not ask for last year's return never learns about the $4,000. If the client has a $4,000 short-term gain taxed at 32%, leaving the loss out costs $1,280. Nothing on this year's brokerage forms shows a carryforward, so no one is reminded of it.\n\nAt year end, then, look in both directions: what last year left over, and what this year will leave behind.",
           "followups": [
-            "Should I realize a gain to use the extra loss?",
-            "Where does the carryforward go next year?",
-            "Does a large loss reduce the NIIT?"
+            "Does a carryforward help with the NIIT next year?",
+            "Would harvesting a gain use up the extra loss?",
+            "What makes a loss short-term or long-term?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "61618fb420d6",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You can deduct a loss on a stock only if you have really let go of it. Sell on Monday, buy it back on Tuesday, and nothing about your position has changed except the paperwork, so the tax law ignores the loss.\n\nIt also closes the obvious side doors. Buying the shares first and selling the old ones later, having your spouse buy them, or buying them inside your IRA all leave the household owning the same stock. So the window looks both ways, 30 days before the sale and 30 days after, and covers those buyers as well.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A tax loss is allowed when the household has truly given up the investment. If someone in it buys the same thing at about the same time, nothing has changed except the paperwork, so the loss is disallowed.\n\n**Whose purchases count.** The client's own accounts, all of them, including an IRA. The spouse's accounts count too. A different broker makes no difference.\n\n**When.** 30 days before the sale and 30 days after it. With the day of the sale, the window is 61 days long. The half that people forget is the one before: buying the new shares first and selling the old ones two weeks later does not work.\n\n**What counts as the same.** \"Substantially identical\" securities. Shares of the same company are. A fund with a different index, or another company in the same industry, is generally not.\n\n**How much is lost.** The rule matches shares. If the client sells 100 and buys back 40, only the loss on 40 is disallowed.\n\n**What happens to the loss.** In a taxable account, it is added to the basis of the new shares. With an IRA purchase, there is no such basis to add to, so the loss is gone for good.\n\nThe rule applies only to losses. A client may sell at a gain and buy back the same minute. An exam question may mix the two.",
           "followups": [
-            "What counts as substantially identical?",
-            "What happens to the disallowed loss?",
-            "Does the rule apply to gains?"
+            "What basis do the replacement shares take?",
+            "How can I stay invested without breaking the rule?",
+            "Does the new year restart the 30 days?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-example.v2",
           "preset": "card-example",
-          "text": "On December 10, Dana sells 200 shares of Grizzly Inc. at a $5,000 loss and buys none back. It looks like a clean harvest.\n\nBut on November 25, Dana's spouse had bought 200 Grizzly shares in their own brokerage account. That was 15 days before the sale, inside the 30-day window, and a spouse's purchase counts. The **$5,000 loss is disallowed**.\n\nHad the spouse bought a fund that holds many companies in the same industry, the loss would have stood. The household would have kept a similar investment without owning substantially identical securities.",
+          "text": "On November 20, Kelly sells 300 shares of Grizzly Inc. from a taxable account at a $6,000 loss. Kelly buys nothing else there. On December 5, Kelly's IRA buys 300 Grizzly shares under standing instructions.\n\n1. **Count the days.** November 20 to December 5 is 15 days, inside the 30-day window.\n2. **Check the buyer.** The client's own IRA counts.\n3. **Result.** The whole **$6,000 loss is disallowed**. The new shares are in the IRA, so the loss cannot be added to a basis that would help later. It is lost.\n\n**Change one fact.** The IRA buys on December 21 instead. That is 31 days after the sale, one day outside the window. Kelly keeps the **$6,000 loss** and still ends the year owning 300 Grizzly shares. Sixteen days made the difference between a deduction and nothing.",
           "followups": [
-            "What if the spouse had bought only 100 shares?",
-            "Would reinvested dividends count as a purchase?",
-            "How long must Dana's household wait to buy?"
+            "What if the IRA had bought only 100 shares?",
+            "What if Kelly had bought a similar fund instead?",
+            "What if Kelly had sold at a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters.v3",
           "preset": "card-matters",
-          "text": "An overlooked purchase, such as a dividend reinvestment or a spouse's trade, can erase a $10,000 loss worth $1,880. An IRA purchase is worst, because the loss is gone for good. So ask about every household account before relying on a harvested loss.",
+          "text": "A harvested loss often depends on trades that the person claiming it did not make. A spouse's account, an IRA with automatic investments, or a plan that reinvests dividends can each buy shares inside the window.\n\nSuppose a client sells Polar Inc. shares at a $25,000 loss to offset a gain taxed at 18.8%. The client's spouse bought the same number of Polar shares at another broker three weeks earlier. The selling broker's form shows the full $25,000 loss, since that broker cannot see the other account. The return follows the form. Taxable income is understated by $25,000, and when the IRS finds it, the couple owes $4,700 with interest.\n\nThe bigger harm is that they relied on it. If the preparer had asked in November, a different fund or a different losing position would have produced a loss that counts. After December 31, neither helps with this year's gain.\n\nSo the question to ask is \"What has anyone in the household bought, or set to buy automatically?\" It costs nothing and protects the whole plan.",
           "followups": [
-            "How do I harvest a loss and stay invested?",
-            "When is a disallowed loss recovered?",
-            "Can I turn off dividend reinvestment before selling?"
+            "How long must the household wait to buy back?",
+            "What happens to a loss disallowed in a taxable account?",
+            "What else can offset a large gain at year end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters": 2
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "d465392ac62f",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Picture a glass that holds $100,000. Everything taxed as ordinary income is poured in first, and then the income that gets the special rates goes on top. Whatever part of that top layer stays below the rim is taxed at 0%.\n\nThis couple has already poured in $70,000 of ordinary income and $8,000 of dividends, so there is room for $22,000 more. If they sell shares with a $22,000 gain, the gain is free of federal income tax. They can buy the same shares back the same day, and their basis is now higher, so less gain is left to tax later.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The 0% rate covers long-term gains and qualified dividends only while taxable income is under a set point, here $100,000. The room is whatever lies between that point and the income already there.\n\n**The order is fixed.** Ordinary income goes in first and fills the bottom. Dividends and gains are placed on top. That is why $70,000 of ordinary income shrinks the room even though it is not taxed at 0% itself.\n\n**Dividends share the space.** They get the same special rates as long-term gains, so $8,000 of the band is already taken.\n\n**Use taxable income, not AGI.** The $70,000 is after the standard or itemized deduction. Starting from AGI would show too little room.\n\n**The buyback.** The wash sale rule covers losses only, so the couple can sell and buy back at once. Their basis goes up by the $22,000 gain, and that growth is never taxed. A new holding period begins, so they should hold the new shares for more than a year before selling.\n\n**The side effects.** The gain is taxed at 0% but still counts in AGI. A higher AGI can shrink the senior deduction and other benefits.\n\n**A near miss.** The 0% band ends a little below the top of the 12% bracket. A couple who \"fill the 12% bracket\" with gains will slightly overshoot.",
           "followups": [
-            "Why doesn't the wash sale rule stop the buyback?",
-            "What if they realize more than $22,000?",
-            "Does the gain still count toward AGI?"
+            "When does a year of low income usually occur?",
+            "What does the senior deduction's phaseout do here?",
+            "Could giving shares to a child use the child's room?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start at the top of the band.** Gains are taxed at 0% until taxable income reaches $100,000.\n2. **Take off ordinary taxable income**, which fills the space first: $100,000 - $70,000 = $30,000.\n3. **Take off the qualified dividends**, which share the same 0% band: $30,000 - $8,000 = **$22,000**.\n\nThe usual slip is to stop at $30,000. If the couple realized a $30,000 gain, their taxable income would be $70,000 + $8,000 + $30,000 = $108,000. The $8,000 above the band would be taxed at 15%, a bill of $1,200 they did not expect.",
+          "text": "1. **Find the end of the 0% band.** $100,000 of taxable income for this couple.\n2. **Fill it with ordinary income.** It always goes in first: $100,000 - $70,000 = $30,000 left.\n3. **Fill it with the qualified dividends.** They use the same band: $30,000 - $8,000 = **$22,000** left for gains.\n4. **Test the answer.** With a $22,000 gain, taxable income is $70,000 + $8,000 + $22,000 = $100,000, exactly at the end.\n5. **Check AGI.** The gain adds $22,000 to it. If a benefit phases out in that range, count what is lost before selling.\n\nThe most common mistake is $30,000, from forgetting the dividends. That sale would push $8,000 above the band and cost 15% × $8,000 = $1,200. Another is to answer $100,000 on the ground that gains have a band of their own. They do not. They share it with everything beneath them.",
           "followups": [
-            "What happens to the holding period after the buyback?",
-            "How would a deduction change the room?",
-            "Is the end of the 12% bracket the same point?"
+            "What if the couple had $5,000 more of deductions?",
+            "What if they also have a $6,000 capital loss?",
+            "What is the band's end on a 2026 joint return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-matters.v2",
           "preset": "card-matters",
-          "text": "The 0% band is a yearly allowance, and unused room does not carry over. A couple with $22,000 of room who do nothing may later sell the same shares in a year when they pay 15%. That is 15% × $22,000 = $3,300 of tax they could have avoided by selling and buying back.\n\nOvershooting costs money too, and so does forgetting that the gain still counts as income elsewhere. A higher AGI can shrink benefits that phase out, such as the senior deduction, so a \"free\" gain can raise the tax bill by a side door. The projection has to include both effects.",
+          "text": "The room comes back empty every January and disappears every December 31. A family that does not use it gets nothing for it later.\n\nSuppose a couple retires at 66 with shares that carry a $60,000 gain. For three years, before required withdrawals and full Social Security begin, they have $20,000 of room a year. Selling and buying back $20,000 of gain each December would raise their basis to full value at no federal income tax. They do nothing, because no one told them that selling at a gain could be free. In the fourth year, they sell everything while in the 15% band and pay 15% × $60,000 = $9,000.\n\nPreparers miss this because it looks backward. The usual December habit is to delay gains and take losses. In a low-income year, the right move is the reverse, and a harvested loss would even use up part of the room for nothing.\n\nIt has to be planned before year end. When the return is prepared in March, the projection becomes a fact, and the empty room can only be admired.",
           "followups": [
-            "Which benefits shrink as AGI rises?",
-            "Who tends to have 0% room?",
-            "How do I choose which shares to sell?"
+            "Why is harvesting losses a mistake in such a year?",
+            "Does a Roth conversion compete for the same room?",
+            "Which income should be projected before selling?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "924077d90810",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The NIIT is an extra 3.8% tax on investment income, but only for people above an income threshold. So it asks two questions: how much investment income do you have, and how far over the threshold are you? It taxes only the smaller answer.\n\nThis couple has $40,000 of investment income but is only $20,000 over the line, so just $20,000 is taxed. That also shows which lever works. Cutting their investment income from $40,000 to $35,000 by switching to a lower-paying fund helps only because it lowers total income. A bigger 401(k) deferral works just as well.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two tests must both be met before the NIIT costs anything: the client must have investment income, and MAGI must be above the threshold. \"The lesser of\" turns those tests into one number.\n\n**What each amount means.** Net investment income is what the tax is aimed at, $40,000 here. MAGI over the threshold, $20,000, shows how far the couple is above the line. Taxing the smaller amount means that wages alone never bear the tax, and neither does investment income below the line.\n\n**Which move works.** Only a change in the smaller number helps.\n\n- **MAGI is smaller, as here.** Anything that lowers MAGI saves 3.8%: a pretax 401(k) deferral, a deferred invoice, a harvested loss. This works until the excess reaches zero, so $20,000 of reductions ends the tax.\n- **Investment income is smaller.** Then a 401(k) deferral saves no NIIT. The client has to cut investment income: harvest losses, hold municipal bonds, or spread a gain over years with an installment sale.\n\n**What does not help.** Itemized deductions come after AGI, so a larger charitable gift does not lower MAGI.\n\n**The thresholds are fixed.** $250,000 for a joint return and $200,000 for a single filer are not adjusted for inflation, so more clients cross them each year.\n\nAn exam question may give both amounts and expect you to pick the wrong one.",
           "followups": [
-            "Is the $250,000 threshold adjusted for inflation?",
-            "Is the NIIT part of my estimated tax?",
-            "What income counts as investment income?"
+            "What counts as net investment income?",
+            "Can a Roth conversion increase this tax?",
+            "How would selling a rental property affect it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Measure how far MAGI is over the threshold.** For a joint return: $270,000 - $250,000 = $20,000.\n2. **Compare with net investment income.** $20,000 is less than $40,000, so $20,000 is the base.\n3. **Apply the rate.** 3.8% × $20,000 = **$760**.\n4. **Pick the lever.** MAGI is the limit, so each dollar taken off MAGI saves 3.8 cents. A $10,000 pretax 401(k) deferral, for example, would save 3.8% × $10,000 = $380 of NIIT, on top of the income tax it saves.\n\nThe usual slip is to tax all the investment income: 3.8% × $40,000 = $1,520, double the right answer.",
+          "text": "1. **Find the excess over the threshold.** $270,000 - $250,000 = $20,000 for a joint return.\n2. **Find the smaller amount.** $20,000 of excess is less than $40,000 of investment income, so the tax applies to $20,000.\n3. **Multiply.** 3.8% × $20,000 = **$760**.\n4. **Choose the move.** The excess is the smaller figure, so reduce MAGI. Each $1,000 less saves $38.\n5. **Know when to stop.** After $20,000 of reductions, MAGI is $250,000 and the tax is $0. More reductions save income tax but no more NIIT.\n\nThe most common mistake is 3.8% × $40,000 = $1,520, which taxes all of the investment income. Another is to use the single threshold: $270,000 - $200,000 = $70,000 is then the larger figure, and the answer is again $1,520. Check the filing status before you subtract.",
           "followups": [
-            "What would the NIIT be if they were single?",
-            "What if MAGI were $320,000 instead?",
-            "Would tax-exempt bonds help this couple?"
+            "What if the couple deferred a $25,000 invoice?",
+            "What if investment income were only $12,000?",
+            "Does this tax count toward estimated payments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-matters.v2",
           "preset": "card-matters",
-          "text": "Knowing which number is smaller tells a client which moves are worth making. Take a couple with MAGI of $600,000 and $40,000 of investment income. An extra $10,000 of pretax deferral saves them no NIIT at all, because investment income is their smaller number. They need to shrink the investment income itself, by harvesting losses or holding municipal bonds.\n\nFor the couple here it is the reverse: any deduction that lowers MAGI helps. And because the thresholds are not indexed for inflation, more people cross them every year, including some who sell a rental or a business once and never expected the extra 3.8%.",
+          "text": "Advice that works for one client can do nothing for the next, although both pay the same tax.\n\nTake a couple with MAGI of $450,000 and $25,000 of investment income. They owe 3.8% × $25,000 = $950. Their adviser suggests that they delay a $30,000 invoice until January \"to save the 3.8%.\" MAGI falls to $420,000, still far above $250,000. The NIIT is still $950. If next year's bracket is no lower, they waited for their money and saved nothing.\n\nWhat would have worked is harvesting $15,000 of losses against gains, which saves 3.8% × $15,000 = $570 of NIIT on top of the income tax.\n\nThe comparison matters on the return as well. A preparer who taxes all $40,000 of investment income for the couple on this card reports $1,520 instead of $760. The tax is overstated by $760, and nobody at the IRS will point it out. Clients whose income crosses the line for the first time, because of a one-time sale, are the ones most likely to accept the figure.",
           "followups": [
-            "How does an installment sale spread the NIIT?",
-            "Can a Roth conversion trigger the NIIT?",
-            "Do itemized deductions lower MAGI?"
+            "Which year-end moves reduce investment income itself?",
+            "How does material participation affect this tax?",
+            "Are the thresholds different for a single filer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "a0bf7fee57de",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The NIIT is aimed at money your money makes, not money you work for. Interest, dividends, and gains come from capital, so they count. So does your share of a business you own but do not really work in, since you are acting as an investor there.\n\nWages are pay for work, and so is profit from a business you run yourself, so they stay out. Retirement withdrawals and municipal bond interest are investment-like, but the law leaves them out on purpose. One catch remains: a large IRA withdrawal still raises total income, which can expose your *other* investment income to the tax.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask where the money comes from. If capital earned it while the owner looked on, it counts. If the owner's work earned it, it does not, because wages and self-employment income already bear Medicare tax.\n\n**What counts.** Interest, dividends, and capital gains are the plain cases. Business income counts when the business is **passive** for the client, which means that the client does not materially participate. The client is then in the position of an investor.\n\n**What does not.**\n\n- Wages and income from a business in which the client materially participates.\n- Withdrawals from IRAs and 401(k)s, which the law leaves out although investments produced the money.\n- Municipal bond interest, which is not in gross income at all.\n\n**One exception.** Income from a business that trades financial instruments or commodities counts even if the owner works in it full time.\n\n**The two roles of an item.** An item can be outside net investment income and still raise the tax. An IRA withdrawal or a bonus increases MAGI, which can expose *other* investment income. Municipal bond interest does neither, which is why it works so well for clients above the threshold.\n\nOn the exam, sort each item twice: Is it investment income? Is it in MAGI? The 3.8% applies to the lesser of the two totals, after the threshold is subtracted from the second.",
           "followups": [
-            "Why do IRA withdrawals still matter for the NIIT?",
-            "Does rental income count?",
-            "What makes a business passive for me?"
+            "How many hours make a business owner active?",
+            "What are the MAGI thresholds?",
+            "Does a capital loss reduce net investment income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-example.v2",
           "preset": "card-example",
-          "text": "Kai is single and has this income for the year:\n\n| Item | Amount | Counts? |\n|---|---:|---|\n| Wages | $220,000 | No |\n| Dividends | $15,000 | Yes |\n| City bond interest | $5,000 | No |\n| Share of profit from a partnership Kai takes no part in | $30,000 | Yes |\n\nNet investment income is $15,000 + $30,000 = **$45,000**. MAGI is $265,000, which leaves out the tax-exempt interest, so it is $65,000 over the $200,000 threshold. The smaller amount is $45,000, and the NIIT is 3.8% × $45,000 = **$1,710**.",
+          "text": "Casey is single and has this income:\n\n| Item | Amount | Investment income? |\n|---|---:|---|\n| Wages | $190,000 | No |\n| Interest | $12,000 | Yes |\n| Taxable IRA withdrawal | $20,000 | No |\n| City bond interest | $8,000 | No |\n| Profit from an S corporation where Casey works full time | $30,000 | No |\n\n1. **Net investment income:** $12,000.\n2. **MAGI:** $190,000 + $12,000 + $20,000 + $30,000 = $252,000. The bond interest is left out.\n3. **Over the threshold:** $252,000 - $200,000 = $52,000.\n4. **Tax:** 3.8% × $12,000 = **$456**, on the smaller amount.\n\n**Change one fact.** Casey does no work for the S corporation. Its $30,000 is now passive income, so net investment income is $12,000 + $30,000 = $42,000. MAGI is still $252,000, and its $52,000 excess is still the larger figure. The tax becomes 3.8% × $42,000 = **$1,596**. The work Casey stopped doing was worth $1,596 - $456 = $1,140 of NIIT, although the profit did not change by a dollar.",
           "followups": [
-            "What if Kai worked full time in the partnership?",
-            "Would a 401(k) deferral lower Kai's NIIT?",
-            "What if Kai also withdrew from an IRA?"
+            "What if Casey harvested a $5,000 capital loss?",
+            "What if the IRA withdrawal were $80,000?",
+            "What if the business traded commodities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "The line between what counts and what does not is worth 3.8 cents on every dollar for a client over the threshold. A $100,000 share of S corporation profit costs $3,800 of NIIT if the owner is passive and nothing if the owner materially participates.\n\nIt also shapes where to hold savings. A high earner comparing a taxable bond with a municipal bond has to add 3.8% to the tax on the taxable one. And a preparer who enters business profit on the wrong side either overcharges the client or leaves them facing a notice for tax, interest, and penalties.",
+          "text": "Two different mistakes come from this list: putting an item in the wrong column, and forgetting that an item in the \"no\" column still counts in MAGI.\n\n**The wrong column.** An S corporation's K-1 shows a $50,000 share of profit but does not say whether the owner works there. The preparer assumes that it is an investment and includes it. For an owner above the threshold who works there full time, the tax is overstated by 3.8% × $50,000 = $1,900. It can be repeated every year, because the K-1 looks the same each time.\n\n**The hidden effect.** A retired couple has MAGI of $240,000, including $35,000 of dividends. They owe no NIIT. They are told that IRA withdrawals are \"not investment income\" and take out $60,000 for a boat. MAGI rises to $300,000, which is $50,000 over the line, and all $35,000 of dividends are now taxed: 3.8% × $35,000 = $1,330. The advice was true and incomplete. Two withdrawals, one on each side of December 31, might have avoided much of it.",
           "followups": [
-            "How do I prove I materially participate?",
-            "Does the gain on selling my home count?",
-            "Are capital losses netted against investment income?"
+            "Why does the tax use the smaller of two amounts?",
+            "What records prove that an owner participates?",
+            "Would municipal bonds have helped the couple?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "4c6264e0d91c",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A mutual fund sells investments during the year and usually hands the gains to its shareholders once, near year end. Whoever owns the fund that day gets the whole year's gain, and the tax on it, whether they owned it for eleven months or a week.\n\nBuy just before that day and you are paying tax on someone else's good year. You do not come out ahead, either. The fund's share price drops by about the amount it pays out, so you simply got back some of your own money, now with a tax bill attached.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A mutual fund buys and sells investments all year. It passes its net gains to shareholders, usually once a year and often in December. Whoever holds shares on the date the fund sets receives the distribution and the tax that goes with it.\n\n**Why a new buyer gains nothing.** The price of a share already includes the gains that are waiting to be paid out. When the fund pays $2 a share, the price drops by about $2. The buyer has the same total value, split between shares and cash.\n\n**Why it is still taxed.** The tax law looks at the payment, not at who owned the fund while the gains built up. Reinvesting the money in more shares changes nothing. It is taxed as if received.\n\n**What makes up for it.** The buyer's basis is the full price paid, but the shares are now worth less. So a later sale shows a smaller gain or a loss. The buyer gets the tax back in time, perhaps many years later.\n\n**When it does not matter.** Inside an IRA or a 401(k), distributions are not taxed as they arrive.\n\n**What to do.** Fund companies publish estimates in the fall. Buy after the distribution, or choose a fund that expects to pay out little.\n\nThe trap is to think that a week of ownership means a week's share of the gain. The whole distribution is taxed.",
           "followups": [
-            "Does it matter if I reinvest the distribution?",
-            "Do I ever get that tax back?",
-            "Is there a problem if I buy in an IRA?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-example.v1",
-          "preset": "card-example",
-          "text": "On December 10, Mira puts $20,000 into a fund in a taxable account: 1,000 shares at $20. On December 15, the fund distributes $2 a share of long-term capital gain, and its price falls to $18.\n\nMira now has shares worth $18,000 and $2,000 of cash. That is still $20,000, so Mira has earned nothing. Yet the $2,000 is a taxable gain this year. At 15%, the bill is **$300**.\n\nBuying on December 16 instead would have cost $18 a share, with no distribution and no tax this year.",
-          "followups": [
-            "What is Mira's basis after the distribution?",
-            "What if Mira sells the shares right away?",
-            "How can Mira find the distribution date?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Waiting a few days can save real money. A client who invests $50,000 just before a fund pays out 10% of its value has $5,000 of gain to report. At 15% plus the 3.8% NIIT, that is $940 of tax on money the client never made.\n\nThe client's basis is still what they paid, so the tax may come back as a smaller gain when they sell, but that could be many years away. The distribution can also upset a careful year-end plan: it adds to AGI after the projection was done. Funds publish estimates in the fall, so the preparer can ask before the client buys.",
-          "followups": [
+            "How do I include fund distributions in a projection?",
             "Can a harvested loss offset the distribution?",
-            "Do funds I already own cause the same surprise?",
-            "Is the distribution long-term if I just bought?"
+            "Does the distribution count for the NIIT?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-example.v2",
+          "preset": "card-example",
+          "text": "On December 8, Noor invests $30,000 in a stock fund in a taxable account: 1,500 shares at $20. On December 12, the fund distributes $1.60 a share of long-term capital gain, and the price drops to $18.40.\n\n1. **Distribution:** 1,500 × $1.60 = $2,400.\n2. **Value of the shares:** 1,500 × $18.40 = $27,600.\n3. **What Noor has:** $27,600 + $2,400 = $30,000, the same as before.\n4. **Tax at 15%:** 15% × $2,400 = **$360**, on no profit at all.\n\nNoor's basis in the 1,500 shares is still $30,000, so there is a built-in loss of $2,400 that will count only when the shares are sold.\n\n**Change one fact.** Noor buys the same shares inside an IRA. The $2,400 stays in the account, and the tax this year is **$0**. For money that must be invested in December, the type of account can matter as much as the date.",
+          "followups": [
+            "What if Noor had waited until December 13?",
+            "What if Noor also owed the 3.8% NIIT?",
+            "What if Noor reinvests the $2,400 in the fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The tax is unwelcome, but the larger risk is to a plan built to the dollar.\n\nSuppose a retired couple works out that they have $22,000 of room in the 0% band. On December 5, they sell shares with a $22,000 gain, tax-free. They put the proceeds into a new fund. Two weeks later, the fund distributes $4,000 of gains to them. That $4,000 lands on top of a band that is already full, so it is taxed at 15%: $600, on money they did not make. If they had bought in January, the whole plan would have worked.\n\nIt affects others in the same way. A client just under the NIIT threshold can be pushed over it. A deduction that phases out can shrink.\n\nIt also happens to funds the client has held for years, which is why a projection should include every fund's estimated distribution. In December, two questions cover it: \"What do your funds expect to pay out?\" and \"Are you about to buy one?\" Asking in March is too late to change either answer.",
+          "followups": [
+            "Why does the 0% band fill up so easily?",
+            "Where do estimates of distributions belong in the plan?",
+            "What replacement works after harvesting a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.december-fund-purchase.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "6e79f9484698",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Gains and losses sit in two boxes: held a year or less, and held longer. Each loss cancels gains in its own box first. Short-term gain is taxed at 32%, long-term at 15%. So a short-term loss is worth more, since it removes the expensive gain.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two losses are the same size, but they do not meet the same gains. Each loss is netted first against gains of its own kind, and the two kinds are taxed at very different rates.\n\n**Short-term with short-term.** Gains on assets held a year or less are taxed like wages, at 32% here. A short-term loss removes that expensive gain: $3,200.\n\n**Long-term with long-term.** Gains on assets held longer are taxed at 15% here. A long-term loss removes the cheap gain: $1,500.\n\n**The crossover.** Only when losses exceed gains within one group does the extra move to the other. With $30,000 of long-term gains, a $10,000 long-term loss never gets that far.\n\n**When the choice does not matter.** If the client had no short-term gains, a short-term loss would cross over and offset long-term gains. Both losses would then save 15%. The short-term loss is worth more only as long as there are short-term gains for it to absorb.\n\n**The holding period belongs to the loss.** It is measured to the date of sale, so a position held for 11 months in November can become long-term, and less useful, by January.\n\nThe usual mistake is to assume that the taxpayer may choose which gain a loss offsets. The order is set by law. What the client chooses is which position to sell.",
           "followups": [
-            "Can I choose which gain a loss offsets?",
-            "What if I had no short-term gains?",
-            "Does the NIIT change the comparison?"
+            "What if both positions were sold this year?",
+            "Does the NIIT change which loss is better?",
+            "What if losses exceed all of the gains?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Short-term loss:** offsets short-term gain, saving 32% × $10,000 = **$3,200**.\n2. **Long-term loss:** offsets long-term gain, saving 15% × $10,000 = **$1,500**.\n3. **Compare:** the short-term loss saves $1,700 more.\n\nA long-term loss reaches short-term gain only after using up all $30,000 of long-term gain.",
+          "text": "1. **Find what each kind of loss meets.** Short-term gains are $10,000 and long-term gains are $30,000. Both are large enough to absorb a $10,000 loss of the same kind, so neither loss crosses over.\n2. **Value the short-term loss.** It removes gain taxed at the ordinary rate: 32% × $10,000 = **$3,200**.\n3. **Value the long-term loss.** It removes gain taxed at the long-term rate: 15% × $10,000 = **$1,500**.\n4. **Compare.** $3,200 - $1,500 = $1,700 more from the short-term loss.\n\nThe most common mistake is to multiply both losses by 32%, because losses \"offset ordinary income.\" They do so only after every gain is used up, and only up to $3,000 a year. The other is to value both at 15%, because long-term gains are the larger group. The kind of loss decides, not the size of the gains.",
           "followups": [
-            "What would a $40,000 long-term loss save?",
             "What if the short-term gain were only $4,000?",
-            "Does a carryforward follow the same order?"
+            "What if there were no long-term gains?",
+            "What would a $35,000 long-term loss save?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two positions with the same loss look interchangeable on a brokerage statement. Here, choosing the wrong one costs $1,700, more than half of what the right one would have saved.\n\nThe calendar is part of the decision. A losing position becomes long-term once it has been held for more than a year, so waiting a few extra weeks can cut the loss's value from 32% to 15% for a client with short-term gains. A preparer who asks for purchase dates in November, and not only for the size of each loss, gives the client time to act while the better loss still exists.",
+          "text": "On a brokerage statement, two positions that are each down $25,000 look alike. The purchase date is in small print, and it can be worth thousands of dollars.\n\nSuppose a client in the 35% bracket has $25,000 of short-term gains and $50,000 of long-term gains taxed at 15%. The client owns two stocks, each with a $25,000 loss. One was bought in March, the other six years ago. The client sells the older one, \"since it has had its chance.\" The loss saves 15% × $25,000 = $3,750. Selling the newer one would have saved 35% × $25,000 = $8,750. The choice cost **$5,000**, and nothing on the return looks wrong, because everything reported is true.\n\nIt cannot be repaired. Once the year ends, this year's short-term gains are fixed. The March purchase will soon have been held for more than a year, and its loss will then be long-term as well.\n\nAn adviser who asks only \"Which positions are down?\" gets half of the answer. \"When did you buy them?\" is the other half.",
           "followups": [
-            "How is the holding period counted?",
-            "Should I harvest both losses?",
-            "When is the long-term loss worth just as much?"
+            "When is a long-term loss the better one to sell?",
+            "What if the client wants to keep a similar investment?",
+            "Can the unused loss still help next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-plain": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "43490944b125",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The gain built into a stock is taxed at the rate of whoever sells it. Parents in a high bracket would lose 18.8% of it to tax. Their grown child, who earns much less, pays 0%.\n\nA gift moves the shares without triggering tax, and the child steps into the parents' shoes: same cost, same purchase date. So the child reports the gain the parents would have reported, at the child's own rate. The family keeps the $2,632. The price is that the money now truly belongs to the child, who may spend it however they like.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A gain is taxed to the person who sells, at that person's rate. The gift moves the shares to someone with a lower rate before the sale takes place.\n\n**What carries over.** The child takes the parents' $4,000 basis, so the whole $14,000 of growth is still there. The parents' 3 years are added to the child's own holding period, so the gain is long-term even if the child sells the next day.\n\n**Why the tax is zero.** The child's taxable income, with the gain in it, has to stay within the 0% band, which ends at $49,450 for a single filer in 2026. A child with a good salary would pay 15% on part or all of the gain.\n\n**Three limits.**\n\n1. **Gift tax.** A gift above the annual exclusion, $19,000 per recipient in 2026, requires a gift tax return. This $18,000 gift is below it.\n2. **Kiddie tax.** Unearned income above $2,700 is taxed at the parents' rate if the child is under 18. The same is true at 18, or under 24 as a full-time student, when the child's earnings are not more than half of the child's support. At 28, it does not apply.\n3. **A real gift.** The shares and the cash belong to the child.\n\nDo not give the child a basis of $18,000. A basis equal to market value is the rule for inherited property.",
           "followups": [
-            "Do the parents need to file a gift tax return?",
-            "What if the gain pushes the child past the band?",
-            "Could the parents give shares worth less than basis?"
+            "Would this work for a parent in a low bracket?",
+            "What happens if the parents ask for the money back?",
+            "How much could a married couple give without a return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Carry over the basis and the holding period.** The child takes the parents' $4,000 basis and their 3 years, so the sale is long-term even if it happens next week.\n2. **Compute the gain.** $18,000 - $4,000 = **$14,000**.\n3. **Tax it at the child's rate.** If the child's taxable income, gain included, stays inside the 0% band, the tax is 0% × $14,000 = $0.\n4. **Find what the parents avoided.** 18.8% × $14,000 = **$2,632**.\n\nThe usual slip is to give the child a basis of $18,000, the value on the date of the gift. That is how inherited property works. A gift of appreciated property keeps the donor's basis.",
+          "text": "1. **Check the gift.** The parents recognize no gain when they give the shares. $18,000 is under the $19,000 annual exclusion for 2026.\n2. **Find the child's basis and holding period.** Both carry over: $4,000 and 3 years.\n3. **Compute the gain.** $18,000 - $4,000 = **$14,000**, long-term.\n4. **Apply the child's rate.** At 28, the kiddie tax does not apply, and the gain is inside the 0% band: 0% × $14,000 = **$0**.\n5. **Measure the saving.** The parents would have paid 15% + 3.8% = 18.8%: 18.8% × $14,000 = **$2,632**.\n\nThe most common mistake is a basis of $18,000, which gives no gain at all. The tax happens to be zero either way here, so the error is easy to miss. For a child in the 15% band, it would hide $14,000 of taxable gain. Another is to call the gain short-term because the child owned the shares for only a week.",
           "followups": [
-            "How would the result change if the child inherited them?",
-            "What if the child were 17?",
-            "Is the $18,000 gift above the annual exclusion?"
+            "What if the child already had $45,000 of taxable income?",
+            "What if the shares were worth $30,000?",
+            "What if the child were 20 and in college?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters.v3",
           "preset": "card-matters",
-          "text": "Giving shares to an adult child can save this family $2,632 that selling first would cost. But a full-time student of 20 who does not earn over half their own support may face the kiddie tax. A large gift may need a gift tax return, and the parents must not take the money back.",
+          "text": "The family's saving depends on facts about the child that parents often do not mention.\n\nSuppose the same shares go to a daughter who is 20, a full-time student, and has no job. She sells them for a $14,000 gain. The family expects no tax. But she earns less than half of her own support, so the kiddie tax applies. The part above $2,700 is taxed at her parents' rate: $14,000 - $2,700 = $11,300, and 15% × $11,300 = $1,695. If her simple return leaves this out, her tax is understated by that much, and the bill comes to a student who has already spent the money on tuition.\n\nThe second danger is a gift that is not one. Parents who have the child sell the shares and send back the cash have not given anything away. The gain is then theirs, their income is understated by $14,000, and they owe $2,632 with interest.\n\nDone properly, the plan helps both. The parents move money that they meant to give anyway, and the tax on the growth disappears. It needs three questions first: How old is the child? What else does the child earn? Is the money really the child's to keep?",
           "followups": [
-            "How does the kiddie tax figure the tax?",
-            "Can this work for an elderly parent instead?",
-            "Can the couple split a larger gift?"
+            "When does a student stop being subject to the kiddie tax?",
+            "Why does the donor's holding period count?",
+            "Does the gain still raise the child's AGI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters": 2
+        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "9fb40ebe6b7e",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Owning part of a business can make you either an investor or a worker in it. If you only collect your share of the profit, the tax law treats that share like a dividend, and the 3.8% tax applies. If you are genuinely involved, usually more than 500 hours in the year, your share is income from your own business, and the extra tax does not touch it.\n\nSo the same $80,000 costs this owner $3,040 more as a bystander than as a participant. Only the owner's involvement changed, not the profit. The other $10,000, from investments, is taxed either way.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The NIIT applies to income earned as an investor. An owner who does not materially participate in a business is treated as one, so the $80,000 share is included. An owner who does participate is treated as someone at work, and the share drops out.\n\n**Why the saving is the full 3.8%.** MAGI is $150,000 over the joint threshold, far more than the investment income in either case. So the tax follows investment income: $90,000 if passive, $10,000 if not. If MAGI were only slightly over the threshold, the saving would be smaller.\n\n**What material participation takes.** The test most owners use is more than 500 hours in the activity during the year. Hours in December count like any others. Reading financial statements as an investor does not count. The hours should be recorded as they are worked.\n\n**No trade-off for an S corporation shareholder.** The share of an S corporation's income is not self-employment income, so avoiding the NIIT does not bring self-employment tax.\n\n**The exception.** Profit from trading financial instruments or commodities is always net investment income.\n\n**When passive is better.** Passive losses can offset only passive income. An owner with such losses elsewhere may want this income to stay passive.\n\nThe exam trap is to apply 3.8% to all $90,000 as the saving. The other $10,000 is taxed either way.",
           "followups": [
-            "Which hours count toward 500?",
-            "Does participating add self-employment tax?",
-            "Do my spouse's hours count?"
+            "What records should an owner keep of the hours?",
+            "What if MAGI were only $260,000?",
+            "Do hours worked last year count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Check which amount limits the tax.** MAGI is $400,000 - $250,000 = $150,000 over the joint threshold.\n2. **Compute the NIIT if passive.** Net investment income is $80,000 + $10,000 = $90,000, less than $150,000. The tax is 3.8% × $90,000 = $3,420.\n3. **Compute it with material participation.** Only the other $10,000 counts: 3.8% × $10,000 = $380.\n4. **Take the difference.** $3,420 - $380 = **$3,040**, the same as 3.8% × $80,000.\n\nThe shortcut works only because MAGI is far enough over the threshold. If MAGI were $290,000, the $40,000 excess would cap the tax at $1,520 when passive, and participation would save only $1,520 - $380 = $1,140.",
+          "text": "1. **Measure the excess MAGI.** $400,000 - $250,000 = $150,000. It is larger than any investment income figure below, so it never limits the tax.\n2. **Tax if the owner is passive.** Investment income is $80,000 + $10,000 = $90,000, and 3.8% × $90,000 = $3,420.\n3. **Tax if the owner materially participates.** Only the $10,000 counts: 3.8% × $10,000 = $380.\n4. **Subtract.** $3,420 - $380 = **$3,040**.\n5. **Check directly.** The $80,000 leaves the tax base: 3.8% × $80,000 = $3,040.\n\nThe most common mistake is to report $3,420 as the saving, as if participation removed the whole tax. The $10,000 of other investment income is still taxed. The second is to skip step 1. If MAGI were $300,000, the excess of $50,000 would cap the passive tax at 3.8% × $50,000 = $1,900, and the saving would be only $1,900 - $380 = $1,520.",
           "followups": [
-            "What if the business trades commodities?",
-            "How many hours are needed by December 31?",
-            "Would a sole proprietor get the same saving?"
+            "What if the owner had only 450 hours in late November?",
+            "What if the other investment income were $0?",
+            "Does participation lower MAGI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters.v3",
           "preset": "card-matters",
-          "text": "Few year-end moves are as cheap as this one. An owner who has worked 470 hours by early December needs a few more weeks of real work, not a dollar of spending, to save $3,040. In January it is too late, because the test covers the whole year.\n\nThe saving depends on proof, though. If the IRS asks and the owner has no log or calendar, the income goes back to being passive, and the tax is due with interest. The advice can also turn around: an owner with passive losses from other activities may prefer this income to stay passive, so those losses can offset it.",
+          "text": "A few weeks of honest work can decide a tax of thousands of dollars, so owners are tempted to claim the hours without working them, or without writing them down.\n\nSuppose an owner's share of S corporation profit is $150,000. The owner worked about 480 hours and tells the preparer \"around 500.\" The return leaves the profit out of net investment income. On examination, the owner has no log, and the calendar supports 400 hours. The profit is passive, and the return understated the NIIT by 3.8% × $150,000 = $5,700. The owner pays it with interest.\n\nChecked in November, it would have been easy. The owner needed a few more weeks in the business and a notebook.\n\nThe goal can also be the wrong one. Suppose the owner has $60,000 of passive losses from other activities. While the profit is passive, it lets those losses through, which saves 35% × $60,000 = $21,000 this year. Crossing the line would save at most $5,700 of NIIT and block the losses. So before counting hours, an adviser asks what else the owner has that is passive.",
           "followups": [
-            "What records show material participation?",
-            "Can fewer than 500 hours ever be enough?",
-            "Does reviewing the financial statements count as work?"
+            "What kind of work counts toward the hours?",
+            "When do passive losses become deductible?",
+            "Why does an S corporation owner avoid self-employment tax?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters": 2
+        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "31c19fa2e3b4",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The seller got out for three weeks and got back in, so the tax law treats the two trades almost as if they never happened. No loss is allowed now, but it is not thrown away. It is tucked into the cost of the new shares and comes out when those are finally sold.\n\nSuppose the new shares later sell for $25,000. Counting everything paid ($20,000 + $12,500) and received ($12,000 + $25,000), the owner made $4,500. A basis of $20,500 gives exactly that gain: $25,000 - $20,500 = $4,500. The added $8,000 keeps the lifetime total right.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The seller was out of the stock for only three weeks. The law treats the old and new shares as one continuing investment, and the two answers follow from that.\n\n**No loss now.** The purchase on January 5 is 21 days after the sale, inside the 30-day window. The new tax year does not matter. The window runs straight through December 31.\n\n**The loss moves into basis.** The $8,000 is added to what the new shares cost. When they are finally sold, the gain will be $8,000 smaller, or the loss $8,000 larger. For most clients, then, a wash sale delays a deduction rather than ending it.\n\n**The holding period carries over.** The time the old shares were held is added to the new ones. If the old shares were held for two years, a gain on the new ones next month is long-term.\n\n**When the loss is really gone.** If the new shares are bought in an IRA, there is no taxable basis to increase, and the loss is never recovered.\n\n**How to keep the loss.** Wait until at least 31 days after the sale, January 15 here, or buy something similar but not substantially identical right away.\n\nThere are two traps in the numbers. One is to use $12,500 as the basis. The other is to add the whole $20,000 of old basis instead of the $8,000 loss.",
           "followups": [
-            "Why does the old holding period carry over?",
-            "What date would have been safe to buy back?",
-            "What if only half the shares were bought back?"
+            "What if only half of the shares were bought back?",
+            "Does it matter whose account buys the shares?",
+            "Can the client still offset this year's gains another way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Check the window.** December 15 to January 5 is 21 days, within 30 days after the sale, so this is a wash sale.\n2. **Measure the loss that is disallowed.** $20,000 - $12,000 = $8,000. The deduction this year is **$0**.\n3. **Add it to the cost of the new shares.** $12,500 + $8,000 = **$20,500**.\n4. **Carry over the holding period.** The time the old shares were held counts toward the new ones.\n\nThe usual slip is to stop after step 2 and give the new shares their $12,500 cost. The $8,000 would then never be deducted, and the owner would pay tax on $8,000 of gain that never existed.",
+          "text": "1. **Count the days.** December 15 to January 5 is 21 days. The limit is 30, so the purchase makes this a wash sale.\n2. **Compute the loss.** $20,000 - $12,000 = $8,000, all disallowed because all of the shares were bought back. The deduction is **$0**.\n3. **Add it to the new cost.** $12,500 + $8,000 = **$20,500**.\n4. **Carry over the holding period.** Add the time that the old shares were held.\n5. **Check the result.** The new shares cost $500 more than the old ones sold for, and the new basis is $20,500 - $20,000 = $500 more than the old one. The seller is where they would have been by never selling and putting in another $500.\n\nThe most common mistake is a basis of $12,500, which loses the $8,000 forever. Another is to allow the loss because the purchase was in a new tax year.",
           "followups": [
-            "What if the repurchase had been on January 20?",
-            "Does the new year change the 30-day count?",
-            "What if the shares had been sold at a gain?"
+            "What if the shares had been bought on December 1?",
+            "What if the replacement had cost $11,000?",
+            "What is the gain if the new shares sell for $26,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "For most investors a wash sale costs time, not the deduction. This one expected an $8,000 loss this year and will have to wait until the new shares are sold, perhaps years from now. If the loss was meant to offset a gain taxed at 32%, this year's bill is $2,560 higher than planned.\n\nThe larger danger comes later. If nobody records the added $8,000, the gain on the final sale is overstated by $8,000, and the tax on it is paid for nothing. A broker's statement may not catch a purchase in a different account, so the client's own records have to.",
+          "text": "A wash sale causes two problems, one on each return, and the second one may be years away.\n\n**This year.** The client sold to offset an $8,000 gain. The preparer sees a December sale at a loss and deducts it, since the January purchase is on next year's statement. Taxable income is understated by $8,000. At 24%, that is $1,920 to pay back with interest.\n\n**At the final sale.** Suppose the client sells the new shares two years later for $22,000. The right gain is $22,000 - $20,500 = $1,500. If nobody recorded the adjustment, the return shows $22,000 - $12,500 = $9,500. Income is overstated by $8,000, and at 15% the client pays $1,200 too much. The IRS does not question a gain that is too large.\n\nA broker adjusts the basis for repurchases in the same account. It cannot do so for a purchase at another broker or in a spouse's account. So the client's own records have to carry the $8,000, and the January purchases have to be checked before the December loss is claimed.",
           "followups": [
-            "What if the repurchase was in my IRA?",
-            "How could the client have kept the loss?",
-            "Would buying a similar fund have been safe?"
+            "How can the loss be kept without waiting 31 days?",
+            "Why is the loss lost for good in an IRA?",
+            "Does the rule apply when shares are sold at a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "a951682f152c",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask where the money comes from. A 401(k) deferral comes out of a paycheck, and once the year's last paycheck is paid there is nothing left to defer from, so December 31 ends it. A Roth conversion is income of the year it happens, so it also has to happen by December 31.\n\nIRA and HSA contributions are different. You write those checks yourself, and the law gives you until the filing deadline to decide, when you finally know your numbers. A SEP-IRA is funded by a business, so it follows the return's due date, extension included.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The deadlines follow from how each move is made. If it happens through a paycheck or counts as income of the year, it ends with the year. If the client can write a check afterward, the law allows until the return is due.\n\n**December 31.**\n\n- **401(k) deferral.** It must be withheld from pay, and the year's last paycheck is the last chance. The payroll department needs the change earlier.\n- **Roth conversion.** It is income of the year in which it takes place, so a conversion on January 2 belongs to the new year. It cannot be undone.\n\n**April 15 of the next year.**\n\n- **Traditional IRA and HSA contributions.** An extension of the return does not extend this date. The client must have been eligible for the year the contribution is for.\n\n**The return's due date, with extensions.**\n\n- **SEP-IRA.** It is an employer contribution, so it follows the deadline for filing. A self-employed person who extends has until October 15.\n\n**A date that has already passed.** A health FSA election has to be made before the plan year starts, so December is the time to choose next year's.\n\nAn exam question may test the exceptions against each other. Extending the return helps only the SEP-IRA. And IRA contributions and Roth conversions sound alike but have different deadlines.",
           "followups": [
-            "Does an extension give more time for an IRA?",
-            "When must a health FSA election be made?",
-            "Can I still raise my 401(k) deferral in December?"
+            "Which of these moves reduce FICA as well?",
+            "When must a required minimum distribution be taken?",
+            "What if a client wants to undo a conversion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-example.v2",
           "preset": "card-example",
-          "text": "It is March 10 of Year 2, and Sam, who is self-employed on the side of a regular job, wants to lower the tax for Year 1.\n\n- **Raise the Year 1 401(k) deferral?** Too late. It had to be withheld from pay by December 31.\n- **Convert an IRA to a Roth for Year 1?** Too late. A conversion now is Year 2 income.\n- **Contribute to an HSA for Year 1?** Yes, until April 15, if Sam had the right health coverage in Year 1.\n- **Fund a SEP-IRA from the side business?** Yes, and with an extension Sam has until October 15.",
+          "text": "On December 20 of Year 1, Ava reviews the year. Ava's income is higher than usual, there is $10,000 in the bank, and one paycheck is left on December 31.\n\n1. **401(k) first.** Ava asks payroll to withhold $4,000 more from the last paycheck. This cannot wait.\n2. **No Roth conversion.** It would add income to a high year, and the choice for Year 1 ends on December 31.\n3. **HSA and IRA later.** Ava can contribute for Year 1 until April 15 of Year 2, after the final numbers are known. The $10,000 can stay in the bank until then.\n\n**Change one fact.** Ava looks at all this on January 5 of Year 2. The 401(k) deferral for Year 1 is no longer possible, and a conversion would now count in Year 2. The HSA and the IRA are still open. The extra saving from the paycheck is lost, and no form filed in April can bring it back.",
           "followups": [
-            "Can Sam deduct a traditional IRA contribution too?",
-            "Does Sam's HSA contribution reduce AGI?",
-            "What if Sam does not file an extension?"
+            "What if Ava also had a side business?",
+            "What if Ava files an extension?",
+            "What limits how much Ava can put in the HSA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-matters.v2",
           "preset": "card-matters",
-          "text": "The order of the list is the order of the work. December goes to the moves that end on December 31, because a missed one cannot be repaired. An employee in the 24% bracket who meant to defer another $10,000 and remembers on January 2 has lost a $2,400 saving for that year.\n\nIRA and HSA contributions can wait until the return is being prepared, when the client knows whether the deduction is allowed and whether there is cash for it. A preparer who treats every deadline as December 31 rushes the client, and one who treats them all as April 15 costs the client money.",
+          "text": "Clients hear \"you have until you file\" and assume that it is true of everything.\n\nSuppose a client gets an extension to October 15 and plans to put $4,000 into an HSA for last year. In June, the client sends the money and tells the preparer that it is for last year. The return deducts it. But the HSA deadline was April 15, whether or not the return was extended. Last year's income is understated by $4,000, and at 22% the client owes $880 with interest. The deposit counts for this year instead, where it may use room that payroll contributions were going to fill.\n\nThe December mistakes cost more and cannot be fixed at all. A client in the 32% bracket who meant to defer another $9,000 of salary, and called payroll on January 3, has lost $2,880.\n\nSorting the moves by date also protects cash. In December, spend effort and money on what ends in December. Leave the IRA and HSA until the projection has become a return and the client knows what is worth doing.",
           "followups": [
-            "What should payroll receive before the last paycheck?",
-            "Why can't I undo a Roth conversion?",
-            "Which moves also save FICA tax?"
+            "Which contributions still work after year-end?",
+            "Does an HSA contribution lower MAGI too?",
+            "What should be on a December checklist?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.account-deadlines.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "72cff22b38f9",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Workers who are 50 or older may put extra money into a 401(k) on top of the regular limit. For most of them, that extra can go in before tax, which lowers this year's taxable income.\n\nHigher earners no longer get that choice for the extra piece. If the same employer paid them more than $150,000 last year, the catch-up must go in after tax, as Roth money. They pay tax on it now, and qualified withdrawals later are tax-free. Their regular deferrals can still be pretax. Only the catch-up is affected.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Starting in 2026, one group of employees can no longer choose how a catch-up contribution is taxed. If they make one, it goes in after tax, as a Roth contribution. This employee, with $200,000 of FICA wages last year, is in that group.\n\n**Each part of the test matters.**\n\n- **Last year's wages,** not this year's. A raise this year has no effect until next year.\n- **From this employer.** Wages earned somewhere else do not count.\n- **FICA wages above $150,000.** That is the Social Security and Medicare figure on Form W-2. It is not AGI, and a spouse's income plays no part.\n\n**What still works.** The rule covers only the catch-up, the extra amount for people 50 or older. Regular deferrals up to the normal limit can still be pretax.\n\n**Why it matters for planning.** A pretax dollar lowers taxable income, AGI, and MAGI this year. A Roth dollar lowers none of them. Its reward comes later, when qualified withdrawals are tax-free. So a high earner's December plan loses one of its usual tools.\n\n**What replaces it.** A regular deferral that is not yet at the limit, or an HSA contribution for someone with the right coverage, still reduces this year's income.\n\nThe exam trap is an employee whose wages crossed $150,000 only this year. The prior year decides.",
           "followups": [
-            "Is $150,000 adjusted for inflation?",
-            "Does the test use this year's wages?",
-            "Is a Roth catch-up still worth making?"
+            "By when must a catch-up be withheld from pay?",
+            "Does a pretax deferral restore phased-out deductions?",
+            "What catch-up does an HSA allow?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-example.v2",
           "preset": "card-example",
-          "text": "Morgan and Riley, both 56, work for Polar Inc. and each want to add a full catch-up contribution. Suppose the catch-up limit is $8,000. Last year Polar paid Riley $140,000 of FICA wages and Morgan $180,000.\n\n- **Riley** is under $150,000, so the $8,000 can be pretax. Riley's taxable wages fall by $8,000.\n- **Morgan** is over, so the $8,000 must be Roth. Morgan saves the same amount for retirement, but taxable wages do not change.\n\nAt a 24% rate, Riley's tax this year falls by 24% × $8,000 = $1,920. Morgan's falls by $0.",
+          "text": "Jordan is 58 and earned $190,000 of FICA wages from Grizzly Inc. in 2025. In January 2026, Jordan moves to Panda Industries, whose 401(k) allows catch-ups. Suppose the catch-up is $8,000 and Jordan is in the 24% bracket.\n\n1. **Whose wages count?** Those paid by the current employer, Panda, in 2025. They were $0.\n2. **Is Jordan over $150,000?** No.\n3. **Result:** the $8,000 may be pretax, and it saves 24% × $8,000 = **$1,920** this year.\n\n**Change one fact.** Jordan stays at Grizzly. Its 2025 wages of $190,000 are over the line, so the $8,000 must be a Roth contribution. Taxable income does not change, and this year's saving is **$0**. The same person with the same pay gets a different answer because the test looks at one employer at a time.",
           "followups": [
-            "What if Morgan had changed employers this year?",
-            "Can Morgan's regular deferral still be pretax?",
-            "What could lower Morgan's income instead?"
+            "What happens at Panda in 2027?",
+            "What if Grizzly had paid Jordan $145,000?",
+            "Are Jordan's regular deferrals affected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters.v3",
           "preset": "card-matters",
-          "text": "A December projection built on the old habit will be wrong. A client in the 32% bracket who plans an $8,000 pretax catch-up expects to save $2,560. If last year's wages were over the line, the money goes in as Roth, and the April bill is $2,560 higher than the client was told.\n\nThe knock-on effects disappear as well. A Roth catch-up does not lower MAGI, so it will not reduce the NIIT or restore a deduction that phases out. A client who needs MAGI lower this year has to look elsewhere: a regular pretax deferral that is not yet at its limit, or an HSA contribution.",
+          "text": "The rule breaks projections that were copied from an earlier year. Until 2026, a high earner's catch-up lowered taxable income, so many spreadsheets still subtract it.\n\nSuppose a single client in the 32% bracket plans an $8,000 catch-up and expects to save $2,560. Relying on that, the client cuts withholding by $2,560 for the rest of the year. The contribution goes in as Roth, and Form W-2 shows wages that are $8,000 higher than the projection. In April, the client owes $2,560 more than planned, and if the payments fall below the safe harbor, a penalty as well.\n\nThere is a second loss. The client was also counting on lower MAGI, to keep a deduction from phasing out or to reduce the NIIT. A Roth contribution does neither.\n\nThe Roth money is not wasted. It will come out tax-free in retirement if the withdrawal is qualified. But it solves a different problem. One question in the fall settles it: what did *this* employer report as last year's FICA wages?",
           "followups": [
-            "When is paying the tax now a good trade?",
-            "What if I changed employers last year?",
-            "Do IRA catch-ups follow the same rule?"
+            "What else could lower this client's MAGI?",
+            "How can the client fix the withholding in December?",
+            "When is paying tax now better than later?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters": 2
+        "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "a17eca38de39",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money sent to a health FSA leaves your paycheck before any federal tax touches it. You skip income tax on it, and you also skip the Social Security and Medicare tax that even a 401(k) deferral does not avoid. So the saving is bigger than your tax bracket suggests: nearly 30 cents on the dollar here, not 22.\n\nA higher earner may save less payroll tax. Social Security tax stops once wages pass a yearly cap. Someone well over the cap was not going to pay it on those last dollars anyway, so the FSA cannot save it.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two separate taxes are avoided on the same $2,000, so their rates are added. That makes an FSA dollar worth more than a dollar deferred into a 401(k), which escapes income tax but not FICA.\n\n**Income tax, 22%.** The election never enters taxable wages, so it saves the employee's bracket rate.\n\n**FICA, 7.65%.** That is 6.2% for Social Security and 1.45% for Medicare. The election is also left out of FICA wages.\n\n**Why the wage base matters.** Social Security tax stops once wages reach the base, $184,500 for 2026. An employee who earns far more than that pays no Social Security tax on the last dollars of pay. Removing $2,000 of them saves only Medicare tax: 1.45%, plus 0.9% if wages are above the Additional Medicare Tax threshold, $200,000 for a single filer.\n\n**\"Fully used\" is a condition.** Money that is not spent is generally forfeited. A plan may allow a grace period of up to two and a half months or a limited carryover. The tax saving is there either way, but the forfeited dollars are lost.\n\n**Timing.** The election is made before the plan year starts, so the client has to estimate costs in advance.\n\nMost wrong answers use only one of the two rates: $440 for income tax alone, or $153 for FICA alone.",
           "followups": [
-            "What happens to money I don't spend?",
-            "When do I have to make the election?",
-            "Does an HSA through payroll save the same taxes?"
+            "How does an HSA through payroll compare?",
+            "What is the most an employee can elect?",
+            "What if the plan has no grace period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Income tax saved.** 22% × $2,000 = $440.\n2. **Payroll tax saved.** Wages are below the Social Security wage base, so the full employee share is avoided, 6.2% + 1.45% = 7.65%: 7.65% × $2,000 = $153.\n3. **Add them.** $440 + $153 = **$593**, the same as 29.65% × $2,000.\n\nThe usual slip is to stop at $440 and forget FICA. The opposite slip is to count all 7.65% for an employee whose wages stay above the wage base. That person would save 1.45% × $2,000 = $29 of payroll tax instead of $153.",
+          "text": "1. **Compare wages with the wage base.** They are below it, so the full 7.65% of FICA applies to each dollar. This decides which payroll rate to use.\n2. **Add the rates.** 22% + 7.65% = 29.65%.\n3. **Multiply by the election.** 29.65% × $2,000 = **$593**.\n4. **Check by parts.** Income tax is 22% × $2,000 = $440, FICA is 7.65% × $2,000 = $153, and $440 + $153 = $593.\n5. **Confirm that the money is spent.** Only then is the whole $593 a gain.\n\nThe most common mistake is $440, from treating the election like a 401(k) deferral or an itemized deduction. Another is to use 15.3%, both halves of FICA, which gives $746. The employer saves its half as well, but the question asks what the employee saves. For someone far above the wage base, the answer would be (22% + 1.45%) × $2,000 = $469.",
           "followups": [
-            "What would someone in the 32% bracket save?",
-            "What if $300 of the election goes unspent?",
-            "Does the employer save anything too?"
+            "What if the employee were in the 12% bracket?",
+            "What if the employee could carry over unspent money?",
+            "When does the 0.9% Medicare tax apply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters.v2",
           "preset": "card-matters",
-          "text": "A family that will spend $2,000 on glasses, dental work, and copays either way can pay with money that skipped tax or money that did not. The second choice costs this employee $593.\n\nThe election is a commitment, though. Money left in the account is generally forfeited, unless the plan allows a grace period or a small carryover. An employee who elects $2,000 and uses $1,200 saves $593 of tax but loses $800, and ends up $207 behind. So in the fall, estimate costs you are sure to have. In December, check the balance and spend it.",
+          "text": "Most families have medical costs that they can predict. Paying for them from an FSA cuts the price by nearly 30% for this employee. The risk is that the election is a guess made before the year begins.\n\nSuppose an employee with the same rates hears \"it saves 29.65%\" and elects the full $3,400 for 2026 without adding up any bills. The tax saving is about $1,008. By December, only $1,900 has been spent. The plan carries over up to $680, so $3,400 - $1,900 - $680 = $820 is forfeited. Most of the saving is gone.\n\nAn election of $1,900 would have saved about $563 with nothing lost.\n\nThe other mistake is quoting the wrong rate. An adviser tells an employee earning $300,000 that an FSA saves the income tax rate \"plus 7.65%.\" Above the wage base, the 6.2% is not there to save. The promise is too high by $124 on $2,000. That will not hurt anyone much, but it is the same error that distorts a bigger projection.",
           "followups": [
-            "What expenses can an FSA pay for?",
-            "How long is the grace period?",
-            "Can I have both an FSA and an HSA?"
+            "What should an employee check in December?",
+            "How is an HSA different when money is left over?",
+            "Which costs should the estimate include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "4e251470baa4",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The yearly HSA limit is a cap on the account, not on you. It does not care whose money went in. If your employer puts in $2,000, that much of the space is already taken, just as if you had contributed it yourself.\n\nAt 60, this person gets a little more space, an extra $1,000 for savers who are 55 or older. So the account can hold $10,000 of contributions for the year, and $7,500 is already there. The remaining $2,500 can go in until April 15, and the owner can deduct it even though it did not run through payroll.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-detail.v1",
+          "preset": "card-detail",
+          "text": "There is one limit for the year, and every contribution uses it up, whoever makes it. So the room left is the limit less the total already in.\n\n**Build the limit.** Family coverage gives $9,000 here. At 55 or older, the owner adds $1,000. Coverage lasted all year, so nothing is prorated: $10,000.\n\n**Count everything.** The employer's $2,000 counts. So do salary reductions through a cafeteria plan, which are treated as employer contributions even though the money comes from the employee's pay. That is $7,500 in all.\n\n**What the last $2,500 is worth.** Paid directly by April 15, it is deductible for AGI, so the owner does not need to itemize. It also lowers MAGI. It does not save FICA, because the wages have already been taxed. Only contributions through payroll do that.\n\n**Who may contribute.** Someone covered by a high-deductible health plan with no disqualifying coverage. Enrolling in Medicare ends eligibility, usually at 65. At 60, this person has a few years left.\n\n**An FSA is different.** HSA money that is not spent stays in the account and belongs to the owner, so there is no reason to hold back a contribution for fear of losing it.\n\nThe two classic errors pull in opposite directions: leaving out the employer's money, and leaving out the catch-up.",
           "followups": [
-            "What if I put in too much?",
-            "Does my own late contribution save FICA too?",
-            "What if my coverage started in July?"
+            "How does retiring into Medicare change the plan?",
+            "Does an extension move the April 15 deadline?",
+            "What does paying through payroll save?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the full limit.** The family amount plus the catch-up for age 55 or older: $9,000 + $1,000 = $10,000.\n2. **Add up everything already contributed.** The employer's money counts: $2,000 + $5,500 = $7,500.\n3. **Subtract.** $10,000 - $7,500 = **$2,500** of room.\n\nThe slip to avoid is leaving out the employer's $2,000. That would show $4,500 of room, and a contribution of that size would put the account $2,000 over the limit. Forgetting the catch-up errs the other way and shows only $1,500.",
+          "text": "1. **Start with the coverage limit.** Family coverage all year: $9,000.\n2. **Add the catch-up.** Age 60 is 55 or older: $9,000 + $1,000 = $10,000.\n3. **Total what has gone in.** Employer money and employee money both count: $2,000 + $5,500 = $7,500.\n4. **Subtract.** $10,000 - $7,500 = **$2,500**.\n5. **Set the date.** It can be paid until April 15 of next year and still count for this year.\n\nThe most common mistake is to subtract only the employee's $5,500. That gives $10,000 - $5,500 = $4,500, and paying it would put $12,000 into an account with a $10,000 limit. If the catch-up is left out as well, the answer is $9,000 - $5,500 = $3,500, which is still $1,000 too much. Read the facts for \"employer\" before you subtract anything.",
           "followups": [
-            "What if the employee were 50?",
-            "Do payroll contributions count toward the limit?",
-            "How much tax would the $2,500 save?"
+            "What if the employer had contributed nothing?",
+            "What if the owner turned 55 this year?",
+            "What does the $2,500 save in the 24% bracket?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-matters.v2",
           "preset": "card-matters",
-          "text": "Unused room is a deduction left on the table. For a client in the 22% bracket, filling the last $2,500 saves $550 of income tax, and it can be done after the year has ended, when most other moves are closed.\n\nIt is worth more attention as clients near 65. Enrolling in Medicare ends their right to contribute, so each year before it is one of the last chances to put money into an account that is deductible going in and tax-free coming out for medical costs. Overshooting is also a problem: extra contributions have to be taken back out or they are penalized.",
+          "text": "The last contribution of the year is often made in a hurry in April, with a payroll form that shows only part of the story.\n\nSuppose this client says, \"I put in $5,500,\" and the preparer computes $4,500 of room. The client pays it and deducts it. But the employer's $2,000 was already in, so the account is $2,000 over the limit. The deduction is too large, and taxable income is understated by $2,000. The extra money also has to come out, or it bears a penalty tax for each year that it stays. Form W-2 shows the employer's contributions, so the preparer had the answer in the file.\n\nThe opposite mistake is quieter. A client at 60 who does not know about the catch-up leaves $1,000 of room unused each year. At a 22% rate, that is $220 a year. From 55 to 64, it adds up to $2,200, plus the growth.\n\nOnce Medicare begins, the chance ends. For a client about to retire, the last year of coverage is the last full year to fill the account.",
           "followups": [
-            "When exactly does eligibility end at Medicare?",
-            "Can a spouse make a catch-up contribution too?",
-            "Does an HSA contribution lower MAGI for the NIIT?"
+            "What makes someone ineligible besides Medicare?",
+            "Why is an HSA contribution a good last-minute move?",
+            "Do salary reductions count as the employer's money?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-detail": 1
       }
     },
     {
@@ -711,37 +726,37 @@
       "hash": "a35ab916194a",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money in a traditional IRA will be taxed once, whenever it comes out. A Roth conversion lets you choose the year. You move money to a Roth IRA, pay the tax now, and never pay it on that money again.\n\nSo you want to do it when your tax rate is at its lowest. For many people that is the quiet stretch after the paychecks stop and before the law forces IRA withdrawals. Convert enough to fill the low brackets and no more, because the next dollar is taxed at a higher rate and there is no taking it back.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A conversion moves the date of a tax that is coming anyway. It pays when the rate in the year of the conversion is lower than the rate the money would bear later. So the best time is the year with the lowest rate.\n\n**Where low-income years come from.** Salaries stop at retirement. Required distributions start at 73 or 75. In between, taxable income may be small, and the low brackets go unused. A year with a business loss or a career break can work the same way.\n\n**Why size matters.** The converted amount is ordinary income and is added on top of everything else. The first dollars may be taxed at 12%, and later ones at 22%. Converting part of the account each year fills the low bracket several times.\n\n**The bracket is not the whole price.** The conversion is not investment income for the NIIT, but it raises MAGI. So it can expose dividends and gains to the 3.8% tax, shrink the senior deduction, or push qualified dividends out of the 0% band.\n\n**No second chance.** A conversion can no longer be reversed. If income turns out higher than projected, the tax stands. That is why it is usually done in December, when the year is nearly known.\n\nA tempting wrong answer is \"in a high-income year, when the deduction is worth more.\" A conversion is income, not a deduction.",
           "followups": [
-            "How much should I convert each year?",
-            "Can a conversion make my Social Security taxable?",
-            "Where should the money for the tax come from?"
+            "What is the deadline for a conversion?",
+            "What must an owner over 73 do first?",
+            "Does deferring other income compete for the same room?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan is single, retired at 66, and has $20,000 of taxable income this year, with no Social Security yet. Suppose the 12% bracket ends at $50,000, and Jordan expects required withdrawals to be taxed at 22% later.\n\nConverting $30,000 fills the 12% bracket exactly and costs 12% × $30,000 = $3,600. The same $30,000 withdrawn later at 22% would cost $6,600, so Jordan saves **$3,000**.\n\nConverting $45,000 would overshoot. The last $15,000 would be taxed at 22% now, which gains nothing over waiting.",
+          "text": "Pat is single, retired, and has $15,000 of ordinary taxable income. Suppose the 12% bracket and the 0% band for gains and dividends both end at $50,000. Pat expects a 22% rate once required distributions begin.\n\n1. **Room in the bracket:** $50,000 - $15,000 = $35,000.\n2. **Tax now:** 12% × $35,000 = $4,200.\n3. **Tax if withdrawn later:** 22% × $35,000 = $7,700.\n4. **Saved:** $7,700 - $4,200 = **$3,500**.\n\n**Change one fact.** Pat also has $10,000 of qualified dividends, which sit on top of ordinary income. A $35,000 conversion pushes all of them out of the 0% band, and they cost 15% × $10,000 = $1,500. The conversion now costs $4,200 + $1,500 = $5,700. Converting only $25,000 leaves the dividends untaxed, so the last $10,000 of the conversion really costs $1,200 + $1,500 = $2,700, or 27%. That is more than the 22% Pat hopes to avoid.",
           "followups": [
-            "What if Jordan also had long-term gains?",
-            "Could Jordan repeat this next year?",
-            "What if tax rates are lower later?"
+            "Could Pat convert again next year?",
+            "What if Pat were 74 with a required distribution?",
+            "What if Pat's later rate were 12%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters.v3",
           "preset": "card-matters",
-          "text": "A conversion's cost depends almost entirely on when it is done. Moving $50,000 in a peak earning year at 32% costs $16,000. In a low year at 12%, it costs $6,000.\n\nThe bracket is only part of the price. The added income raises MAGI, so it can bring dividends out of the 0% band, make more Social Security taxable, or expose other investment income to the 3.8% NIIT. A client who looks only at the bracket can pay far more than the quote. Since a conversion is final, an error found in February cannot be fixed, so the projection has to be right in December.",
+          "text": "A conversion is one of the few planning moves that *raises* this year's tax on purpose. If the year or the amount is wrong, the client has simply paid more.\n\nSuppose a couple in their last working year, in the 24% bracket, converts $40,000 in December. Their MAGI goes from $250,000 to $290,000, and they have $30,000 of investment income. The conversion costs 24% × $40,000 = $9,600. It also puts them $40,000 over the NIIT threshold, so all of their investment income is taxed: 3.8% × $30,000 = $1,140 more. The total is $10,740, almost 27%. In the next year, retired and in the 12% bracket, the same conversion might have cost $4,800.\n\nThey cannot take it back. The rule that once let people undo a conversion is gone, so the $5,940 difference is the price of moving a few weeks too early.\n\nIt is also easy to use the same low bracket twice on paper. If a client defers $20,000 of income into next year *and* plans to convert next year, only one of them gets the 12% rate. The projection has to include every move together.",
           "followups": [
-            "Can I convert only part of my IRA?",
-            "What does the NIIT add to a conversion's cost?",
-            "Is it better to convert over several years?"
+            "How are two years compared in a projection?",
+            "Why does IRA income affect the NIIT at all?",
+            "When do required distributions close the window?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -749,8 +764,9 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters": 2
+        "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-detail": 1
       }
     },
     {
@@ -758,37 +774,37 @@
       "hash": "47ec0c2507c4",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The government let you put off tax on this money for decades. At a certain age, it starts asking for its share, a slice each year.\n\nThe slice is meant to spread the account over the years you might need it. Take what was in the account when last year ended and divide by a number from an IRS table, roughly the years of withdrawals still ahead. The number shrinks as you age, so the slice becomes a larger share of the account. The figure is a minimum: you may always take more, and you pay income tax on what you take.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Contributions to a traditional IRA are usually deducted, and the growth is not taxed as it builds up. The required minimum distribution makes sure that the money comes out, and is taxed, during the owner's lifetime. The formula spreads it over the years that the tables expect to remain.\n\n**The balance.** Use the account's value on December 31 of the *prior* year. What it does this year has no effect on this year's amount.\n\n**The factor.** It comes from an IRS table and depends on the owner's age this year. It gets smaller each year, so a larger share of the account must come out.\n\n**The deadline.** December 31 of each year. Only the first distribution may wait, until April 1 of the next year.\n\n**The starting age.** 73 for people born from 1951 through 1959, and 75 for people born in 1960 or later. Go by the year of birth.\n\n**It is a minimum.** The owner may take more, but the extra does not reduce next year's requirement, except by leaving a smaller balance.\n\n**How it is taxed.** As ordinary income, except for any basis from nondeductible contributions. It is not investment income for the NIIT, but it raises MAGI.\n\nOn the exam, the facts may give two balances, one at the beginning of the year and one at the end. The beginning balance, which is the prior year-end, is the one to divide.",
           "followups": [
-            "Do Roth IRAs have required distributions?",
-            "What if I have several traditional IRAs?",
-            "Can I leave the withdrawal in a brokerage account?"
+            "Can the distribution be converted to a Roth IRA?",
+            "What is the penalty for taking too little?",
+            "Is it better to take the first one early?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-example.v2",
           "preset": "card-example",
-          "text": "Alex turned 73 this year. The traditional IRA was worth $530,000 last December 31, and the IRS table gives a factor of 26.5 at age 73.\n\n$530,000 ÷ 26.5 = **$20,000**\n\nThat is the RMD for the year. During the year the account grows to $570,000, but the RMD does not change, because it is set by the balance at the end of the prior year. If Alex already took $8,000 in March, another $12,000 has to come out. For later years the deadline is always December 31. Only this first one may wait until April 1.",
+          "text": "Casey turned 74 this year. The traditional IRA was worth $612,000 last December 31 and is worth $650,000 today. The IRS factor at age 74 is 25.5. Casey withdrew $10,000 in April.\n\n1. **Choose the balance:** $612,000, last year's closing figure.\n2. **Divide:** $612,000 ÷ 25.5 = **$24,000**.\n3. **Subtract what is already out:** $24,000 - $10,000 = **$14,000**, due by December 31.\n\nDividing today's balance would give about $25,490, which is more than Casey has to take.\n\n**Change one fact.** Suppose the year is 2034 and Casey was born in 1960. People born in 1960 or later start at 75, so at 74 there is no required distribution. Casey could leave the whole account alone this year, or use the time to convert part of it to a Roth IRA at a low rate.",
           "followups": [
-            "What will next year's RMD be based on?",
-            "What if the account fell in value this year?",
-            "How is the $20,000 taxed?"
+            "What happens if Casey forgets the $14,000?",
+            "What will next year's balance be measured on?",
+            "Does the $10,000 in April really count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Two inputs carry the whole computation, and an error in either is expensive. An owner who uses today's balance after a market drop, or a factor from the wrong age, may withdraw too little, and the shortfall bears an excise tax of up to 25%.\n\nThe amount also belongs in every projection from then on. A $1,000,000 IRA at a factor of 25 forces out $40,000 of ordinary income, needed or not. That can raise the client's bracket and the tax on their Social Security. Clients who see it coming can shrink the account first, for example with conversions in earlier low-income years.",
+          "text": "The number is easy to compute and expensive to get wrong, because the IRS taxes any shortfall at up to 25%.\n\nSuppose an owner's IRA was worth $600,000 last December 31. By November, the market has fallen and it is worth $500,000. With a factor of 25, the owner divides today's balance and withdraws $20,000. The right figure is $600,000 ÷ 25 = $24,000. The $4,000 shortfall can cost 25% × $4,000 = $1,000, on top of the income tax that is due when the money comes out.\n\nThe planning side is larger. A client who reaches the starting age with $1,500,000 may have to take about $57,000 in the first year, whether or not the money is needed. If the projection leaves it out, everything built on the projection is off: the bracket, the taxable part of Social Security, the room for tax-free gains, and the estimated payments.\n\nSince the balance is known on January 1, the whole year's amount can be computed that day. No other large item in a retiree's projection is so certain so early.",
           "followups": [
-            "Can the first RMD wait until the next year?",
-            "How can I reduce future RMDs?",
-            "Can the excise tax on a shortfall be lowered?"
+            "How can a client reduce the size of future distributions?",
+            "What reduces the 25% tax?",
+            "How does the first year's deadline differ?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -796,8 +812,9 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters": 2
+        "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "d44c3e4e7944",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The law gives IRA owners one grace period: the first required withdrawal can slip into the next year, until April 1. It sounds like a gift, but it only moves the income. The second year's withdrawal is still due by December 31, so that year gets both.\n\nTwo withdrawals stacked in one year can push part of the money into a higher bracket than if each had its own year. And since you left the first one in the account over the year end, the balance used for the second is higher, so that one grows a little too.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The April 1 date is a one-time grace period for the first required distribution. It delays the income. It does not remove any.\n\n**What happens in the second year.** The second year has its own distribution, due by December 31 as usual. If the first was delayed, both are taxed in the same year.\n\n**Why the second one grows.** Each distribution is based on the prior year-end balance. If the first has not been taken, it is still in that balance, so it is divided by the factor as well. The increase is small, about 4% of the delayed amount.\n\n**What bunching can cost.** Part of the second payment may fall in a higher bracket. The added income can also shrink the senior deduction and make more Social Security taxable.\n\n**When waiting wins.** The first year has unusually high income, such as a last salary or a large gain, and the second year is low. Then two payments at a low rate cost less than one at a high rate.\n\n**How to decide.** Project both years with and without the delay, and compare the two-year totals.\n\nThe most dangerous misreading is that every distribution may wait until April 1. Only the first one can. From the second on, the deadline is December 31, and missing it brings the excise tax.",
           "followups": [
-            "Does every later RMD get this extra time?",
-            "When would delaying be the better choice?",
-            "Does the first one count for this year's tax?"
+            "How much is the excise tax for missing the deadline?",
+            "At what age does the first distribution apply?",
+            "Can part of the first distribution be taken early?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-example.v2",
           "preset": "card-example",
-          "text": "Dana's first RMD, for Year 1, is $20,400. The IRA would be worth $510,000 at the end of Year 1 if Dana takes it, and the factor for Year 2 is 25.5.\n\n- **Take it in Year 1:** $20,400 is taxed in Year 1, and Year 2's RMD is $510,000 ÷ 25.5 = $20,000.\n- **Wait until March of Year 2:** the balance is $530,400, so Year 2's RMD is $530,400 ÷ 25.5 = $20,800. Year 2 carries $20,400 + $20,800 = **$41,200**, and Year 1 carries nothing.\n\nWaiting pays only if Year 1's tax rate is high enough to make up for the bunching.",
+          "text": "Ben's first RMD, for Year 1, is $25,500. If Ben takes it in Year 1, Year 2's RMD will be $26,000. The factor for Year 2 is 25.5. Ben works through December of Year 1 in the 32% bracket and expects 12% in Year 2.\n\n1. **Take it in Year 1:** 32% × $25,500 = $8,160.\n2. **Wait until March of Year 2:** the second RMD rises by $25,500 ÷ 25.5 = $1,000, to $27,000. Year 2 has $26,500 more income: 12% × $26,500 = $3,180.\n3. **Compare:** waiting saves $8,160 - $3,180 = **$4,980** over the two years.\n\n**Change one fact.** Ben retired long ago and is in the 12% bracket in Year 1. In Year 2, the extra $26,500 would fall in the 22% bracket. Taking it on time costs 12% × $25,500 = $3,060. Waiting costs 22% × $26,500 = $5,830, which is **$2,770 more**.",
           "followups": [
-            "What if Dana still had a salary in Year 1?",
-            "What if Dana misses the April 1 date?",
-            "Could Dana split the first RMD across both years?"
+            "What if Ben took half in each year?",
+            "What if Ben also collects Social Security?",
+            "What is the last day Ben can wait?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-matters.v2",
           "preset": "card-matters",
-          "text": "Delay is easy to choose by default, and for many retirees it is the costly option. Suppose doubling up pushes $15,000 from the 12% bracket into the 22% bracket. That is $1,500 of extra tax for a few months' delay, before counting any effect on the senior deduction or the tax on Social Security benefits.\n\nThe advice turns around for someone who retires in December of the first year. With a full salary in Year 1 and none in Year 2, two withdrawals at a low rate can beat one at a high rate. The only way to know is to project both years.",
+          "text": "Two things go wrong with the grace period: clients use it without checking the price, and clients think that it repeats.\n\n**The repeat.** Suppose a client delays the first distribution, takes it in March of Year 2, and remembers \"April 1\" as the deadline. The $26,000 for Year 2 was due by December 31 of Year 2. The client plans to take it the next March. The IRS can charge 25% × $26,000 = $6,500. Prompt correction with Form 5329 lowers that to $2,600, which is still a high price for a wrong date.\n\n**The price.** For a client with level income, the delay puts two payments into one year. The tax return shows the result only as a larger number on the IRA line, so the client may never learn that a choice caused it. The senior deduction shrinks a little, more Social Security becomes taxable, and the refund that usually comes does not.\n\nA preparer who meets with the client in the fall of the first year can compare both paths. By February, the first year is closed, and only the expensive one is left.",
           "followups": [
-            "What should the two-year projection include?",
-            "How can doubling up affect Social Security?",
-            "Which birth years start at 75?"
+            "What should be compared across the two years?",
+            "Can the IRS waive the excise tax?",
+            "Does the delay change what is due in Year 3?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.first-rmd-delay.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "147f2b683b0e",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The withdrawal is how the government finally gets to tax retirement savings, so it charges a stiff price for skipping one: a quarter of whatever you failed to take. This owner should have withdrawn $40,000 and took $10,000, so the $30,000 still in the account costs $7,500.\n\nThe law would rather have the money out than the penalty paid. Take the missed amount and report it on time, and the rate falls to 10%. If there was an honest reason, such as an illness or a mistake by the bank, the IRS can drop the penalty altogether, but you have to ask.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The excise tax falls only on the part of the required amount that stayed in the account. This owner took $10,000 of $40,000, so $30,000 is exposed.\n\n**The three levels.**\n\n1. **25%.** The general rate, $7,500 here.\n2. **10%.** The rate if the owner takes the missed $30,000 and files Form 5329 within the correction window. That window generally ends with the second year after the year of the shortfall. It ends earlier if the IRS assesses the tax or mails a deficiency notice first.\n3. **Nothing.** The IRS may waive the tax if the shortfall came from a reasonable error and is being corrected. The owner has to ask.\n\n**Why the rates step down.** The aim is to get the money out and taxed as income. The law rewards owners who fix the problem before the IRS finds it.\n\n**What the excise tax does not replace.** The $30,000 is still ordinary income in the year it is withdrawn. The penalty is on top of that.\n\n**The next deadline keeps running.** The missed amount does not count toward the new year's distribution. The owner has to take both.\n\nAn exam question may give a partial withdrawal, so that candidates who apply 25% to the full RMD get $10,000. Subtract what was taken before applying any rate.",
           "followups": [
-            "How long is the correction window?",
-            "Is the missed amount also subject to income tax?",
-            "What counts as a reasonable error?"
+            "How is the required amount computed?",
+            "Does the first year have a later deadline?",
+            "Would a Roth conversion have satisfied the requirement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the shortfall.** Only the part not taken is penalized: $40,000 - $10,000 = $30,000.\n2. **Apply the full rate.** 25% × $30,000 = **$7,500**.\n3. **Apply the reduced rate if it is corrected in time.** 10% × $30,000 = **$3,000**.\n4. **See what prompt correction is worth.** $7,500 - $3,000 = $4,500.\n\nThe usual slip is to penalize the whole RMD: 25% × $40,000 = $10,000. The $10,000 the client did withdraw counts. Remember, too, that the $30,000 is still ordinary income when it finally comes out, so the excise tax is on top of the income tax.",
+          "text": "1. **Subtract what was withdrawn.** $40,000 - $10,000 = $30,000 is the shortfall.\n2. **Apply the general rate.** 25% × $30,000 = **$7,500**.\n3. **Check for the reduced rate.** If the owner withdraws the $30,000 and files Form 5329 within the correction window: 10% × $30,000 = **$3,000**.\n4. **Compare.** Correcting in time is worth $7,500 - $3,000 = $4,500.\n5. **Consider a waiver.** If there was a reasonable error and it is being fixed, ask the IRS to waive the rest.\n\nThe most common mistake is to use the whole $40,000. That gives $10,000 at 25% or $4,000 at 10% and ignores the money already taken. The other is to use 50%, the rate in older study materials, which gives $15,000. The rate is now 25%. If a question says that the missed amount was \"taken the following March and reported,\" look for the 10% answer.",
           "followups": [
-            "What if the full $40,000 had been missed?",
-            "When does the correction window end?",
-            "How does the client ask for a waiver?"
+            "What if the owner had taken $40,000 in January?",
+            "What income tax is due on the $30,000?",
+            "When would the correction window close early?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "The penalty often lands on people who are ill, grieving, or simply unaware that an old account has a requirement. At 25%, a retiree who misses a $40,000 withdrawal owes $10,000 for an oversight, plus the income tax they always owed.\n\nActing quickly is what saves money. Taking the missed amount and filing Form 5329 within the window cuts that to $4,000, and an explanation the IRS accepts can bring it to zero. A CPA who asks each older client in November about every IRA they own can prevent all of it, since the year's withdrawal can still be made by December 31.",
+          "text": "A missed distribution is usually a small oversight that nobody notices for years. During that time, the cheap way out can close.\n\nSuppose a retired client has IRAs at two banks. The client withdraws from one each year and has forgotten the other, which required $12,000. Nobody at the second bank calls, and the preparer never asks. Three years later, a statement turns up. The correction window for the first year has closed, so that year costs 25% × $12,000 = $3,000 instead of $1,200. Later years have shortfalls of their own. All of the missed money must still come out, and several years' worth of it is taxed as income at once.\n\nFound within the first year or two, the same oversight could have cost 10%, or nothing if the IRS accepted the explanation.\n\nA preparer can stop this with one question each fall: \"List every retirement account you own and what you took from it this year.\" There is still time in November to make up a missing amount without any penalty, because the deadline is December 31.",
           "followups": [
-            "Can the RMD be taken from any of my IRAs?",
-            "Is the penalty per year or one time?",
-            "Does the April 1 rule help with a missed RMD?"
+            "What counts as correcting the shortfall?",
+            "What form reports the excise tax?",
+            "How do missed amounts affect that year's bracket?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "94a2b6b80dff",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An RMD is money the government insists you take out and pay tax on this year. Moving it straight into a Roth IRA would let it go on growing tax-free, which defeats the purpose, so that is not allowed.\n\nThe law also decides which dollars are which: the first ones out of the account each year are the RMD, whatever you call them. So the order is fixed. Take the year's required amount as cash, and only then convert as much more as you like. Both amounts are income this year, which is easy to forget when choosing how much to convert.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The order matters because of how the law labels the money. At 76, the owner has a required distribution every year, and the first dollars that leave the IRA in that year *are* the required distribution. They cannot go into a Roth IRA.\n\n**Step one: take the RMD.** It comes out in cash or shares, goes to the owner, and is taxed as ordinary income.\n\n**Step two: convert.** Anything above the RMD can be converted, in any amount.\n\n**Why the RMD cannot be converted.** The purpose of the requirement is to end the tax shelter for that slice of the account. A Roth IRA would shelter it again.\n\n**What it means for the amount.** Both count as income. If the owner wants to fill a low bracket, the RMD uses the space first, and the conversion gets only what is left.\n\n**A conversion is not a substitute.** Converting $50,000 does not satisfy a $20,000 RMD. The first $20,000 of that transfer was the RMD, and it went to a place where it is not allowed.\n\n**Before the starting age,** there is no RMD, so the whole of the room is available for conversions. That is why the years just before 73 or 75 are the best ones.\n\nOn the exam, \"at any age, an owner may convert\" is true. \"In any order\" is not.",
           "followups": [
-            "Can I use the RMD to pay the conversion tax?",
-            "Does the conversion lower next year's RMD?",
-            "Does a conversion itself count toward the RMD?"
+            "What if the distribution was already taken in the spring?",
+            "How is this year's required amount found?",
+            "Is there a deadline for the conversion too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-example.v2",
           "preset": "card-example",
-          "text": "Sam is 76 and has one traditional IRA. This year's RMD is $18,000, and Sam wants to convert $50,000 to a Roth IRA in December.\n\nSam first withdraws $18,000 in cash, then converts $50,000. Taxable income rises by $18,000 + $50,000 = **$68,000**, so that is the amount to test against the brackets.\n\nIf Sam had sent the first $50,000 out of the IRA to the Roth, $18,000 of it would have been the RMD, which cannot be converted. Only $32,000 would be a valid conversion, and the $18,000 would have to come back out.",
+          "text": "Lee is 78. This year's RMD is $22,000, and Lee has taken nothing yet. The projection shows $60,000 of room before Lee's income reaches a higher bracket.\n\n1. **Take the RMD first:** $22,000 in cash. It is ordinary income.\n2. **Find the room left:** $60,000 - $22,000 = $38,000.\n3. **Convert up to that amount:** **$38,000** goes to the Roth IRA. Total added income is $60,000.\n\nIf Lee had converted $60,000 and taken nothing else, the first $22,000 of it would have been the RMD and would not have been a valid conversion.\n\n**Change one fact.** Lee took $15,000 out in May. That counts toward the RMD, so only $22,000 - $15,000 = $7,000 more must come out before the conversion. The conversion is still limited to $38,000, because the May withdrawal used part of the room as well.",
           "followups": [
-            "What if Sam already took $18,000 in May?",
-            "What will next year's RMD be based on?",
-            "Is a conversion at 76 still worthwhile?"
+            "What if Lee were 72 instead?",
+            "What if the RMD were larger than the room?",
+            "Will the conversion reduce next year's RMD?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skipping the first step causes two problems at once. The required amount sits in a Roth IRA where it does not belong, and leaving it there can bring a yearly penalty on excess contributions. The client learns of it months later, when the correction means more paperwork and amended figures.\n\nIt also changes the price of the move. A client with a $30,000 RMD who wants to fill $50,000 of low-bracket room can convert only $20,000, because the RMD uses the room first. A projection that leaves out the RMD puts $30,000 of the conversion into a higher bracket.",
+          "text": "A client asks for a conversion in December, a custodian processes it, and no one asks about the RMD. The mistake is made in a minute and takes months to undo.\n\nSuppose an owner with a $22,000 RMD moves $60,000 straight to a Roth IRA. Only $38,000 is a valid conversion. The other $22,000 is an excess contribution, which has to be taken back out, with its earnings, or it bears a penalty tax for each year that it stays. All $60,000 is taxable either way.\n\nIf the owner then learns that the RMD \"was not done\" and withdraws another $22,000, income rises to $82,000. The last $22,000 lands in a higher bracket for no reason.\n\nThe planning mistake is more common. An adviser finds $60,000 of low-bracket room and recommends a $60,000 conversion, without mentioning the RMD. Total income is $82,000. At 22% instead of 12%, the extra $22,000 costs $2,200 more than the client was told. One line in the projection, with the RMD entered before anything optional, prevents both.",
           "followups": [
-            "Would converting before RMDs begin have been cheaper?",
-            "Do Roth IRAs have RMDs for the owner?",
-            "When must the RMD be taken this year?"
+            "How does a conversion affect the NIIT?",
+            "Why do conversions work best before RMDs begin?",
+            "What if the whole RMD was missed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.rmd-before-conversion.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "14e819b64980",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine cream stirred into coffee. Once they are mixed, you cannot pour out only the cream. Your after-tax $6,000 went into the same cup as $24,000 that has never been taxed, and each dollar you take out is one fifth after-tax and four fifths pretax.\n\nUsing separate accounts does not help, because the law treats all your traditional, SEP, and SIMPLE IRAs as one cup. So converting $6,000 brings out only $1,200 of money already taxed. The other $4,800 of after-tax money is still in the mix, and it will reduce tax on later withdrawals.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The client paid tax on the $6,000 before it went in, so it should not be taxed again. The question is how much of it comes out in the conversion. The law says that it comes out evenly, mixed with everything else.\n\n**One account for this purpose.** All of the client's traditional, SEP, and SIMPLE IRAs are added together. It does not matter that the $6,000 sat in an account of its own for only a week.\n\n**The fraction.** The top is the basis, $6,000. The bottom is the December 31 balance of all those IRAs plus what was converted or distributed during the year: $24,000 + $6,000 = $30,000. The result is 20%.\n\n**What is left out.** Roth IRAs, 401(k) and other employer plans, and a spouse's IRAs.\n\n**The date.** The balance is measured at the end of the year, not on the day of the conversion. Growth, or a rollover into an IRA in November, changes the answer to a conversion made in March.\n\n**The unused basis.** $4,800 was not recovered. It stays with the client's IRAs and is tracked on Form 8606, so part of later withdrawals or conversions will be nontaxable.\n\nMany people think the taxable amount is $0, because \"that money was never deducted.\" It would be, if the client had no other IRAs.",
           "followups": [
-            "Do my spouse's IRAs count in the mix?",
-            "What form tracks the leftover basis?",
-            "What if the SEP-IRA grew after the conversion?"
+            "Who needs a backdoor Roth in the first place?",
+            "How could the SEP-IRA be kept out of the test?",
+            "What happens in the next year's conversion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Total all the IRAs.** Take the December 31 balance and add back what was converted: $24,000 + $6,000 = $30,000.\n2. **Find the nontaxable share.** Basis over the total: $6,000 ÷ $30,000 = 20%.\n3. **Apply it to the conversion.** 20% × $6,000 = $1,200 is nontaxable.\n4. **Tax the rest.** $6,000 - $1,200 = **$4,800**.\n5. **Track the unused basis.** $6,000 - $1,200 = $4,800 carries forward for later withdrawals.\n\nThe common slip is to look only at the IRA that received the $6,000, find that it was all after-tax money, and report no taxable income. The SEP-IRA counts even though it was never touched.",
+          "text": "1. **Find the basis.** The $6,000 contribution was not deducted, so basis is $6,000.\n2. **Find the total.** The December 31 balance of all traditional, SEP, and SIMPLE IRAs, plus the year's conversion: $24,000 + $6,000 = $30,000.\n3. **Divide.** $6,000 ÷ $30,000 = 20% of every dollar is nontaxable.\n4. **Split the conversion.** 20% × $6,000 = $1,200 is nontaxable, and $6,000 - $1,200 = **$4,800** is taxable.\n5. **Carry the basis forward.** $6,000 - $1,200 = $4,800 remains for later years.\n\nThe most common mistake is $0, from looking only at the account that held the contribution. The next is to leave the conversion out of the bottom of the fraction: $6,000 ÷ $24,000 = 25%, which gives a taxable amount of $4,500. The balance at year end no longer includes the converted money, so it has to be added back.",
           "followups": [
-            "What if the pretax balance were $54,000?",
-            "Why is the balance measured at year end?",
-            "How is the $4,800 of basis used later?"
+            "What if the SEP-IRA held $114,000?",
+            "What if the client's spouse owned the SEP-IRA?",
+            "What if the client converted the whole $30,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-matters.v2",
           "preset": "card-matters",
-          "text": "High earners often hear that a backdoor Roth is tax-free, and it is, but only for people with no other pretax IRA money. This client expected $0 and has $4,800 of income. In the 35% bracket, that is $1,680 of tax nobody planned for.\n\nA forgotten rollover IRA from an old job or a small SEP-IRA is usually the cause, so a preparer asks about every IRA before the conversion rather than after. The leftover $4,800 of basis has to be recorded on Form 8606 as well. If it drops out of the records, the client will be taxed on that money a second time.",
+          "text": "\"Backdoor Roth\" is often described as tax-free. For a client with old pretax IRA money, it is almost fully taxable, and the bill comes as a surprise.\n\nSuppose a client has a $94,000 rollover IRA from a former job, contributes $6,000, and converts it. The nontaxable share is $6,000 ÷ $100,000 = 6%, or $360. The other $5,640 is income. The client tells the preparer that the conversion was \"just my own after-tax money,\" and the return shows no taxable amount. Income is understated by $5,640. In the 35% bracket, the client owes $1,974 with interest.\n\nThe records matter as much as the tax. After this conversion, $5,640 of basis is still unused. If Form 8606 is not filed and kept, no one will remember it in 20 years. Every later withdrawal will be treated as fully taxable, and the client will pay tax twice on the same dollars.\n\nOne question before December 31 changes the result: \"Do you own any other traditional, SEP, or SIMPLE IRA?\" After that date, the balance is fixed.",
           "followups": [
-            "How can I get the pretax money out of the way?",
-            "Can I undo the conversion?",
-            "Does a 401(k) balance count in the test?"
+            "What move by December 31 avoids this result?",
+            "Do old 401(k) balances cause the same problem?",
+            "Can the client cancel the conversion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "dabcf3428e8d",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The trouble with a backdoor Roth is old pretax money in your other IRAs, which gets mixed into the calculation and makes most of the conversion taxable. The cure is to move that money somewhere the calculation does not look.\n\nAn employer's 401(k) is such a place. The test takes one snapshot of your IRAs, on December 31. If the pretax money is in the 401(k) by then, the only thing left in the picture is your after-tax contribution. And because a 401(k) will take only the pretax dollars, the after-tax ones stay in the IRA, right where you want them.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The pro rata test counts the client's IRAs and nothing else. If the pretax money is in a 401(k) on December 31, it is out of the test, and the only IRA money left to count is the client's own after-tax contribution.\n\n**Why it leaves the basis behind.** An employer's plan can accept only pretax dollars from an IRA. So the transfer takes out exactly the money that caused the problem. The nondeductible contribution, and its basis, cannot go along.\n\n**Why the order does not matter.** The balance is measured at year end. The client can convert in March and move the pretax money in October. Both are complete by December 31, and the conversion is nontaxable.\n\n**The transfer itself** is a rollover between pretax accounts, so it is not taxed.\n\n**What the client needs.** A current employer plan that accepts roll-ins. Many do, but not all. A self-employed client with no such plan does not have this option.\n\n**What does not work.** Moving the pretax money to a spouse, or into a separate IRA. All of the client's own traditional IRAs are added together wherever they are.\n\n**The opposite mistake.** Rolling an old 401(k) *into* an IRA late in the year brings pretax money into the test and can make an earlier conversion taxable.\n\nAn exam question may test the date and the list of accounts: employer plans, Roth IRAs, and a spouse's IRAs are out.",
           "followups": [
-            "What if my employer's plan refuses roll-ins?",
-            "Is moving IRA money into a 401(k) taxable?",
-            "Can I do the roll-in after the conversion?"
+            "How is the taxable share computed without the fix?",
+            "Which IRAs are included in the test?",
+            "What if only part of the balance is moved?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-example.v2",
           "preset": "card-example",
-          "text": "In May, Kai puts $7,000 into a traditional IRA without deducting it and converts it to a Roth. Kai also has a rollover IRA with $28,000 of pretax money.\n\n- **Leave it alone:** the after-tax share is $7,000 ÷ ($28,000 + $7,000) = 20%, so $1,400 is nontaxable and **$5,600 is taxable**.\n- **Move the $28,000 into Panda Industries' 401(k) by December 31:** the share is $7,000 ÷ $7,000 = 100%, and **nothing is taxable**.\n\nIn the 35% bracket, the transfer saves 35% × $5,600 = $1,960. Kai does it months after the conversion, and it still works, because the test looks at year end.",
+          "text": "In April, Morgan contributes $7,000 to a traditional IRA, deducts none of it, and converts it a week later. Morgan also has a rollover IRA with $133,000, all pretax, and is in the 32% bracket.\n\n1. **Without the fix:** the nontaxable share is $7,000 ÷ ($133,000 + $7,000) = 5%. Only $350 is free of tax, and $6,650 is taxable: 32% × $6,650 = $2,128.\n2. **With the fix:** in October, Morgan rolls the $133,000 into Polar Inc.'s 401(k). On December 31, there is no pretax IRA money. The share is $7,000 ÷ $7,000 = 100%, and **nothing is taxable**.\n\nThe transfer saves **$2,128**.\n\n**Change one fact.** The money leaves the IRA on January 8 instead. On December 31, the $133,000 was still there, so $6,650 is taxable, just as if Morgan had done nothing. The move will help only with next year's conversion.",
           "followups": [
-            "What if the transfer finishes on January 5?",
-            "Is the roll-in itself taxed?",
-            "What if Kai's spouse has a large IRA?"
+            "What happens to the $6,650 of unused basis?",
+            "What if the $133,000 were in Morgan's spouse's IRA?",
+            "What if Polar's plan does not accept roll-ins?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-matters.v2",
           "preset": "card-matters",
-          "text": "The fix is free of tax and has a hard deadline. With $200,000 in a rollover IRA, a $7,000 backdoor Roth is almost fully taxable, year after year. Once that balance sits in an employer's plan at year end, each year's conversion can be nontaxable. In the 35% bracket, that is worth up to about $2,400 a year.\n\nA transfer that arrives in January misses the snapshot, and the whole year's result is lost, so it should start well before December. The move is not right for everyone. The plan has to accept roll-ins, and its fees and investment choices may be worse than the IRA's.",
+          "text": "The fix can be undone by a transfer that seems unrelated, so the client's preparer needs to know about every account that moves.\n\nSuppose a client has no IRAs except a $7,000 nondeductible contribution, converted in March. Nothing should be taxable. In November, the client tidies up and rolls $273,000 from a former employer's 401(k) into an IRA. On December 31, that balance is in the test. The nontaxable share drops to $7,000 ÷ ($273,000 + $7,000) = 2.5%, or $175. The other $6,825 is income. At 35%, the tax is about $2,389, caused by a transfer that was itself tax-free. If the client had waited until January, there would have been no tax on the March conversion.\n\nThe return is likely to be wrong as well. The custodian's forms show a conversion in March and a rollover in November, on separate pages. A preparer who does not connect them reports a nontaxable conversion and understates income by $6,825.\n\nMoney moves in both directions between IRAs and employer plans. For anyone who uses the backdoor, ask about both before December 31.",
           "followups": [
-            "What should I check before moving the money?",
-            "Does the basis stay with me forever?",
-            "What if I have no employer plan?"
+            "What form tracks nondeductible contributions?",
+            "Who should use this kind of contribution at all?",
+            "Is the date of the conversion important too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-fix.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "cbd3e6fedae7",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The IRS wants tax paid as the year goes along, in four equal parts, and it checks each part on its own date. Falling behind in April is not forgiven just because you catch up in January.\n\nWithholding gets special treatment. Whatever is taken from your pay is assumed to have been taken evenly all year, even if it all came out of your last paycheck. So $20,000 withheld in December is counted as $5,000 in each of the four periods, as if you had been on time all along. A check you write yourself counts only from the day you send it.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The underpayment penalty is figured separately for each of the four installments, so paying the right total is not enough. The money has to be there on time, and withholding is the one kind of payment that can be on time after the fact.\n\n**How the shortfall arises.** Each installment should be $15,000. The $40,000 of withholding counts as $10,000 for each, so every one is $5,000 short.\n\n**Why withholding cures it.** It is treated as paid evenly through the year, whenever it was actually taken. Another $20,000 from December paychecks adds $5,000 to April, June, September, and January alike.\n\n**Why an estimate does not.** A payment made by the client counts from the day it is made. On January 15, it covers the fourth installment and leaves the other three late.\n\n**Where the $60,000 comes from.** The required annual payment is the lesser of 90% of this year's tax or 100% of last year's. The second figure is 110% if last year's AGI was over $150,000.\n\n**What it takes in practice.** A new Form W-4 or a request to payroll, early enough for the last paychecks, and enough pay to withhold from.\n\n**Another route.** If income came late in the year, the annualized income installment method can lower the earlier installments.\n\nThe penalty is the only thing avoided here. Any tax above what was paid is still due with the return.",
           "followups": [
-            "Can withholding from a pension or IRA work too?",
-            "How is the required annual payment found?",
-            "What if my paycheck is too small?"
+            "What if last year's AGI was $200,000?",
+            "Which taxes count in the required payment?",
+            "What if most of the income came in December?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find each required installment.** $60,000 ÷ 4 = $15,000.\n2. **Spread the withholding evenly.** $40,000 ÷ 4 = $10,000 counts for each installment.\n3. **Find the shortfall.** $15,000 - $10,000 = $5,000 per installment, or $5,000 × 4 = $20,000 in all.\n4. **Fix it with withholding.** ($40,000 + $20,000) ÷ 4 = $15,000, so every installment is met. The answer is **$20,000 more withheld by December 31**.\n\nThe tempting slip is a $20,000 estimate on January 15. The total paid would be the same $60,000, but the first three installments would each still be $5,000 short, and the penalty is figured one installment at a time.",
+          "text": "1. **Divide the required payment into four.** $60,000 ÷ 4 = $15,000 for each installment.\n2. **Divide the withholding into four.** $40,000 ÷ 4 = $10,000 is treated as paid on each date.\n3. **Find each shortfall.** $15,000 - $10,000 = $5,000.\n4. **Multiply back.** 4 × $5,000 = **$20,000** of extra withholding, by December 31.\n5. **Test it.** $40,000 + $20,000 = $60,000, and $60,000 ÷ 4 = $15,000. Every installment is covered.\n\nThe most common mistake is to have the client send $20,000 on January 15. The total is right, but the April, June, and September installments are still short by $5,000 each, and each has its own penalty. The other is to withhold only $5,000, enough for the January installment. Extra withholding is spread over all four dates, so $5,000 would add only $1,250 to each.",
           "followups": [
-            "How is the penalty itself computed?",
-            "What if income arrived mostly in December?",
-            "What is the 110% test?"
+            "What if the client had paid a $5,000 estimate in April?",
+            "What if this year's tax falls to $50,000?",
+            "When is the fourth installment due?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-matters.v2",
           "preset": "card-matters",
-          "text": "In early December, an employee who skipped every estimate can still erase the whole penalty with one form to payroll. By January that chance is gone, and a check for the same amount no longer repairs April, June, or September. The client pays a penalty that works like interest on money they had all along.\n\nIt helps to know what this does not do. It avoids the penalty, not the tax. If this year's tax turns out to be $75,000, the client still owes $15,000 with the return, and should have the cash ready in April.",
+          "text": "The repair is free, takes one form, and exists for only a few weeks a year. After the last paycheck, it is gone.\n\nSuppose an executive had a large stock gain in February. The required annual payment is $80,000, and withholding will be $56,000. Each installment is $20,000 and $6,000 short. In December, the adviser says, \"Just send $24,000 with the January voucher.\" The executive does. The fourth installment is covered. The first three were $6,000 short for 9, 7, and 4 months. If the penalty rate is 7%, that costs about $315 + $245 + $140 = $700, and it cannot be deducted. Asking payroll for the same $24,000 on December 10 would have cost nothing.\n\nThe amount is not large, but the client paid the whole $24,000 either way and is being charged for the method.\n\nThe advice can also mislead in the other direction. \"You're covered\" means that there is no penalty. If the actual tax is $110,000, the client still owes $30,000 in April. A good memo gives both numbers, so that the client keeps the cash ready.",
           "followups": [
-            "What if the client is only self-employed?",
-            "Can a spouse's withholding cover the shortfall?",
-            "What if this year's tax is much lower?"
+            "Can the executive's spouse have more tax withheld instead?",
+            "When does the annualized income method help?",
+            "How does a planning move change the required payment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-detail": 1
       }
     },
     {
@@ -1087,46 +1110,47 @@
       "hash": "ce6c8f17c8a2",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Self-employment tax has two parts. The Medicare part, 2.9%, hits every dollar. The Social Security part, 12.4%, stops for the year once your earnings reach a cap.\n\nSo moving income from one year to the next usually just moves the tax with it. The exception is when you are over the cap in one year and under it in the other. Above the cap, an extra dollar costs 2.9 cents. Below it, the same dollar costs 15.3 cents. Pushing income from the first kind of year into the second adds tax that you would never have paid.",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Self-employment tax has the same rates every year, so moving income usually moves the tax and nothing more. The one thing that differs from year to year is whether earnings are above the Social Security wage base.\n\n**Two rates.** Below the base, net earnings bear 12.4% for Social Security and 2.9% for Medicare, 15.3% in all. Above it, only the 2.9% remains.\n\n**Four combinations.**\n\n- **Below in both years.** The income costs 15.3% either way. Deferral delays the tax.\n- **Above in both years.** It costs 2.9% either way.\n- **Above this year, below next year.** Deferral adds 12.4%.\n- **Below this year, above next year.** Deferral saves 12.4%.\n\n**Wages count first.** A client who also has a job uses up the base with wages. A sideline can be above the base even if its own profit is small.\n\n**Weigh it with income tax.** A lower bracket next year may save 2% or 10% of the deferred amount. A crossing of the wage base can cost more than that.\n\n**The base moves.** It is $184,500 for 2026 and $192,300 for 2027, so check the figure for each year.\n\nThe common wrong answer is that deferring income \"saves self-employment tax this year.\" It may lower this year's tax and raise next year's by the same amount. Compare the two years together.",
           "followups": [
-            "Can the same rule work in my favor?",
-            "Do my wages count toward the wage base?",
-            "Is half the added tax deductible?"
+            "How do you price a deferral over two years?",
+            "Who can defer income by invoicing later?",
+            "Does S corporation profit bear this tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example.v2",
           "preset": "card-example",
-          "text": "Mira files jointly and is the couple's only earner. Net self-employment earnings will be $240,000 this year and $100,000 next year. Suppose the Social Security wage base is $185,000 in both years.\n\nMira thinks about sending a $20,000 invoice in January instead of December.\n\n- **This year:** earnings stay above the base, so the tax falls by only 2.9% × $20,000 = $580.\n- **Next year:** earnings are below the base, so the tax rises by 15.3% × $20,000 = $3,060.\n\nWaiting adds $3,060 - $580 = **$2,480**, which is 12.4% × $20,000.",
+          "text": "Riley files jointly and is the couple's only earner. Net self-employment earnings are $120,000 this year and will be $205,000 next year. Suppose the Social Security wage base is $185,000 in both years. Riley can send a $30,000 invoice in December or in January.\n\n1. **If it moves to January, this year's tax falls** by 15.3% × $30,000 = $4,590, because this year is below the base.\n2. **Next year's tax rises** by 2.9% × $30,000 = $870, because next year is above it.\n3. **Net effect:** $4,590 - $870 = **$3,720 saved**, which is 12.4% × $30,000.\n\n**Change one fact.** Next year's earnings will be $100,000 instead. Both years are now below the base, even with the $30,000 added. This year's tax falls by $4,590, and next year's rises by $4,590. The total is unchanged, so Riley should decide by income tax brackets and by the risk of being paid late.",
           "followups": [
-            "What if next year's earnings were $200,000?",
-            "Would accelerating income help Mira instead?",
-            "How much income tax would justify waiting?"
+            "What if this year's earnings were $210,000?",
+            "What if Riley also had $185,000 of wages?",
+            "What if the customer pays in December anyway?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Deferral looks like a safe move when next year's bracket is lower. Moving $20,000 from a 24% year to a 22% year saves $400 of income tax. If that same $20,000 also crosses from above the wage base to below it, self-employment tax rises by $2,480, and the client pays about $2,000 more for having waited.\n\nIt can also be an opportunity. An owner who is under the base this year and expects to be over it next year may *defer* income on purpose and avoid the 12.4%. A preparer who compares only income tax brackets misses both cases.",
+          "text": "Advisers compare income tax brackets by habit. For a self-employed client, the wage base can matter more than the bracket.\n\nSuppose a consultant will be in the 24% bracket this year and the 22% bracket next year. Earnings are far above the wage base this year and below it next year. The adviser suggests holding a $50,000 invoice until January. Income tax falls by 2% × $50,000 = $1,000. Self-employment tax rises by 12.4% × $50,000 = $6,200. The client is about **$5,200 worse off**, before counting the deduction for half of the added tax, and has also waited a month for the money.\n\nNobody made an error on either return. Both are correct, and the loss shows up only if someone adds the two years together.\n\nThe same comparison finds savings. A client who is below the base this year, and expects a very large contract next year, may gain 12.4% by *delaying* income into the year that is already over the base. In either case, the projection needs a line for self-employment tax in both years.",
           "followups": [
-            "Which income can a cash-basis owner really defer?",
-            "Does S corporation income face this tax?",
-            "What if both years are above the base?"
+            "What risks come with holding back an invoice?",
+            "How does the wage base change from 2026 to 2027?",
+            "What else makes a dollar's real rate differ from its bracket?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-detail": 1
       }
     }
   ]

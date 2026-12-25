@@ -6,46 +6,47 @@
       "hash": "8293e3eeffbc",
       "answers": [
         {
-          "id": "aud-attestation-engagements.subject-matter-criteria-party.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose that you hire someone to check whether a new fence follows the plan. The fence is what gets checked. The plan is what it is checked against. The builder answers for how it turned out. The checker built nothing and only reports.\n\nEvery attestation engagement has the same three parts. Polar promised certain things in a contract. How well it kept those promises is the subject matter, the contract's own words are the criteria, and Polar's management answers for it.\n\nThe CPA is not one of the three. If it is not clear which is which, nobody can say what the report means.",
+          "id": "aud-attestation-engagements.subject-matter-criteria-party.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every attestation engagement compares a thing with a standard, and someone other than the CPA answers for the thing. Those are the three parts.\n\n- **Subject matter** is what the report is about. Here it is not the contract but how well Polar kept it. Subject matter can be almost anything that can be measured or evaluated: controls, a forecast, or compliance.\n- **Criteria** are the benchmarks. The contract's terms say what Polar had to do, so they tell anyone what counts as compliance.\n- **Responsible party** is the one responsible for the subject matter, usually management. Polar's managers ran the business and either kept the promises or did not.\n\nThe CPA is not one of the three. The CPA measures or tests and then reports, but cannot take over responsibility for whether Polar complied.\n\n**Where an assertion fits.** In many engagements, the responsible party also makes a written statement about the subject matter, such as \"Polar complied with Sections 4 and 5 of the contract.\" That is the assertion. It is a claim about the subject matter, not the subject matter itself.\n\n**A tempting swap** is to call the contract the subject matter. To check yourself, finish this sentence: \"The CPA reports on ___, measured against ___.\" Another trap is the engaging party, the one who hires the CPA. It is often the responsible party, but a bank may hire the CPA to report on a borrower.",
           "followups": [
-            "What makes criteria acceptable to use?",
-            "Who writes the assertion about the subject matter?",
-            "Can the client and the responsible party differ?"
+            "What makes criteria suitable?",
+            "Must the CPA be independent of the responsible party?",
+            "When does the responsible party give a written assertion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.subject-matter-criteria-party.card-example.v1",
+          "id": "aud-attestation-engagements.subject-matter-criteria-party.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. tells its customers that it released 4,000 tons of carbon dioxide in Year 1. A large customer wants an independent report on that figure.\n\n- **Subject matter:** Cub's emissions for Year 1.\n- **Criteria:** a published standard for measuring emissions, which says what to count and how.\n- **Responsible party:** Cub, through its management, which did the measuring and stands behind the 4,000 tons.\n\nNow suppose that nobody could name a standard, and Cub just said that it used \"our usual method\". There would still be a subject matter and a responsible party, but nothing to measure against, and the CPA could not accept the work.",
+          "text": "Koala Co. tells its customers that it released 4,000 tons of carbon dioxide in Year 1. A large customer asks for an independent report on that figure.\n\n1. **Subject matter:** Koala's emissions for Year 1. That is the thing to be measured.\n2. **Criteria:** a published standard for measuring emissions, which says which sources to count and how to convert fuel into tons.\n3. **Responsible party:** Koala, through its management. It did the measuring and stands behind the 4,000 tons.\n4. **Assertion:** management's written statement that emissions were 4,000 tons, measured under the standard.\n\nThe CPA can now test fuel bills and calculations and form an opinion.\n\n**Change one fact.** Koala cannot name a standard. It says that it used \"our usual method\" and will not describe it. There is still a subject matter and a responsible party, but no benchmark that the CPA or the customer can use. The CPA cannot accept the engagement until there are suitable criteria.",
           "followups": [
-            "Could the CPA examine Cub's figure?",
             "What if the standard belongs to one customer only?",
-            "Must the CPA be independent of Cub?"
+            "Could the CPA examine Koala's figure without an assertion?",
+            "Could a CPA perform a review of this figure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.subject-matter-criteria-party.card-matters.v1",
+          "id": "aud-attestation-engagements.subject-matter-criteria-party.card-matters.v2",
           "preset": "card-matters",
-          "text": "A report that blurs these three invites a fight. Say that a bank reads \"Polar complied\" and assumes that it covers every promise in the loan file, while the CPA only looked at two covenants in the contract. When a third covenant turns out to have been broken, the bank blames the CPA.\n\nNaming the party matters as much. The CPA reports on Polar's compliance, but it did not run Polar and cannot keep its promises for it. If the report did not say that management is responsible, readers could treat the CPA as the guarantor of the contract, and ask it to pay for the breach.",
+          "text": "A report means something only if the reader knows what was tested, against what, and who answers for it. When any of the three is blurred, the reader fills in the gap with a guess.\n\nSuppose that a bank asks for a report on Bear Co.'s compliance with its loan agreement. The CPA tests two covenants, on debt and on working capital, and writes only that \"Bear complied with the agreement.\" The agreement has six covenants. Bear has broken the limit on dividends by paying $400,000 too much.\n\n- **The bank** reads the report as covering everything. It does not use its right to demand repayment, and Bear's cash keeps leaving as dividends.\n- **The CPA** is blamed for a covenant it never looked at.\n\nA report that identified the subject matter as compliance with two named covenants, and the criteria as those sections, would have sent the bank to check the other four.\n\nNaming the responsible party matters as much. If the report did not say that Bear's management is responsible for complying, a reader could treat the CPA as the guarantor of Bear's promises.",
           "followups": [
-            "What does an examination report have to identify?",
-            "How are engagements on compliance done?",
-            "Is management's written assertion always needed?"
+            "What must an examination report identify?",
+            "Which engagements can be performed on compliance?",
+            "What if the subject matter is materially misstated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.subject-matter-criteria-party.card-plain": 1,
-        "aud-attestation-engagements.subject-matter-criteria-party.card-example": 1,
-        "aud-attestation-engagements.subject-matter-criteria-party.card-matters": 1
+        "aud-attestation-engagements.subject-matter-criteria-party.card-example": 2,
+        "aud-attestation-engagements.subject-matter-criteria-party.card-matters": 2,
+        "aud-attestation-engagements.subject-matter-criteria-party.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "d86debaacba2",
       "answers": [
         {
-          "id": "aud-attestation-engagements.suitable-criteria.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Criteria are the ruler. If the ruler is bad, careful measuring does not help.\n\nAsk four things of a ruler. Does it measure what I care about? Is it straight, or has somebody bent it in their own favor? Would two people using it get about the same answer? Does it cover the whole length, or stop short of the awkward part?\n\n\"Our customer service is excellent\" fails at once: no two people agree on what excellent is. \"Calls are answered within 60 seconds\" can be measured. And the reader has to be able to see the ruler, or the result means nothing to them.",
+          "id": "aud-attestation-engagements.suitable-criteria.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Criteria are the ruler, and careful measuring with a bad ruler gives a bad answer. The four attributes ask whether the ruler can be trusted.\n\n1. **Relevant.** The criteria measure what users care about. Counting training hours says little about whether a security program works.\n2. **Objective.** They are not tilted toward a result. A company that writes its own standard may leave out what makes it look bad.\n3. **Measurable.** Two qualified people would reach about the same result. \"Excellent service\" fails. \"Calls answered within 60 seconds\" passes.\n4. **Complete.** Nothing is left out that would change a user's conclusion.\n\nAll four are needed, and one failure is enough. Criteria can be perfectly measurable and still incomplete.\n\n**Availability is a separate condition.** Users must be able to see the criteria, either because they are public or because they are in the practitioner's report. Good criteria that nobody can read do not help anyone. If only certain parties have them, the examination or review report carries an alert that restricts its use.\n\n**When it is decided.** Before accepting the engagement. If the criteria are not suitable, the practitioner does not accept, however much work the client is willing to pay for.\n\nExam choices may add a fifth attribute that sounds right, such as \"conservative\", \"economical\", or \"approved by management\". None of them is on the list. Criteria from a recognized body are usually suitable, but it is the four attributes that decide.",
+          "followups": [
+            "What if the criteria suit only a limited group of users?",
+            "Which criteria are used in cybersecurity examinations?",
+            "How do criteria differ from the subject matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-attestation-engagements.suitable-criteria.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. runs a call center and wants a CPA to examine this claim: \"We meet the Koala Gold Standard.\" The standard has one line: at least 90% of calls are answered within 60 seconds, not counting calls that were dropped.\n\nIn Year 1, 12,000 calls came in, 2,500 callers gave up, and 9,000 calls were answered within 60 seconds. Koala reports 9,000 ÷ 9,500 = 94.7%.\n\n1. **Relevant?** Yes. Waiting time matters to callers.\n2. **Measurable?** Yes. The phone system records it.\n3. **Objective?** No. Koala left out the dropped calls to look better.\n4. **Complete?** No. Callers who gave up are the ones who waited longest. With them, the result is 9,000 ÷ 12,000 = 75%.\n\nTwo failures are enough. The CPA cannot accept.\n\n**Change one fact.** Koala rewrites the standard to count every call and publishes it with the claim. The criteria are now suitable and available, so the CPA can accept. Koala will not meet its own 90%, but that is a result, not a problem with the criteria.",
+          "followups": [
+            "What opinion would the CPA give if 75% were reported as 94.7%?",
+            "What if the standard appeared only in a private contract?",
+            "Who is the responsible party in this engagement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-attestation-engagements.suitable-criteria.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A company that may choose its own ruler can pass any test, so without this requirement a CPA's opinion could be bought by writing easy criteria.\n\nSuppose that Grizzly Inc. sells data storage. It writes a reliability standard that ignores outages \"caused by outside vendors\" and says so only in an internal document. Its systems were down for 200 hours in Year 1, and 190 of them were blamed on vendors. Measured by its own standard, Grizzly had 10 hours of outages.\n\nA CPA who accepts that standard can test every record, find no error, and give a clean opinion. Each step is right, and the result is still misleading. A hospital chooses Grizzly because it was \"examined by an independent CPA\" and finds its records unavailable for days.\n\nThe hospital was harmed by a true opinion. That is why the question comes before the work starts. Once the report is out, \"in accordance with the criteria\" is accurate and useless at the same time, and the CPA's name has done the misleading. Asking whether the criteria were complete and available would have stopped it at the first meeting.",
           "followups": [
             "How can criteria be made available to users?",
-            "What if the criteria suit only one group?",
-            "Who chooses the criteria?"
+            "What does reasonable assurance mean in an examination?",
+            "When must the report restrict its use?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-attestation-engagements.suitable-criteria.card-example.v1",
-          "preset": "card-example",
-          "text": "Koala Co. runs a call center and wants a CPA to examine this claim: \"Our service meets the Koala Gold Standard.\" The standard has one line: calls are answered within 60 seconds, not counting calls that were dropped.\n\nIt is relevant to service, and it can be measured. But it is **not complete**, because it leaves out the callers who gave up, and it is **not objective**, because Koala left them out to look better. The CPA cannot accept the engagement on those terms.\n\nKoala rewrites the standard to count every call, and publishes it with the claim. Now the criteria are suitable, and readers can see them.",
-          "followups": [
-            "What if Koala refused to change the standard?",
-            "Are published criteria always suitable?",
-            "Could the CPA help write the criteria?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-attestation-engagements.suitable-criteria.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A company that may pick its own ruler can pass any test. Without this requirement, it could write generous criteria, meet them easily, and advertise a CPA's opinion that it did. A customer choosing a data center would see \"examined by an independent CPA\" and never learn that the standard ignored outages.\n\nThe CPA's name would be doing the misleading. That is why the question comes at the start, before the work is accepted. Once the opinion is out, \"in accordance with the criteria\" is true and useless at the same time, and explaining that afterward helps nobody.",
-          "followups": [
-            "Which criteria are used for cybersecurity examinations?",
-            "What happens if criteria turn out unsuitable midway?",
-            "Do agreed-upon procedures need criteria too?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.suitable-criteria.card-plain": 1,
-        "aud-attestation-engagements.suitable-criteria.card-example": 1,
-        "aud-attestation-engagements.suitable-criteria.card-matters": 1
+        "aud-attestation-engagements.suitable-criteria.card-example": 2,
+        "aud-attestation-engagements.suitable-criteria.card-matters": 2,
+        "aud-attestation-engagements.suitable-criteria.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "e71109e039c1",
       "answers": [
         {
-          "id": "aud-attestation-engagements.limited-criteria-alert.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A score means something only if you know how the points are counted. If two companies made up a scoring system in a private agreement, \"87 points\" is clear to them and a riddle to everyone else.\n\nSo when only those two have the rules, or only they understand them, the report says that it is meant for them alone. It is not secret. It is just that nobody else has what they would need to read it properly.\n\nPublish the rules, or print them in the report in a way that anyone can follow, and the reason for the warning goes away.",
+          "id": "aud-attestation-engagements.limited-criteria-alert.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A reader who does not have the criteria, or could not follow them, cannot tell what the conclusion means. The alert tells everyone else that the report was not written for them.\n\n**Two situations call for it:**\n\n- **Limited availability.** Only specified parties have the criteria, such as a formula in a private contract.\n- **Limited suitability.** The criteria are fine for a small group that understands them, for example because the group helped develop them, but others could easily misread them.\n\nThe two are different. Printing the criteria in the report cures the first problem. It does not cure the second if outsiders would still misunderstand them.\n\n**What the alert does not mean.** It does not say that the criteria are unsuitable. If they were unsuitable for everyone, the practitioner could not accept the engagement at all. It does not lower the level of assurance either: an examination with an alert still gives an opinion with reasonable assurance. And it does not physically stop the client from passing the report on. It warns whoever receives it.\n\n**Which reports.** The rule applies to examinations and reviews. In an agreed-upon procedures engagement, the alert is there only when the practitioner decides that one is needed.\n\nOn the exam, look for words such as \"developed by the two parties\" or \"available only to\". A published framework, or a law that anyone can read, points the other way: general use, with no alert.",
           "followups": [
-            "Does an agreed-upon procedures report need the alert?",
-            "What if the criteria are printed in the report?",
-            "What does the alert actually say?"
+            "What four attributes make criteria suitable?",
+            "Who may use a financial projection?",
+            "Is an AUP report automatically restricted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.limited-criteria-alert.card-example.v1",
+          "id": "aud-attestation-engagements.limited-criteria-alert.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. rents warehouse space from Panda Industries. Their lease has a private formula for \"usable storage days\", which sets the rent. Grizzly asks a CPA to examine Panda's statement that there were 310 such days in Year 1.\n\nThe formula exists only in the lease, which the two have not made public. The CPA can accept the work, because both users have the formula. But the report must include an **alert restricting its use** to Grizzly and Panda.\n\nIf the statement had been about square feet, measured by a method published for the whole industry, the report could have gone to anyone, with no alert.",
+          "text": "Grizzly Inc. rents warehouse space from Panda Industries. Their lease has a private formula for \"usable storage days\", which sets the rent. Panda states that there were 310 such days in Year 1, and Grizzly asks a CPA to examine that statement.\n\n1. **Are the criteria suitable?** Yes, for these two. They wrote the formula together, it is measurable, and it covers what they care about.\n2. **Are they available to the intended users?** Yes. Grizzly and Panda both have the lease.\n3. **Are they available to anyone else?** No.\n4. **Result.** The CPA can accept the engagement, and the report must include an **alert restricting its use** to Grizzly and Panda.\n\n**Change one fact.** The statement is about square feet of space, measured by a method published for the whole industry. Anyone can look the method up and understand the result. The report needs no alert, and Panda could show it to a new tenant.",
           "followups": [
-            "Could Panda show the report to a new tenant?",
+            "What if the formula were printed in the report?",
             "Would a review report need the same alert?",
-            "Who decides whether criteria are understood by others?"
+            "Who is the responsible party for the 310 days?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.limited-criteria-alert.card-matters.v2",
+          "id": "aud-attestation-engagements.limited-criteria-alert.card-matters.v3",
           "preset": "card-matters",
-          "text": "Reports get forwarded. Say that a warehouse and its customer agree on a private formula that counts a half-empty building as a full day. A lender who sees \"310 usable storage days, in our opinion fairly stated\" may think that the building was full for 310 days, and value it wrongly on the strength of a CPA's opinion that was correct.\n\nNothing in the opinion was false. The reader simply lacked the key. The alert says so in advance, so the lender knows to ask for something else, and the CPA is not answerable for a use it warned against.",
+          "text": "Reports get forwarded, and a reader without the key can draw a wrong conclusion from a correct opinion.\n\nSuppose that Kodiak Co. and one customer agree on their own definition of an \"on-time\" delivery: any delivery within five days of the promised date. A CPA examines Kodiak's statement that 98% of its deliveries were on time and gives a clean opinion. Measured by the promised date itself, only 71% were.\n\nKodiak shows the report to a second customer, a hospital that needs supplies on the exact day. If the report carries no alert, the hospital sees 98% and an independent CPA's opinion, and it signs a $2,000,000 contract. Nearly three deliveries in ten arrive late.\n\nNothing in the opinion was false. The hospital lacked the definition, and nothing told it to ask. With the alert, it reads that the report is intended only for Kodiak and the first customer. It asks why, and learns about the five days before it signs.\n\nThe alert protects the CPA too, who should not have to answer for a use that the report warned against.",
           "followups": [
-            "Can the CPA stop others from reading the report?",
-            "What if the CPA forgets the alert?",
-            "Which other reports carry a restriction on use?"
+            "What makes criteria complete?",
+            "Could Kodiak get a report for general use instead?",
+            "Which other reports are for limited use?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "aud-attestation-engagements.limited-criteria-alert.card-plain": 1,
-        "aud-attestation-engagements.limited-criteria-alert.card-example": 1,
-        "aud-attestation-engagements.limited-criteria-alert.card-matters": 2
+        "aud-attestation-engagements.limited-criteria-alert.card-example": 2,
+        "aud-attestation-engagements.limited-criteria-alert.card-matters": 3,
+        "aud-attestation-engagements.limited-criteria-alert.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "4be628562724",
       "answers": [
         {
-          "id": "aud-attestation-engagements.attestation-assurance-levels.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Three ways to ask someone about a used car. \"Test everything and tell me whether it is sound.\" \"Look it over and tell me if anything seems wrong.\" \"Check the tire tread and the battery, and give me the readings.\"\n\nThe first gets you an opinion, the second a cautious \"nothing caught my eye\", and the third a list of readings that you judge for yourself. Each usually costs less than the one before, and each tells you less.\n\nThe third is different in kind, not only in amount. The CPA draws no conclusion at all, so the thinking moves to the person who asked.",
+          "id": "aud-attestation-engagements.attestation-assurance-levels.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What the practitioner may say depends on how much evidence stands behind it, so each step down the list has less work and a weaker ending.\n\n- **Examination.** Extensive procedures, similar to an audit. The evidence supports reasonable assurance, a high level but not a guarantee, and the report states an **opinion**: \"In our opinion, ...\"\n- **Review.** Mainly inquiry and analytical procedures. That supports only limited assurance, and the report states a **conclusion** in negative form: \"We are not aware of any material modifications ...\"\n- **Agreed-upon procedures.** Specific steps that the engaging party agrees are appropriate. The report lists the steps and the **findings**. It draws no conclusion, so users have to do that themselves.\n\nThe first two differ in amount. The third differs in kind. A practitioner who performs 50 procedures under an agreed-upon procedures engagement still gives no assurance, because the standard does not ask whether the procedures were enough.\n\n**What does not change.** The practitioner must be independent in all three. This is a common trap, because \"no assurance\" suggests that independence is not needed, as in a compilation. A compilation is not an attestation engagement.\n\n**What is not always available.** A review cannot be performed on prospective financial information, internal control, or compliance with specified requirements.\n\nTo identify the service on the exam, read the ending of the report. \"Opinion\", \"not aware of\", or a list of exceptions gives it away.",
           "followups": [
-            "When would someone choose agreed-upon procedures?",
-            "Are all three available for every subject?",
-            "Is independence required for all three?"
+            "What procedures may an AUP engagement include?",
+            "Why can't a forecast be reviewed?",
+            "Who decides whether agreed-upon procedures are appropriate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.attestation-assurance-levels.card-example.v1",
+          "id": "aud-attestation-engagements.attestation-assurance-levels.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. says that it recycled 70% of its packaging in Year 1. It asks a CPA firm what it could report.\n\n- **Examination:** the firm tests weights and shipping records in depth. \"In our opinion, the 70% is presented, in all material respects, in accordance with the criteria.\"\n- **Review:** it compares the figure with last year's and asks the plant managers questions. \"We are not aware of any material modifications that should be made.\"\n- **Agreed-upon procedures:** it compares 25 recycling receipts with the log. \"24 agreed. One was 300 pounds lower.\"\n\nOnly the last leaves Polar's customers to decide what the result says about the 70%.",
+          "text": "Polar Inc. states that it recycled 70% of its packaging in Year 1, measured by a published standard. It asks a CPA firm what kind of report it could get.\n\n1. **Examination.** The firm tests weights, shipping records, and the recycler's receipts in depth. \"In our opinion, the statement that 70% was recycled is presented, in all material respects, in accordance with the criteria.\"\n2. **Review.** The firm compares the figure with last year's, by plant, and asks the plant managers about changes. \"We are not aware of any material modifications that should be made.\"\n3. **Agreed-upon procedures.** The firm compares 25 recycling receipts with the log. \"Twenty-four agreed. One was 300 pounds lower than the log.\"\n\nOnly the last leaves Polar's customers to decide what the result says about the 70%.\n\n**Change one fact.** Polar wants a report on whether it *complied* with a recycling law. The review drops out, because the attestation standards do not permit a review of compliance. The examination and agreed-upon procedures remain.",
           "followups": [
-            "Which would cost Polar the most?",
-            "What would a misstatement do to each report?",
-            "Could Polar switch from one to another partway through?"
+            "What if the examination found that only 55% was recycled?",
+            "Who must agree that the 25 comparisons are appropriate?",
+            "Must the firm be independent for the third option?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.attestation-assurance-levels.card-matters.v1",
+          "id": "aud-attestation-engagements.attestation-assurance-levels.card-matters.v2",
           "preset": "card-matters",
-          "text": "Buyers of these reports often ask for \"a CPA to check it\" and do not know which they got. A bank that relies on 25 matching receipts as if they were an opinion has made the CPA's findings say something they do not. The other 3,000 receipts were never looked at.\n\nPrice pushes in the same direction. A client may order the cheapest service and then call it \"independently verified\" in a brochure. The three kinds of ending, opinion, conclusion, or bare findings, are how an outsider can tell what was bought, so a report that mixes them does real damage.",
+          "text": "Buyers of these reports often ask for \"a CPA to check it\" and never learn which check they got, so the ending of the report has to make the level plain.\n\nSuppose that Sloth Bear Co. wants a $1,500,000 loan and gives the bank an agreed-upon procedures report. A CPA compared 25 customer balances with invoices, and all 25 agreed. The loan officer writes in the file: \"Receivables verified by independent CPA.\"\n\nSloth Bear has 3,000 customer balances. The CPA never looked at the other 2,975, and never asked whether any of the 25 customers could pay. In fact, $600,000 of receivables are more than a year old, so assets are overstated and the collateral is worth far less than the bank believes.\n\nThe report did nothing wrong. It gave procedures and findings and stated that there was no opinion. The bank supplied the assurance in its own mind.\n\nMixing the forms does real damage for the same reason. If a CPA added \"the receivables appear fairly stated\" to those findings, the report would claim an assurance that 25 comparisons cannot support, and the CPA would share the blame for the loan.",
           "followups": [
-            "How does each report describe its own limits?",
-            "Which subjects cannot be reviewed?",
-            "How do these compare with audits and reviews?"
+            "How does an AUP report warn readers about its limits?",
+            "What wording separates a review from an examination?",
+            "Which service would have suited the bank better?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.attestation-assurance-levels.card-plain": 1,
-        "aud-attestation-engagements.attestation-assurance-levels.card-example": 1,
-        "aud-attestation-engagements.attestation-assurance-levels.card-matters": 1
+        "aud-attestation-engagements.attestation-assurance-levels.card-example": 2,
+        "aud-attestation-engagements.attestation-assurance-levels.card-matters": 2,
+        "aud-attestation-engagements.attestation-assurance-levels.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "f155a3ee01a5",
       "answers": [
         {
-          "id": "aud-attestation-engagements.assertion-based-vs-direct.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question is who goes first.\n\nIn one kind, management does the measuring and puts its claim in writing: \"Our controls worked all year.\" The CPA then tests whether that holds up. It is like grading an exam that somebody else wrote.\n\nIn the other kind, there is no claim yet. The CPA takes the criteria, does the measuring itself, and reports what it found. It writes the answer as well as standing behind it.\n\nThe strength of the ending is the same. Either way the CPA gathers enough evidence for reasonable assurance and gives an opinion.",
+          "id": "aud-attestation-engagements.assertion-based-vs-direct.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is who does the measuring, and everything else follows from that.\n\n**Assertion-based (AT-C 205).** The responsible party measures first and puts the result in writing: \"Our controls were effective all year, based on the trust services criteria.\" The practitioner requests that assertion, tests whether it holds up, and may report on the subject matter or on the assertion.\n\n**Direct (AT-C 206).** Nobody has measured yet. The practitioner applies the criteria, does the measuring or evaluating, and gives an opinion that conveys the results. With no assertion, the opinion can only be about the subject matter.\n\n**What stays the same:**\n\n- Both are examinations with reasonable assurance and an opinion.\n- Both need suitable criteria.\n- The practitioner must be independent in both.\n- A responsible party still exists in both. In a direct examination, it does not measure or assert, but it remains responsible for the subject matter.\n\n**Common traps.** One wrong choice says that a direct examination gives less assurance because there is no assertion. It does not: the evidence is just as strong. Another treats a SOC 2 engagement as direct, when management's assertion makes it assertion-based. A third applies the idea to agreed-upon procedures. Those need no assertion either, but they end in findings and not in an opinion.\n\nThe direct examination was added by SSAE 21. Before that, a practitioner could not examine something unless someone else made a claim about it first.",
           "followups": [
-            "Why would anyone want a direct examination?",
-            "Is there still a responsible party in a direct one?",
-            "Which kind is a SOC 2 engagement?"
+            "What goes into an examination report?",
+            "What if the subject matter is materially misstated?",
+            "What kind of engagement is a SOC 1 report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.assertion-based-vs-direct.card-example.v1",
+          "id": "aud-attestation-engagements.assertion-based-vs-direct.card-example.v2",
           "preset": "card-example",
-          "text": "**Assertion-based.** Kodiak Co. measures its own water use against a published standard and signs a statement: \"We used 2.1 million gallons in Year 1, measured under the standard.\" The CPA tests the meters and records, then gives an opinion.\n\n**Direct.** Bear City has never measured how well its bus service meets the state's punctuality rules, and has nothing to assert. It hires a CPA, who takes the rules, samples the trips, works out the results, and gives an opinion on them. No one at the city signs a claim.\n\nIf Kodiak refused to sign its statement, the first engagement would be missing something it needs. The second never needed it.",
+          "text": "Two organizations each want an opinion on a measurement.\n\n**Assertion-based.** Kodiak Co. measures its water use against a published standard and signs a statement: \"We used 2,100,000 gallons in Year 1, measured under the standard.\" The CPA tests meters and records and then gives an opinion on the statement or on the water use itself.\n\n**Direct.** A city has never measured how well its bus service meets the state's punctuality rules, so it has nothing to assert. It hires a CPA, who applies the rules to a sample of trips, works out that 88% were on time, and gives an opinion on that result. No one at the city signs a claim, although the city is still responsible for the buses.\n\nIn both cases, the CPA gathers enough evidence for reasonable assurance.\n\n**Change one fact.** The city's transit office measures punctuality itself and signs a statement that 88% of trips were on time. The CPA then tests that statement. The subject and the criteria are the same, but the engagement is now assertion-based.",
           "followups": [
-            "What happens if the assertion is refused?",
-            "Can the opinion be on the assertion itself?",
-            "Does the city remain responsible for its buses?"
+            "What criteria did the CPA use for the bus service?",
+            "Could the CPA do a review of the punctuality rules?",
+            "What if the CPA found that only 70% were on time?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.assertion-based-vs-direct.card-matters.v1",
+          "id": "aud-attestation-engagements.assertion-based-vs-direct.card-matters.v2",
           "preset": "card-matters",
-          "text": "Before the direct kind existed, someone who wanted an independent opinion first had to get management to make a claim. Sometimes management had not done the measuring, or did not want to commit itself. The people who needed the answer, such as a city council asking about its own bus department, were stuck.\n\nThe difference also tells a reader where the numbers came from. In an assertion-based report, two parties have worked on the figure, management and then the CPA. In a direct one, only the CPA did. If the report hides that, readers will believe in a second check that never took place.",
+          "text": "The two forms exist because sometimes the people who need an answer have no one willing or able to make the first claim.\n\nThink of a city council that suspects its bus department of poor service. The department has never measured its performance and does not want to start. Before direct examinations, the council had to get a written claim from the department before a CPA could examine anything. Agreed-upon procedures were available, but they give findings and no opinion. Now the CPA can do the measuring.\n\nThe label also tells readers where the numbers came from. Suppose that a report on Panda Industries' plant emissions is read as assertion-based. A lender assumes that Panda's engineers measured 5,000 tons and that a CPA then tested their work. In fact, the CPA did the only measurement, in a direct examination. If the lender is counting on Panda to have its own system for tracking emissions, it is wrong. When a new law requires monthly figures, Panda has no way to produce them, pays penalties, and falls behind on its loan.\n\nThe opinion was sound in both readings. The reader's picture of the company was not.",
           "followups": [
-            "How does the report show which kind it was?",
-            "Do both require the CPA to be independent?",
-            "When was the direct examination added?"
+            "What may the opinion address in an assertion-based examination?",
+            "Do both forms need suitable criteria?",
+            "Is an assertion needed for agreed-upon procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.assertion-based-vs-direct.card-plain": 1,
-        "aud-attestation-engagements.assertion-based-vs-direct.card-example": 1,
-        "aud-attestation-engagements.assertion-based-vs-direct.card-matters": 1
+        "aud-attestation-engagements.assertion-based-vs-direct.card-example": 2,
+        "aud-attestation-engagements.assertion-based-vs-direct.card-matters": 2,
+        "aud-attestation-engagements.assertion-based-vs-direct.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "88f939b4a862",
       "answers": [
         {
-          "id": "aud-attestation-engagements.misstated-subject-matter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When all is well, the CPA may say either \"the thing is right\" or \"what management says about the thing is right\". They come to the same.\n\nWhen something is wrong, they do not. Say that management admits in its statement, \"We complied, except in March.\" That statement is perfectly true. An opinion that the statement is fair would sound like good news, and the March failure would be buried inside it.\n\nSo with a material problem the CPA has to speak about the thing itself: the company did not comply in March. How bad it is decides between \"except for\" and a flat no.",
+          "id": "aud-attestation-engagements.misstated-subject-matter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A truthful assertion can hide bad news, so once there is a material misstatement the opinion has to be about the thing itself.\n\nWhen all is well, reporting on the assertion and on the subject matter come to the same. \"Management's assertion that it complied is fairly stated\" means that it complied. But suppose that management writes, \"We complied, except in March.\" That statement is true. An opinion that it is \"fairly stated\" would sound like a pass, with the March failure buried inside. So the practitioner must say directly that the company did not comply in March.\n\n**Which opinion?**\n\n| Problem | Material | Material and pervasive |\n|---|---|---|\n| Misstated subject matter | Qualified | Adverse |\n| Scope limitation | Qualified | Disclaimer |\n\nThe two rows ask different questions. In the first, the practitioner knows that something is wrong. In the second, the practitioner could not get the evidence to know.\n\n**A common error** is to give a disclaimer for a known misstatement, or an adverse opinion for missing evidence. Adverse means \"we know that it is wrong\". A disclaimer means \"we cannot say\".\n\nThe rule about the subject matter applies to the first row. It also explains why the form of a report can look different from one year to the next: a company with a clean report on its assertion last year gets one on the subject matter itself this year if a material problem turns up.",
           "followups": [
-            "When is the opinion adverse rather than qualified?",
-            "What does a scope limitation lead to?",
-            "Can the CPA report on the assertion if all is well?"
+            "What makes a misstatement pervasive?",
+            "Does a direct examination have an assertion to report on?",
+            "How would an AUP report present the same problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.misstated-subject-matter.card-example.v1",
+          "id": "aud-attestation-engagements.misstated-subject-matter.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries asserts that it kept its loan covenants all year. The CPA finds that Panda broke the debt covenant in the second quarter, and that the breach is material but limited to that one covenant.\n\nA draft says, \"In our opinion, management's assertion is fairly stated, except for...\" The reviewer sends it back. The opinion has to be on the subject matter: \"In our opinion, **except for** the noncompliance described above, **Panda complied**, in all material respects, with the specified requirements.\" That is a **qualified** opinion.\n\nIf Panda had failed most of the covenants, it would be **adverse**: Panda did not comply.",
+          "text": "Panda Industries asserts that it complied with its loan covenants all year, and Honeycomb & Hollow LLP examines its compliance. The firm finds that Panda's debt was $5,600,000 in the second quarter. The covenant allows $5,000,000.\n\n1. **Is it material?** Yes. The limit was exceeded by $600,000.\n2. **Is it pervasive?** No. The other five covenants were met.\n3. **Which opinion?** **Qualified.**\n4. **On what?** A draft says, \"Management's assertion is fairly stated, except for ...\" The reviewer sends it back. It must say, \"In our opinion, **except for** the noncompliance described above, **Panda complied**, in all material respects, with the specified requirements.\"\n\n**Change one fact.** Panda's records for the second quarter were destroyed, and the firm cannot tell whether any covenant was met in those months. Nothing is known to be wrong, but evidence is missing. That is a scope limitation, which leads to a qualified opinion or a disclaimer, depending on how much of the subject it affects.",
           "followups": [
-            "What if Panda corrects its own assertion first?",
-            "What if records for the quarter were missing?",
-            "Does the report describe the breach itself?"
+            "What if Panda had broken five of the six covenants?",
+            "Could the bank have asked for a review of compliance?",
+            "What if Panda had admitted the breach in its assertion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.misstated-subject-matter.card-matters.v1",
+          "id": "aud-attestation-engagements.misstated-subject-matter.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender reads fast. \"Management's assertion is fairly stated\" looks like a pass, even when the assertion quietly confesses to a breach. The lender may let the loan roll over and learn months later that its right to call the loan had been sitting there in the second paragraph.\n\nSpeaking directly about the subject matter removes the hiding place. It also closes off a tactic: a company that broke a covenant could otherwise write a carefully truthful assertion and collect a clean-sounding opinion on it. The CPA would have said nothing false and still helped to bury the news.",
+          "text": "Readers skim, and a report that praises the assertion can be read as praise for the subject. Speaking directly about the subject removes the hiding place.\n\nSuppose that Bear Co. writes a careful assertion: \"We complied with our loan agreement, except that working capital was below the minimum from April to June.\" Every word is true. The CPA reports, \"In our opinion, management's assertion is fairly stated.\"\n\nA lender's clerk reads the opinion, marks the file \"in compliance\", and the bank renews a $3,000,000 loan. The breach had given the bank the right to demand repayment, or to ask for more collateral. By the time someone reads the assertion itself, Bear has spent the cash and the right is worth much less.\n\nThe CPA said nothing false and still helped to bury the news. The rule also stops a tactic. Without it, a company with a problem could describe the problem accurately, collect a clean-sounding opinion on the description, and show that opinion to everyone. An opinion that begins with the breach, \"except for the noncompliance described above\", cannot be used that way.",
           "followups": [
-            "How is a pervasive misstatement recognized?",
-            "What does a disclaimer tell the reader?",
-            "Do agreed-upon procedures reports have this issue?"
+            "When may the practitioner report on the assertion?",
+            "What does a disclaimer say about the subject matter?",
+            "Which subject matters can only be examined or tested by AUP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.misstated-subject-matter.card-plain": 1,
-        "aud-attestation-engagements.misstated-subject-matter.card-example": 1,
-        "aud-attestation-engagements.misstated-subject-matter.card-matters": 1
+        "aud-attestation-engagements.misstated-subject-matter.card-example": 2,
+        "aud-attestation-engagements.misstated-subject-matter.card-matters": 2,
+        "aud-attestation-engagements.misstated-subject-matter.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "60eee0aa8c49",
       "answers": [
         {
-          "id": "aud-attestation-engagements.no-review-subject-matters.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A review relies on comparing numbers and asking questions. A forecast has no actual results to compare. Whether controls work or promises were kept takes testing, not asking. So these need an examination or specific agreed steps.",
+          "id": "aud-attestation-engagements.no-review-subject-matters.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A review relies on asking questions and comparing numbers, and for these three subjects that would give comfort without real support.\n\n- **Prospective financial information.** The results have not happened, so there are no actual figures to compare. What matters is whether the assumptions are a reasonable basis, and that takes more than asking the people who chose them.\n- **Internal control.** Whether a control works is found out by testing it. Managers who are asked will usually say that it works.\n- **Compliance with specified requirements.** Whether a promise was kept depends on what was done, which has to be tested against the requirement.\n\n**What is allowed instead.** An examination, which gives an opinion, or agreed-upon procedures, which give findings. For forecasts and projections there is a third choice, a compilation. It gives no assurance and is a SSARS engagement, not an attestation engagement.\n\n**What people confuse with these.** Pro forma information *can* be reviewed. It sounds like a forecast, but it is built on historical statements that were already audited or reviewed. Other subjects, such as a company's emissions or its hours of volunteer work, can be reviewed too, if the criteria are suitable.\n\nThe user's agreement does not change the rule. A bank that says it would be satisfied with a review of a forecast still cannot have one. On the exam, a question that offers \"a review with limited assurance\" for one of the three is testing exactly this.",
           "followups": [
-            "What does an examination of a forecast involve?",
-            "Can pro forma information be reviewed?",
-            "Is compiling a forecast an attestation engagement?"
+            "What does an examination of a forecast evaluate?",
+            "Is independence required to compile a forecast?",
+            "What limits a review of pro forma information?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.no-review-subject-matters.card-example.v1",
+          "id": "aud-attestation-engagements.no-review-subject-matters.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. asks its CPA for three \"low-cost reviews\": one of next year's forecast, one of its controls over cash, and one of its compliance with a grant.\n\nThe CPA has to say **no to all three**. It offers:\n\n- For the forecast: an examination, agreed-upon procedures, or a **compilation**, which gives no assurance.\n- For the controls: an examination or agreed-upon procedures.\n- For the grant: an examination or agreed-upon procedures.\n\nBear picks agreed-upon procedures for the grant, because the agency only wants 40 invoices compared with the budget. If Bear had asked for a review of its Year 1 recycling figures, the CPA could have agreed.",
+          "text": "Bear Co. asks its CPA for three \"low-cost reviews\": one of next year's forecast, one of its controls over cash, and one of its compliance with a grant.\n\n1. **Forecast.** No review. The CPA offers an examination, agreed-upon procedures, or a **compilation**, which gives no assurance.\n2. **Controls over cash.** No review. The CPA offers an examination or agreed-upon procedures.\n3. **Grant compliance.** No review. The CPA offers an examination or agreed-upon procedures.\n\nBear picks agreed-upon procedures for the grant, because the agency only wants 40 invoices compared with the approved budget. It picks an examination of the forecast, because a bank wants an opinion on the assumptions.\n\n**Change one fact.** Bear asks for a review of pro forma statements that show a recent acquisition as if it had happened in January. The answer is yes, provided that the historical statements of Bear and the acquired company were audited or reviewed. Pro forma information looks back at real results, so it is not on the list of three.",
           "followups": [
-            "Which option gives the bank the most comfort?",
-            "Why is compilation allowed only for the forecast?",
-            "What would the grant report contain?"
+            "What would the grant report contain?",
+            "Why is a compilation available only for the forecast?",
+            "What would the opinion on the forecast cover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.no-review-subject-matters.card-matters.v1",
+          "id": "aud-attestation-engagements.no-review-subject-matters.card-matters.v2",
           "preset": "card-matters",
-          "text": "Think of a hospital that hires a payroll company and asks for proof that its controls work. A \"review\" would have a CPA ask the payroll company's managers whether the controls work, hear yes, and report that it is not aware of any problem. The hospital would hand over the pay of 5,000 people on the strength of that.\n\nThe ban stops such comfort from being sold. It costs the client something, since an examination costs more than a review would have. But the money buys evidence, and a CPA who offers the cheaper version has broken the standards however carefully it words the report.",
+          "text": "A report that sounds reassuring but rests on conversation can be worse than no report, because people act on it.\n\nSuppose that a hospital is about to hand its payroll for 5,000 employees to Polar Inc., a payroll company, and asks for proof that Polar's controls work. Imagine that a CPA could \"review\" them. The CPA asks Polar's managers whether access to pay rates is restricted. They say yes, and believe it. The report says that the CPA is not aware of any problem.\n\nIn fact, 30 former employees can still log in, because nobody removes their accounts. One test, comparing the list of users with the list of current staff, would have shown it. One of them changes bank details, and $250,000 of wages goes to the wrong accounts.\n\nThe hospital had asked the right question and received a weak answer in a CPA's language. Under the rule, its choices are an examination, in which the controls are tested, or specific procedures whose findings it can read for itself. Both cost more thought or more money than a review would. Neither would let the hospital believe that something had been tested when it had only been discussed.",
           "followups": [
-            "What is a SOC report, and which type is it?",
-            "How are controls tested in an examination?",
-            "Can a CPA review compliance if users agree?"
+            "What kind of engagement is a SOC 2 report?",
+            "How does a review obtain its evidence?",
+            "What would an AUP report on user access look like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.no-review-subject-matters.card-plain": 2,
-        "aud-attestation-engagements.no-review-subject-matters.card-example": 1,
-        "aud-attestation-engagements.no-review-subject-matters.card-matters": 1
+        "aud-attestation-engagements.no-review-subject-matters.card-example": 2,
+        "aud-attestation-engagements.no-review-subject-matters.card-matters": 2,
+        "aud-attestation-engagements.no-review-subject-matters.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "8838a5173830",
       "answers": [
         {
-          "id": "aud-attestation-engagements.attestation-review-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An examination report ends with a statement: in our opinion, this is right. A review report ends with a statement about the CPA: we did not notice anything that needs a material change.\n\nBecause the second is weaker, the report has to admit it before the reader gets there. It says that a review covers much less ground than an examination and that no opinion is given.\n\nEverything else looks alike: the same kind of title, the same explanation of who is responsible for what, the same claim of independence. So a hurried reader has only those two places to tell the reports apart.",
+          "id": "aud-attestation-engagements.attestation-review-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An examination report tells the reader about the subject: in our opinion, this is right. A review report tells the reader about the practitioner's knowledge: we did not become aware of anything that needs a material change. The second is weaker, and the two wording differences make sure that the reader knows it.\n\n1. **The scope statement** comes before the conclusion. It says that a review is substantially less in scope than an examination, whose purpose is to express an opinion, and that no opinion is expressed here.\n2. **The negative-form conclusion** says what did not come to the practitioner's attention. It never says that the subject matter \"is fairly stated\" or \"complies\".\n\n**What the reports share.** Each has a title with the word \"independent\", identifies the subject matter, criteria, and responsible party, describes each side's responsibilities, says that AICPA attestation standards were followed, states that the practitioner is independent, and has a signature, city and state, and date. So wrong answers about \"the difference\" often name something that both contain, such as the statement on independence.\n\n**Negative form does not mean bad news.** \"We are not aware of any material modifications\" is the clean result of a review. If the practitioner does find a material misstatement that is not corrected, the conclusion is modified to say so.\n\nThe same pair of phrases appears in a review of financial statements, with \"audit\" in place of \"examination\".",
           "followups": [
-            "What do both reports have in common?",
-            "What procedures stand behind a review conclusion?",
-            "What if the CPA does notice a problem?"
+            "Which subject matters can never have a review report?",
+            "When must a review report restrict its use?",
+            "How does an AUP report end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.attestation-review-report.card-example.v1",
+          "id": "aud-attestation-engagements.attestation-review-report.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. reports that it donated 12,000 hours of staff time in Year 1. It can afford a review, not an examination.\n\nThe CPA's report says that a review is **substantially less in scope than an examination** and that it does not express an opinion. It then ends: \"Based on our review, **we are not aware of any material modifications that should be made** to the statement of volunteer hours in order for it to be in accordance with the criteria.\"\n\nKoala's publicity office wants to print \"Certified by our CPA\". The CPA objects. Nothing was certified. An honest line would be \"Reviewed by an independent CPA\", with the report attached.",
+          "text": "Koala Co. states that its staff gave 12,000 hours of volunteer time in Year 1, measured by a published method. It can afford a review but not an examination.\n\n1. **The work.** The CPA compares hours by office with last year's and asks the program manager about changes. One office doubled, and the manager explains that it opened a new project. The CPA does not call the charities or test time sheets in depth.\n2. **The scope statement.** \"A review is **substantially less in scope than an examination** ... Accordingly, we do not express such an opinion.\"\n3. **The conclusion.** \"Based on our review, **we are not aware of any material modifications that should be made** to the statement of volunteer hours in order for it to be in accordance with the criteria.\"\n\nKoala's publicity office wants to print \"Certified by our CPA\". That is wrong, because nothing was certified.\n\n**Change one fact.** Koala pays for an examination. The CPA now tests time sheets and confirms hours with the charities, and the report ends, \"In our opinion, the statement is presented, in all material respects, in accordance with the criteria.\"",
           "followups": [
-            "What would the examination opinion have said?",
-            "How would the CPA check the hours in a review?",
-            "Could the hours be the subject of agreed-upon procedures?"
+            "What if the CPA learned that 3,000 hours were invented?",
+            "What would agreed-upon procedures on the hours look like?",
+            "Could Koala's volunteer time be reviewed without independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.attestation-review-report.card-matters.v1",
+          "id": "aud-attestation-engagements.attestation-review-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two reports can sit side by side on a website, on the same letterhead, with the same signature. A buyer comparing two suppliers sees \"independent accountant's report\" for both and gives them equal credit. One supplier's data was tested, and the other's was looked over.\n\nIf the review report left out the comparison in scope, that buyer would have no way to know, and the supplier who paid for the full examination would get nothing for it. The wording also protects the CPA, who should not be held to the standard of an opinion that it plainly said it was not giving.",
+          "text": "Two reports can carry the same firm's name, the same kind of title, and the same signature and still stand for very different amounts of work. Two passages of wording are all that tells the reader which one it is.\n\nSuppose that a retailer is choosing between two suppliers on their recycling figures. Panda Industries paid for an examination. Grizzly Inc. paid for a review. If both reports said only \"independent accountant's report\", the retailer would give them equal credit.\n\nPanda's 60% was tested against weights and receipts. Grizzly's 75% was discussed with its plant manager, who counted boxes sent for recycling and not boxes recycled. The real figure is 50%. The retailer picks Grizzly for the better number, advertises it, and has to take the claim back.\n\nWith the scope statement and the negative form in place, the retailer at least has the means to see that Grizzly's figure has had less work behind it, and to ask for more. The wording also keeps the CPA from being held to an opinion that it said it was not giving. And it gives companies a reason to pay for the higher level when their readers need it.",
           "followups": [
-            "What makes a conclusion \"negative-form\"?",
-            "When is a review not allowed at all?",
-            "Is independence stated in both reports?"
+            "What evidence supports an examination opinion?",
+            "What does limited assurance rest on?",
+            "Which report gives no conclusion at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.attestation-review-report.card-plain": 1,
-        "aud-attestation-engagements.attestation-review-report.card-example": 1,
-        "aud-attestation-engagements.attestation-review-report.card-matters": 1
+        "aud-attestation-engagements.attestation-review-report.card-example": 2,
+        "aud-attestation-engagements.attestation-review-report.card-matters": 2,
+        "aud-attestation-engagements.attestation-review-report.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "9a2a80f3d269",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The CPA can suggest steps, but the engaging party must agree that they are appropriate. That is because the CPA reports only what the steps found, not whether they were enough. The steps may change, as long as that agreement comes before the report is issued.",
+          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The CPA reports what the procedures found and never says whether they were enough. Somebody has to own that question, and it is the engaging party, the one that orders the work.\n\n**What the acknowledgment says.** That the procedures are appropriate for the intended purpose. The report repeats it, so that readers know who made the judgment.\n\n**When it is needed.** Before the report is issued, not before the work begins. The procedures can develop as the work goes on. If something unexpected turns up, a step can be added or replaced, as long as the engaging party acknowledges the final set in time.\n\n**Who may write the procedures.** Anyone, including the practitioner. SSAE 19 allows the practitioner to help develop them. Helping does not shift the responsibility: the engaging party still has to say that they fit its purpose.\n\n**Who does not have to agree.** The other readers. They do not acknowledge anything. The report tells them that they are responsible for deciding whether the procedures meet their own needs.\n\nExam choices may name the wrong party. The **responsible party**, such as a borrower, does not have to acknowledge the procedures unless it is also the engaging party. The **practitioner** does not vouch that they are sufficient. And \"all intended users\" is an old answer: under the current standard, only the engaging party's acknowledgment is required.",
           "followups": [
-            "Who can be the engaging party?",
-            "Must the users of the report agree as well?",
-            "What if the engaging party will not acknowledge them?"
+            "Of whom must the practitioner be independent?",
+            "Why must the procedures be specific?",
+            "When does the report restrict its use?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-example.v1",
+          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-example.v2",
           "preset": "card-example",
-          "text": "A bank engages a CPA to look at Cub Co.'s inventory records. The CPA suggests comparing 40 items with their purchase invoices, and the bank agrees.\n\nHalfway through, the CPA learns that 15 of the items were made by Cub and have no purchase invoices. It proposes comparing those with the cost sheets instead. The bank's officer writes back on June 3, **acknowledging that the revised procedures are appropriate** for the bank's purpose. The report is issued on June 9.\n\nThe change is fine. Had the CPA simply switched the step and issued the report on June 2, the acknowledgment would have come too late.",
+          "text": "Kodiak Bank engages Birch & Burrow CPAs to look at Koala Co.'s inventory records. The CPA suggests comparing 40 items with their purchase invoices, and the bank agrees.\n\n1. **A problem comes up.** Koala made 15 of the items itself, so they have no purchase invoices.\n2. **The CPA proposes a change.** Compare those 15 with Koala's cost sheets instead. The CPA is allowed to help develop procedures, even in the middle of the work.\n3. **The bank acknowledges.** On June 3, its loan officer writes that the revised procedures are appropriate for the bank's purpose.\n4. **The report is issued** on June 9. It describes both procedures and all the findings.\n\nThe change is fine, because the acknowledgment came before the report. Koala's agreement was not needed.\n\n**Change one fact.** The CPA switches the step alone and issues the report on June 2. The engaging party had not acknowledged the revised procedures, so the requirement was not met, however sensible the change was.",
           "followups": [
-            "Does Cub have to agree to the procedures?",
-            "How is the acknowledgment described in the report?",
-            "What if the bank wants a step that is too vague?"
+            "Is Koala the responsible party in this engagement?",
+            "Can the CPA report whether inventory is fairly stated?",
+            "What does the report tell other readers about the procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-matters.v1",
+          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without that acknowledgment, everyone can point at someone else. The CPA counts 40 items and finds no exceptions. The bank lends, and it turns out that the problem was obsolete stock, which no step looked for. \"You should have checked that,\" says the bank. \"You never asked,\" says the CPA.\n\nThe acknowledgment settles it in advance: the bank judged that these steps suited its purpose. It also makes the bank think while something can still be changed. Asking \"Are these the right procedures for what you want to know?\" is most useful the week before the report, not the week after the loan fails.",
+          "text": "Without the acknowledgment, everyone can point at someone else when the report turns out not to answer the real question.\n\nSuppose that a bank engages a CPA to count 40 of Bear Co.'s inventory items and compare them with the records. All 40 agree. The bank lends $900,000 against inventory. Six months later, it learns that a third of the goods were too old to sell, so the inventory was worth about $600,000 and not the $900,000 on the books.\n\n\"You should have checked that,\" says the bank. \"You never asked,\" says the CPA. Counting shows that goods exist. It says nothing about what they can be sold for.\n\nThe acknowledgment does two things. It settles in advance that the bank judged the steps to suit its purpose. More usefully, it makes the bank stop and think while something can still be changed. \"Do these steps tell you what you need to know?\" is a good question the week before the report. The bank might have answered, \"Add a comparison with recent sales prices.\" After the loan has failed, the same question only decides who pays.",
           "followups": [
-            "Can the CPA refuse a procedure?",
-            "What does the report say about suitability?",
-            "Did this rule change with SSAE 19?"
+            "What does an AUP report say about additional procedures?",
+            "Which engagement would give the bank an opinion?",
+            "What did SSAE 19 change about these engagements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.aup-procedures-responsibility.card-plain": 2,
-        "aud-attestation-engagements.aup-procedures-responsibility.card-example": 1,
-        "aud-attestation-engagements.aup-procedures-responsibility.card-matters": 1
+        "aud-attestation-engagements.aup-procedures-responsibility.card-example": 2,
+        "aud-attestation-engagements.aup-procedures-responsibility.card-matters": 2,
+        "aud-attestation-engagements.aup-procedures-responsibility.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "f11f7eefe7b7",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-specific-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Since the CPA gives no opinion, a finding has to be something that anyone would agree on after looking at the same papers. \"Employee 14's rate is $22 in the payroll and $20 in the contract\" is that kind of thing.\n\n\"Payroll is reasonable\" is not. Reasonable to whom, and by how much? The CPA would have to make a judgment and then report it, which is a conclusion in disguise.\n\nA good test of a procedure is to imagine two CPAs doing it separately. If they would come back with the same finding, it is specific enough. If they might argue, it is not.",
+          "id": "aud-attestation-engagements.aup-specific-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A finding has to be a fact, something that two people looking at the same papers would describe in the same way. The procedure decides whether that is possible.\n\n\"Compare each pay rate to the signed employment contract\" leads to a fact: employee 14 is paid $22 an hour, and the contract says $20. \"Evaluate whether payroll is reasonable\" leads to a judgment. Reasonable compared with what, and by how much? Whatever the CPA answered would be a conclusion, and this engagement gives none.\n\n**What a workable procedure says:**\n\n- **The action,** in a verb with one meaning: compare, recalculate, inspect, count, or trace.\n- **The items,** such as all 50 employees or the 30 largest payments.\n- **The source to use,** such as the signed contract.\n- **What counts as an exception.** Any difference, unless the engaging party has agreed on a limit.\n\n**Words that cause trouble:** review, evaluate, test, check, or analyze, when nothing says how or against what.\n\nA useful check is to imagine two CPAs doing the step separately. If they would write the same finding, the step is specific enough.\n\nA vague request does not end the engagement. The practitioner can help turn it into specific steps, and the engaging party then acknowledges that they are appropriate. The findings must be specific as well. \"Rates generally agreed\" is no better than a vague procedure.",
           "followups": [
-            "Which verbs should a procedure avoid?",
-            "May the CPA help rewrite a vague step?",
-            "How are exceptions reported?"
+            "May findings leave out small differences?",
+            "Can the CPA add a view on what a difference means?",
+            "Who acknowledges the rewritten procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-specific-procedures.card-example.v1",
+          "id": "aud-attestation-engagements.aup-specific-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "A bank asks a CPA to \"check that Grizzly Inc.'s travel expenses look all right\". The CPA cannot do that as an agreed-upon procedure. It suggests:\n\n1. For the 30 largest travel expenses in Year 1, compare the amount recorded with the receipt.\n2. For the same 30, note whether the form has a manager's signature.\n\nThe report can then say, \"Twenty-nine amounts agreed. One was recorded at $1,840, and the receipt showed $1,480. Two forms had no signature.\"\n\nNobody has to wonder what \"all right\" meant. The bank decides whether $360 and two missing signatures bother it.",
+          "text": "A bank asks a CPA to \"check that Grizzly Inc.'s travel expenses look all right\". That cannot be an agreed-upon procedure, because \"all right\" is a judgment. The CPA suggests:\n\n1. For the 30 largest travel expenses in Year 1, compare the recorded amount with the receipt.\n2. For the same 30, note whether the expense form has a manager's signature.\n\nThe bank acknowledges that these are appropriate for its purpose. The findings read: \"Twenty-nine amounts agreed. One was recorded at $1,840, and the receipt showed $1,480. Two forms had no signature.\"\n\nThe difference is $1,840 - $1,480 = $360. The report does not call it small, and it does not say that travel is under control. The bank decides whether $360 and two missing signatures bother it.\n\n**Change one fact.** The bank insists on the words \"report whether travel expenses are reasonable\". The CPA cannot accept that wording in this kind of engagement. If the bank wants the CPA's own conclusion on a subject with suitable criteria, it needs an examination or a review.",
           "followups": [
-            "Can the report say the exceptions are minor?",
-            "How would the bank choose 30 rather than 100?",
-            "What if the bank insists on the vague wording?"
+            "Could the bank agree to ignore differences under $500?",
+            "Must the CPA be independent of the bank?",
+            "What must the report say about assurance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-specific-procedures.card-matters.v1",
+          "id": "aud-attestation-engagements.aup-specific-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Vague steps produce sentences that sound like assurance. A report that says \"we reviewed payroll and noted that it appears reasonable\" will be read as a clean bill of health, though no standard for \"reasonable\" was set and the CPA was hired to give no opinion. If ghost employees turn up later, the CPA has made a claim it never had the evidence for.\n\nThe user is worse off too. It meant to draw its own conclusion, and got somebody else's impression instead of facts. With \"three of 50 rates were higher than the contract, by $1 to $4 an hour\", it has something to act on.",
+          "text": "Vague steps produce sentences that sound like assurance, although no assurance was given and no evidence was gathered for it.\n\nSuppose that a city engages a CPA to \"review payroll for reasonableness\" at Kodiak Co., a contractor that bills the city for labor. The report says, \"Payroll appears reasonable.\" The city renews a $5,000,000 contract.\n\nKodiak was billing 12 workers at $65 an hour whose contracts called for $40. For 2,000 hours each, that is 12 × 2,000 × $25 = $600,000 too much. Nobody compared a single rate with a contract, and the report does not say so. It only sounds as if someone had.\n\n- **The city** paid $600,000 that it did not owe and lost the chance to recover it early.\n- **The CPA** made a claim that it cannot support.\n\nWith the specific step, the finding would have read, \"12 of 80 rates were higher than the signed contract, by $25 an hour.\" The CPA would have given no view on it. It would not have needed to, because the city would have known what to do with a fact like that.",
           "followups": [
-            "Does the CPA report every exception?",
-            "What is a materiality limit in this engagement?",
-            "How is this different from a review's procedures?"
+            "Who draws conclusions from the findings?",
+            "What may the engaging party agree to leave out?",
+            "How would an examination of the billing differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.aup-specific-procedures.card-plain": 1,
-        "aud-attestation-engagements.aup-specific-procedures.card-example": 1,
-        "aud-attestation-engagements.aup-specific-procedures.card-matters": 1
+        "aud-attestation-engagements.aup-specific-procedures.card-example": 2,
+        "aud-attestation-engagements.aup-specific-procedures.card-matters": 2,
+        "aud-attestation-engagements.aup-specific-procedures.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "1b5efeec63b8",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-independence.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Independence means having no stake in the answer. The findings are about Koala's records, so what matters is the CPA's ties to Koala. The bank only asks, and a tie to it gives no reason to shade Koala's results.",
+          "id": "aud-attestation-engagements.aup-independence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Independence means having no stake in the answer, so the question is whose answer it is. The findings are about Koala's records. A CPA with an interest in Koala might be tempted to soften them. A CPA with an interest in the bank has no such reason, because the bank only wants to know the facts.\n\nThat is why the modified rule looks at the **responsible party** and leaves out the engaging party when the two are different.\n\n**Three points that get mixed up:**\n\n- **Independence is still required.** An agreed-upon procedures engagement gives no assurance, and people conclude that independence does not matter, as in a compilation. In every attestation engagement, it does.\n- **Being hired by someone does not decide the matter.** Koala is not the client and pays nothing. The CPA must still be independent of Koala.\n- **If Koala were also the engaging party,** the answer would be the same name in both roles: independent of Koala.\n\n**Other services.** The modified rule is for agreed-upon procedures. An examination or a review under the attestation standards does not get this modification.\n\nThe report also says that the practitioner is required to be independent and to meet other ethical requirements, so the reader knows it.\n\nOn the exam, find the party whose records or performance are being tested. That is the responsible party, whoever signs the engagement letter.",
           "followups": [
-            "Would the same rule apply to an examination?",
-            "What ties to Koala would be a problem?",
-            "What if the CPA is not independent of Koala?"
+            "Who must acknowledge that the procedures are appropriate?",
+            "Does Koala have to provide a written assertion?",
+            "Which other attestation engagements require independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-independence.card-example.v1",
+          "id": "aud-attestation-engagements.aup-independence.card-example.v2",
           "preset": "card-example",
-          "text": "First National Bank hires a CPA firm to compare 50 of Koala Co.'s invoices with its sales ledger. The engagement partner owns shares in First National. The partner has no interest in Koala.\n\nThe firm **can accept**. It has to be independent of Koala, the responsible party, and it is.\n\nTurn it around. The partner owns no bank shares but owns 2% of Koala. Now the firm **cannot accept**, although Koala is not its client and pays it nothing. The partner would gain if the bank liked what it read. Under the full independence rules, for an examination, say, the first case would need a much closer look.",
+          "text": "Kodiak Bank engages Birch & Burrow CPAs to compare 50 of Koala Co.'s sales invoices with its sales ledger. The engagement partner owns shares in Kodiak Bank and has no interest in Koala.\n\n1. **Who is the responsible party?** Koala. The invoices and the ledger are its records.\n2. **Who is the engaging party?** The bank.\n3. **Of whom must the firm be independent?** Koala. It is.\n4. **Result.** The firm **can accept**. The partner's bank shares do not stand in the way under the modified rule.\n\n**Change one fact.** The partner owns no bank shares but owns 2% of Koala. Now the firm **cannot accept**, even though Koala is not its client. If the findings please the bank, Koala gets its loan, and the partner's 2% is worth more. Disclosing the shares in the report would not solve it, because the engagement requires independence. Compare a compilation, where disclosure would be enough.",
           "followups": [
-            "Why are the rules lighter for this service?",
-            "Does the report say the firm is independent?",
-            "What if Koala had hired the firm itself?"
+            "What if Koala had hired the firm itself?",
+            "Would the answer change for an examination of Koala?",
+            "What does the report say about independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-independence.card-matters.v1",
+          "id": "aud-attestation-engagements.aup-independence.card-matters.v2",
           "preset": "card-matters",
-          "text": "A firm that gets this backward makes one of two mistakes. It may turn down harmless work because of a tie to the lender, and the lender has to find and brief somebody else. Or, worse, it checks its ties to its client, the bank, finds none, and never asks about the borrower.\n\nIn that second case, a bank may lend $5 million on findings from a CPA whose partner is a part owner of the borrower. Even if every finding is accurate, nobody will believe so once the loan goes bad, and the report is worthless as evidence.",
+          "text": "A firm that looks at the wrong party can miss the only conflict that matters, or turn down work for no reason.\n\n**Missing the conflict.** A bank engages a CPA firm to compare Polar Inc.'s customer balances with invoices. The firm checks its ties to its client, the bank, finds none, and starts. Nobody asks about Polar. A partner's spouse owns 15% of it.\n\nThe report lists two differences out of 60 and says nothing of the shares. The bank lends $5,000,000. When Polar fails, the bank's lawyers find the connection. Every finding may have been accurate, but nobody will believe it now. The report is worthless as evidence, and the firm faces a claim and an ethics complaint.\n\n**Turning down good work.** Another firm refuses the same kind of job because a partner has shares in the bank. The bank has to find and brief a new firm, which costs time, and the borrower waits. The shares gave the partner no reason to shade the findings about the borrower.\n\nOne question asked first avoids both: whose records are these?",
           "followups": [
-            "How does a firm check its independence of a nonclient?",
-            "Is independence required when no opinion is given?",
-            "Which attestation engagements use the full rules?"
+            "How does an AUP report describe who is responsible?",
+            "Why must findings be stated as facts?",
+            "What tells readers that no opinion was given?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.aup-independence.card-plain": 2,
-        "aud-attestation-engagements.aup-independence.card-example": 1,
-        "aud-attestation-engagements.aup-independence.card-matters": 1
+        "aud-attestation-engagements.aup-independence.card-example": 2,
+        "aud-attestation-engagements.aup-independence.card-matters": 2,
+        "aud-attestation-engagements.aup-independence.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "acbacd1d64b7",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-plain.v2",
-          "preset": "card-plain",
-          "text": "No claim is being tested, so requiring a written assertion added little and could block the job. And since the report describes each step, other readers can judge for themselves. A restriction is needed only if the CPA sees a risk of misunderstanding.",
+          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both used to be expected in these engagements, and SSAE 19 removed the assertion and left the restriction to the practitioner's judgment.\n\n**Why no assertion.** An assertion is a claim that the practitioner tests and concludes on. Here there is no conclusion. The CPA compares 60 balances with 60 invoices and reports what matched. A signed claim by management would add little to that. Requiring one could also block the work, since a borrower who would not sign could stop a lender from getting facts.\n\n**Why no automatic restriction.** The report lists every procedure and every finding, so an outside reader can see what was done and judge it. The report also says that it may not be suitable for any other purpose, and that users must decide whether the procedures meet their needs. Those statements are always there.\n\n**When the practitioner adds an alert.** When there is a real risk that others would misunderstand the report, for example because the procedures use private definitions. It is the practitioner's decision, not the engaging party's right or a fixed rule.\n\n**Compare the other engagements.** An assertion-based examination does need the practitioner to request a written assertion. An examination or review report must be restricted when its criteria are suitable for, or available to, only certain parties.\n\n\"Not required\" is different from \"not allowed\". Management may still give an assertion, and a wrong choice may say that it cannot.",
           "followups": [
-            "When would a CPA decide to restrict the report?",
-            "What does the engaging party still have to provide?",
-            "Do examinations still need an assertion?"
+            "Who has to acknowledge the procedures before the report?",
+            "What does an AUP report always say about its purpose?",
+            "Which examination needs no assertion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-example.v1",
+          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries wants to show several possible lenders that its customer balances agree with its invoices. It engages a CPA to compare 60 of them.\n\nPanda's CFO does not sign an assertion about receivables. That is fine: **none is required**. The report gives the 60 comparisons and the two differences, with no alert, and Panda sends it to four banks.\n\nA second job is different. A buyer and Panda have agreed on an unusual way of counting \"active customers\", and the CPA follows it. An outsider could easily misread the result, so the CPA **decides to include an alert** naming the two parties.",
+          "text": "Panda Industries wants to show several possible lenders that its customer balances agree with its invoices. It engages a CPA to compare 60 of them.\n\n1. **Assertion?** The CFO signs no statement about receivables. That is fine, because **none is required**.\n2. **Findings.** Fifty-eight balances agree. Two differ, by $120 and $900.\n3. **Restriction?** The procedure is simple, and any lender can understand it. The CPA decides that **no alert is needed**, and Panda gives the report to four banks. None of the four had to agree to the procedures.\n\n**Change one fact.** A buyer and Panda have agreed on an unusual way of counting \"active customers\": anyone who opened an email counts. The CPA's procedure follows that definition and finds 4,200. An outsider could read 4,200 as paying customers. The CPA **decides to include an alert** that restricts the report to Panda and the buyer. The kind of engagement is the same. The risk of misreading is what changed.",
           "followups": [
-            "Do the four banks have to agree to the procedures?",
-            "What if the CFO signs an assertion anyway?",
-            "What would the alert say?"
+            "Who acknowledged the procedures in this engagement?",
+            "Could the CPA leave out the $120 difference?",
+            "Can the CPA say that receivables are fairly stated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-matters.v1",
+          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-matters.v2",
           "preset": "card-matters",
-          "text": "The old rules got in the way of ordinary requests. A lender who wanted a borrower's records checked could be stopped by a borrower who would not sign a statement. A company with five interested banks could not give all of them the same report without bringing each one into the agreement.\n\nA CPA who still works by the old rules costs its client time and may lose the job. There is a risk in the other direction as well: \"not required\" is not \"never\". A report full of private definitions, sent out with no alert, can mislead a reader who was not in the room.",
+          "text": "The older rules got in the way of ordinary requests, and a CPA who still works by them costs people time and money.\n\nSuppose that a lender wants 80 of Grizzly Inc.'s invoices compared with shipping records before it lends $2,000,000. Grizzly's CFO will not sign a statement about them, on a lawyer's advice. A CPA who believes that an assertion is required turns the job down. The lender either gives up on a good loan or makes it without the facts. Fourteen of the 80 invoices had no shipping record, and nobody finds out.\n\nThere is danger on the other side too. \"Not automatically restricted\" does not mean \"never restricted\". Suppose that a report counts \"deliveries completed\" by a private definition that includes goods still at the dock. With no alert, a second bank reads it as goods received by customers and values the business too highly.\n\nSo the change moved a decision from the rulebook to the practitioner. It helps when the CPA thinks about who else will read the report. It hurts when nobody asks that question.",
           "followups": [
-            "Which standard made these changes?",
-            "How else does the report warn its readers?",
-            "Which attestation reports must be restricted?"
+            "Which standard made AUP engagements more flexible?",
+            "How do users decide whether the procedures suit them?",
+            "When is a restriction required in an examination report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.aup-assertion-and-restriction.card-plain": 2,
-        "aud-attestation-engagements.aup-assertion-and-restriction.card-example": 1,
-        "aud-attestation-engagements.aup-assertion-and-restriction.card-matters": 1
+        "aud-attestation-engagements.aup-assertion-and-restriction.card-example": 2,
+        "aud-attestation-engagements.aup-assertion-and-restriction.card-matters": 2,
+        "aud-attestation-engagements.aup-assertion-and-restriction.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "3f25d5de7a12",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-report-statements.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A list of findings is easy to overread. The statements warn that the steps were chosen for one purpose, that nothing was concluded, and that more work might have found more. The CPA stands behind each finding, not the bigger picture you draw.",
+          "id": "aud-attestation-engagements.aup-report-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A list of findings is easy to overread, so each statement closes off a different misunderstanding.\n\n1. **Purpose.** The engaging party chose the procedures for its own reason, and acknowledged that they fit it. Another reader may have a different question. So the report says that it may not suit any other purpose, and that users are responsible for deciding whether the procedures meet their needs.\n2. **No assurance.** The practitioner was not engaged to examine or review the subject and did not. No opinion and no conclusion follows, even if every item agreed.\n3. **What more work might show.** If the practitioner had performed additional procedures, other matters might have come to light. Silence about something does not mean that it was looked at and found to be fine.\n\nThe practitioner does stand behind something: that the procedures were performed as described and that the findings are accurate. That is all.\n\n**Other parts of the report** include a title with \"independent\", the engaging and responsible parties, the subject matter, each procedure with its findings, a statement that AICPA attestation standards were followed, and one on independence and ethics.\n\n**Where an exam question may go wrong on purpose.** It offers a statement of limited assurance, such as \"nothing came to our attention\". That belongs to a review. It also offers \"the procedures are sufficient\". The practitioner makes no such claim.",
           "followups": [
-            "What else does the report have to include?",
-            "Does the report list procedures without exceptions?",
-            "Who decided that the procedures were appropriate?"
+            "Is an AUP report always restricted in use?",
+            "How are small differences treated in the findings?",
+            "Who is responsible for the procedures being appropriate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-report-statements.card-example.v1",
+          "id": "aud-attestation-engagements.aup-report-statements.card-example.v2",
           "preset": "card-example",
-          "text": "A CPA compared 30 of Kodiak Co.'s equipment records with the machines on the factory floor, at a bank's request. All 30 were there. The report says so and adds the three statements.\n\nAn insurer gets a copy and wants to rely on it for the value of the equipment. The first statement warns that the work was **done for another purpose**: existence, not value. The second says that there is **no opinion or conclusion** on the equipment. The third says that **further procedures might have shown more**, such as that nine of the machines no longer run.\n\nThe insurer orders an appraisal instead.",
+          "text": "At a bank's request, a CPA compares 30 of Kodiak Co.'s equipment records with the machines on the factory floor. All 30 are there. The report says so and adds the three statements.\n\nAn insurer gets a copy and wants to use it to set the insured value of the equipment. Read the statements from its side:\n\n1. **\"May not be suitable for any other purpose.\"** The bank wanted to know whether the machines exist. The insurer wants to know what they are worth.\n2. **\"No opinion or conclusion.\"** The CPA does not say that the equipment is fairly stated, only that 30 machines were seen.\n3. **\"Additional procedures might have brought other matters to light.\"** Nobody checked whether the machines run.\n\nThe insurer orders an appraisal, which shows that nine of the machines are broken.\n\n**Change one fact.** The insurer had engaged the CPA itself, with a procedure to start each machine and note whether it runs. The findings would then answer its question. The three statements would still be in the report, because the engagement still gives no assurance.",
           "followups": [
-            "Could the insurer have been given the report properly?",
-            "Should the CPA have mentioned the broken machines?",
-            "What would an examination have covered?"
+            "Would an examination have given a value for the machines?",
+            "Must the insurer acknowledge the bank's procedures?",
+            "How would the report present the nine broken machines?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-report-statements.card-matters.v1",
+          "id": "aud-attestation-engagements.aup-report-statements.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"No exceptions\" are two of the most overread words in accounting. A lender sees them after four procedures and concludes that the borrower's books are sound. If fraud comes out later, the CPA will be asked why it \"cleared\" the company.\n\nThe three statements answer that question before it is asked. Leave out the third, and the silence about other matters looks like a finding that there were none. Leave out the first, and someone with a completely different need will use the report because it is free and has a CPA's name on it.",
+          "text": "\"No exceptions\" are two of the most overread words in accounting. The statements are there because the natural reading of a clean list is that everything else is clean too.\n\nSuppose that a CPA performs four procedures on Sloth Bear Co.'s cash and receivables for a lender and finds no exceptions. Sloth Bear also owes $700,000 to a supplier, and the debt is not in its books. Liabilities are understated and equity is overstated by $700,000. None of the four procedures dealt with payables.\n\n- **If the report leaves out the third statement,** its silence about payables looks like good news. The lender advances $1,000,000 and later finds that the supplier is ahead of it in line.\n- **If it is there,** the lender has been told, in plain words, that other procedures might have shown other things. It can ask for one on payables before it lends.\n\nWhen the loan goes bad, the CPA will be asked why it \"cleared\" the company. It never did, and the second statement says so. Without these sentences, the CPA would be defending an opinion that it never gave.",
           "followups": [
-            "What if the CPA notices something outside the procedures?",
-            "How does a review report limit itself?",
-            "Is this report always restricted in use?"
+            "Which service would have given the lender an opinion?",
+            "Could the lender have added a procedure during the engagement?",
+            "How should findings be worded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.aup-report-statements.card-plain": 2,
-        "aud-attestation-engagements.aup-report-statements.card-example": 1,
-        "aud-attestation-engagements.aup-report-statements.card-matters": 1
+        "aud-attestation-engagements.aup-report-statements.card-example": 2,
+        "aud-attestation-engagements.aup-report-statements.card-matters": 2,
+        "aud-attestation-engagements.aup-report-statements.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "8074c7c3aa3e",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-materiality-limit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In an audit, the auditor decides which small errors are not worth mentioning. Here the CPA may not decide that, because deciding what matters is a judgment, and judgments belong to the person who ordered the work.\n\nSo the starting point is to report everything, even a $5 difference. If the customer says, \"Do not bother me with anything under $200,\" the small ones drop out.\n\nBut other readers were not part of that talk. So the report says that there was a limit and what it was. A reader then knows that \"two differences\" means two above $200, not two in all.",
+          "id": "aud-attestation-engagements.aup-materiality-limit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Deciding that a difference is too small to matter is a judgment, and in this engagement judgments belong to the engaging party. So the starting point is that everything gets reported, even a $5 difference.\n\n**The one exception.** The engaging party may agree to a limit. Here it is $200, so the $50 and the $150 drop out, and the $450 and $1,200 stay.\n\n**Why the report describes the limit.** Other readers were not part of that agreement. \"Two differences were found\" would mislead them if there were four. With the limit described, they know that it means two differences of $200 or more.\n\n**What the practitioner may not do.** Set a limit alone, leave out differences without mentioning a limit, or decide after the work that some findings were \"immaterial\". Adding a comment such as \"the differences are minor\" is not allowed either, because that is a conclusion.\n\n**Compare an audit or an examination.** There, the practitioner uses materiality to plan the work and to judge the results, because the report gives an opinion \"in all material respects\". An agreed-upon procedures report has no such phrase and no opinion to protect.\n\nOn the exam, look for whether the engaging party agreed. If the question is silent, the answer is to report all of them. If there was an agreement, look for the choice that has **both** parts: the differences above the limit, and the description of the limit.",
           "followups": [
-            "Can the CPA suggest a limit?",
-            "Must the limit be set before the work starts?",
-            "What about differences exactly at the limit?"
+            "Who else reads the report besides the engaging party?",
+            "What does a properly worded finding look like?",
+            "Does independence matter when only findings are reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-materiality-limit.card-example.v1",
+          "id": "aud-attestation-engagements.aup-materiality-limit.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s bank engages a CPA to compare 100 vendor payments with the invoices. They agree in writing that differences under $75 will not be reported.\n\nThe CPA finds four: $20, $60, $310, and $2,000. The report **describes the $75 limit** and lists **$310 and $2,000**. The small ones come to $80 and are left out.\n\nSuppose that the CPA had finished with no such agreement and thought, \"Nobody will care about $20 and $60.\" It would still have to list all four. An assistant's note saying \"immaterial, not reported\" would be a mistake, because materiality is not the CPA's to apply here.",
+          "text": "Koala Co.'s bank engages a CPA to compare 100 vendor payments with the invoices. The bank and the CPA agree in writing that differences under $75 will not be reported.\n\nThe CPA finds four differences: $20, $60, $310, and $2,000.\n\n1. **Compare each with the limit.** $20 and $60 are under $75. $310 and $2,000 are not.\n2. **Report** the $310 and the $2,000 as facts: which payment, what was paid, and what the invoice showed.\n3. **Describe the limit.** The report says that differences under $75 were not to be reported.\n\nThe small ones, $20 + $60 = $80 in all, are left out. The report does not have to give their total.\n\n**Change one fact.** There was no agreement, and a staff member notes, \"$20 and $60: immaterial, not reported.\" That is a mistake. The report must list all four, because materiality is not the CPA's to apply here.",
           "followups": [
-            "What if there were 80 small differences?",
-            "Could the limit be a percentage instead?",
-            "Does the report say what caused the differences?"
+            "What if the bank agrees to a limit after the work starts?",
+            "May the CPA say what caused the $2,000 difference?",
+            "Would the CPA say that vendor payments are fairly stated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-materiality-limit.card-matters.v1",
+          "id": "aud-attestation-engagements.aup-materiality-limit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Small differences can tell a story. Sixty payments that are each $40 too high may point to a vendor padding its bills. If the CPA dropped them silently as too small, the bank would read \"no exceptions\" and never see the pattern.\n\nWith a limit that the bank chose and the report describes, at least the bank knows what it decided not to look at, and a second reader can see the gap as well. Without that sentence, the CPA has made a decision for the user and kept it quiet, which defeats the point of a report made only of facts.",
+          "text": "Small differences can tell a story, and only the person who asked for the work knows whether that story matters.\n\nSuppose that a bank engages a CPA to compare 200 of Bear Co.'s payments to one vendor with the invoices. Sixty payments are too high, each by $40. The CPA thinks that $40 is trivial and writes, \"No significant differences.\"\n\nSixty out of 200 is almost a third. The vendor pays Bear's buyer to look away, and across 6,000 payments a year the cost would be about 6,000 × 30% × $40 = $72,000. The bank never learns of it, and expenses at a borrower it is watching stay higher than they should be.\n\nIf the bank had agreed to a $50 limit, the outcome would have been its own decision. The report would say so, and a second reader would see that small differences were left out and could ask about them.\n\nWithout either the finding or the description of a limit, the CPA has made a decision for the user and kept it quiet. In a report that is made only of facts, leaving out a fact is the most serious thing that can go wrong.",
           "followups": [
-            "How is this different from audit materiality?",
-            "Who should agree to the limit?",
-            "Can findings include the CPA's view of their cause?"
+            "How does materiality work in an examination?",
+            "What must the engaging party acknowledge?",
+            "What does the report say about other matters?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.aup-materiality-limit.card-plain": 1,
-        "aud-attestation-engagements.aup-materiality-limit.card-example": 1,
-        "aud-attestation-engagements.aup-materiality-limit.card-matters": 1
+        "aud-attestation-engagements.aup-materiality-limit.card-example": 2,
+        "aud-attestation-engagements.aup-materiality-limit.card-matters": 2,
+        "aud-attestation-engagements.aup-materiality-limit.card-detail": 1
       }
     },
     {
@@ -664,37 +678,37 @@
       "hash": "4269503d8408",
       "answers": [
         {
-          "id": "aud-attestation-engagements.forecast-vs-projection.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A forecast says what management thinks will happen. A projection says what would happen if something happened that may never occur, such as building a second plant. Like a trip: \"We'll arrive at six\" versus \"If we took the ferry, we'd arrive at four.\"",
+          "id": "aud-attestation-engagements.forecast-vs-projection.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is belief. A forecast says what management thinks will happen. A projection says what would happen *if* something happened that management does not necessarily expect.\n\n**Forecast.** Every key assumption reflects conditions that management expects and actions it expects to take. Assumptions are still estimates: sales growth of 4%, a price increase of 2%. An assumption does not become hypothetical because it is uncertain. The future always is.\n\n**Projection.** At least one assumption is hypothetical: \"what if we build a second plant?\" Management may hope for it, or fear it, but does not say that it expects it. The other assumptions should be what management would expect if the hypothetical event happened.\n\n**What follows from the label:**\n\n- **Use.** A forecast is for general use. A projection is for the responsible party and those negotiating directly with it.\n- **What an examination covers.** For a forecast, whether the assumptions provide a reasonable basis. For a projection, whether they do, *given* the hypothetical assumptions. The practitioner does not say that the hypothetical event is likely.\n\n**What is the same.** Both are prospective financial statements. Both can be examined, compiled, or covered by agreed-upon procedures. Neither can be reviewed.\n\nA frequent trap calls any statement about the future a forecast. Look for \"if\", \"assuming that\", or a plan that nobody has approved. Those words mark a projection, however sure the numbers sound.",
           "followups": [
-            "Can one set of statements be both?",
-            "Who is allowed to use each one?",
-            "What must the assumptions section contain?"
+            "Who may receive a projection?",
+            "What must a compiled projection include?",
+            "How does pro forma information differ from a projection?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.forecast-vs-projection.card-example.v1",
+          "id": "aud-attestation-engagements.forecast-vs-projection.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. prepares two sets of numbers for next year.\n\nThe first assumes what management expects: the current 14 stores, sales up 3%, and the same staff. It shows profit of $2 million. That is a **forecast**.\n\nThe second asks what would happen if Polar borrowed $6 million and opened ten more stores. No decision has been made. It shows profit of $3.1 million. That is a **projection**, and the ten stores are its hypothetical assumption.\n\nIf the board approved the plan and signed the leases, the same ten stores would become something that Polar expects, and they would belong in its next forecast.",
+          "text": "Polar Inc. prepares two sets of figures for next year.\n\n1. **Set A** assumes what management expects: the current 14 stores, sales up 3%, and the same staff. It shows income of $2,000,000. That is a **forecast**.\n2. **Set B** asks what would happen if Polar borrowed $6,000,000 and opened ten more stores. Nobody has approved the plan. It shows income of $3,100,000. That is a **projection**, and the ten stores are the hypothetical assumption.\n\nThe extra $1,100,000 depends entirely on the \"if\". A CPA who examines Set B gives an opinion on whether the assumptions are a reasonable basis *given* the ten new stores. The opinion does not say that the stores will open.\n\n**Change one fact.** The board approves the plan, the loan is signed, and leases are in place for all ten stores. Management now expects the stores to open, so they are no longer hypothetical. The same ten stores belong in Polar's next forecast.",
           "followups": [
             "Which set could Polar post on its website?",
-            "How would a CPA examine the second set?",
-            "Does a CPA vouch for the $3.1 million?"
+            "Could the CPA perform a review of Set A?",
+            "What would the examination report say about actual results?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.forecast-vs-projection.card-matters.v2",
+          "id": "aud-attestation-engagements.forecast-vs-projection.card-matters.v3",
           "preset": "card-matters",
-          "text": "Swap the labels and people lose money. Suppose profit would reach $3.1 million only with ten new stores. An investor who sees that called a forecast will pay for stores that nobody has decided to build. When profit comes in at $2 million, the investor feels cheated, with some reason.\n\nThe label tells the reader how much belief stands behind the number. It also decides who may see it and what the CPA evaluates: whether the assumptions are a reasonable basis for what management expects, or a reasonable basis given the \"what if\".",
+          "text": "The label tells a reader how much belief stands behind a number. When it is wrong, people pay for something nobody has promised to do.\n\nSuppose that Grizzly Inc. expects income of $2,000,000 next year, and $3,000,000 if it wins a large government contract. It has not yet been chosen for the contract. Management shows investors the $3,000,000 and calls it a forecast.\n\nAn investor who values the company at eight times income pays for 8 × $3,000,000 = $24,000,000 of value. On the income that management really expected, the figure would have been $16,000,000. The contract goes to a competitor, income comes in at $2,000,000, and the investor has overpaid by $8,000,000.\n\nEvery calculation in the statements may have been right. The error was one word on the cover. \"Projection\" would have told the investor that there was an \"if\", sent the investor to look for it, and kept the document with people who were negotiating with Grizzly and could ask how likely the contract was.",
           "followups": [
-            "Why are projections limited in use?",
-            "What services can a CPA offer on them?",
-            "What does the report say about actual results?"
+            "Why is a projection limited in use?",
+            "What services may a CPA perform on a projection?",
+            "What does the CPA evaluate about the assumptions?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "aud-attestation-engagements.forecast-vs-projection.card-plain": 2,
-        "aud-attestation-engagements.forecast-vs-projection.card-example": 1,
-        "aud-attestation-engagements.forecast-vs-projection.card-matters": 2
+        "aud-attestation-engagements.forecast-vs-projection.card-example": 2,
+        "aud-attestation-engagements.forecast-vs-projection.card-matters": 3,
+        "aud-attestation-engagements.forecast-vs-projection.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "190ceef95fd8",
       "answers": [
         {
-          "id": "aud-attestation-engagements.prospective-use.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A forecast is what management believes, so a stranger can take it at face value, with the usual caution about the future.\n\nA projection starts with \"if\". To use it, you need to know what the \"if\" is, how likely it is, and why somebody wanted to see it. A banker across the table can ask all of that. A person who finds it on a website cannot, and may take the \"if\" for a promise.\n\nSo the line is drawn by who can ask questions. General readers get the forecast. The projection goes to the company itself and to those dealing with it directly.",
+          "id": "aud-attestation-engagements.prospective-use.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The line is drawn by who can ask questions about the assumptions.\n\n**A forecast stands on its own.** It shows what management expects, so a stranger can read it with the usual caution about the future. That is why it may go to anyone: shareholders, suppliers, or the public. General use covers limited use too, so a bank in direct talks can also have it.\n\n**A projection starts with an \"if\".** To use it, a reader needs to know what the \"if\" is, how likely it is, and why someone wanted to see it. A lender across the table can ask, change the assumption, and run the figures again. A person who finds the projection on a website cannot, and may take the \"if\" for a plan.\n\n**What counts as negotiating directly.** A bank considering a loan application, a buyer in talks for the company, or an agency discussing a permit. Existing shareholders in general, possible investors who answer an advertisement, and the public do not count.\n\n**The CPA's role does not change the rule.** An examination opinion on a projection does not turn it into a general-use document. Many wrong answers on the exam work this way: they let a projection go to the public because a CPA has examined it, or because the hypothetical assumption is disclosed. Disclosure is required in any case and does not widen the use.",
           "followups": [
-            "What counts as negotiating directly?",
-            "Does the CPA's report on a projection restrict its use?",
-            "Can a projection accompany a forecast?"
+            "What makes an assumption hypothetical?",
+            "Which services can a CPA perform on a forecast?",
+            "What must accompany a compiled forecast?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.prospective-use.card-example.v1",
+          "id": "aud-attestation-engagements.prospective-use.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. wants $8 million for a new plant. It has a forecast without the plant, and a projection of what would happen if the plant were built.\n\nIt gives **both** to First National Bank, which is considering the loan and has met with the CFO three times. That is allowed: the bank is negotiating directly with Bear.\n\nThen the marketing department wants to put the projection on the company's website to attract small investors. That is **not** allowed. Those readers are not negotiating with Bear and cannot ask about the plant. The forecast could go up instead.",
+          "text": "Bear Co. wants to borrow $8,000,000 for a new plant. It has a forecast without the plant and a projection of what would happen if the plant were built.\n\n1. **Kodiak Bank** is considering the loan and has met with the CFO three times. It is negotiating directly with Bear, so it may receive **both**.\n2. **A second bank** starts its own talks with Bear. It may receive both as well. The rule covers third parties, not only one.\n3. **The marketing department** wants to post the projection on the company's website to attract small investors. That is **not** allowed. Those readers are not negotiating with Bear. The forecast could go up instead.\n\n**Change one fact.** The loan closes, the board approves the plant, and construction starts. Management now expects the plant, so Bear includes it in a new forecast. That forecast may go to anyone, because the plant is no longer an \"if\".",
           "followups": [
-            "What if the bank passes the projection on?",
-            "Could a second bank in talks receive it?",
-            "What must accompany the forecast?"
+            "Would a CPA's examination make the projection fit for the website?",
+            "Could the CPA review the projection for the bank?",
+            "What limitations must the projection describe?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.prospective-use.card-matters.v1",
+          "id": "aud-attestation-engagements.prospective-use.card-matters.v2",
           "preset": "card-matters",
-          "text": "Projections are often rosy, because people tend to run \"what if\" on the plan that they hope to sell. In front of a loan committee, that is fine: the committee will change the assumptions and run the numbers again. In a mailing to retirees, the same page looks like a statement of what the company will earn.\n\nA CPA who lets its report on a projection go to the public lends its name to that misreading. The small investors who bought because of a plant that was never built would ask why a professional's report was attached to a guess.",
+          "text": "Projections tend to be rosy, because people run \"what if\" on the plan they hope to sell. That is harmless in front of someone who can push back and harmful in front of someone who cannot.\n\nSuppose that Koala Co. projects income of $5,000,000 if it opens 20 clinics. It has money for four.\n\n- **In the bank's office,** the loan officer asks where the other 16 will come from, cuts the figure to $1,000,000, and lends accordingly.\n- **In a mailing to retirees,** the same page says that Koala \"will\" earn $5,000,000, as far as most readers can tell. They buy $3,000,000 of shares at a price that assumes 20 clinics. Four open, and the shares lose most of their value.\n\nThe assumption was printed in the mailing, on page 6. The readers had no one to ask what it meant.\n\nA CPA whose report travels with that mailing has lent its name to the misreading, even if the report was accurate. The limit keeps the projection where the \"if\" can be tested in conversation. The public gets the forecast, with a number that management itself expects.",
           "followups": [
-            "Why can a forecast go to anyone?",
-            "What is a hypothetical assumption?",
-            "Can the CPA review a projection for the bank?"
+            "What does an examination of a projection conclude on?",
+            "How do a forecast's assumptions differ?",
+            "What warning does a report on a forecast include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.prospective-use.card-plain": 1,
-        "aud-attestation-engagements.prospective-use.card-example": 1,
-        "aud-attestation-engagements.prospective-use.card-matters": 1
+        "aud-attestation-engagements.prospective-use.card-example": 2,
+        "aud-attestation-engagements.prospective-use.card-matters": 2,
+        "aud-attestation-engagements.prospective-use.card-detail": 1
       }
     },
     {
@@ -758,37 +774,37 @@
       "hash": "c70ecacc1fe8",
       "answers": [
         {
-          "id": "aud-attestation-engagements.pro-forma-engagements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two companies merge in October. Their year-end income statement shows nine months of one and three months of both, which is not much help in guessing what the pair can earn together.\n\nPro forma information redraws the past: suppose that they had been together since January. It takes the real numbers and adjusts them for the deal. So it is neither history nor a forecast. It is history with one change made to it.\n\nA CPA can examine it or review it. It may be reviewed, unlike a forecast, because it is built on real past figures that somebody has already audited or reviewed.",
+          "id": "aud-attestation-engagements.pro-forma-engagements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Pro forma information answers one question: what would the past have looked like if this deal had already happened? It starts with real historical statements and changes one thing.\n\n**What management adds.** Assumptions about the transaction, and adjustments built from them, such as the acquired company's results for the months before the purchase, interest on the loan that paid for it, or extra depreciation. The effects shown should come directly from the transaction. Savings that management only hopes for do not belong.\n\n**What a practitioner can do.** Examine or review it. A review is possible here, unlike for a forecast, because the starting point is actual results that somebody has already audited or reviewed. The practitioner looks at the assumptions, the adjustments, and the arithmetic, and does not redo the audit of the history. The assurance cannot be higher than the assurance on the historical statements.\n\n**What a compilation is.** An accountant may compile pro forma information too, but under the SSARSs and with no assurance. It is not an attestation engagement.\n\n**How it differs from its neighbors:**\n\n- A **forecast** or **projection** looks ahead. Pro forma looks back.\n- A **restatement** corrects errors. Pro forma corrects nothing, because the historical statements were right.\n\nThe report says that the results are not necessarily what would have been attained. Watch for the phrase \"as if\" with a past date. It is a sign of pro forma information in an exam question.",
           "followups": [
-            "What do the pro forma adjustments include?",
-            "How does it differ from a projection?",
-            "What limits the assurance a CPA can give?"
+            "What three matters does the examination opinion address?",
+            "What if the historical statements were only compiled?",
+            "Which level of assurance limits a business combination?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.pro-forma-engagements.card-example.v2",
+          "id": "aud-attestation-engagements.pro-forma-engagements.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. buys Cub Co. on September 1 and shows the year as if it had owned Cub since January 1. It adds Cub's January to August results.\n\nIt also adds interest at 5% on the $3,000,000 borrowed for the purchase, for the eight months not yet recorded: $3,000,000 × 5% × 8/12 = **$100,000**. A CPA can **examine or review** this.",
+          "text": "Grizzly Inc. buys Kodiak Co. on September 1 with a $3,000,000 loan at 5%. Its Year 1 income of $900,000 includes Kodiak only from September. Grizzly shows the year as if it had owned Kodiak since January 1. Ignore taxes.\n\n1. **Start with history:** $900,000.\n2. **Add Kodiak's income** for January to August: $240,000.\n3. **Subtract the interest** that the loan would have cost in those eight months: $3,000,000 × 5% × 8/12 = $100,000.\n4. **Pro forma income:** $900,000 + $240,000 - $100,000 = **$1,040,000**.\n\nIf both companies' statements were audited, a practitioner can examine or review this.\n\n**Change one fact.** Grizzly also adds $200,000 for savings that it hopes to get by closing an office next year. That does not come directly from the transaction, and the decision has not been carried out. The practitioner would question the assumption, and the report could not support a pro forma income of $1,240,000.",
           "followups": [
-            "Does the CPA re-audit Grizzly's own numbers?",
-            "What if Cub's statements were never audited?",
-            "What other adjustments might this deal need?"
+            "Does the practitioner re-audit the $900,000?",
+            "What does the report warn readers about these figures?",
+            "Could an accountant compile this information instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.pro-forma-engagements.card-matters.v2",
+          "id": "aud-attestation-engagements.pro-forma-engagements.card-matters.v3",
           "preset": "card-matters",
-          "text": "An investor deciding what a merged company is worth has no real year to look at. If management alone draws the \"as if\" picture, it can add the savings that it hopes for and leave out the interest on the loan that paid for the deal. The combined company then looks more profitable than the two ever were.\n\nA CPA who examines or reviews the picture asks whether each adjustment comes from the deal. Readers also have to know what they are looking at. The figures show what might have been, and taking them for actual results or a promise leads to paying too much.",
+          "text": "After a merger, no real year shows what the two companies earn together, so investors depend on an \"as if\" picture that management draws.\n\nSuppose that Panda Industries buys a rival for $10,000,000, all of it borrowed at 6%. Its pro forma statement adds the rival's income of $900,000 and leaves out the interest. The missing cost is $10,000,000 × 6% = $600,000 a year. The deal seems to add $900,000 to income, when it adds $300,000 before taxes.\n\nAn investor who pays ten times income for the extra earnings pays $9,000,000 for something that supports $3,000,000. The historical statements of both companies were right. The damage was done entirely by what management added, or did not add, in between.\n\nThat is the part a practitioner looks at. A practitioner would ask what financing the deal needed, see that the adjustment was missing, and not give a clean report until it was made. The report also reminds readers that the figures show what might have been. Taking them for actual results, or for a promise about next year, leads to the same overpayment.",
           "followups": [
-            "What three things does the examination opinion cover?",
-            "What warning does the report include?",
-            "When may a CPA examine it rather than review it?"
+            "What is the practitioner's responsibility for the historical amounts?",
+            "How does pro forma information differ from a forecast?",
+            "What if one company's statements had only been reviewed?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -796,8 +812,9 @@
       ],
       "versions": {
         "aud-attestation-engagements.pro-forma-engagements.card-plain": 1,
-        "aud-attestation-engagements.pro-forma-engagements.card-example": 2,
-        "aud-attestation-engagements.pro-forma-engagements.card-matters": 2
+        "aud-attestation-engagements.pro-forma-engagements.card-example": 3,
+        "aud-attestation-engagements.pro-forma-engagements.card-matters": 3,
+        "aud-attestation-engagements.pro-forma-engagements.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "d082fd86f530",
       "answers": [
         {
-          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You cannot build a second floor stronger than the first. Pro forma numbers are made by taking the two companies' past results and adjusting them. If one company's results were only looked over, any weakness in them is carried straight into the combined figures.\n\nAn examination would say, \"We have high confidence in this.\" Nobody has high confidence in the target's half, so nobody can have it in the whole.\n\nThe buyer's clean audit does not make up for that. The weaker part sets the ceiling, which here is a review.",
+          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Pro forma figures are made from the historical ones, so they cannot be more reliable than what they are made from.\n\n**The basic limit.** Audited history allows an examination or a review. Reviewed history allows only a review. History that was neither audited nor reviewed allows neither.\n\n**In a business combination,** each significant part contributes. The buyer's audited half is well supported. The target's half was only reviewed, so an undetected error there would pass straight into the combined figures. The strong half does not make up for the weak one, and there is no averaging. The **lowest** level among the significant parts sets the limit.\n\n**Which parts count.** Only significant ones. If the target is too small to matter to the combined figures, its reviewed statements do not hold the engagement down.\n\n**Lower is always allowed.** The limit is a ceiling. With two audited companies, the practitioner may still do a review if that is what the client wants.\n\n**What does not raise the ceiling.** Doing more work on the pro forma adjustments. The practitioner is testing the assumptions and the arithmetic, not the target's history. What would help is an audit of the target's historical statements.\n\nThe usual wrong choice is \"examination, because the acquirer was audited\". Another says that no attestation service is possible. Reviewed statements are enough for a review.",
           "followups": [
-            "What if the target is too small to matter?",
-            "Could the target's statements be audited now?",
-            "What if neither company was audited or reviewed?"
+            "What does a review of pro forma information conclude on?",
+            "Can an accountant compile pro forma information?",
+            "What are management's assumptions in a pro forma presentation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-example.v1",
+          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. buys two companies at once, both significant. Polar was audited, Koala Co. was audited, and Kodiak Co. was reviewed. Polar asks its CPA to examine the pro forma statements.\n\nThe CPA **cannot**. The three levels are audit, audit, and review, and the lowest one sets the limit. It can **review** the pro forma information.\n\nPolar has a choice. It can take the review, or have Kodiak's statements audited, which would raise the lowest level and allow an examination. If Kodiak's statements had been only compiled, even a review would be out of reach, because the historical statements have to be audited or reviewed.",
+          "text": "Polar Inc. buys two companies at once, both significant. Polar was audited, Koala Co. was audited, and Kodiak Co. was only reviewed. Polar wants its CPA to examine the pro forma statements.\n\n1. **List the levels.** Audit, audit, review.\n2. **Find the lowest.** Kodiak's review.\n3. **Apply the limit.** The CPA **cannot examine** the pro forma information. It can **review** it.\n\nPolar can accept the review, or have Kodiak's statements audited. An audit would raise the lowest level and make an examination possible.\n\n**Change one fact.** Kodiak's statements were only compiled. A compilation gives no assurance, and the historical statements must be audited or reviewed, so now even a review is out of reach until someone audits or reviews Kodiak.\n\n**Change another.** Kodiak is tiny and not significant to the combined figures. Its reviewed statements no longer set the limit. The significant parts were both audited, so an examination is possible.",
           "followups": [
-            "How is \"significant\" decided?",
-            "Would the CPA test Kodiak's history itself?",
-            "What does the review conclusion cover?"
+            "Does the CPA test Koala's historical amounts again?",
+            "What form would the review conclusion take?",
+            "What would the CPA look at in the adjustments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-matters.v1",
+          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose that the target's revenue is overstated by $2 million. An audit might have caught it, and a review did not. If the CPA were allowed to examine the combined statements, the $2 million would reappear there with a stronger label than it had before, without one new test of it.\n\nShareholders voting on the merger would see \"in our opinion\" and feel safer than anyone has a right to feel. The ceiling stops assurance from growing by being passed along. A CPA who breaks it has vouched for work that nobody did.",
+          "text": "Without the limit, an unproved number could gain assurance by being copied from one document into another.\n\nSuppose that Bear Co. buys Sloth Bear Co., whose reviewed statements overstate revenue by $2,000,000. A review relies on questions and comparisons, and nothing looked odd, so the error passed. If a practitioner could examine the combined statements, the $2,000,000 would appear there under the words \"in our opinion\", without one new test of it.\n\nBear's shareholders are voting on whether to issue shares to pay for the deal. They see combined revenue of $30,000,000, when the true figure is $28,000,000, and a stronger label than Sloth Bear's own statements ever had. They approve a price that is too high.\n\nThe practitioner would have done careful work on the adjustments and still misled them, because the weak spot was in the history. With a review, the shareholders see \"substantially less in scope than an examination\" and a negative-form conclusion. That matches what is known about Sloth Bear. If they want more, they can ask for an audit of its statements before the vote.",
           "followups": [
-            "What does the CPA's work actually cover here?",
-            "Does the report name who audited the history?",
-            "Is there a similar limit for forecasts?"
+            "What does the examination opinion on pro forma figures cover?",
+            "Why can pro forma information be reviewed but not forecasts?",
+            "What makes an acquired company significant here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.pro-forma-assurance-limit.card-plain": 1,
-        "aud-attestation-engagements.pro-forma-assurance-limit.card-example": 1,
-        "aud-attestation-engagements.pro-forma-assurance-limit.card-matters": 1
+        "aud-attestation-engagements.pro-forma-assurance-limit.card-example": 2,
+        "aud-attestation-engagements.pro-forma-assurance-limit.card-matters": 2,
+        "aud-attestation-engagements.pro-forma-assurance-limit.card-detail": 1
       }
     }
   ]

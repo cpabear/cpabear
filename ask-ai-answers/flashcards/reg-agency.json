@@ -6,46 +6,47 @@
       "hash": "fec3fa1089c4",
       "answers": [
         {
-          "id": "reg-agency.ways-an-agency-arises.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An agent is someone whose deals count as yours. Usually that happens because you asked them to act for you. But the law sometimes gets to the same place without any asking.\n\nYou might learn of a deal someone made in your name and decide to keep it. You might behave as if a person works for you, so that others trust them, and then be stopped from denying it. Or an emergency might force someone to act for you, and the law treats it as if you had agreed. In all four, someone else's act ends up binding you.",
+          "id": "reg-agency.ways-an-agency-arises.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An agency means that one person's acts can bind another. Usually the principal chooses that in advance, but the law reaches the same result in three other ways.\n\n- **Agreement.** The principal asks and the agent accepts, aloud or on paper. This is the ordinary route, and the only one in which both sides plan the relationship before the agent acts.\n- **Ratification.** The agent acts first, without authority, and the principal approves the act later. The approval works as if the authority had existed from the start. The principal must know the material facts and must take the whole deal.\n- **Estoppel.** No agency was ever agreed to, but the principal's own conduct made it look as if there were one. A third party who reasonably relied on that appearance is protected, because the principal is not allowed to deny what it led others to believe.\n- **Operation of law.** A court or statute recognizes the agency without anyone's consent, for example when an emergency forces someone to act for another.\n\nWhat separates the last three from one another is where the binding force comes from: the principal's later choice, the principal's misleading conduct, or the law itself.\n\nA trap to watch for is the source of the appearance in estoppel. A stranger who merely claims to be an agent creates nothing. The principal must have done something, or knowingly allowed something, that made the claim believable.",
           "followups": [
-            "How is estoppel different from apparent authority?",
-            "Does an agency agreement need consideration?",
-            "When must the agreement be in writing?"
+            "What must the principal know before it can ratify?",
+            "When must an agency agreement be in writing?",
+            "Does an agency agreement need consideration?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.ways-an-agency-arises.card-example.v1",
+          "id": "reg-agency.ways-an-agency-arises.card-example.v2",
           "preset": "card-example",
-          "text": "Morgan does not work for Cub Co. But Cub lets Morgan sit at its sales desk every Saturday and use its order forms. A customer orders a tent from Morgan and pays a $500 deposit. Morgan disappears with the money.\n\nCub never made Morgan its agent. Still, its own conduct led the customer to reasonably believe that Morgan was one, so Cub is **estopped** from denying it and has to honor the deposit.\n\nIf Cub had instead hired Morgan to take orders, the agency would have come from **agreement**, with the same result for the customer.",
+          "text": "Morgan does not work for Cub Co. But Cub knows that Morgan sits at its sales desk every Saturday and uses its order forms, and it does nothing about it. A customer orders a tent from Morgan and pays a $500 deposit. Morgan disappears with the money.\n\nGo through the four routes:\n\n1. **Agreement?** No. Cub never asked Morgan to act for it.\n2. **Ratification?** No. Cub has not approved the order.\n3. **Operation of law?** No. There is no emergency and no statute.\n4. **Estoppel?** Yes. Cub's conduct led the customer to reasonably believe that Morgan spoke for the store, so Cub cannot deny it.\n\nCub has to honor the $500 deposit, though it never saw the money.\n\n**Change one fact.** Morgan takes the order on the sidewalk with a homemade receipt, and Cub knows nothing about it. Now nothing Cub did supports the customer's belief. There is no agency by estoppel, and the customer's claim is against Morgan alone.",
           "followups": [
-            "What if Cub had not known Morgan was there?",
-            "Could Cub recover the $500 from Morgan?",
-            "When would ratification apply here?"
+            "Could Cub ratify the sidewalk order if it wanted to?",
+            "How does apparent authority protect a third party?",
+            "Who is liable when there was no authority at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.ways-an-agency-arises.card-matters.v1",
+          "id": "reg-agency.ways-an-agency-arises.card-matters.v2",
           "preset": "card-matters",
-          "text": "A business that thinks only signed agents can bind it leaves three doors open. It keeps the goods from an order that a clerk had no right to place, and it has ratified the order, bill included. It lets a stranger act like staff, and it may have to honor what the stranger promised.\n\nFor the person on the other side of the deal, these routes are protection. They could not see the company's private arrangements, and they get the contract they reasonably thought they had instead of a claim against someone who may have no money.",
+          "text": "Third parties rarely see the private arrangements inside a business. They see a person at a desk, an order form, or a company that kept the goods. If agency came only from a signed agreement, a business could take the good deals its people made and disown the bad ones by pointing to a missing document.\n\nThe three routes without an agreement close that gap, and they can catch a business that is not paying attention. Suppose a clerk at Panda Industries orders $8,000 of shelving without permission. The manager learns every detail, decides that the shelves are useful, and has them installed. Nobody signs anything. When the invoice arrives, Panda says that the clerk had no right to order.\n\nThat defense fails. By keeping the shelves with full knowledge, Panda **ratified** the order and owes the whole $8,000. If the manager believes otherwise, the bill goes unpaid, the liability is left off Panda's books, and Panda loses a lawsuit it could have avoided by sending the shelves back.\n\nThe supplier is the one protected. It gets the contract it reasonably thought it had, not a claim against a clerk who may be unable to pay.",
           "followups": [
-            "What does ratification require?",
             "What duties begin once an agency exists?",
-            "Can someone be an agent without knowing it?"
+            "Can Panda keep only some of the shelves?",
+            "What happens to the clerk after ratification?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.ways-an-agency-arises.card-plain": 1,
-        "reg-agency.ways-an-agency-arises.card-example": 1,
-        "reg-agency.ways-an-agency-arises.card-matters": 1
+        "reg-agency.ways-an-agency-arises.card-example": 2,
+        "reg-agency.ways-an-agency-arises.card-matters": 2,
+        "reg-agency.ways-an-agency-arises.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "f8eaf96c20ff",
       "answers": [
         {
-          "id": "reg-agency.capacity-and-consideration.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An agent is a messenger with the power to sign. When the message is delivered, the contract is between the principal and the third party, and the agent steps out. So the person who has to be old enough and of sound mind to be bound is the one who ends up bound: the principal.\n\nPayment is a separate matter. The law asks for consideration before it will enforce a bargain between two people, but acting for someone is a role, not a bargain. A friend doing you a favor can fill it.",
+          "id": "reg-agency.capacity-and-consideration.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Capacity matters for the person who will be bound, and an agent's contract binds the principal. The agent only carries the principal's consent to the other side. That is why the law looks at the principal's age and soundness of mind, not the agent's.\n\n**Capacity of the principal.** The principal must have the legal capacity to enter the contracts the agent will make. An agent cannot give a principal more power than the principal has. If a minor could not make a firm contract directly, sending an adult to sign does not cure the problem.\n\n**Capacity of the agent.** None is required to bind the principal, so a 16-year-old can place a valid order for a company. The company cannot escape the order by pointing to the agent's age.\n\n**Consideration.** A contract needs an exchange, with each side giving something. Agency is not itself a bargain. It is a relationship that arises when one person agrees to act for another, under that person's control. So an unpaid volunteer can be an agent, with real power to bind the principal and real duties of loyalty and care.\n\nOn the exam, watch which person the facts call a minor. If it is the agent, the contract stands. If it is the principal, the contract can be avoided. Another trap is an answer that says the agency fails because nobody was paid. It does not.",
           "followups": [
-            "What if the principal is a minor?",
-            "Does an unpaid agent still owe loyalty?",
-            "Can the agent be liable on the contract?"
+            "Which duties does an unpaid agent owe the principal?",
+            "What if the principal loses capacity after appointing the agent?",
+            "Why must the principal have capacity when ratifying?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.capacity-and-consideration.card-example.v1",
+          "id": "reg-agency.capacity-and-consideration.card-example.v2",
           "preset": "card-example",
-          "text": "The owner of Polar Inc. sends Kai, who is 16, to buy $800 of lumber on Polar's account. Kai signs for it as Polar's agent. Polar must pay. It cannot get out of the deal because Kai is a minor, since the contract is Polar's.\n\nNow turn it around. Kai asks Dana, an adult, to buy a motorbike in Kai's name. Dana's age does not help the seller. The contract belongs to Kai, a minor, who can avoid it just as if Kai had signed in person.",
+          "text": "The owner of Polar Inc. sends Kai, who is 16, to buy $800 of lumber on Polar's account. Kai is a neighbor doing a favor and is not paid. Kai signs as Polar's agent.\n\n1. **Is Kai an agent?** Yes. Kai agreed to act for Polar under its direction. The lack of pay does not matter.\n2. **Does Kai's age matter?** No. The contract is between Polar and the lumber yard, and Kai is not a party to it.\n3. **Who owes the money?** Polar owes the $800, and it cannot cancel because its agent was a minor.\n\n**Change one fact.** Reverse the roles. Kai asks Dana, an adult, to buy an $800 motorbike in Kai's name. Now the contract belongs to a minor. Kai can avoid it, just as if Kai had signed in person, and Dana's age does not help the seller. The same two people and the same amount give the opposite result, because the principal has changed.",
           "followups": [
-            "Would it matter if Kai were unpaid?",
-            "Can a business limit what a young agent signs?",
-            "What happens if the principal loses capacity later?"
+            "Would Dana be liable if the seller never heard of Kai?",
+            "What must Polar repay if Kai spent money on delivery?",
+            "Can Polar limit what Kai is allowed to buy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.capacity-and-consideration.card-matters.v1",
+          "id": "reg-agency.capacity-and-consideration.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that sends a teenage summer worker to place an order may later think it has a way out if the price turns bad. It does not, and it owes the full amount.\n\nThe seller's risk lies in the other direction. A seller who checks only that the agent is an adult may find that the person behind the agent is a minor or lacks capacity, and that the contract can be undone. The question worth asking is who the agent signs **for**. And an unpaid helper should know that agreeing to the errand brings real duties, pay or no pay.",
+          "text": "The rule tells each side whose legal standing to check. The answer is the person behind the deal, not the person in the room.\n\nFor a business, it means that young or unpaid helpers bind it like anyone else. Suppose Koala Co. lets a 17-year-old summer worker order $3,000 of paint from a supplier. A week later the price falls to $2,200, and Koala tries to cancel because a minor placed the order. It cannot. It owes the $3,000, and refusing to pay is a breach. The $800 it hoped to save turns into damages and legal fees.\n\nFor a seller, the mistake runs the other way. An adult agent looks safe, so the seller ships expensive equipment without asking who the buyer is. If the principal turns out to be a minor, the contract can be undone, and the seller may get back used equipment instead of its price.\n\nThe helper is affected too. Someone who thinks that an unpaid errand carries no obligations may buy the item for themselves when they find a bargain. That breaches the duty of loyalty, just as it would for a paid agent.",
           "followups": [
-            "What duties does an unpaid agent owe?",
-            "How does a principal's incapacity affect ratification?",
-            "How does a seller learn who the principal is?"
+            "What are the agent's other duties?",
+            "Does the agency end if the principal becomes incapacitated?",
+            "When is an agent personally liable on a contract?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.capacity-and-consideration.card-plain": 1,
-        "reg-agency.capacity-and-consideration.card-example": 1,
-        "reg-agency.capacity-and-consideration.card-matters": 1
+        "reg-agency.capacity-and-consideration.card-example": 2,
+        "reg-agency.capacity-and-consideration.card-matters": 2,
+        "reg-agency.capacity-and-consideration.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "472859340232",
       "answers": [
         {
-          "id": "reg-agency.equal-dignities-rule.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some contracts, such as a sale of land, count only if they are in writing. That rule would be easy to dodge if you could tell a friend over coffee to \"go and sell my house\" and be bound by whatever the friend signed.\n\nSo the permission has to be as formal as the contract it leads to. If the contract needs writing, so does the agent's authority. If the contract could be made with a handshake, a handshake is enough to appoint the agent too. That matching is what \"equal dignities\" means.",
+          "id": "reg-agency.equal-dignities-rule.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The agent's authority must be as formal as the contract it is used to make. That matching is what \"equal dignities\" means.\n\n**Why the rule exists.** The Statute of Frauds requires certain contracts, such as a sale of land, to be in writing, so that nobody loses property because of a disputed conversation. If an agent could sign such a contract on spoken permission alone, that protection would be easy to get around. The deed or contract would be on paper, but the most important question, whether the owner ever agreed, would still rest on someone's memory.\n\n**How to apply it.** Look at the contract the agent will sign, not at the agency itself:\n\n- If that contract must be in writing, the agent's authority must be in writing too.\n- If that contract could be made orally, oral authority is generally enough.\n\n**Power of attorney.** This is the name for a written grant of authority. The person who holds one is an agent and does not have to be a lawyer.\n\nAn exam question may try to turn the exception into the rule, with a choice saying that every agency agreement must be written. Most do not. Another trap is a written sales contract signed by an agent who was appointed by phone. The writing between agent and buyer does not cure the missing writing between principal and agent.",
           "followups": [
-            "What is a power of attorney?",
-            "Which contracts must be in writing?",
-            "Can the principal ratify a deal like this later?"
+            "Do agency agreements need consideration?",
+            "In what ways can an agency arise without agreement?",
+            "Can a written power of attorney be revoked?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.equal-dignities-rule.card-example.v1",
+          "id": "reg-agency.equal-dignities-rule.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. phones Riley: \"Buy the lot on Main Street for us, up to $200,000.\" Riley signs a written contract with the owner for $190,000.\n\nGrizzly is not bound. A purchase of land must be in writing, so Riley's authority had to be in writing as well, and a phone call is not. The seller has a neat, signed contract that it generally cannot enforce against Grizzly.\n\nThe same day, Grizzly phones Riley to hire a painter for a two-day job. That contract needs no writing, so the call is enough, and Grizzly is bound.",
+          "text": "Grizzly Inc. phones Riley and says, \"Buy the lot on Main Street for us, up to $200,000.\" Riley signs a written contract with the owner for $190,000.\n\n1. **What contract did Riley sign?** A purchase of land, which must be in writing under the Statute of Frauds.\n2. **What form did the authority need?** The same one, so it had to be in writing.\n3. **What form did it have?** A phone call.\n\nGrizzly is generally not bound, even though Riley stayed under the price limit and did exactly what was asked. The seller has a signed contract that it cannot enforce against Grizzly.\n\n**Change one fact.** On the same call, Grizzly asks Riley to hire a painter for a two-day job, and Riley agrees to $900 with one. That contract needs no writing, so the spoken authority is enough, and Grizzly owes the $900. One phone call produced two results, because the two contracts differ.",
           "followups": [
-            "What if Grizzly later approved the land deal in writing?",
-            "Is Riley liable to the land seller?",
-            "Would an email count as a writing?"
+            "What could Grizzly have signed to authorize the land purchase?",
+            "What does an agent without authority owe the third party?",
+            "Would a written approval afterward bind Grizzly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.equal-dignities-rule.card-matters.v2",
+          "id": "reg-agency.equal-dignities-rule.card-matters.v3",
           "preset": "card-matters",
-          "text": "A buyer can do everything right, get a signed contract for a house, book the movers, and still lose the house, because the seller's agent had only spoken permission. The flaw is invisible in the contract itself. That is why a careful buyer or title company asks to see the agent's written authority before closing.\n\nIt protects owners as well. A relative who claims \"you told me to sell it\" cannot take away someone's home on the strength of a remembered conversation.",
+          "text": "Land deals are large, slow, and hard to undo, so the law does not want one to turn on what someone recalls saying. The rule protects the owner from an agent who mishears, exaggerates, or lies about the permission given.\n\nThe person most often hurt is a buyer who does not know to ask. Suppose Mira signs a contract to buy a house for $310,000. The seller's cousin signs for the seller and says, truthfully, that the seller agreed by phone. Mira gives up an apartment, pays for an inspection, and books movers. Then another buyer offers $330,000, and the seller changes course.\n\nThe seller can point out that the cousin's authority was never in writing. The contract looks complete, but Mira generally cannot enforce it against the seller. Mira loses the house and the money already spent, and is left with a possible claim against the cousin for lacking the authority that was implied.\n\nNothing in the contract itself would have shown the problem. The cure is one extra question before signing: \"May I see the written authority?\" That is why careful buyers and title companies ask for the power of attorney.",
           "followups": [
-            "Does the rule apply to a lease of land?",
-            "Which agency agreements can be oral?",
-            "Can the owner approve the sale afterward?"
+            "Could the cousin's sale be saved by ratification?",
+            "Why does the agent promise to have authority?",
+            "What happens to a power of attorney when the principal dies?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "reg-agency.equal-dignities-rule.card-plain": 1,
-        "reg-agency.equal-dignities-rule.card-example": 1,
-        "reg-agency.equal-dignities-rule.card-matters": 2
+        "reg-agency.equal-dignities-rule.card-example": 2,
+        "reg-agency.equal-dignities-rule.card-matters": 3,
+        "reg-agency.equal-dignities-rule.card-detail": 1
       }
     },
     {
@@ -147,37 +150,37 @@
       "hash": "0fbe366f28e4",
       "answers": [
         {
-          "id": "reg-agency.express-vs-implied-authority.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody who gives someone a job lists every small thing the job involves. You say \"run the store,\" and you both understand that this includes ordering bags and fixing a broken lock.\n\nWhat you said out loud is **express** authority. What naturally comes along with it is **implied** authority. Both are real permission from the principal, so the principal is bound either way. The limit on the implied kind is reason: it covers what the job usually needs, not whatever the agent would like to do.",
+          "id": "reg-agency.express-vs-implied-authority.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Actual authority is real permission from the principal, and it has a spoken part and an unspoken part.\n\n**Express authority** is what the principal says or writes. It can be broad (\"run the store\") or narrow (\"sell this truck for at least $12,000\"). To find it, read the words.\n\n**Implied authority** fills in what the words leave out. No principal lists every step a job involves, so the law adds the powers that are reasonably necessary to do it. Two things help show what those are:\n\n- **Custom.** What do agents in this kind of business usually do?\n- **Position.** What does a person with this title normally handle? A chief executive told to perform a contract can hire the staff it needs.\n\nImplied authority has limits. It depends on the express authority and cannot contradict it, so a clear instruction such as \"do not hire anyone\" removes a power that custom would have supplied. It also stretches only to what the job requires, not to whatever the agent thinks is a good idea.\n\nDo not confuse implied authority with apparent authority. Implied authority is real: the principal did give it, silently. Apparent authority is only an appearance: the agent has no permission, but the principal's conduct made a third party believe there was some. On the exam, ask whether the permission existed between principal and agent, or only in the third party's eyes.",
           "followups": [
-            "How is apparent authority different from implied authority?",
-            "Can the principal exclude an implied power?",
-            "Who decides what is reasonably necessary?"
+            "What creates apparent authority?",
+            "Which kinds of authority bind an undisclosed principal?",
+            "What if the agent's contract is for a sale of land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.express-vs-implied-authority.card-example.v1",
+          "id": "reg-agency.express-vs-implied-authority.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. appoints Ben manager of its bookstore with a letter that says, \"You are responsible for running the store.\"\n\n- Ben hires a part-time cashier and pays $250 to have a window repaired. The letter mentions neither, but a store manager normally does both, so Ben has **implied** authority, and Koala is bound.\n- Ben signs a contract to sell the building. Running a store does not call for selling it, so there is no implied authority. Ben would need **express** authority for that, and in writing, because it is a sale of land.",
+          "text": "Koala Co. appoints Ben manager of its bookstore with a letter that says, \"You are responsible for running the store.\"\n\n1. **Ben orders $2,000 of books.** This is part of running a bookstore as the letter puts it, so it falls within Ben's **express** authority.\n2. **Ben hires a weekend cashier and pays $250 to repair a window.** The letter mentions neither, but store managers customarily do both, and a store cannot run well without them. Ben has **implied** authority.\n3. **Ben signs a contract to sell the building.** Running a store does not call for selling it. There is no implied authority, so Koala would have to grant that power expressly, and in writing, because it is a sale of land.\n\nKoala is bound by the first two and not by the third.\n\n**Change one fact.** The letter adds, \"Do not hire anyone without our approval.\" The implied power to hire is gone, because a principal's stated limit overrides custom. If Ben hires the cashier anyway, Ben has gone beyond any actual authority.",
           "followups": [
-            "What if Koala had told Ben not to hire anyone?",
-            "Could apparent authority bind Koala to the building sale?",
-            "Would custom in the trade change the answer?"
+            "Could the cashier still rely on Ben's apparent authority?",
+            "Which duty does Ben breach by ignoring the letter?",
+            "Could Koala ratify Ben's hiring of the cashier?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.express-vs-implied-authority.card-matters.v2",
+          "id": "reg-agency.express-vs-implied-authority.card-matters.v3",
           "preset": "card-matters",
-          "text": "A principal who wants a limit has to state it. Suppose store managers normally hire their own staff, but a company wants a say. Silence works against the company: it will owe the wages of anyone its manager hires without approval.\n\nFor outsiders, implied authority is what makes everyday business possible. A repair shop does not ask to see a board resolution before it replaces a store's window. Without implied authority, it would have to, or risk doing the work and being told that the manager was never allowed to order it.",
+          "text": "Everyday business depends on implied authority. A repair shop does not ask for a board resolution before replacing a store's window. It assumes that the manager can order the work, and it is right.\n\nFor the principal, the lesson is that silence is not a limit. Suppose Polar Inc. appoints a warehouse manager and says nothing about equipment. The manager rents a forklift for $1,800 a month under a six-month contract, which is normal for warehouses of that size. Head office is annoyed and refuses to pay, saying that nobody approved it.\n\nPolar is bound. The rental was reasonably necessary to the job, so the manager had implied authority. The contract costs $1,800 × 6 = $10,800. If the accountants leave it out because it was \"not authorized,\" Polar's expenses and liabilities are understated, and it faces a claim for breach on top.\n\nPolar could have avoided this with one sentence in the appointment letter: \"Rentals above $500 need approval.\" That would have taken the power away from the manager. Polar would also need to tell the outsiders it deals with, because a private limit does not remove an appearance of authority that Polar itself has created.",
           "followups": [
-            "How should a principal write down limits?",
-            "Do secret limits bind third parties?",
-            "What if the agent goes beyond both kinds?"
+            "What makes a third party's belief in authority reasonable?",
+            "Does the manager owe Polar anything for renting the forklift?",
+            "What happens when an agent has no authority at all?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -185,8 +188,9 @@
       ],
       "versions": {
         "reg-agency.express-vs-implied-authority.card-plain": 1,
-        "reg-agency.express-vs-implied-authority.card-example": 1,
-        "reg-agency.express-vs-implied-authority.card-matters": 2
+        "reg-agency.express-vs-implied-authority.card-example": 2,
+        "reg-agency.express-vs-implied-authority.card-matters": 3,
+        "reg-agency.express-vs-implied-authority.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "0f7a60dd6884",
       "answers": [
         {
-          "id": "reg-agency.source-of-apparent-authority.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Anyone can say, \"I'm allowed to do this.\" If that were enough to bind someone else, a stranger could spend your money simply by claiming to work for you.\n\nSo the law looks at what **you** did. Did you give the person business cards, a title, or a desk, or pay for the last three orders they placed? Then others were right to believe you had given permission, and you are bound. If the only evidence is the agent's own word, the person who trusted it takes the loss, and can go after the agent.",
+          "id": "reg-agency.source-of-apparent-authority.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Apparent authority starts with the principal, so an agent cannot create it by talking. If a claim were enough, any stranger could spend a company's money by saying, \"I work for them.\"\n\nIt takes two things:\n\n- **Words or conduct of the principal.** The principal did something that made the agent look authorized. It gave the person a title, let the person sign similar contracts before, or kept paying for the person's orders.\n- **A reasonable belief by the third party.** Because of that conduct, a reasonable person in the third party's position would think that the agent had authority. Someone who knows the truth, or who ignores obvious warning signs, is not protected.\n\nWhen both are present, the principal is bound even though the agent had no real permission. The appearance does the work that permission would normally do.\n\nConduct can include letting something go on. A company that knows its sales manager signs vendor contracts, and lets it continue, has created an appearance. If it secretly takes the authority away, the appearance remains until vendors learn of the change.\n\nIn an exam question, find the source of the belief. \"The agent showed a business card printed by the agent\" points to the agent. \"The company had paid three earlier orders\" points to the principal. Only the second creates apparent authority.",
           "followups": [
-            "Can a principal's silence ever create apparent authority?",
-            "Does a job title count as conduct?",
-            "Who is liable when there is no authority at all?"
+            "How does implied authority differ from apparent authority?",
+            "How can a principal end apparent authority?",
+            "Why can't apparent authority bind an undisclosed principal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.source-of-apparent-authority.card-example.v1",
+          "id": "reg-agency.source-of-apparent-authority.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan tells a supplier, \"I buy for Bear Co.,\" and collects $4,000 of goods on credit. Bear has never heard of Jordan. The supplier cannot collect from Bear, because nothing Bear did suggested that Jordan spoke for it. Its claim is against Jordan.\n\nChange the history. Jordan was Bear's buyer for two years, and Bear paid that same supplier every month. Bear took away Jordan's authority last week without telling anyone. Now Bear's own conduct supports the supplier's belief, and Bear owes the $4,000.",
+          "text": "Jordan tells a supplier, \"I buy for Bear Co.,\" and takes $4,000 of goods on credit. Bear has never heard of Jordan.\n\n1. **Did Bear give Jordan authority?** No, so there is no actual authority.\n2. **Did Bear do anything that suggested it?** No. The only evidence is Jordan's own word.\n3. **Result.** There is no apparent authority. Bear owes nothing, and the supplier's claim for its $4,000 is against Jordan.\n\n**Change one fact.** Jordan was Bear's buyer for two years, and Bear paid this supplier every month. Last week Bear took away Jordan's authority without telling anyone. Jordan makes the same statement and takes the same goods.\n\nNow the supplier's belief rests on two years of Bear's conduct, not on Jordan's word. A reasonable supplier would ship. Jordan has apparent authority, and Bear owes the $4,000, even though Jordan's actual authority was gone.",
           "followups": [
-            "How could Bear have ended Jordan's apparent authority?",
-            "What must the supplier have believed?",
+            "What kind of notice did Bear owe this supplier?",
+            "What if Bear had been an undisclosed principal?",
             "Can Bear recover the $4,000 from Jordan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.source-of-apparent-authority.card-matters.v1",
+          "id": "reg-agency.source-of-apparent-authority.card-matters.v2",
           "preset": "card-matters",
-          "text": "This rule decides which of two innocent people pays for a dishonest agent. If the principal created the false impression, it pays, because it could have prevented the harm. If the agent invented the story alone, the third party pays, because a phone call to the company would have exposed it.\n\nBoth sides can act on that. A seller facing an unfamiliar buyer should confirm with the company itself, not with the buyer. A company that has ended someone's authority should tell its suppliers at once, before the next order arrives.",
+          "text": "When a dishonest or mistaken agent causes a loss, two people who did nothing dishonest are left: the principal and the third party. The rule puts the loss on whichever of them could have prevented it. A principal that created a false impression could have corrected it. A third party that relied on a stranger's word could have called the company.\n\nSuppose Kodiak Inc. receives a $15,000 invoice for office furniture. The buyer was a former temporary worker who told the store, \"I handle purchasing for Kodiak.\" Kodiak had never bought from the store, never introduced the worker, and never paid for such an order. The accounts payable clerk sees Kodiak's name on the invoice and pays.\n\nKodiak has paid a bill it did not owe. Its expenses or assets are overstated by $15,000, and it now has to try to get the money back from the store or the worker.\n\nThe store could make the opposite mistake. If it ships on that same unsupported claim and Kodiak refuses to pay, the store has lost $15,000 of furniture and can look only to the worker. One call to Kodiak before delivery would have settled the matter for everyone.",
           "followups": [
-            "What notice ends apparent authority?",
-            "Does apparent authority bind an undisclosed principal?",
-            "Can the principal later ratify the deal?"
+            "Could Kodiak become bound by keeping the furniture?",
+            "What does an agent implicitly promise a third party?",
+            "Which types of authority bind a principal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.source-of-apparent-authority.card-plain": 1,
-        "reg-agency.source-of-apparent-authority.card-example": 1,
-        "reg-agency.source-of-apparent-authority.card-matters": 1
+        "reg-agency.source-of-apparent-authority.card-example": 2,
+        "reg-agency.source-of-apparent-authority.card-matters": 2,
+        "reg-agency.source-of-apparent-authority.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "3e01d0fb935a",
       "answers": [
         {
-          "id": "reg-agency.ratification-requirements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ratification is saying yes afterward. Someone made a deal in your name without permission, and you decide that you want it.\n\nThe requirements keep that late yes honest. The deal has to have been made for you, or there is nothing to adopt. You have to know what you are agreeing to. You take the whole package, not only the parts you like. And you must have been able to make such a deal yourself, both then and now. Keeping the goods while knowing the facts counts as a yes, even if you never say the word.",
+          "id": "reg-agency.ratification-requirements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ratification is approval after the fact, and the four requirements make sure that the approval is real and fair to the other side.\n\n1. **The agent purported to act for the principal.** The third party must have thought it was dealing with the principal through an agent. If the agent signed only for itself, there is no act in the principal's name to approve.\n2. **The principal knew all the material facts.** Approval means little if something important was hidden. A principal who ratified without knowing a material fact may rescind the ratification.\n3. **The principal ratifies the entire transaction.** The third party agreed to a package, so the principal cannot keep the good terms and refuse the rest.\n4. **The principal had capacity both times.** Ratification reaches back to the date of the act, so the principal must have been able to authorize it then, as well as when it says yes.\n\nNo formal statement is needed. Keeping or using what the contract provides, with knowledge of the facts, is ratification by conduct.\n\nAn exam question may break one requirement and ask whether the principal is bound. The most common breaks are a missing material fact and an attempt to accept part of the deal. A principal that keeps the goods may have ratified by conduct, but check first what it knew at the time.",
           "followups": [
-            "What if I ratified without knowing an important fact?",
-            "Can the other side back out first?",
-            "What happens to the agent after ratification?"
+            "Is the third party bound before the principal ratifies?",
+            "What if the subject matter is destroyed before ratification?",
+            "Is the agent still liable once the principal ratifies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.ratification-requirements.card-example.v1",
+          "id": "reg-agency.ratification-requirements.card-example.v2",
           "preset": "card-example",
-          "text": "Without authority, an agent signs a contract in Panda Industries' name to buy ten machines for $50,000 plus three years of servicing for $9,000. The agent tells Panda only about the machines.\n\nPanda starts using them. That is not yet ratification, because Panda does not know about a material part of the deal.\n\nThe next week Panda reads the full contract. It would like the machines without the servicing, but it cannot split the deal. If it goes on using the machines, it ratifies the **entire** contract and owes $50,000 + $9,000 = **$59,000**.",
+          "text": "Without authority, an agent signs a contract in Panda Industries' name to buy ten machines for $50,000 plus three years of servicing for $9,000. The agent tells Panda only about the machines, and Panda starts using them.\n\n1. **Did the agent act for Panda?** Yes, the contract is in Panda's name.\n2. **Did Panda know the material facts?** Not yet. It did not know about the $9,000 of servicing, so using the machines this week is not a binding ratification.\n3. **Next week Panda reads the whole contract.** Now it knows everything. If it goes on using the machines, its conduct ratifies the deal.\n4. **What does it owe?** All of it: $50,000 + $9,000 = **$59,000**. It cannot keep the machines and refuse the servicing.\n\n**Change one fact.** After reading the contract, Panda stops using the machines and tells the seller at once that it rejects the deal. There is no ratification and no contract with Panda. The seller's claim is against the agent, for acting without authority.",
           "followups": [
-            "What should Panda do if it wants neither?",
-            "Is the seller bound before Panda decides?",
-            "What if the agent had signed in the agent's own name?"
+            "Could the seller withdraw while Panda was deciding?",
+            "What if the agent had signed only its own name?",
+            "Would the agent owe Panda anything after ratification?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.ratification-requirements.card-matters.v1",
+          "id": "reg-agency.ratification-requirements.card-matters.v2",
           "preset": "card-matters",
-          "text": "The easy way to be caught is to do nothing. A company discovers an order it never approved, finds the goods useful, and keeps them while it \"looks into it.\" By then its conduct has said yes, and it owes the full price on every term of the contract.\n\nThe knowledge requirement runs the other way. A company that approved a deal because the agent hid a costly clause may rescind its approval. So the paper trail matters: what the principal was told, and when, can decide who pays for the agent's bad bargain.",
+          "text": "The requirements protect a principal from being trapped by a deal it does not understand, and they protect the third party from a principal that wants only the best parts. A business that does not know them can fall into a contract by doing nothing.\n\nSuppose a buyer for Grizzly Inc. goes beyond a $10,000 limit and orders $36,000 of display cases. The finance director reads the contract, dislikes the price, and sends an email to the seller: \"We never approved this.\" Meanwhile the stores unpack the cases and use them for two months.\n\nThe email says no, but the conduct says yes. Grizzly knew the full terms and kept the benefits, so it has ratified by conduct and owes the whole $36,000. If the finance director treats the invoice as disputed and records nothing, Grizzly's assets and liabilities are both understated by $36,000. The seller goes unpaid, and Grizzly has lost the chance to return the cases.\n\nKnowledge is the principal's best protection. Had the buyer hidden a clause that required a second $36,000 order next year, Grizzly could have rescinded its approval once it found out. So it matters what the principal was told, and when.",
           "followups": [
-            "Which acts amount to implied ratification?",
-            "Does ratification reach back to the original date?",
-            "What if the principal lacked capacity at first?"
+            "When does a principal's approval come too late?",
+            "What does Grizzly's buyer owe the seller now?",
+            "Which duty did the buyer breach by exceeding the limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.ratification-requirements.card-plain": 1,
-        "reg-agency.ratification-requirements.card-example": 1,
-        "reg-agency.ratification-requirements.card-matters": 1
+        "reg-agency.ratification-requirements.card-example": 2,
+        "reg-agency.ratification-requirements.card-matters": 2,
+        "reg-agency.ratification-requirements.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "7366828d754f",
       "answers": [
         {
-          "id": "reg-agency.withdrawal-before-ratification.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An unauthorized deal is like a contract with one signature missing. The third party has signed. The principal has not, because the person who signed for it had no right to.\n\nUntil the principal says yes, nobody on that side is bound, and it would be unfair if only the third party were. So the third party can walk away. Whoever moves first settles it: if the third party withdraws on Monday, a yes on Tuesday does nothing. If the yes comes on Sunday, both are locked in from then on.",
+          "id": "reg-agency.withdrawal-before-ratification.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Before ratification, nobody is bound, so the third party is free to leave. The agent had no authority, which means that the principal never agreed. It would be unfair to hold the third party to a contract that the principal could still refuse.\n\n**Before ratification.** The third party may withdraw at any time. A principal who approves afterward approves nothing, because the offer on the other side is gone.\n\n**After ratification.** The approval works as if the agent had been authorized from the start. The principal is bound to the third party, and the third party is bound to the principal. A better price elsewhere is no longer a way out, and backing out is now a breach.\n\n**A second time limit.** Ratification also fails if circumstances have changed so much that binding the third party would be unfair, such as when the subject matter has been destroyed. In that case the choice is the third party's: it may still go ahead if it wants to.\n\nThe rule on reaching back causes confusion. Ratification does relate back to the date the agent signed, but it cannot reach over a withdrawal that came first. So put the events on a timeline: agent signs, third party withdraws, principal approves. If the withdrawal comes before the approval, there is no contract, even if the approval arrives minutes later.",
           "followups": [
-            "Must the third party give a reason to withdraw?",
-            "What if the goods are destroyed before ratification?",
-            "Does the agent owe anything if the deal collapses?"
+            "What four things does a valid ratification require?",
+            "Is the agent liable if the deal falls through?",
+            "Can conduct ratify a contract without any words?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.withdrawal-before-ratification.card-example.v1",
+          "id": "reg-agency.withdrawal-before-ratification.card-example.v2",
           "preset": "card-example",
-          "text": "Without authority, Cub Co.'s agent signs a contract in Cub's name to sell a used truck to Polar Inc. for $15,000.\n\nOn Monday, before Cub has responded, Polar emails that it is pulling out because it has found a similar truck for $13,000. On Wednesday, Cub says that it approves the sale. **No contract.** Polar owes nothing.\n\nSuppose Cub had approved on the Sunday before. Then Polar's email would have come too late. It would have to pay $15,000, or answer for a breach, even though a cheaper truck was waiting.",
+          "text": "Without authority, Cub Co.'s agent signs a contract in Cub's name to sell a used truck to Polar Inc. for $15,000. Cub has not decided anything.\n\n1. **Monday.** Polar emails that it is withdrawing, because it found a similar truck for $13,000. Nobody with authority has agreed for Cub yet, so Polar is not bound and may leave.\n2. **Wednesday.** Cub announces that it approves the sale. The approval comes after the withdrawal, so there is nothing left to ratify.\n3. **Result.** No contract. Polar owes nothing and buys the other truck, saving $15,000 - $13,000 = $2,000.\n\n**Change one fact.** Cub approves on the Sunday before. Now both sides are bound before Polar writes. Monday's email is not a withdrawal but a breach, and Polar must pay the $15,000 or answer for damages. The cheaper truck does not help it. The only thing that changed was the order of the two messages.",
           "followups": [
-            "What if Polar had already used the truck?",
-            "Did Polar have to know the agent lacked authority?",
-            "Could Cub ratify only part of the sale?"
+            "What if the truck had burned before Cub approved?",
+            "Could Cub approve the price but refuse to deliver it?",
+            "What if the agent had authority all along?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.withdrawal-before-ratification.card-matters.v1",
+          "id": "reg-agency.withdrawal-before-ratification.card-matters.v2",
           "preset": "card-matters",
-          "text": "Prices move while a principal makes up its mind. If only the third party were bound, the principal could wait, ratify if the market went its way, and refuse if it did not, a free bet at the other side's expense. The right to withdraw takes that away.\n\nThe lesson for a principal who wants the deal is to say yes quickly and clearly, because each day of silence is a day the other side can leave. For a third party who has had second thoughts, the withdrawal must arrive before the approval, or it is simply a breach.",
+          "text": "Without the right to withdraw, an unauthorized contract would be a free option for the principal. It could wait, watch the market, and ratify only if the price moved its way. The third party would carry all the risk while the principal decided.\n\nThe rule makes speed valuable. Suppose Bear Co. learns on June 1 that its agent has signed, without authority, to buy cedar in Bear's name for $70,000. By June 10 the same cedar costs $85,000. Bear is delighted but does not answer the supplier. It plans its budget around the $70,000 price. On June 12 the supplier withdraws, and on June 13 Bear \"ratifies.\"\n\nBear is too late. It has no contract, and it must buy at the market price. That costs $85,000 - $70,000 = $15,000 more than it planned. If Bear had already counted the cedar as a firm purchase, its costs for the season are understated by $15,000, and so are any customer quotes based on them.\n\nThe supplier had no duty to wait. One clear message from Bear between June 1 and June 12 would have bound both sides at $70,000.",
           "followups": [
-            "How is ratification communicated?",
-            "Can conduct ratify before the third party withdraws?",
-            "What else can make ratification come too late?"
+            "What could count as ratification by Bear's conduct?",
+            "Would the agent have owed Bear anything here?",
+            "What must Bear know before it can ratify?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.withdrawal-before-ratification.card-plain": 1,
-        "reg-agency.withdrawal-before-ratification.card-example": 1,
-        "reg-agency.withdrawal-before-ratification.card-matters": 1
+        "reg-agency.withdrawal-before-ratification.card-example": 2,
+        "reg-agency.withdrawal-before-ratification.card-matters": 2,
+        "reg-agency.withdrawal-before-ratification.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "a9ad210b21d7",
       "answers": [
         {
-          "id": "reg-agency.ratification-effect-on-agent.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An agent who acts without permission upsets two people. The third party was promised a real principal and did not get one. The principal finds its name on a deal it never approved.\n\nRatification cures both complaints. The third party now has the principal it was promised, so it has lost nothing. The principal has chosen the deal as its own, so it can hardly blame the agent for making it. With nobody left to complain, the agent is generally in the clear, as if permission had been there from the start.",
+          "id": "reg-agency.ratification-effect-on-agent.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ratification generally clears the agent on both sides, because it removes each side's reason to complain.\n\n**The third party's claim.** Someone who signs for another person implicitly promises to have authority. Without it, that promise is broken, and the agent is liable for the third party's loss. Once the principal ratifies, the third party has exactly what the agent promised, a contract that binds the principal. There is no loss left to claim.\n\n**The principal's claim.** An agent who goes beyond the limits set by the principal breaches the duty of obedience, and may have to repay what that costs. But a principal who ratifies has adopted the act as its own, as if it had approved it in advance. It cannot say \"this is my contract\" to the supplier and \"this was your unauthorized act\" to the agent.\n\n**Two limits.**\n\n- The ratification has to be valid. If the agent hid a material fact, the principal may rescind the ratification, and the agent's protection goes with it.\n- Release covers acting without authority. It does not turn the agent into a party to the contract or free the principal from paying for it.\n\nOn the exam, look at what the principal did after it learned of the contract. Rejection leaves the agent exposed to the third party. Ratification moves the obligation to the principal alone.",
           "followups": [
-            "What if the principal refuses to ratify?",
-            "Is the agent still owed a commission?",
-            "Can the principal undo a ratification?"
+            "What does ratification require of the principal?",
+            "Can the third party back out before ratification?",
+            "Is an agent for a disclosed principal ever liable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.ratification-effect-on-agent.card-example.v1",
+          "id": "reg-agency.ratification-effect-on-agent.card-example.v2",
           "preset": "card-example",
-          "text": "Morgan, a clerk at Kodiak Co., may order up to $1,000. In Kodiak's name, Morgan orders $6,000 of desks from a new supplier that Kodiak has never dealt with.\n\nKodiak sees the order, understands all of its terms, and keeps the desks. It has ratified. The supplier's claim for $6,000 is against Kodiak alone, and Kodiak cannot make Morgan pay for going over the limit.\n\nIf Kodiak had rejected the order and sent the desks back, the supplier could have looked to Morgan for its loss.",
+          "text": "Morgan, a clerk at Kodiak Co., may order up to $1,000. In Kodiak's name, Morgan orders $6,000 of desks from a new supplier that Kodiak has never dealt with.\n\n1. **At this point** Morgan has no actual authority for $6,000, and nothing Kodiak did created apparent authority. Morgan is exposed to the supplier.\n2. **Kodiak reads the order, understands its terms, and keeps the desks.** That is ratification by conduct.\n3. **The supplier** now has a claim for $6,000 against Kodiak. Its claim against Morgan is gone.\n4. **Kodiak** cannot charge Morgan the $5,000 that went over the limit ($6,000 - $1,000), because it adopted the whole order.\n\n**Change one fact.** Kodiak rejects the order and sends the desks back unused. Kodiak is not bound. The supplier can look to Morgan for its loss, such as $400 of shipping and handling, because Morgan broke the implied promise of authority.",
           "followups": [
-            "Would apparent authority change this result?",
-            "Can Kodiak still discipline Morgan at work?",
-            "What if Morgan hid part of the terms?"
+            "What if Kodiak had paid Morgan's earlier orders over the limit?",
+            "Could Kodiak keep half the desks?",
+            "What if Morgan had hidden a delivery charge?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.ratification-effect-on-agent.card-matters.v1",
+          "id": "reg-agency.ratification-effect-on-agent.card-matters.v2",
           "preset": "card-matters",
-          "text": "For the agent, the principal's yes or no can mean the difference between nothing and a personal debt. An employee who signed a $6,000 order without authority may owe that supplier out of their own savings, unless the employer adopts the deal.\n\nA principal should see the price of saying yes. It cannot take the benefit of the contract and also keep a claim against the agent for making it. If the deal is bad and the principal wants to hold the agent responsible, it has to reject it, all of it, and give back what it received.",
+          "text": "The principal's choice decides who carries the cost of an unauthorized deal, so the choice should be made with open eyes. Saying yes has a price: the principal gets the contract and gives up its claim against the agent.\n\nSuppose an agent of Sloth Bear Co. is told to pay no more than $20,000 for a van and signs for $26,000 in the company's name. The owner thinks, \"We need the van, so we will keep it and take the extra $6,000 out of the agent's commission.\" The owner knows all the terms and keeps the van.\n\nBy keeping it, the company ratified the purchase at $26,000. It cannot also recover $26,000 - $20,000 = $6,000 from the agent for going over the limit. If it withholds the commission, it breaches its duty to pay the agent. If it records a $6,000 receivable from the agent, its assets are overstated by an amount it will never collect.\n\nIf the owner wanted to hold the agent responsible, it had to reject the purchase and return the van. For the agent, that same decision is the difference between owing nothing and paying the dealer's loss from personal savings.",
           "followups": [
-            "What does the implied promise of authority mean?",
-            "How does a principal reject a deal properly?",
-            "What does ratification require?"
+            "What compensation does a principal owe its agent?",
+            "Which duty requires an agent to follow instructions?",
+            "What if the dealer withdrew before the owner decided?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.ratification-effect-on-agent.card-plain": 1,
-        "reg-agency.ratification-effect-on-agent.card-example": 1,
-        "reg-agency.ratification-effect-on-agent.card-matters": 1
+        "reg-agency.ratification-effect-on-agent.card-example": 2,
+        "reg-agency.ratification-effect-on-agent.card-matters": 2,
+        "reg-agency.ratification-effect-on-agent.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "0c40a86018e5",
       "answers": [
         {
-          "id": "reg-agency.agents-fiduciary-duties.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You have given someone the power to make deals with your money and your name, often where you cannot watch. The law answers that risk by holding the agent to a high standard: act for the principal, not for yourself.\n\nThe five duties are what a trusted friend would do without being told. Take nothing on the side. Do as asked. Do it with reasonable care. Keep my money apart from yours. Tell me what I would want to know. They come with the role, even if no contract lists them and no pay changes hands.",
+          "id": "reg-agency.agents-fiduciary-duties.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An agent is a **fiduciary**, meaning someone who must put another person's interests ahead of their own in the matters they handle. The principal hands over power it often cannot supervise, and the five duties are the price of that trust.\n\n- **Loyalty.** The agent may not profit secretly, compete with the principal, or take the other side of the deal. The conflict itself is the breach. The principal does not have to prove that it lost money.\n- **Obedience.** The agent follows reasonable and lawful instructions, even ones it thinks unwise. There is no duty to follow an illegal instruction.\n- **Care.** The standard is what a reasonable agent would do in similar circumstances. It is not a promise of success. A careful agent whose deal turns out badly has not breached it.\n- **Accounting.** The agent keeps the principal's money and property apart from its own and can show where everything went. Mixing funds is a breach even if nothing is missing.\n- **Notification.** The agent passes on every material fact that relates to the agency, such as a higher offer or a seller's lower price.\n\nThese duties apply even when the agent is unpaid and no contract lists them.\n\nExam questions may describe one act that breaches two duties. An agent who hides a better offer in order to buy the property personally breaches notification by hiding it and loyalty by buying it. Read the choices for the duty that matches the act described.",
           "followups": [
-            "What if the principal's instruction is illegal?",
-            "Does the agent owe these duties after the agency ends?",
-            "What does the principal owe in return?"
+            "What duties does the principal owe the agent in return?",
+            "Can an unpaid friend be an agent?",
+            "When must an agent indemnify the principal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agents-fiduciary-duties.card-example.v1",
+          "id": "reg-agency.agents-fiduciary-duties.card-example.v2",
           "preset": "card-example",
-          "text": "Ava asks Dana to sell a painting for at least $20,000. A buyer offers $20,000 and slips Dana $2,000 to stop looking for other offers. Dana takes it and closes the sale.\n\nDana got the price Ava asked for, but still failed Ava twice. Taking the secret $2,000 breaches **loyalty**, and Ava can claim that money. Not telling Ava that the buyer was willing to pay more breaches **notification**.\n\nDana did follow the instruction on price, so **obedience** was met. Meeting one duty does not excuse breaking another.",
+          "text": "Ava asks Dana to sell a painting for at least $20,000. A buyer offers $20,000 and slips Dana $2,000 to stop looking for other offers. Dana takes the money, closes the sale, and says nothing.\n\n1. **Obedience.** Met. Ava asked for at least $20,000 and got it.\n2. **Loyalty.** Breached. The $2,000 is a secret profit from Ava's sale, so Ava can claim it.\n3. **Notification.** Breached. A buyer who could spend $22,000 is a material fact, and Ava never heard it.\n4. **Accounting.** Breached if Dana leaves the $2,000 out when reporting what was received.\n\nMeeting the price does not excuse the rest. The duties are separate.\n\n**Change one fact.** Dana reports the side offer at once and refuses it. Ava asks the buyer for $22,000, and the buyer agrees. Now Dana has met every duty, and Ava has the extra $2,000 because of one honest phone call.",
           "followups": [
-            "What if Dana had told Ava about the $2,000?",
-            "Could Dana lawfully buy the painting?",
-            "Does Dana still earn a commission?"
+            "Would these duties apply if Dana worked for free?",
+            "What would Ava owe Dana for selling the painting?",
+            "Can Ava end the agency after learning of this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agents-fiduciary-duties.card-matters.v2",
+          "id": "reg-agency.agents-fiduciary-duties.card-matters.v3",
           "preset": "card-matters",
-          "text": "A principal usually cannot see the harm. A seller receives the price it hoped for and never learns that its agent hid a better offer and kept the difference. So the law forbids the conflict itself and does not wait for proof of a bad result.\n\nAgents who mean well get caught as well. One who parks a client's money in a personal account \"for a few days,\" or buys the property a client had asked about, may intend no harm and still have to give back the profit or make good the loss.",
+          "text": "A principal usually cannot see what its agent sees. If the law asked for proof of harm each time, most disloyal agents would never be caught. The duties therefore forbid the conflict itself and make the agent speak up.\n\nSuppose Grizzly Inc. hires an agent to buy a warehouse and authorizes up to $900,000. The agent learns that the seller would accept $760,000. The agent has a relative buy it at that price and resell it to Grizzly for $900,000.\n\nGrizzly is pleased, because it paid what it expected. But the warehouse goes on its books at a cost inflated by $900,000 - $760,000 = $140,000. Each year's depreciation is too high, the money is gone, and Grizzly may hire the same agent again.\n\nIf the facts come out, the agent has breached loyalty by profiting in secret and notification by hiding the seller's price. Grizzly can claim the $140,000 profit.\n\nHonest agents need the rule too. One who leaves a client's $5,000 in a personal account \"for a few days\" may mean no harm, but it breaches the duty of accounting, and the agent has to answer for any part that is lost.",
           "followups": [
-            "What counts as a secret profit?",
-            "Can a principal agree to a conflict?",
-            "Which duty covers mixing funds?"
+            "What standard measures an agent's care?",
+            "Is the principal bound by a disloyal agent's contract?",
+            "Can Grizzly end the agency before its term is up?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "reg-agency.agents-fiduciary-duties.card-plain": 1,
-        "reg-agency.agents-fiduciary-duties.card-example": 1,
-        "reg-agency.agents-fiduciary-duties.card-matters": 2
+        "reg-agency.agents-fiduciary-duties.card-example": 2,
+        "reg-agency.agents-fiduciary-duties.card-matters": 3,
+        "reg-agency.agents-fiduciary-duties.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "450342f067f1",
       "answers": [
         {
-          "id": "reg-agency.principals-duties.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An agent works for someone else's benefit, so the cost of that work should not come out of the agent's pocket. The principal's duties follow from that.\n\nPay me for my time, even if we forgot to agree on a figure. Give me back what I spent on your errand. If someone comes after me because of the deal I made for you, cover it. And do not get in my way and then blame me for the result. Leave out any one of these, and acting for others would be a risky favor.",
+          "id": "reg-agency.principals-duties.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The agent does the principal's work, so the principal should carry the cost and the risk of it. Each duty covers a different kind of cost.\n\n1. **Compensation** pays for the agent's time. If the parties agreed on an amount, that is what is owed. If they agreed on a paid job but not on the figure, the law supplies the reasonable value of the services. It is not zero just because nobody named a price.\n2. **Reimbursement** returns money the agent spent. The expense must be authorized, such as travel to meet a customer.\n3. **Indemnification** covers losses and liabilities the agent suffers from authorized acts. The usual case is an agent who has to pay a contract because the principal was hidden.\n4. **Cooperation** means not getting in the way. A principal that hires a broker and then refuses to show the property has breached it.\n\nThe first three have a common limit. The principal does not pay for what the agent did outside its authority, for the agent's own negligence, or for acts the agent knew were illegal.\n\nReimbursement and indemnification are easy to mix up. Reimbursement is for expenses the agent chose to pay to do the job. Indemnification is for a loss or claim that fell on the agent because of the job. Also, the principal does not owe fiduciary duties such as loyalty. Those run from agent to principal.",
           "followups": [
-            "What is the difference between reimbursement and indemnification?",
-            "Which costs does the principal not have to cover?",
-            "Does a friend who agreed to work free get paid?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.principals-duties.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. asks Riley, a professional broker, to sell some used equipment and approves $300 for advertising. Nobody mentions Riley's pay. Riley places the ads and sells the equipment. Brokers in town would charge about $1,200 for the job.\n\nBear owes Riley the reasonable value of the work, $1,200, and the approved expense, $300: **$1,500** in all.\n\nRiley had also spent $90 on a parking fine while meeting a buyer. That was Riley's own violation, not a cost of Bear's business, so Riley keeps that bill.",
-          "followups": [
-            "What if Bear had blocked the sale at the end?",
-            "What if the $300 had not been approved?",
-            "Would the answer change if Riley had promised free help?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.principals-duties.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Disputes start when something was left unsaid. A principal who never mentioned pay may believe that the help was free, then face a bill for the going rate. An agent who spends money first and asks later may find that an expense nobody approved is theirs to keep.\n\n**Indemnification** is the duty with the most money behind it. An agent who signed a lease for a hidden principal can be made to pay the rent personally. Without a right to be repaid, that agent would carry a business's debts on a private bank account.",
-          "followups": [
+            "Which duties does the agent owe in return?",
             "When is an agent personally liable on a contract?",
-            "What if the loss came from the agent's own negligence?",
-            "What duties does the agent owe in exchange?"
+            "When does the agent have to indemnify the principal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.principals-duties.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. asks Riley, a professional broker, to sell some used equipment and approves $300 for advertising. Nobody mentions Riley's pay. Riley places the ads, sells the equipment, and gets a $90 parking fine while meeting a buyer. Brokers in town charge about $1,200 for such a job.\n\n1. **Compensation.** Riley is a professional doing paid work, and no price was agreed, so Bear owes the reasonable value: $1,200.\n2. **Reimbursement.** The ads were authorized, so Bear owes $300.\n3. **The fine.** It came from Riley's own violation, so Bear owes nothing for it.\n4. **Total.** $1,200 + $300 = **$1,500**.\n\n**Change one fact.** Riley and Bear had agreed on a fee of $1,000. Then the agreed amount controls, even though the going rate is higher, and Bear owes $1,000 + $300 = $1,300. The reasonable value fills a gap, and it does not replace a price that the parties set.",
+          "followups": [
+            "What if Riley had spent $500 on ads?",
+            "Does revoking Riley's agency early create a debt?",
+            "What if a buyer sued Riley over the sale contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.principals-duties.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Few people would act for others if doing the job could cost them their own money. These duties make it reasonable to say yes, and they give a fair answer when the parties forgot to discuss something.\n\nThey also create real liabilities that a business can overlook. Suppose an agent leases a storefront in the agent's own name for Panda Industries, as Panda asked. Panda stops sending the rent, and the landlord collects $24,000 from the agent.\n\nPanda's bookkeeper sees no lease in Panda's name and no invoice, and records nothing. But the agent was acting within its authority, so Panda must **indemnify** the $24,000. Until it is recorded, Panda's liabilities are understated by $24,000 and its pretax profit is too high by the same amount. A lender reading those statements thinks that Panda is $24,000 better off than it is.\n\nThe agent is hurt more directly. An agent who does not know about indemnification may treat the $24,000 as bad luck and never ask for it back. An agent who does know keeps two things from the first day: proof that the lease was authorized, and proof of each payment.",
+          "followups": [
+            "Why was the agent liable on Panda's lease?",
+            "Could the landlord have pursued Panda instead?",
+            "Which costs must the agent bear alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.principals-duties.card-plain": 1,
-        "reg-agency.principals-duties.card-example": 1,
-        "reg-agency.principals-duties.card-matters": 1
+        "reg-agency.principals-duties.card-example": 2,
+        "reg-agency.principals-duties.card-matters": 2,
+        "reg-agency.principals-duties.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "03d957fb315c",
       "answers": [
         {
-          "id": "reg-agency.amount-owed-to-agent.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The agent paid three bills. For each one, ask whose business it really was.\n\nThe contract was made for the principal. The third party collected from the agent only because it did not know that anyone else was behind the deal, so the principal has to make the agent whole. The travel was a cost of doing the principal's work, and the principal had approved it. The speeding ticket is the odd one out: nobody asked the agent to speed. The first two bills go back to the principal, and the third stays with the driver.",
+          "id": "reg-agency.amount-owed-to-agent.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The principal pays for its own business and nothing else, so the three amounts have to be sorted by whose business each one was.\n\n**The $12,000 contract.** The agent paid because the principal was **undisclosed**: the third party did not know that anyone stood behind the agent. An agent in that position is personally liable on the contract. But the contract was authorized and made for the principal's benefit, so the loss belongs to the principal. Moving it there is **indemnification**.\n\n**The $700 of travel.** This was a cost of doing the work, and it was authorized. Returning it is **reimbursement**.\n\n**The $200 ticket.** The agent was on the principal's errand when it happened, but the principal never asked anyone to speed. A fine for the agent's own violation stays with the agent. So would a loss from the agent's own negligence, an expense nobody approved, or a cost of an act the agent knew was illegal.\n\nThe two duties cover different things, which is why both appear here. Reimbursement covers expenses the agent paid to do the job. Indemnification covers liabilities the job brought on.\n\nThe trap in this kind of question is timing and place. An item that happened \"on the trip\" feels like a cost of the trip. The test is not when it happened but whether it was authorized and free of the agent's own fault.",
           "followups": [
-            "Why was the agent liable on the contract at all?",
-            "What if the travel had not been authorized?",
-            "What does an undisclosed principal mean?"
+            "Which principal would leave the agent without personal liability?",
+            "When must an agent indemnify the principal?",
+            "What pay is owed if no fee was agreed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.amount-owed-to-agent.card-steps.v2",
+          "id": "reg-agency.amount-owed-to-agent.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Contract payment:** the agent was personally liable because the principal was undisclosed. The contract was authorized, so the principal must **indemnify** $12,000.\n2. **Travel:** an authorized expense, so **reimburse** $700.\n3. **Ticket:** the agent's own violation, so the principal owes $0, even though it happened on the trip.\n4. **Total:** $12,000 + $700 = **$12,700**.",
+          "text": "1. **Classify the $12,000.** The agent signed an authorized contract for a principal the third party did not know about. That made the agent personally liable, and the third party collected. The loss came from an authorized act, so the principal must **indemnify** it: $12,000.\n2. **Classify the $700.** It is an expense of carrying out the agency, and it was authorized. The principal must **reimburse** it: $700.\n3. **Classify the $200.** It is a fine for the agent's own violation. Neither duty covers it, so the principal owes $0.\n4. **Add what the principal owes.** $12,000 + $700 = **$12,700**.\n5. **Check the total.** The agent paid $12,000 + $700 + $200 = $12,900 and gets back $12,700. The $200 difference is the ticket, which is what the agent should bear.\n\nThe most common mistake is to include the ticket because it happened during authorized travel, which gives $12,900. Another is to say that the contract was the agent's own problem, since the agent signed it, and to pay only the $700.",
           "followups": [
-            "What if the agent had exceeded its authority?",
-            "Could the third party have sued the principal instead?",
-            "Is compensation owed on top of this?"
+            "What if the $700 of travel had not been approved?",
+            "Could the third party have collected from the principal?",
+            "What if the agent had caused an accident on the trip?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.amount-owed-to-agent.card-matters.v1",
+          "id": "reg-agency.amount-owed-to-agent.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the $12,000 stayed where it landed, the agent would have paid for a contract that only the principal enjoys. An agent who does not know about the right to indemnification may simply absorb the loss, which can be more than the job ever paid.\n\nThe $200 shows the limit. A principal is not an insurer of the agent's behavior, and a claim padded with fines or unapproved spending invites a dispute over the whole amount. Keeping proof that each cost was authorized is how the agent gets the $12,700 back without a fight.",
+          "text": "Without these duties, the person with the least to gain could end up with the largest bill. The agent signed the contract for the principal, and the principal has the goods or the space. If the $12,000 stays with the agent, the principal gets something for nothing.\n\nThink about each party getting it wrong:\n\n- **The agent asks only for the travel.** The agent recovers $700 and believes that signing the contract made the $12,000 a personal debt. The agent is out $12,000 that the law would have returned, which may be many times what the job paid.\n- **The principal pays everything.** It hands over $12,900. The extra $200 is small, but the principal has now treated a traffic fine as a cost of its business, which is not a cost it owed.\n- **The principal records nothing.** It has no invoice, so it books no liability. Its liabilities are understated by $12,700 until the agent asks for payment.\n\nFor an agent, the practical protection is evidence. An agent who can show the instruction to make the contract, the approval for the travel, and the receipts will usually be paid without a dispute. A claim that mixes in a fine gives the principal a reason to question the rest.",
           "followups": [
-            "When must the agent indemnify the principal instead?",
-            "What proof of authority should an agent keep?",
-            "Can the principal refuse because it is short of cash?"
+            "Why would a principal want to stay undisclosed?",
+            "What if the agent had exceeded its authority?",
+            "Does the principal also owe the agent a fee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.amount-owed-to-agent.card-plain": 1,
-        "reg-agency.amount-owed-to-agent.card-steps": 2,
-        "reg-agency.amount-owed-to-agent.card-matters": 1
+        "reg-agency.amount-owed-to-agent.card-steps": 3,
+        "reg-agency.amount-owed-to-agent.card-matters": 2,
+        "reg-agency.amount-owed-to-agent.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "a2e596bbdbea",
       "answers": [
         {
-          "id": "reg-agency.contract-liability-by-disclosure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question is whose credit the other side was trusting when it signed.\n\nIf it knew exactly who the principal was, it was trusting that principal, and the agent was only the hand holding the pen. If it knew that someone was behind the agent but not who, it could not check that person's credit, so it was partly trusting the agent. If it knew of nobody else, it was trusting the agent completely. The less the agent reveals, the more the agent is on the hook. The principal, who wanted the deal, is bound each time.",
+          "id": "reg-agency.contract-liability-by-disclosure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What the third party knew when it signed decides whether the agent is on the contract. The question behind the table is whose promise the third party was relying on.\n\n- **Disclosed principal.** The third party knows that there is a principal and who it is. It can check that principal's credit and is relying on it. The agent only signs on its behalf, so the agent is generally not liable.\n- **Partially disclosed principal.** The third party knows that someone is behind the agent but not who. It cannot judge an unnamed person, so it is also relying on the agent. Both are liable.\n- **Undisclosed principal.** The third party thinks that the agent is the buyer. It relies on the agent entirely, so the agent is liable. The principal is liable too, because the contract was made for it.\n\nThe principal is liable in all three cases only if the agent had authority. For a disclosed or partially disclosed principal, apparent authority is enough. For an undisclosed principal, only actual authority counts, because nobody can rely on the conduct of a principal they have never heard of.\n\nAn easy exam mistake is to think that hiding protects the principal. It does not. Hiding adds the agent as a second person who is liable, and it leaves the principal bound once it is found. An agent who has to pay on an authorized contract can then recover from the principal.",
           "followups": [
-            "How should an agent sign to avoid liability?",
-            "What if the agent had no authority?",
-            "Can the third party collect from both?"
+            "Can the third party collect from both of them?",
+            "What must the principal repay an agent who pays?",
+            "What if the agent had no authority at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.contract-liability-by-disclosure.card-example.v1",
+          "id": "reg-agency.contract-liability-by-disclosure.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. authorizes Sam to rent a machine for $20,000. How Sam signs decides Sam's own risk:\n\n- \"Kodiak Co., by Sam, agent\": Kodiak is **disclosed**. If the rent goes unpaid, the owner looks to Kodiak, and generally not to Sam.\n- \"Sam, agent for a client\": **partially disclosed**. The owner knows that there is a client, but not who. Sam is liable, and so is Kodiak.\n- \"Sam\": **undisclosed**. The owner thinks that Sam is the customer. Sam is liable, and so is Kodiak once it is discovered.\n\nIf Sam has to pay, Kodiak must indemnify Sam.",
+          "text": "Kodiak Co. authorizes Sam to rent a machine for $20,000. The rent goes unpaid. How Sam signed decides Sam's own risk.\n\n1. **\"Kodiak Co., by Sam, agent.\"** The owner knows who the principal is, so Kodiak is **disclosed**. The owner looks to Kodiak for the $20,000, and generally not to Sam.\n2. **\"Sam, agent for a client.\"** The owner knows that there is a principal but not which one, so Kodiak is **partially disclosed**. Sam and Kodiak are both liable.\n3. **\"Sam.\"** The owner believes that Sam is the customer, so Kodiak is **undisclosed**. Sam is liable, and so is Kodiak once the owner discovers it.\n\nIn the second and third cases, if Sam pays the $20,000, Kodiak must indemnify Sam, because the rental was authorized.\n\n**Change one fact.** Sam signs \"Kodiak Co., by Sam, agent,\" but Kodiak never authorized any rental and did nothing to suggest it had. Naming the principal no longer protects Sam. Kodiak is not bound, and Sam is liable for breaching the implied promise of authority.",
           "followups": [
-            "What if Kodiak is bankrupt when the rent is due?",
-            "What if Sam had rented a different machine?",
-            "Would saying the name aloud be enough?"
+            "Could Kodiak ratify the unauthorized rental?",
+            "What does Kodiak's duty to indemnify not cover?",
+            "Must the owner choose between Sam and Kodiak?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.contract-liability-by-disclosure.card-matters.v2",
+          "id": "reg-agency.contract-liability-by-disclosure.card-matters.v3",
           "preset": "card-matters",
-          "text": "A few words beside a signature can put an agent's own savings behind someone else's contract. An agent who signs a $20,000 contract with only their own name, meaning to act for a company, owes it if the company does not pay. The right to be repaid by the principal is worth little if the principal is broke, which is exactly when the third party comes looking.\n\nFor the third party, the rule supplies a second pocket whenever it was kept in the dark. It never chose to trust the hidden principal, so it should not be stuck with it alone.",
+          "text": "The rule protects a third party that was kept in the dark. It extended credit to the person it could see, so the law does not let that person step aside once a hidden principal appears.\n\nFor agents, a few missing words can be very expensive. Suppose Dana orders $30,000 of catering equipment for Koala Co. and signs only \"Dana,\" meaning to act for the company. Koala runs out of money before the bill is due.\n\nThe supplier can hold Dana liable for the full $30,000, because it never knew about Koala. Dana has a right to be indemnified, but that right is a claim against a company that cannot pay. Dana's savings cover Koala's equipment.\n\nIf Dana had signed \"Koala Co., by Dana, agent,\" the supplier would have been one of Koala's creditors, and Dana would generally have owed nothing.\n\nThere is an effect on the books as well. If Koala's accountant sees only Dana's name on the order, the $30,000 may never be recorded. But Koala is bound by an authorized contract even while it is hidden. Its liabilities are understated, and whoever is deciding whether to lend to Koala sees less debt than there is.",
           "followups": [
-            "Which kinds of authority bind a disclosed principal?",
-            "Why would a principal stay hidden?",
-            "What must the principal repay the agent?"
+            "What kinds of authority can bind a disclosed principal?",
+            "Why can't apparent authority bind a hidden principal?",
+            "What is the difference between reimbursement and indemnification?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "reg-agency.contract-liability-by-disclosure.card-plain": 1,
-        "reg-agency.contract-liability-by-disclosure.card-example": 1,
-        "reg-agency.contract-liability-by-disclosure.card-matters": 2
+        "reg-agency.contract-liability-by-disclosure.card-example": 2,
+        "reg-agency.contract-liability-by-disclosure.card-matters": 3,
+        "reg-agency.contract-liability-by-disclosure.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "a6a176bc93c7",
       "answers": [
         {
-          "id": "reg-agency.undisclosed-principal-authority.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Apparent authority protects someone who relied on how the principal behaved. If you never knew that there was a principal, you cannot have relied on anything it did. So a hidden principal is bound only by what it really allowed.\n\nWhen it comes to light, the third party gets a choice. It made the deal trusting the agent, and it has now discovered who was behind it. It may hold one or the other to the contract. It bargained for one promise to pay, so it does not get to collect twice.",
+          "id": "reg-agency.undisclosed-principal-authority.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A hidden principal is bound only by the permission it really gave, and the third party has to pick one person to hold to the contract.\n\n**Why only actual authority.** Apparent authority protects someone who relied on what the principal said or did. A third party who never knew there was a principal cannot have relied on it. So ask only what the principal allowed. That includes **implied** authority, since implied authority is a kind of actual authority. If the agent goes beyond it, the principal is not bound, and the agent stands alone.\n\n**Why the agent is always liable.** The third party believed that it was dealing with the agent personally. That was the deal it made, and learning of a principal later does not take the agent's promise away.\n\n**Why either but not both.** The third party bargained for one performance. Finding a second person gives it a choice of whom to hold, not double payment. Once it chooses, the other is no longer available.\n\n**After the choice.** If the agent acted within its authority and has to pay, the principal must indemnify it.\n\nWatch for two wrong answers on the exam. One says that the principal escapes because it was never named. The other says that the principal is bound because the agent \"appeared\" to have authority. The first ignores actual authority, and the second applies apparent authority where it cannot exist.",
           "followups": [
-            "Why is the agent still liable here?",
-            "What if the agent went beyond actual authority?",
-            "Can implied authority bind an undisclosed principal?"
+            "How does a partially disclosed principal differ?",
+            "What does an agent owe if it exceeded its authority?",
+            "Can an agent's title create authority with third parties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.undisclosed-principal-authority.card-example.v1",
+          "id": "reg-agency.undisclosed-principal-authority.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. secretly authorizes Alex to buy a sculpture for up to $30,000. The seller believes that Alex is buying for Alex.\n\nAlex agrees to pay $28,000, within the limit, and then nobody pays. The seller learns about Grizzly and may choose to hold Grizzly liable or Alex, but not both.\n\nIf Alex had agreed to $45,000, Grizzly would not be bound. Alex had no actual authority at that price, and the seller had never heard of Grizzly, so nothing could look like authority. The seller's claim would be against Alex alone.",
+          "text": "Grizzly Inc. secretly authorizes Alex to buy a sculpture for up to $30,000. The seller believes that Alex is buying for Alex.\n\n1. **Alex agrees to pay $28,000.** This is within the limit, so Alex has actual authority and Grizzly is bound.\n2. **Nobody pays, and the seller learns about Grizzly.** The seller may hold Grizzly liable for the $28,000, or Alex, but not both. It cannot collect $56,000.\n3. **The seller chooses Alex.** Alex pays and then recovers the $28,000 from Grizzly, which must indemnify its agent for an authorized contract.\n\n**Change one fact.** Alex agrees to pay $45,000. That is $15,000 above the limit, so there is no actual authority. The seller had never heard of Grizzly, so there can be no apparent authority either. Grizzly is not bound, not even up to $30,000, because the contract at that price was never authorized. The seller's claim for $45,000 is against Alex alone, and Alex has no right to indemnification.",
           "followups": [
-            "What if Grizzly chose to approve the $45,000?",
-            "Can Alex recover the $28,000 from Grizzly?",
-            "What if the seller had known that Grizzly existed?"
+            "What if the seller had known Alex had a principal?",
+            "What duty did Alex breach by paying $45,000?",
+            "Would a disclosed Grizzly be bound at $45,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.undisclosed-principal-authority.card-matters.v1",
+          "id": "reg-agency.undisclosed-principal-authority.card-matters.v2",
           "preset": "card-matters",
-          "text": "Buyers hide behind agents for ordinary reasons: a known company that wants a piece of land may face a higher price if the seller learns who is asking. The rule allows it but does not let the hidden party escape the contract it wanted.\n\nThe third party's danger is choosing badly. The choice between the principal and the agent is one or the other, so a seller who settles on a penniless agent may lose its claim against the wealthy company behind the deal. It pays to find out who can pay before choosing.",
+          "text": "Businesses often have good reasons to stay hidden. A well-known company buying land may face a higher price if the seller learns who is asking. The law allows it, but it makes sure that the hidden party cannot take the benefit and leave the agent with the bill.\n\nThe person who can lose most is a third party who chooses in a hurry. Suppose a supplier delivers $50,000 of steel to an agent, who does not pay. The supplier then learns that Polar Inc. was behind the order. The agent has almost no assets, and Polar is profitable.\n\nIf the supplier elects to hold the agent liable and wins a judgment, it generally cannot turn to Polar afterward. It may collect a few thousand dollars and has to write off the rest, so its receivable of $50,000 is overstated until it does. Had it first asked who could pay, it would have chosen Polar.\n\nThe limit to actual authority matters to Polar. If it told the agent in writing to spend no more than $40,000, the $50,000 order does not bind it. A principal that wants to stay hidden should put its limits on paper, because those limits decide what it owes.",
           "followups": [
-            "How does partial disclosure change liability?",
-            "What does the principal owe an agent who pays?",
-            "When does apparent authority exist?"
+            "What would the agent be owed if it had to pay?",
+            "When does apparent authority bind a principal?",
+            "Can Polar's silence about the steel become ratification?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.undisclosed-principal-authority.card-plain": 1,
-        "reg-agency.undisclosed-principal-authority.card-example": 1,
-        "reg-agency.undisclosed-principal-authority.card-matters": 1
+        "reg-agency.undisclosed-principal-authority.card-example": 2,
+        "reg-agency.undisclosed-principal-authority.card-matters": 2,
+        "reg-agency.undisclosed-principal-authority.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "9564c80dc1f3",
       "answers": [
         {
-          "id": "reg-agency.agent-without-authority.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you sign for someone, you are making a quiet promise of your own: \"I am allowed to do this.\" The other side relies on it, because it is getting a contract with the person you named.\n\nIf you were not allowed, that contract does not exist. The named person never agreed and did nothing to mislead anyone, so it owes nothing. But your promise was false, and it cost somebody. You pay for that yourself, even if you honestly believed that you had permission.",
+          "id": "reg-agency.agent-without-authority.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Signing for someone else carries a promise of the agent's own: \"I have the authority to do this.\" The law calls it an implied promise, or warranty, of authority. If it is false, the agent answers for the harm.\n\n**Why the principal is not bound.** The principal never agreed. To be sure of that, rule out each way it could have been bound:\n\n- no **actual** authority, express or implied\n- no **apparent** authority, because nothing the principal did suggested any\n- no **ratification** afterward\n\nIf any one of these exists, the principal is bound, and the agent generally has no liability to the third party on a disclosed principal's contract.\n\n**Why the agent is liable.** The third party thought that it was getting a contract with the named principal and got nothing. The agent caused that loss, and it does not help that the agent honestly believed there was permission. The promise was about a fact, and the fact was wrong.\n\nThis is not the same as the liability of an agent for an undisclosed principal. There the agent is a party to the contract, because the third party thought it was dealing with the agent. Here the third party knew that the agent was signing for someone else, and the claim is for breaking the promise of authority.\n\nA trap to watch for is a principal who is named clearly on the contract. Being named is not the same as having agreed.",
           "followups": [
-            "What if apparent authority existed?",
-            "How could ratification save the agent?",
-            "Is the agent bound to perform the contract?"
+            "What does ratification do for the agent?",
+            "What conduct by the principal creates apparent authority?",
+            "Can the third party withdraw before the principal decides?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agent-without-authority.card-example.v1",
+          "id": "reg-agency.agent-without-authority.card-example.v2",
           "preset": "card-example",
-          "text": "Ben tells a caterer, \"I'm booking for Polar Inc.,\" and signs in Polar's name for a $5,000 lunch. Polar has never dealt with Ben or with the caterer. It learns of the booking and refuses it.\n\nPolar owes nothing: there was no actual authority, no conduct by Polar that suggested any, and no ratification. The caterer has already spent $3,000 on food. It can recover its loss from **Ben**, who broke the implied promise that Polar had authorized the booking.\n\nHad Polar decided to accept the lunch, it would owe the $5,000, and Ben would generally be free.",
+          "text": "Ben tells a caterer, \"I'm booking for Polar Inc.,\" and signs in Polar's name for a $5,000 lunch. Polar has never dealt with Ben or with the caterer. When it learns of the booking, it refuses it.\n\n1. **Actual authority?** None. Polar never asked Ben to do anything.\n2. **Apparent authority?** None. The caterer relied on Ben's words, not on anything Polar did.\n3. **Ratification?** None. Polar refused the lunch as soon as it heard.\n4. **Result.** Polar owes nothing. Ben broke the implied promise of authority and is liable for the caterer's loss, including the $3,000 already spent on food.\n\n**Change one fact.** Polar decides that the lunch is a good idea, knows the price and the menu, and lets it go ahead. It has ratified the contract. Polar owes the $5,000, and Ben is generally released. Nothing about Ben's conduct changed. The difference is that somebody finally said yes for Polar.",
           "followups": [
-            "What if Ben used to work for Polar?",
-            "What if Ben sincerely thought Polar had agreed?",
-            "Can the caterer withdraw before Polar decides?"
+            "What if Polar had paid for Ben's earlier bookings?",
+            "What if Ben had signed only as \"Ben\"?",
+            "Could Polar approve the lunch but cut the price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agent-without-authority.card-matters.v1",
+          "id": "reg-agency.agent-without-authority.card-matters.v2",
           "preset": "card-matters",
-          "text": "An eager employee or helpful friend can become personally responsible for a contract that they never wanted for themselves. \"I was only trying to help the company\" is not a defense, because the seller was hurt just the same.\n\nThe third party gets a claim, though not the one it expected. It thought it had a contract with a solid company and is left with a claim against an individual who may be unable to pay. Asking the company to confirm the agent's authority before starting work, especially on a first order, avoids trading one for the other.",
+          "text": "The rule keeps an unwilling stranger from being bound and still gives the third party someone to hold responsible. It also means that good intentions are no defense.\n\nSuppose an assistant at Honey Security hears that the office needs a new phone system. The assistant has no purchasing authority but signs a $14,000 contract in the company's name, hoping to impress the manager. Honey Security has never used this vendor, and it rejects the contract.\n\nThe vendor has already spent $5,000 on installation. Honey Security owes none of it. The assistant is personally liable for the vendor's loss, which could be several months of pay.\n\nThe vendor can go wrong as well. If it records $14,000 as revenue and a receivable from Honey Security, both are overstated, because there is no contract with Honey Security. What it has is a claim against one employee, and it may never be collected in full.\n\nBoth of them could have avoided this with one step. The assistant could have asked for written approval. The vendor, on a first order, could have called the company, because the assistant's own word is not something the law lets it rely on.",
           "followups": [
-            "What counts as proof of authority?",
-            "How is this different from an undisclosed principal?",
-            "Does the agent owe the principal anything?"
+            "Would it matter if the assistant had ordered phones before?",
+            "What if Honey Security kept using the phone system?",
+            "Which duties did the assistant breach?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.agent-without-authority.card-plain": 1,
-        "reg-agency.agent-without-authority.card-example": 1,
-        "reg-agency.agent-without-authority.card-matters": 1
+        "reg-agency.agent-without-authority.card-example": 2,
+        "reg-agency.agent-without-authority.card-matters": 2,
+        "reg-agency.agent-without-authority.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "bf16814c4103",
       "answers": [
         {
-          "id": "reg-agency.respondeat-superior.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If a business sends people out to do its work and earns the profit, it should also carry the harm the work causes. That is the idea behind \"let the superior answer.\"\n\nThe employer need not have done anything wrong. It may even have forbidden the careless act. What counts is whether the employee was doing the job when it happened, however badly. The employee does not get off either, because everyone answers for their own careless acts. The injured person has two people to claim from, and one of them usually has insurance.",
+          "id": "reg-agency.respondeat-superior.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The employer answers for the employee's tort because the harm came out of the employer's own business. The phrase is Latin for \"let the superior answer,\" and the liability is called **vicarious**: the employer pays although it did nothing wrong itself.\n\n**Scope of employment.** Courts look at three things:\n\n- Was the act of the kind the employee was hired to do?\n- Did it happen substantially within working hours and places?\n- Was it meant, at least in part, to serve the employer?\n\n**Forbidden acts still count.** A company cannot escape by writing a rule against careless driving. If the employee was doing the job, badly or in a prohibited way, the act is within the scope.\n\n**The employee is liable too.** Everyone is responsible for their own torts. The injured person may claim against either, and an employer that pays because of the employee's negligence is entitled to be indemnified by the employee.\n\n**Crimes are different.** An employer is generally not liable for an employee's crime unless it authorized the crime or took part in it.\n\nOn the exam, watch for two false defenses. \"The employer was not negligent\" does not matter, since the liability does not depend on the employer's fault. \"The employer had told the employee not to\" does not matter either. The defenses that work are that the person was not an employee or was acting outside the scope of employment.",
           "followups": [
-            "How do courts decide the scope of employment?",
-            "Can the employer recover from the employee?",
-            "Does this apply to independent contractors?"
+            "How do a detour and a frolic differ?",
+            "When is a principal liable for a contractor's torts?",
+            "Are intentional torts ever within the scope of employment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.respondeat-superior.card-example.v1",
+          "id": "reg-agency.respondeat-superior.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries posts a sign: \"Forklifts must stay in the marked lanes.\" An employee cuts a corner to finish a delivery sooner and injures a visitor, who has $25,000 of medical bills.\n\nPanda is liable. The employee broke a rule, but was moving Panda's goods during working hours, which is what the job is.\n\nThe visitor may also claim from the employee. If Panda ends up paying the $25,000, the employee is responsible to Panda for it, because the loss came from the employee's own negligence.",
+          "text": "Panda Industries posts a sign: \"Forklifts must stay in the marked lanes.\" During a shift, an employee cuts a corner to finish a delivery sooner and injures a visitor, who has $25,000 of medical bills.\n\n1. **Is the driver an employee?** Yes.\n2. **Was the act within the scope of employment?** Yes. Moving goods is the job, it happened at the workplace during the shift, and the shortcut was meant to finish Panda's work faster.\n3. **Does the sign help Panda?** No. The driver broke a rule while doing the job.\n4. **Who is liable?** Panda and the driver. The visitor collects $25,000 once, from either. If Panda pays, the driver must indemnify Panda.\n\n**Change one fact.** The driver takes the forklift out on a Sunday to move a friend's piano and hits a fence. The trip served only a personal purpose, outside working hours. It is outside the scope of employment, so only the driver is liable.",
           "followups": [
-            "What if the employee had been joyriding after work?",
-            "What if the driver worked for a contractor?",
-            "Can the visitor collect the $25,000 twice?"
+            "What if the driver had stopped for coffee mid-delivery?",
+            "What if the driver worked for an independent contractor?",
+            "Would Panda be liable if the driver struck the visitor deliberately?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.respondeat-superior.card-matters.v1",
+          "id": "reg-agency.respondeat-superior.card-matters.v2",
           "preset": "card-matters",
-          "text": "Few employees could pay for a serious injury out of their wages. If the claim stopped with them, the person who was hurt would often recover nothing. Reaching the employer puts the loss on the party that profits from the work, can insure against it, and can train its people.\n\nAn employer that counts on its rulebook is mistaken. A written ban on speeding may prevent accidents, but it does not prevent liability. The practical protection is insurance and supervision, not a sentence in the employee handbook.",
+          "text": "The rule places the cost of accidents on the business that profits from the work and can insure against them. Most employees could not pay for a serious injury, so without the rule the injured person would often recover little.\n\nA company that misunderstands it will misjudge its own risk. Suppose a Bear Co. driver runs a red light while making a delivery and causes $180,000 of injuries. Bear's written policy says, \"Employees must obey all traffic laws.\" Management tells its accountant that the claim is the driver's problem and that no loss needs to be considered.\n\nThat is wrong. The driver was making Bear's delivery, so Bear is liable in spite of its policy. If the loss is probable and can be estimated, leaving it out understates Bear's liabilities and overstates its pretax income by $180,000, less anything already accrued. An investor or a bank sees a healthier company than the real one.\n\nThe injured person can lose too, by claiming only against the driver. The driver may have no savings, while the claim against Bear would have been paid by Bear's insurance.\n\nA rule in the handbook may prevent some accidents, but it does not prevent liability. Insurance, training, and supervision are what protect the business.",
           "followups": [
-            "When is an employer not liable at all?",
-            "Are intentional acts covered as well?",
-            "What about crimes by employees?"
+            "Can Bear recover its payment from the driver?",
+            "What test separates an employee from a contractor?",
+            "Is Bear responsible if the driver committed a crime?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.respondeat-superior.card-plain": 1,
-        "reg-agency.respondeat-superior.card-example": 1,
-        "reg-agency.respondeat-superior.card-matters": 1
+        "reg-agency.respondeat-superior.card-example": 2,
+        "reg-agency.respondeat-superior.card-matters": 2,
+        "reg-agency.respondeat-superior.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "70089e672667",
       "answers": [
         {
-          "id": "reg-agency.detour-vs-frolic.card-plain.v1",
-          "preset": "card-plain",
-          "text": "People on the job are still people. They stop for coffee, make a wrong turn, or drop a letter in the mail. An employer has to expect that, so small wanderings still count as part of the workday.\n\nAt some point, though, the employee has stopped working and started a private outing. From then on, the employer is no more responsible than it would be on a Sunday. The question is one of size and purpose: is this a pause in the work, or has the work been left behind?",
+          "id": "reg-agency.detour-vs-frolic.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is whether the employee was still doing the job or had left it. Respondeat superior reaches only torts within the scope of employment, and these two words mark its edge.\n\n**Detour.** A stop for coffee, a short errand near the route, or a wrong turn is a normal part of a working day. The employer can expect such pauses, and the employee is still on the way to finishing the work. If an accident happens then, the employer is liable, and the employee is too.\n\n**Frolic.** At some point the employee is no longer pausing the work but has abandoned it for something personal. The trip no longer serves the employer in any way, so the employer is not liable. The employee remains liable for the harm.\n\n**Where the line falls.** There is no fixed number of miles or minutes. Consider how far the employee went, how long it took, whether it happened during working hours and near the workplace, and whether any part of the trip served the employer.\n\nThree facts in exam questions may mislead candidates. The company's vehicle does not decide it, because an employee can take a company van on a frolic. The time of day does not decide it alone, because a frolic can happen during a shift. And a personal purpose does not decide it alone, because nearly every detour has one. What matters is how large the departure was.",
           "followups": [
-            "Where exactly is the line between them?",
-            "What if the employee is on the way back?",
-            "Does it matter whose vehicle it is?"
+            "Does the employer pay if it had banned personal stops?",
+            "Can the employer recover from the employee after a detour?",
+            "What does the scope of employment depend on?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.detour-vs-frolic.card-example.v1",
+          "id": "reg-agency.detour-vs-frolic.card-example.v2",
           "preset": "card-example",
-          "text": "Kai drives a delivery van for Koala Co.\n\n- Between two deliveries, Kai goes two blocks out of the way to pick up a prescription and hits a cyclist. That is a **detour**. Koala is liable, and so is Kai.\n- Another day, Kai skips the last deliveries and drives 60 miles to the beach with friends. The van hits a parked car there. That is a **frolic**. Only Kai is liable.\n\nBoth trips were personal, and both were in Koala's van during working hours. The difference is how far Kai had left the job behind.",
+          "text": "Kai drives a delivery van for Koala Co.\n\n1. **Tuesday, between two deliveries.** Kai drives two blocks out of the way to pick up a prescription and hits a cyclist. The errand was personal, but it was a brief pause in a day of deliveries. It is a **detour**. Koala is liable, and so is Kai.\n2. **Thursday, during the same shift hours.** Kai skips the last deliveries, picks up friends, and drives 60 miles to the beach. The van hits a parked car there. Kai had stopped doing Koala's work altogether. It is a **frolic**. Only Kai is liable.\n\nBoth trips were personal, and both were in Koala's van during working hours. The size of the departure makes the difference.\n\n**Change one fact.** On Thursday, Koala had sent Kai to the beach town with a package, and Kai stopped for lunch by the water before delivering it. Now the trip itself serves Koala, and the lunch is a short pause. The same accident at the same spot is within the scope of employment, and Koala is liable.",
           "followups": [
-            "What if Koala had banned personal stops?",
-            "What if Kai were an independent contractor?",
-            "Could Koala recover from Kai after the detour?"
+            "Would the result change if Kai were a contractor?",
+            "What if Kai hit someone on purpose during a delivery?",
+            "Who bears the loss between Koala and Kai on Tuesday?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.detour-vs-frolic.card-matters.v1",
+          "id": "reg-agency.detour-vs-frolic.card-matters.v2",
           "preset": "card-matters",
-          "text": "For the person who was hit, the label can decide whether they are paid. After a detour, they can claim from a company and its insurer. After a frolic, they are left with an employee who may have neither savings nor cover.\n\nFor the employer, the danger is in assuming that any personal stop lets it off. It does not. An employer that denies a claim because \"the driver was getting coffee\" will usually lose, and have legal costs on top of the damages.",
+          "text": "The label often decides whether an injured person is paid. After a detour, the claim runs against the employer, which usually has insurance. After a frolic, it runs against one employee, who may have neither savings nor coverage for the accident.\n\nThe mistake can hurt either side. Suppose a Polar Inc. technician stops to buy lunch on the way to a repair and causes $60,000 of damage in the parking lot. Polar's manager reasons that lunch is personal and tells the insurer that Polar has no involvement.\n\nLunch on the way to a job is a detour, so Polar is liable. By denying the claim, it pays lawyers to defend a losing position, delays the help its insurance would have given, and still owes the $60,000. Leaving the claim out of its accounts understates its liabilities as well.\n\nThe opposite error costs an employer money it does not owe. If the same technician had taken the van away for a weekend and caused the damage 200 miles from home, that would be a frolic. A company that pays simply because its name is on the van has paid the technician's debt.\n\nSo the question to ask first is what the employee was doing at that moment, and for whom.",
           "followups": [
             "What factors show the scope of employment?",
-            "Is the employee liable in both cases?",
-            "How does this apply to intentional acts?"
+            "Is an employer responsible for intentional harm?",
+            "How does the rule treat independent contractors?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.detour-vs-frolic.card-plain": 1,
-        "reg-agency.detour-vs-frolic.card-example": 1,
-        "reg-agency.detour-vs-frolic.card-matters": 1
+        "reg-agency.detour-vs-frolic.card-example": 2,
+        "reg-agency.detour-vs-frolic.card-matters": 2,
+        "reg-agency.detour-vs-frolic.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "c06333bf88fd",
       "answers": [
         {
-          "id": "reg-agency.intentional-torts-of-employees.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Doing something on purpose does not automatically make it the employee's private affair. A store guard is paid to stop people. If the guard stops the wrong person, that is the job done badly, and the store answers for it.\n\nThe cashier who punches someone over an old quarrel is not doing any part of the store's work. The store merely happens to be where it took place. So ask whether the act grew out of the job or was meant to serve the employer. The clock on the wall does not settle it.",
+          "id": "reg-agency.intentional-torts-of-employees.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An intentional act can still be part of the job, so the question is the same one as for carelessness: was the employee acting within the scope of employment?\n\n**The guard.** A store hires a guard to watch for theft and confront suspects. Stopping a shopper is the work itself. When the guard stops an innocent one, the job has been done wrongly, but it is still the job, and the guard was trying to protect the store. The store is liable for the false imprisonment.\n\n**The cashier.** A cashier is hired to ring up sales. Hitting someone over a private quarrel is no part of that work and does nothing for the store. The store is only the place where it happened, so the store is not liable.\n\nTwo signs point toward the employer's liability:\n\n- using force or confronting people is part of the job, as with guards and bouncers\n- the employee acted at least partly to serve the employer\n\nA mixed motive is enough. A guard who dislikes a shopper but also believes that the shopper stole something is still partly serving the store.\n\nThe liability is for **damages** only. It does not make the employer guilty of any crime the employee committed. The employee is personally liable in both cases.\n\nA trap to watch for is the time clock. Being on shift does not by itself put a private fight within the scope of employment.",
           "followups": [
-            "Does the employer become guilty of a crime?",
-            "What if the guard had been told not to detain anyone?",
-            "Is the employee liable as well?"
+            "What does respondeat superior require?",
+            "What if the guard were an independent contractor?",
+            "Is a principal liable for an agent's false statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.intentional-torts-of-employees.card-example.v1",
+          "id": "reg-agency.intentional-torts-of-employees.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. sells furniture on credit, and sends an employee to take back a sofa from a customer who has stopped paying. The customer blocks the door, and the employee shoves them aside and breaks their wrist. Confronting customers is part of this job, and the employee was trying to get Cub's sofa. **Cub is liable**, along with the employee.\n\nAt lunch the same day, the employee sees a neighbor, argues about a parking space, and hits them. That has nothing to do with Cub. **Only the employee is liable**, even though the employee was wearing Cub's uniform.",
+          "text": "Cub Co. sells furniture on credit. It sends an employee to take back a sofa from a customer who has stopped paying. The customer blocks the door, and the employee shoves the customer aside and breaks the customer's wrist. The medical bills are $9,000.\n\n1. **Is confrontation part of this job?** Yes. Taking back goods often means facing someone who objects.\n2. **Whom was the act meant to serve?** Cub. The employee was trying to recover Cub's sofa.\n3. **Result.** The shove was within the scope of employment. **Cub is liable** for the $9,000, along with the employee, even if Cub had told its people never to use force.\n\n**Change one fact.** On the same shift, the employee stops for lunch, sees a neighbor, argues about a parking space at home, and hits the neighbor. The uniform and the hour are the same, but the act came from a private quarrel and did nothing for Cub. **Only the employee is liable.**",
           "followups": [
-            "What if Cub had ordered the employee to use force?",
-            "What if an outside repossession firm had been used?",
-            "How does the employer's benefit affect the result?"
+            "Would Cub be guilty of a crime for the shove?",
+            "Can Cub recover the $9,000 from the employee?",
+            "What if Cub had hired an outside firm for the repossession?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.intentional-torts-of-employees.card-matters.v1",
+          "id": "reg-agency.intentional-torts-of-employees.card-matters.v2",
           "preset": "card-matters",
-          "text": "Businesses that hire people to confront others, such as guards, bouncers, and collectors, take on a risk that a bakery does not. If they believe that \"we never told them to do that\" ends the matter, they may go without the training and insurance they need, and pay the claim themselves.\n\nThe person who was hurt should look at why it happened, because that decides whether there is a company to sue. A victim of a purely private fight has a claim against the employee alone, wherever it took place.",
+          "text": "Businesses that pay people to confront others take on a risk that comes with the work. If they could disclaim every excess as the employee's personal choice, the people hurt by their guards and collectors would often recover nothing.\n\nSuppose Panda Industries runs a store and employs a guard. The guard wrongly locks a shopper in an office for three hours, and the shopper claims $40,000. Panda's manager reasons, \"We never told the guard to do that, and it was deliberate, so it is not our problem.\"\n\nThe manager is wrong on both points. Detaining suspects is what the guard is for, so Panda is liable although it gave no such order. If the manager keeps the claim from the accountants, a probable loss goes unrecorded, and Panda's liabilities are understated by up to $40,000.\n\nThe rule also protects employers from claims that have nothing to do with them. If two stock clerks fight about a debt between friends, the injured one may claim against the store because it has more money. Paying that claim would mean covering a private quarrel. The store should ask first why the act happened, not only where.",
           "followups": [
-            "How do courts judge an employee's purpose?",
-            "Does this cover lies told by salespeople?",
-            "What is respondeat superior?"
+            "How do courts judge whether an act served the employer?",
+            "Is the guard personally liable to the shopper too?",
+            "What is the difference between a detour and a frolic?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.intentional-torts-of-employees.card-plain": 1,
-        "reg-agency.intentional-torts-of-employees.card-example": 1,
-        "reg-agency.intentional-torts-of-employees.card-matters": 1
+        "reg-agency.intentional-torts-of-employees.card-example": 2,
+        "reg-agency.intentional-torts-of-employees.card-matters": 2,
+        "reg-agency.intentional-torts-of-employees.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "de644c33a4fb",
       "answers": [
         {
-          "id": "reg-agency.agent-misrepresentation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You send someone to sell your goods and to talk about them. Buyers have no one else to ask, so to them, the agent's words are your words. If the agent lies about the goods, you cannot keep the sale and disown the talk that produced it.\n\nIt does not matter that you did not know, or that the agent is a contractor you never supervised. For a car accident, the law asks who controlled the driving. Here it asks who gave the agent the right to speak on the subject, and that was you.",
+          "id": "reg-agency.agent-misrepresentation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Giving an agent the right to speak about your goods makes you answerable for what the agent says about them. This rule stands apart from respondeat superior, and the two rest on different ideas.\n\n- **Respondeat superior** rests on **control**. An employer directs how an employee works, so it answers for the employee's torts. An independent contractor is outside the rule.\n- **Misrepresentation** rests on **authority**. The principal authorized someone to make statements on a subject, and the buyer relied on them. Whether the principal controlled the agent's hours or methods makes no difference.\n\n**What counts as authority.** Actual or apparent authority is enough. A sales agent who is authorized to sell a truck is authorized to describe it. A statement on an unrelated subject is outside the rule.\n\n**What the principal knew.** Nothing is required. The principal is liable even if it never heard the statement.\n\n**What the buyer can do about fraud.** If the statement was fraudulent, the buyer may **rescind**, which means undoing the contract and returning each side to where it started, or keep the contract and recover damages. The agent who made the statement is liable too.\n\nThe exam trap is the word \"independent.\" Candidates see an independent agent, remember that principals are usually not liable for contractors' torts, and answer no. That rule is about physical conduct such as careless driving. For a false statement about the goods, ask instead what the agent was authorized to talk about.",
           "followups": [
-            "What if the lie was about something unrelated?",
-            "What does it mean to rescind the sale?",
-            "What if the false statement was an honest mistake?"
+            "When is a principal liable for a contractor's negligence?",
+            "Where does apparent authority come from?",
+            "Does an agent owe the principal a duty to follow instructions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agent-misrepresentation.card-example.v1",
+          "id": "reg-agency.agent-misrepresentation.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. sells used boats through Morgan, an independent agent paid by commission. Morgan tells Mira that a boat's hull has never been damaged, knowing that it was patched last year. Mira buys the boat for $18,000. Bear knew nothing about the statement.\n\nBear is liable, because Morgan was authorized to sell the boat and describe it. Mira may **rescind**, giving back the boat and getting back the $18,000, or keep it and recover damages. Morgan is liable too.\n\nHad Morgan lied about a stock tip while chatting, Bear would not answer for it. Morgan had no authority to speak for Bear on that.",
+          "text": "Bear Co. sells used boats through Morgan, an independent agent paid by commission. Morgan tells Mira that a boat's hull has never been damaged, knowing that it was patched last year. Mira buys the boat for $18,000. Bear knew nothing about the statement.\n\n1. **Was Morgan authorized to speak on this subject?** Yes. Selling the boat includes describing it.\n2. **Does it matter that Morgan is not an employee?** No. The rule rests on authority, not control.\n3. **Does Bear's ignorance help?** No.\n4. **What can Mira do?** The statement was fraudulent. Mira may return the boat and get back the $18,000, or keep it and recover damages. If a boat with a patched hull is worth $13,000, the damages could be about $18,000 - $13,000 = $5,000.\n\nMorgan is liable too.\n\n**Change one fact.** While showing the boat, Morgan gives Mira a false tip about a stock, and Mira loses $4,000. Morgan had no authority to speak for Bear about stocks, so Bear is not liable for that loss.",
           "followups": [
-            "Can Bear recover its loss from Morgan?",
-            "What must Mira prove to show fraud?",
-            "What if Bear had told Morgan not to discuss damage?"
+            "Could Bear seek repayment from Morgan?",
+            "Would Bear be liable if Morgan caused a car accident?",
+            "What if Bear had told Morgan not to discuss repairs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agent-misrepresentation.card-matters.v1",
+          "id": "reg-agency.agent-misrepresentation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies often use independent agents and assume that this keeps the agents' misdeeds at arm's length. That works for a traffic accident, but not for a sales pitch. A company can have to refund a sale, or pay damages, because of a sentence it never heard.\n\nThe buyer needs the rule because the company has the goods, the money, and usually the assets. If the claim ran only against a commission agent, a business could profit from lies simply by hiring others to tell them.",
+          "text": "If a company could escape its agents' lies by calling them independent, it could profit from false selling with no risk. The rule puts the cost on the business that chose the agent, gave it the goods to sell, and received the price.\n\nSuppose Kodiak Inc. sells 20 used generators through an independent agent for $6,000 each. The agent tells every buyer that they are new. Kodiak learns of it after the year-end and concludes that the matter is between the buyers and the agent.\n\nEvery buyer may rescind and ask for a refund. Kodiak's exposure is 20 × $6,000 = $120,000, less the value of the generators it gets back. If its statements show the full $120,000 as revenue and say nothing about the refunds, revenue is overstated and liabilities are understated. A lender who relies on them is misled, and the buyers wait for money that Kodiak has not set aside.\n\nThe practical lesson is about supervision. A company does not control how an independent agent drives, and it need not. But it should control what the agent says about the product: written descriptions, a list of claims that may be made, and a check on what buyers were told.",
           "followups": [
-            "Why does control not matter here?",
-            "When is a principal liable for a contractor's torts?",
-            "Does apparent authority cover sales statements?"
+            "Why is control not the test for false statements?",
+            "Is Kodiak bound by the agent's sales contracts?",
+            "Which of the agent's duties to Kodiak were breached?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.agent-misrepresentation.card-plain": 1,
-        "reg-agency.agent-misrepresentation.card-example": 1,
-        "reg-agency.agent-misrepresentation.card-matters": 1
+        "reg-agency.agent-misrepresentation.card-example": 2,
+        "reg-agency.agent-misrepresentation.card-matters": 2,
+        "reg-agency.agent-misrepresentation.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "f4c9939b37be",
       "answers": [
         {
-          "id": "reg-agency.employee-vs-contractor-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Compare a cook in your restaurant with a caterer you hire for a party. You tell the cook when to start, how to season the soup, and which pan to use. You tell the caterer only that you want dinner for forty at seven.\n\nIf you control **how** the work is done, you can prevent the accidents, so the law makes you answer for them. If you control only the **result**, the worker runs their own business and carries its risks. Tools, hours, and the form of pay are clues to which of the two it is.",
-          "followups": [
-            "What if the clues point in different directions?",
-            "Does calling someone a contractor settle it?",
-            "How does the label affect employment taxes?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.employee-vs-contractor-test.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. uses two painters.\n\n- **Ava** works the hours Kodiak sets, uses its ladders, follows its supervisor's instructions, and is paid by the hour.\n- **Ben's Painting** quoted $4,000 for the lobby, brings its own equipment, and chooses its own hours.\n\nEach knocks a ladder onto a passerby. Kodiak is liable for Ava's negligence, because Ava is its **employee**. It is generally not liable for Ben's, because Ben's Painting is an **independent contractor** that owed Kodiak only a finished lobby.",
-          "followups": [
-            "What if Kodiak had told Ben how to place the ladder?",
-            "What if their contract had called Ava a contractor?",
-            "Is Ava also personally liable?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.employee-vs-contractor-test.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The same injury can cost a business the full damages or nothing, depending on which side of this line the worker falls. A company that writes \"independent contractor\" on the agreement and then directs every hour of the work has the label and not the protection, because courts look at what really happens.\n\nThe mistake then spreads. The same distinction drives employment taxes, so a company that has the status wrong may face a tax bill as well as an injury claim, with no insurance arranged for either.",
+          "id": "reg-agency.employee-vs-contractor-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Control over the **method** of the work makes a worker an employee. Control over only the **result** makes the worker an independent contractor. The test matters because respondeat superior generally reaches only employees.\n\n**Why control decides it.** An employer that directs how a job is done can prevent accidents by giving better directions, so it is fair to hold it liable for them. A client who orders a finished result has no say in the method. The contractor is running a separate business and carries that business's risks.\n\n**The supporting factors.** Each one is evidence of control:\n\n- **Tools.** Employees usually work with the employer's equipment. Contractors bring their own.\n- **Schedule.** An employer sets the hours. A contractor chooses them, as long as the work is finished on time.\n- **Payment.** Wages or a salary suggest employment. A price for the job suggests a contractor.\n\nNo single factor decides the matter, and the facts may point both ways. A contractor may borrow a ladder, and an employee may work from home on flexible hours. Come back to the main question: who decides how the work is done?\n\nThe trap on the exam is the label. A contract that says \"independent contractor\" does not settle the question if the business in fact directs the work. The same distinction is used for employment taxes, so one mistake can lead to two problems.",
           "followups": [
             "When is a principal liable for a contractor anyway?",
-            "What is the scope of employment?",
-            "Who owes payroll taxes on a contractor's pay?"
+            "What must an employee be doing for the employer to pay?",
+            "Can an independent contractor also be an agent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.employee-vs-contractor-test.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. uses two painters. Each of them carelessly knocks a ladder onto a passerby, who has $7,000 of medical bills.\n\n1. **Ava** works the hours Kodiak sets, uses its ladders, follows its supervisor's instructions, and is paid by the hour. Kodiak controls how Ava works, so Ava is an **employee**. The accident happened while Ava was painting, so Kodiak is liable for the $7,000. Ava is too.\n2. **Ben's Painting** quoted $4,000 for the lobby, brings its own equipment, and chooses its own hours. Kodiak controls only the result, a finished lobby. Ben's Painting is an **independent contractor**, so Kodiak is generally not liable. The passerby claims from Ben's Painting.\n\n**Change one fact.** Kodiak's supervisor tells Ben's crew where to put each ladder and orders them to work above an open doorway. Now Kodiak has kept control over how the work is done. It can be liable for the second accident as well, although the $4,000 contract has not changed.",
+          "followups": [
+            "What if Ben's work had been inherently dangerous?",
+            "What if Ava had been running a private errand?",
+            "What if the contract had called Ava a contractor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.employee-vs-contractor-test.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The same accident can cost a business everything or nothing, depending on which side of this line the worker falls. That makes the label attractive, and it makes a wrong label costly.\n\nSuppose Grizzly Inc. has eight delivery drivers. It sets their routes and hours, owns the vans, and pays them weekly, but each has signed a contract that says \"independent contractor.\" Grizzly therefore buys no insurance for their driving. One driver injures a pedestrian, who claims $150,000.\n\nA court looks at what really happens, and here Grizzly controls the work. The drivers are employees. Grizzly is liable for the $150,000 with no insurance to pay it. If its statements describe the claim as someone else's responsibility, its liabilities are understated and its owners are surprised.\n\nThe mistake does not stop at one accident. Employment taxes depend on the same distinction, so Grizzly may also owe payroll taxes for all eight drivers.\n\nThe pedestrian has a stake in the answer as well. A pedestrian who accepts the word \"contractor\" on the paperwork may claim only against the driver and recover little. Asking who set the route and who owned the van leads to the party that can pay.",
+          "followups": [
+            "What are the three contractor exceptions?",
+            "Does the scope of employment matter once a driver is an employee?",
+            "Would the driver be personally liable as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.employee-vs-contractor-test.card-plain": 1,
-        "reg-agency.employee-vs-contractor-test.card-example": 1,
-        "reg-agency.employee-vs-contractor-test.card-matters": 1
+        "reg-agency.employee-vs-contractor-test.card-example": 2,
+        "reg-agency.employee-vs-contractor-test.card-matters": 2,
+        "reg-agency.employee-vs-contractor-test.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "bd91f9cba753",
       "answers": [
         {
-          "id": "reg-agency.contractor-tort-exceptions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Normally, when you hire an independent business, its accidents are its own. The three exceptions are cases where it would be wrong to let you hand the risk away.\n\nSome work is so dangerous that whoever orders it should share the responsibility. Sometimes you hire a contractor but then stand over it giving orders, so you are acting like an employer. And some duties belong to you by law. You can pay another firm to do the task, but you cannot pay it to take over the blame.",
+          "id": "reg-agency.contractor-tort-exceptions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The normal rule is that a principal is not liable for an independent contractor's torts, because it does not control the work. Each exception describes a case where that reason fails.\n\n1. **Inherently dangerous work.** Demolition and blasting are likely to hurt someone even when done with ordinary care. A business that decides to have such work done creates the danger, so it cannot pass the whole risk to whoever does the job.\n2. **Retained control.** If the principal directs how the work is done, the reason for the normal rule is gone. It is behaving like an employer and can be treated like one for the harm that follows. Checking progress or insisting on a certain result is not enough. Directing the method is.\n3. **Nondelegable duties.** Some duties are placed on a person by law, for the protection of others. The person may hire someone to perform the duty but stays responsible if it is done badly.\n\nIn each case the contractor remains liable for its own negligence. The exception adds a second party who can be held liable.\n\nOn the exam, decide first whether the worker is an employee or a contractor. If the worker is an employee, use respondeat superior and the scope of employment, and these exceptions are not needed. If the worker is a contractor, start from \"not liable\" and look for one of the three facts. An ordinary careless act on an ordinary job is not enough.",
           "followups": [
-            "What makes work inherently dangerous?",
-            "How much control is too much?",
-            "Is the contractor still liable in these cases?"
+            "What facts show that someone is an independent contractor?",
+            "Are contractors' false statements treated differently?",
+            "Which torts fall within the scope of employment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.contractor-tort-exceptions.card-example.v1",
+          "id": "reg-agency.contractor-tort-exceptions.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. hires an independent landscaping firm to trim the trees at its office. One of the crew drops a branch on a pedestrian.\n\nAs a rule, Polar is not liable. Tree trimming on a quiet lawn is ordinary work, and the firm decided how to do it.\n\nSuppose instead that Polar's manager told the crew where to stand, which branches to cut, and to skip the safety ropes to save time. Now Polar **retained control** over how the work was done, and it can be liable even though the contract still says \"independent contractor.\"",
+          "text": "Polar Inc. hires an independent landscaping firm for $2,500 to trim the trees at its office. One of the crew carelessly drops a branch on a pedestrian, whose injuries cost $20,000.\n\n1. **Employee or contractor?** The firm uses its own tools and decides how to do the job, so it is a contractor. Start from \"Polar is not liable.\"\n2. **Inherently dangerous?** No. Trimming office trees with ordinary care is not likely to hurt anyone.\n3. **Retained control?** No. Polar asked only for trimmed trees.\n4. **Nondelegable duty?** Nothing in the facts suggests one.\n\nPolar is not liable. The pedestrian's $20,000 claim is against the landscaping firm.\n\n**Change one fact.** Polar's manager tells the crew where to stand, which branches to cut, and to skip the safety ropes to save time. Now Polar has **retained control** over how the work is done, and it can be liable for the $20,000 along with the firm. The contract still says \"independent contractor,\" but the facts no longer do.",
           "followups": [
             "What if the job had been blasting rock?",
-            "Could the pedestrian sue the landscaping firm too?",
-            "Which duties are nondelegable?"
+            "Would the crew member be an employee of the landscaping firm?",
+            "How is an employer's liability different from Polar's?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.contractor-tort-exceptions.card-matters.v1",
+          "id": "reg-agency.contractor-tort-exceptions.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that hires out its riskiest work may believe that it has hired out the lawsuits too. If a demolition crew injures a neighbor, that belief can be expensive: the neighbor may recover from the company that ordered the job, and the demolition firm may be too small to pay the company back.\n\nSo the time to act is before the work begins, by choosing a careful contractor and checking its insurance. For the injured neighbor, the exception means that a danger someone chose to create is not left to the smallest firm on the site.",
+          "text": "Hiring a contractor moves the work to someone else, but it does not always move the liability. The exceptions keep a business from escaping responsibility for a danger that it chose to create or a method that it chose to direct.\n\nSuppose Panda Industries pays a small firm $80,000 to demolish an old warehouse. Panda's finance team assumes that any accident is the firm's problem, buys no insurance, and does not ask to see the firm's. A wall falls the wrong way because of the firm's negligence and does $600,000 of damage to the building next door. The firm has $50,000 in the bank and no coverage.\n\nDemolition is inherently dangerous, so Panda may be liable. The neighbor turns to Panda for most of the $600,000. If Panda's statements do not mention the claim, its owners and lenders do not know that a loss larger than the whole contract may be coming.\n\nThe right time to act was before the work began: choose a careful contractor, see proof of its insurance, and arrange cover for the project.\n\nFor the neighbor, the rule means that the loss does not rest on the ability of the smallest company on the site to pay.",
           "followups": [
-            "What is the usual rule for contractors' torts?",
-            "How do courts tell a contractor from an employee?",
-            "Can the principal seek repayment from the contractor?"
+            "Why is a principal usually not liable for contractors?",
+            "Does Panda's liability depend on its own carelessness?",
+            "What makes a worker an employee instead of a contractor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.contractor-tort-exceptions.card-plain": 1,
-        "reg-agency.contractor-tort-exceptions.card-example": 1,
-        "reg-agency.contractor-tort-exceptions.card-matters": 1
+        "reg-agency.contractor-tort-exceptions.card-example": 2,
+        "reg-agency.contractor-tort-exceptions.card-matters": 2,
+        "reg-agency.contractor-tort-exceptions.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "db45befc9fe4",
       "answers": [
         {
-          "id": "reg-agency.power-vs-right-to-terminate.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody can be forced to keep acting for you, and you cannot be forced to keep someone speaking in your name. An agency rests on trust, so either side can always end it. That is the **power**.\n\nWhether ending it was allowed under your agreement is a separate matter. That is the **right**. If you promised two years and stopped after one, the agency is truly over, but you broke a promise and owe money for it. It is like walking out of a lease: you can leave, and you still get the bill.",
+          "id": "reg-agency.power-vs-right-to-terminate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two separate questions are hiding in the word \"effective.\" Did the authority end? And did ending it break a promise?\n\n**Power.** Agency rests on trust and consent. The law will not force a principal to be represented by someone it no longer trusts, or force an agent to keep working. So either side can always end an ordinary agency, by **revocation** if the principal does it or by **renunciation** if the agent does. The actual authority stops.\n\n**Right.** This depends on the contract. If the parties agreed to a two-year term, ending it after one year without a good reason is a breach. The remedy is money, not a court order that brings the agency back. If the agreement has no term, or allows either side to leave on notice that was given, there may be no breach at all.\n\n**One exception to the power.** An agency coupled with an interest, where the agent holds a property interest in the subject matter, cannot be revoked by the principal.\n\n**One loose end.** Revoking ends actual authority, but apparent authority lasts until third parties are told.\n\nAn exam question may offer two tempting wrong answers. One says that the revocation is ineffective because the contract had time left, which confuses right with power. The other says that the principal owes nothing because it may revoke at any time, which confuses power with right.",
           "followups": [
-            "How are the damages measured?",
-            "What if no term was agreed?",
-            "Which agencies cannot be revoked?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.power-vs-right-to-terminate.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. signs Riley as its sales agent for two years. After one year, Bear revokes the agency for no good reason. Riley's authority ends, and Riley cannot insist on carrying on.\n\nBear has broken the contract, though. Suppose Riley would have earned $30,000 of commissions in the second year and earns $22,000 in replacement work. Bear owes about $30,000 - $22,000 = **$8,000**.\n\nIf the contract had let either side leave on 30 days' notice, and Bear gave it, Bear would have had the right as well as the power, and would owe nothing for ending it.",
-          "followups": [
-            "Can Riley still sell to old customers?",
-            "What if Riley had breached the duty of loyalty?",
-            "What if Riley were the one who quit?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.power-vs-right-to-terminate.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Each side can misread the rule. A principal told that \"you can always revoke\" may dismiss an agent and be surprised by a claim for a year of commissions. An agent told that \"you have a contract until next June\" may go on signing deals after being dismissed, and end up personally liable because the authority is gone.\n\nSeparating the two questions gives a clear answer to each: the authority ended the day it was revoked, and the money is settled afterward. Customers have to be told as well, or they may still hold the principal to the agent's deals.",
-          "followups": [
-            "What notice must customers receive?",
+            "What notice must third parties receive?",
             "When does an agency end automatically?",
-            "Does breach affect commissions already earned?"
+            "What counts as an interest in the subject matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.power-vs-right-to-terminate.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. signs Riley as its sales agent for two years. After one year, Bear revokes the agency for no good reason.\n\n1. **Did the agency end?** Yes. Bear always had the power to revoke, so Riley no longer has actual authority to sell for Bear.\n2. **Did Bear have the right?** No. It promised two years and gave one, so it breached the contract.\n3. **What does Bear owe?** Suppose Riley would have earned $30,000 of commissions in the second year and earns $22,000 in replacement work. Bear owes about $30,000 - $22,000 = **$8,000**.\n\n**Change one fact.** The contract lets either side leave on 30 days' notice, and Bear gives it. Now Bear has the right as well as the power. The agency ends, there is no breach, and Bear owes nothing for ending it. It still owes any commissions that Riley earned before then.",
+          "followups": [
+            "What if Riley keeps selling to customers who were not told?",
+            "What if Riley were the one who quit early?",
+            "Would Bear owe damages if Riley had taken secret profits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.power-vs-right-to-terminate.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Keeping the two questions apart lets a business part with an agent today and settle the money later. Mixing them up leads to costly mistakes on either side.\n\nSuppose Koala Co. has a three-year contract with a sales agent who earns $4,000 a month. After two years it wants a cheaper arrangement. The manager reads that \"a principal may revoke at any time,\" sends a one-line email, and tells the accountant that nothing is owed.\n\nThe email ends the agent's authority, but it also breaches a contract with 12 months left. The agent's claim could be as high as 12 × $4,000 = $48,000, less what the agent earns elsewhere in that time. If the claim is left out of Koala's records, its liabilities are understated, and the cheaper arrangement was not cheaper.\n\nThe agent can make the opposite mistake. An agent who believes that the contract keeps the authority alive until its last day may go on signing orders in Koala's name. Koala did not authorize them. A customer who knew of the dismissal cannot hold Koala to such an order, and the agent may be personally liable for claiming authority that was gone.",
+          "followups": [
+            "When would Koala still be bound by the agent's orders?",
+            "Which agencies can the principal not revoke?",
+            "What does an agent without authority owe a customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.power-vs-right-to-terminate.card-plain": 1,
-        "reg-agency.power-vs-right-to-terminate.card-example": 1,
-        "reg-agency.power-vs-right-to-terminate.card-matters": 1
+        "reg-agency.power-vs-right-to-terminate.card-example": 2,
+        "reg-agency.power-vs-right-to-terminate.card-matters": 2,
+        "reg-agency.power-vs-right-to-terminate.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "996ccc502923",
       "answers": [
         {
-          "id": "reg-agency.automatic-termination.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An agent borrows someone else's legal voice. If that person dies or loses their capacity, there is no voice left to borrow, so the authority stops at that moment, without anyone deciding anything.\n\nThe other events work the same way. If the house burns down, there is nothing left to sell. If the job becomes illegal, no one may do it. Because these events end the authority by themselves, there is no one whose silence misled the public, so no notice is needed, even for people who had no way to know.",
+          "id": "reg-agency.automatic-termination.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of these events removes something an agency cannot exist without, so the authority stops at that moment, and nobody has to decide or announce anything.\n\n- **Death of either party.** An agent acts in place of the principal. With no living principal, there is no one to act for. If the agent dies, no one holds the authority, which is personal and does not pass to heirs.\n- **Incapacity of either party.** A principal who could no longer make the contract personally cannot make it through an agent.\n- **Bankruptcy of the principal.** The principal loses control of its property, so its agent does too. Note the wording: the list says the bankruptcy of the **principal**.\n- **Destruction of the subject matter.** If the house to be sold burns down, there is nothing left to do.\n- **Illegality.** If a change in law makes the task unlawful, no one can be authorized to do it.\n\n**Why no notice is needed.** When a principal fires an agent, the principal could have warned people, so its silence counts against it. Here the event ends the authority by itself, and even apparent authority ends with it.\n\nThe exception is an agency coupled with an interest, which survives the principal's death or incapacity.\n\nOn the exam, first sort the ending. If a party chose it, look for notice. If the law did it, the authority is gone at once, even if the third party had no way to know.",
           "followups": [
-            "Which agency survives the principal's death?",
-            "What if the agent goes bankrupt?",
-            "Why is notice needed when the principal revokes?"
+            "What notice is needed after a principal revokes?",
+            "What makes an agency coupled with an interest different?",
+            "Does an agency end when its purpose is accomplished?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.automatic-termination.card-example.v1",
+          "id": "reg-agency.automatic-termination.card-example.v2",
           "preset": "card-example",
-          "text": "Ava authorizes Ben to sell a vintage car. On Monday, Ava dies. On Tuesday, before anyone has heard, Ben signs a contract to sell the car to a buyer for $12,000.\n\nUnder the common law rule, the sale does not bind Ava's estate. Ben's authority ended on Monday, although neither Ben nor the buyer knew.\n\nSuppose that Ava had been well and had simply dismissed Ben on Monday, without telling a buyer who had already been dealing with Ben. Then Ben's apparent authority would have continued, and Ava would be bound.",
+          "text": "Ava authorizes Ben to sell a vintage car. On Monday, Ava dies. On Tuesday, before anyone has heard, Ben signs a contract to sell the car to a buyer for $12,000.\n\n1. **What ended the agency?** Ava's death, by operation of law.\n2. **When?** On Monday, at the moment of death, not when Ben found out.\n3. **Did Ben have authority on Tuesday?** No, neither actual nor apparent. No notice was required.\n4. **Result.** Under this rule, the $12,000 sale does not bind Ava's estate, although Ben and the buyer both acted honestly.\n\n**Change one fact.** Ava is well and dismisses Ben on Monday, without telling a buyer who has already been dealing with Ben. This ending is an act of the parties, so notice matters. Ben's apparent authority continues for that buyer, and Ava is bound by Tuesday's $12,000 sale. In both versions the buyer knew nothing. What differs is whether anyone could have been expected to speak up.",
           "followups": [
-            "Can Ava's estate choose to go through with the sale?",
             "What if the car had been destroyed on Monday?",
-            "Would a lender's power to sell collateral also end?"
+            "Would a lender's power to sell the car survive Ava?",
+            "What kind of notice should Ava have given the buyer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.automatic-termination.card-matters.v1",
+          "id": "reg-agency.automatic-termination.card-matters.v2",
           "preset": "card-matters",
-          "text": "This is harsh on third parties. Someone may deal in good faith with an agent they have known for years and end up with no contract, because the principal had died that morning. The loss falls on them, not on the estate.\n\nIt matters in families too. A child who pays a parent's bills under an ordinary power of attorney may not realize that the authority ends when the parent dies. Checks signed the next day were signed by someone with no authority. From that point, the estate's representative has to act instead.",
+          "text": "The rule makes the end of authority certain: there is a date, and nobody has to argue about who knew what. The cost of that certainty falls on people who deal with the agent afterward in good faith.\n\nSuppose the sole owner of a small lumber business has an agent who orders supplies. The owner dies on March 3. On March 5 the agent, unaware, orders $27,000 of timber on credit from a mill that has dealt with them both for years. The mill ships it and records a sale.\n\nThe agent had no authority on March 5, so the order did not bind the estate. The mill has a receivable that it may not be able to collect. Until the mill sorts it out, its receivables and revenue may be overstated by $27,000. Its best hope is that the estate's representative wants the timber and agrees to pay for it.\n\nFamilies run into this too. A child who has paid a parent's bills under an ordinary power of attorney may write checks the day after the parent dies. The power ended with the death. From then on, only the person in charge of the estate may act, and money moved by the child may have to be accounted for or returned.",
           "followups": [
-            "How does ending by the parties differ?",
-            "What happens to contracts signed before the death?",
-            "What is an agency coupled with an interest?"
+            "Would contracts signed before March 3 still bind the business?",
+            "How would the mill fare if the agent had been fired?",
+            "Which agency survives the principal's death?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.automatic-termination.card-plain": 1,
-        "reg-agency.automatic-termination.card-example": 1,
-        "reg-agency.automatic-termination.card-matters": 1
+        "reg-agency.automatic-termination.card-example": 2,
+        "reg-agency.automatic-termination.card-matters": 2,
+        "reg-agency.automatic-termination.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "6ec7679e5c26",
       "answers": [
         {
-          "id": "reg-agency.agency-coupled-with-an-interest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Most agents act for the principal's benefit, so the principal can dismiss them. This agent is different: the power was given for the **agent's own** protection.\n\nA lender says, \"I will lend you the money, but if you do not pay, I may sell the truck.\" If the borrower could cancel that permission the day it stopped paying, the permission would be worthless. So it stays in force until the debt is settled, whatever the borrower says, and even if the borrower dies. The lender is not really a helper but an owner of a stake in the truck.",
+          "id": "reg-agency.agency-coupled-with-an-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "This agent holds the power for its own protection, not for the principal's benefit, so the principal cannot take it back.\n\n**What counts as an interest.** The agent must have a property interest in the thing the agency is about. A lender with a security interest in a truck, who is authorized to sell that truck if the loan is not paid, is the usual example. The power to sell is part of what the lender received in exchange for the loan.\n\n**What does not count.** An interest in being paid is not enough. A broker who will earn a commission from a sale has a stake in the **proceeds**, not in the property itself. That broker's agency is an ordinary one, and the principal can revoke it, although it may owe damages.\n\n**What follows.** Two of the normal rules change:\n\n- The principal cannot revoke the agency. In an ordinary agency, the principal always has the power to revoke, even without the right.\n- The principal's death or incapacity does not end it. Either event would end an ordinary agency at once.\n\nThe power lasts as long as the interest does. Once the loan is repaid, the lender has nothing left to protect, and the power ends with it.\n\nOn the exam, look for what the agent owns. Words such as \"irrevocable\" or \"large commission\" do not create an interest in the property. Collateral does.",
           "followups": [
-            "Does a commission count as an interest?",
-            "When does this kind of agency end?",
-            "What is a security interest?"
+            "What is the difference between power and right to revoke?",
+            "Which events end an ordinary agency automatically?",
+            "What damages follow a wrongful revocation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agency-coupled-with-an-interest.card-example.v1",
+          "id": "reg-agency.agency-coupled-with-an-interest.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. borrows $40,000 from Bear Bank, pledges a truck as collateral, and authorizes the bank to sell the truck if Cub defaults. Cub stops paying and emails, \"We revoke your authority to sell.\" The email has **no effect**, because the bank holds a property interest in the truck.\n\nCompare a broker whom Cub hires to sell the truck for a 5% commission. The broker has a stake in the pay, not in the truck itself. Cub can revoke that agency at any time, though it may owe damages if doing so breaks their contract.",
+          "text": "Cub Co. borrows $40,000 from Bear Bank, pledges a truck as collateral, and authorizes the bank to sell the truck if Cub defaults. Cub stops paying and emails, \"We revoke your authority to sell.\"\n\n1. **Does the bank hold a property interest in the truck?** Yes, it has a security interest in it.\n2. **Is the power to sell tied to that interest?** Yes. It exists so that the bank can be repaid.\n3. **Result.** This is an agency coupled with an interest. The email has **no effect**, and the bank may still sell the truck to collect what it is owed.\n\n**Change one fact.** Instead of a bank, Cub hires a broker to find a buyer for the truck at a 5% commission. A $36,000 sale would pay the broker 5% × $36,000 = $1,800. The broker has a stake in that $1,800, not in the truck. Cub can revoke the agency whenever it likes, though it may owe damages if doing so breaks their contract.",
           "followups": [
-            "What if Cub paid off the loan first?",
-            "What if Cub's owner died before the sale?",
-            "Does the bank owe Cub anything after selling?"
+            "What if the owner of Cub died before the sale?",
+            "Does the broker owe Cub a duty of loyalty?",
+            "Must Cub tell buyers that it dismissed the broker?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.agency-coupled-with-an-interest.card-matters.v1",
+          "id": "reg-agency.agency-coupled-with-an-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "Lending against property depends on this. If a borrower's email, or a borrower's death, could cancel the lender's power to sell, the collateral would vanish just when it was needed. Lenders would charge more or refuse the loan.\n\nThe confusion that costs people money is about commissions. An agent who expects a large commission may believe that the principal cannot dismiss them because they \"have an interest\" in the sale. They do not have one of this kind. They can be dismissed, and their only remedy is damages if a contract was broken.",
+          "text": "Lending against property depends on this exception. A lender needs the power to sell most when the borrower has stopped paying, is angry, or has died. If the borrower could cancel it then, the collateral would protect nobody.\n\nSuppose Sloth Bear Co. lends $75,000 to the owner of a food truck, secured by the truck, with a power to sell it on default. The owner dies while $62,000 is still owed. Sloth Bear's manager remembers that death ends an agency, assumes that the power is gone, and lets the family sell the truck.\n\nThe power had survived. By giving it up, Sloth Bear may have only an ordinary claim against an estate with few assets. A receivable of $62,000 that was well secured may now be mostly uncollectible, and it is overstated until a loss is recorded.\n\nThe opposite confusion hurts agents who work for commission. A broker who expects $20,000 from a sale may refuse to leave when dismissed, claiming \"an interest\" in the deal. That is only an interest in being paid. If the broker goes on negotiating, the broker does so without authority and may be personally liable to the buyer.",
           "followups": [
-            "What events end an ordinary agency?",
-            "Can a principal always revoke an ordinary agent?",
-            "Why does death end most agencies?"
+            "What would the dismissed broker be able to recover?",
+            "Does the principal's incapacity end an ordinary agency?",
+            "What promise does an agent make by signing for someone?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.agency-coupled-with-an-interest.card-plain": 1,
-        "reg-agency.agency-coupled-with-an-interest.card-example": 1,
-        "reg-agency.agency-coupled-with-an-interest.card-matters": 1
+        "reg-agency.agency-coupled-with-an-interest.card-example": 2,
+        "reg-agency.agency-coupled-with-an-interest.card-matters": 2,
+        "reg-agency.agency-coupled-with-an-interest.card-detail": 1
       }
     },
     {
@@ -1087,37 +1110,37 @@
       "hash": "9ab303e733e5",
       "answers": [
         {
-          "id": "reg-agency.notice-of-termination.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Firing an agent changes things inside the company. Outside, nobody knows. The supplier who has taken orders from that person for years will go on taking them, and quite reasonably.\n\nSo the company has to undo the impression it created, in proportion to how strong it was. People who dealt with the agent need to be told directly. People who had only heard of the agent can be reached with a public announcement. Until that is done, the former agent can still make deals that the company has to honor.",
-          "followups": [
-            "Is an email enough for actual notice?",
-            "What about people who never knew of the agent?",
-            "Is notice needed when the principal dies?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.notice-of-termination.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. fires its buyer, Jordan, and publishes a notice in the local paper. It writes to no one.\n\n- **Grizzly Lumber** had sold to Jordan for years and did not see the paper. Jordan orders $6,000 of lumber in Kodiak's name and takes it away. Kodiak **owes the $6,000**, because Grizzly was entitled to actual notice.\n- **Panda Tools** knew that Jordan was Kodiak's buyer but had never dealt with Jordan. For Panda, the newspaper notice was enough. Kodiak would **not** be bound by an order that Jordan placed there afterward.",
-          "followups": [
-            "Can Kodiak recover the $6,000 from Jordan?",
-            "What if Grizzly had heard about the firing elsewhere?",
-            "What if Jordan had died instead of being fired?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-agency.notice-of-termination.card-matters.v2",
-          "preset": "card-matters",
-          "text": "A dismissed employee with a grudge and a list of suppliers can run up bills in the company's name, and the company will have to pay them. In theory it can recover the money from the former agent, but by then the goods and the person are often gone.\n\nA few letters on the day of the dismissal would have stopped it. The supplier, who had no way to know what had happened inside the company, is protected, because the company was the only one that could have spoken up.",
+          "id": "reg-agency.notice-of-termination.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Firing an agent ends actual authority at once, but apparent authority lives in the minds of outsiders. It continues until they learn that the agency is over, so the principal has to tell them.\n\nThe kind of notice depends on how strong an impression the principal created:\n\n- **People who dealt with the agent** have the best reason to go on trusting the agent. They need **actual notice**, meaning that the message reaches them directly, such as by a letter or a call.\n- **People who knew of the agency but never dealt with the agent** relied on it less, and the principal may not know who they all are. **Constructive notice**, such as a newspaper announcement, is enough for them, whether or not they read it.\n- **People who never knew of the agency** have no belief to correct, so the principal owes them no notice.\n\n**When no notice is needed.** If the agency ends by operation of law, as when the principal dies, the authority ends immediately, apparent authority included. Notice matters only when the parties themselves end the agency, by revocation, renunciation, or agreement.\n\nOn the exam, match the notice to the third party. A question may say that the principal published an announcement and then ask about a supplier who had sold to the agent for years. The announcement was not enough for that supplier, so the principal is still bound.",
           "followups": [
             "What creates apparent authority in the first place?",
-            "Which kinds of termination need no notice?",
-            "Does revoking authority breach the agent's contract?"
+            "Which events end an agency by operation of law?",
+            "Can a principal owe damages for revoking early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.notice-of-termination.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. fires its buyer, Jordan, and publishes a notice in the local paper. It writes to no one. Jordan then places two orders in Kodiak's name.\n\n1. **Grizzly Lumber, $6,000.** Grizzly had sold to Jordan for years, so it was entitled to **actual notice**. It never saw the paper and never got a letter. Jordan still had apparent authority as far as Grizzly could tell. Kodiak **owes the $6,000**, even though Jordan took the lumber.\n2. **Panda Tools, $2,500.** Panda knew that Jordan was Kodiak's buyer but had never dealt with Jordan. **Constructive notice** was enough, and the newspaper provided it. Kodiak is **not bound**, and Panda's claim is against Jordan.\n\n**Change one fact.** Kodiak phones Grizzly on the day of the dismissal. Grizzly now knows, so it can no longer reasonably believe that Jordan has authority. If it fills the $6,000 order anyway, Kodiak owes nothing.",
+          "followups": [
+            "Can Kodiak recover the $6,000 from Jordan?",
+            "What if Jordan's agency had ended because Kodiak went bankrupt?",
+            "Could Kodiak become bound by keeping Panda's tools?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-agency.notice-of-termination.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Outsiders cannot see a dismissal, and the principal is the only one who can announce it. The rule gives the principal a strong reason to do so, by leaving it with the bill if it does not.\n\nSuppose Grizzly Inc. dismisses a purchasing manager on Friday and disables the manager's email. Nobody tells the vendors. On Monday the former manager picks up $11,000 of tools from a vendor that has filled the manager's orders for five years, signs in Grizzly's name, and disappears.\n\nGrizzly's accounts payable clerk rejects the invoice: \"This person no longer worked here.\" But the vendor had dealt with the manager and got no notice, so the manager still had apparent authority. Grizzly owes the $11,000. Rejecting the invoice understates its liabilities and its loss by $11,000, and it damages a good relationship with a vendor that did nothing wrong.\n\nGrizzly may pursue the former manager for the money, but the tools and the person may both be gone. A short message to each active vendor on Friday would have cost nothing. After it, the vendor would have been the one taking the risk by filling the order.",
+          "followups": [
+            "What notice reaches those who only knew of the agency?",
+            "Would the result differ if the manager had died?",
+            "Which duties did the former manager owe Grizzly while employed?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1125,8 +1148,9 @@
       ],
       "versions": {
         "reg-agency.notice-of-termination.card-plain": 1,
-        "reg-agency.notice-of-termination.card-example": 1,
-        "reg-agency.notice-of-termination.card-matters": 2
+        "reg-agency.notice-of-termination.card-example": 2,
+        "reg-agency.notice-of-termination.card-matters": 3,
+        "reg-agency.notice-of-termination.card-detail": 1
       }
     }
   ]

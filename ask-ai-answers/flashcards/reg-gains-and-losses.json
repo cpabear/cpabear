@@ -6,46 +6,47 @@
       "hash": "64fd8ca40ecf",
       "answers": [
         {
-          "id": "reg-gains-and-losses.amount-realized-with-debt.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The seller walks away with more than cash. A $60,000 debt they would have had to repay is now someone else's problem, and being let off a debt is worth just as much as being handed the money to pay it. So the buyer really gave $210,000 for the land.\n\nThe commission works the other way. That $10,000 went to the broker and never reached the seller, so it comes off. What remains, $200,000, is what the seller truly got, and the profit is whatever that exceeds their $120,000 investment by.",
+          "id": "reg-gains-and-losses.amount-realized-with-debt.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The gain is $80,000 because the seller received more than cash: the buyer also took over a $60,000 debt that the seller would have had to repay.\n\nThe amount realized is everything the seller gets out of the sale, less what it cost to sell:\n\n- **Cash.** $150,000 here.\n- **Property or services received,** at fair market value. There are none in this sale.\n- **Relief from debt.** Being freed from a $60,000 loan is worth as much as being handed $60,000 to pay it off. It counts whether the buyer assumes the debt or only takes the land subject to it.\n- **Selling expenses,** as a subtraction. The $10,000 commission went to the broker and never reached the seller. Legal fees and transfer taxes are treated the same way.\n\nThe debt rule also matches how basis works. Money borrowed to buy land counts in its basis like any other cost. If the loan were then ignored on the sale, the seller would get basis for money that he or she never repaid.\n\nSubtract adjusted basis only after the amount realized is complete. Adjusted basis is cost plus improvements, less any depreciation. Land is not depreciated, so the $120,000 is probably its cost and any improvements.\n\nOn the exam, the mortgage may be mentioned in a separate sentence, as if it were background. Any debt of the seller that leaves with the property belongs in the computation.",
           "followups": [
-            "What if the seller also received property, not just cash?",
-            "Does it matter if the buyer only takes subject to the mortgage?",
-            "How does the assumed mortgage affect the buyer's basis?"
+            "How does the assumed mortgage affect the buyer's basis?",
+            "When is a realized gain not recognized?",
+            "What if the property had been a depreciated building?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.amount-realized-with-debt.card-steps.v1",
+          "id": "reg-gains-and-losses.amount-realized-with-debt.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the cash:** $150,000.\n2. **Add the seller's debt that the buyer takes over:** $150,000 + $60,000 = $210,000.\n3. **Subtract selling expenses to get the amount realized:** $210,000 - $10,000 = $200,000.\n4. **Subtract the adjusted basis:** $200,000 - $120,000 = **$80,000 gain**.\n\nThe usual slip is to skip step 2, since no money changes hands for the mortgage. That gives a gain of only $20,000. A quick check: the seller nets $140,000 in cash and is rid of $60,000 of debt, which is $200,000 of value for land with a $120,000 basis.",
+          "text": "1. **Start with the cash.** The seller received $150,000.\n2. **Add the seller's debt that the buyer takes over.** $150,000 + $60,000 = $210,000. Relief from a debt is part of what the seller got.\n3. **Subtract the selling expenses.** $210,000 - $10,000 = $200,000. This is the **amount realized**.\n4. **Subtract the adjusted basis.** $200,000 - $120,000 = **$80,000 gain**.\n\nCheck it another way. The seller has $150,000 - $10,000 = $140,000 of cash left after the commission and no longer owes $60,000. That is $200,000 of value for land with a $120,000 basis.\n\nThe most common mistake is to skip step 2, because no money changes hands for the mortgage. That gives $150,000 - $10,000 - $120,000 = **$20,000**, which is $60,000 too low. The other common mistake is to subtract the mortgage, as if paying it off were a cost of the sale. That gives an amount realized of $150,000 - $60,000 - $10,000 = $80,000, and a $40,000 loss that never happened.",
           "followups": [
-            "What if the land had been improved for $15,000?",
+            "What if the seller had improved the land for $15,000?",
             "What if the mortgage were larger than the basis?",
-            "Is this gain recognized right away?"
+            "What if the seller also received a truck worth $8,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.amount-realized-with-debt.card-matters.v2",
+          "id": "reg-gains-and-losses.amount-realized-with-debt.card-matters.v3",
           "preset": "card-matters",
-          "text": "Leave out the mortgage and $60,000 of gain vanishes, about $9,000 of tax at 15%, plus interest. Debt counts because loan money already went into basis, so escaping it is like cash. The check is $140,000 after commission, but gain is $80,000.",
+          "text": "Without the debt rule, a seller could turn borrowed money into untaxed profit. An owner could mortgage land for close to its value, spend the cash, and then sell for a small payment plus the loan. If only the payment counted, most of the gain would never be reported.\n\nFollow the mistake in this sale. The seller sees $140,000 of cash after the commission, compares it with the $120,000 basis, and reports a $20,000 gain. The closing statement shows the $60,000 mortgage passing to the buyer, so the IRS can find the error easily. If the land was a long-term investment taxed at 15%, the missing $60,000 of gain means $9,000 of unpaid tax, plus interest.\n\nThere is a planning point as well. The tax is on $80,000 of gain, and it has to be paid from the cash. When the mortgage is large, the cash can be small. A seller who takes $5,000 and hands over a loan of $195,000 has realized as much as one who takes $200,000 with no loan, but has almost nothing in hand to pay the tax. Computing the gain before agreeing on a price avoids that surprise.",
           "followups": [
             "What other selling expenses reduce the amount realized?",
-            "When is a realized gain not recognized?",
-            "How do I decide whether the gain is capital?"
+            "How do I decide whether the gain is capital?",
+            "Does taking the land subject to the loan change anything?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.amount-realized-with-debt.card-plain": 1,
-        "reg-gains-and-losses.amount-realized-with-debt.card-steps": 1,
-        "reg-gains-and-losses.amount-realized-with-debt.card-matters": 2
+        "reg-gains-and-losses.amount-realized-with-debt.card-steps": 2,
+        "reg-gains-and-losses.amount-realized-with-debt.card-matters": 3,
+        "reg-gains-and-losses.amount-realized-with-debt.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "ebfc1af55e95",
       "answers": [
         {
-          "id": "reg-gains-and-losses.capital-asset-classification.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The tax law does not list what is a capital asset. It says everything is, then crosses some things off. What gets crossed off is mostly property tied to earning a living: goods a store sells, the van a plumber works from, a picture sold by the person who painted it. Money from those is closer to pay than to an investment gain.\n\nA family car earns nobody a living, so nothing crosses it off the list. It feels odd to call a car a \"capital asset,\" but the phrase only means it was never removed.",
+          "id": "reg-gains-and-losses.capital-asset-classification.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The personal car is the only one of the four that no exclusion removes, and an asset that is not excluded is a capital asset.\n\nThe law works backward here. It does not list capital assets. It says that everything a taxpayer holds is one, then takes some things out. Most of what it takes out is property tied to earning a living, where the profit is closer to pay than to an investment gain:\n\n- **Inventory,** and other property held for sale to customers.\n- **Accounts and notes receivable** from selling goods or services.\n- **Depreciable property and real property used in a business.** The van is here. Held for more than a year, it is Section 1231 property.\n- **Creative works, patents, and inventions** in the hands of the person who created them.\n- **Supplies** used in a business.\n\nWhat is left is mostly investments and personal belongings: stocks, bonds, digital assets held as investments, land held for investment, a home, furniture, and a car.\n\nTwo points cause trouble. First, the owner decides the answer, not the object. The same painting is excluded for the artist and is a capital asset for a collector. Second, being a capital asset does not make a loss deductible. A gain on the car would be a taxable capital gain, but a loss on it is a personal loss, which is not deductible at all.\n\nOn the exam, ask who holds the asset and what they use it for. Then check the exclusions.",
           "followups": [
-            "Can I deduct a loss on my personal car?",
-            "Are accounts receivable capital assets?",
-            "What category does the work van fall into?"
+            "What rate applies if a collector sells a painting?",
+            "How is a net Section 1231 gain taxed?",
+            "Would a patent bought from its inventor be a capital asset?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.capital-asset-classification.card-example.v1",
+          "id": "reg-gains-and-losses.capital-asset-classification.card-example.v2",
           "preset": "card-example",
-          "text": "Morgan, an artist, paints a landscape with $200 of materials and sells it to Riley for $5,000. Riley hangs it at home for six years, then sells it for $9,000.\n\n- **Morgan** created the painting, so it is not a capital asset in Morgan's hands. The $5,000 - $200 = $4,800 is ordinary income.\n- **Riley** bought it for personal use, and nothing excludes it. The $9,000 - $5,000 = $4,000 is a long-term capital gain.\n\nThe painting is the same. What it is for tax depends on who holds it and why, so always ask about the owner before the object.",
+          "text": "Morgan, an artist, paints a landscape using $200 of materials and sells it to Riley for $5,000. Riley hangs it at home for six years, then sells it for $9,000.\n\n1. **Morgan's sale.** Morgan created the painting, so it is not a capital asset in Morgan's hands. The gain of $5,000 - $200 = **$4,800 is ordinary income**.\n2. **Riley's sale.** Riley bought the painting for personal use, and no exclusion applies. The gain of $9,000 - $5,000 = **$4,000 is a long-term capital gain**. Because art is a collectible, the maximum rate is 28%.\n\n**Change one fact.** Riley owns a gallery and bought the painting to resell. It is now inventory, property held for sale to customers. The same $4,000 is ordinary income, even after six years on the wall.\n\nThe painting never changed. Its creator, a collector, and a dealer each get a different answer because each holds it for a different reason.",
           "followups": [
-            "What rate can apply to Riley's gain on art?",
-            "What if a gallery had bought it to resell?",
-            "Would a patent be treated like the painting?"
+            "What if Riley had sold the painting for $3,000?",
+            "What if Riley had owned it for only ten months?",
+            "How would shares Riley held as an investment be classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.capital-asset-classification.card-matters.v2",
+          "id": "reg-gains-and-losses.capital-asset-classification.card-matters.v3",
           "preset": "card-matters",
-          "text": "The label sets the rate on a gain and the use of a loss. Long-term capital gains get lower rates, so calling inventory capital underpays tax. A net capital loss offsets only $3,000 of ordinary income a year, so calling a work van capital could strand a loss. A personal-car loss is not deductible.",
+          "text": "The label decides the rate on a gain and the use of a loss, so a wrong label changes the tax even when the amount is right.\n\n**A gain mislabeled.** Dana buys and resells building lots as a business and makes $30,000 on lots held for over a year. Dana reports a long-term capital gain. The lots are held for sale to customers, so the profit is ordinary income. In the 32% bracket the tax is $9,600, not the $4,500 that a 15% rate would give. Dana owes $5,100 more, with interest.\n\n**A loss mislabeled.** Dana also sells a delivery van used for three years at a $10,000 loss and treats it as a capital loss. With no capital gains, only $3,000 may be deducted this year. The van is business property, not a capital asset. With no other sales of business property, the full $10,000 is an ordinary loss that Dana could have used at once.\n\nThe mistakes went in opposite directions, and both came from looking at the object. Land sounds like an investment, and a van sounds like an everyday belonging. What Dana did with each one is what counts.",
           "followups": [
             "What is Section 1231 property?",
-            "Why is a personal loss not deductible?",
-            "Is cryptocurrency a capital asset?"
+            "Why is a loss on a personal car not deductible?",
+            "Are digital assets always capital assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.capital-asset-classification.card-plain": 1,
-        "reg-gains-and-losses.capital-asset-classification.card-example": 1,
-        "reg-gains-and-losses.capital-asset-classification.card-matters": 2
+        "reg-gains-and-losses.capital-asset-classification.card-example": 2,
+        "reg-gains-and-losses.capital-asset-classification.card-matters": 3,
+        "reg-gains-and-losses.capital-asset-classification.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "587ee077e6db",
       "answers": [
         {
-          "id": "reg-gains-and-losses.section-1231-property.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some things a business owns are there to be sold, like the shoes on a store's shelves. Others are there to be used, like the store's shelving and the building itself. The second kind, once it has been in use for more than a year, gets its own tax category.\n\nIt is neither ordinary inventory nor an investment, so the law gives it separate treatment when it is sold. The more-than-one-year wait keeps out assets that are bought and quickly resold. Land counts too, even though it is never depreciated, as long as the business uses it.",
+          "id": "reg-gains-and-losses.section-1231-property.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Section 1231 property is what a business **uses** for more than a year, as opposed to what it sells or what an owner holds as an investment.\n\nThree conditions define it:\n\n- **Kind of property.** Depreciable property, such as equipment, vehicles, and buildings, or real property. Land counts although it is never depreciated.\n- **Use.** It must be used in a trade or business. A vacant lot held in the hope that its price will rise is an investment, so it is a capital asset.\n- **Time.** It must be held for more than one year. Exactly one year is not enough.\n\nIt has its own category because it fits neither of the others. It is not a capital asset, since the Code excludes depreciable and real property used in a business. It is not inventory either, since the business is not in the trade of selling it. The law then gives its gains and losses their own treatment, which is covered with the netting rules.\n\nA machine sold after eight months is not a capital asset and is not Section 1231 property. With nowhere else to go, its gain or loss is ordinary.\n\nAn exam question may describe one kind of object in different roles. A truck on a dealer's lot is inventory. The same truck making deliveries for a store is Section 1231 property after a year. A truck a family drives is a capital asset. Look for the use first, then the time.",
           "followups": [
-            "How is a gain on this property taxed?",
-            "What if equipment is sold after eight months?",
-            "Is land held as an investment in this category?"
+            "How is a net gain on this property taxed?",
+            "Which other assets are excluded from capital assets?",
+            "When does the holding period begin?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.section-1231-property.card-example.v2",
+          "id": "reg-gains-and-losses.section-1231-property.card-example.v3",
           "preset": "card-example",
-          "text": "| Property Polar Inc. sells | What it is |\n|---|---|\n| Forklift used three years | Section 1231 |\n| Land under its warehouse, five years | Section 1231 |\n| Forklift used four months | Not 1231: held one year or less |\n| Goods for resale | Inventory: ordinary income |\n| Vacant investment lot | Capital asset |\n\nThe two forklifts differ only in how long Polar held them.",
+          "text": "Polar Inc. distributes frozen food from its own warehouse. It sells five things this year:\n\n| Property | Use and time held | What it is |\n|---|---|---|\n| Forklift A | Moved goods for three years | Section 1231 |\n| Land under the warehouse | Used in the business for five years | Section 1231 |\n| Forklift B | Moved goods for four months | Ordinary: held one year or less |\n| Frozen food | Held for sale to customers | Inventory: ordinary income |\n| Vacant lot | Held for six years as an investment | Capital asset |\n\nThe two forklifts do the same work and differ only in time. The two pieces of land differ only in use.\n\n**Change one fact.** For the last three years, Polar has parked its delivery trucks on the vacant lot. The lot is now real property used in the business and held for more than a year, so it is Section 1231 property, not a capital asset. Nothing about the land itself is different.",
           "followups": [
-            "What if Polar rented out the vacant lot?",
-            "How are the Section 1231 results netted?",
-            "Does the holding period count the day of purchase?"
+            "How are the Section 1231 results combined for the year?",
+            "What if Polar had kept Forklift B for 13 months?",
+            "What does a corporation do with a capital loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.section-1231-property.card-matters.v2",
+          "id": "reg-gains-and-losses.section-1231-property.card-matters.v3",
           "preset": "card-matters",
-          "text": "A sole proprietor selling business land at a $60,000 loss, with no capital gains, can deduct it all against other income as Section 1231 property. Mislabeled as capital, it yields $3,000 a year. A machine must be held more than one year to qualify, though gain up to its depreciation is still ordinary income.",
+          "text": "Businesses have to replace worn-out and outgrown property, and the category exists so that selling it is not taxed as harshly as selling inventory, or limited as tightly as selling an investment. Putting an asset in the wrong category loses that.\n\nSuppose Sam, a sole proprietor, sells land that the shop used for ten years and takes a $60,000 loss. Sam has no capital gains and is in the 24% bracket.\n\n- **As Section 1231 property,** the whole $60,000 is an ordinary loss this year. It saves $60,000 × 24% = $14,400.\n- **As a capital asset,** only $3,000 is deductible this year, which saves $720. The rest takes another 19 years to use at the same pace.\n\nSam thinks of land as an investment and reports a capital loss. The money that could have paid for a new location stays with the government, and nothing on the return looks wrong.\n\nThe time requirement can go wrong too. A machine sold after 11 months at a gain does not qualify. If Sam reports that gain at long-term rates, the tax is too low, and the purchase date on the depreciation schedule shows it.",
           "followups": [
-            "What happens when gains and losses are both present?",
-            "Do depreciation deductions affect the character of gain?",
-            "Are business supplies in this category?"
+            "What is a net Section 1231 loss?",
+            "How does depreciation affect gain on a machine?",
+            "Are supplies and receivables in this category?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.section-1231-property.card-plain": 1,
-        "reg-gains-and-losses.section-1231-property.card-example": 2,
-        "reg-gains-and-losses.section-1231-property.card-matters": 2
+        "reg-gains-and-losses.section-1231-property.card-example": 3,
+        "reg-gains-and-losses.section-1231-property.card-matters": 3,
+        "reg-gains-and-losses.section-1231-property.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "4ce05bcd2951",
       "answers": [
         {
-          "id": "reg-gains-and-losses.section-1231-character.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Heads you win, tails you win. Put all of the year's sales of long-held business property together. If the total is a profit, it is taxed at the lower rates meant for long-term investments. If it is a loss, it is deducted like any other business cost, with no yearly cap.\n\nMost taxpayers get only one of those benefits. Investors get the low rate on gains but a tight limit on losses, and a store's profits get neither. Here the owner gets the better treatment whichever way the year turns out.",
+          "id": "reg-gains-and-losses.section-1231-character.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The owner gets the better treatment whichever way the year turns out: long-term capital gain rates on a net gain, and a full ordinary deduction for a net loss.\n\nThe rule works on the **year's total**, not on each sale. Combine all the gains and losses on Section 1231 property first. Then look at the sign:\n\n- **Net gain.** It joins the year's long-term capital gains. For an individual, that means the lower rates. It also means that capital losses can offset it.\n- **Net loss.** It is ordinary, so it reduces wages, interest, or business income without the $3,000 limit on capital losses.\n\nCompare the other categories. An investor gets low rates on gains but a tight limit on losses. A store gets a full deduction for losses on inventory but pays ordinary rates on the profit. Business property gets the good half of each.\n\nSome of the gain may not reach this rule. When depreciated equipment is sold at a gain, the part that comes from depreciation is generally ordinary income under recapture rules, which TCP tests. Only what is left goes into the netting. Net Section 1231 losses from the previous five years can also turn a gain ordinary.\n\nThe usual error is to classify sale by sale, calling each gain long-term and each loss ordinary. That takes both benefits in the same year, and the law allows only one, based on the net result.",
           "followups": [
-            "Which property counts in this netting?",
-            "Why did Congress give business property this treatment?",
-            "What about gain that comes from depreciation?"
+            "Which property goes into this netting?",
+            "Does a corporation benefit from the capital gain treatment?",
+            "How does a capital loss offset the net gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.section-1231-character.card-example.v1",
+          "id": "reg-gains-and-losses.section-1231-character.card-example.v2",
           "preset": "card-example",
-          "text": "Dana, a sole proprietor, sells two lots that the business has used for several years, one at a $50,000 gain and the other at a $20,000 loss. Assume no net Section 1231 losses in earlier years.\n\nThe two are netted first: $50,000 - $20,000 = $30,000. That **net gain** is taxed as a long-term capital gain.\n\nNow swap the numbers: a $20,000 gain and a $50,000 loss. The **net loss** of $30,000 is an ordinary loss, and Dana can deduct all of it against other income this year. As a capital loss, with no capital gains to absorb it, only $3,000 would be deductible now.",
+          "text": "Dana, a sole proprietor in the 24% bracket, sells two lots that the business used for several years. One brings a $50,000 gain and the other a $20,000 loss. Dana had no net Section 1231 losses in earlier years.\n\n1. **Net the two sales.** $50,000 - $20,000 = $30,000 net gain.\n2. **Find the character.** A net gain is taxed as a long-term capital gain.\n3. **Tax it.** At a 15% rate, the tax is $30,000 × 15% = **$4,500**. As ordinary income it would be $7,200.\n\n**Change one fact.** Swap the numbers, so the gain is $20,000 and the loss is $50,000. The net result is a **$30,000 loss**. It is an ordinary loss, so Dana deducts all of it against other income this year and saves $30,000 × 24% = $7,200.\n\nIf these had been investment lots, the second case would leave a $30,000 capital loss. With no other capital gains, Dana could deduct only $3,000 this year.",
           "followups": [
-            "What if one lot had been held for investment?",
-            "Does this apply to a corporation as well?",
-            "What if Dana had sold equipment instead of land?"
+            "What if one lot had been held as an investment?",
+            "What if Dana had sold depreciated equipment instead?",
+            "What if one lot had been used for only eight months?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.section-1231-character.card-matters.v1",
+          "id": "reg-gains-and-losses.section-1231-character.card-matters.v2",
           "preset": "card-matters",
-          "text": "A $30,000 net loss treated as ordinary saves a taxpayer in the 24% bracket $7,200 this year. Reported by mistake as a capital loss, with no gains to offset, it would save $720 this year and take ten years to use up. That can decide whether a struggling owner has cash to replace what was sold.\n\nThe netting itself is the other place people slip. Gains and losses are combined for the year before anyone asks about character. A taxpayer who calls the gain long-term and the loss ordinary, sale by sale, takes both benefits at once, which the rule does not allow.",
+          "text": "The treatment encourages owners to replace business property when it makes sense, without fearing that a loss will be stuck or a gain heavily taxed. That only works if the return shows the right character.\n\nSuppose Kai's repair shop sells its old building and land at a net loss of $30,000 in a hard year. Kai is in the 24% bracket and has no capital gains.\n\n- **Reported correctly,** the loss is ordinary. It saves $7,200 now, when Kai needs cash to move to a cheaper place.\n- **Reported as a capital loss,** it saves $3,000 × 24% = $720 this year. The rest carries forward, and using it all takes ten years.\n\nThe $6,480 difference this year may decide whether the shop reopens.\n\nThe netting step protects the government in turn. Suppose Kai had a $50,000 gain on one property and a $20,000 loss on another, and reported the gain at 15% and the loss against ordinary income at 24%. The tax would be $7,500 - $4,800 = $2,700. The correct tax on the $30,000 net gain is $4,500. Kai would owe the $1,800 difference with interest.",
           "followups": [
-            "What is the $3,000 limit on capital losses?",
-            "Is inventory included in the netting?",
-            "How long must business property be held?"
+            "What is the yearly limit on deducting capital losses?",
+            "How long must business property be held to qualify?",
+            "What happens to gain that comes from depreciation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.section-1231-character.card-plain": 1,
-        "reg-gains-and-losses.section-1231-character.card-example": 1,
-        "reg-gains-and-losses.section-1231-character.card-matters": 1
+        "reg-gains-and-losses.section-1231-character.card-example": 2,
+        "reg-gains-and-losses.section-1231-character.card-matters": 2,
+        "reg-gains-and-losses.section-1231-character.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "aeb5ef0feeb6",
       "answers": [
         {
-          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A loan to a friend is not your business, so if it can never be collected, it is a short-term capital loss, however old. You must wait until nothing at all can be recovered, and you must have put money in. Unpaid fees you never reported as income don't count.",
+          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The loss is a short-term capital loss because the Code sets the character directly for a nonbusiness debt. A loan of ten years gives the same answer as a loan of ten months.\n\nThree conditions come before any deduction:\n\n- **A real debt.** There must be a true obligation to repay and a real expectation of repayment. A note, interest, and a repayment schedule help to show it. Money that nobody expected back is a gift, and a gift gives no deduction.\n- **Basis.** The lender must have put in money that was already taxed. A cash-method taxpayer who was never paid wages, rent, or fees never reported them as income, so there is nothing to deduct.\n- **Complete worthlessness.** The deduction belongs to the year in which nothing more can be recovered. If the friend may still pay 20 cents on the dollar, wait.\n\nA **business** bad debt, such as a store's uncollectible receivable, differs in two ways. It is an ordinary loss, and it can be deducted when only part of it is worthless. The difference is why the loan was made: in the course of a business, or outside one.\n\nBeing short-term has some value. The loss goes into the short-term group and offsets short-term gains first, which are taxed at ordinary rates. Being capital has a cost. Beyond capital gains, only $3,000 a year is deductible.\n\nTempting wrong answers are \"long-term,\" because the loan is old, and \"ordinary,\" because the lender lost cash.",
           "followups": [
-            "What makes a loan to a friend a real debt?",
-            "How much of the loss can I deduct each year?",
-            "When is a bad debt a business bad debt?"
+            "How long can the unused loss be carried forward?",
+            "Which gains does a net short-term loss offset first?",
+            "What if a business lends money to a customer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-example.v1",
+          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-example.v2",
           "preset": "card-example",
-          "text": "In Year 1, Alex lends $12,000 to a friend under a signed note with interest. In Year 3, the friend stops paying, but Alex still expects to recover about half. In Year 4, the friend goes through bankruptcy and nothing will ever be paid.\n\n- **Year 3:** no deduction. A nonbusiness debt that is only partly worthless gives none.\n- **Year 4:** a **$12,000 short-term capital loss**, though the loan is three years old.\n\nIf Alex also has a $5,000 capital gain in Year 4, the loss absorbs it, leaving $7,000. Alex deducts $3,000 of that against other income and carries $4,000 forward.",
+          "text": "In Year 1, Alex lends $12,000 to a friend under a signed note with interest. In Year 3, the friend stops paying, but Alex still expects to recover about half. In Year 4, the friend goes through bankruptcy, and nothing will ever be paid.\n\n1. **Year 3.** The debt is only partly worthless. A nonbusiness debt gives no deduction until it is wholly worthless, so Alex deducts **nothing**.\n2. **Year 4.** The debt is worthless. Alex has a **$12,000 short-term capital loss**, although the loan is three years old.\n3. **Using it.** Alex has a $5,000 capital gain in Year 4. The loss absorbs it: $12,000 - $5,000 = $7,000 left. Alex deducts $3,000 against other income and carries forward $4,000.\n\n**Change one fact.** Alex runs a supply business, and the $12,000 is a customer's unpaid bill that the business had already reported as income. That is a business bad debt. The half that is written off as uncollectible in Year 3 is deductible that year, and the whole loss is ordinary, with no $3,000 limit.",
           "followups": [
-            "What if there had been no written note?",
+            "What if there had been no note and no interest?",
             "What character does the $4,000 carryforward have?",
-            "How would a supplier's uncollected receivable differ?"
+            "What if Alex were married and filing separately?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-matters.v2",
+          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-matters.v3",
           "preset": "card-matters",
-          "text": "Many people lend to family or friends on a handshake and learn at tax time that they cannot deduct the loss. If there was no real obligation to repay, the IRS sees a gift, and the lender gets nothing. A signed note, a repayment schedule, and some effort to collect are what turn a sad story into a deduction.\n\nEven a good claim is slow. With no capital gains, a $20,000 loss is used $3,000 at a time, so it takes seven years. A lender who calls it an ordinary loss, or claims it before the debt is wholly worthless, will have the deduction taken back.",
+          "text": "Without strict conditions, any gift to a relative could be called a loan at tax time. The rules protect against that, and they also hurt honest lenders who did not keep records.\n\nSuppose Riley hands a cousin $20,000 with a handshake. Two years later the cousin is bankrupt. Riley has no note, no schedule, and never asked for a payment. The IRS sees a gift, and Riley deducts nothing. With a signed note and some effort to collect, Riley would have had a $20,000 short-term capital loss.\n\nEven a good claim is slow. With no capital gains, Riley would use $3,000 a year, so the $20,000 would take seven years. If Riley has $20,000 of capital gains, the whole loss is used at once. That is a reason to look at investments with gains in the year a loan goes bad.\n\nTwo shortcuts lead to a bill later. Calling the loss ordinary deducts all $20,000 in one year. In a 22% bracket that saves $4,400, when the correct first-year saving was $660. Claiming the loss while the cousin still might pay something puts it in the wrong year, and it is denied entirely.",
           "followups": [
-            "Do short-term losses offset long-term gains?",
-            "Can unpaid wages be a bad debt?",
-            "Does a business bad debt face the $3,000 limit?"
+            "Can unpaid wages ever be a bad debt?",
+            "When is a bad debt a business bad debt?",
+            "Does the loss offset long-term gains too?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "reg-gains-and-losses.nonbusiness-bad-debt.card-plain": 2,
-        "reg-gains-and-losses.nonbusiness-bad-debt.card-example": 1,
-        "reg-gains-and-losses.nonbusiness-bad-debt.card-matters": 2
+        "reg-gains-and-losses.nonbusiness-bad-debt.card-example": 2,
+        "reg-gains-and-losses.nonbusiness-bad-debt.card-matters": 3,
+        "reg-gains-and-losses.nonbusiness-bad-debt.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "8112172f4345",
       "answers": [
         {
-          "id": "reg-gains-and-losses.one-year-holding-period.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The day you buy something does not count, but the day you sell it does. So stock bought on June 10 has its first day on June 11, and June 10 of the next year is the last day of exactly one year.\n\nExactly one year is not enough. The law wants *more* than one year, so the sale has to wait until June 11 at the earliest. An easy way to remember it: the calendar date of the sale must be later than the calendar date of the purchase, one year on.",
+          "id": "reg-gains-and-losses.one-year-holding-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The gain or loss is short-term because the stock was held for exactly one year, and long-term treatment requires more than one year.\n\nCount it in two steps:\n\n- **The day of purchase does not count.** The first day of holding is June 11, Year 1.\n- **The day of sale does count.** June 10, Year 2, is the last day. June 11 through the next June 10 is exactly one year.\n\nOne more day would have changed the result. A quick check for any pair of dates is to add one year to the purchase date. A sale on that date or earlier is short-term. A sale on any later date is long-term.\n\nThe same count applies to losses. A long-term loss and a short-term loss go into different groups when gains and losses are netted.\n\nSome property does not start its own count:\n\n- **Gifts.** The donor's time is added when the recipient uses the donor's basis.\n- **Wash sales.** The time the old shares were held is added to the replacement shares.\n- **Inherited property.** It is always long-term, even if it is sold the week after the death.\n- **Worthless securities.** They are treated as sold on the last day of the tax year, which can make a loss long-term.\n\nAn exam question may use exact anniversaries on purpose. If both dates have the same day and month, one year apart, the answer is short-term.",
           "followups": [
             "How are short-term gains taxed?",
-            "What is the holding period for inherited stock?",
-            "When does a prior owner's time count as mine?"
+            "When does a recipient use the donor's basis?",
+            "Does the same test apply to business equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.one-year-holding-period.card-example.v1",
+          "id": "reg-gains-and-losses.one-year-holding-period.card-example.v2",
           "preset": "card-example",
-          "text": "Ben buys Kodiak Co. stock on March 3, Year 1. Day one is March 4.\n\n- **Sold March 3, Year 2:** held exactly one year, so the gain or loss is **short-term**.\n- **Sold March 4, Year 2:** held one year and a day, so it is **long-term**.\n\nThe same count works for losses. If Ben's shares had come as a gift from a parent and Ben used the parent's basis for the sale, the parent's time would be added, and the March 3 sale could easily be long-term.",
+          "text": "Ben buys 100 shares of Kodiak Co. on March 3, Year 1, for $8,000. The shares are worth $9,500 in March of Year 2.\n\n1. **Start the count.** Day one is March 4, Year 1.\n2. **Sale on March 3, Year 2.** The shares were held for exactly one year. The $1,500 gain is **short-term**.\n3. **Sale on March 4, Year 2.** The shares were held for one year and a day. The $1,500 gain is **long-term**.\n\n**Change one fact.** Ben did not buy the shares. A parent bought them two years earlier and gave them to Ben on March 3, Year 1. Ben uses the parent's basis, so the parent's two years are added to Ben's one. The sale on March 3, Year 2, is now **long-term**.\n\nIf Ben had inherited the shares on March 3, Year 1, even a sale the next month would be long-term. No counting is needed for inherited property.",
           "followups": [
-            "What if Ben had inherited the shares?",
-            "Does a wash sale restart the count?",
+            "What if Ben sold on March 3 at a loss?",
+            "Does a wash sale restart Ben's holding period?",
             "How do short-term and long-term results net together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.one-year-holding-period.card-matters.v1",
+          "id": "reg-gains-and-losses.one-year-holding-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "One day can move a gain from ordinary rates to the lower long-term rates. Suppose the June 10 sale brings a $40,000 gain to an investor in the 32% bracket whose long-term rate is 15%. Sold that day, the tax is $12,800. Sold on June 11 at the same price, it is $6,000. Counting the purchase date as day one costs $6,800.\n\nA preparer who makes the same miscount in the client's favor reports a short-term gain as long-term. The purchase and sale dates are on the return, so the error is easy for the IRS to spot, and the client owes the difference with interest.",
+          "text": "The line is meant to separate investing from quick trading, and it has to fall somewhere. Because it falls on one exact day, a single day can be expensive.\n\nSuppose the June 10 sale brings a $40,000 gain. The investor is in the 32% bracket for ordinary income and has a 15% rate on long-term gains.\n\n- **Sold June 10, Year 2:** $40,000 × 32% = $12,800.\n- **Sold June 11, Year 2,** at the same price: $40,000 × 15% = $6,000.\n\nAn investor who counts the purchase date as day one sells a day too soon and pays $6,800 more. No one can undo it, because the sale date is fixed.\n\nThe same miscount on a return goes the other way. A preparer calls the June 10 sale long-term and reports $6,000 of tax. Both dates are on Form 8949, so the IRS can see the error, and the client owes $6,800 plus interest.\n\nWaiting is not always right, of course. If the price is falling, one more day may cost more than the tax it saves. But the investor should make that choice knowing what the day is worth.",
           "followups": [
             "What are the maximum rates on long-term gains?",
-            "Does this one-year test apply to business equipment?",
-            "Does the holding period matter for a C corporation?"
+            "Does the holding period matter for a C corporation?",
+            "When does the period begin for a coin received in a swap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.one-year-holding-period.card-plain": 1,
-        "reg-gains-and-losses.one-year-holding-period.card-example": 1,
-        "reg-gains-and-losses.one-year-holding-period.card-matters": 1
+        "reg-gains-and-losses.one-year-holding-period.card-example": 2,
+        "reg-gains-and-losses.one-year-holding-period.card-matters": 2,
+        "reg-gains-and-losses.one-year-holding-period.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "36f0edd79527",
       "answers": [
         {
-          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The test is whether you gave the asset up and got something else for it. Sell a coin, trade it for a different coin, or hand it over for a sofa, and you have cashed in on whatever it gained or lost while you had it. It makes no difference that no dollars showed up.\n\nBuying a coin only turns cash into an asset. Holding it changes nothing, however much the price moves. And sending it from your exchange account to your own wallet is like moving a coat from one closet to another: you still own the same thing.",
+          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Swapping and spending are taxable because each one gives up the asset and gets something else for it. That is a disposition, and whatever the asset gained or lost since purchase is recognized then.\n\nGo through the events with one question: does the owner still have the same asset afterward?\n\n- **Buying with dollars.** Nothing was given up except cash. The cost, including fees, becomes the basis.\n- **Holding.** The price may move a great deal, but nothing is realized until there is a disposition.\n- **Moving between your own wallets or accounts.** The owner is the same, and so is the asset. Its basis and holding period go with it.\n- **Swapping one digital asset for another.** The old asset is gone. Gain or loss is the value received less the old asset's basis.\n- **Spending.** The asset is gone, and the goods or services received set the amount realized.\n\nThe lack of cash does not matter. For federal tax purposes a digital asset is property, not currency, so a swap is like trading a painting for a boat.\n\nSome people expect a swap of coins to be tax-free as a like-kind exchange. That rule covers only real property.\n\nReceiving a digital asset is a separate matter. If it is pay for services, or a mining or staking reward, its value when received is ordinary income, and that amount becomes its basis.",
           "followups": [
-            "Is receiving crypto as pay taxable?",
-            "What is my basis in the coin I swapped into?",
-            "Where are these transactions reported?"
+            "How are these transactions reported on the return?",
+            "What do brokers report to the IRS?",
+            "When is an NFT taxed as a collectible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-example.v1",
+          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-example.v2",
           "preset": "card-example",
-          "text": "Kai buys 2 units of Coin A as an investment for $6,000, a basis of $3,000 each. Over the next eight months:\n\n1. Kai moves both units to a personal wallet. **Nothing to report:** Kai still owns them.\n2. Coin A climbs to $5,000 a unit. **Nothing to report** while Kai only holds it.\n3. Kai swaps 1 unit for Coin B worth $5,000. **Taxable:** $5,000 - $3,000 = $2,000, a short-term gain after eight months.\n\nKai received no cash, yet owes tax on $2,000. The new Coin B has a $5,000 basis, and its own holding period starts the day after the swap.",
+          "text": "Kai buys 2 units of Coin A as an investment for $6,000, so each unit has a basis of $3,000. Over the next eight months:\n\n1. **Kai moves both units to a personal wallet.** Not taxable. Kai still owns the same two units, each with a $3,000 basis.\n2. **Coin A climbs to $5,000 a unit.** Not taxable while Kai only holds it.\n3. **Kai swaps 1 unit for Coin B worth $5,000.** Taxable. The gain is $5,000 - $3,000 = **$2,000**, and it is short-term after eight months.\n\nKai received no cash but owes tax on $2,000. Coin B now has a basis of $5,000. Its holding period begins the day after the swap.\n\n**Change one fact.** Kai uses that unit to pay $5,000 for a vacation instead. The result is the same **$2,000** short-term gain. What Kai received is a trip, not a coin, but the unit of Coin A was still given up at a value of $5,000.",
           "followups": [
             "What if Kai later sells Coin B for $4,000?",
             "What if Kai had waited 13 months to swap?",
-            "Why doesn't like-kind exchange treatment apply?"
+            "What would Kai report for coins received as pay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-matters.v2",
+          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-matters.v3",
           "preset": "card-matters",
-          "text": "A swap can create tax with no cash to pay it: a $20,000 gain is taxed even if the new token then collapses but is still held. Reporting a move between your own wallets as a sale taxes a gain that never happened. Brokers report sales, so omitted swaps get noticed.",
+          "text": "If only sales for dollars were taxed, an investor could move from one coin to the next for years, take profits each time, and never report any of them. Treating each swap as a sale prevents that, but it can create tax with no cash to pay it.\n\nSuppose Dana swaps a coin with a $10,000 basis for a new token worth $30,000 in October. The $20,000 gain is taxable for that year. By April the token is worth $2,000. In a 24% bracket, Dana owes $4,800 on a short-term gain and holds an asset worth less than the tax. The drop gives no loss until Dana sells the token, and if the sale happens in the next year, the loss belongs to that year.\n\nMistakes run the other way as well. Someone who reports a move to a personal wallet as a sale pays tax on a gain that was never realized.\n\nLeaving swaps off the return is risky. Brokers report sales to the IRS on Form 1099-DA, and Form 1040 asks every filer about digital assets. A careful investor keeps the date, the value, and the basis for each swap as it happens.",
           "followups": [
-            "What does Form 1099-DA report?",
-            "Can a loss on crypto offset gains on stock?",
-            "Does the wash sale rule apply to crypto?"
+            "Does the wash sale rule apply to digital assets?",
+            "Can a loss on a token offset gains on stock?",
+            "Where is each sale reported on the return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.taxable-digital-asset-events.card-plain": 1,
-        "reg-gains-and-losses.taxable-digital-asset-events.card-example": 1,
-        "reg-gains-and-losses.taxable-digital-asset-events.card-matters": 2
+        "reg-gains-and-losses.taxable-digital-asset-events.card-example": 2,
+        "reg-gains-and-losses.taxable-digital-asset-events.card-matters": 3,
+        "reg-gains-and-losses.taxable-digital-asset-events.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "a0827983e806",
       "answers": [
         {
-          "id": "reg-gains-and-losses.spending-a-digital-asset.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two things happened at the checkout, though it felt like one. The buyer sold crypto that had grown from $3,000 to $4,200, and then used the proceeds to buy a laptop. The laptop part is ordinary shopping. The first part is a sale, and it made a profit.\n\nDollars do not work this way, since spending a dollar never produces a gain. But the tax law treats crypto as property, like a share of stock. Paying with it is like handing the store some stock: the store may be happy to take it, but you have still parted with an investment.",
+          "id": "reg-gains-and-losses.spending-a-digital-asset.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The buyer reports a $1,200 gain because the purchase was really two transactions: a sale of crypto for $4,200 of value, and the purchase of a laptop.\n\nSpending dollars never produces a gain, since a dollar is the unit that everything else is measured in. Crypto is different. The tax law treats it as **property**, so paying with it is like paying with shares of stock. The store may accept them gladly, but the buyer has still given up an investment.\n\nEach part of the answer comes from a separate rule:\n\n- **Amount.** The amount realized is the fair market value of what was received, $4,200. The basis is the $3,000 paid for the crypto, including any fees.\n- **Kind.** The crypto was held as an investment, so it is a capital asset and the gain is capital. What was bought with it does not matter.\n- **Time.** Two years is more than one year, so the gain is long-term.\n\nThe laptop itself is ordinary shopping. Its basis is $4,200, its value when bought. If it is for personal use, its cost is not deductible.\n\nThe rule works for losses too. If the crypto had cost $5,000, spending it would produce an $800 capital loss, because it was held as an investment.\n\nThe exam's wrong choices are $0, because no crypto was \"sold,\" and $4,200, which ignores the basis.",
           "followups": [
-            "What if the crypto had fallen in value?",
-            "What is the laptop's basis?",
-            "What does the store report when it accepts crypto?"
+            "What other uses of a digital asset are taxable?",
+            "What rate applies to the long-term gain?",
+            "What if the crypto had been earned as wages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.spending-a-digital-asset.card-steps.v1",
+          "id": "reg-gains-and-losses.spending-a-digital-asset.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the amount realized.** It is the value of what the buyer got, the laptop: $4,200.\n2. **Find the basis of the crypto given up.** It is what was paid for it: $3,000.\n3. **Subtract:** $4,200 - $3,000 = **$1,200 gain**.\n4. **Find the character.** The crypto was held as an investment, so the gain is capital. Two years is more than one year, so it is **long-term**.\n\nThe usual slip is to report nothing, because the transaction looks like a purchase. The opposite slip is to report all $4,200 as income, which forgets that $3,000 of it was the buyer's own money coming back.",
+          "text": "1. **Find the amount realized.** The buyer received a laptop worth $4,200, so that is the amount. No cash is needed.\n2. **Find the basis of the crypto given up.** It is what the buyer paid: $3,000.\n3. **Subtract.** $4,200 - $3,000 = **$1,200 gain**.\n4. **Decide capital or ordinary.** The crypto was held as an investment, so it is a capital asset, and the gain is capital.\n5. **Decide short-term or long-term.** Two years is more than one year, so the gain is **long-term**.\n\nIf the buyer had spent only part of a holding, step 2 would use only the basis of the units spent. With 3 units bought for $9,000, spending 1 unit uses $9,000 ÷ 3 = $3,000 of basis.\n\nThe most common mistake is to report **$0**, because the transaction looks like a purchase. The opposite one is to report the whole **$4,200** as income. That taxes $3,000 of the buyer's own money, which was already taxed before it went into the crypto.",
           "followups": [
             "What if the crypto had been held for ten months?",
-            "How are transaction fees handled in this computation?",
+            "What if the crypto were worth only $2,500 when spent?",
             "Which form is this sale reported on?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.spending-a-digital-asset.card-matters.v1",
+          "id": "reg-gains-and-losses.spending-a-digital-asset.card-matters.v2",
           "preset": "card-matters",
-          "text": "People who use crypto as spending money can rack up dozens of taxable sales a year without knowing it. Each one needs a date, a value, and a basis, and rebuilding those from old wallet records in April is miserable work.\n\nThe cost is also easy to miss at the store. At a 15% rate, the $1,200 gain adds $180 of tax, so the $4,200 laptop really costs $4,380. Skipping it is not safe: Form 1040 asks whether the taxpayer disposed of any digital asset, so leaving out the gain while answering \"no\" puts two wrong statements on one return.",
+          "text": "Treating crypto as property keeps investors from escaping tax by spending a gain instead of cashing it in. The price of that rule is that every payment becomes a sale to report.\n\nFor one laptop the cost is modest. At a 15% rate, the $1,200 gain adds $180 of tax, so the laptop really costs $4,380.\n\nThe burden grows with use. Suppose Sam pays for coffee, groceries, and tickets with crypto 150 times in a year. Each payment is a separate disposition with its own date, value, and basis. Sam finds this out in April and has to rebuild all 150 from wallet records. Many people give up and report nothing.\n\nThat is a poor choice. Form 1040 asks every filer whether they disposed of a digital asset during the year. If Sam answers \"no,\" the return contains a false statement as well as missing gains. If a platform reported the sales, the IRS has its own list to compare.\n\nSomeone who wants to spend crypto can avoid most of the trouble by using software that records each payment, or by selling once and spending the dollars. That is one sale to report, not 150.",
           "followups": [
-            "How do I know which units I spent?",
+            "What do brokers report on Form 1099-DA?",
             "Is moving crypto to my own wallet a disposition?",
-            "When is an NFT taxed as a collectible?"
+            "How is the basis of my crypto tracked?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.spending-a-digital-asset.card-plain": 1,
-        "reg-gains-and-losses.spending-a-digital-asset.card-steps": 1,
-        "reg-gains-and-losses.spending-a-digital-asset.card-matters": 1
+        "reg-gains-and-losses.spending-a-digital-asset.card-steps": 2,
+        "reg-gains-and-losses.spending-a-digital-asset.card-matters": 2,
+        "reg-gains-and-losses.spending-a-digital-asset.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "378b93c42be9",
       "answers": [
         {
-          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "With stock, selling at a loss and jumping right back in does not count: the tax law says you never really left, and it holds the loss back. That rule was written for stock and securities, by name.\n\nBitcoin is neither. For tax it is property, more like a gold bar than a share in a company. Since the rule does not mention that kind of property, it does not apply, and the ordinary rule does: a sale is a sale, and the loss counts when it happens, even if you own bitcoin again two days later.",
-          "followups": [
-            "What is my basis in the repurchased bitcoin?",
-            "Which digital assets could count as securities?",
-            "How much of the loss can I use this year?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-example.v1",
-          "preset": "card-example",
-          "text": "Mira buys bitcoin as an investment for $50,000, sells it all for $38,000, and buys the same amount back the next day for $38,500.\n\n- **Loss:** $50,000 - $38,000 = **$12,000**, recognized now.\n- **Basis in the new bitcoin:** its cost, $38,500, with nothing added.\n- **Holding period:** starts over the day after the repurchase.\n\nHad this been Polar Inc. stock, the $12,000 loss would be disallowed and added to the new shares: $38,500 + $12,000 = $50,500. The old holding period would carry over too.",
-          "followups": [
-            "What if Mira sells the new bitcoin for $45,000?",
-            "How does Mira's loss net against stock gains?",
-            "Would swapping bitcoin for another coin trigger a loss?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-matters.v2",
-          "preset": "card-matters",
-          "text": "An investor who wrongly applies the stock rule leaves a real loss off the return. A $12,000 loss could cancel $12,000 of other gains this year. A token that is itself a security does fall under the wash sale rule, and current law could change.",
+          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The loss is allowed because the wash sale rule names stock and securities, and bitcoin is neither.\n\nThe rule disallows a loss when the seller buys substantially identical **stock or securities** within 30 days before or after the sale. Its reason, that the investor never really gave up the position, would fit bitcoin just as well. But a tax rule reaches only what it covers. For federal tax purposes bitcoin is property, closer to a gold bar than to a share in a company.\n\nSo the ordinary rules apply to each step:\n\n- **The sale.** Gain or loss is recognized in full. If the bitcoin was an investment, the loss is a capital loss, with the usual netting and the $3,000 yearly limit.\n- **The repurchase.** It is a new purchase. The basis is the new cost, with nothing added.\n- **The holding period.** It starts over the day after the repurchase.\n\nTwo limits matter. \"Digital asset\" is a broad term, and some tokens may be securities. For those, the wash sale rule applies. And this is the result under **current law**, which Congress could change.\n\nThe exam's distractors carry the stock treatment over: a loss disallowed, or a loss added to the basis of the new bitcoin. Before you apply the 61-day window to any question, check what was sold. If it is not stock or a security, stop there.",
           "followups": [
             "How does the wash sale rule work for stock?",
+            "Which gains can this capital loss offset?",
+            "Do options to buy a stock trigger the rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-example.v2",
+          "preset": "card-example",
+          "text": "Mira buys bitcoin as an investment for $50,000. Later Mira sells all of it for $38,000 and buys the same amount back the next day for $38,500.\n\n1. **Does the wash sale rule apply?** No. Bitcoin is not stock or a security.\n2. **Loss recognized now:** $50,000 - $38,000 = **$12,000**.\n3. **Basis in the new bitcoin:** its cost, **$38,500**.\n4. **Holding period:** it starts over the day after the repurchase.\n\n**Change one fact.** Mira did the same thing with Polar Inc. stock. The repurchase falls within 30 days, so the $12,000 loss is disallowed. It is added to the new shares: $38,500 + $12,000 = $50,500. The old holding period carries over too.\n\nIn both cases Mira owns the same investment as before and is out $500. With bitcoin, the $12,000 is deductible now, subject to the capital loss limits. With stock, it waits until the new shares are sold.",
+          "followups": [
+            "What if Mira later sells the new bitcoin for $45,000?",
+            "How much of the $12,000 can Mira use without gains?",
+            "What if Mira had swapped the bitcoin for another coin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Investors often sell losing positions to offset gains elsewhere, and the wash sale rule decides whether a quick repurchase spoils the plan. Applying it to the wrong asset gives a wrong return in either direction.\n\n**Using the rule where it does not apply.** Kai has a $12,000 long-term gain on stock, taxed at 15%, and a $12,000 loss on bitcoin that was bought back two days later. Kai has read about wash sales, leaves the loss off the return, and pays $1,800 on the stock gain. The loss was allowed and would have reduced that gain to zero. Adding $12,000 to the basis of the new bitcoin, as Kai also did, makes the next sale wrong too.\n\n**Assuming it never applies to anything digital.** Dana holds a token that is a security, sells it at a loss, and buys it back within a week. The rule does apply to securities. The loss is disallowed for now, and Dana owes the tax the loss had saved, with interest.\n\nEach of them asked whether the asset was digital. The question that decides it is whether the asset is stock or a security.",
+          "followups": [
+            "What happens to a disallowed loss on stock?",
             "Are digital assets always capital assets?",
             "What does a broker report about a crypto sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.bitcoin-wash-sale.card-plain": 1,
-        "reg-gains-and-losses.bitcoin-wash-sale.card-example": 1,
-        "reg-gains-and-losses.bitcoin-wash-sale.card-matters": 2
+        "reg-gains-and-losses.bitcoin-wash-sale.card-example": 2,
+        "reg-gains-and-losses.bitcoin-wash-sale.card-matters": 3,
+        "reg-gains-and-losses.bitcoin-wash-sale.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "6aab5b7d4d85",
       "answers": [
         {
-          "id": "reg-gains-and-losses.special-rate-gains.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Not every long-term gain gets the best rate. Two kinds are held back.\n\nThe first is the part of a building's gain that comes from depreciation. The owner deducted those amounts against ordinary income for years, so when the money comes back on the sale, the law asks for a bit more, up to 25%.\n\nThe second is profit on things people collect, such as paintings, coins, and stamps, taxed at up to 28%. Congress gave its lowest rates mainly to investments like stock, not to a stamp album. Both figures are ceilings, so someone in a lower bracket pays less.",
+          "id": "reg-gains-and-losses.special-rate-gains.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two kinds of long-term gain do not get the usual 0%, 15%, or 20% rate, and each has its own reason.\n\n**Up to 25%: unrecaptured Section 1250 gain.** An owner of a building deducts depreciation for years, usually against income taxed at ordinary rates. Those deductions lower the basis, so part of the gain at sale is the same amount coming back. The law taxes that part at up to 25%. The rest of the gain, the real rise in value, gets the usual rates. The amount is limited to the gain itself.\n\n**Up to 28%: collectibles and some small business stock.** Congress gave the lowest rates mainly to investments such as stock, not to art, antiques, coins, and stamps. An NFT that represents a collectible is treated the same way. Qualified small business stock is here only for the part of its gain that is taxable after a partial exclusion.\n\nThree points to keep straight:\n\n- **These are maximum rates.** A taxpayer in the 12% bracket does not pay 28% on a coin.\n- **They apply only to long-term gains.** A painting held for a year or less is taxed at ordinary rates, like any other short-term gain.\n- **The 3.8% net investment income tax** may be added for higher-income taxpayers.\n\nThe groups also matter for losses, because a net loss offsets the most heavily taxed gains first. On the exam, sort every long-term gain into one of the three groups before you net anything.",
           "followups": [
-            "Which rate applies to a gain on stock?",
-            "Can the 3.8% tax apply on top of these?",
-            "Which gains do losses offset first?"
+            "Which gains does a net short-term loss offset first?",
+            "When is small business stock gain fully excluded?",
+            "Do corporations pay these special rates?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.special-rate-gains.card-example.v1",
+          "id": "reg-gains-and-losses.special-rate-gains.card-example.v2",
           "preset": "card-example",
-          "text": "Sam, a high-income individual, has two long-term gains this year.\n\n- **A rental building** is sold at a $100,000 gain. Sam had claimed $60,000 of straight-line depreciation on it. That $60,000 is taxed at up to **25%**, and the other $40,000, the real rise in value, at 0%, 15%, or 20%.\n- **A coin collection** held for four years is sold at a $10,000 gain. All of it is taxed at up to **28%**.\n\nOne sale can hold two kinds of gain, as the building does. Had Sam held the coins for only six months, none of these rates would apply, and the gain would be taxed at ordinary rates.",
+          "text": "Sam, a high-income individual, has two long-term gains this year.\n\n1. **A rental building** sold at a $100,000 gain. Sam had claimed $60,000 of straight-line depreciation on it.\n   - $60,000 is unrecaptured Section 1250 gain, taxed at up to **25%**: at most $15,000.\n   - $100,000 - $60,000 = $40,000 is taxed at the usual long-term rate. At 20%, that is $8,000.\n2. **A coin collection** held for four years and sold at a $10,000 gain. Coins are collectibles, so all of it is taxed at up to **28%**: at most $2,800.\n\nOne sale can hold two kinds of gain, as the building does.\n\n**Change one fact.** The building's total gain is only $45,000. Depreciation was still $60,000, but unrecaptured gain cannot be more than the gain itself. All $45,000 is in the 25% group, and nothing is left for the usual rate.",
           "followups": [
-            "What if the building's gain were only $45,000?",
-            "What if Sam also had a short-term loss?",
-            "When is small business stock gain taxed at 28%?"
+            "What if Sam had held the coins for only six months?",
+            "What if Sam also had a $30,000 short-term loss?",
+            "Could Sam owe net investment income tax as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.special-rate-gains.card-matters.v2",
+          "id": "reg-gains-and-losses.special-rate-gains.card-matters.v3",
           "preset": "card-matters",
-          "text": "Sellers tend to set aside tax at the rate they have heard about, usually 15%. On a $50,000 gain from a painting, that is $7,500. At the 28% maximum the bill is $14,000, and the seller is $6,500 short.\n\nLandlords meet the same surprise. Years of depreciation cut their tax a little at a time, and the sale collects some of it back at up to 25%, even when the rest of the gain is taxed at 15%. Sorting gains by type also decides which one a loss wipes out first, so a gain put in the wrong group can misstate the tax on all the others.",
+          "text": "Sellers tend to set aside tax at the rate they have heard about, usually 15%, and the special rates are where that goes wrong.\n\nTake a painting sold at a $50,000 long-term gain. At 15% the owner expects $7,500. At the 28% maximum the tax is $14,000. If the owner has already spent the rest, the $6,500 gap has to come from somewhere else.\n\nLandlords meet a quieter version. Suppose a rental house has $80,000 of depreciation and sells at a $130,000 gain. An owner who applies 15% to everything expects $19,500. The correct amount is up to $80,000 × 25% = $20,000 on the depreciation part, plus $50,000 × 15% = $7,500 on the rest, or $27,500. The return that shows $19,500 is short by $8,000, and the IRS will ask for it with interest.\n\nA wrong group also spreads to other items. If a collectibles gain is listed with the stock gains, a loss that should have wiped out the 28% gain is applied elsewhere, and the rate on what is left is wrong too. Sorting comes first because everything after it depends on it.",
           "followups": [
-            "What rate applies to a collectible held one year or less?",
-            "Which long-term gains does a net short-term loss offset first?",
-            "How are gains grouped before netting?"
+            "What rate applies to a collectible held ten months?",
+            "How are gains grouped before netting?",
+            "Does depreciation on a home office get this rate?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "reg-gains-and-losses.special-rate-gains.card-plain": 1,
-        "reg-gains-and-losses.special-rate-gains.card-example": 1,
-        "reg-gains-and-losses.special-rate-gains.card-matters": 2
+        "reg-gains-and-losses.special-rate-gains.card-example": 2,
+        "reg-gains-and-losses.special-rate-gains.card-matters": 3,
+        "reg-gains-and-losses.special-rate-gains.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "e5ac07fe99c8",
       "answers": [
         {
-          "id": "reg-gains-and-losses.netting-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The loss is a coupon worth $30,000, and the law makes you spend it where it saves the most. Gains on antiques face the highest rate, so the coupon goes there first and wipes out all $18,000. The $12,000 left on it goes to the stock gain.\n\nWhat remains is $8,000 of the stock gain, which gets the lower rates. If you had been allowed to choose, you would have picked the same order: it leaves you with the gain that is cheapest to be taxed on.",
+          "id": "reg-gains-and-losses.netting-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The gain left is $8,000 of stock gain, because the law applies a net short-term loss to the most heavily taxed gains first.\n\nLong-term gains do not all face the same maximum rate, so an individual cannot just add everything together. Netting takes two steps:\n\n1. **Net within each group.** The groups are short-term, 28% (collectibles and small business stock), 25% (depreciation on real estate), and 0/15/20% (everything else long-term). Here each group has only one item.\n2. **Net across groups.** A net short-term loss goes to the 28% group, then the 25% group, then the 0/15/20% group.\n\nThink of the loss as a $30,000 coupon that must be spent where it saves the most. The $18,000 of antiques gain could be taxed at 28%, so the coupon goes there first. The $12,000 left on it goes to the stock gain, and $8,000 of that gain remains at the lower rates.\n\nThe order favors the taxpayer. The gain that survives is always the one that is cheapest to be taxed on.\n\nA long-term loss follows a similar order. A net loss on stock held for over a year goes first to the 28% group. A net loss on collectibles goes to the 25% group, then to the 0/15/20% group.\n\nThe $3,000 deduction has no part in this answer. It applies only when a loss is left after all of the netting, and here a gain is left.",
           "followups": [
+            "What happens to a loss that remains after netting?",
             "What if the short-term loss had been $45,000?",
-            "Where would a long-term loss on stock go first?",
-            "When does the $3,000 deduction come in?"
+            "Where would a loss on antiques go first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.netting-computation.card-steps.v1",
+          "id": "reg-gains-and-losses.netting-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Sort the items into groups.** Short-term: $30,000 loss. 28% group (antiques are collectibles): $18,000 gain. 0/15/20% group (stock): $20,000 gain.\n2. **Apply the short-term loss to the 28% group first.** It absorbs all $18,000, and $30,000 - $18,000 = $12,000 of loss is left.\n3. **Move to the 25% group.** There is no gain there.\n4. **Apply the rest to the 0/15/20% group:** $20,000 - $12,000 = **$8,000** net long-term gain.\n\nThe usual slip is to start with the stock gain. The total left is still $8,000, but it would be antiques gain, taxed at up to 28%, so the amount is right and the rate is wrong.",
+          "text": "1. **Sort the items into groups.** The $30,000 loss is short-term. Antiques are collectibles, so the $18,000 gain is in the 28% group. The $20,000 stock gain is in the 0/15/20% group.\n2. **Net within each group.** There is one item in each, so nothing changes.\n3. **Apply the short-term loss to the 28% group.** It absorbs all $18,000, and $30,000 - $18,000 = $12,000 of loss is left.\n4. **Move to the 25% group.** It is empty, so the $12,000 passes through.\n5. **Apply the rest to the 0/15/20% group.** $20,000 - $12,000 = **$8,000 net long-term gain**, taxed at 0%, 15%, or 20%.\n\nCheck the total: $18,000 + $20,000 - $30,000 = $8,000.\n\nThe most common mistake is to apply the loss to the stock gain first. That uses $20,000 of it, leaves $10,000 for the antiques, and ends with $18,000 - $10,000 = $8,000 of **antiques** gain, taxed at up to 28%. The amount matches, so the check above does not catch the error. Only the order does.",
           "followups": [
-            "What if there were also $5,000 of unrecaptured Section 1250 gain?",
-            "What if the antiques had been sold at a loss?",
-            "How much of a net loss is deductible?"
+            "What if there were also $5,000 of depreciation gain on real estate?",
+            "What if the $30,000 loss were long-term instead?",
+            "What if the antiques had been sold at a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.netting-computation.card-matters.v1",
+          "id": "reg-gains-and-losses.netting-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The order changes the tax even though the total does not. With the right order, the $8,000 left is stock gain: at 15%, the tax is $1,200. Apply the loss to the stock first, and the $8,000 left is antiques gain, which at 28% costs $2,240. A taxpayer who nets by hand in the wrong order overpays by $1,040 and has no reason to suspect it, since the net gain on the return looks right.\n\nIt also shows what a short-term loss is worth. It would first cancel short-term gains taxed at ordinary rates, and only then move to the long-term groups, from the highest rate down.",
+          "text": "The order exists so that a loss reduces the tax it is most useful against. Getting it wrong costs the taxpayer money without leaving a trace in the totals.\n\nFollow both orders for a taxpayer whose usual long-term rate is 15% and whose collectibles are taxed at 28%:\n\n- **Correct order:** the $8,000 left is stock gain, and the tax is $8,000 × 15% = $1,200.\n- **Wrong order:** the $8,000 left is antiques gain, and the tax is $8,000 × 28% = $2,240.\n\nThe difference is $1,040. The net gain is $8,000 on both versions of the return, so a reviewer who checks only the total sees nothing wrong. The IRS is unlikely to write to someone who paid too much.\n\nThe order also affects plans made before year-end. An investor with a large gain on a coin collection can sell losing stocks in December and know that the losses will go to the 28% gain first. The same losses would save about half as much against stock gains. An investor who does not know the order may decide that selling the losers is not worth the trouble, and pay tax on the coins that could have been avoided.",
           "followups": [
-            "How are gains and losses netted within each group?",
-            "Which loss does the $3,000 deduction use first?",
-            "Do corporations net gains this way?"
+            "Which loss does the $3,000 deduction use up first?",
+            "Which gains belong in the 25% group?",
+            "Do corporations net capital gains this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.netting-computation.card-plain": 1,
-        "reg-gains-and-losses.netting-computation.card-steps": 1,
-        "reg-gains-and-losses.netting-computation.card-matters": 1
+        "reg-gains-and-losses.netting-computation.card-steps": 2,
+        "reg-gains-and-losses.netting-computation.card-matters": 2,
+        "reg-gains-and-losses.netting-computation.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "4ec4f2926f5a",
       "answers": [
         {
-          "id": "reg-gains-and-losses.worthless-securities.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a company collapses, there may be no buyer, so no sale and no sale date. The tax law supplies one. It pretends you sold the stock for nothing at the very end of the year in which it became worthless.\n\nThat pretend date is what makes the loss long-term here. The stock was only about five months old in April, but December 31 of Year 2 is more than a year after November 1 of Year 1. The company's bad day does not matter, only the last day of that year.",
+          "id": "reg-gains-and-losses.worthless-securities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The loss is long-term because the stock is treated as sold for $0 on December 31, Year 2, which is more than a year after November 1, Year 1.\n\nWhen a company collapses, there may be no buyer, so there is no sale and no sale date. The law supplies both. It treats the security as sold for nothing on the **last day of the tax year** in which it became worthless. The day the company failed is not used.\n\nThat gives the three facts the return needs:\n\n- **Amount.** $0 less the basis, so the whole basis is the loss.\n- **Year.** The year in which the security became completely worthless.\n- **Holding period.** From the day after purchase through the last day of that year.\n\nIn April the stock had been held for only about five months. By the deemed sale date it had been held for 14.\n\nThe deemed sale does not always make a loss long-term. Had the stock become worthless in December of Year 1, the sale date would be December 31, Year 1, and the loss would be short-term.\n\n\"Wholly\" worthless is strict. A stock that fell from $50 to $0.10 has not become worthless, and the drop gives no deduction. The owner can still get the loss by selling the shares for the ten cents.\n\nThe rule covers bonds held as investments as well as stock. The loss is capital, unless the stock qualifies under Section 1244.",
           "followups": [
-            "What if the stock had become worthless in December, Year 1?",
-            "Does this rule apply to bonds as well?",
-            "Can the loss be ordinary instead of capital?"
+            "How much of a capital loss can be deducted each year?",
+            "What does Section 1244 change for small business stock?",
+            "Does a worthless loan to a friend follow the same rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.worthless-securities.card-example.v1",
+          "id": "reg-gains-and-losses.worthless-securities.card-example.v2",
           "preset": "card-example",
-          "text": "Ava pays $9,000 for Koala Co. stock on February 10, Year 1.\n\n- **If Koala fails and the stock is worthless in September, Year 1,** it is treated as sold for $0 on December 31, Year 1. Ava held it for less than a year, so the $9,000 loss is **short-term**.\n- **If the stock becomes worthless in January, Year 2,** the deemed sale is on December 31, Year 2. That is nearly two years, so the $9,000 loss is **long-term**, and Ava deducts it on the Year 2 return.\n\nIf the shares had only dropped to $300, Ava would have no loss to report until selling them.",
+          "text": "Ava pays $9,000 for Koala Co. stock on February 10, Year 1. In January of Year 2, Koala is liquidated, and its shareholders receive nothing.\n\n1. **Year of the loss.** The stock became wholly worthless in Year 2, so the loss goes on the Year 2 return.\n2. **Deemed sale.** The stock is treated as sold for $0 on December 31, Year 2. The loss is $9,000 - $0 = **$9,000**.\n3. **Holding period.** February 11, Year 1, through December 31, Year 2, is more than a year. The loss is **long-term**, although Ava had owned the stock for only 11 months when Koala failed.\n\n**Change one fact.** Koala is liquidated in September of Year 1. The deemed sale is on December 31, Year 1, less than a year after the purchase. The $9,000 loss is **short-term** and goes on the Year 1 return.\n\n**Or the stock only falls to $300.** Ava has no loss to report. If Ava sells the shares for $300, the loss is $9,000 - $300 = $8,700.",
           "followups": [
-            "How much of the $9,000 can Ava deduct in one year?",
+            "How much of the $9,000 could Ava deduct in one year?",
             "What if the stock qualified under Section 1244?",
-            "Would selling the shares for $300 create a loss?"
+            "How would a long-term loss be netted against gains?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.worthless-securities.card-matters.v1",
+          "id": "reg-gains-and-losses.worthless-securities.card-matters.v2",
           "preset": "card-matters",
-          "text": "Timing is where investors lose this deduction. Claim it while the shares still have some small value, and it will be denied, because nothing has been sold and the stock is not wholly worthless. Wait several years, and the loss belongs on the return for the year the stock died, which then has to be amended.\n\nThe deemed date also sets the character, and so where the loss goes in the netting. Someone who uses the day the company failed would call this loss short-term when it is long-term. That changes which gains it offsets first and what kind of loss carries forward.",
+          "text": "The rule gives investors a loss they could not get by selling, since nobody buys stock in a company that no longer exists. It also stops them from choosing the most convenient year, because the year of worthlessness is a question of fact.\n\nTiming is where the deduction is most often lost. Suppose Kai's $20,000 investment in a failing company still trades for pennies in Year 1. Kai deducts the loss that year. It is denied, because nothing was sold and the stock still has some value. The company is wound up in Year 2, but Kai has moved on and claims nothing. The loss belonged to Year 2, and Kai must amend that return to get it.\n\nThe character can go wrong too. Someone who uses the date the company failed, not December 31, may call a long-term loss short-term. That puts it in the wrong group for netting. A short-term loss absorbs short-term gains first, which are taxed at ordinary rates, so the mistake can understate the tax this year. It also mislabels whatever carries forward to later years.\n\nKeeping the liquidation notice, or a statement that shareholders will receive nothing, settles both questions.",
           "followups": [
-            "How do long-term losses net against gains?",
-            "What records show that a stock is worthless?",
-            "How long can an unused capital loss carry forward?"
+            "How long can an unused capital loss carry forward?",
+            "What is the limit on capital losses against wages?",
+            "What happens to a bond that becomes worthless?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.worthless-securities.card-plain": 1,
-        "reg-gains-and-losses.worthless-securities.card-example": 1,
-        "reg-gains-and-losses.worthless-securities.card-matters": 1
+        "reg-gains-and-losses.worthless-securities.card-example": 2,
+        "reg-gains-and-losses.worthless-securities.card-matters": 2,
+        "reg-gains-and-losses.worthless-securities.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "bc7dd8e380a1",
       "answers": [
         {
-          "id": "reg-gains-and-losses.section-1244-computation.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A loss on stock is normally capital, which is slow to use. For qualifying small business stock bought from the corporation, up to $100,000 a year on a joint return is ordinary, so it offsets wages. The other $30,000 is capital. A later buyer of the shares gets no break.",
+          "id": "reg-gains-and-losses.section-1244-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The couple may treat $100,000 of the loss as ordinary because Section 1244 makes an exception for people who put money directly into a small business.\n\nA loss on stock is normally a capital loss. After offsetting capital gains, it can be used against other income only $3,000 at a time. Section 1244 lets an individual treat part of the loss as **ordinary**, so it reduces wages and other income right away. The limit is $50,000 a year, or $100,000 on a joint return. Whatever is above the limit stays a capital loss and follows the usual rules.\n\nThe loss qualifies only if all of these hold:\n\n- **The owner is an individual** who bought the stock directly from the corporation. Someone who bought the shares from another holder did not put money into the business.\n- **The stock was issued for money or property,** not for services.\n- **The corporation was small,** with no more than $1 million received for its stock.\n- **It ran an active business.** Most of its receipts came from operations, not from rents, royalties, dividends, and interest.\n\nThe rule covers a loss on selling the stock and a loss from its becoming worthless. It has no effect on gains, which stay capital.\n\nThe limit is **per year**. A couple who expects a larger loss can sometimes sell the shares over two years and use two limits. On the exam, check the filing status first, then how the shares were acquired.",
           "followups": [
-            "What makes a corporation qualify under Section 1244?",
-            "What is the limit for a single filer?",
-            "Does stock received for services qualify?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-gains-and-losses.section-1244-computation.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Check that the loss qualifies.** The couple bought the stock directly from the corporation, so they are the original owners.\n2. **Find the yearly limit for their filing status.** On a joint return, it is $100,000.\n3. **Take the ordinary part:** the lesser of the $130,000 loss or the limit, so **$100,000**.\n4. **The rest is a capital loss:** $130,000 - $100,000 = **$30,000**.\n\nThe usual slip is to use the $50,000 limit, which is for other returns, such as a single filer's. That gives $80,000 of capital loss instead. Also, the $30,000 is not lost: it offsets capital gains, then up to $3,000 a year of other income, and the rest carries forward.",
-          "followups": [
-            "What if the couple sold half the stock next year?",
+            "What is the ordinary limit for a single filer?",
             "Is the $30,000 short-term or long-term?",
-            "What if their total loss were only $70,000?"
+            "What happens if the stock came from another shareholder?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.section-1244-computation.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Compare the two outcomes for a couple with no capital gains. Under this rule, $100,000 comes off their other income this year. As a plain capital loss, the $130,000 would come off at $3,000 a year, which takes more than 43 years.\n\nSo overlooking the rule can cost a family that has just lost its savings its best source of cash. How the shares were acquired decides everything. A founder's sibling who bought shares from the founder, rather than from the company, has only a capital loss on the same failure. The subscription papers showing a purchase from the corporation are worth keeping.",
+          "id": "reg-gains-and-losses.section-1244-computation.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Check that the stock qualifies.** The couple bought it directly from the corporation, and it is Section 1244 stock, so the exception applies.\n2. **Find the total loss.** It is $130,000.\n3. **Find the yearly limit.** On a joint return it is $100,000.\n4. **Take the ordinary part.** Use the smaller of the loss and the limit: **$100,000 ordinary loss**.\n5. **Find the capital part.** $130,000 - $100,000 = **$30,000 capital loss**.\n6. **Use each part.** The $100,000 comes off wages and other income this year. The $30,000 offsets capital gains. With no gains, $3,000 is deductible this year and $27,000 carries forward.\n\nThe couple's deduction this year is therefore at least $100,000 + $3,000 = $103,000.\n\nThe most common mistake is to use the $50,000 limit, which belongs to other returns, such as a single filer's. That would show $50,000 ordinary and **$80,000** capital, and it would push $50,000 of deductions into later years.",
           "followups": [
-            "Why does buying from another shareholder disqualify stock?",
-            "Is the loss ordinary if the stock becomes worthless?",
-            "What receipts test must the corporation meet?"
+            "What if their total loss were only $70,000?",
+            "What if they had sold half the shares next year?",
+            "What if the couple had received the stock for services?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-gains-and-losses.section-1244-computation.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Investing in a small company is risky, and the rule softens the loss to encourage people to do it. The benefit is speed.\n\nCompare the two results for a couple in the 24% bracket with no capital gains:\n\n- **With Section 1244:** $100,000 ordinary and $3,000 of the capital part come off income this year. That saves $103,000 × 24% = $24,720.\n- **Without it:** only $3,000 of the $130,000 comes off this year, which saves $720. The rest goes at $3,000 a year for more than 42 more years.\n\nA preparer who sees \"loss on stock\" and enters $130,000 as a capital loss costs the couple $24,000 this year, just when they have lost their savings. The amount of the loss is right, so nothing on the return looks odd.\n\nHow the shares were acquired decides everything. Suppose one sibling bought shares from the corporation and later sold half of them to the other. The company fails. The first sibling has an ordinary loss, and the second has only a capital one, on the same stock in the same failure. The subscription agreement and the canceled check to the corporation are the proof, so they should be kept as long as the shares are.",
+          "followups": [
+            "What size and receipts tests must the corporation meet?",
+            "When does stock count as wholly worthless?",
+            "Does Section 1244 affect a gain on the stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.section-1244-computation.card-plain": 2,
-        "reg-gains-and-losses.section-1244-computation.card-steps": 1,
-        "reg-gains-and-losses.section-1244-computation.card-matters": 1
+        "reg-gains-and-losses.section-1244-computation.card-steps": 2,
+        "reg-gains-and-losses.section-1244-computation.card-matters": 2,
+        "reg-gains-and-losses.section-1244-computation.card-detail": 1
       }
     },
     {
@@ -617,37 +630,37 @@
       "hash": "850e8d6abd45",
       "answers": [
         {
-          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The law lets a couple keep up to $500,000 of profit on their home tax-free, but it wants to be sure the house really was their home and not a quick flip. So it looks back over the last five years and asks two things.\n\nDid one of you own it for at least two of those years? One name on the deed is enough. And did *both* of you live there for at least two of them? For that, each person has to qualify. The two years can be broken up, as long as they add up within the five.",
+          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A couple may exclude $500,000 when one spouse has owned the home, and both have lived in it, for two of the five years before the sale.\n\nThe law wants to know that the house was really their home and not a quick resale. So it looks back five years from the sale date and checks separate things:\n\n- **Ownership.** One spouse is enough. If only one name is on the deed, the couple does not lose the exclusion.\n- **Use as a principal residence.** Each spouse must meet this one. Living there is personal, so one spouse's time does not count for the other.\n- **Frequency.** Neither spouse may have used the exclusion for another sale in the two years before this one.\n\nThe two years mean 24 months in total. They can be broken up, and the months of ownership need not be the same as the months of use. Someone who rented the house for a year, then bought it and stayed, counts the year as a tenant toward use.\n\nIf one spouse fails the use test, the couple does not drop to zero. The spouse who meets both tests may still exclude up to $250,000 on the joint return.\n\nThe exclusion covers gain only. A loss on a home is never deductible, and gain above the limit is a capital gain.\n\nOn the exam, make a small table with a row for each spouse and a column for each test. Most wrong answers come from requiring both to own, or from letting one spouse's use count for both.",
           "followups": [
-            "What if we fail a test because of a new job?",
-            "How often can we use the exclusion?",
-            "Can a home rented out before the sale still qualify?"
+            "What if they fail a test because of a new job?",
+            "Can a home that was rented out before the sale qualify?",
+            "What part of the gain can never be excluded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-example.v1",
+          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-example.v2",
           "preset": "card-example",
-          "text": "Dana has owned and lived in a house for four years. Sam moved in when they married a year ago. They file jointly and sell the house at a $300,000 gain. Neither has used the exclusion before.\n\n- **Ownership:** Dana's four years are enough for both. Met.\n- **Use:** Dana has four years, but Sam has only one. Not met by both.\n\nSo the $500,000 exclusion is not available. Dana qualifies alone for up to $250,000, and the couple reports $300,000 - $250,000 = **$50,000** of gain. Had they waited until Sam had lived there two years, none of it would be taxed.",
+          "text": "Dana has owned and lived in a house for four years. Sam moved in when they married, one year ago. They file jointly and sell the house at a $300,000 gain. Neither has used the exclusion before.\n\n1. **Ownership.** Dana has owned it for four years. One spouse is enough, so this test is met.\n2. **Use.** Dana has lived there for four years, but Sam for only one. Both must have two, so the $500,000 exclusion is not available.\n3. **What remains.** Dana meets both tests alone and may exclude up to $250,000.\n4. **Taxable gain.** $300,000 - $250,000 = **$50,000**, a long-term capital gain.\n\n**Change one fact.** They wait another year to sell, and the gain is still $300,000. Sam has now lived there for two years. Both spouses meet the use test, the limit is $500,000, and the **whole gain is excluded**. At a 15% rate, the wait saves $7,500. Sam never had to own any part of the house.",
           "followups": [
-            "What if Sam's name had been added to the deed?",
-            "Is the $50,000 a long-term capital gain?",
-            "What if Sam's job had forced the move?"
+            "What if Sam's new job had forced the early sale?",
+            "What if they had claimed depreciation for a home office?",
+            "How soon could they use the exclusion on another home?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-matters.v2",
+          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-matters.v3",
           "preset": "card-matters",
-          "text": "A home is most families' largest asset, and a few months can decide whether a big part of the profit is taxed. Take a couple with a $400,000 gain where one spouse has lived in the house for 22 months. They can exclude $250,000 rather than all of it, so $150,000 is taxed. At 15%, selling two months too early costs $22,500.\n\nPeople also assume that both names must be on the deed, and may give up an exclusion they have. One owner is enough. It is the time each spouse actually lived there that has to be proved, with things like utility bills and tax returns.",
+          "text": "For most families a home is the largest asset they own, and the exclusion lets them move without losing part of the proceeds to tax. Because it depends on fixed tests, a few weeks can be worth a great deal.\n\nSuppose a couple has a $400,000 gain, and one spouse has lived in the house for only 22 months. If they sell now, they may exclude $250,000, and $150,000 is taxed. At 15% that is $22,500. Two months later the whole gain would be excluded. A buyer willing to close a little later is worth more to them than one who offers $10,000 extra today.\n\nThe other mistake is giving up too early. A widely repeated belief is that both names must be on the deed. A couple who believes it may report $150,000 of gain that was fully excludable, and the IRS will not correct them.\n\nWhat each spouse has to prove is where he or she lived. Utility bills, a driver's license, and tax returns that show the address do that. A preparer should ask both spouses for the date they moved in before the sale contract is signed, while the date can still be changed.",
           "followups": [
-            "How does nonqualified use reduce the exclusion?",
-            "Is a loss on the home deductible?",
-            "Can a couple who moves early for work exclude anything?"
+            "How does time as a vacation home reduce the exclusion?",
+            "Is a loss on selling the home deductible?",
+            "How is a partial exclusion computed?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -655,8 +668,9 @@
       ],
       "versions": {
         "reg-gains-and-losses.home-sale-exclusion-tests.card-plain": 1,
-        "reg-gains-and-losses.home-sale-exclusion-tests.card-example": 1,
-        "reg-gains-and-losses.home-sale-exclusion-tests.card-matters": 2
+        "reg-gains-and-losses.home-sale-exclusion-tests.card-example": 2,
+        "reg-gains-and-losses.home-sale-exclusion-tests.card-matters": 3,
+        "reg-gains-and-losses.home-sale-exclusion-tests.card-detail": 1
       }
     },
     {
@@ -664,37 +678,37 @@
       "hash": "4928c611aca1",
       "answers": [
         {
-          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Someone who has to move for work did not choose to break the two-year rule, so the law does not take the whole benefit away. It scales down the *ceiling*. Half the required time earns half the maximum: $125,000 instead of $250,000.\n\nThe scaled ceiling is then compared with the profit, and here the profit fits under it with room to spare. So nothing is taxed. People expect to lose half of their tax break and are often surprised to find they lose none of it, because the full ceiling was far higher than they needed.",
+          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Nothing is taxed because the rule shrinks the ceiling, not the gain, and the smaller ceiling is still higher than the $90,000 gain.\n\nA home sale normally needs two years of ownership and use. Someone who has to move early for a good reason did not choose to fail that test, so the law gives a share of the benefit. The share is the part of the 24 months that was completed. Here 12 months is half, so the limit is half of $250,000, which is $125,000.\n\nThen compare that limit with the gain, as in any home sale. Only gain above $125,000 would be taxed.\n\nThe reason for the sale has to be one the law accepts:\n\n- **A change in place of employment,** such as a new job or a transfer to another city.\n- **Health,** such as a move to get treatment or to care for an ill relative.\n- **Unforeseen circumstances,** events the owner could not reasonably have expected when buying.\n\nWanting a bigger house or seeing prices rise is not enough. Without an accepted reason, there is no exclusion at all before the two years are complete.\n\nThe proration is by time, and the numerator is the months of **qualifying** ownership and use. If someone owned for 20 months but lived there for only 12, it is 12.\n\nThe number an exam question may want you to reach for is $45,000, half of the gain. Look for the words \"maximum exclusion\" in the rule.",
           "followups": [
-            "Which other reasons allow a partial exclusion?",
             "What is the maximum for a joint return?",
-            "What if I moved just because I wanted a bigger house?"
+            "What character does any taxable part of the gain have?",
+            "What are the normal tests for a full exclusion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-steps.v1",
+          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Confirm that a partial exclusion is available.** The two-year tests were failed because of a new job, which is one of the allowed reasons.\n2. **Find the fraction of the two years completed:** 12 ÷ 24 = 50%.\n3. **Apply it to the maximum exclusion:** 50% × $250,000 = $125,000.\n4. **Compare with the gain.** $90,000 is less than $125,000, so **all $90,000 is excluded**.\n\nThe usual slip is to apply the 50% to the gain, which would exclude only $45,000 and tax the other $45,000. The fraction shrinks the limit, not the profit.",
+          "text": "1. **Confirm that the normal exclusion fails.** The owner has 12 months of ownership and use, and 24 are required.\n2. **Confirm that a partial exclusion is available.** The sale is because of a new job, a change in place of employment, which is an accepted reason.\n3. **Find the fraction.** 12 ÷ 24 = 50%.\n4. **Apply it to the maximum.** A single taxpayer's maximum is $250,000, so 50% × $250,000 = $125,000. This is the limit for this sale.\n5. **Compare it with the gain.** $90,000 is less than $125,000, so **all $90,000 is excluded** and no gain is taxed.\n\nThe most common mistake is to apply the fraction to the gain in step 4: 50% × $90,000 = $45,000 excluded and **$45,000** taxed. The fraction reduces the limit. It has nothing to do with the profit.\n\nThe gain would have to be above $125,000 before the short stay cost this owner anything. At $160,000, for example, $35,000 would be taxed.",
           "followups": [
-            "What if the gain had been $160,000?",
             "What if the owner had lived there for 18 months?",
-            "How would a married couple's limit be prorated?"
+            "What if a married couple sold under the same facts?",
+            "What if the owner sold only because prices rose?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-matters.v2",
+          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-matters.v3",
           "preset": "card-matters",
-          "text": "A person who moves early for work may read that the exclusion requires two years, give up, and report the whole $90,000. The gain is short-term after only 12 months, so at 24% that is $21,600 of tax they never owed, in a year when they are already paying to move.\n\nThe reason for the sale is what earns the relief, so it has to be real and provable: an offer letter, a transfer notice, a doctor's advice. Someone who sells after 12 months simply because prices went up gets no partial exclusion, and the full gain is taxed.",
+          "text": "People often have to move at a bad time, and without this rule a job transfer would bring a tax bill on top of the cost of moving.\n\nSuppose Riley reads that the exclusion needs two years, assumes that none of it applies, and reports the whole $90,000. After only 12 months, the gain is short-term. In a 24% bracket the tax is $90,000 × 24% = $21,600, and none of it was owed. A preparer who knows about the partial exclusion but prorates the gain does better, yet still reports $45,000 and costs Riley $10,800.\n\nThe rule can be claimed too freely as well. Suppose Morgan sells after 12 months because prices jumped, and claims the partial exclusion by mentioning a new job that started a year earlier in the same city. The job did not cause the sale. The full $90,000 is taxed, with interest and perhaps a penalty.\n\nSo the reason has to be real, and it has to be provable. An offer letter, a transfer notice, or a doctor's written advice, dated close to the sale, answers the question. It is much easier to save that paper when moving than to find it three years later.",
           "followups": [
-            "Does the one-sale-every-two-years limit matter here?",
+            "Which other events allow a partial exclusion?",
             "Does home office depreciation change the result?",
-            "How is the taxable part of a home gain taxed?"
+            "How often can a homeowner use the exclusion?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "reg-gains-and-losses.partial-home-sale-exclusion.card-plain": 1,
-        "reg-gains-and-losses.partial-home-sale-exclusion.card-steps": 1,
-        "reg-gains-and-losses.partial-home-sale-exclusion.card-matters": 2
+        "reg-gains-and-losses.partial-home-sale-exclusion.card-steps": 2,
+        "reg-gains-and-losses.partial-home-sale-exclusion.card-matters": 3,
+        "reg-gains-and-losses.partial-home-sale-exclusion.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "9b89d6856127",
       "answers": [
         {
-          "id": "reg-gains-and-losses.home-office-depreciation-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each year of depreciation on a home office let the owner deduct part of the house against income. Those deductions also lowered the home's basis, so part of the \"profit\" at sale is just those deductions coming back.\n\nThe law lets you keep the profit on your home tax-free, but not that part, since you already had a tax break on it. So the amount you deducted is taxed when you sell, at no more than 25%. The rest is ordinary home profit. Having a desk in the spare room does not turn a share of the house into business property for this purpose.",
+          "id": "reg-gains-and-losses.home-office-depreciation-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Gain equal to the depreciation is taxed even when the rest of the home sale gain is excluded, because the owner has already had one tax benefit from that amount.\n\nEach year of depreciation on a home office reduced taxable income. It also reduced the home's basis. A lower basis means a larger gain, so at sale the deductions come back as part of the profit. Excluding them would let the owner deduct the same dollars and then never pay for it.\n\nThe rule has three parts:\n\n- **How much.** Gain up to the depreciation claimed after May 6, 1997. It cannot be more than the gain itself.\n- **What rate.** It is unrecaptured Section 1250 gain, taxed at a maximum of 25%. An owner in a lower bracket pays less.\n- **What happens to the rest.** It can be excluded, up to $250,000 or $500,000, if the usual ownership and use tests are met.\n\nThe last point is the one people get wrong. When the office is a room **inside the house**, the gain is not divided between business and home. An office that takes up 10% of the floor space does not make 10% of the gain taxable. A separate building, such as a studio in the yard, can be treated differently.\n\nThe same depreciation rule applies when the house was rented out for a time. On the exam, reduce the basis by the depreciation first, compute the gain, and then take the depreciation out of what may be excluded.",
           "followups": [
-            "What if I never claimed the depreciation?",
-            "What if the house was rented out for a time?",
-            "Does this apply to depreciation from any year?"
+            "What is unrecaptured Section 1250 gain?",
+            "How do years as a rental affect the exclusion?",
+            "What are the ownership and use tests?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.home-office-depreciation-gain.card-example.v1",
+          "id": "reg-gains-and-losses.home-office-depreciation-gain.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan, who is single, buys a home for $300,000 and lives there for six years, claiming $14,000 of depreciation on an office in a spare room. Jordan sells for $420,000.\n\n- **Adjusted basis:** $300,000 - $14,000 = $286,000\n- **Gain:** $420,000 - $286,000 = $134,000\n- **Cannot be excluded:** $14,000, taxed at up to 25%\n- **Excluded:** $134,000 - $14,000 = **$120,000**, well within the $250,000 limit\n\nThe office took up a tenth of the house, but Jordan does not have to carve out a tenth of the gain. Only the depreciation is taxed.",
+          "text": "Jordan, who is single, buys a home for $300,000 and lives there for six years, claiming $14,000 of depreciation on an office in a spare room. Jordan sells the home for $420,000.\n\n1. **Adjusted basis:** $300,000 - $14,000 = $286,000.\n2. **Gain:** $420,000 - $286,000 = $134,000.\n3. **Gain that cannot be excluded:** the depreciation, **$14,000**, taxed at up to 25%, or at most $3,500.\n4. **Gain that can be excluded:** $134,000 - $14,000 = **$120,000**, well within the $250,000 limit.\n\nThe office took up a tenth of the house, but no tenth of the gain is carved out.\n\n**Change one fact.** Jordan sells for $580,000. The gain is $580,000 - $286,000 = $294,000. After the $14,000 is set aside, $280,000 is left, and only $250,000 of it can be excluded. Jordan is taxed on $14,000 at up to 25% and on $30,000 at the usual long-term rates.",
           "followups": [
-            "What if Jordan's total gain were $280,000?",
-            "What rate would Jordan pay on the $14,000?",
-            "How do years as a vacation home affect the exclusion?"
+            "What if the house had also been a rental for a year?",
+            "What if Jordan had sold at a loss?",
+            "What if Jordan moved early for a new job?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.home-office-depreciation-gain.card-matters.v1",
+          "id": "reg-gains-and-losses.home-office-depreciation-gain.card-matters.v2",
           "preset": "card-matters",
-          "text": "Homeowners who have heard that a home sale is tax-free often report nothing. If they claimed $14,000 of depreciation, up to $3,500 of tax is missing from the return, and their own earlier returns show the deductions.\n\nThe opposite fear costs money too. Some people never claim a home office because they believe it will make a share of their home's profit taxable. For a room inside the house, it does not: only the depreciation itself is taxed later, at no more than 25%. Knowing that, an owner can weigh the deduction now against a known and limited cost at sale.",
+          "text": "Homeowners who have heard that a home sale is tax-free often report nothing at all, and that is where this rule catches them.\n\nSuppose Ava claimed $20,000 of home office depreciation over eight years and sells the house at a $150,000 gain. Ava reports no sale. Up to $20,000 × 25% = $5,000 of tax is missing. The deductions are on Ava's own earlier returns, so the IRS can find them easily, and interest is added.\n\nThe opposite fear also costs money. Kai qualifies for a home office deduction but never claims it, because a friend said that part of the house would become business property and its share of the profit would be taxed. For a room inside the house, that is not true. In a 24% bracket, $2,500 of depreciation a year saves $600 a year now. The cost comes later and is limited to 25% of what was deducted, so the benefit of waiting is Kai's.\n\nBoth people were working from half of the rule. The exclusion does cover the growth in the home's value. It does not cover the depreciation, and nothing more than the depreciation is taxed because of the office.",
           "followups": [
             "What is nonqualified use of a home?",
-            "What is unrecaptured Section 1250 gain?",
-            "Can a partial exclusion cover this gain?"
+            "How much gain can a married couple exclude?",
+            "How does depreciation change the basis of property?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.home-office-depreciation-gain.card-plain": 1,
-        "reg-gains-and-losses.home-office-depreciation-gain.card-example": 1,
-        "reg-gains-and-losses.home-office-depreciation-gain.card-matters": 1
+        "reg-gains-and-losses.home-office-depreciation-gain.card-example": 2,
+        "reg-gains-and-losses.home-office-depreciation-gain.card-matters": 2,
+        "reg-gains-and-losses.home-office-depreciation-gain.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "08efa20d5304",
       "answers": [
         {
-          "id": "reg-gains-and-losses.wash-sale-window.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If you sell a stock to claim a loss but own the same stock again within a month, your position has not really changed, so the tax law does not let you count the loss yet. It checks both sides of the sale, because buying the new shares first and then selling the old ones is the same trick in reverse.\n\nThe loss waits inside the new shares. Their cost for tax purposes goes up by the amount you could not deduct, so when you finally sell for good, the loss comes out as a smaller gain or a larger loss.",
+          "id": "reg-gains-and-losses.wash-sale-window.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The trigger is a purchase of the same or substantially identical stock or securities in a 61-day window: the 30 days before the sale, the day of the sale, and the 30 days after it.\n\nAn investor who sells at a loss and owns the same stock again within a month has not really changed position. So the law does not accept the loss yet. It looks at both sides of the sale, because buying the new shares first and then selling the old ones reaches the same result in a different order.\n\nWhat happens to the loss:\n\n- **It is disallowed now,** in the year of the sale.\n- **It is added to the basis of the replacement shares.** A higher basis later means a smaller gain or a larger loss.\n- **The old holding period carries over** to the replacement shares.\n\nIf fewer shares are bought back than were sold, only the loss on the matching number is disallowed.\n\nThe rule has edges that an exam question may test:\n\n- It applies to **losses only**. A gain is taxed even if the stock is bought back the same day.\n- It applies to **stock and securities**, including options to buy them. It does not reach real estate or bitcoin.\n- Stock of a different company is not substantially identical, even in the same industry.\n\nCompare a sale to a relative. There the loss can disappear for good. In a wash sale it is generally only delayed.",
           "followups": [
-            "Does the rule apply to gains?",
-            "What happens to the holding period of the new shares?",
-            "Does the rule cover bitcoin?"
+            "How does the higher basis help when the shares are sold?",
+            "Who are related parties for the loss rule?",
+            "When does a holding period carry over from earlier property?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.wash-sale-window.card-example.v1",
+          "id": "reg-gains-and-losses.wash-sale-window.card-example.v2",
           "preset": "card-example",
-          "text": "Alex owns 100 shares of Cub Co. with a $5,000 basis. On March 5, Alex buys another 100 shares for $4,200. On March 20, Alex sells the original 100 for $4,000, a $1,000 loss.\n\nThe purchase came 15 days *before* the sale, so it still triggers the rule. The $1,000 loss is disallowed, and the shares bought on March 5 now have a basis of $4,200 + $1,000 = **$5,200**.\n\nHad Alex waited until April 10 to sell, 36 days after the purchase, and bought no more shares in the 30 days after that, the loss would have counted.",
+          "text": "Alex owns 100 shares of Cub Co. with a $5,000 basis. On March 5, Alex buys another 100 shares for $4,200. On March 20, Alex sells the original 100 for $4,000.\n\n1. **Loss on the sale:** $5,000 - $4,000 = $1,000.\n2. **Check the window.** It runs 30 days either side of March 20. The March 5 purchase came 15 days before, so it is inside.\n3. **Result.** The $1,000 loss is **disallowed**.\n4. **New basis.** The shares bought on March 5 now have a basis of $4,200 + $1,000 = **$5,200**.\n\nIf Alex later sells those shares for $6,000, the gain is $6,000 - $5,200 = $800. It would have been $1,800 without the adjustment, so the $1,000 comes back then.\n\n**Change one fact.** Alex sells the original shares on April 10, 36 days after the purchase, and buys no more in the next 30 days. The purchase is outside the window, and the $1,000 loss is **allowed**.",
           "followups": [
-            "What if Alex had bought only 40 shares?",
-            "When does Alex get the benefit of the $1,000?",
-            "What if Alex bought a different company's stock?"
+            "What if Alex had bought only 40 shares on March 5?",
+            "What if Alex had sold at a gain on March 20?",
+            "What if Alex had bought another company's stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.wash-sale-window.card-matters.v1",
+          "id": "reg-gains-and-losses.wash-sale-window.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors who sell losers to offset winners count on the loss this year. If a repurchase falls inside the window, the loss is pushed off, and the tax they thought they had saved is due. The purchase before the sale is the one people miss, because they look only forward from the sale date.\n\nMost of the time this is a delay, provided the higher basis is recorded. The exception is a repurchase inside the investor's own IRA: the loss is disallowed and no basis is added, so it is gone for good. An automatic order in a retirement account can do that without anyone noticing.",
+          "text": "Without the rule, investors could sell every losing stock on December 31, buy it all back on January 2, and deduct losses on investments they never gave up.\n\nIt catches careful people as well. Suppose Dana has a $15,000 gain and sells a stock at a $15,000 loss on December 10 to cancel it. Dana's dividends are reinvested automatically, and on December 20 the plan buys a few more shares of the same stock. The loss on that number of shares is disallowed. If Dana had bought back all of the shares, the full $15,000 loss would be delayed, and the gain would be taxed this year: $2,250 at 15%.\n\nIn most cases this is a delay, provided that the higher basis is recorded. An investor who forgets to record it pays tax later on a gain that is too large, and then the loss really is gone.\n\nOne case is worse. If the replacement shares are bought in the investor's own IRA, the loss is disallowed and no basis is added, so it is lost for good. An automatic order in a retirement account can do that without the investor noticing. Before selling at a loss, look at every account for purchases in the past 30 days, and hold off for the next 30.",
           "followups": [
-            "What does substantially identical mean?",
-            "Do options to buy the stock count?",
+            "Do options to buy the stock count as a purchase?",
+            "Which gains would the $15,000 loss have offset first?",
             "How is a wash sale different from a related party sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.wash-sale-window.card-plain": 1,
-        "reg-gains-and-losses.wash-sale-window.card-example": 1,
-        "reg-gains-and-losses.wash-sale-window.card-matters": 1
+        "reg-gains-and-losses.wash-sale-window.card-example": 2,
+        "reg-gains-and-losses.wash-sale-window.card-matters": 2,
+        "reg-gains-and-losses.wash-sale-window.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "477ce6405988",
       "answers": [
         {
-          "id": "reg-gains-and-losses.related-party-family.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Selling a losing stock to your brother keeps it in the family, so the law suspects that nothing has really been lost. For close relatives, it does not ask about motives. It simply denies the loss.\n\nThe circle is small and drawn by bloodline: up to parents and grandparents, down to children and grandchildren, across to brothers and sisters, plus a spouse. A cousin or a mother-in-law may be just as close to you in life, but they are outside the circle, so a sale to them at a fair price is treated like a sale to a stranger.",
-          "followups": [
-            "Does the buyer ever benefit from the disallowed loss?",
-            "Is a gain on a sale to a relative taxed?",
-            "What about a company the seller controls?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-gains-and-losses.related-party-family.card-example.v1",
-          "preset": "card-example",
-          "text": "Mira sells three investments this year, each at a loss and at fair value:\n\n- **To a nephew, a $3,000 loss.** A nephew is not on the list, so the loss is **allowed**.\n- **To a parent, a $5,000 loss.** A parent is an ancestor, so the loss is **disallowed**.\n- **To Koala Co., a $4,000 loss.** Mira owns 40% of its stock, and people unrelated to Mira own the rest. That is not more than 50%, so the loss is **allowed**.\n\nMira has $3,000 + $4,000 = $7,000 of capital loss to use. The $5,000 is not Mira's to deduct, now or later.",
-          "followups": [
-            "What if Mira owned 60% of Koala Co.?",
-            "What if Mira sold to a stepparent or in-law?",
-            "What if the parent later sells at a gain?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-gains-and-losses.related-party-family.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Without this list, a family could create deductions on demand: sell the stock to a child, claim the loss, and still hold the stock around the same dinner table. The rule stops that, and it applies even when the sale was sincere and at full market price.\n\nThe seller bears the cost. Someone who sells land to a sibling at a $40,000 loss gets no deduction, ever, where a sale to a cousin or a stranger would have given one. The most the family can recover is a smaller gain when the sibling resells. So who the buyer is matters as much as the price.",
+          "id": "reg-gains-and-losses.related-party-family.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The losses on the sales to the brother and the grandchild are disallowed because both are inside the family circle the Code draws. The cousin and the mother-in-law are outside it.\n\nSelling a losing stock to a close relative keeps it in the family, so the law assumes that nothing has really been lost. It does not ask about motives or price. The loss is denied even when the sale was at full market value.\n\nThe circle follows the family line:\n\n- **Up:** parents, grandparents, and other ancestors.\n- **Down:** children, grandchildren, and other lineal descendants.\n- **Across:** brothers and sisters, including half-siblings.\n- **Spouse.** (Between spouses, a separate rule means that a sale produces no gain or loss at all.)\n\nEveryone else is out: in-laws, aunts, uncles, nieces, nephews, and cousins. The seller may be closer to a cousin than to a brother, but the list is fixed.\n\nCompanies can be related too. A corporation is related to an individual who owns **more than 50%** of its stock, directly or indirectly. Shares held by close family can count toward that.\n\nOnly losses are affected. A gain on a sale to any of these people is taxed as usual.\n\nAn exam question may mix this list with others. A niece can be a qualifying child in the test for a dependent, but a loss on a sale to her is allowed. For this rule, ask whether the buyer is a spouse, a sibling, or in a direct line up or down.",
           "followups": [
             "What basis does the related buyer take?",
-            "How is this different from a sale to a spouse?",
-            "Does indirect ownership of stock count?"
+            "Can the buyer ever use the disallowed loss?",
+            "What if the seller owns exactly 50% of a corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-gains-and-losses.related-party-family.card-example.v2",
+          "preset": "card-example",
+          "text": "Mira sells three investments this year, each at fair value and at a loss:\n\n- **To a nephew, a $3,000 loss.** A nephew is not in the direct line and is not a sibling, so the loss is **allowed**.\n- **To a parent, a $5,000 loss.** A parent is an ancestor, so the loss is **disallowed**.\n- **To Koala Co., a $4,000 loss.** Mira owns 40% of its stock, and people unrelated to Mira own the rest. That is not more than 50%, so the loss is **allowed**.\n\nMira has $3,000 + $4,000 = $7,000 of capital loss to use. The $5,000 is never Mira's to deduct.\n\n**Change one fact.** Mira owns 40% of Koala Co., and Mira's sister owns another 20%. A sibling's shares count as Mira's for this test, so Mira is treated as owning 40% + 20% = 60%. That is more than half, and the $4,000 loss is **disallowed** as well. Only $3,000 is left. Mira's own shares did not change.",
+          "followups": [
+            "What if the parent later sells at a gain?",
+            "How much of a $7,000 capital loss is deductible this year?",
+            "What if Mira sold to a brother-in-law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-gains-and-losses.related-party-family.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Without this list, a family could create deductions whenever it wanted them. A parent could sell a fallen stock to a child, deduct the loss, and still have the stock in the family.\n\nThe rule applies just as firmly to an honest sale, and then the seller bears the cost. Suppose Ben needs cash and sells investment land with a $90,000 basis for its fair value of $50,000. Ben's brother offers to buy it, and so does a cousin.\n\n- **Sold to the cousin:** the loss of $90,000 - $50,000 = $40,000 is allowed. It can offset a $40,000 gain that Ben has on other property, which saves $6,000 at 15%.\n- **Sold to the brother:** the $40,000 loss is disallowed. Ben pays the $6,000, and can never claim the loss later.\n\nThe price and the land are the same. The most the family can recover is a smaller gain if the brother resells the land for more than $50,000.\n\nA preparer who sees a loss should ask who the buyer was. \"A relative\" is not a full answer, because some of a person's relatives are on the list and some are not.",
+          "followups": [
+            "What happens if the brother resells at a profit?",
+            "Is a gain on a sale to the brother taxed?",
+            "How is a sale to a spouse treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.related-party-family.card-plain": 1,
-        "reg-gains-and-losses.related-party-family.card-example": 1,
-        "reg-gains-and-losses.related-party-family.card-matters": 1
+        "reg-gains-and-losses.related-party-family.card-example": 2,
+        "reg-gains-and-losses.related-party-family.card-matters": 2,
+        "reg-gains-and-losses.related-party-family.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "e5dbaf5eedd9",
       "answers": [
         {
-          "id": "reg-gains-and-losses.related-party-later-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The father lost $20,000, but the law would not let him claim it because the buyer was his daughter. It does leave one door open. If she later sells to an outsider at a profit, she can use his unused loss to shrink her gain.\n\nThe door opens only so far. She made $12,000, so $12,000 of his loss is enough to bring her to zero, and the rest has nowhere to go. It cannot turn her profit into a loss, and it does not go back to him.",
+          "id": "reg-gains-and-losses.related-party-later-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Her taxable gain is zero because her father's disallowed loss may be used against her gain, but only up to the amount of that gain.\n\nThe father lost $70,000 - $50,000 = $20,000 and could not deduct it, because a daughter is a related party. The law leaves one way to recover some of it. When the related buyer later sells to an **unrelated** person at a **gain**, the buyer may subtract the disallowed loss.\n\nThree limits control the result:\n\n- **Her basis is her own cost.** She starts at $50,000, not at her father's $70,000. A buyer takes a cost basis, unlike someone who receives a gift.\n- **The offset stops at zero.** It can remove a gain, but it cannot create a loss. She uses $12,000, and the other $8,000 is lost for good.\n- **It goes with the property.** It does not return to the father, and she cannot use it against gains on other assets.\n\nSo the resale price falls into one of three ranges:\n\n| She sells for | Result |\n|---|---|\n| Less than $50,000 | Her own loss only. The father's is not added. |\n| $50,000 to $70,000 | No gain or loss |\n| More than $70,000 | Gain above $70,000 |\n\nThe exam can use a price from any of the three ranges. Compute her gain from her own cost first, and only then look at the father's loss. Her holding period starts with her purchase and does not include her father's.",
           "followups": [
-            "What if she had sold for $80,000?",
-            "Can the father ever use the other $8,000?",
-            "Does her holding period include her father's?"
+            "Would a niece who bought the land get this offset?",
+            "How would a gift of the land have differed?",
+            "How does a wash sale treat a disallowed loss instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.related-party-later-sale.card-steps.v1",
+          "id": "reg-gains-and-losses.related-party-later-sale.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the father's disallowed loss:** $70,000 - $50,000 = $20,000. He deducts none of it.\n2. **Find the daughter's realized gain.** Her basis is what she paid: $62,000 - $50,000 = $12,000.\n3. **Offset her gain with his loss, but not below zero.** She can use only $12,000 of the $20,000, so her recognized gain is **$0**.\n4. **See what is left:** $20,000 - $12,000 = $8,000, lost permanently.\n\nThe usual slip is to subtract the full $20,000 and report an $8,000 loss. Giving her the father's $70,000 basis leads to the same wrong answer: that is the rule for a spouse, not for a daughter who buys.",
+          "text": "1. **Find the father's loss.** $70,000 - $50,000 = $20,000. The buyer is his daughter, so it is disallowed, and he deducts nothing.\n2. **Find the daughter's basis.** She bought the land, so her basis is her cost, $50,000.\n3. **Find her realized gain.** $62,000 - $50,000 = $12,000.\n4. **Apply the father's disallowed loss, but not below zero.** She can use $12,000 of the $20,000. Her recognized gain is $12,000 - $12,000 = **$0**.\n5. **See what is left.** $20,000 - $12,000 = **$8,000**, which nobody can ever deduct.\n\nThe most common mistake is to subtract the full $20,000 in step 4 and report an **$8,000 loss**. The offset can only shrink a gain. Using the father's $70,000 basis for her gives the same wrong amount: $70,000 - $62,000 = $8,000 loss.\n\nTry a higher price to see the full offset work. If she sold for $95,000, her gain would be $45,000, and all $20,000 could be used, leaving $25,000.",
           "followups": [
-            "What would her gain be on a $95,000 sale?",
             "What if she sold for $45,000?",
-            "How would a gift of the land have differed?"
+            "What if the father had sold to a cousin instead?",
+            "Is any gain she reports long-term or short-term?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.related-party-later-sale.card-matters.v1",
+          "id": "reg-gains-and-losses.related-party-later-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "Count what the family gave up. The land fell from $70,000 to $62,000 while they owned it, a true loss of $8,000, and nobody ever deducts it. Had the father sold the land, held as an investment, to a stranger for $50,000, he could have claimed his whole $20,000 loss.\n\nThe daughter has something to lose as well. If she does not know about her father's disallowed loss, she reports a $12,000 gain and, at 15%, pays $1,800 that she does not owe. Nothing in her own purchase papers mentions it, so the father has to tell her what his basis was.",
+          "text": "The offset keeps the family from being taxed on a gain that is not real. The land cost the father $70,000 and left the family for $62,000, so the family lost $8,000 overall. Taxing the daughter on $12,000 would tax a loss.\n\nThe rule is still harsh. That $8,000 is a true economic loss, and nobody deducts it. If the father had sold investment land to a stranger for $50,000, he could have claimed the whole $20,000. A family that sells within the family for convenience pays for it in lost deductions.\n\nThe daughter can lose more through silence. Nothing in her own papers shows her father's basis or his disallowed loss. If he does not tell her, she reports a $12,000 gain. At 15% that is $1,800 of tax that she does not owe, and nobody corrects it.\n\nThe opposite mistake is to claim too much. If she hears about the $20,000 and reports an $8,000 loss, she may use it to offset other gains. The IRS disallows it, and she owes the tax with interest.\n\nA simple habit prevents both: when a sale between relatives produces a loss, write the seller's basis on the buyer's purchase record that day.",
           "followups": [
             "Which relatives count as related parties?",
-            "Does the same offset apply after a wash sale?",
-            "Why can't the disallowed loss increase her loss?"
+            "Can the father use the $8,000 against his own gains?",
+            "What happens if she never sells the land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.related-party-later-sale.card-plain": 1,
-        "reg-gains-and-losses.related-party-later-sale.card-steps": 1,
-        "reg-gains-and-losses.related-party-later-sale.card-matters": 1
+        "reg-gains-and-losses.related-party-later-sale.card-steps": 2,
+        "reg-gains-and-losses.related-party-later-sale.card-matters": 2,
+        "reg-gains-and-losses.related-party-later-sale.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "ca0656ecfcc3",
       "answers": [
         {
-          "id": "reg-gains-and-losses.personal-use-property.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A car loses value because you drive it. That drop is the cost of using it, like the groceries you eat, and the tax law does not share your living costs. So a loss on something you own for personal use is simply ignored.\n\nA gain is different. If a necklace you wore for years sells for more than you paid, you are truly richer, and that is income. The two are never combined, even in the same year, because the car's loss does not exist as far as the return is concerned. There is nothing there to subtract.",
+          "id": "reg-gains-and-losses.personal-use-property.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only the $2,000 gain on the necklace is reported, because the tax law counts gains on personal belongings and ignores losses on them.\n\nThe reason lies in what each one represents. A car loses value because someone drives it. That loss is a cost of living, like groceries, and personal living costs are not deductible. A gain is different. The owner used the necklace for years and still received more than its cost, so the owner is better off, and that is income.\n\nBoth items are capital assets, since personal-use property is not on the list of exclusions. That explains the kind of gain but not the loss:\n\n- **Gain:** a capital gain, long-term if held for more than a year. The necklace is old, so it is long-term.\n- **Loss:** a capital asset's loss, but a **personal** one. Individuals may deduct losses from a business, from property held for profit, and from certain casualties. A family car fits none of these.\n\nBecause the car's loss is not deductible, it never enters the netting. The $6,000 and the $2,000 are not combined, even though the sales were in the same year. The loss does not carry forward either.\n\nThe exam's wrong answers are a $4,000 loss, from netting the two, a $3,000 deduction, from applying the capital loss limit, and zero. For each item, first ask how it was used. Only then compute a gain or loss.",
           "followups": [
-            "Does this rule apply to selling my home?",
-            "What rate applies to the necklace gain?",
-            "What if I used the car partly for business?"
+            "Does the same rule apply to selling my home?",
+            "What if the car had been used in a business?",
+            "Can a stock loss offset the necklace gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.personal-use-property.card-example.v1",
+          "id": "reg-gains-and-losses.personal-use-property.card-example.v2",
           "preset": "card-example",
-          "text": "Riley clears out the apartment and sells two things. A couch that cost $1,200 brings $300, and a bicycle bought three years ago for $2,000 brings $2,900.\n\n- **Couch:** $300 - $1,200 is a $900 loss. It is personal, so it is **not deductible**.\n- **Bicycle:** $2,900 - $2,000 = a **$900 long-term capital gain**, which is taxable.\n\nRiley took in $3,200 for things that cost $3,200, so nothing seems to have been earned. For tax, Riley still has $900 of gain, because the couch's loss cannot be set against it.",
+          "text": "Riley clears out an apartment and sells two things. A couch that cost $1,200 brings $300. A bicycle bought three years ago for $2,000 brings $2,900.\n\n1. **Couch.** $1,200 cost - $300 = $900 loss. The couch was for personal use, so the loss is **not deductible**.\n2. **Bicycle.** $2,900 - $2,000 = $900 gain. It is taxable, and after three years it is a **long-term capital gain**.\n3. **Combine them?** No. The couch's loss does not exist for tax purposes.\n\nRiley paid $3,200 for the two items and sold them for $3,200, yet reports $900 of gain.\n\n**Change one fact.** Riley also sells some Grizzly Inc. stock, held as an investment, at a $900 loss. That loss is deductible, because the stock was held for profit. It offsets the bicycle's $900 gain, and Riley reports no net gain. The stock's loss and the couch's loss are the same size. The difference is why Riley owned each one.",
           "followups": [
             "What if Riley had owned the bicycle for six months?",
-            "What if the bicycle had been bought to resell?",
-            "Can a stock loss offset the bicycle gain?"
+            "What if Riley had bought the bicycle to resell?",
+            "What if the couch had been in a rented-out apartment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.personal-use-property.card-matters.v1",
+          "id": "reg-gains-and-losses.personal-use-property.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rule feels one-sided, and it catches people at expensive moments. A homeowner who paid $400,000 and must sell for $360,000 may count on deducting the $40,000. There is no deduction, not even against a gain on stock, so the loss comes entirely out of their own pocket.\n\nOnline sellers face the smaller version. Someone who sells a houseful of belongings mostly at a loss, and one item at a profit, owes tax on the one profit. Netting the whole sale to zero understates income, and the seller will need proof of what the profitable item cost.",
+          "text": "If personal losses were deductible, everyone would share the cost of everyone else's cars and furniture. The rule prevents that, and it surprises people at expensive moments.\n\nSuppose Alex and Kai bought a home for $400,000 and must sell it for $360,000 after a job loss. They have a $40,000 gain on stock in the same year and assume that the two cancel. The home is personal-use property, so its loss is not deductible. The stock gain is taxed in full, and at 15% that is $6,000 they did not plan for. They learn this after the sale money has been spent on the move.\n\nA smaller version happens to people who sell belongings online. Someone sells 40 items, 39 at a loss and one watch at a $1,500 gain, and is out thousands of dollars overall. The watch's gain is still taxable. Reporting nothing understates income.\n\nThe proof falls on the seller too. If there is no record of what the watch cost, it is hard to show that the gain was not the whole selling price. A receipt for the few things that hold their value is worth keeping for as long as they are owned.",
           "followups": [
-            "Would the loss count if the home had become a rental?",
             "How much gain on a home can be excluded?",
+            "Which other losses does the tax law disallow?",
             "Is a personal car a capital asset?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.personal-use-property.card-plain": 1,
-        "reg-gains-and-losses.personal-use-property.card-example": 1,
-        "reg-gains-and-losses.personal-use-property.card-matters": 1
+        "reg-gains-and-losses.personal-use-property.card-example": 2,
+        "reg-gains-and-losses.personal-use-property.card-matters": 2,
+        "reg-gains-and-losses.personal-use-property.card-detail": 1
       }
     }
   ]

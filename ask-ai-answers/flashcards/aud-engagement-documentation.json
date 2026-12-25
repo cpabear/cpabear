@@ -6,46 +6,47 @@
       "hash": "c47a512bc6a0",
       "answers": [
         {
-          "id": "aud-engagement-documentation.purposes-of-documentation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A math teacher who sees only \"42\" at the bottom of the page cannot tell whether the student worked it out or guessed. The auditor's report is the 42. The file is the working.\n\nThe file has other uses along the way. The person in charge can see who is testing what. A manager can check a junior's work without redoing it. Next year's team can start from what this year's team learned. And when an outside inspector asks how the firm reached its opinion, the file answers for people who may have left long ago.",
+          "id": "aud-engagement-documentation.purposes-of-documentation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor's report is one short letter, and the audit file is everything that stands behind it. If someone challenges the opinion, the file is where the auditor points. That is why supporting the report is the main purpose. The others come from who else uses the same record.\n\n- **Planning and supervision.** The file shows who is testing which area and what is still open. A senior can step in before a gap becomes a crisis.\n- **Review.** A manager, the partner, or an engagement quality reviewer can judge the work from the record without redoing it.\n- **Next year's audit.** The new team can see how the client's systems worked, which risks turned out to be real, and which procedures failed.\n- **Inspections and peer reviews.** Outsiders arrive long after the work is over. The file has to speak for people who may have left the firm.\n\nOne record serves them all because each reader needs the same things: what was done, what it showed, and what was concluded.\n\nAn exam question may offer purposes that sound helpful but are wrong. The file is not a substitute for the client's accounting records. It is not kept so that management can prepare its statements, and it does not guarantee that the statements are right. It belongs to the auditor's side of the engagement: it supports the auditor's opinion, not the client's bookkeeping.",
           "followups": [
             "How much documentation is enough?",
-            "Do these purposes change for a small audit?",
-            "Who inspects audit files?"
+            "Do these purposes change when one person does the whole audit?",
+            "May the file include copies of the client's contracts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.purposes-of-documentation.card-example.v1",
+          "id": "aud-engagement-documentation.purposes-of-documentation.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Bear Co. confirms 30 customer balances and records each one with its reply. That single workpaper goes on to serve several people.\n\nThe senior uses it in February to see that two replies are still missing. The manager reviews it in March. The partner relies on it, with others, before signing the report. In Year 2 a new team reads it and learns that one large customer never answers confirmations, so it plans another test from the start. In Year 3 a peer reviewer picks it out to see whether the Year 1 opinion had support.",
+          "text": "Honeycomb & Hollow LLP confirms 30 customer balances for Bear Co. and records each one with the reply it received. Follow that one workpaper through its life:\n\n1. **February, supervision.** The senior sees that two replies are missing and assigns the follow-up work.\n2. **March, review.** The manager checks the results and the conclusion without calling a single customer.\n3. **Late March, the report.** The partner relies on it, together with the rest of the file, before signing the opinion.\n4. **Year 2, the next audit.** A new team learns that one large customer never answers confirmations, so it plans another test for that balance from the start.\n5. **Year 3, inspection.** A peer reviewer selects it to see whether the Year 1 opinion had support.\n\n**Change one fact.** The staff auditor did the same work but recorded only \"receivables confirmed, fine\". The senior cannot see the two missing replies, the manager has nothing to evaluate, the new team learns nothing, and the peer reviewer finds no support. The work was real, but it now serves none of its purposes.",
           "followups": [
-            "What must the confirmation workpaper record?",
-            "How long must this file be kept?",
-            "What if the two missing replies never came?"
+            "What must the confirmation workpaper record about each item?",
+            "How long must Bear's file be kept?",
+            "Would an oral explanation help the peer reviewer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.purposes-of-documentation.card-matters.v1",
+          "id": "aud-engagement-documentation.purposes-of-documentation.card-matters.v2",
           "preset": "card-matters",
-          "text": "An opinion that nobody can trace back to evidence is only the auditor's word. If Bear Co.'s lender loses $1 million and asks what the auditor did about receivables, a partner with an empty file has no answer, even if the work was done well.\n\nThe smaller purposes prevent trouble earlier. When testing is written up as it happens, a manager notices in time that nobody looked at the new warehouse. When it is not, the gap comes to light after the report is out, and the lender is already relying on it.",
+          "text": "An opinion that nobody can trace to evidence is only the auditor's word. Documentation turns it into something that others can check, and it lets the firm check itself before the report goes out.\n\nSuppose a lender relies on Kodiak Co.'s audited statements and later loses $1,000,000, because inventory in a new warehouse was never there. Consider what the file did at each stage:\n\n- **During the audit.** Nobody wrote up which locations had been counted, so nobody noticed that the new warehouse was missing from the list.\n- **At review.** The manager saw \"inventory observed\" and had no reason to ask which sites that covered.\n- **After the loss.** The partner cannot show what was counted. Even the good work at the other locations is hard to defend.\n\nInventory and equity were overstated, and the opinion said that they were fairly presented. A list of locations with dates and initials would have exposed the gap in February, when it could still be fixed.\n\nThe lender bears the loss, and the firm faces a claim that it has no record to answer. That is why supporting the report comes first among the purposes: every other use of the file helps to make that support real.",
           "followups": [
-            "Can the team explain missing work orally?",
-            "What does the experienced auditor test require?",
-            "Is the audit file part of the client's records?"
+            "What does the experienced auditor test require of a file?",
+            "When does the final file have to be complete?",
+            "Who has to sign off on a workpaper?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.purposes-of-documentation.card-plain": 1,
-        "aud-engagement-documentation.purposes-of-documentation.card-example": 1,
-        "aud-engagement-documentation.purposes-of-documentation.card-matters": 1
+        "aud-engagement-documentation.purposes-of-documentation.card-example": 2,
+        "aud-engagement-documentation.purposes-of-documentation.card-matters": 2,
+        "aud-engagement-documentation.purposes-of-documentation.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "258f13049745",
       "answers": [
         {
-          "id": "aud-engagement-documentation.experienced-auditor-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine handing the file to a skilled auditor from another city who has never met the client or the team, and then leaving the room. Could that person work out what was done, what turned up, and why the hard calls went the way they did?\n\nIf they could, the file is good enough. If they would need to phone someone, it is not. The reader is experienced, so the file does not have to teach auditing. But it must supply everything about this client that a stranger could not know.",
+          "id": "aud-engagement-documentation.experienced-auditor-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test asks whether a stranger could follow the audit from the file alone. The stranger is skilled: someone who understands audit processes, the standards, the client's business environment, and the accounting and auditing issues of its industry. But this person has never worked on the engagement and cannot call the team.\n\nThat mix sets the level of detail. The file need not explain what a confirmation is, because the reader knows. It must say which customers were confirmed, because the reader cannot know that.\n\nThe three things follow the audit from start to finish:\n\n1. **What was done.** Nature is the kind of procedure, timing is when, and extent is how much. \"Agreed 25 invoices from December to shipping documents\" covers all three.\n2. **What it showed.** The results and the evidence, including exceptions, not only the final \"no problem\".\n3. **How the hard questions were settled.** The significant findings, the conclusions, and the judgments behind them. A reader may disagree with a judgment, but must be able to see how it was made.\n\nThe test is the same for every client. A small, simple entity needs fewer pages to pass it, not a lower standard. AICPA and PCAOB standards share it too.\n\nOn the exam, watch who the reader is. Wrong choices name the engagement team, the client's management, or any member of the public. The right one is an experienced auditor with no previous connection to the engagement.",
           "followups": [
-            "Who counts as an experienced auditor?",
-            "Does the test change for a small client?",
-            "Do public company audits use the same test?"
+            "What may a sole practitioner leave out of the file?",
+            "Can the team fill a gap by explaining it orally?",
+            "What makes a finding or issue significant?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.experienced-auditor-test.card-example.v1",
+          "id": "aud-engagement-documentation.experienced-auditor-test.card-example.v2",
           "preset": "card-example",
-          "text": "Two versions of a workpaper on Panda Industries' inventory:\n\n**Version A:** \"Checked inventory costs. Looks fine.\"\n\n**Version B:** \"On January 20, agreed unit costs of 25 items (listed below) to supplier invoices. 24 agreed. Item 17 was overstated by $1,800 because of a freight error. Projected effect is immaterial. Conclusion: costs are not materially misstated.\"\n\nA stranger reading A learns nothing about which items, how many, or what \"fine\" means. A stranger reading B could repeat the test and see why the $1,800 did not change the conclusion.",
+          "text": "Honeycomb & Hollow LLP tests inventory costs at Panda Industries. Compare two versions of the workpaper.\n\n**Version A:** \"Checked inventory costs. Looks fine.\"\n\n**Version B:** \"On January 20, agreed unit costs of 25 items (listed below) to supplier invoices. 24 agreed. Item 17 was overstated by $1,800 because freight was counted twice. The projected effect is immaterial. Conclusion: costs are not materially misstated.\"\n\nPut each to the test:\n\n1. **Procedures.** B gives the kind of test, the date, and the 25 items. A gives none of these.\n2. **Results and evidence.** B reports the one exception, its amount, and its cause. A says \"fine\".\n3. **Judgment and conclusion.** B says why $1,800 did not change the answer. A leaves the reader guessing.\n\nA stranger could repeat Version B and see whether the conclusion holds. Version A fails, even if the same 25 invoices were examined.\n\n**Change one fact.** The senior who wrote Version A is still at the firm and remembers every detail. It still fails, because the test looks at what the file shows and not at what someone could add in conversation.",
           "followups": [
-            "What else should Version B record?",
-            "What if item 17 pointed to fraud?",
-            "How does the file show who reviewed it?"
+            "What else should Version B record before it is complete?",
+            "When does a misstatement become a significant finding?",
+            "Would a small client's file need this much detail?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.experienced-auditor-test.card-matters.v1",
+          "id": "aud-engagement-documentation.experienced-auditor-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "The people who question an audit are nearly always strangers to it: a peer reviewer, a regulator, a court. They come two or three years later, when the senior has changed jobs and the manager remembers little. A file written for insiders fails them.\n\nIt fails the firm as well. Suppose the team made a sound judgment that a $2 million loan was collectible but never wrote down why. When the borrower defaults, nobody can show that the judgment was reasonable at the time, and it looks as though the auditor never thought about it.",
+          "text": "Nearly everyone who questions an audit is a stranger to it: a peer reviewer, a regulator, a court. They come years later, when the senior has changed jobs and the manager remembers little. A file written for insiders fails at exactly the moment when it is needed.\n\nTake a $2,000,000 loan receivable on Grizzly Inc.'s balance sheet. The team decided that it was collectible after a careful look at the borrower's cash flows and the collateral. The file says only \"loan reviewed, collectible\".\n\nTwo years later the borrower defaults:\n\n1. Shareholders claim that receivables and income were overstated when the auditor signed.\n2. An inspector opens the file and finds a conclusion with no evidence and no reasoning.\n3. The firm cannot show that the judgment was reasonable at the time. It looks as though nobody thought about it.\n\nA sound judgment and a careless one now look the same, and the firm pays for the careless one.\n\nThe test helps before the report as well. A senior who must write for a stranger has to spell out why the loan is collectible. If the reasons look thin on paper, the partner can ask for more evidence while there is still time to correct the statements.",
           "followups": [
-            "What are significant professional judgments?",
-            "Can an oral explanation fill a gap?",
-            "Must every judgment be documented?"
+            "What should the file record about a hard judgment?",
+            "Must every judgment the auditor made be documented?",
+            "How long would the firm have had to keep this file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.experienced-auditor-test.card-plain": 1,
-        "aud-engagement-documentation.experienced-auditor-test.card-example": 1,
-        "aud-engagement-documentation.experienced-auditor-test.card-matters": 1
+        "aud-engagement-documentation.experienced-auditor-test.card-example": 2,
+        "aud-engagement-documentation.experienced-auditor-test.card-matters": 2,
+        "aud-engagement-documentation.experienced-auditor-test.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "8a94da9225b8",
       "answers": [
         {
-          "id": "aud-engagement-documentation.oral-explanations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Talking can explain what is written, but it cannot stand in for what is missing.\n\nIf the file says \"tested 25 invoices, see list\", the senior may explain what a tick mark on the list means. That makes a real record clearer. If the file says nothing about invoices, \"oh yes, we tested those\" has nothing to attach to. Memory fades, people misremember in their own favor, and nobody can check a spoken claim. So the work counts only if some trace of it was put on file.",
+          "id": "aud-engagement-documentation.oral-explanations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Talking can explain what is written, but it cannot stand in for what is missing. The dividing line is whether the file already holds some record of the work.\n\n**When it does,** an oral explanation can make that record clearer. The team may tell a reviewer what a tick mark means, how a schedule is laid out, or which of two totals carries forward. The evidence is already on paper, and the words only help someone read it.\n\n**When it does not,** there is nothing for the words to clarify. \"We tested those invoices\" adds a claim, not evidence. Nobody can see which invoices, what they showed, or who looked at them.\n\nThe reason is reliability. Memories fade, and people tend to remember in their own favor. A spoken claim made years later cannot be checked against anything. The auditor would not accept that from a client in place of a document, and reviewers do not accept it from the auditor.\n\nThe PCAOB makes the point sharper for issuers. If the documentation does not show that a procedure was performed, the auditor must prove it with persuasive other evidence, and oral explanation alone is not enough.\n\nWatch for two exam traps. One choice says that oral explanations are worthless, which goes too far, since they may clarify. The other says that they are enough if the partner gives them, or if several team members agree. Rank and numbers do not turn talk into documentation.",
           "followups": [
-            "What is the rule for issuer audits?",
-            "Can missing work be written up later?",
-            "What must each test's workpaper record?"
+            "What might count as persuasive other evidence?",
+            "Can work done before the report date be written up later?",
+            "What must the record of a test identify?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.oral-explanations.card-example.v1",
+          "id": "aud-engagement-documentation.oral-explanations.card-example.v2",
           "preset": "card-example",
-          "text": "A peer reviewer looks at the audit of Kodiak Co., a private company, and asks two questions.\n\nFirst: \"This schedule marks six invoices with a T. What does it mean?\" The senior says that T means agreed to the shipping document. The schedule names the invoices and documents, so the answer clears up something already there.\n\nSecond: \"Where is the test of the warranty reserve?\" The senior says, \"We did it. I remember the spreadsheet.\" Nothing in the file mentions it. That answer supports nothing, and the reviewer treats the reserve as untested.",
+          "text": "A peer reviewer looks at Honeycomb & Hollow LLP's audit of Kodiak Co., a private company, and asks two questions.\n\n1. **\"This schedule marks six invoices with a T. What does it mean?\"** The senior says that T means agreed to the shipping document. The schedule already names the six invoices and the documents, so the reviewer can check the answer. The explanation clarifies a record that exists.\n2. **\"Where is the test of the $240,000 warranty liability?\"** The senior says, \"We did it. I remember the spreadsheet.\" Nothing in the file mentions it. The explanation has no record to clarify, so it supports nothing, and the reviewer treats the liability as untested.\n\nBoth answers were honest, and both came from the same person. The file made the difference.\n\n**Change one fact.** The file holds a dated schedule that lists the warranty claims examined and the result, but does not say where the claims data came from. Now the senior's explanation that it came from the service department's log is useful. The work is on record, and the words explain one part of it.",
           "followups": [
-            "Could the team add the warranty work now?",
-            "What would an experienced auditor need to see?",
-            "What evidence might support the work in an issuer audit?"
+            "What would an experienced auditor need to see for the warranty test?",
+            "Could the team add a note to the completed file now?",
+            "Would the answer be different for a public company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.oral-explanations.card-matters.v1",
+          "id": "aud-engagement-documentation.oral-explanations.card-matters.v2",
           "preset": "card-matters",
-          "text": "If spoken assurances were enough, a weak audit would be impossible to catch. Any team asked about a gap could say, \"We did that,\" and an inspector would have to take its word, much as if the auditor had taken management's.\n\nThe rule also catches honest teams. A senior who tested $900,000 of year-end sales, got busy, and never wrote it up has left the partner signing a report whose support exists in one person's memory. If those sales prove false, the investor's lawyer will ask for the workpaper and not for the senior's recollection.",
+          "text": "If spoken assurances were enough, a weak audit could never be caught. Any team asked about a gap could say, \"We did that,\" and an inspector would have to take its word. The rule puts the burden on the people who could easily have written the work down.\n\nIt also protects against honest failures. Suppose a senior at Honeycomb & Hollow LLP tests $900,000 of Bear Co.'s year-end sales, finds that one $300,000 invoice looks odd, and gets busy before writing anything up. Follow what happens next:\n\n- **At review,** the manager sees no test of year-end sales. The senior says it was done and \"mostly fine\", and the manager moves on.\n- **At signing,** the partner relies on work whose only record is one person's memory. Nobody else hears about the odd invoice.\n- **A year later,** the $300,000 sale proves to be fake. Revenue and receivables were overstated, and a bank had lent against them.\n\nThe bank's lawyer asks for the workpaper, not for the senior's recollection. The firm cannot show what it tested or what it knew.\n\nA written record would have helped much earlier. The odd invoice would have been on the page in front of the manager, before the report went out.",
           "followups": [
-            "How long after the report can a test be written up?",
-            "What are the main purposes of the file?",
-            "Does \"not documented, not done\" apply to small audits?"
+            "What are the main purposes of the audit file?",
+            "How must the file treat information that conflicts with the conclusion?",
+            "Does this rule apply when a partner works alone?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.oral-explanations.card-plain": 1,
-        "aud-engagement-documentation.oral-explanations.card-example": 1,
-        "aud-engagement-documentation.oral-explanations.card-matters": 1
+        "aud-engagement-documentation.oral-explanations.card-example": 2,
+        "aud-engagement-documentation.oral-explanations.card-matters": 2,
+        "aud-engagement-documentation.oral-explanations.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "27a2a2eee501",
       "answers": [
         {
-          "id": "aud-engagement-documentation.four-items-recorded.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each workpaper should answer four short questions. Which items did you look at? Who did the work, and when? Who checked it, when, and how closely? And what did you decide?\n\nThe first surprises people most. \"Tested 40 invoices\" is not enough, because nobody else could pull the same 40. Listing the invoice numbers means that another auditor could go to the drawer, take out the same papers, and see whether they reach the same answer.",
+          "id": "aud-engagement-documentation.four-items-recorded.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each item answers a question that a later reader will ask about the test.\n\n1. **Which items?** Identifying characteristics point to the exact items: invoice numbers, check numbers, entry numbers, or transaction dates. The aim is that another auditor could pull the same items and repeat the test. \"Tested 40 invoices\" gives a count, not an identity.\n2. **Who did it, and when was it finished?** The name shows who can be held responsible and whether the person had enough experience for the task. The date shows what could have been known by then, and that the work was done before the report.\n3. **Who reviewed it, when, and how far?** A review of every line is different from a glance at the conclusion, so the extent is recorded along with the date.\n4. **What was concluded?** Results alone are not enough. A list of 40 invoices with one exception leaves the reader asking whether that exception matters.\n\nThe form does not matter. A memo, a schedule, a screenshot, or a data analytics output can all serve, on paper or electronically, as long as the four items are there.\n\nOn the exam, watch for the first item. A stem describes a note such as \"tested a sample of entries, no exceptions\" and asks what is wrong. The missing piece is usually the identity of the items, not the size of the sample. Copies of every document tested are not required, because identifying them is enough.",
           "followups": [
-            "What identifies an item with no number?",
-            "Why record the extent of the review?",
-            "Must the file include copies of the invoices?"
+            "How would a journal entry test identify its items?",
+            "What if one person performs all of the audit work?",
+            "What extra records does a significant finding need?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.four-items-recorded.card-example.v1",
+          "id": "aud-engagement-documentation.four-items-recorded.card-example.v2",
           "preset": "card-example",
-          "text": "A staff auditor at Grizzly Inc. tests year-end sales. The workpaper reads:\n\n\"Invoices 7710 to 7734, all sales from December 27 to 31, agreed to shipping documents. All 25 shipped by December 31. Conclusion: no cutoff error found. J. Ortiz, January 18. Reviewed in full by M. Chen, January 24.\"\n\nAll four items are there. Take out the invoice numbers and no one could repeat the test. Take out the last sentence and no one could tell whether a more senior person ever looked at it.",
+          "text": "A staff auditor at Honeycomb & Hollow LLP tests year-end sales at Grizzly Inc. The workpaper reads:\n\n\"Invoices 7710 to 7734, all sales from December 27 to 31, agreed to shipping documents. All 25 shipped by December 31. Conclusion: no cutoff error found. J. Ortiz, January 18. Reviewed in full by M. Chen, January 24.\"\n\nCheck it against the list:\n\n1. **Items identified:** invoices 7710 to 7734, which is 25 invoices. Anyone could pull the same ones.\n2. **Performed by:** J. Ortiz, finished January 18.\n3. **Reviewed by:** M. Chen on January 24, in full.\n4. **Conclusion:** no cutoff error found.\n\nThe workpaper is complete.\n\n**Change one fact.** The first sentence says only \"25 late December invoices agreed to shipping documents\". The names, dates, and conclusion are all still there, but the test can no longer be repeated. If a customer later disputes a December 30 sale, nobody can tell whether that invoice was among the 25. One missing item is enough to make the workpaper fall short.",
           "followups": [
             "What if one invoice had shipped on January 3?",
-            "How would a journal entry test identify its items?",
-            "Can one person both perform and review the work?"
+            "When must the review be finished?",
+            "Would the workpaper need copies of all 25 invoices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.four-items-recorded.card-matters.v1",
+          "id": "aud-engagement-documentation.four-items-recorded.card-matters.v2",
           "preset": "card-matters",
-          "text": "Vague workpapers hide thin work. \"Sampled some receivables, no exceptions\" could mean 40 confirmed balances or two friendly phone calls, and a reviewer has no way to know which. The missing detail is where a fake customer slips through.\n\nNames and dates matter for the same reason. If the review is dated after the report, the partner signed before anyone had checked the work. An inspector will see that at once, and a lender who relied on the report was relying on testing that no second person had looked at.",
+          "text": "Vague workpapers hide thin work. \"Sampled some receivables, no exceptions\" could mean 40 confirmed balances or two friendly phone calls, and a reviewer has no way to know which. Each of the four items takes away one place to hide.\n\nSuppose that Polar Inc. has a $500,000 receivable from a customer that does not exist. The audit file contains exactly that vague note, with no list, no names, and no dates:\n\n- **No list of items.** The manager cannot see that the fake customer, the largest balance, was left out of the sample.\n- **No preparer.** Nobody knows to ask the new staff member who skipped it because the address looked wrong.\n- **No review date.** Nobody can tell whether a second person looked at the work before the report was signed.\n- **No conclusion.** The note never says whether receivables are fairly stated, so nobody has taken a position on it.\n\nPolar's receivables and revenue are overstated by $500,000, and the report says that the statements are fairly presented. A lender that sets its credit limit from the receivables balance now has $500,000 of security that is not there.\n\nThe team may have been careless rather than dishonest. But a workpaper that listed its items would have shown the gap to the first person who read it.",
           "followups": [
-            "When must the review be finished?",
-            "Which standard sets these requirements for nonissuers?",
-            "What else is documented for significant findings?"
+            "What happens when a customer never answers a confirmation?",
+            "Must the partner review all of the documentation personally?",
+            "What is the test for whether documentation is sufficient?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.four-items-recorded.card-plain": 1,
-        "aud-engagement-documentation.four-items-recorded.card-example": 1,
-        "aud-engagement-documentation.four-items-recorded.card-matters": 1
+        "aud-engagement-documentation.four-items-recorded.card-example": 2,
+        "aud-engagement-documentation.four-items-recorded.card-matters": 2,
+        "aud-engagement-documentation.four-items-recorded.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "f5541f59e1e5",
       "answers": [
         {
-          "id": "aud-engagement-documentation.departure-from-requirement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some audit steps are close to mandatory: you do them unless, in a rare case, they would not work. If you take another route, the file has to answer two questions. Why couldn't you go the normal way? And how do we know that your way arrived at the same place?\n\nOne answer without the other falls short. A good reason with no substitute work leaves a hole in the audit. Clever substitute work with no reason leaves the reader wondering why the ordinary step was dropped.",
+          "id": "aud-engagement-documentation.departure-from-requirement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A presumptively mandatory requirement is one the auditor is expected to follow in every case where it is relevant, except in rare circumstances. The standards signal it with the word \"should\". The word \"must\" signals an unconditional requirement, which allows no departure when it applies.\n\nBecause departures are rare, the file has to explain both sides of one.\n\n1. **The justification.** Why did the required procedure not work here? The usual reason is that, in these particular facts, it would not have achieved its purpose. A tight budget, a late start, or a client's annoyance is not a reason of that kind.\n2. **The alternative.** What did the auditor do instead, and how did that achieve what the requirement was meant to achieve? This means naming the purpose of the rule and matching the substitute to it.\n\nOne without the other falls short. A good reason with no substitute leaves a hole in the evidence. Good substitute work with no reason leaves a reader unable to tell a choice from an oversight.\n\nThe rule covers requirements only. Much of the standards is guidance on how a requirement might be met, and choosing a different way of meeting it is ordinary judgment, not a departure.\n\nOn the exam, wrong choices may offer only half of the answer, or add something the rule does not ask for, such as the client's written consent. A departure that is properly explained does not by itself lead to a modified opinion.",
           "followups": [
-            "Which word marks a presumptively mandatory requirement?",
-            "Is a tight budget a good justification?",
-            "Can a \"must\" requirement be departed from?"
+            "What are alternative procedures for a confirmation with no reply?",
+            "How should the file treat hard judgments in general?",
+            "Would an oral explanation of the departure be enough?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.departure-from-requirement.card-example.v1",
+          "id": "aud-engagement-documentation.departure-from-requirement.card-example.v2",
           "preset": "card-example",
-          "text": "A standard says that the auditor should perform a certain step using original documents. At Cub Co., a private company, a burst pipe has destroyed them.\n\nThe auditor writes: \"Originals were destroyed on November 9 (insurer's report attached), so the step could not be performed. We obtained copies directly from Cub's 12 suppliers and agreed them to payments in the bank statements. This gives evidence of the amounts and dates that the originals would have shown.\"\n\nThe first sentence is the justification. The rest shows how the alternative met the step's purpose.",
+          "text": "Honeycomb & Hollow LLP audits Panda Industries, a private company. A standard says that the auditor should perform a certain step using original documents. A burst pipe at Panda has destroyed them.\n\nThe senior writes:\n\n\"Originals were destroyed on November 9 (insurer's report attached), so the step could not be performed. We obtained copies directly from Panda's 12 suppliers and agreed them to payments in the bank statements. This gives evidence of the amounts and dates that the originals would have shown.\"\n\n1. **Justification:** the first sentence. The step was impossible, and the insurer's report backs that up.\n2. **Alternative and purpose:** the rest. The step existed to give evidence of amounts and dates, and copies from outsiders plus bank payments give the same thing.\n\nThe documentation is complete.\n\n**Change one fact.** The copies came from Panda's own purchasing clerk instead of the suppliers. The justification still holds, but the second part fails. Documents that passed through the client's hands are weaker evidence than documents from outsiders, so the file would not show that the purpose was achieved. The team needs a better substitute, not a longer memo.",
           "followups": [
-            "What if the suppliers had not replied?",
-            "Who should approve a departure like this?",
+            "What if some of the suppliers had not replied?",
+            "What else must this workpaper record about the items tested?",
             "Would \"documents unavailable\" be enough by itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.departure-from-requirement.card-matters.v1",
+          "id": "aud-engagement-documentation.departure-from-requirement.card-matters.v2",
           "preset": "card-matters",
-          "text": "On paper, a justified departure and a forgotten step look the same: the usual work is not there. Only the explanation tells them apart. A team that made a sensible choice and said nothing will be treated as having missed the requirement.\n\nWriting it down also tests the choice. An auditor who has to explain how the substitute did the same job may realize that it did not: copies supplied by the client's own staff, for instance, do not replace documents from outsiders. Better to find that out before a lender relies on the opinion.",
+          "text": "On paper, a justified departure and a forgotten step look the same: the usual work is not there. Only the explanation tells them apart. The rule leaves room for judgment in unusual cases while making the auditor answer for using it.\n\nWriting the reason down also tests it. Suppose the team auditing Koala Co. skips a required procedure on $700,000 of consigned inventory because the warehouse is far away. The senior relies on a list that the warehouse manager emailed.\n\nAsked to document the departure, the senior would have to write two sentences: why the procedure could not work, and how the emailed list did the same job. Neither can be written honestly. Distance is an inconvenience, and the list proves only that someone typed it.\n\nIf nothing is written, nobody faces that question:\n\n- The reviewer sees a list and assumes that the procedure was done.\n- $250,000 of the goods had already been sold, so inventory is overstated and cost of goods sold is understated.\n- Profit is overstated by the same $250,000, before tax, and Koala's bank renews its loan on the strength of it.\n\nThe bank carries a risk it did not agree to, and the firm cannot say whether it chose to skip the step or simply missed it.",
           "followups": [
-            "What are alternative procedures?",
-            "How would a reviewer judge the justification?",
-            "Is this required in issuer audits too?"
+            "Do issuer audits have the same documentation test?",
+            "Who has to review a workpaper like this one?",
+            "What if the departure involves a significant risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.departure-from-requirement.card-plain": 1,
-        "aud-engagement-documentation.departure-from-requirement.card-example": 1,
-        "aud-engagement-documentation.departure-from-requirement.card-matters": 1
+        "aud-engagement-documentation.departure-from-requirement.card-example": 2,
+        "aud-engagement-documentation.departure-from-requirement.card-matters": 2,
+        "aud-engagement-documentation.departure-from-requirement.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "e2564f6f6585",
       "answers": [
         {
-          "id": "aud-engagement-documentation.inconsistent-information.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Evidence rarely points all one way. Nine signs may say that a debt will be paid, and one says that it will not. The auditor may still conclude that it will be. What the auditor may not do is keep quiet about the tenth.\n\nThe file has to show that the odd piece was noticed and explain why it did not change the answer. Dropping it out of sight is dishonest. Leaving it in the file with no comment is hardly better, because a reader will see the contradiction and nobody's reply to it.",
+          "id": "aud-engagement-documentation.inconsistent-information.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Evidence rarely points all one way. Nine signs may say that a debt will be paid, and one may say that it will not. The auditor can still conclude that it will be paid, but the file has to deal with the tenth sign in the open.\n\nThree parts make a complete record:\n\n- **The information itself.** It stays in the file. It is evidence, not clutter, so it is not like a superseded draft that can be thrown out.\n- **What the auditor did about it.** That may be more work, a discussion with management or a specialist, or a closer look at how reliable the information is.\n- **Why the conclusion stands.** Or, if it does not stand, how it changed.\n\nThe rule applies when the information is inconsistent with the auditor's **final conclusion on a significant matter**. A trivial mismatch on a small account does not call for a memo.\n\nThe reason for the rule is the way people think. Once someone has reached a conclusion, contrary evidence is easy to explain away or forget. Having to answer it in writing makes the auditor look again.\n\nExam choices may offer three wrong routes: remove the item, because the final conclusion makes it out of date; leave it in without comment, so that readers can judge for themselves; or modify the report automatically. None is right. Contrary evidence does not decide the opinion. It decides what the auditor has to explain.",
           "followups": [
-            "What if the inconsistency changes the conclusion?",
-            "Are drafts with old conclusions kept?",
-            "Does this rule cover minor matters?"
+            "Which old papers may be discarded before the file closes?",
+            "What if the contrary fact comes to light after the report?",
+            "What makes a matter significant?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.inconsistent-information.card-example.v1",
+          "id": "aud-engagement-documentation.inconsistent-information.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor concludes that Koala Co.'s $600,000 receivable from a hotel chain is collectible. The hotel paid on time all year, and its March payment cleared. The file also holds a February news story that the hotel was closing five locations.\n\nA note resolves it: \"Read the hotel's latest statements and spoke with its credit manager on March 8. The closures were planned and paid for from cash. Payments of $210,000 were received after year-end. The story does not change our conclusion.\"\n\nWithout that note, the news story contradicts the conclusion and nothing explains why.",
+          "text": "Honeycomb & Hollow LLP concludes that Koala Co.'s $600,000 receivable from a hotel chain is collectible. The hotel paid on time all year. But the file also holds a February news story that the hotel is closing five locations.\n\nThe team works through it:\n\n1. **Is it inconsistent?** Yes. A chain that is shrinking may not pay its debts.\n2. **What was done?** On March 8 the senior read the hotel's latest statements and spoke with its credit manager. The closures were planned and paid for from cash. Payments of $210,000 had arrived since year-end.\n3. **Why does the conclusion stand?** The new evidence shows that the hotel can still pay the remaining $600,000 - $210,000 = $390,000.\n\nThe file records all three steps, and the news story stays beside them.\n\n**Change one fact.** The hotel has paid nothing since year-end, and its credit manager will not return calls. The same documentation rule applies, but the honest result changes. The team can no longer explain the story away, so it has to rethink the conclusion and consider whether Koala's allowance for credit losses is large enough.",
           "followups": [
-            "What if the hotel had missed its March payment?",
-            "Could the auditor simply remove the news story?",
-            "Who should be consulted on a hard call?"
+            "Could the senior simply remove the news story?",
+            "What should the file show about the talk with the credit manager?",
+            "What if the hotel failed after the report was issued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.inconsistent-information.card-matters.v1",
+          "id": "aud-engagement-documentation.inconsistent-information.card-matters.v2",
           "preset": "card-matters",
-          "text": "When a company fails, investigators look first for the warning the auditor saw and passed over. An unexplained contradiction in the file is that warning, dated and signed. It suggests that the team noticed the problem and hoped nobody would ask.\n\nThe rule does its best work before that. Having to answer the awkward fact in writing makes the auditor think about it. Some of the time the honest answer is \"this does change our view\", the receivable is written down, and the investors learn of the loss a year earlier than they otherwise would have.",
+          "text": "When a company fails, investigators look first for the warning that the auditor saw and passed over. An unexplained contradiction in the file is that warning, with a date on it.\n\nSuppose the auditor of Grizzly Inc. concludes that a $4,000,000 plant is not impaired, based on management's forecast. Deep in the file is an email from Grizzly's sales director saying that the plant's main customer will leave in June. Nobody comments on it.\n\n- **What should have happened.** The forecast assumed that customer. Someone had to ask management about it, run the numbers without the customer, and write down the result. The honest answer may have been a $1,500,000 write-down.\n- **What happened instead.** Assets and income were overstated by $1,500,000, before tax. Investors bought shares on a plant that was about to lose most of its work.\n- **What the file shows later.** The team had the email. It either missed the point or hoped that nobody would ask.\n\nThe investors learn of the loss a year late, and the firm's own file is the best evidence against it.\n\nThe rule does most of its good before then. An auditor who has to answer the awkward fact in writing may find that there is no good answer, and change the conclusion in time.",
           "followups": [
-            "What makes a matter significant?",
-            "What if new information appears after the file is closed?",
-            "How are significant judgments documented?"
+            "Who should be consulted on a hard judgment?",
+            "What must be recorded about discussions with management?",
+            "Where are significant issues gathered in an issuer audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.inconsistent-information.card-plain": 1,
-        "aud-engagement-documentation.inconsistent-information.card-example": 1,
-        "aud-engagement-documentation.inconsistent-information.card-matters": 1
+        "aud-engagement-documentation.inconsistent-information.card-example": 2,
+        "aud-engagement-documentation.inconsistent-information.card-matters": 2,
+        "aud-engagement-documentation.inconsistent-information.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "804927966922",
       "answers": [
         {
-          "id": "aud-engagement-documentation.discussions-of-findings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When something important comes up and the auditor talks it over with the client, the file needs the basics of any good meeting note: the subject, the date, and the names.\n\nEach of them does some work. \"Discussed the lawsuit with management\" could mean a hallway chat with an assistant in October or a formal meeting with the CEO the day before the report. Those are very different pieces of evidence. The name shows whether the person had the authority to answer, and the date shows what was known at that point.",
+          "id": "aud-engagement-documentation.discussions-of-findings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of the three facts answers a different question about how much the discussion is worth as evidence.\n\n- **What was discussed.** The subject and what each side said: the auditor's concern, management's response, and any agreement reached. \"Discussed the lawsuit\" says that a conversation took place but not what came out of it.\n- **When.** The date shows what was known at that point. An answer given in October may be out of date by the time of the report.\n- **With whom.** The name and position show whether the person had the knowledge and the authority to answer. A controller can explain an entry. Only certain people can commit the company to recording a loss.\n\nThe rule covers discussions with management, those charged with governance (such as the board or its audit committee), and others, such as a lawyer or a specialist. It applies to **significant** findings or issues, not to every routine question asked during fieldwork.\n\nThe record does not have to be a formal document. A short memo by the auditor is enough, and so are the client's own minutes if they are an adequate record of the meeting.\n\nOn the exam, a tempting wrong choice requires something extra, such as management's signature on the note. The auditor writes the record, and no signature is needed. Another wrong choice treats the discussion as settling the matter. Talking to management is one piece of evidence, and the auditor still needs support for the conclusion.",
           "followups": [
-            "Do routine conversations need this record?",
-            "What counts as a significant finding?",
-            "Can the client's meeting minutes serve as the record?"
+            "Which findings count as significant?",
+            "What if management's answer conflicts with other evidence?",
+            "How does an issuer audit bring these findings together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.discussions-of-findings.card-example.v1",
+          "id": "aud-engagement-documentation.discussions-of-findings.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Polar Inc. believes the company should write its Denver plant down by $1.5 million. The file records: \"February 11, meeting with CFO R. Diaz and controller P. Lund. Discussed our view that the Denver plant's cash flows do not support its $6 million carrying amount. The CFO agreed to record the impairment.\"\n\nIf the CFO later says, \"I never agreed to that,\" the note settles it. A note saying only \"management agrees with impairment\" would leave open who agreed, when, and to what amount.",
+          "text": "Honeycomb & Hollow LLP believes that Polar Inc. should write its Denver plant down from $6,000,000 to $4,500,000. The file records:\n\n\"February 11, meeting with CFO R. Diaz and controller P. Lund. We explained that the Denver plant's cash flows do not support its $6,000,000 carrying amount and that its fair value is $4,500,000. The CFO agreed to record the impairment.\"\n\n1. **What:** the plant, the reason, and the amount, $6,000,000 - $4,500,000 = $1,500,000.\n2. **When:** February 11, before the report.\n3. **With whom:** two named people, with their positions.\n\nIf the CFO later says, \"I never agreed to that,\" the note settles it.\n\n**Change one fact.** The note says only \"management agrees with impairment\". Now nobody can tell who agreed, when, or to how much. If the final statements show a $900,000 write-down, the file cannot explain whether Polar changed its mind, the auditor did, or the figure was never settled. The meeting took place, but its record is of little use.",
           "followups": [
-            "What if the CFO had disagreed?",
-            "Would the audit committee also be told?",
-            "What else must the file show about the impairment?"
+            "What should the file show if the CFO had disagreed?",
+            "What else must the file show about the impairment judgment?",
+            "Could the audit committee's minutes serve as the record?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.discussions-of-findings.card-matters.v1",
+          "id": "aud-engagement-documentation.discussions-of-findings.card-matters.v2",
           "preset": "card-matters",
-          "text": "Disputes about an audit often come down to who told whom. A CEO facing angry shareholders may say that the auditors never raised the falling value of the Denver plant. An auditor with a dated note naming the CEO can show otherwise. One without it is in a contest of memories against someone with a strong reason to forget.\n\nThe record helps inside the team as well. A partner who sees that a $1.5 million question was discussed only with a junior bookkeeper knows that the auditor still has no answer from anyone entitled to give one.",
+          "text": "Disputes about an audit often come down to who told whom. The record settles them while memories are still fresh, and before anyone has a reason to forget.\n\nSuppose Kodiak Co. has a lawsuit that its lawyer expects to lose, at a cost of $800,000. The auditor raises it in the hallway with an assistant controller, who says, \"I think that's being handled.\" The file says, \"Discussed lawsuit with management, no adjustment needed.\"\n\nEach missing fact does harm:\n\n- **No name.** The partner reads \"management\" and pictures the CFO. In fact, nobody with the authority to answer was ever asked.\n- **No date.** The talk took place in October, before the lawyer's latest letter.\n- **No content.** The note gives a conclusion with no reason, so the reviewer cannot question it.\n\nThe $800,000 is probable and can be estimated, so it should have been accrued. Liabilities are understated, profit is overstated, and the bank renews Kodiak's credit line.\n\nWhen the company loses the case, its CEO says that the auditors never brought it up. A dated note of a meeting with the CEO would have answered that. More likely, it would have led to the accrual, because a CEO asked directly has to give an answer that goes on record.",
           "followups": [
-            "Who are those charged with governance?",
-            "Must an oral discussion be documented right away?",
-            "What if management's explanation conflicts with other evidence?"
+            "Do routine questions to staff need this record?",
+            "Is management's oral answer enough evidence by itself?",
+            "What if the auditor learns of the lost case after the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.discussions-of-findings.card-plain": 1,
-        "aud-engagement-documentation.discussions-of-findings.card-example": 1,
-        "aud-engagement-documentation.discussions-of-findings.card-matters": 1
+        "aud-engagement-documentation.discussions-of-findings.card-example": 2,
+        "aud-engagement-documentation.discussions-of-findings.card-matters": 2,
+        "aud-engagement-documentation.discussions-of-findings.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "82b2e0fa63dc",
       "answers": [
         {
-          "id": "aud-engagement-documentation.significant-findings-kinds.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These are the parts of the audit that somebody will ask about later, and they fall into four groups. The areas that worried you from the start. The results that did not come out as they should. The places where you struggled to do the work at all. And anything that might stop you from giving a clean report.\n\nRoutine work can be recorded briefly. Here the file has to go further and show how the conclusion was reached, what else was considered, and who was consulted.",
+          "id": "aud-engagement-documentation.significant-findings-kinds.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These are the parts of the audit that someone will ask about later. The four kinds cover the places where an opinion is most likely to go wrong.\n\n1. **Significant risks.** These areas were marked in planning as needing special attention, such as revenue recognition or a complex estimate. The work on them matters even when nothing goes wrong.\n2. **Results that do not fit.** A test shows that the statements could be materially misstated, or that the original risk assessment was too low. The file must show what changed in response.\n3. **Significant difficulty.** The auditor could not do the work as planned: records were missing, access was delayed, or a count could not be observed on time. The reader needs to see how the evidence was obtained in the end.\n4. **Possible modification of the report.** Anything that might lead to a qualified opinion, an adverse opinion, or a disclaimer belongs here, even if the final report is clean.\n\nFor each one, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others. Routine work needs far less.\n\nTwo traps appear on the exam. One is to pick a trivial misstatement because it is an actual error, when size and consequence matter more. The other is to leave out a matter that was resolved. A matter is significant because of what it could have done to the audit, not because it stayed open.",
           "followups": [
-            "What must be documented for each finding?",
-            "Is every misstatement a significant finding?",
-            "Where are these findings collected for an issuer?"
+            "What does consultation look like in the file?",
+            "What must an issuer's auditor do with these findings?",
+            "Must discussions of these findings be recorded too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.significant-findings-kinds.card-example.v1",
+          "id": "aud-engagement-documentation.significant-findings-kinds.card-example.v2",
           "preset": "card-example",
-          "text": "In the audit of Kodiak Co., a private company, the team lists what came up:\n\n- Revenue on long-term contracts, a significant risk, needed an estimate of costs to complete.\n- A test of payables found $180,000 of unrecorded bills, so the risk for payables was raised.\n- A warehouse was closed by a strike for three weeks, which delayed the inventory count.\n- The $90 petty cash fund was short by $4.\n\nThe first three are significant: a significant risk, a result that changed the risk assessment, and serious difficulty in applying a procedure. The $4 is not, and one line in the file is plenty.",
+          "text": "Honeycomb & Hollow LLP is finishing the audit of Kodiak Co., a private company. The team lists what came up and sorts it:\n\n1. **Revenue on long-term contracts** depends on estimated costs to complete and was marked as a significant risk in planning. **Significant** (first kind).\n2. **$180,000 of unrecorded bills** turned up in a test of payables, so the team raised its risk assessment. **Significant** (second kind).\n3. **A strike closed a warehouse** for three weeks and delayed the inventory count. **Significant** (third kind).\n4. **Petty cash was short by $4.** Not significant. One line in the file is enough.\n\nFor the first three, the file goes on to show how each conclusion was reached, what else was considered, and who was consulted.\n\n**Change one fact.** The strike never ended, and the team could not count that inventory or test it in any other way. The matter now also belongs to the fourth kind. If the inventory is material, the missing evidence could lead to a qualified opinion or a disclaimer, so the file must show how the auditor weighed the effect on the report.",
           "followups": [
-            "What would the file say about the delayed count?",
-            "Which finding could lead to a modified report?",
-            "Who reviews the contract estimate?"
+            "What alternatives might the team record for the contract revenue?",
+            "How would the file treat evidence against its conclusion?",
+            "Would this list have to be in a special document?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.significant-findings-kinds.card-matters.v2",
+          "id": "aud-engagement-documentation.significant-findings-kinds.card-matters.v3",
           "preset": "card-matters",
-          "text": "A file can run to thousands of pages, and the trouble is usually on ten of them. Marking the hard calls lets the partner spend time where the opinion could be wrong. If a junior finds $180,000 of unrecorded bills and mentions them only deep in a payables schedule, the partner may sign without knowing that the company's debts were understated.\n\nLater readers need the same map. A successor or an inspector who finds no significant matters in the audit of a troubled company will doubt that anyone was looking.",
+          "text": "A file can run to thousands of pages, and the trouble is usually on ten of them. Marking those ten sends the partner's time where the opinion could be wrong.\n\nSuppose a junior on the Bear Co. audit finds $180,000 of unpaid supplier bills that were never recorded. The amount is close to the $200,000 set as materiality. The junior notes it deep in a payables schedule and moves on.\n\n- **Nobody marks it as significant,** so the partner never hears of it.\n- **Nobody asks what else is missing.** Unrecorded bills suggest that the client's process for capturing payables has failed, and the risk assessment should have gone up. Further testing would have found $400,000 more.\n- **The report goes out clean.** Payables are understated by $580,000, and profit is overstated to the extent that the bills were for the year's expenses.\n\nA supplier who extends credit on the strength of those statements thinks that Bear owes far less than it does, and joins a longer line of creditors than it expected.\n\nLater readers need the same map. An inspector who opens the file of a troubled company and finds no significant matters listed will doubt that anyone was looking.",
           "followups": [
-            "What is an engagement completion document?",
-            "What alternatives should the auditor record?",
-            "Do discussions with management belong here too?"
+            "What alternatives should the auditor record for a hard call?",
+            "How does the file show that a specialist was consulted?",
+            "What does the experienced auditor test say about judgments?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "aud-engagement-documentation.significant-findings-kinds.card-plain": 1,
-        "aud-engagement-documentation.significant-findings-kinds.card-example": 1,
-        "aud-engagement-documentation.significant-findings-kinds.card-matters": 2
+        "aud-engagement-documentation.significant-findings-kinds.card-example": 2,
+        "aud-engagement-documentation.significant-findings-kinds.card-matters": 3,
+        "aud-engagement-documentation.significant-findings-kinds.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "ab99816c2d7a",
       "answers": [
         {
-          "id": "aud-engagement-documentation.what-to-leave-out.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The finished file should show the work and the conclusion, not every step on the way. You would not hand in an essay with its four rough drafts stapled behind it.\n\nOld versions, half-formed thoughts, copies with typing errors, and second copies of the same page add bulk and can mislead. Someone might read a draft that says \"inventory looks wrong\" without knowing that the question was settled a week later.\n\nThis freedom covers clutter only. A fact that truly conflicts with the final conclusion is not clutter, and it has to stay and be explained.",
+          "id": "aud-engagement-documentation.what-to-leave-out.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The final file should show the work that supports the opinion, not every step taken on the way. The standard asks for enough documentation, not all of it. These four kinds of paper add bulk without adding evidence.\n\n- **Superseded drafts.** A later version replaced them, so they no longer say what the auditor concluded.\n- **Preliminary notes.** A half-formed thought is a prompt to do work. Once the work is done, the workpaper replaces the note.\n- **Copies corrected for typing and similar errors.** The corrected version says the same thing properly.\n- **Duplicates.** A second copy proves nothing that the first does not.\n\nLeaving them in can even mislead. A reader may find a draft that says \"inventory looks wrong\" and never learn that the question was settled a week later.\n\nTwo limits matter. First, the freedom covers clutter, not evidence. Information that conflicts with the final conclusion on a significant matter is evidence, so it stays, with an explanation of how it was addressed. Second, timing matters. Discarding this material belongs to the assembly period. After the documentation completion date, nothing may be deleted before the retention period ends, not even a duplicate.\n\nThe file also need not hold a separate checklist to show that a requirement was met when another document already shows it. A signed engagement letter, for example, proves that the terms were agreed.",
           "followups": [
-            "When must drafts be removed?",
-            "Can anything be removed after the file is complete?",
-            "Does the file need a checklist for every requirement?"
+            "How long does the team have to clear out old drafts?",
+            "What must be shown when something is added late?",
+            "May the file include copies of the client's contracts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.what-to-leave-out.card-example.v1",
+          "id": "aud-engagement-documentation.what-to-leave-out.card-example.v2",
           "preset": "card-example",
-          "text": "A senior is finishing the file for Grizzly Inc., a private company, three weeks after the report was released. In the folder are:\n\n- two earlier drafts of the receivables memo: can go\n- a second copy of the lease contract: can go\n- a sticky note reading \"maybe look at freight?\", followed up the next day: can go\n- a customer's letter disputing a $75,000 balance that the team decided was collectible: **stays**\n\nThe letter is evidence that conflicts with the conclusion. The file must keep it, along with the reason the team still thinks the balance will be paid.",
+          "text": "A senior at Honeycomb & Hollow LLP is finishing the file for Grizzly Inc., a private company, three weeks after the report was released. In the folder are:\n\n1. **Two earlier drafts of the receivables memo.** They can go, because the final memo replaced them.\n2. **A second copy of the lease contract.** It can go as a duplicate.\n3. **A sticky note reading \"maybe look at freight?\"** It can go. The freight was tested the next day, and that test is in the file.\n4. **A customer's letter disputing a $75,000 balance** that the team decided was collectible. It **stays**. It conflicts with the team's conclusion, so the file must keep it and explain why the team still expects payment.\n\nThree weeks is well inside the 60 days that a private company's auditor has, so the cleanup is allowed.\n\n**Change one fact.** The senior does this three months after the release date. The 60 days have passed, so the file is complete and locked. Now even the duplicate lease has to stay until the retention period ends. The same act that was good housekeeping in week three breaks the rules in month three.",
           "followups": [
-            "What if the file had already been completed?",
-            "Would the final receivables memo mention the letter?",
-            "How long does the senior have to finish?"
+            "What if Grizzly were a public company?",
+            "How should the team explain the customer's letter?",
+            "How long is the retention period for Grizzly's file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.what-to-leave-out.card-matters.v1",
+          "id": "aud-engagement-documentation.what-to-leave-out.card-matters.v2",
           "preset": "card-matters",
-          "text": "Clutter costs real time and causes real confusion. A reviewer who finds three versions of the goodwill memo has to work out which one the partner relied on, and in a lawsuit the wrong draft can be read aloud as if it were the firm's view.\n\nDiscarding too much is the graver mistake. An auditor who throws out an awkward document along with the drafts has destroyed evidence. If the company later fails, that looks like a cover-up, and the penalties for the firm can exceed anything the original error would have cost.",
+          "text": "The rule guards against two opposite mistakes, keeping too much and discarding too much.\n\n**Too much.** A reviewer who finds three versions of the goodwill memo must work out which one the partner relied on. In a lawsuit, an early draft can be read aloud as though it were the firm's view, when it was only a first guess.\n\n**Too little.** This is the graver mistake. Suppose the auditor of Panda Industries receives an engineer's email saying that $900,000 of inventory is obsolete. The team concludes that the goods will sell at full price. While clearing out drafts, someone deletes the email as \"old correspondence\".\n\n1. The reviewer sees a clean conclusion and no reason to doubt it.\n2. The goods turn out to be unsaleable. Inventory and profit had been overstated by $900,000, before tax.\n3. Panda's lender, which had lent against the inventory, takes a loss and sues.\n4. The engineer still has the email. Now the firm must explain both a wrong conclusion and the missing evidence against it.\n\nIf the email had stayed in the file, the team would have had to answer it, and might have changed its mind in time. Knowing exactly what may go makes it possible to tidy a file without destroying evidence.",
           "followups": [
-            "How should inconsistent information be handled?",
-            "What is the documentation completion date?",
-            "Must the auditor keep the client's records?"
+            "When does the file become locked?",
+            "What if a late fact shows that a conclusion was wrong?",
+            "Does the final file need every checklist?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.what-to-leave-out.card-plain": 1,
-        "aud-engagement-documentation.what-to-leave-out.card-example": 1,
-        "aud-engagement-documentation.what-to-leave-out.card-matters": 1
+        "aud-engagement-documentation.what-to-leave-out.card-example": 2,
+        "aud-engagement-documentation.what-to-leave-out.card-matters": 2,
+        "aud-engagement-documentation.what-to-leave-out.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "a86921571c49",
       "answers": [
         {
-          "id": "aud-engagement-documentation.report-date-vs-release-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A letter has the date written on it and the day it is mailed, and they need not match.\n\nThe report date says, \"By this day we had the evidence we needed.\" It tells readers how far the auditor's work reached. The release date is the day the auditor says to the client, \"You may use this now.\" That could be the same day or two weeks later, while the report is being printed or a board meeting is held.\n\nThe clocks for finishing and keeping the file start on release, because that is when outsiders can begin relying on the report.",
+          "id": "aud-engagement-documentation.report-date-vs-release-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two dates answer different questions. The report date says how far the auditor's work reached. The release date says when others could begin to use the result.\n\n**Report date.** It appears on the report itself. It can be no earlier than the day the auditor has sufficient appropriate evidence for the opinion. That includes evidence that the audit documentation has been reviewed, that the statements and notes are complete, and that management has taken responsibility for them. Readers take it as the day through which the auditor considered events affecting the statements.\n\n**Report release date.** This is when the auditor grants the entity permission to use the report. It may be the same day, or later if the firm waits for something, such as a board meeting. It does not appear on the face of the report, so the firm has to keep track of it.\n\nThe release date starts two clocks: the one for completing the final file (60 days for a nonissuer, 14 days for an issuer) and the one for keeping it (5 years or 7 years). The logic is that outsiders can rely on the report only once it is released.\n\nAn exam question may give several dates in one stem: the end of fieldwork, the report date, the release date, and the day the client mailed its statements. For completion and retention, use the release date alone. For how early the report may be dated, look at when the evidence was complete, not at when the team left the client's office.",
           "followups": [
-            "What must be done before the report is dated?",
-            "How long does the auditor have after release?",
-            "Can the release date come before the report date?"
+            "Which event usually fixes the earliest report date?",
+            "May the team do new tests after the report date?",
+            "What happens to the file after the completion date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.report-date-vs-release-date.card-example.v1",
+          "id": "aud-engagement-documentation.report-date-vs-release-date.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Bear Co., a private company, has all its evidence by March 5: the file is reviewed, the notes are finished, and management has signed for the statements. The report is dated March 5. The firm holds it until Bear's board meets, then tells Bear on March 20 that it may use the report.\n\nMarch 5 is the report date and March 20 the release date. The final file is due 60 days after March 20, on **May 19**. Counting from March 5 would give May 4, more than two weeks too early.",
+          "text": "Honeycomb & Hollow LLP audits Bear Co., a private company.\n\n- **March 5:** the file has been reviewed, the notes are finished, and management has signed for the statements. The firm dates the report March 5.\n- **March 20:** Bear's board has met, and the firm tells Bear that it may use the report.\n\nMarch 5 is the report date and March 20 is the release date. Now count the 60 days for completing the file from March 20:\n\n1. Days left in March: 31 - 20 = 11.\n2. All of April: 30, for a total of 41.\n3. Still needed: 60 - 41 = 19, which gives **May 19**.\n\nCounting from March 5 by mistake would give May 4, a deadline 15 days too early. The retention period also runs from March 20, for at least 5 years.\n\n**Change one fact.** The firm releases the report on March 5, the day it is dated. Both roles now fall on one date, and the file is due May 4. Nothing about the evidence changed. Only the day on which Bear could use the report did.",
           "followups": [
-            "What would the deadline be for an issuer?",
-            "What if new information appeared on March 12?",
-            "How long must Bear's file be kept?"
+            "What would Bear's deadline be if it were an issuer?",
+            "What if a fact came to light on March 12?",
+            "What work may the team do between March 20 and May 19?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.report-date-vs-release-date.card-matters.v1",
+          "id": "aud-engagement-documentation.report-date-vs-release-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "The report date draws a line for readers. A lender who sees \"February 27\" knows that the auditor's work covered events up to that day and not a fire on March 10. Dating the report too early claims evidence that the auditor did not yet have. Dating it late makes the auditor answerable for events it never looked into.\n\nMixing up the two dates also throws off every deadline. A firm that counts retention from the report date could destroy a file two or three weeks before it is allowed to, which is hard to explain if a lawsuit arrives in that gap.",
+          "text": "Each date protects someone, and mixing them up takes the protection away.\n\n**The report date protects readers.** A lender who sees \"March 5\" knows that the auditor considered events up to that day. Suppose Kodiak Co.'s auditor dates the report February 10, when fieldwork ends, although the lease note is not finished until March 5. On February 20 a customer that owes Kodiak $500,000 files for bankruptcy. The auditor had not finished gathering evidence and should have considered it, but the early date suggests that the work stopped before it happened. Receivables may be overstated by most of that $500,000, and the early date hides the fact that the auditor should have caught it.\n\n**The release date protects the evidence.** If a firm counts retention from the report date, it may destroy a file two or three weeks too soon. If a lawsuit arrives in that gap, the firm has destroyed records that it was required to have.\n\nThe harm runs the other way as well. A firm that dates its report too late becomes answerable for events that it never looked into.\n\nSo the first date tells readers how much they can rely on, and the second tells the firm what it must still have when someone asks.",
           "followups": [
-            "Why do the periods run from release?",
-            "What may the team do between the two dates?",
-            "What are the retention periods?"
+            "Which three things must be in place before dating a report?",
+            "How long must an issuer's file be kept?",
+            "What if a fact from before the report date surfaces later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.report-date-vs-release-date.card-plain": 1,
-        "aud-engagement-documentation.report-date-vs-release-date.card-example": 1,
-        "aud-engagement-documentation.report-date-vs-release-date.card-matters": 1
+        "aud-engagement-documentation.report-date-vs-release-date.card-example": 2,
+        "aud-engagement-documentation.report-date-vs-release-date.card-matters": 2,
+        "aud-engagement-documentation.report-date-vs-release-date.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "674fc8856b8e",
       "answers": [
         {
-          "id": "aud-engagement-documentation.completion-and-retention-periods.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two clocks start when the report goes out. The short one says how soon the file must be put in final order. The long one says how many years it has to be kept.\n\nPublic companies get the stricter version of both. More people rely on those audits, and inspectors look at them often, so the file is closed sooner and kept longer. In each case the short clock limits tidying up, and the long one makes sure that the evidence still exists when someone comes back with questions.",
+          "id": "aud-engagement-documentation.completion-and-retention-periods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two clocks start on the report release date. The first limits how long the team may take to put the file in final order. The second sets how long the firm must keep it.\n\n**Completion.** During this window the work is administrative: sorting, cross-referencing, signing off on checklists, and discarding superseded drafts. When it closes, on the documentation completion date, the file is locked. Nothing may be deleted, and any addition must show when it was made, by whom, and why.\n\n**Retention.** The periods are minimums. A firm may keep files longer, and a law or regulator may require it to. Keeping a file means more than storing it: it has to stay confidential, protected from unauthorized changes, and readable for the whole period. An electronic file that nobody can open in year four does not meet the rule.\n\nIssuer audits get the stricter version of both, a shorter window and a longer life. More people rely on those reports, and inspectors examine the files regularly.\n\nThe PCAOB's window used to be 45 days. AS 1000 shortened it to 14 days for audits of fiscal years beginning on or after December 15, 2024. Firms that issued audit reports for 100 or fewer issuers in 2024 received one more year.\n\nThe traps are predictable: 45 days, the two columns swapped, or a period counted from the report date or the balance sheet date. First decide whether the client is an issuer. Then count from the release date.",
           "followups": [
-            "What work is allowed before the completion date?",
-            "Can the file change after it is completed?",
-            "When did the PCAOB shorten its period?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-engagement-documentation.completion-and-retention-periods.card-example.v1",
-          "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP releases two reports on June 10, Year 2.\n\nBear Co. is private. Its file must be complete by August 9, Year 2, 60 days later, and kept until at least June 10, Year 7.\n\nPolar Inc. is a public company. Its file must be complete by June 24, Year 2, 14 days later, and kept until at least June 10, Year 9.\n\nA senior who puts both files on the private company schedule would finish Polar's more than six weeks late.",
-          "followups": [
-            "Can the firm keep Bear's file longer?",
-            "What if Polar's report had been dated June 1?",
-            "What happens to drafts before the deadline?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-engagement-documentation.completion-and-retention-periods.card-matters.v2",
-          "preset": "card-matters",
-          "text": "A file left open for months invites improvement. Someone notices a weak spot, adds a sentence, and dates nothing, and by the time an inspector arrives the file describes a better audit than the one that took place. A short deadline closes that door, and 14 days closes it faster than the 45 days the PCAOB once allowed.\n\nThe retention period protects people who find out late. Frauds often surface three or four years on. If the workpapers were already gone, investors could not learn whether the auditor missed the signs, and a careful auditor could not prove that it had looked.",
-          "followups": [
-            "What if a law requires a longer period?",
-            "How must electronic files be protected?",
+            "How do you count 60 days across two or three months?",
+            "What may still be thrown away during the window?",
             "What must a late addition to the file show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-engagement-documentation.completion-and-retention-periods.card-example.v2",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP releases two reports on June 10, Year 2.\n\n**Bear Co.** is a private company.\n\n1. Complete by: 60 days later. June has 20 days left, July has 31, and 9 more in August make 60. The date is **August 9, Year 2**.\n2. Keep until at least: 5 years later, **June 10, Year 7**.\n\n**Polar Inc.** is an issuer.\n\n1. Complete by: 14 days later, **June 24, Year 2**.\n2. Keep until at least: 7 years later, **June 10, Year 9**.\n\nA senior who put both files on the private company schedule would finish Polar's file as much as 46 days late, and might destroy it 2 years early.\n\n**Change one fact.** Polar's report is dated June 1 but is still released on June 10. Nothing in the schedule moves, because both periods run from the release date. If Polar were released on June 1 instead, the file would be due June 15 and kept until at least June 1, Year 9.",
+          "followups": [
+            "Can the firm keep Bear's file longer than five years?",
+            "What happens to old drafts before August 9?",
+            "What if a new fact about Polar comes to light in July?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-engagement-documentation.completion-and-retention-periods.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A file left open for months invites improvement. Someone notices a weak spot, adds a sentence, and dates nothing. By the time an inspector arrives, the file describes a better audit than the one that took place. A short window limits that, and 14 days limits it more than the 45 days that the PCAOB once allowed.\n\nThe retention period protects people who find out late. Suppose Grizzly Inc., an issuer, has been recording fake sales, $3,000,000 in Year 2 alone, and the scheme collapses in Year 8. Assume that its auditor used the 5-year period for private companies and destroyed the Year 2 file in Year 8, a few weeks before the news.\n\n- **Investors** who bought shares on the overstated revenue cannot learn whether the auditor missed clear signs or was deceived by forged documents.\n- **The regulator** cannot tell whether the firm followed the standards.\n- **The firm** cannot defend itself. Even a careful audit now looks bad, because the proof of care is gone, and the destruction broke a rule of its own.\n\nFor an issuer, the file should have been kept for 7 years, into Year 10. One wrong assumption about the kind of client was enough to destroy evidence that everyone needed.",
+          "followups": [
+            "How must a firm protect files during retention?",
+            "Which date do both periods run from?",
+            "What did the PCAOB change in its completion period?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "aud-engagement-documentation.completion-and-retention-periods.card-plain": 1,
-        "aud-engagement-documentation.completion-and-retention-periods.card-example": 1,
-        "aud-engagement-documentation.completion-and-retention-periods.card-matters": 2
+        "aud-engagement-documentation.completion-and-retention-periods.card-example": 2,
+        "aud-engagement-documentation.completion-and-retention-periods.card-matters": 3,
+        "aud-engagement-documentation.completion-and-retention-periods.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "f53ae0238acf",
       "answers": [
         {
-          "id": "aud-engagement-documentation.completion-date-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Begin the count on the day after the auditor lets the client use the report, and stop when you reach the limit. A private company's auditor has 60 days and a public company's has 14.\n\nThese are calendar days, not \"two months\" or \"two weeks of workdays\". Two months after April 1 is June 1, one day more than 60, because April has only 30 days. Counting month by month, with the days left in the first month and then the next, keeps you from landing a day off.",
+          "id": "aud-engagement-documentation.completion-date-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The count starts on the day after the release date and runs in calendar days. April 1 is day zero and April 2 is day one. For a nonissuer the last day is day 60, and for an issuer it is day 14.\n\n**Why 60 days is not two months.** Months have different lengths. Two months after April 1 is June 1, but April has only 30 days, so June 1 is day 61. Counting month by month avoids the slip: take the days left in the first month, add each full month, and stop at the limit.\n\n**What the deadline means.** By that day the final file has to be assembled. \"No later than\" sets an outer limit, so finishing sooner is fine. After the documentation completion date, nothing may be removed, and any addition must be explained.\n\n**Which facts to ignore.** Exam questions may surround the release date with others: the balance sheet date, the end of fieldwork, the report date, the date of the representation letter, or the day the client sent the statements to its bank. None of them starts the count.\n\n**Which facts to use.** There are only two, the date on which the auditor let the client use the report and whether the client is an issuer.\n\nWrong answers usually come from one slip: the PCAOB's old 45 days, the report date, two months instead of 60 days, or the other type of client. If two choices are a day apart, count again, month by month.",
           "followups": [
-            "Which date does the count start from?",
-            "What does the retention period run from?",
-            "What was the PCAOB's older limit?"
+            "Which work is allowed before the deadline?",
+            "How long must each file be kept?",
+            "Can the report date and release date be the same?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.completion-date-computation.card-example.v1",
+          "id": "aud-engagement-documentation.completion-date-computation.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s auditor dates its report September 24 and lets Kodiak use it on September 30.\n\n**If Kodiak is private,** count 60 days from September 30: 31 days take you to October 31, and the other 29 to **November 29**.\n\n**If Kodiak is a public company,** count 14 days: **October 14**.\n\nThe September 24 date plays no part. Neither does the length of the audit or the day fieldwork ended. Only the release date and the type of company matter.",
+          "text": "Honeycomb & Hollow LLP dates its report on Kodiak Co. September 24 and lets Kodiak use it on September 30. When must the file be complete?\n\n**If Kodiak is a nonissuer,** count 60 days from September 30:\n\n1. September has 0 days left.\n2. October adds 31. Total: 31.\n3. Still needed: 60 - 31 = 29, which gives **November 29**.\n\n**If Kodiak is an issuer,** count 14 days from September 30: **October 14**.\n\nThe September 24 date plays no part. Someone who counted from it would get November 23 for the nonissuer, 6 days too early, and October 8 for the issuer.\n\n**Change one fact.** The report is released on December 15 instead, and Kodiak is a nonissuer. December has 31 - 15 = 16 days left, January adds 31 for a total of 47, and 60 - 47 = 13 more days give **February 13**. The method is the same when the count crosses the end of a year. \"Two months later\" would have given February 15, which is 2 days late.",
           "followups": [
-            "How long must Kodiak's file be kept?",
+            "How long must Kodiak's file be kept in each case?",
             "What if the team finishes the file early?",
-            "What work may be done during those days?"
+            "What did the PCAOB's older rule allow?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.completion-date-computation.card-matters.v1",
+          "id": "aud-engagement-documentation.completion-date-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "After this date, nothing can leave the file, and anything added needs a date, a name, and a reason. A team that thinks it has until June when the deadline is April 15 will go on tidying a file that is already closed. Each quiet edit in those weeks breaks the rules, however harmless it seems.\n\nFor a public company, inspectors compare the dates, and a late file counts against the firm. It also leaves a question no one can answer: was that improved memo written before the opinion, or after someone spotted a hole?",
+          "text": "The deadline is the line between tidying a file and altering one. Before it, a team may discard an old draft without a word of explanation. After it, the same act breaks the rules. A team that has the date wrong cannot know which side it is on.\n\nSuppose Polar Inc. is an issuer and its report is released on April 1. The manager, used to private clients, writes \"file due May 31\" on the plan. The real deadline is April 15.\n\n1. On April 28 a staff member removes a draft memo that questioned $1,200,000 of revenue, because the final memo reached another view.\n2. On May 6 the senior adds two paragraphs to the final memo and does not date them.\n3. A year later the revenue proves false. Polar's sales and profit had been overstated, and its investors lose money.\n\nAn inspector sees from the system's records that the file changed on April 28 and May 6. The firm calls it routine cleanup, but the file was already closed. Now nobody can tell whether the added paragraphs describe thinking that took place before the opinion or after someone saw the hole.\n\nThe team may have meant no harm. The wrong date still turned ordinary cleanup into destroying and altering audit evidence.",
           "followups": [
-            "What must a late addition show?",
-            "Why is the issuer deadline so short?",
-            "Is discarding a draft allowed before the deadline?"
+            "What must an addition after the deadline show?",
+            "Why is the issuer deadline shorter?",
+            "May a draft be discarded before the deadline?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.completion-date-computation.card-plain": 1,
-        "aud-engagement-documentation.completion-date-computation.card-example": 1,
-        "aud-engagement-documentation.completion-date-computation.card-matters": 1
+        "aud-engagement-documentation.completion-date-computation.card-example": 2,
+        "aud-engagement-documentation.completion-date-computation.card-matters": 2,
+        "aud-engagement-documentation.completion-date-computation.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "2d5765969a16",
       "answers": [
         {
-          "id": "aud-engagement-documentation.earliest-report-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The date on the report means \"as of today, we have what we need.\" Three things have to be true before anyone can say that.\n\nSomeone must have checked the team's work, because unchecked work might contain a mistake. The statements must be finished, notes and all, because you cannot give an opinion on something half written. And management must have said, \"These are ours,\" because an auditor cannot give an opinion on statements nobody claims.\n\nThe last of the three to happen sets the earliest possible date. The end of fieldwork does not.",
+          "id": "aud-engagement-documentation.earliest-report-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The date on the report tells readers that, as of that day, the auditor had enough evidence for the opinion. Three pieces are easy to overlook because they come at the end, after the testing.\n\n1. **The documentation has been reviewed.** Work that nobody has checked may contain a mistake, so it is not yet reliable support. Review during the audit helps, but the review has to be finished before the report is dated.\n2. **All the statements and notes have been prepared.** The opinion covers the notes as well as the main statements. An auditor cannot conclude on a lease note that is still being written.\n3. **Management has asserted its responsibility.** An audit rests on the premise that the statements belong to management. The assertion usually comes in the representation letter.\n\nAll three must be true, so **the last one to happen sets the earliest date**. These are not the only evidence needed, since the testing itself must be complete too. The report may also be dated later, as long as the auditor covers the extra days.\n\nThe rule is about the report date, not the release date. The firm may hold a dated report for some time before it lets the client use it.\n\nOn the exam, a tempting wrong answer is the last day of fieldwork. Another is the day on which only the first two were in place. List the dates, then take the latest one that the opinion depends on.",
           "followups": [
-            "How does management assert its responsibility?",
-            "Can the report be dated later than this?",
-            "What is the report release date?"
+            "Which periods run from the release date instead?",
+            "What work is allowed after the report date?",
+            "How does the file show that a review took place?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.earliest-report-date.card-example.v1",
+          "id": "aud-engagement-documentation.earliest-report-date.card-example.v2",
           "preset": "card-example",
-          "text": "For Panda Industries, a private company:\n\n- February 14: the team finishes testing\n- February 21: the notes to the statements are completed\n- February 24: management signs its letter taking responsibility\n- March 3: the engagement partner completes the review of the file\n\nThe report can be dated no earlier than **March 3**. The team had left the client's office more than two weeks before, but until the partner's review the firm did not have all it needed. If the partner had finished on February 19, the earliest date would be February 24.",
+          "text": "Honeycomb & Hollow LLP is finishing the audit of Panda Industries, a private company.\n\n- February 14: the team finishes testing\n- February 21: the notes to the statements are completed\n- February 24: management signs its letter taking responsibility\n- March 3: the engagement partner completes the review of the file\n\nTake the requirements one at a time:\n\n1. Documentation reviewed: March 3.\n2. All statements and notes prepared: February 21.\n3. Management's assertion: February 24.\n\nThe latest of these is March 3, so the report can be dated no earlier than **March 3**. The team had left Panda's office 17 days before, but until the review was finished the firm did not have all the support that it needed.\n\n**Change one fact.** The partner finishes the review on February 19, working from notes in near-final form, and nothing changes in them. The requirements are now met on February 19, February 21, and February 24, so the earliest date is **February 24**. A different requirement decides the answer, which is why every date has to be checked.",
           "followups": [
             "What if a note is rewritten on March 5?",
-            "When does the 60-day period begin?",
+            "When does the 60-day period begin for Panda?",
             "May the team add a new test after March 3?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.earliest-report-date.card-matters.v1",
+          "id": "aud-engagement-documentation.earliest-report-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client in a hurry wants the report dated the day fieldwork ends. If the firm agrees and the partner's review then turns up a $300,000 error in the lease note, the firm has already declared itself satisfied with statements that were wrong. A lender may be holding them.\n\nThe date is also a promise about time. It tells readers that the auditor had considered events up to that day. A report dated before the work was ready says that the auditor stood behind something it had not finished checking.",
+          "text": "A client in a hurry wants the report dated the day fieldwork ends. The rule gives the auditor a reason to say no, and the reason is the reader. The date is a statement that the work was ready.\n\nSuppose Koala Co.'s bank wants the statements by February 28. Honeycomb & Hollow LLP finishes testing on February 26, and the partner agrees to date and release the report that day, before the file is reviewed.\n\n- On March 4 the manager's review finds that the lease schedule left out a warehouse. Lease liabilities are understated by $300,000, and so are right-of-use assets.\n- The bank already has the statements. Its loan agreement limits total debt, and with the extra $300,000 Koala would have failed the test.\n- The firm must now decide how to tell Koala, and possibly the bank, that a report dated February 26 covered statements that nobody had finished checking.\n\nThe error itself was ordinary. Reviews find such things every week, and the draft is corrected before anyone outside sees it. Dating the report early removed that safeguard.\n\nA premature date also misleads readers in a quieter way. It says that the auditor had all its evidence when it did not, and that remains untrue even if the review finds nothing.",
           "followups": [
-            "What evidence shows the file was reviewed?",
-            "What if management refuses to take responsibility?",
-            "What may be done after the report date?"
+            "What if management refuses to take responsibility for the statements?",
+            "How is the release date different from the report date?",
+            "What happens if new procedures are needed after the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.earliest-report-date.card-plain": 1,
-        "aud-engagement-documentation.earliest-report-date.card-example": 1,
-        "aud-engagement-documentation.earliest-report-date.card-matters": 1
+        "aud-engagement-documentation.earliest-report-date.card-example": 2,
+        "aud-engagement-documentation.earliest-report-date.card-matters": 2,
+        "aud-engagement-documentation.earliest-report-date.card-detail": 1
       }
     },
     {
@@ -617,37 +630,37 @@
       "hash": "70145afc57b7",
       "answers": [
         {
-          "id": "aud-engagement-documentation.assembly-period-limits.card-plain.v1",
-          "preset": "card-plain",
-          "text": "After the report is out, the team gets a short time to tidy up. Tidying means putting papers in order, adding page references, throwing out old drafts, and ticking off the checklist. None of that changes what the auditor knew when it signed.\n\nA new test does. The opinion was given on the evidence held at the report date, and a test done afterward could not have supported it. Slipping it into the file would make the audit look better than it was. If a new test really is needed, it goes in openly, marked as done later and why.",
+          "id": "aud-engagement-documentation.assembly-period-limits.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Assembly puts existing work in order. It does not add to what the auditor knew when the opinion was given. That one question, \"does this change what the auditor knew?\", sorts every item on the card.\n\n**Allowed, because nothing new is learned:**\n\n- sorting and cross-referencing the workpapers;\n- deleting or discarding superseded drafts;\n- signing off on completion checklists; and\n- writing up evidence that was obtained, discussed, and agreed with the relevant team members before the report date.\n\n**Not allowed as part of assembly:**\n\n- performing a new procedure; and\n- reaching a new conclusion.\n\nThe opinion was given on the evidence held at the report date. A test done afterward could not have supported it, so filing the test among the earlier work would make the audit look more complete than it was.\n\nThat does not mean a new test can never be done. If something comes to light after the report date, such as a fact that existed at that date but was unknown, the auditor may need to do more work. The difference is openness. The new documentation is marked as an addition, showing when it was made, by whom, and why.\n\nOn the exam, look for the verb. \"Organize\", \"cross-reference\", and \"discard superseded drafts\" describe assembly. \"Test\", \"confirm\", \"recompute\", and \"conclude\" describe new audit work, even when the amount is small or the question seems routine.",
           "followups": [
-            "Can a test done earlier be written up now?",
-            "What if new facts come to light after the report?",
-            "How long is the assembly period?"
+            "How long does assembly last for an issuer?",
+            "What changes once the assembly period ends?",
+            "Which drafts count as superseded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.assembly-period-limits.card-example.v1",
+          "id": "aud-engagement-documentation.assembly-period-limits.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is private, and its report was released on April 20. On April 28 a staff auditor finds that nobody tested $140,000 of December travel expenses.\n\nThe staff auditor may not test them now and file the workpaper with the February work, as if it had always been there. That would be new evidence dressed up as old. The right step is to tell the partner, who decides whether the gap matters. If more work is done, the file shows that it was done after the report, by whom, and why.\n\nThe same day, the staff auditor may freely number pages, cross-reference schedules, and delete two old drafts.",
+          "text": "Koala Co. is a private company, and its report was released on April 20. On April 28 a staff auditor at Honeycomb & Hollow LLP is assembling the file and does four things:\n\n1. **Cross-references the lead schedules.** Allowed. It only links existing work.\n2. **Deletes two old drafts of the inventory memo.** Allowed. The final memo replaced them.\n3. **Signs a completion checklist** for work finished in February. Allowed.\n4. **Notices that nobody tested $140,000 of December travel expenses.** The staff auditor may not test them now and file the result with the February work. That would be a new procedure presented as old.\n\nThe right step is to tell the partner, who decides whether the gap matters to the opinion. If more work is done, the file shows that it was done after the report, by whom, and why.\n\n**Change one fact.** The travel expenses were tested on February 12 and discussed with the manager the next day, but nobody typed up the workpaper. Writing it up on April 28 is now allowed. The evidence existed before the report date, and only the record is new.",
           "followups": [
             "When does Koala's assembly period end?",
-            "What if the travel had been tested in February?",
-            "Who must review a late addition?"
+            "What if the deadline had already passed on April 28?",
+            "Who has to review a late addition?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.assembly-period-limits.card-matters.v2",
+          "id": "aud-engagement-documentation.assembly-period-limits.card-matters.v3",
           "preset": "card-matters",
-          "text": "The temptation is strongest when a team finds a hole just after the report is out. Quietly filling it feels responsible. But if the late test had shown a problem, the report would already be wrong and in a lender's hands, and hiding the timing hides that risk from everyone, the firm's own partner included.\n\nRegulators treat a backfilled file as dishonest, sometimes more seriously than the missed test. A firm can explain an oversight. It is far harder to explain a workpaper made to look two months older than it is.",
+          "text": "The temptation is strongest when a team finds a hole just after the report is out. Quietly filling it feels responsible, but it hides the one fact that matters most: the opinion was given without that evidence.\n\nSuppose the auditor of Kodiak Co. realizes, a week after release, that nobody sent a confirmation for a $750,000 customer balance. The senior sends one now and plans to file it with the February replies. It comes back saying that the customer owes $400,000.\n\n- Receivables and revenue are overstated by $350,000 in statements that a bank already holds.\n- If the senior files the reply quietly, the partner never learns that the report may be wrong, and the bank is never told.\n- If the senior tells the partner, the firm can work out what was known at the report date and what Kodiak and the bank need to hear.\n\nThe bank is hurt only if the timing is hidden.\n\nThe firm is exposed too. An oversight can be explained. A workpaper made to look two months older than it is suggests an intent to deceive, and regulators may treat it more seriously than the missed test. Keeping assembly to administrative work means that the file always describes the audit that took place.",
           "followups": [
             "What is a subsequently discovered fact?",
-            "What changes are allowed after the completion date?",
-            "What if new procedures are needed after the report date?"
+            "What must the new workpaper show about its timing?",
+            "Why may a test done earlier still be written up?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -655,8 +668,9 @@
       ],
       "versions": {
         "aud-engagement-documentation.assembly-period-limits.card-plain": 1,
-        "aud-engagement-documentation.assembly-period-limits.card-example": 1,
-        "aud-engagement-documentation.assembly-period-limits.card-matters": 2
+        "aud-engagement-documentation.assembly-period-limits.card-example": 2,
+        "aud-engagement-documentation.assembly-period-limits.card-matters": 3,
+        "aud-engagement-documentation.assembly-period-limits.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "c4800fe76300",
       "answers": [
         {
-          "id": "aud-engagement-documentation.late-write-up.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Doing the work and writing it down are different acts, and the rules care most about the first.\n\nBy March 10 the team had done the test, seen the result, and talked it through. The opinion rested on that knowledge. Typing it up on March 20 adds nothing new to what they knew; it only puts it on paper. That fits in the tidying period.\n\nTurn the order around and the answer flips. A test done on March 20 was unknown when the report was dated, so no write-up can turn it into support for the opinion.",
+          "id": "aud-engagement-documentation.late-write-up.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Doing the work and writing it down are two different acts. What the opinion needs is the evidence, and here the team had it before the report was dated. The test was finished on March 3, its result was known, and the people who needed to know had talked it over. The write-up on March 20 adds a record, not knowledge.\n\nThe condition has three parts, and all must be met **before the report date**:\n\n- **Obtained.** The procedure had been performed and the evidence was in hand.\n- **Discussed.** The result had been shared with the relevant members of the engagement team, so it was not one person's private knowledge.\n- **Agreed.** They had accepted what it showed, so the opinion could rest on it.\n\nIf one is missing, the answer changes. A test done on March 20 is a new procedure. A test done on March 3 that nobody mentioned until March 20 could not have supported the partner's decision to sign.\n\nThe write-up also has to fall within the assembly period, which runs from the release date: 60 days for a nonissuer and 14 days for an issuer. After that, any addition must show when it was made, who made and reviewed it, and why.\n\nThe record should be honest about its dates. It says that the work was completed on March 3 and does not pretend that the page was typed that day. Late writing is allowed, but backdating is not.",
           "followups": [
-            "What if the test was done but never discussed?",
-            "What if March 20 fell after the completion date?",
-            "Should the write-up show when the test was done?"
+            "What else is allowed during the assembly period?",
+            "What should the write-up identify about the items tested?",
+            "Must the documentation be reviewed before the report is dated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.late-write-up.card-example.v1",
+          "id": "aud-engagement-documentation.late-write-up.card-example.v2",
           "preset": "card-example",
-          "text": "At Cub Co., a private company, a senior counts equipment on February 6, finds everything in place, and goes over the result with the manager on February 8. The report is dated and released on February 20.\n\nOn March 2 the senior writes the workpaper: items counted, date of the count, result, and conclusion. That is allowed. The evidence was obtained, discussed, and agreed before February 20, and the file is still being assembled.\n\nIf the senior had told nobody about the count until March 2, the partner could not have relied on it in signing the report.",
+          "text": "At Cub Co., a private company, a senior from Honeycomb & Hollow LLP counts equipment on February 6 and finds everything in place. On February 8 the senior goes over the result with the manager, who agrees with the conclusion. The report is dated and released on February 20. On March 2 the senior writes the workpaper.\n\nCheck the conditions:\n\n1. **Obtained before the report date?** Yes, on February 6.\n2. **Discussed and agreed before the report date?** Yes, on February 8.\n3. **Still in the assembly period?** Yes. March 2 is only about ten days after the release, and a nonissuer's file has 60 days.\n\nThe write-up is allowed. It lists the items counted, gives February 6 as the date of the count, and states the result and conclusion.\n\n**Change one fact.** The senior told nobody about the count until March 2. The evidence existed, but the partner signed without knowing of it, so it did not support the opinion when the report was dated. The write-up can no longer be treated as routine assembly, and the partner has to consider what the gap means.",
           "followups": [
-            "What must the equipment workpaper record?",
             "When is Cub's file due?",
-            "Why is it better to write up work at once?"
+            "What if the count had been done on February 25?",
+            "What must the equipment workpaper record?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.late-write-up.card-matters.v1",
+          "id": "aud-engagement-documentation.late-write-up.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without this allowance, a sound audit could fail on paper only because a busy team typed one memo after the report date. The evidence existed and people relied on it, so refusing to let them record it would leave the file less complete and less honest.\n\nThe condition stops abuse. The work must have been done and shared with the team before the report date, so nobody can invent a test in March and claim it was February's. An investor is protected either way: the opinion rests on what the auditor knew when signing, and the file says so.",
+          "text": "Without this allowance, a sound audit could fail on paper only because a busy team typed one memo after the report was dated. The evidence existed, and people had relied on it. Refusing to let them record it would leave the file less complete than the audit was.\n\nWithout its conditions, the allowance would swallow the rule. Suppose Honeycomb & Hollow LLP releases its report on Bear Co. on March 10. On March 20 a manager sees that the file has no test of a $600,000 rebate liability and asks the senior to \"write up what we did\". In truth nothing was done.\n\n- If the write-up is filed as old work, the file claims support that never existed.\n- The rebates in fact come to $950,000, so liabilities are understated and profit is overstated by $350,000, before tax.\n- Investors relying on the report learn of the shortfall when customers claim their rebates. Until then, nobody at the firm has a reason to look.\n\nThe question \"was it done, discussed, and agreed before March 10?\" stops this at once, because the honest answer is no. The gap goes to the partner while there is still time to do the work openly.\n\nSo the rule lets a team finish its paperwork and refuses to let it invent any.",
           "followups": [
-            "What may not be done in the assembly period?",
-            "What if the write-up reveals an error?",
-            "Does this rule apply to small audits as well?"
+            "What if new work really is needed after the report?",
+            "What changes after the completion date?",
+            "Can the team rely on an oral explanation instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.late-write-up.card-plain": 1,
-        "aud-engagement-documentation.late-write-up.card-example": 1,
-        "aud-engagement-documentation.late-write-up.card-matters": 1
+        "aud-engagement-documentation.late-write-up.card-example": 2,
+        "aud-engagement-documentation.late-write-up.card-matters": 2,
+        "aud-engagement-documentation.late-write-up.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "00ace857434b",
       "answers": [
         {
-          "id": "aud-engagement-documentation.changes-after-completion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Once the file is complete, treat it as written in ink. You may add a page, but you may not tear one out or paint over a line.\n\nAny page you add must say when you wrote it, who wrote and checked it, and why it was needed. A later reader can then tell the first record from the afterthought. The old page stays even if it turned out to be wrong, because it shows what the auditor saw and believed when the opinion was given.",
+          "id": "aud-engagement-documentation.changes-after-completion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "After the documentation completion date the file is locked in one direction. Things may go in, with an explanation. Nothing may come out until the retention period ends.\n\n**Why nothing is removed.** The original shows what the auditor saw and believed when the opinion was given. That stays true even if the original turns out to be wrong. If it disappeared, nobody could judge whether the auditor acted reasonably at the time.\n\n**Why additions need three facts.** Each keeps the later record apart from the first.\n\n- **When** shows that the page came after the completion date.\n- **Who made and reviewed it** shows that it got the same care as other audit work.\n- **The specific reasons** show what prompted it. \"File update\" says nothing. \"Customer confirmed in January found to be fictitious\" does.\n\n**What leads to additions.** Usually it is one of two events. The auditor learns of a fact that existed at the report date but was unknown, or an inspection or peer review asks the auditor to explain work that was performed but not clearly documented.\n\nDo not confuse this with the assembly period before it. During assembly the team may discard superseded drafts and duplicates freely. Once the completion date passes, those same drafts must stay.\n\nExam choices may suggest replacing the faulty workpaper with a corrected one, or removing it because it is now misleading. Both are wrong. The correction is added, and the original stays beside it.",
           "followups": [
-            "When does the file become complete?",
-            "What usually causes a late addition?",
-            "How long must the original stay?"
+            "When does the completion date fall for each type of client?",
+            "Until when must the originals be kept?",
+            "How do electronic files show who changed what?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.changes-after-completion.card-example.v1",
+          "id": "aud-engagement-documentation.changes-after-completion.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, had its file completed on May 10. In October the auditor learns that a $400,000 customer confirmed in January does not exist.\n\nThe auditor adds a memo dated October 18, written by the senior and reviewed by the partner. It gives the reason, a customer discovered to be fictitious, and describes the new procedures and what they mean for the report.\n\nThe January confirmation stays where it was. Removing it would hide the fact that someone sent the auditor a false reply, which may be the most important evidence in the file.",
+          "text": "Honeycomb & Hollow LLP completes the file for Bear Co., a private company, on May 10. In October it learns that a $400,000 customer confirmed in January does not exist.\n\nThe team adds a memo:\n\n1. **When:** dated October 18.\n2. **Who:** written by the senior and reviewed by the partner.\n3. **Why:** \"Customer confirmed in January was found to be fictitious.\" The memo goes on to describe the new procedures and what they mean for the report.\n\nThe January confirmation stays where it was, although its content was false. It shows that the auditor did send a request and that someone sent back a false reply. That may be the most important evidence in the file, and removing it would make the audit look careless instead of deceived.\n\n**Change one fact.** The discovery comes on April 25, after the report was released but while the file is still being assembled. The January confirmation still stays, because it is evidence and not a superseded draft. The new procedures are still marked with when, who, and why, because they were done after the report date. The lock was not yet in place, but open labeling was required all the same.",
           "followups": [
-            "What if the memo corrected only a typing error?",
             "What might the auditor do about the report itself?",
-            "Until when must the January confirmation be kept?"
+            "Until when must the January confirmation be kept?",
+            "Could the team have deleted old drafts on April 25?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.changes-after-completion.card-matters.v1",
+          "id": "aud-engagement-documentation.changes-after-completion.card-matters.v2",
           "preset": "card-matters",
-          "text": "A file that can be rewritten proves nothing. If an auditor could swap out an embarrassing workpaper after a company collapses, investors and courts would see only the version prepared for them. Firms have been ruined, and people prosecuted, over documents destroyed at that moment.\n\nThe three details protect the honest auditor. A dated memo that says \"added October 18 because we learned the customer was fictitious\" is a firm dealing with bad news in the open. The same page slipped in without a date looks like someone trying to change the story.",
+          "text": "A file that can be rewritten proves nothing. If an auditor could swap out a workpaper after a client collapses, courts and investors would see only the version prepared for them. Firms have been ruined, and people prosecuted, over records destroyed at that moment.\n\nSuppose Grizzly Inc. fails, and $2,000,000 of its reported inventory turns out never to have existed. The audit file was completed long ago. It contains a count sheet on which a junior wrote \"could not open 14 crates, client says full\".\n\n- **If the sheet is removed,** the file shows a clean count. Creditors who lent against the inventory cannot learn that a warning was missed. When the junior is questioned under oath, the removal comes out, and a mistake becomes a cover-up.\n- **If the sheet stays and a dated memo is added,** the file shows the original count, the crates, what the firm learned later, and what it did then. It is an uncomfortable record, but a true one.\n\nThe creditors may have a claim either way. Only the second file lets anyone judge it fairly.\n\nThe three details also protect careful auditors. A page marked \"added October 18, because we learned that the crates were empty\" shows a firm dealing with bad news in the open.",
           "followups": [
             "What changes are allowed before the completion date?",
-            "How do electronic files show who changed what?",
-            "Is the rule the same for issuer audits?"
+            "Do issuer files follow the same rule on deletions?",
+            "What if the original workpaper had a simple typing error?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.changes-after-completion.card-plain": 1,
-        "aud-engagement-documentation.changes-after-completion.card-example": 1,
-        "aud-engagement-documentation.changes-after-completion.card-matters": 1
+        "aud-engagement-documentation.changes-after-completion.card-example": 2,
+        "aud-engagement-documentation.changes-after-completion.card-matters": 2,
+        "aud-engagement-documentation.changes-after-completion.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "5e8347dc4071",
       "answers": [
         {
-          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In a public company audit, a gap in the file starts out as evidence against you. The assumption is that work not shown was not done, and it is up to the auditor to prove otherwise with something solid.\n\n\"Solid\" means something other than people's word: an email sent that week attaching the results, a confirmation reply still in the mail system, a dated spreadsheet on the server. The team saying \"we remember doing it\" is not enough, however sincere they are and however many of them say it.",
+          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In an issuer audit, a gap in the file starts out as evidence against the auditor. The presumption is that work not shown was not done, and the auditor carries the burden of proving otherwise. It covers three things: a procedure performed, evidence obtained, or a conclusion reached.\n\n**What can meet the burden.** The other evidence has to be persuasive in its own right. Good candidates were created at the time of the work and can be checked by someone else: a bank's emailed reply, a dated spreadsheet on the firm's server, or a message to the manager with the results attached.\n\n**What cannot.** Oral explanation alone does not count, whether from one person or the whole team. It can still help a reader understand the other evidence.\n\n**How it compares with a nonissuer audit.** AICPA standards also say that oral explanations do not, on their own, support work that is not documented. The PCAOB goes a step further by stating the presumption and saying what kind of proof overcomes it.\n\nThe rule sits beside the experienced auditor test, not in place of it. The file should have shown the work in the first place. Persuasive other evidence is a way to answer a challenge, not a second way to document an audit.\n\nOn the exam, wrong choices offer a signed statement written by the team after the challenge, the partner's word, or the engagement letter. None of them shows that a particular procedure was performed.",
           "followups": [
-            "Do nonissuer audits treat oral explanations differently?",
             "What else does the PCAOB require beyond AU-C 230?",
-            "Can the missing record be added to the file later?"
+            "Can the missing record be added to the file later?",
+            "What should the workpaper have identified in the first place?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-example.v1",
+          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-example.v2",
           "preset": "card-example",
-          "text": "A PCAOB inspector finds nothing in Polar Inc.'s audit file about the bank confirmation for a $3 million account.\n\nThe senior says, \"I sent it myself and it came back fine.\" On its own, that does not help. Then the firm produces the bank's reply, received by email on January 22, before the report date, and still on the firm's server with the balance shown. That is persuasive other evidence that the procedure was performed.\n\nHad there been no email, the inspector would treat the $3 million as unconfirmed, whatever the senior remembered.",
+          "text": "Polar Inc. is an issuer. A PCAOB inspector finds nothing in the audit file about confirming a $3,000,000 bank account.\n\n1. **The starting point.** The file does not show the procedure, so it is presumed not to have been done.\n2. **First answer.** The senior at Honeycomb & Hollow LLP says, \"I sent it myself and it came back fine.\" That is oral explanation alone, so the presumption stands.\n3. **Second answer.** The firm finds the bank's emailed reply on its server. It is dated January 22, before the report date, and shows a balance of $3,000,000. The email came from outside the firm at the time of the work, so it is persuasive other evidence that the procedure was performed.\n\nThe firm has met its burden, though the file was still deficient.\n\n**Change one fact.** There is no email, but the manager and the partner both say that they remember seeing the reply. Three people now tell the same story, and the result is the same as in step 2. Three recollections are still oral explanation, and the inspector treats the account as unconfirmed.",
           "followups": [
-            "What should the firm do with the email now?",
-            "Would two people's recollection be enough?",
-            "What should the original workpaper have recorded?"
+            "How would the firm add the email to the completed file?",
+            "What should the original workpaper have recorded?",
+            "How long must Polar's file be kept?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-matters.v1",
+          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors in a public company never meet the auditor. Inspectors check on their behalf, and an inspector who had to accept \"trust me\" could not protect anyone. Starting from \"not shown means not done\" puts the burden on the people who could easily have written it down.\n\nIt changes behavior during the audit as well. A team that knows a missing workpaper will be read as missing work writes things up the same day. The firm that does not may see a good audit marked deficient and repeat a year-old test at its own cost.",
+          "text": "Investors in a public company never meet its auditor. Inspectors check on their behalf, and an inspector who had to accept \"trust me\" could not protect anyone. Starting from \"not shown means not done\" puts the burden on the people who could easily have written it down.\n\nConsider what the opposite rule would allow. The auditor of Panda Industries, an issuer, never tests a $5,000,000 sale booked on the last day of the year. When an inspector asks, the team says that it did. If that were enough, the inspection would end there. The sale was not real, revenue and receivables are overstated by $5,000,000, and investors would go on buying the shares. Under the presumption, the inspector asks for proof, there is none, and the sale gets looked at.\n\nThe rule also changes behavior during the audit:\n\n- **Teams write things up the same day,** because a missing workpaper will be read as missing work.\n- **Reviewers catch gaps early,** since an empty section can no longer be waved through with a verbal assurance.\n\nThere is a cost. A firm that did good work and failed to record it may see its audit found deficient. The standard accepts that cost, because outsiders cannot tell that firm from one that did nothing.",
           "followups": [
             "What does the experienced auditor test ask for?",
             "Which PCAOB standard covers documentation?",
-            "What is the deadline for completing an issuer's file?"
+            "How soon must an issuer's file be complete?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.pcaob-undocumented-work.card-plain": 1,
-        "aud-engagement-documentation.pcaob-undocumented-work.card-example": 1,
-        "aud-engagement-documentation.pcaob-undocumented-work.card-matters": 1
+        "aud-engagement-documentation.pcaob-undocumented-work.card-example": 2,
+        "aud-engagement-documentation.pcaob-undocumented-work.card-matters": 2,
+        "aud-engagement-documentation.pcaob-undocumented-work.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "e6773729dc83",
       "answers": [
         {
-          "id": "aud-engagement-documentation.engagement-completion-document.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This is the file's list of everything that mattered: each hard question, how it came out, and where in the file to find the details.\n\nAn audit of a public company can fill thousands of pages. A partner who has to decide whether to sign cannot hunt through them for the ten that count. One document gathers those ten, and its cross-references lead from each item to the work behind it. It is a map, not a substitute: the workpapers it points to must still hold the evidence.",
+          "id": "aud-engagement-documentation.engagement-completion-document.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The engagement completion document is the file's list of everything that mattered: each significant finding or issue, how it came out, and where the support is. It is prepared near the end of the audit, so that the people deciding whether to sign can see the hard questions in one place.\n\n**What goes in.** All significant findings or issues, not a selection. They include matters involving significant risks, results that suggest a material misstatement or a need to change the risk assessment, serious difficulty in applying procedures, and anything that could lead to a modified report. A matter belongs on the list even if it was resolved without an adjustment.\n\n**What the cross-references do.** The document is an index with short explanations. The evidence stays in the workpapers, and each entry points to it. A summary that points nowhere cannot be checked.\n\n**Who uses it.** The engagement partner uses it before signing. The engagement quality reviewer uses it to decide where to look. Inspectors use it later to see what the firm thought was serious.\n\n**Where the requirement comes from.** PCAOB standards require it for issuer audits. AICPA standards also require significant findings to be documented, but not in this one document, although a firm may choose to prepare one.\n\nOn the exam, do not confuse it with the completion checklist that is signed off during assembly, or with the letter in which management makes its representations.",
           "followups": [
-            "What counts as a significant finding or issue?",
-            "Is it required for a private company's audit?",
-            "Who uses this document?"
+            "What must be recorded about each significant finding?",
+            "What are the PCAOB's other extra documentation rules?",
+            "When must an issuer's whole file be complete?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.engagement-completion-document.card-example.v1",
+          "id": "aud-engagement-documentation.engagement-completion-document.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is a public company. Near the end of the audit, the engagement completion document includes these lines:\n\n- \"Goodwill: growth rate judged too high, $2 million impairment recorded. See G-14.\"\n- \"Inventory: count delayed by a flood at the Reno warehouse, counted January 9 instead. See F-3.\"\n\nThe engagement partner reads G-14 and F-3 before signing. If the team had also raised its risk assessment for revenue but left it off the list, the document would be incomplete, even though the revenue workpapers were in perfect order.",
+          "text": "Grizzly Inc. is an issuer. Near the end of the audit, the senior at Honeycomb & Hollow LLP drafts the engagement completion document:\n\n- \"Goodwill: management's growth rate was above industry forecasts. A $2,000,000 impairment was recorded. See G-14.\"\n- \"Inventory: the Reno count was delayed by a flood and held January 9 instead. See F-3.\"\n\nTest the draft against the rule:\n\n1. **Significant?** Yes for both. Goodwill involved a significant risk, and the flood caused significant difficulty in applying a procedure.\n2. **Cross-referenced?** Yes. The partner can go straight to G-14 and F-3.\n3. **All of them?** No. The team also raised its risk assessment for revenue after a test failed. That is in the revenue workpapers but not on the list.\n\nThe document is incomplete until revenue is added, however good the revenue workpapers are.\n\n**Change one fact.** Grizzly is a private company. The team must still document all three findings, but AICPA standards do not require this particular document. The findings may simply sit in the workpapers for each area.",
           "followups": [
-            "Would a $50 petty cash difference belong here?",
-            "How does the delayed count qualify as significant?",
-            "When must the whole file be complete?"
+            "Would a small petty cash difference belong on the list?",
+            "What else must the goodwill workpaper show?",
+            "Who else at the firm would read this document?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.engagement-completion-document.card-matters.v1",
+          "id": "aud-engagement-documentation.engagement-completion-document.card-matters.v2",
           "preset": "card-matters",
-          "text": "Big problems get lost in big files. A senior writes on page 1,900 that management could not explain a jump in fourth-quarter sales, assumes that the partner has seen it, and the partner signs without ever hearing of it. Investors then buy shares on sales the audit team itself had doubted.\n\nCollecting every significant issue in one place makes that failure harder. It also shows an inspector at a glance what the firm thought was serious. If revenue is missing from the list and the sales prove false, the gap is plain to see.",
+          "text": "Big problems get lost in big files. The people who find them are often junior, and the people who decide on the opinion cannot read every page. The engagement completion document closes that distance.\n\nSuppose Polar Inc., an issuer, reports a jump in fourth-quarter sales. On page 1,900 of the file a senior writes that management could not explain $4,000,000 of it, and assumes that the partner has seen the note.\n\n- **Without the document,** the partner signs without hearing of the $4,000,000. The sales turn out to be shipments that customers never ordered. Revenue and receivables are overstated, and investors buy shares on sales that the audit team itself had doubted.\n- **With it,** the senior has to list the unexplained jump and point to page 1,900. The partner reads it, asks for more work, and the sales are reversed before the report goes out.\n\nThe document also speaks after the audit. An inspector compares the list with the file. If revenue is missing from the list and the workpapers show doubts about it, the failure is plain: the firm knew and did not raise it.\n\nIt works only if it is complete. A list that leaves out one issue is worse than no list, because the partner takes silence to mean that nothing else was found.",
           "followups": [
-            "What are the four kinds of significant findings?",
-            "What other documentation rules are specific to issuers?",
-            "How do cross-references help a reviewer?"
+            "What kinds of matters count as significant findings?",
+            "How does the PCAOB treat work that is not documented?",
+            "What does the office signing the report need from other auditors?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.engagement-completion-document.card-plain": 1,
-        "aud-engagement-documentation.engagement-completion-document.card-example": 1,
-        "aud-engagement-documentation.engagement-completion-document.card-matters": 1
+        "aud-engagement-documentation.engagement-completion-document.card-example": 2,
+        "aud-engagement-documentation.engagement-completion-document.card-matters": 2,
+        "aud-engagement-documentation.engagement-completion-document.card-detail": 1
       }
     }
   ]

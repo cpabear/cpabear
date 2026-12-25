@@ -6,46 +6,47 @@
       "hash": "2a196b985bf9",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A foreclosure is treated as a sale to the lender. If nonrecourse, giving up the land settles the whole $310,000 debt, so that is the price. If recourse, the land pays $240,000 and the lender forgives $70,000, which is ordinary income. Total income is $110,000 either way. Only its kind differs.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A foreclosure is a sale to the lender, even though no buyer paid anything. What the owner is treated as receiving depends on what giving up the land settles.\n\n- **Nonrecourse debt.** The lender can look only to the land. Handing it over ends the whole debt, so the whole debt is the price. No debt is left over to forgive, which is why there is no cancellation of debt income. The land's value does not enter the computation.\n- **Recourse debt.** The owner is personally liable, so the law sees two events. The land is sold for what it is worth. Then the lender lets the owner off the balance, and being released from a debt is income. \"Nothing more owed\" on the card tells you that the lender forgave that balance. If the lender still pursued it, there would be no income until it was forgiven.\n\nThe two kinds of income are taxed differently. The gain on the land takes the character of the property and is reported on Form 4797. Cancellation of debt income is ordinary, is reported somewhere else, and is the only piece that an exclusion such as insolvency can remove.\n\nThe same rules cover a deed in lieu of foreclosure and repossessed equipment.\n\nOn the exam, find the word \"recourse\" or \"nonrecourse\" before touching the numbers. The tempting wrong answers use the value of the land for nonrecourse debt, or report the entire recourse result as gain on the property.",
           "followups": [
-            "What if the lender does not forgive the $70,000?",
-            "Which form tells the client about the foreclosure?",
-            "What if the land were worth less than its basis?"
+            "Which form from the lender shows a foreclosure happened?",
+            "What if the land were worth less than its basis?",
+            "Is the gain on the land Section 1231 gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps.v2",
           "preset": "card-steps",
-          "text": "**Nonrecourse**\n\n1. The amount realized is the whole debt: $310,000.\n2. Gain: $310,000 - $200,000 = **$110,000**, with the character of the land. There is no cancellation of debt income.\n\n**Recourse**\n\n1. The land is treated as sold for its value: $240,000 - $200,000 = **$40,000** gain.\n2. The debt above that value is forgiven: $310,000 - $240,000 = **$70,000** of cancellation of debt income, which is ordinary.\n3. Check: $40,000 + $70,000 = $110,000, the same total.\n\nThe slip to avoid is using the $240,000 value in the nonrecourse case. The value does not matter there, and using it leaves $70,000 of gain off the return.",
+          "text": "**Nonrecourse**\n\n1. **Amount realized.** The debt is settled by the land alone, so the owner receives relief from all of it: $310,000.\n2. **Gain.** Subtract basis: $310,000 - $200,000 = **$110,000**. The $240,000 value is not used.\n\n**Recourse**\n\n1. **Sale of the land.** Use its value as the price: $240,000 - $200,000 = **$40,000** gain.\n2. **Debt forgiven.** Nothing more is owed, so the lender gave up the amount above the value: $310,000 - $240,000 = **$70,000** of ordinary cancellation of debt income.\n3. **Check the total.** $40,000 + $70,000 = $110,000, the same as the nonrecourse gain. If the two totals differ, one of the pieces is wrong.\n\nThe most common mistake is to use the land's value in the nonrecourse case. That gives a gain of $240,000 - $200,000 = $40,000 and leaves $70,000 off the return entirely. In the recourse case, the matching mistake is to stop after step 1 and forget the forgiven debt.",
           "followups": [
+            "What if the lender did not forgive the $70,000?",
             "How is the $40,000 gain characterized?",
-            "What does the insolvency exclusion do?",
             "Where does each amount go on the return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters.v2",
           "preset": "card-matters",
-          "text": "An owner who has just lost property rarely expects a tax bill, and the fixed-asset records may not show any sale. The lender's Form 1099-A or 1099-C may be the only sign. If nobody acts on it, $110,000 of income is missing from the return.\n\nThe kind of debt then changes the cost. Suppose the land was business property held for years. An individual might pay 15% on a $110,000 nonrecourse gain, or $16,500. With recourse debt, $70,000 of it is ordinary income taxed at perhaps 32%, unless an exclusion applies. So the reviewer has to read the loan agreement, not just the lender's form.",
+          "text": "Someone who has just lost property rarely expects a tax bill. No cash came in, the fixed-asset records may show nothing, and the client may mention it only as \"we gave the land back.\" The lender's Form 1099-A or Form 1099-C is often the only sign. If nobody follows it up, $110,000 of income is missing from the return.\n\nReading the loan agreement matters as much as finding the form. Suppose the owner is an individual who held the land for years in a business, with a 15% rate on long-term gain and a 32% rate on ordinary income.\n\n- **Nonrecourse:** $110,000 × 15% = $16,500 of tax.\n- **Recourse:** $40,000 × 15% = $6,000, plus $70,000 × 32% = $22,400, for $28,400 in all.\n\nA preparer who assumes the debt was nonrecourse understates the tax by $28,400 - $16,500 = $11,900, and the client later owes it with interest. The opposite error can overcharge the client. It can also hide a way out, because an insolvent client with recourse debt may be able to exclude the $70,000. Nobody looks for that exclusion if the whole amount was reported as gain on a sale.",
           "followups": [
             "How do I tell recourse debt from nonrecourse debt?",
             "Does a deed in lieu of foreclosure count too?",
             "Is repossessed equipment treated the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-plain": 2,
-        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "c3af0d023698",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A closing statement is a page of additions and subtractions, and several numbers on it look like \"the price.\" The one that counts is what the buyer agreed to pay: $500,000.\n\nThe $290,000 the seller took home is smaller for two reasons. Some of the money paid a broker, which is a real cost of selling and gets its own place. The rest paid off the seller's own loan. Paying your debts with the sale money does not mean you sold for less, just as paying your rent does not lower your salary.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The sales price is what the buyer agreed to pay, and nothing the seller does with the money changes it. The other figures on the closing statement show where the $500,000 went.\n\n- **Commissions, $30,000.** This is a real cost of selling, so it does reduce the gain. But Form 4797 has a separate column for it, where it is added to basis. Keeping the price whole lets the IRS match it with Form 1099-S.\n- **Mortgage payoff, $180,000.** This is not a cost of selling. The seller borrowed that money earlier, had the use of it, and now repays it with part of the proceeds. Repaying your own loan never reduces a gain.\n- **Cash to seller, $290,000.** This is only what is left: $500,000 - $30,000 - $180,000. It answers \"how much did I take home?\", not \"how much did I sell for?\"\n\nThe result would be the same if the buyer had taken over the mortgage instead of paying it off. Relief from a debt counts as part of the amount realized, so the seller would still be treated as receiving the full price.\n\nThere are two traps here. One is copying the cash figure, because it is the last number on the page. The other is counting the commissions twice, once by entering a net price of $470,000 and again by adding $30,000 to basis.",
           "followups": [
-            "What if the buyer had assumed the mortgage instead?",
-            "Why add commissions to basis rather than subtract them?",
-            "What is Form 1099-S?"
+            "What other documents reveal a sale the client forgot?",
+            "Which records should the adjusted basis come from?",
+            "What if the property includes both land and a building?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. sells land with a basis of $400,000. The closing statement shows a price of $900,000, commissions of $50,000, a mortgage payoff of $300,000, and $550,000 of cash to Polar.\n\n**Right:** sales price $900,000, and basis plus selling expense $400,000 + $50,000 = $450,000. The gain is $900,000 - $450,000 = **$450,000**.\n\n**Wrong:** a draft that enters the $550,000 of cash as the price shows $550,000 - $400,000 = $150,000.\n\nThe draft is $300,000 short, exactly the mortgage payoff. When a gain looks too small, compare the shortfall with the loan.",
+          "text": "Polar Inc. sells land with a basis of $400,000. The closing statement shows a price of $900,000, commissions of $50,000, a mortgage payoff of $300,000, and $550,000 of cash to Polar.\n\n1. **Sales price:** $900,000, which should match Form 1099-S.\n2. **Basis plus selling expense:** $400,000 + $50,000 = $450,000.\n3. **Gain:** $900,000 - $450,000 = **$450,000**.\n\nA draft that enters the $550,000 of cash as the price shows $550,000 - $400,000 = $150,000. It is $300,000 short, exactly the amount of the mortgage payoff. When a gain looks too small, compare the shortfall with the loan.\n\n**Change one fact.** The buyer assumes the $300,000 mortgage instead of paying it off, and pays $600,000 in cash. The amount realized is still $600,000 + $300,000 = $900,000 before selling expenses, and the gain is still $450,000. How the mortgage is handled at closing changes the cash that moves, not the price.",
           "followups": [
-            "What if Polar's draft subtracted the commissions twice?",
-            "How would the software flag this error?",
-            "What if the land were sold with a building?"
+            "What check would the software run on this price?",
+            "How would depreciation change the basis used here?",
+            "Where on Form 4797 does a gain on land go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters.v3",
           "preset": "card-matters",
-          "text": "Here, using cash to seller hides the $180,000 mortgage payoff, so the gain is $180,000 too low. At a 15% rate, that is $27,000 of tax the client will owe later, with interest.\n\nThe IRS can find this one easily, because the closing agent reported $500,000 on Form 1099-S. A computer match raises the question, and the client gets a notice about money that \"never reached\" them. A minute spent tying the sales price to the 1099-S prevents all of it. The commissions deserve the same care, since dropping them taxes the client on $30,000 that went to the broker.",
+          "text": "The IRS receives its own copy of the price. The closing agent reports $500,000 on Form 1099-S, and a computer compares that with the return. A preparer who enters the cash to seller has built a mismatch into the file.\n\nFollow that mistake through with these numbers. The draft uses $290,000 as the price, and then adds the $30,000 of commissions to basis, as the form asks.\n\n- **The mortgage payoff** is left out of income: $180,000.\n- **The commissions** are deducted twice, once inside the net cash figure and once in basis: $30,000.\n\nThe gain is $180,000 + $30,000 = $210,000 too low. At a 15% rate, that is $31,500 of tax the client will owe later, with interest, after an IRS notice about a sale they thought was finished.\n\nThe error can also run the other way. If the price is right but nobody enters the commissions, the client pays tax on $30,000 that went to the broker. Tying the price to Form 1099-S, and the selling expenses to the closing statement, catches both errors in a minute.",
           "followups": [
-            "How does a mortgage the buyer assumes affect the amount realized?",
-            "What other documents show a property's sale?",
-            "What if there is no Form 1099-S?"
+            "What if there is no Form 1099-S?",
+            "How do I resolve a mismatch the software reports?",
+            "Does a mortgage the buyer assumes increase the amount realized?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters": 2
+        "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-example": 2,
+        "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters": 3,
+        "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "891804a10530",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Depreciation is not a coupon you can save for later. Each year, the machine's tax cost goes down by the amount the law let you deduct, whether or not you put it on the return.\n\nThis client was entitled to $48,000 and claimed only $36,000. The other $12,000 is treated as used all the same. So the client gave up a $12,000 deduction and, when the machine is sold, will still be taxed as if it had been taken. The rule stops people from skipping deductions in low-income years to keep a higher basis for the sale.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Basis falls by the depreciation the law gave the client, not only by the depreciation the client remembered to claim. \"Allowed\" means the amount deducted on the returns. \"Allowable\" means the amount the client was entitled to deduct. When the client claims too little, the allowable amount counts.\n\nThe reason is that a deduction belongs to its own year. Without this rule, an owner could skip depreciation while income was low, keep a higher basis, and use it later to shrink a gain in a high-income year. The rule removes that choice. The machine's basis falls on schedule, whether or not anyone files the paperwork.\n\nSo the missed $12,000 ($48,000 - $36,000) hurts twice. It never reduced income in the year it belonged to, and it still increases the gain on the sale.\n\nTwo points often get confused:\n\n- **The basis cannot be repaired by ignoring the gap.** Reporting only the $36,000 because \"that is what was on the returns\" is wrong, and Form 4797 asks for depreciation allowed or allowable for this reason.\n- **The deduction may be recoverable.** When depreciation was missed on two or more consecutive returns, the client can generally claim it through an automatic accounting method change on Form 3115, filed for the year of sale. That brings back the deduction. It does not raise the basis.\n\nOn the exam, the unclaimed amount is given to tempt you. Look for \"could have claimed\" or \"was entitled to.\"",
           "followups": [
-            "Can the client still recover the missed $12,000?",
-            "Does recapture count the unclaimed depreciation?",
-            "What if the client claimed too much?"
+            "Do book and tax depreciation differ for this purpose?",
+            "Is depreciation allowed for the year of sale itself?",
+            "How does inherited property avoid the prior owner's depreciation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Pick the right depreciation.** Compare what was claimed ($36,000) with what was allowable ($48,000). When the client claimed too little, use the allowable amount.\n2. **Reduce the cost:** $80,000 - $48,000 = **$32,000**.\n3. **See what it does to a sale.** If the machine sells for $50,000, the gain is $50,000 - $32,000 = $18,000.\n\nThe usual slip is to use the client's own records: $80,000 - $36,000 = $44,000. A $50,000 sale would then show a gain of only $6,000, which is $12,000 too little, exactly the deduction that was missed.",
+          "text": "1. **Choose the depreciation figure.** Compare what was claimed ($36,000) with what was allowable ($48,000). The client claimed too little, so the allowable amount controls.\n2. **Reduce the cost.** $80,000 - $48,000 = **$32,000** adjusted basis.\n3. **Find the deduction that was missed.** $48,000 - $36,000 = $12,000. It does not change the basis, but the reviewer should ask whether it can still be recovered.\n4. **See what the basis does to a sale.** If the machine sells for $50,000, the gain is $50,000 - $32,000 = $18,000.\n\nThe usual mistake is to rely on the filed returns: $80,000 - $36,000 = $44,000. A $50,000 sale would then show a gain of only $50,000 - $44,000 = $6,000. That is $12,000 too low, exactly the missed deduction, so a gain that is off by the size of the gap is a clue to what happened.",
           "followups": [
+            "How can the client recover the missed $12,000?",
             "What character does the $18,000 gain have?",
-            "How do I work out the allowable amount?",
-            "Which form asks for depreciation allowed or allowable?"
+            "What if the machine were sold for $25,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-matters.v2",
           "preset": "card-matters",
-          "text": "The client can lose twice. The $12,000 never lowered any year's income, and the sale adds $12,000 of gain as if it had. At a 24% rate, the client missed $2,880 of tax savings and then pays $2,880 on the sale anyway.\n\nThere is a way back, but only for someone who notices. When depreciation was missed on two or more consecutive returns, the client can generally claim all of it with an accounting method change filed for the year of sale. So a reviewer who finds a gap in the depreciation schedule has two jobs: correct the basis, and recover the deduction.",
+          "text": "Skipping depreciation costs the client real money, and the sale is usually the last good moment to fix it.\n\nSuppose the client is in the 24% bracket and sells the machine for $50,000. In earlier years, the unclaimed $12,000 would have saved $12,000 × 24% = $2,880. On the sale, the lower basis adds $12,000 to the gain, and since that gain is ordinary recapture, it costs another $2,880. The client pays as if the deduction had been taken, without ever having taken it.\n\nA preparer can go wrong in two ways:\n\n- **Using the $36,000 on the returns.** Basis is overstated by $12,000, the gain is understated by the same amount, and the client owes tax and interest when the IRS recomputes it.\n- **Using the $48,000 and stopping there.** The gain is right, but nobody claims the missed deduction. If it was missed on two or more consecutive returns, a Form 3115 filed for the year of sale could generally have recovered the full $12,000.\n\nThe second error is easy to overlook, because the return contains nothing wrong. It is only more expensive than it had to be.",
           "followups": [
-            "What is Form 3115?",
-            "What commonly causes depreciation to be missed?",
-            "Does a vacant rental still get depreciation?"
+            "What does the reviewer compare with the tax depreciation schedule?",
+            "Why is the gain on the machine ordinary?",
+            "How much of a machine's depreciation is recaptured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "193eca0d08b1",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Tracking the exact day every desk and forklift is sold would be a nuisance, so the law uses a shortcut: pretend that everything is sold in the middle of the year. A machine sold in February and one sold in November each get half a year of depreciation.\n\nThat is generous for a February sale and stingy for a November one, but it is simple. The half-year comes off the machine's cost before you measure the gain, so the sale is compared with an up-to-date number. Something bought and sold within the same year never gets started, so it gets no depreciation.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The half-year convention treats every sale as if it happened in the middle of the year. A machine sold in February and one sold in November both get half of the year's amount. The law accepts a little inaccuracy so that no one has to track the exact day every desk and forklift is sold.\n\nThree conditions stand behind the $5,000:\n\n- **The convention was set at the start.** It is the one that applied when the equipment was placed in service. The date of sale does not change it.\n- **The equipment was placed in service in an earlier year.** Property bought and sold within the same year gets nothing, not even a half-year.\n- **There was depreciation left to take.** The $10,000 is what a full year would have given. Equipment that was already written off in full has nothing left to deduct in the year of sale.\n\nThe depreciation comes first and the gain second. The $5,000 lowers basis, and the sale is measured against the lower figure. Leaving it out does not help, because basis falls by depreciation allowable whether or not it is claimed.\n\nThe usual confusion is with two other conventions. Mid-quarter looks at the quarter of the sale and gives 12.5%, 37.5%, 62.5%, or 87.5% of a full year. Mid-month counts months and is only for buildings. If a question names the half-year convention, the month of sale is there to distract you.",
           "followups": [
-            "What if the mid-quarter convention applied instead?",
-            "Do buildings use the half-year convention?",
-            "Which convention applies when an asset is sold?"
+            "What would mid-quarter give for a February sale?",
+            "How does the $5,000 affect Section 1245 recapture?",
+            "What happens if software has no disposal date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Confirm the convention.** The one used when the equipment was placed in service still applies in the year of sale. Here it is half-year.\n2. **Confirm that it is an earlier-year asset.** It was placed in service three years ago, so it does get depreciation this year.\n3. **Take half of the full-year amount:** $10,000 × ½ = **$5,000**. The month of sale does not matter.\n4. **Reduce the basis by $5,000,** then compute the gain.\n\nTwo slips are common: prorating by month, which would give about $1,250 for a mid-February sale, and leaving in the full $10,000 because the asset was never marked as sold.",
+          "text": "1. **Confirm the convention.** The convention used when the equipment was placed in service also applies in the year of sale. Here it is half-year.\n2. **Confirm the asset gets depreciation at all.** It was placed in service three years ago, not this year, so it does.\n3. **Take half of the full-year amount:** $10,000 × ½ = **$5,000**. The month of sale plays no part.\n4. **Reduce the basis, then compute the gain.** Suppose the basis at the start of the year was $30,000 and the equipment sold for $40,000. Basis becomes $30,000 - $5,000 = $25,000, and the gain is $40,000 - $25,000 = $15,000.\n\nThe common mistake is to prorate by month. Counting to the middle of February gives $10,000 × 1.5 ÷ 12 = $1,250, which is $3,750 too little. The other one is leaving the full $10,000 in place because nobody recorded the disposal, which is $5,000 too much.",
           "followups": [
-            "What would the mid-quarter convention give for February?",
-            "How does the $5,000 change the recapture?",
-            "What if the equipment was fully depreciated already?"
+            "What if the equipment had been bought this same year?",
+            "Would a November sale give a different amount?",
+            "Which convention would a building use?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "On a sale at a gain, the $5,000 mostly moves income around within the year: a $5,000 deduction and $5,000 more gain. Leave it out, and the client loses the deduction and is still taxed on the gain, because basis falls by the depreciation allowable whether or not it was claimed.\n\nSoftware gets this right when it has a disposal date. The trouble starts when an asset is retired without one: a full year's $10,000 stays on the return, $5,000 too much. For a sole proprietor it also touches self-employment tax, since depreciation lowers that income and the gain on the sale does not raise it.",
+          "text": "Depreciation in the year of sale feeds two numbers at once, the deduction and the gain, so one missing date makes both of them wrong.\n\nSuppose a sole proprietor's equipment is retired in the software without a disposal date. The full $10,000 stays on the return instead of $5,000.\n\n- **The deduction** is $5,000 too high.\n- **Basis** is $5,000 too low, so the gain is $5,000 too high.\n\nFor income tax, the two errors roughly cancel when the extra gain is ordinary recapture. They do not cancel for self-employment tax. Depreciation reduces a sole proprietor's business income, but the gain on the equipment is not part of that income, so self-employment tax is too low.\n\nThe opposite error costs the client. If the preparer leaves out the $5,000 altogether, the deduction is lost, and the gain must still be figured as if it had been taken. At a 24% rate, that is $1,200 of tax for nothing.\n\nSoftware gets this right when it has a date. A reviewer therefore checks that every asset leaving the ledger has one, and that it falls in the right year.",
           "followups": [
-            "What does a missing disposal date look like in software?",
             "What if the sale is entered in the wrong year?",
-            "Is the extra gain ordinary income?"
+            "Which document proves the date of the sale?",
+            "Is the extra gain always ordinary income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "141f9141b27c",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For buildings, the law counts months, because the amounts are larger and the sales are fewer. The seller gets full depreciation for each month owned before the sale. For the month of the sale itself, the law assumes the building was sold in the middle, whichever day it really was.\n\nSo a September sale gives January through August in full, plus half of September. A closing on September 2 and one on September 29 come out the same. That deduction then lowers the building's basis before the gain is worked out.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Depreciation on a building is counted by the month, and the month of the sale always counts as half. The law assumes the building was sold in the middle of that month, whether the closing was on September 2 or September 29.\n\nHere is what goes into the 8.5 months:\n\n- **Full months before the sale.** January through August, 8 months, because the building was in service for all of them.\n- **Half of the month of sale.** September counts as 0.5, never 0 or 1.\n\nBuildings get a finer rule than equipment because the amounts are larger and the write-off runs over decades. Treating every building as sold in the middle of the year could be off by many thousands of dollars.\n\nThe rule belongs to depreciable real property only. Land under the building is never depreciated, so it has no convention at all, and equipment uses half-year or mid-quarter. The building must also have been placed in service in an earlier year. One bought and sold within the same year gets no depreciation.\n\nThe $17,000 then lowers the building's basis before the gain is computed. For an individual, it also adds to the depreciation that can be taxed at up to 25% when the building is sold at a gain.\n\nThe exam's wrong choices are predictable: 9 months for counting September in full, 8 months for ignoring it, and 6 months for borrowing the equipment rule.",
           "followups": [
             "What would a January sale give?",
-            "Does the same rule apply in the first year?",
-            "What about the land under the building?"
+            "Why must land and building be split on the schedule?",
+            "What does a C corporation do with this depreciation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the monthly amount:** $24,000 ÷ 12 = $2,000.\n2. **Count the full months before the sale.** January through August is 8 months.\n3. **Add half of the month of sale:** 8 + 0.5 = 8.5 months.\n4. **Multiply:** 8.5 × $2,000 = **$17,000**.\n5. **Reduce the building's basis by $17,000** before computing the gain.\n\nThe common slip is to count September as a full month: 9 × $2,000 = $18,000. Another is to borrow the half-year rule from equipment, which would give $12,000. Buildings never use it.",
+          "text": "1. **Find the monthly amount.** The annual figure covers 12 months: $24,000 ÷ 12 = $2,000.\n2. **Count the full months before the month of sale.** January through August is 8 months.\n3. **Add half of the month of sale.** The building is treated as sold in the middle of September: 8 + 0.5 = 8.5 months.\n4. **Multiply.** 8.5 × $2,000 = **$17,000**.\n5. **Reduce the building's basis by $17,000** before computing the gain. The deduction and the gain have to use the same figure.\n\nThe usual mistake is to count September as a full month: 9 × $2,000 = $18,000, which is $1,000 too much. A larger one is to use the half-year convention, which gives $24,000 × ½ = $12,000 and is $5,000 too little. That rule is for equipment, and buildings never use it.",
           "followups": [
             "What if the building were sold in December?",
-            "What if it was also bought this year?",
-            "How does this depreciation affect the 25% layer?"
+            "What if the building was also bought this year?",
+            "Does the exact closing day in September matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters.v3",
           "preset": "card-matters",
-          "text": "Missing the sale month can leave the full $24,000 deducted, $7,000 too much. The error also spreads to the sale, because depreciation sets how much of an individual's gain is taxed at up to 25% and how much a C corporation reports as ordinary. So check the closing date first.",
+          "text": "A building's depreciation is large enough that a wrong month moves real tax, and the error spreads from the deduction to the gain.\n\nSuppose the September sale is missing from the software's asset records, so the full $24,000 stays on an individual owner's return. The building is sold at a large gain.\n\n- **The deduction** is $24,000 - $17,000 = $7,000 too high. At a 32% rate, it saves $7,000 × 32% = $2,240 that the owner was not entitled to.\n- **The gain** is $7,000 too high, because basis fell by too much. That $7,000 is depreciation taxed at up to 25%, so it costs up to $7,000 × 25% = $1,750.\n\nThe two do not cancel, because they are taxed at different rates. The return is $2,240 - $1,750 = $490 short, and both the depreciation schedule and Form 4797 are wrong.\n\nLeaving the year's depreciation out is worse for the client. The $17,000 deduction disappears, and the basis has to fall by $17,000 anyway, because the depreciation was allowable. Checking the closing date against the depreciation schedule first prevents both errors.",
           "followups": [
-            "Which document gives the closing date?",
             "How much of a building's gain is taxed at 25%?",
-            "What if the building stood vacant before the sale?"
+            "Which document gives the closing date?",
+            "What is the Section 291 amount for a corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters": 2
+        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters": 3,
+        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "eac64fd84b55",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For tax purposes, the owner sold two trucks: one that worked for the business and one that was for personal use. They happen to share an engine.\n\nThe business truck was written down to $6,000 and brought $15,000, so it made money. The personal truck cost $10,000 and brought $5,000, which is just the price of driving it, like wear on a sofa. Nobody deducts that. Because the personal loss is not allowed, it cannot be used to shrink the business gain, so the two halves have to be reported apart.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For tax purposes, the owner sold two assets that happen to share an engine: 75% of a pickup that worked for the business, and 25% of a pickup that was personal property.\n\nThey are kept apart because the law treats them differently. Business use earns income, so its cost is deductible and its results count. Personal use is living expense, so the wear on that part is simply the cost of driving it.\n\n- **Price and cost** are split by the business-use percentage. Both have to be split, or the two halves are not comparable.\n- **Depreciation** belongs entirely to the business part. The personal part was never depreciated, so its basis is still its share of the original cost.\n- **The business result** is a gain, and on a pickup it is ordinary income up to the depreciation taken.\n- **The personal result** is a loss that is never deductible. If the personal part had been sold at a gain, that gain would have been taxable, as a capital gain. The rule works in one direction only.\n\nThis is why netting is wrong. Combining the halves on one line quietly lets the personal loss offset business income, which is a deduction by another name.\n\nAn exam question may offer the netted figure as a choice. It also offers one that takes the $24,000 of depreciation from the whole cost, or from the personal part. Split first, then compute each half on its own.",
           "followups": [
-            "What if the personal part had a gain?",
             "What if the pickup were used only for business?",
-            "Is the $9,000 ordinary income?"
+            "Which part of Form 4797 takes the business gain?",
+            "How is a former home used as a rental treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Split the price:** 75% × $20,000 = $15,000 business, and $5,000 personal.\n2. **Split the cost:** 75% × $40,000 = $30,000 business, and $10,000 personal.\n3. **Take depreciation from the business part only:** $30,000 - $24,000 = $6,000 adjusted basis.\n4. **Business result:** $15,000 - $6,000 = **$9,000 gain**. It is less than the $24,000 of depreciation, so it is all Section 1245 recapture.\n5. **Personal result:** $5,000 - $10,000 = a $5,000 loss, **not deductible**.\n\nThe error to look for is one line for the whole truck: $20,000 - ($40,000 - $24,000) = $4,000. That lets the personal loss hide $5,000 of taxable gain.",
+          "text": "1. **Split the price.** Business: 75% × $20,000 = $15,000. Personal: $20,000 - $15,000 = $5,000.\n2. **Split the cost.** Business: 75% × $40,000 = $30,000. Personal: $40,000 - $30,000 = $10,000.\n3. **Take depreciation from the business part only.** $30,000 - $24,000 = $6,000 adjusted basis. The personal part keeps its $10,000.\n4. **Business result.** $15,000 - $6,000 = **$9,000 gain**. It is less than the $24,000 of depreciation, so all of it is Section 1245 recapture, which is ordinary income.\n5. **Personal result.** $10,000 - $5,000 = $5,000 loss, **not deductible**.\n\nThe mistake to look for is one line for the whole truck: $20,000 - ($40,000 - $24,000) = $4,000. It leaves $9,000 - $4,000 = $5,000 of ordinary income off the return, which is exactly the personal loss that should have been ignored.",
           "followups": [
-            "What if the pickup sold for $44,000?",
-            "How is the business percentage supported?",
-            "What if business use fell below half?"
+            "What if the pickup had sold for $44,000?",
+            "What if the business part had been sold at a loss?",
+            "Does unclaimed depreciation still reduce the business basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "A one-line entry looks harmless and understates ordinary income by $5,000. At a 24% rate the client owes $1,200 more, plus interest, on a sale that was otherwise reported.\n\nThis is a very common asset: the pickup, car, or laptop that a self-employed client uses for both. The software will compute whatever it is given, so nothing warns the preparer. The clue is a business-use percentage below 100% on the depreciation schedule. When you see one on something that was sold, split the price and the cost before you enter the sale, and keep the mileage log that supports the percentage.",
+          "text": "A pickup, a car, or a laptop used for both work and home is one of the most common assets a self-employed client sells, and the software will not warn you if it is entered wrong. It computes whatever it is given.\n\nWith these numbers, a one-line entry reports $4,000 instead of $9,000. Ordinary income is $5,000 too low. At a 24% rate, the client owes $5,000 × 24% = $1,200 more, plus interest, on a sale that was reported and looked complete.\n\nA second version of the mistake is just as easy. Suppose the pickup had sold for $8,000, for $6,000 of business price against a $6,000 basis, and $2,000 of personal price against $10,000. The correct result is no gain and no deduction. One line for the whole truck shows $16,000 - $8,000 = $8,000 of loss, and the client deducts the decline in value of a family vehicle.\n\nThe clue is on the depreciation schedule: a business-use percentage below 100%. When an asset with that mark is sold, split its price and cost before entering anything, and keep the records that support the percentage.",
           "followups": [
-            "What records support the business-use percentage?",
-            "How are property's two bases handled after conversion?",
-            "Which form part does the business gain go in?"
+            "What happens if business use drops to 50% or less?",
+            "What if the personal part were sold at a gain?",
+            "Would recapture be limited if the business gain were larger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "b8950c08dce9",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "While the owner lived there, the house lost $40,000 of value. That is a personal loss, like a car getting older, and it is never deductible. The owner should not be able to rent the house out for a while and turn that old loss into a business deduction.\n\nSo for measuring a loss, the clock starts at conversion, with the value on that day: $260,000. Only the drop after that counts. For a gain, the owner's real cost is used, since taxing someone on money they never made would be unfair. A price in between proves neither, so nothing is reported.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A home that becomes a rental carries two starting bases, one for measuring a loss and one for measuring a gain. The split keeps a personal loss from turning into a business deduction.\n\nWhile the owner lived there, the house fell from $300,000 to $260,000. That $40,000 decline is personal, like the wear on a car, and it is never deductible. If the loss were measured from the original $300,000, renting the house for a while would convert the old decline into a rental loss.\n\n- **For a loss,** the starting point is the lesser of value or adjusted basis on the day of conversion. Only the drop that happened while the house was a rental counts.\n- **For a gain,** the starting point is the owner's ordinary adjusted basis. Using the lower value here would tax the owner on money that only replaced what the house cost.\n- **For depreciation,** the lesser amount is used too, so the deductions during the rental years also start from $260,000 (less the land's share).\n\nDepreciation taken after the conversion comes off both. A price that falls between the two results gives neither gain nor loss: it is too low to be a gain and too high to be a loss.\n\nThe lesser-of rule matters only when value was below basis. Had the home been worth $350,000 at conversion, both starting points would be $300,000, and there would be a single basis.",
           "followups": [
-            "Which basis is used for depreciation?",
-            "What if the home was worth more than its basis?",
-            "How is the value at conversion proved?"
+            "Where does the reviewer find the value at conversion?",
+            "How is a gift with a built-in loss measured?",
+            "What if the home were used partly as an office?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the loss basis.** Start with the lesser of value ($260,000) and basis ($300,000) at conversion, then take off depreciation: $260,000 - $20,000 = $240,000.\n2. **Find the gain basis:** $300,000 - $20,000 = $280,000.\n3. **Compare the price with both.** $230,000 is below $240,000, so there is a loss.\n4. **Measure it from the loss basis:** $230,000 - $240,000 = a **$10,000 loss**.\n\nThe usual slip is to measure from the original cost: $230,000 - $280,000 = a $50,000 loss. That deducts the $40,000 the house lost while it was a home. At a price of $265,000, between the two, the result would be zero.",
+          "text": "1. **Find the basis for a loss.** Take the lesser of value ($260,000) and adjusted basis ($300,000) at conversion, then subtract the rental depreciation: $260,000 - $20,000 = $240,000.\n2. **Find the basis for a gain.** Start from the ordinary basis: $300,000 - $20,000 = $280,000.\n3. **Compare the price with both.** $230,000 is below $240,000, so this is a loss. A price above $280,000 would be a gain, and one in between would be neither.\n4. **Measure the loss from the loss basis.** $240,000 - $230,000 = **$10,000 loss**.\n\nThe usual mistake is to use the original cost: $280,000 - $230,000 = $50,000. That is $40,000 too much, exactly the $300,000 - $260,000 the house lost while it was a home. A second mistake is to forget the depreciation and compare $260,000 with $230,000, which gives a $30,000 loss and deducts the same $20,000 twice.",
           "followups": [
             "What if the house sold for $290,000?",
-            "Is the $10,000 loss a Section 1231 loss?",
-            "Is the land treated the same way?"
+            "Which starting basis is used for yearly depreciation?",
+            "Is the $10,000 loss a Section 1231 loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters.v3",
           "preset": "card-matters",
-          "text": "Claiming a $50,000 loss instead of $10,000 overstates the deduction by $40,000, or $9,600 of tax at 24%, plus interest. The weak point is proving the value when the home became a rental. So get an appraisal then, and ask about prior home use when a rental loss starts from purchase price.",
+          "text": "The rule draws a line between losses from living in a house and losses from renting it out, and the line is worth a lot of money.\n\nSuppose the preparer measures the loss from the original cost and reports $50,000 instead of $10,000. The deduction is $40,000 too large. At a 24% rate, that is $40,000 × 24% = $9,600 of tax the client will have to pay back with interest. The same preparer has probably used $300,000 for depreciation as well, so each year's rental deduction was too large too.\n\nThe other direction hurts just as much. If the house sells for $290,000 instead and the preparer uses the $240,000 loss basis, the return shows a $50,000 gain. The true gain is $290,000 - $280,000 = $10,000.\n\nEverything depends on one figure that no form reports: what the house was worth on the day it became a rental. Years later, that value is hard to prove. A reviewer who sees a rental loss that starts from the purchase price should ask whether the client ever lived there, and look for an appraisal from the time of conversion.",
           "followups": [
-            "How does this affect yearly depreciation?",
-            "Can the home sale exclusion apply to a gain?",
-            "What price would give neither gain nor loss?"
+            "How does conversion affect yearly depreciation?",
+            "What if the value at conversion was above basis?",
+            "How is a car used for work and home treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters": 2
+        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters": 3,
+        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "cb45ce0435ab",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A business is a basket of things: cash, stock on the shelves, machines, a building, a name people trust. The buyer pays one price for the basket, but the tax law wants a price for each item, because each is taxed in its own way.\n\nYou fill the easy buckets first. Cash is worth what it is worth, then receivables, inventory, equipment, and so on, each up to its value. Whatever money is still left after every bucket is full must have been paid for something you cannot point to: reputation and loyal customers. That leftover is goodwill.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The buyer pays one price, but the tax law needs a price for each asset, because each is taxed in its own way. The residual method gets there by filling the classes in a fixed order, starting with the assets whose value is easiest to prove.\n\n| Class | Assets |\n|---|---|\n| I | Cash |\n| II | Actively traded securities |\n| III | Receivables |\n| IV | Inventory |\n| V | Equipment, buildings, land |\n| VI | Identifiable intangibles, such as customer lists and a covenant not to compete |\n| VII | Goodwill and going-concern value |\n\nNo class before the last can take more than the fair market value of its assets. That cap is the point of the method. If the buyer pays more than the listed assets are worth, the extra must have been paid for something that cannot be listed, such as reputation and loyal customers. That leftover is goodwill.\n\nSection 1060 applies when a group of assets makes up a trade or business, whoever the seller is. It does not apply to selling a single machine, and a sale of corporate stock is a sale of the stock.\n\nAn allocation the buyer and seller agree to in writing generally binds both.\n\nTwo mistakes are easy to make on the exam: spreading the price in proportion to value, which would push part of the premium into inventory and equipment, and treating the sale as one capital gain.",
           "followups": [
-            "What are the seven classes?",
+            "What character does each class produce for the seller?",
             "What if the price is less than the assets' value?",
-            "Must buyer and seller agree on the allocation?"
+            "How is a covenant not to compete taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example.v3",
           "preset": "card-example",
-          "text": "Dana sells a sole-proprietor bakery, run for 8 years, for $300,000. The buyer takes no cash or receivables.\n\n| Class | Asset | Price | Dana's gain |\n|---|---|---:|---|\n| IV | Inventory | $20,000 | None, basis $20,000 |\n| V | Equipment (basis $40,000) | $130,000 | $90,000 ordinary recapture |\n| VI | Covenant not to compete | $50,000 | $50,000 ordinary |\n| VII | Goodwill, self-created | $100,000 | $100,000 capital gain |\n\nGoodwill is the leftover after the other three. The equipment originally cost more than $130,000, so its gain is all recapture. Showing one $240,000 capital gain would mislabel **$140,000** of ordinary income.",
+          "text": "Dana sells a sole-proprietor bakery, run for 8 years, for $300,000. The buyer takes no cash or receivables.\n\n| Class | Asset | Price | Dana's gain |\n|---|---|---:|---|\n| IV | Inventory | $20,000 | None, basis $20,000 |\n| V | Equipment, basis $40,000 | $130,000 | $90,000 ordinary recapture |\n| VI | Covenant not to compete | $50,000 | $50,000 ordinary |\n| VII | Goodwill Dana built | $100,000 | $100,000 capital gain |\n\nEach of the first three gets its fair market value: $20,000 + $130,000 + $50,000 = $200,000. Goodwill is the rest: $300,000 - $200,000 = **$100,000**. The equipment originally cost more than $130,000, so its whole gain is recapture.\n\nOne line showing a $240,000 capital gain would have the right total and mislabel $90,000 + $50,000 = **$140,000** of ordinary income.\n\n**Change one fact.** The buyer pays $330,000 for the same assets. Inventory, equipment, and the covenant are already at full value, so the extra $30,000 all goes to goodwill, which becomes $130,000. Dana's added gain is entirely capital.",
           "followups": [
             "What if Dana had bought the goodwill from someone?",
-            "How would the buyer recover the $100,000?",
-            "What if Dana had sold corporate stock instead?"
+            "What if the contract gave the covenant more of the price?",
+            "What if some of the inventory had a lower basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The seller's tax depends on where the dollars land. Moving $100,000 from equipment to self-created goodwill can change the seller's rate from 35% to 15%, a $20,000 difference. The buyer usually wants the reverse, since equipment can be written off faster than goodwill, which takes 15 years.\n\nSince both sides attach Form 8594, the IRS can compare them, and a mismatch invites questions for both. That is why the allocation belongs in the contract, where an agreement in writing generally binds both parties. A seller who leaves it for tax season may find that the buyer has already filed a version the seller would never have accepted.",
+          "text": "The seller and the buyer usually want opposite allocations, so a fixed method keeps either side from picking the numbers alone.\n\nSay $100,000 of the price could go either to depreciated equipment or to goodwill the seller built. The seller is taxed at 35% on ordinary income and 15% on long-term gain.\n\n- **As equipment,** it is ordinary recapture: $100,000 × 35% = $35,000 of tax.\n- **As goodwill,** it is capital gain: $100,000 × 15% = $15,000.\n\nThe $20,000 difference pushes the seller toward goodwill. The buyer wants equipment, since it can be written off sooner than goodwill, which takes 15 years. If each reports its own version, the government loses on both returns.\n\nForm 8594 is the answer to that. Both sides attach it, so the IRS can compare them, and a mismatch raises questions for both.\n\nA seller who leaves the split out of the contract may find in tax season that the buyer has already filed a Form 8594 the seller would never have accepted. Settling the allocation in writing before closing avoids that. A draft return that shows the sale as one capital gain is a sign that nobody did.",
           "followups": [
             "Which asset classes come before equipment?",
-            "How is a covenant not to compete taxed?",
-            "What does Form 8594 report?"
+            "How are receivables of a cash-method business taxed?",
+            "How is goodwill the seller purchased taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example": 2,
-        "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example": 3,
+        "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "81db0a2f0282",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask what each payment is for. A covenant pays the seller to stay home and not open a rival shop. That replaces money the seller could have earned by working, so it is taxed like earnings.\n\nGoodwill the seller built is the value of a reputation grown over the years. Nothing was ever deducted for it, so selling it is like selling an investment. Goodwill the seller bought earlier was written off year by year against ordinary income, so those write-offs come back first as ordinary income, and only the rest gets the kinder treatment.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each payment takes the character of what it pays for, and the contract may put all three in the same paragraph.\n\n- **Covenant not to compete.** The buyer pays the seller to stay out of the business. The seller gives up money that could have been earned by working, so the payment is taxed as ordinary income, like the earnings it replaces. It does not matter how long the business existed.\n- **Self-created goodwill.** This is a reputation the seller built up over the years. It is a capital asset, and its cost was never put on a depreciation schedule, so there is no past write-off to take back. The gain is long-term if the business is more than a year old. It usually has no basis, so the whole price is gain.\n- **Purchased goodwill.** A seller who once bought goodwill has been amortizing it, which means deducting it against ordinary income. That makes it work like depreciable business property. On a sale, the gain comes back as ordinary income up to the amortization taken. Only the gain above that is Section 1231 gain, assuming it was held more than a year.\n\nThe word \"goodwill\" alone therefore does not decide the answer. Ask how the seller got it.\n\nA trap to watch for is to call all of a business's intangibles capital gain. A second one is to forget that Section 1245 recapture reaches amortized intangibles, not only machines.",
           "followups": [
-            "What if the seller sold corporate stock instead?",
-            "How does the residual method set goodwill's price?",
-            "Why does the buyer care about the split?"
+            "Which residual method class holds each of these?",
+            "What happens to Section 1231 gain at year-end netting?",
+            "What if the seller had sold corporate stock instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-example.v2",
           "preset": "card-example",
-          "text": "Riley sells a repair shop. The contract gives $60,000 to a covenant not to compete and $140,000 to goodwill.\n\n- **Covenant:** $60,000 of ordinary income, whatever else is true.\n- **If Riley built the shop** over 10 years, the goodwill has no basis. All $140,000 is **long-term capital gain**.\n- **If Riley bought the goodwill** 5 years ago for $75,000 and has amortized $25,000, its basis is $50,000 and the gain is $140,000 - $50,000 = $90,000. Of that, $25,000 is **ordinary** recapture and $65,000 is **Section 1231 gain**.\n\nThe same line in the contract gives different results depending on how Riley came to own the goodwill.",
+          "text": "Riley sells a repair shop. The contract gives $60,000 to a covenant not to compete and $140,000 to goodwill that Riley built over 10 years.\n\n- **Covenant:** $60,000 of ordinary income.\n- **Goodwill:** it has no basis, so all $140,000 is long-term capital gain.\n\n**Change one fact.** Riley did not build the goodwill but bought it 5 years ago for $75,000, and has amortized $25,000 of it.\n\n1. **Basis:** $75,000 - $25,000 = $50,000.\n2. **Gain:** $140,000 - $50,000 = $90,000.\n3. **Recapture:** the first $25,000 is **ordinary income**, equal to the amortization taken.\n4. **The rest:** $90,000 - $25,000 = $65,000 is **Section 1231 gain**.\n\nThe covenant is still $60,000 of ordinary income. The line in the contract reads the same in both cases, \"goodwill, $140,000,\" but in one Riley reports $140,000 of capital gain, and in the other $25,000 of ordinary income and $65,000 of Section 1231 gain. The reviewer has to look at Riley's own depreciation schedule, not only at the contract.",
           "followups": [
             "What if the shop were less than a year old?",
-            "Which class does each payment fall into?",
-            "How does the Section 1231 gain get taxed in the end?"
+            "How could a lookback change the $65,000?",
+            "Where does the $25,000 of recapture go on Form 4797?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two contracts with the same total price can leave the seller with very different amounts. Labeling $100,000 as a covenant rather than self-created goodwill can cost the seller 20 cents on the dollar, or $20,000, when the ordinary rate is 35% and the capital gain rate is 15%. The buyer's side hardly changes, because both are amortized over 15 years.\n\nSo the seller's adviser should be in the room before the contract is signed. Afterward, the preparer has to follow the document. Purchased goodwill is the item most often misreported: a preparer who calls it capital gain misses the recapture of every dollar amortized.",
+          "text": "A seller can agree to a total price and still not know what the sale is worth after tax, because the labels in the contract decide the rate.\n\nTake $100,000 that could be called a covenant or self-created goodwill, for a seller taxed at 35% on ordinary income and 15% on long-term gain.\n\n- **Covenant:** $100,000 × 35% = $35,000 of tax.\n- **Goodwill:** $100,000 × 15% = $15,000.\n\nThe seller keeps $20,000 less with the first label. The buyer hardly notices, since both are amortized over 15 years, so nobody on the other side of the table will point it out.\n\nAfter signing, the preparer has to follow the document, and the mistakes there run the other way. Suppose the seller bought the goodwill years ago and has amortized $60,000. A preparer who sees \"goodwill\" and reports a capital gain skips the recapture. $60,000 of ordinary income is taxed at the lower rate, and the client is $60,000 × 20% = $12,000 short, plus interest. An asset on the client's own amortization schedule is the clue that the goodwill was purchased.",
           "followups": [
-            "What if the contract does not state an allocation?",
-            "Where on Form 4797 does purchased goodwill go?",
-            "What records show whether goodwill was purchased?"
+            "Can the buyer and seller agree on the allocation?",
+            "What does each side attach to its return?",
+            "How is equipment sold with the business taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-example": 2,
+        "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.covenant-and-goodwill-character.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "b48d0c5a8ea1",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A software warning tells you to look, not what is wrong. Check the source paper, such as a closing statement, and decide what the law says. If an input was wrong, fix it so every related form updates. If it was right, leave it and note why. Never type over a result.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A software message says that something looks odd. It does not say what is wrong, or whether anything is. The steps are there to find out, in an order that keeps the return honest.\n\n1. **Trace it.** Go to the paper behind the number: the closing statement, the fixed-asset ledger, the purchase agreement. The software knows only what was typed in, so another screen cannot settle the question.\n2. **Apply the rule.** Decide what the law says about the facts the document shows.\n3. **Correct the input and recompute.** Change the sales price, asset type, depreciation, or buyer, whichever was wrong. The new input then flows to every form that uses it.\n\nAn override does the opposite. It changes one total and leaves the bad input behind, so the other forms still disagree. Later corrections will not reach the typed-over figure either.\n\nSome messages turn out to be harmless. The right response is then to leave the number alone and write down why, so that the next reviewer does not ask the same question again.\n\nMessages come in two kinds. A **validation check** says that two places do not agree, such as the return and a Form 1099-S. A **diagnostic** says that one input looks unlikely, such as a building entered with no depreciation.\n\nA return with no messages can still be wrong. Software cannot read an agreement to see that the buyer is the owner's own company, so the reviewer still has to.",
           "followups": [
+            "What are common diagnostics on asset sales?",
             "Which errors never raise a message?",
-            "What is the difference between a validation check and a diagnostic?",
-            "What should the workpaper note say?"
+            "What order should the review itself follow?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s draft return raises two messages.\n\n**\"Form 1099-S shows $600,000; the return shows $350,000.\"** The closing statement has a $600,000 price and $350,000 of cash to seller. The draft used the wrong line. Change the input to $600,000 and recompute. The gain, the recapture, and Schedule D all update.\n\n**\"Business land sold with no depreciation reported.\"** The ledger confirms that the asset is land, which is not depreciable. Nothing is wrong. Leave it, and write a note that cites the ledger.\n\nOne message needed a correction and the other an explanation. Neither called for typing over a computed total.",
+          "text": "Kodiak Co.'s draft return raises two messages.\n\n**\"Form 1099-S shows $600,000; the return shows $350,000.\"**\n\n1. **Trace:** the closing statement has a price of $600,000 and cash to seller of $350,000.\n2. **Rule:** the gross sales price is reported, so the draft used the wrong line.\n3. **Correct:** change the input to $600,000 and recompute. The gain rises by $600,000 - $350,000 = $250,000, and any recapture updates with it.\n\n**\"Business land sold with no depreciation reported.\"**\n\n1. **Trace:** the ledger and the deed confirm that the asset is bare land.\n2. **Rule:** land is not depreciable, so there should be none.\n3. **Leave it,** and write a note that cites the ledger.\n\n**Change one fact.** The deed shows that a small warehouse stood on the land and was sold with it. Now the second message has found a real error. The preparer splits the price between building and land, enters the building with its own basis and depreciation, and recomputes. The same message needs a different answer because the source document says something different.",
           "followups": [
-            "What if an asset is missing from the return?",
-            "How could an override hide a later change?",
-            "Which document settles an asset's type?"
+            "How is the price split between building and land?",
+            "Which part of Form 4797 takes each piece?",
+            "What if the buyer turned out to be related?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters.v3",
           "preset": "card-matters",
-          "text": "An override silences the message but breaks the return. The typed figure stops following the facts, so later corrections miss it and forms disagree. \"Fixing\" a correct number is just as harmful: it can delete real income. A short note costs a minute and shows someone checked.",
+          "text": "Clearing a message is not the goal. Getting the return right is, and the two can pull apart when a deadline is close.\n\nSuppose a check says that Form 4797 shows $80,000 of depreciation on a sold machine, while the tax ledger shows $95,000. The machine was sold at a $100,000 gain. The preparer types $95,000 over the depreciation total, and the message disappears.\n\nNothing behind the total has changed. The asset record still holds $80,000, so basis is still $15,000 too high and the gain $15,000 too low. The next time the return is recalculated, the typed figure stays put while the numbers around it move. The client signs a return whose forms contradict one another, and the tax shortfall surfaces in a notice.\n\nThe opposite habit does harm too. A preparer who assumes that every message means an error may \"fix\" a number that was right and add or remove income that never existed.\n\nA short workpaper note costs a minute. It shows that someone looked, says which document settled the question, and lets a second reviewer rely on the work instead of repeating it.",
           "followups": [
-            "Why can a clean diagnostic report still hide errors?",
+            "Why can a clean report still hide errors?",
             "Can software tell that a buyer is related?",
-            "What are common messages on asset sales?"
+            "Which figures do validation checks usually compare?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-plain": 2,
-        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters": 2
+        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-example": 2,
+        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters": 3,
+        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "65a0d1d46bcf",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The buyer still owes $100,000 on the note. If the seller had waited, $60,000 of that would have been taxed as profit, bit by bit, and $40,000 would have come back tax-free as the seller's own investment.\n\nBy selling the note to a bank, the seller stops waiting. All the postponed profit has to be settled now. The seller gets $92,000, keeps $40,000 of it tax-free, and is taxed on the remaining $52,000. That is $8,000 less than $60,000 because the bank paid $8,000 less than the note's face.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The installment method lets a seller postpone gain only while holding the note. Selling the note ends the wait, so the postponed gain is taxed at once.\n\nEach dollar still owed on this note has two parts. With a 60% gross profit percentage, 60 cents is profit not yet taxed, and 40 cents is a return of the seller's own investment, which is never taxed. The second part is the note's basis: 40% of the unpaid balance. The gain is what the bank pays above that.\n\nThree points decide the result:\n\n- **The unpaid balance counts, not the original note.** Principal already collected has had its gain reported.\n- **The character comes from the property.** If the seller sold land used in a business, the gain on the note is Section 1231 gain. The note is not a new investment with a character of its own.\n- **Other ways of parting with the note count too.** For a gift, or if the seller cancels the note, the gain is measured from the note's fair market value instead of a price. If a related person owes a canceled note, its value is treated as at least its face amount.\n\nDeath is the exception. Passing the note to an heir is not a disposition, and the heir reports the gain as the payments arrive.\n\nA tempting wrong answer is $60,000, the gain that collecting the full balance would have brought. The bank paid less than the balance, so there is less gain.",
           "followups": [
-            "What if the seller gave the note away instead?",
+            "How is the gross profit percentage set?",
             "What if the note were sold for $35,000?",
-            "Is the gain capital or ordinary?"
+            "Is interest received on the note part of the gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the share that is not profit:** 100% - 60% = 40%.\n2. **Find the note's basis:** 40% × $100,000 = $40,000.\n3. **Find the gain:** $92,000 - $40,000 = **$52,000**.\n4. **Check it.** Collecting the note in full would have brought 60% × $100,000 = $60,000 of gain. The bank's $8,000 discount explains the difference: $60,000 - $8,000 = $52,000.\n\nDo not multiply the sale price by the percentage: 60% × $92,000 = $55,200. The percentage is for payments from the buyer. A sale of the note is measured against the note's basis.",
+          "text": "1. **Find the share that is not profit.** 100% - 60% = 40%. This is the part of every principal dollar that returns the seller's basis.\n2. **Find the note's basis.** 40% × $100,000 = $40,000. Use the unpaid balance, since earlier payments have already been taxed.\n3. **Find the gain.** $92,000 - $40,000 = **$52,000**.\n4. **Check it.** Collecting the note in full would have brought 60% × $100,000 = $60,000 of gain. The bank paid $100,000 - $92,000 = $8,000 less than the balance, and $60,000 - $8,000 = $52,000.\n\nThe usual mistake is to multiply the bank's price by the percentage: 60% × $92,000 = $55,200, which is $3,200 too high. The percentage applies to payments of principal from the buyer. A sale of the note is measured the way any sale is, by price less basis.",
           "followups": [
             "What character does the $52,000 have?",
-            "Does accrued interest on the note matter?",
-            "What if payments had already reduced the balance?"
+            "What if payments had already reduced the balance?",
+            "What if the seller gave the note away?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-matters.v2",
           "preset": "card-matters",
-          "text": "The seller may think of this as cashing a check, not as a taxable event, because the land or equipment was sold years ago. So nobody tells the preparer, and $52,000 of gain goes missing. The only sign may be that the installment form that came every year has stopped.\n\nIt also belongs in the decision to sell the note. The $92,000 is not all the seller's to keep: at a 15% rate, the tax takes $7,800, leaving $84,200. Comparing that with the slower stream of payments, taxed a little each year, gives an honest picture of what the bank's offer is worth.",
+          "text": "The seller may see this as cashing a check, not as a taxable event. The property was sold years ago, the bank sends no familiar sale document, and nobody mentions it to the preparer. The $52,000 gain is then missing from the return.\n\nThe sign is often something that has stopped. Last year's return had a Form 6252 with a balance still owed, and this year's has no form and no payments. A reviewer who compares the two years asks where the note went.\n\nThe tax also belongs in the decision to sell. Suppose the original property was business land and the seller pays 15%.\n\n- **Sell now:** tax is $52,000 × 15% = $7,800, so the seller keeps $92,000 - $7,800 = $84,200.\n- **Keep the note:** tax on the $60,000 of gain is $9,000, paid a little each year as payments arrive, and the seller keeps $91,000 plus interest.\n\nA client who compares $92,000 with $100,000 thinks waiting is worth $8,000. The real comparison is $84,200 today against $91,000 over time, with the risk that the buyer stops paying. An adviser who leaves out the tax gives the client the wrong numbers.",
           "followups": [
-            "What if the note is forgiven for a relative?",
             "What happens to the note when the seller dies?",
+            "What if the note is canceled for a relative?",
             "How do I check the 60% figure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "ff1ad18c60d3",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The owner gave up land and got a building with furniture in it. Land for a building is a fair swap under the exchange rules. Land for chairs is not. So the owner is treated as having sold $25,000 worth of the land and used the money to buy the furniture.\n\nThat is why $25,000 of the gain is taxed, and why the furniture goes on the books at $25,000, as if it had been bought new that day. The deed says nothing about furniture, since deeds cover only real estate, so it takes another document to notice it.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Land for a building is a like-kind exchange. Land for furniture is not, because only real property qualifies. So the owner is treated as if $25,000 of the land had been sold for cash and the cash used to buy the furniture.\n\nBoth answers on the card follow from that picture.\n\n- **The gain.** Property that is not like-kind is boot. It triggers gain up to its value, but never more than the gain realized. The realized gain here is $150,000, so all $25,000 is taxed now and the other $125,000 is deferred.\n- **The furniture's basis.** Something bought for $25,000 has a basis of $25,000. It starts a new life on the depreciation schedule, apart from the building.\n- **The building's basis.** The building carries the deferred gain: $375,000 - $125,000 = $250,000, the same as the land's old basis.\n\nThe contract may describe the whole trade as an exchange of real estate. That changes nothing, because the tax law looks at what changed hands.\n\nThe rule runs in the other direction too. Furniture the owner gives up is sold, with its own gain or loss and its own depreciation recapture.\n\nA 15% rule causes confusion. In a deferred exchange, incidental personal property worth no more than 15% of the real property can be ignored when identifying the replacement. It helps with the paperwork only. The furniture is still boot.",
           "followups": [
-            "What is the building's basis?",
-            "Can the furniture be depreciated right away?",
-            "What if the owner gave furniture instead?"
+            "How are a mortgage and cash boot netted?",
+            "Which document lists the furniture that came along?",
+            "What deadlines apply in a deferred exchange?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. trades a warehouse worth $600,000 (basis $400,000) for a small hotel worth $560,000, plus furnishings worth $40,000 listed on a bill of sale. The realized gain is $200,000.\n\n- **Recognized gain:** the furnishings are boot, so **$40,000** is taxed now.\n- **Furnishings' basis:** **$40,000**, set up as a new depreciable asset.\n- **Hotel's basis:** $560,000 less the deferred gain of $160,000, or **$400,000**.\n\nA preparer working from the deed alone would report no gain and put $400,000 on the books for everything, missing both the income and the furnishings' separate depreciation.",
+          "text": "Polar Inc. trades a warehouse worth $600,000 (basis $400,000) for a small hotel worth $560,000, plus furnishings worth $40,000 listed on a bill of sale.\n\n1. **Realized gain:** $600,000 - $400,000 = $200,000.\n2. **Recognized gain:** the furnishings are boot, so **$40,000** is taxed now.\n3. **Furnishings' basis:** **$40,000**, set up as a new asset.\n4. **Hotel's basis:** the deferred gain is $200,000 - $40,000 = $160,000, so the basis is $560,000 - $160,000 = **$400,000**.\n\n**Change one fact.** The warehouse's basis is $570,000, so the realized gain is only $30,000. Boot is still $40,000, but the recognized gain cannot exceed the gain that exists, so $30,000 is taxed. Nothing is left to defer. The furnishings still take their $40,000 value as basis, and the hotel takes its full $560,000.",
           "followups": [
-            "How is the hotel's basis split with its land?",
-            "What if Polar's realized gain were only $30,000?",
-            "Does the identification notice need to list furnishings?"
+            "What if Polar also received cash?",
+            "Would exchange expenses reduce the recognized gain?",
+            "What if Polar had given up furniture with the warehouse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two errors come from one missed page. The client's income is $25,000 too low, which means tax and interest later. And $25,000 of furniture never reaches the depreciation schedule, so the client loses a deduction that could be taken at once with bonus depreciation, if the furniture qualifies.\n\nHotels, restaurants, and furnished apartments almost always come with equipment. When a client exchanges into one of these, ask for the purchase agreement and the bill of sale, not only the deed and the closing statement. A Form 8824 showing no boot on a furnished property is a reason to keep looking.",
+          "text": "One missed page produces two errors, and they last for years.\n\nSuppose the preparer builds Form 8824 from the deed, which mentions only real estate. The form shows no boot.\n\n- **The gain** of $25,000 is left out of income. If the land was a long-held business asset taxed at 15%, that is $25,000 × 15% = $3,750 of tax due later, with interest.\n- **The furniture** never reaches the depreciation schedule. The client loses deductions that could come quickly, perhaps all at once with bonus depreciation if the furniture qualifies. At a 32% rate, $25,000 of deductions is worth $8,000.\n\nThe second error costs the client more than the first saves, so even a client who likes the smaller gain is worse off.\n\nNothing in the software will complain, because it cannot see a bill of sale that nobody entered. The warning sign is the kind of property. Hotels, restaurants, and furnished apartments nearly always come with movable equipment. When a client exchanges into one, ask for the purchase agreement and the bill of sale, not only the deed. A Form 8824 with no boot on a furnished property deserves a second look.",
           "followups": [
-            "Which documents reveal personal property in an exchange?",
             "What does the 15% incidental property rule do?",
-            "What if the client's old building had furniture too?"
+            "What if the client's old building had furniture too?",
+            "What else should tie to the closing statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-example": 2,
+        "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.personal-property-in-real-estate-exchange.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "182016e975a3",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The storm made the building worth $60,000 less. Bear still has a building, so its loss is that drop, not everything it has invested. The insurer gave back $45,000, so Bear is really out $15,000.\n\nThere is a ceiling: no one can lose more, for tax purposes, than the basis they have left. Here $90,000 is above $60,000, so the ceiling does not bind. If the building had been leveled, there would be nothing left to compare, and the loss would start from the whole $90,000 basis.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A casualty loss measures what the event took from the owner, and that depends on whether the property survived.\n\n**Damaged property.** Bear still has a building. The storm took $60,000 of value, so the loss starts there. Basis is a ceiling: Bear cannot deduct more than the cost it has not yet recovered. Here the $90,000 basis is above the $60,000 drop, so the ceiling does not bind.\n\n**Stolen or destroyed property.** Nothing is left, so Bear's whole remaining investment is gone. The loss starts from basis, less any salvage value. It does so even if the value before the event had fallen below basis, because business property is allowed its full unrecovered cost.\n\n**Insurance.** Either way, reimbursement reduces the loss, because Bear is not out of pocket for what the insurer pays. This includes a claim still pending at year-end if recovery is reasonably expected. Any difference goes on the return for the year the claim settles.\n\nTwo limits that people remember do not apply here. The $100 floor and the 10%-of-AGI threshold are for personal losses, not business ones.\n\nIf the insurance were more than the basis, the result would be a gain instead, which Bear could defer by replacing the property.\n\nOn the exam, underline \"damaged\" or \"destroyed\" first. The other trap is to subtract insurance before taking the lesser amount, which puts the ceiling in the wrong place.",
           "followups": [
-            "What if the insurance claim is still pending at year end?",
-            "What if insurance had paid $70,000?",
-            "Does the $100 floor apply to a business?"
+            "What if insurance paid more than the basis?",
+            "Which form reports a business casualty?",
+            "How long is the replacement period for a casualty gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the drop in value:** $200,000 - $140,000 = $60,000.\n2. **Compare it with basis.** For damaged property, use the lesser of the drop ($60,000) and the adjusted basis ($90,000): $60,000.\n3. **Subtract the insurance:** $60,000 - $45,000 = **$15,000**.\n\nIf the storm had destroyed the building, step 2 would use the $90,000 basis, less any salvage value. With no salvage and the same insurance, the loss would be $90,000 - $45,000 = $45,000.\n\nThe usual slip is to start from basis every time, which would triple this deduction. First ask whether the property was damaged or destroyed.",
+          "text": "1. **Find the drop in value.** $200,000 - $140,000 = $60,000. This is what the storm took.\n2. **Compare it with basis.** The building was damaged, not destroyed, so use the lesser of $60,000 and the $90,000 adjusted basis: $60,000.\n3. **Subtract the insurance.** $60,000 - $45,000 = **$15,000**. Bear deducts only what it was not paid back.\n\nThe usual mistake is to start from basis every time: $90,000 - $45,000 = $45,000, three times the right amount. That would be correct only if the storm had destroyed the building and left no salvage value.\n\nWatch for the reverse when the basis is small. If the adjusted basis were $50,000, step 2 would use $50,000, not the $60,000 drop, and the loss would be $50,000 - $45,000 = $5,000.",
           "followups": [
-            "What if the adjusted basis were only $50,000?",
-            "What if the building had been completely destroyed?",
-            "What character does the $15,000 loss have?"
+            "What if the building were destroyed, with some salvage value?",
+            "What if insurance had paid $70,000?",
+            "What if the claim is still pending at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treating a damaged building as a destroyed one would claim $45,000 instead of $15,000. At a 21% corporate rate, the extra $30,000 is $6,300 of tax that has to be paid back. The error can also favor the government: a client whose stolen truck was worth less than its basis may claim only the lower value and give up part of the deduction.\n\nThe numbers must come from paper. The adjuster's report and an appraisal of the value before and after support the $60,000, and the settlement letter supports the $45,000. After a storm, taking photographs and ordering the appraisal quickly protects the claim.",
+          "text": "The two starting points can be far apart, so the first question, damaged or destroyed, decides most of the answer.\n\nSuppose Bear's preparer treats the damaged building as if it had been destroyed. The return claims $45,000 instead of $15,000. At a 21% corporate rate, the extra $30,000 saves $6,300 that Bear will have to pay back with interest. The adjuster's report in Bear's own file describes repairs, which makes the deduction hard to defend.\n\nThe error can also cost the client. Bear has a truck with a basis of $30,000 that was worth $22,000 when it was stolen, with no insurance. A preparer who uses the drop in value claims $22,000. The right loss is the $30,000 basis, because stolen business property starts from basis. Bear gives up $8,000 of deduction.\n\nThe figures have to come from paper. An appraisal of the value before and after supports the $60,000, and the settlement letter supports the $45,000. A client who takes photographs and orders the appraisal soon after a storm can prove the loss. One who waits until tax season may be left with a guess.",
           "followups": [
-            "What if the settlement turns out larger next year?",
-            "How is a casualty gain handled?",
-            "Where does a business casualty go on the forms?"
+            "What if the settlement is larger than expected next year?",
+            "How does a business casualty loss affect Section 1231?",
+            "Can a casualty gain be deferred?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "1e85219af74c",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both events took property from the owner without asking, so it seems natural to put them together. The tax law keeps them apart. A fire or a theft is sudden bad luck. A condemnation is a forced sale, with notice and a price.\n\nCasualties and thefts are added up among themselves first. If they come to a loss, it is an ordinary deduction and goes no further. A condemnation skips that step and joins the ordinary sales of business property. Here the separation helps the owner: the $20,000 loss is deducted in full, and the $30,000 gain keeps its chance at the lower rates.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both events took property without asking the owner, and both are involuntary conversions. But only one is a casualty, and the casualty netting is closed to everything else.\n\n**What a casualty is.** A fire, a storm, or a theft. These go on Form 4684 and are netted among themselves first. If they come to a net loss, it is an ordinary deduction and goes no further, which is what happens to the $20,000 here.\n\n**What a condemnation is.** A forced sale to a government body, with notice and a price. It skips Form 4684 and is reported on Form 4797 with the owner's other sales of long-held business property. The $30,000 gain joins that main Section 1231 netting.\n\nThe separation matters because the two stages have different results. A loss in the first stage is ordinary no matter how large the year's other gains are. A loss in the second stage first uses up Section 1231 gains, which might have been taxed at lower rates.\n\nThe condemnation rule also reaches further than the usual one. Investment land held more than one year is normally a capital asset outside Section 1231, but once it is condemned, the result is a Section 1231 gain or loss. A condemned personal home is not, and a loss on it is not deductible.\n\nDo not let the shared label mislead you. Deferral under Section 1033 is open to both, and that is a separate question from netting.",
           "followups": [
-            "What if the casualties net to a gain?",
-            "Can the condemnation gain be deferred?",
-            "What about a condemned personal home?"
+            "What if the year's casualties net to a gain?",
+            "How long does the owner have to replace condemned land?",
+            "Which part of Form 4797 takes condemned equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example.v3",
           "preset": "card-example",
-          "text": "Ava, a sole proprietor, has three events with long-held business property: a lot sold at a $50,000 gain, land condemned at a $20,000 loss, and an uninsured truck stolen at a $12,000 loss.\n\nThe theft goes to Form 4684, an ordinary loss of **$12,000**. The sale and condemnation net together: $50,000 - $20,000 = **$30,000**, long-term capital gain if there is no lookback.",
+          "text": "Ava, a sole proprietor, has three events in one year, all with business property held for years: a lot sold at a $50,000 gain, land condemned at a $20,000 loss, and an uninsured truck stolen at a $12,000 loss.\n\n1. **Casualty netting:** only the theft goes here. It is an ordinary loss of **$12,000**, and it stays out of Section 1231.\n2. **Main Section 1231 netting:** the sale and the condemnation go here. $50,000 - $20,000 = **$30,000** net gain, treated as long-term capital gain if there is no lookback.\n\nSending the condemnation through Form 4684 would show a $32,000 ordinary loss and a $50,000 capital gain, overstating both.\n\n**Change one fact.** The county pays more, and the condemnation produces a $20,000 gain instead. The main netting becomes $50,000 + $20,000 = $70,000. The stolen truck is still a $12,000 ordinary loss. The condemnation gain cannot absorb it, even though both properties were taken against Ava's will.",
           "followups": [
             "What if the truck had been insured above its basis?",
-            "What if the condemnation had been a gain?",
-            "Where does each item go on Form 4797?"
+            "How would a lookback change the $30,000?",
+            "What if the condemned land had been an investment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-matters.v2",
           "preset": "card-matters",
-          "text": "Net the two here, and the draft shows a $10,000 gain. The total is right, but the owner has given up a $20,000 ordinary deduction and used it against a gain that would have been taxed lightly. At rates of 35% and 15%, that costs $4,000.\n\nIt can cut the other way. A condemnation loss sent through the casualty form may be deducted as ordinary when it should have reduced a capital gain, and the client owes the difference. The label on the paper settles it: a letter from a city or county is a condemnation, and an insurance settlement letter is a casualty or a theft.",
+          "text": "Mixing the two keeps the total right and gets the tax wrong, so it is easy to miss in review.\n\nNet the card's two events together, and the draft shows a $10,000 gain. That is also the correct total: $30,000 - $20,000. But the owner should have a $20,000 ordinary deduction and a separate $30,000 long-term gain. For an individual taxed at 35% on ordinary income and 15% on long-term gain:\n\n- **Correct:** the gain costs $30,000 × 15% = $4,500 and the loss saves $20,000 × 35% = $7,000, for a net saving of $2,500.\n- **As drafted:** $10,000 × 15% = $1,500 of tax.\n\nThe client is $2,500 + $1,500 = $4,000 worse off, and nobody notices, because no document disagrees with the net figure.\n\nThe error can cut the other way. A condemnation loss sent through Form 4684 is deducted as ordinary when it should have reduced a capital gain, and the client owes the difference later.\n\nThe paper settles it. A letter from a city, county, or state agency is a condemnation. A settlement letter from an insurer points to a casualty or a theft.",
           "followups": [
-            "How long does an owner have to replace condemned land?",
+            "Can the condemnation gain be deferred?",
             "Does the lookback apply to a condemnation gain?",
             "What happens to recapture on condemned equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example": 2,
-        "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example": 3,
+        "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "298817b2fc85",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Selling a share of a partnership is treated partly as selling a slice of what is inside it. If the partnership holds inventory, unpaid bills, or machines with depreciation waiting to be taken back, part of the price is for that built-up ordinary income. The law looks through the wrapper and taxes the seller's slice of it as ordinary.\n\nS corporation stock is just stock. Nobody looks inside. The ordinary income waiting in the corporation's machines stays there, and it will reach whoever owns the shares when the corporation sells them. For the seller, the whole gain is capital.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is whether the law looks inside the entity. It does for a partnership and does not for an S corporation.\n\n**Partnership interest.** The interest is a capital asset, but Section 751 pulls out the part of the price that pays for ordinary income waiting inside. Those are the hot assets:\n\n- **Inventory,** to the extent the partnership would sell it at a profit.\n- **Unrealized receivables,** such as a cash-method firm's uncollected bills. The term also covers the Section 1245 recapture on the partnership's equipment, which is easy to miss because nothing on the balance sheet looks like a receivable.\n\nThe seller's ordinary income is the seller's share of what the partnership would report on those assets if it sold everything at fair market value. Without this rule, a partner could sell the interest just before the ordinary income arrived and turn it into capital gain.\n\n**S corporation stock.** It is treated like any other stock. The whole gain is capital, however much recapture or inventory profit the corporation holds. That income does not vanish. It is taxed when the corporation sells the assets, to whoever owns the stock then.\n\nOne more difference: the partner's amount realized includes the partner's share of partnership liabilities, because the buyer takes that share over.\n\nAn exam question may describe two owners with the same business and the same gain, and change only the kind of entity. Read which one it is before you split anything.",
           "followups": [
-            "What exactly are hot assets?",
-            "Does the seller's share of debt affect the price?",
-            "Who computes the ordinary part?"
+            "How is each part reported on the seller's return?",
+            "Who supplies the hot asset figures?",
+            "How is a partnership's own sale of equipment reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-example.v2",
           "preset": "card-example",
-          "text": "Dana and Kai each sell a 25% stake at an $80,000 gain. Each business owns machines that would produce $120,000 of Section 1245 recapture if sold at fair market value, and neither has inventory or unpaid bills.\n\n- **Dana's stake is in a partnership.** Dana's share of the recapture is 25% × $120,000 = $30,000, which is **ordinary income**. The other $50,000 is capital gain.\n- **Kai's stake is in an S corporation.** All **$80,000** is capital gain.\n\nWith an ordinary rate of 35% and a capital gain rate of 15%, Dana pays 20% × $30,000 = $6,000 more than Kai on the same gain.",
+          "text": "Dana and Kai each sell a 25% stake at an $80,000 gain. Each business owns machines that would produce $120,000 of Section 1245 recapture if sold at fair market value. Neither has inventory or unpaid bills.\n\n- **Dana's stake is in a partnership.** Dana's share of the recapture is 25% × $120,000 = $30,000, which is **ordinary income**. The other $80,000 - $30,000 = $50,000 is capital gain.\n- **Kai's stake is in an S corporation.** All **$80,000** is capital gain.\n\nIf both pay 35% on ordinary income and 15% on capital gain, Dana pays 20% × $30,000 = $6,000 more on the same gain.\n\n**Change one fact.** Both businesses use the cash method and also have $40,000 of uncollected bills with no basis. Dana's ordinary income rises by 25% × $40,000 = $10,000, to $40,000, and if the total gain is still $80,000, only $40,000 is capital. Kai's answer does not move, because nobody looks through the stock.",
           "followups": [
-            "What if the partnership also held inventory?",
-            "Where does each amount go on the return?",
-            "What happens to Kai's share of the recapture later?"
+            "What if Dana's partnership also had debt?",
+            "What happens later to the recapture in Kai's corporation?",
+            "Which form reports Dana's ordinary part?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partner who sells out expects one capital gain, and a draft return often shows just that. If the partnership is full of depreciated equipment, much of the gain may be ordinary, and the partner who set aside 15% can be tens of thousands of dollars short.\n\nThe seller cannot work out the number alone, because it depends on the partnership's assets. The preparer has to ask the partnership for it. With S corporation stock, the error is the reverse: applying the look-through where none exists, and charging the client ordinary rates on a capital gain.",
+          "text": "A partner who sells out expects one capital gain and sets money aside for it. If the partnership is full of depreciated equipment, that plan can fall short.\n\nSuppose Lee sells a partnership interest at a $200,000 gain, and Lee's share of the hot assets is $150,000. At 15%, Lee reserved $30,000. The correct tax, with a 35% ordinary rate, is $150,000 × 35% = $52,500, plus $50,000 × 15% = $7,500, or $60,000. Lee is $30,000 short, and learns it when the buyer's money may already be spent.\n\nLee could not have worked this out alone. The figure depends on the partnership's assets, so the preparer has to ask the partnership for it. A draft with a single line on Form 8949 for a partnership interest may mean that nobody asked.\n\nWith S corporation stock, the danger is the reverse. A preparer who has just learned the hot asset rule may apply it to stock, and charge the client ordinary rates on what should be capital gain. On the same numbers, that overcharge would be $30,000. The first thing to check is which kind of entity issued the Schedule K-1.",
           "followups": [
             "How is the partner's amount realized computed?",
-            "Why does the law treat the two entities differently?",
-            "What document does the partnership provide?"
+            "What exactly counts as an unrealized receivable?",
+            "How do K-1 gains reach the owner's return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-example": 2,
+        "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.partnership-interest-vs-s-stock.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "eba8342efed8",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Form 4797 is a sorting desk for business property. Each part answers one question.\n\nPart III asks, \"How much past depreciation has to be paid back?\" It is for depreciable things sold at a gain. Part II is the ordinary pile: short-held property, plus whatever Part III sends over. Part I is the long-held pile, where gains and losses are netted for the special treatment. A machine sold at a loss has nothing to pay back, so it skips Part III and goes straight to Part I. Land was never depreciated, so it does too.",
+          "id": "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Form 4797 sorts business property by the question each asset raises, and three facts decide the part: how long it was held, whether it was depreciable, and whether it was sold at a gain or a loss.\n\n- **Part III asks how much past depreciation must be paid back.** That question exists only for depreciable property held more than one year and sold at a gain. Recapture then moves to Part II, and any gain above it moves to Part I.\n- **Part I nets long-held gains and losses under Section 1231.** Land goes here because it was never depreciated. A machine sold at a loss goes here because, with no gain, there is nothing to recapture.\n- **Part II collects ordinary results.** Property held one year or less belongs here whatever it is, because it does not qualify for Section 1231. So do abandonment losses and ordinary losses on Section 1244 stock.\n\nA building sold at a gain also starts in Part III, even though an individual usually has no recapture on it. The part follows from the facts, not from how much recapture turns out to exist.\n\nThe table on the card has a pattern worth noticing. Equipment appears twice, and only the sign of the result changes the part. An exam question may use that: a truck sold at a loss is placed in Part III in the wrong answer, simply because it was depreciated.",
           "followups": [
-            "Where does the gain above recapture go?",
-            "Which part takes a depreciated building sold at a gain?",
-            "Where does the lookback appear?"
+            "Where does the five-year lookback appear?",
+            "Where is a stolen business truck reported?",
+            "Where does net Section 1231 gain go next?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. sells four business assets.\n\n- **A lot,** held 6 years, at a $40,000 gain: **Part I**.\n- **A forklift,** held 3 years, at an $8,000 gain: **Part III**. The $8,000 is less than its depreciation, so it is all recapture, and the total moves to Part II.\n- **A truck,** held 4 years, at a $5,000 loss: **Part I**, where it nets with the lot.\n- **A server,** held 9 months, at a $2,000 gain: **Part II**.\n\nPart I ends with $40,000 - $5,000 = $35,000. Part II ends with $8,000 + $2,000 = $10,000 of ordinary income.",
+          "text": "Grizzly Inc. sells four business assets.\n\n- **A lot,** held 6 years, at a $40,000 gain: **Part I**. Land has no depreciation to recapture.\n- **A forklift,** held 3 years, at an $8,000 gain: **Part III**. The gain is less than its depreciation, so it is all recapture, and the $8,000 moves to Part II.\n- **A truck,** held 4 years, at a $5,000 loss: **Part I**, where it nets with the lot.\n- **A server,** held 9 months, at a $2,000 gain: **Part II**.\n\nPart I ends with $40,000 - $5,000 = $35,000. Part II ends with $8,000 + $2,000 = $10,000 of ordinary income.\n\n**Change one fact.** The forklift is sold at a $30,000 gain, and $22,000 of depreciation had been taken. It still starts in Part III. Now $22,000 is recapture and goes to Part II, and the other $8,000 goes to Part I. Part II becomes $24,000, and Part I becomes $43,000. One asset has reached all three parts.",
           "followups": [
-            "What if Grizzly also sold a building?",
-            "Where would a stolen truck be reported?",
-            "What if there were prior Section 1231 losses?"
+            "What if Grizzly also sold a building at a gain?",
+            "What if Grizzly had prior Section 1231 losses?",
+            "Where would an installment sale of the lot go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-matters.v2",
           "preset": "card-matters",
-          "text": "The part you choose decides the character, because the form does the rest without asking. Put a machine with a $90,000 gain in Part I, and the recapture question is never asked: the $90,000 flows into long-term capital gain. At 35% instead of 15%, the client's tax is $18,000 short.\n\nThe opposite mistake hurts the client. Business property held for years and placed in Part II loses its chance at the lower rates. For a reviewer, one glance pays off: anything in Part I with depreciation and a gain is almost surely in the wrong place.",
+          "text": "Choosing the part is choosing the character. The form carries out whatever the part implies and never asks whether the choice was right.\n\nSuppose a sole proprietor sells a machine at a $90,000 gain, after $90,000 or more of depreciation. The preparer enters it in Part I. That part has no line for depreciation recapture, so the $90,000 flows into the Section 1231 netting and comes out as long-term capital gain. At 15% instead of 35%, the tax is $90,000 × 20% = $18,000 too low. The total gain is right, so nothing looks missing.\n\nThe opposite mistake hurts the client. Land held for years and entered in Part II is treated as ordinary income. On a $90,000 gain, the client overpays by the same $18,000, and no notice will ever arrive to point it out.\n\nOne quick look catches most of these. In Part I, stop at any line that shows both depreciation and a gain. In Part II, stop at anything held more than a year. Then check the asset type against the fixed-asset ledger, because a building coded as land passes both tests and is still wrong.",
           "followups": [
             "What does Part IV cover?",
             "Where does a Section 1244 loss go?",
-            "How does a net gain reach Schedule D?"
+            "How would the software flag a misplaced building?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-example": 2,
+        "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-matters": 2,
+        "tcp-how-to-review-asset-disposition-schedules.form-4797-parts.card-detail": 1
       }
     }
   ]

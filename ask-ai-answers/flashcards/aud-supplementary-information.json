@@ -6,46 +6,47 @@
       "hash": "3969c0ad2ee5",
       "answers": [
         {
-          "id": "aud-supplementary-information.rsi-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some information helps you make sense of the statements without being one of them, like the program notes handed out at a concert. The music is complete without them, but you follow it better with them.\n\nThe people who write the accounting rules decided that certain extras are too useful to leave to choice. A city must hand readers its own explanation of the year, a comparison of budget to actual, and a history of its pension obligations. That is the \"required\" part. \"Supplementary\" means that it travels with the statements but stays outside them, and so outside the audit opinion.",
+          "id": "aud-supplementary-information.rsi-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The name has two halves, and each one settles a question.\n\n**\"Required\"** says who decided that the information must be there. It was not the client or the auditor but a designated accounting standard setter. That is what separates RSI from a schedule that a company adds because its bank likes to see it.\n\n**\"Supplementary\"** says where the information stands. It travels with the basic financial statements and stays outside them. The statements and their notes are complete without it, so the auditor's opinion does not reach it.\n\nMost RSI is found in the reports of state and local governments:\n\n- **Management's discussion and analysis (MD&A)**, in which the government explains its year.\n- **Budgetary comparison schedules** for the general fund and each major special revenue fund with a legally adopted annual budget.\n- **Pension and OPEB schedules**, such as changes in the net pension liability and contributions made.\n\nThe FASB requires some too, though candidates meet it less often.\n\nAn exam question may use the category to test everything that follows from it. If an item is RSI, the auditor applies limited procedures and gives no assurance, and a problem with it never changes the opinion on the statements.\n\nTwo items are often misplaced. The **notes** are part of the financial statements, not RSI. A **consolidating schedule** or a combining fund statement is not required by a standard setter, so it is not RSI either.",
           "followups": [
-            "Which schedules are RSI for a government?",
-            "Is a consolidating schedule RSI?",
-            "What work does the auditor do on RSI?"
+            "What procedures does the auditor apply to RSI?",
+            "What happens if a government leaves out required information?",
+            "How does the auditor report on a consolidating schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-definition.card-example.v1",
+          "id": "aud-supplementary-information.rsi-definition.card-example.v2",
           "preset": "card-example",
-          "text": "The City of Bruin's annual report includes four items:\n\n- the statement of net position: a **basic financial statement**;\n- management's discussion and analysis: **RSI**, because the GASB requires it;\n- the schedule of changes in the net pension liability: **RSI**, for the same reason;\n- a chart of the city's departments: neither, since no standard setter asks for it.\n\nThe auditor's opinion covers the first, along with the other statements and the notes. If Bruin forgot the pension schedule, its basic statements would still be complete, but its annual report would be missing something the GASB requires.",
+          "text": "The City of Bruin's annual report includes five items. For each, ask whether it is part of the statements, and if not, whether a standard setter requires it.\n\n1. **Statement of net position.** Part of the basic financial statements. The opinion covers it.\n2. **Pension note.** Also part of the statements, because the notes belong to them.\n3. **MD&A.** Outside the statements, and the GASB requires it: **RSI**.\n4. **Schedule of changes in the net pension liability.** Outside the statements, and the GASB requires it: **RSI**.\n5. **A chart of the city's departments.** Outside the statements, and no standard setter asks for it: not RSI.\n\nItems 2 and 4 are both about pensions, and they sit in different categories. The topic does not decide it.\n\n**Change one fact.** Bruin adds a combining statement that shows each of its nonmajor funds in a separate column. It looks as official as the pension schedule, but the standard setter does not require it. It is supplementary information, and the city may engage the auditor to report on it.",
           "followups": [
-            "What happens if the city omits the pension schedule?",
-            "Which category does the department chart fall into?",
-            "Are budgetary comparisons always RSI?"
+            "What would the auditor do about the department chart?",
+            "Would leaving out the MD&A change the opinion?",
+            "What does the auditor's report say about Bruin's RSI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-definition.card-matters.v1",
+          "id": "aud-supplementary-information.rsi-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "A city can balance this year's budget and still owe retirees far more than it has saved. The statements show one year's liability. The ten or so years of history in the pension schedule show whether the hole is getting deeper, which is what a bondholder or a taxpayer wants to know.\n\nCalling it \"required\" keeps an embarrassed city from leaving it out. Calling it \"supplementary\" tells the same reader that nobody audited it. A bondholder who misses the second word may lean on those trend figures as if the opinion covered them.",
+          "text": "Some facts do not belong in one year's statements, yet the statements are hard to judge without them. Making them required keeps an embarrassed government from leaving them out.\n\nSuppose Grizzly County reports a net pension liability of $40,000,000. By itself, the figure could be a small problem or a large one. The pension schedule shows that the liability was $10,000,000 ten years ago and has grown every year, while the county paid less than the actuary recommended. A bondholder can now see a pattern that the balance sheet cannot show.\n\nIf the schedule were optional, the county with the worst history would be the one most likely to omit it.\n\nThe other half of the name protects the same reader. The bondholder should know that no one has audited those ten years of figures. Someone who misses the word \"supplementary\" may lend on the strength of the trend as if the auditor stood behind it. If an early year was wrong, the trend is wrong, and the opinion never covered it.\n\nSo the category does two jobs. It makes sure that the information is there, and it tells readers how much weight it can carry.",
           "followups": [
-            "Does the auditor give any assurance on RSI?",
-            "Why isn't RSI part of the statements?",
-            "Where does the auditor's report mention RSI?"
+            "How does the auditor tell readers that RSI is not audited?",
+            "What if the schedule conflicts with the pension note?",
+            "Which other government schedules are RSI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.rsi-definition.card-plain": 1,
-        "aud-supplementary-information.rsi-definition.card-example": 1,
-        "aud-supplementary-information.rsi-definition.card-matters": 1
+        "aud-supplementary-information.rsi-definition.card-example": 2,
+        "aud-supplementary-information.rsi-definition.card-matters": 2,
+        "aud-supplementary-information.rsi-definition.card-detail": 1
       }
     },
     {
@@ -53,93 +54,94 @@
       "hash": "bc4fcce575b4",
       "answers": [
         {
-          "id": "aud-supplementary-information.rsi-limited-procedures.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The auditor asks management how the information was prepared, compares it with their answers, the statements, and audit knowledge, and gets written representations.\n\nIt does not trace figures to source documents or confirm them. So a plausible wrong number could slip through, and no assurance is given.",
+          "id": "aud-supplementary-information.rsi-limited-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three steps form a short check for information that is missing, inconsistent, or plainly not prepared by the rules.\n\n1. **Inquire.** The questions are specific. Is the information measured and presented by the prescribed guidelines? Did the methods change from last year, and why? What significant assumptions lie behind it?\n2. **Compare.** The auditor already knows a great deal from the audit. It holds the RSI against management's answers, the basic financial statements, and that knowledge. A discount rate in the pension schedule that differs from the one in the note stands out here.\n3. **Obtain written representations.** Management confirms in writing the same matters it answered in conversation, and takes responsibility for them.\n\nWhat is missing explains the lack of assurance. The auditor does not trace the figures to source documents, confirm them, or test a sample. A wrong number that looks plausible and agrees with everything else could pass.\n\nThat separates RSI from supplementary information that the auditor is **engaged to report on**. There, the auditor reconciles the information to the underlying records and evaluates it, and gives an opinion in relation to the statements as a whole.\n\nExam choices may add a stronger step, such as \"test the underlying data\" or \"confirm the figures with the actuary.\" Those go beyond limited procedures. \"Inquire, compare, obtain representations\" is the full list.",
           "followups": [
-            "What if management won't answer the inquiries?",
-            "How does the report describe these procedures?",
-            "How is the work on supplementary schedules different?"
+            "What if management refuses to answer the inquiries?",
+            "What does the report say about these procedures?",
+            "Do the procedures affect the opinion on the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-limited-procedures.card-example.v1",
+          "id": "aud-supplementary-information.rsi-limited-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Polar County presents a budgetary comparison schedule for its general fund as RSI.\n\nThe auditor asks the finance director how the budget figures were compiled and whether the method changed. It didn't. The auditor then compares: the schedule shows actual spending of $42,000,000, but the general fund statement shows $44,000,000. The director finds that a late batch of invoices was left out of the schedule and corrects it. Finally, the county's representation letter covers the RSI.\n\nThe auditor stops there. It does not test how the budget was adopted department by department, and its report says that it expresses no opinion on the schedule.",
+          "text": "Polar County presents a budgetary comparison schedule for its general fund as RSI.\n\n1. **Inquire.** The auditor asks the finance director how the budget figures were compiled and whether the method changed. It did not.\n2. **Compare.** The schedule shows actual spending of $42,000,000. The audited general fund statement shows $44,000,000, and both use the same basis of accounting. The difference is $44,000,000 - $42,000,000 = $2,000,000. The director finds that a late batch of invoices was left out of the schedule and corrects it.\n3. **Obtain written representations.** The county's representation letter covers the RSI.\n\nThe auditor stops there. It does not test how each department's budget was adopted. The report says that it gives no opinion or assurance on the schedule.\n\n**Change one fact.** The director agrees that the invoices are missing but will not correct the schedule. If the difference is material, the schedule departs materially from the guidelines. The RSI section of the report describes the departure. The opinion on the basic statements stays **unmodified**, because the general fund statement itself is right.",
           "followups": [
-            "What if the director had refused to correct it?",
-            "Is the budget schedule ever a basic statement?",
-            "What would the report say if all was in order?"
+            "What if the director had refused to answer at all?",
+            "What other exceptions would the section describe?",
+            "Is a budgetary comparison ever a basic statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-limited-procedures.card-matters.v1",
+          "id": "aud-supplementary-information.rsi-limited-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "The word \"limited\" is a promise in both directions. Do less, and a county could bind in a pension schedule built on last year's assumptions with nobody noticing that it contradicts the note a few pages earlier. A bond analyst would then work from two different liabilities.\n\nClaim more, and the analyst relies on work never done. If the report hinted at assurance and a trend figure turned out to be invented, the firm would be answering for a number it had only asked about. The steps catch the obvious problems at a cost a small town can afford.",
+          "text": "The procedures are set at a level that catches obvious problems without the cost of a second audit. Doing less or claiming more would each hurt someone.\n\nSuppose Bear County's pension note uses a discount rate of 6%, and the liability in it is $50,000,000. The pension schedule was built from an old file at 7% and shows $41,000,000. If the auditor does not compare the two:\n\n- One report gives two different liabilities, $50,000,000 - $41,000,000 = $9,000,000 apart.\n- A bond analyst who takes figures from the schedule believes that the county owes less than it does.\n- The analyst's clients buy the county's bonds at too high a price.\n\nA comparison that takes minutes would have found it.\n\nClaiming too much is the other danger. Suppose the auditor's report hints that the ten-year trend was \"reviewed.\" If an early year turns out to be invented, readers will say that they relied on the auditor. The firm would have to answer for a figure that it only asked about.\n\nSo the steps and the words go together. The auditor does enough to notice what does not fit, and then says plainly that the work gives no assurance.",
           "followups": [
-            "Why must management put it in writing?",
-            "Which standard governs RSI for nonissuers?",
-            "What exceptions can these procedures turn up?"
+            "What would the report say if the rate were not corrected?",
+            "Why does the auditor want the representations in writing?",
+            "How does work on supplementary schedules go further?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.rsi-limited-procedures.card-plain": 2,
-        "aud-supplementary-information.rsi-limited-procedures.card-example": 1,
-        "aud-supplementary-information.rsi-limited-procedures.card-matters": 1
+        "aud-supplementary-information.rsi-limited-procedures.card-example": 2,
+        "aud-supplementary-information.rsi-limited-procedures.card-matters": 2,
+        "aud-supplementary-information.rsi-limited-procedures.card-detail": 1
       }
     },
     {
-      "question": "aud-supplementary-information.rsi-paragraph-content",
-      "hash": "0c73729a6570",
+      "question": "aud-supplementary-information.rsi-section-content",
+      "hash": "61b44065f7b1",
       "answers": [
         {
-          "id": "aud-supplementary-information.rsi-paragraph-content.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The paragraph answers what a reader would ask about those extra pages.\n\nWhy are they here? The accounting rules require them. Did you look at them? A little: we asked questions, compared, and got management's word. So can I rely on you for them? No. We give no opinion and no assurance.\n\nIt sits under an \"Other Matter\" heading because it is about what the auditor did, which the notes do not discuss. And it appears even when nothing is wrong, since a reader needs to know the limits of the work most when everything looks fine.",
+          "id": "aud-supplementary-information.rsi-section-content.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The section answers three questions that a reader would have about the extra pages.\n\n1. **Why are they here?** Because the accounting framework requires them. This also tells the reader that the RSI is not part of the basic statements.\n2. **What did the auditor do?** It applied limited procedures: inquiry, comparison, and written representations.\n3. **How far can I rely on them?** The auditor gives no opinion and no assurance.\n\nThe third statement is the one that matters most. \"Limited procedures\" by itself sounds like some checking, and readers would guess at how much. The section says outright that the work was not enough to support any assurance.\n\nWhy a section of its own and not an emphasis-of-matter paragraph? An emphasis paragraph points to something presented in the financial statements or their notes, and RSI lies outside them. Older study materials put this text in an **other-matter paragraph**. SAS 140 moved it under its own heading, and the message stayed the same.\n\nFor a nonissuer, it appears **every year**, even when nothing is wrong. If there is a problem, such as omitted RSI or a material departure, the section is expanded to describe it. For an issuer, the report mentions RSI only when there is a problem.\n\nA common wrong choice adds a sentence such as \"nothing came to our attention.\" That wording belongs to a review, which gives limited assurance. No assurance of any kind is given on RSI.",
           "followups": [
-            "When must the paragraph say more than this?",
-            "Does an issuer's report include the paragraph?",
-            "Why is this an other-matter paragraph?"
+            "What are the four problems the section may describe?",
+            "Does this section modify the opinion?",
+            "How does an \"in relation to\" opinion differ from this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-paragraph-content.card-example.v1",
+          "id": "aud-supplementary-information.rsi-section-content.card-example.v1",
           "preset": "card-example",
-          "text": "Grizzly City's MD&A and pension schedules are complete and consistent with its statements. Its auditor writes, under **Other Matter**, a paragraph that runs roughly like this:\n\n\"Accounting principles generally accepted in the United States of America **require** that the management's discussion and analysis and the pension schedules be presented to supplement the basic financial statements. We have applied certain **limited procedures** to this information. We **do not express an opinion or provide any assurance** on it.\"\n\nA junior's draft had ended, \"Based on our procedures, nothing came to our attention.\" The partner strikes that line, because it sounds like the limited assurance a review gives, and none is given here.",
+          "text": "Grizzly City's MD&A and pension schedules are complete and agree with its statements. Under \"Required Supplementary Information,\" its auditor writes a section along these lines:\n\n> Accounting principles generally accepted in the United States of America require that the management's discussion and analysis and the pension schedules be presented to supplement the basic financial statements. We have applied certain limited procedures to this information. We do not express an opinion or provide any assurance on it.\n\nCheck it:\n\n1. It identifies the RSI: the MD&A and the pension schedules.\n2. It says that the framework requires them.\n3. It says that limited procedures were applied.\n4. It gives no opinion and no assurance.\n\nA junior's draft had ended, \"Based on our procedures, nothing came to our attention.\" The partner strikes that line, because it sounds like a review.\n\n**Change one fact.** Grizzly City left out one of its pension schedules. The section now also says that the city has omitted the schedule that the GASB requires. The opinion on the basic financial statements does not change.",
           "followups": [
-            "What would change if a pension schedule were missing?",
-            "Would the city's opinion on the statements change?",
-            "What are the limited procedures?"
+            "What are the limited procedures?",
+            "Would a public company's report include this section?",
+            "What if the auditor could not complete its procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-paragraph-content.card-matters.v1",
+          "id": "aud-supplementary-information.rsi-section-content.card-matters.v1",
           "preset": "card-matters",
-          "text": "Without it, a clean opinion at the front of the binder seems to stretch over everything inside. A retiree checking whether the city's pension is safe reads the ten-year schedule, sees the auditor's name, and stops worrying. The auditor never tested that schedule.\n\nPart of the paragraph alone would not be enough. Mention \"limited procedures\" without the last sentence, and the reader supplies a meaning, usually \"they checked it.\" The plain statement that there is no assurance is what stops the pension history from being treated as audited, and stops the firm from answering for it.",
+          "text": "A clean opinion at the front of a report seems to stretch over everything behind it. The section on RSI marks where it stops.\n\nSuppose Kodiak City's report has a clean opinion and a ten-year pension schedule, and the auditor forgets the RSI section. The schedule shows that the city paid its full contribution every year. A clerk had copied two years wrongly. In those years the city paid $3,000,000 less than required.\n\n- A retiree reads the schedule, sees the auditor's name at the front, and believes that the plan is well funded.\n- A union gives up a demand for higher contributions on the strength of the same page.\n- The error surfaces later, and both ask why the auditor approved it. It never tested the schedule, and it never said so.\n\nThe basic statements were right. The harm came from what readers assumed about pages the auditor had only read and compared.\n\nHalf of the section would not have helped much. \"We applied limited procedures,\" with nothing after it, lets readers fill in \"and it was fine.\" The sentence that says \"no assurance\" is what tells the retiree and the union to ask the city for support before they rely on the schedule.",
           "followups": [
-            "What if the auditor could not finish the procedures?",
-            "How does this differ from an \"in relation to\" opinion?",
-            "What does the report say about the introductory section?"
+            "What if the auditor had noticed the two wrong years?",
+            "Which information in the report gets an \"in relation to\" opinion?",
+            "Why is RSI kept outside the auditor's opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
-        "aud-supplementary-information.rsi-paragraph-content.card-plain": 1,
-        "aud-supplementary-information.rsi-paragraph-content.card-example": 1,
-        "aud-supplementary-information.rsi-paragraph-content.card-matters": 1
+        "aud-supplementary-information.rsi-section-content.card-detail": 1,
+        "aud-supplementary-information.rsi-section-content.card-example": 1,
+        "aud-supplementary-information.rsi-section-content.card-matters": 1
       }
     },
     {
@@ -147,84 +149,85 @@
       "hash": "9a477ce6db15",
       "answers": [
         {
-          "id": "aud-supplementary-information.rsi-exceptions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The normal paragraph says, \"It's here, we looked briefly, no assurance.\" These are the four ways that story can be untrue.\n\nIt isn't here. It's here, but it does not follow the rules. It's here, but we couldn't do even our brief look. Or we looked, and something bothers us that nobody has cleared up.\n\nIn each case the auditor says so. The RSI gets no opinion either way, but keeping quiet about a known hole would be a different thing from giving no assurance. The opinion on the main statements stays as it was in all four.",
+          "id": "aud-supplementary-information.rsi-exceptions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The usual paragraph says that the RSI is there, that the auditor did a limited amount of work, and that no assurance is given. Each of the four problems makes that story incomplete, so the auditor adds what is missing.\n\n1. **Omitted.** The standard setter requires it, and the entity did not present it. The auditor says so. It does not have to prepare the missing information itself.\n2. **Material departure from the guidelines.** The RSI is there, and it does not follow the rules. A pension schedule that uses the wrong discount rate is an example. The auditor describes the departure.\n3. **Limited procedures not completed.** The auditor could not ask, compare, or get representations. The report gives the reason. If management's lack of cooperation is a significant difficulty, the auditor also tells those charged with governance.\n4. **Unresolved doubts.** The work was done, and something still does not fit. The auditor cannot say that the RSI is wrong, but cannot let it pass in silence either.\n\nGiving no assurance is different from hiding what you know. That is why the auditor speaks up on information that it did not audit.\n\nWhat the four share is a point to know for the exam: **none of them changes the opinion** on the basic financial statements. RSI is not part of the statements. So \"qualified opinion\" and \"disclaimer\" are wrong answers here, even when the RSI is missing completely.",
           "followups": [
-            "Why doesn't any of these affect the opinion?",
-            "Must a public company's report mention these?",
-            "What counts as a material departure?"
+            "When does an issuer's report mention RSI?",
+            "What does the section say when nothing is wrong?",
+            "How does the auditor find a departure from the guidelines?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-exceptions.card-example.v1",
+          "id": "aud-supplementary-information.rsi-exceptions.card-example.v2",
           "preset": "card-example",
-          "text": "Bear County's budget schedule reports the final budget but leaves out the original one, which the GASB requires. The auditor asks for it, and the finance office says it has been discarded.\n\nThe usual paragraph no longer fits. The auditor adds that the budgetary comparison schedule omits the original budget and so **departs materially from the prescribed guidelines**, and still says that it gives no opinion or assurance on the RSI.\n\nThe basic statements are audited and fairly presented, so their opinion remains unmodified. Had the county presented no budget schedule at all, the first problem on the list, omission, would apply instead.",
+          "text": "Bear County presents a budgetary comparison schedule for its general fund. It shows the final budget and leaves out the original one, which the GASB also requires. The auditor asks for it, and the finance office says that it will not add it.\n\n1. **Is the RSI omitted?** No. The schedule is there.\n2. **Does it follow the guidelines?** No. A required part is missing, and the auditor judges the departure to be material. This is the **second** problem on the list.\n3. **What does the report say?** The RSI section states that the schedule departs materially from the prescribed guidelines and describes how. It still gives no opinion or assurance.\n4. **What about the statements?** The opinion stays unmodified.\n\n**Change one fact.** The county adds the original budget but refuses to explain how it prepared the schedule. Now the problem is the **third** one. The paragraph says that the auditor was unable to apply certain limited procedures because management did not respond. The auditor also informs those charged with governance, since the refusal is a significant difficulty in dealing with management.",
           "followups": [
-            "What if the county refused to answer questions?",
-            "Who gets told when management is uncooperative?",
-            "Does the auditor supply the missing RSI?"
+            "What would the report say if the schedule were missing?",
+            "Why isn't the refusal a scope limitation on the statements?",
+            "What are the auditor's normal inquiries about RSI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-exceptions.card-matters.v1",
+          "id": "aud-supplementary-information.rsi-exceptions.card-matters.v2",
           "preset": "card-matters",
-          "text": "A pension schedule left out by accident is one thing. One left out because it shows a fund running dry is another, and readers cannot tell which they are looking at unless someone mentions the gap. Few taxpayers know which schedules the GASB requires, so few would notice.\n\nThe auditor does. If its report said only \"we applied limited procedures,\" a bondholder would assume that the package was whole. When the shortfall surfaces, the city's silence looks bad, and the auditor's, with the knowledge it had, looks worse.",
+          "text": "Few readers know which schedules a government must present, so few would notice a gap. The auditor does know. If it stays quiet, the reader assumes that the package is whole.\n\nSuppose Panda City's pension plan will run short of money in a few years. The city leaves out the schedule of contributions, which would show that it paid only half of what was required. The auditor's report contains the usual paragraph and no word about the missing schedule.\n\n- A bondholder reads \"limited procedures were applied\" and sees nothing wrong.\n- The bondholder buys $2,000,000 of long-term bonds.\n- Two years later, the city raises taxes and cuts services to pay the plan. The bonds fall in value.\n\nThe statements were fairly presented, so the opinion was right. But the auditor knew that a required schedule was missing and did not say so.\n\nOne added sentence would have pointed the bondholder to the gap. The reader could then have asked the city for the schedule or stayed away. The four exceptions make sure that a problem the auditor has noticed in the RSI reaches the people who cannot see it for themselves.",
           "followups": [
-            "What are the prescribed guidelines?",
-            "Is an omitted schedule a GAAP departure in the statements?",
-            "What does \"unresolved doubts\" look like in practice?"
+            "Could the auditor have qualified its opinion for this?",
+            "What if the auditor only suspects that a schedule is wrong?",
+            "Would an issuer's report have mentioned the omission?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.rsi-exceptions.card-plain": 1,
-        "aud-supplementary-information.rsi-exceptions.card-example": 1,
-        "aud-supplementary-information.rsi-exceptions.card-matters": 1
+        "aud-supplementary-information.rsi-exceptions.card-example": 2,
+        "aud-supplementary-information.rsi-exceptions.card-matters": 2,
+        "aud-supplementary-information.rsi-exceptions.card-detail": 1
       }
     },
     {
       "question": "aud-supplementary-information.omitted-mda",
-      "hash": "0b5fd20990e6",
+      "hash": "cb21d27b7cd3",
       "answers": [
         {
-          "id": "aud-supplementary-information.omitted-mda.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The opinion is about the financial statements, and they are all there and correct. The MD&A is a required companion, not a chapter of the same book. Leaving out the companion does not make a single number in the book wrong.\n\nA qualified opinion would say, \"These statements are fair, except for something.\" There is no something.\n\nBut the city did break a GASB requirement, and readers should know it. So the auditor reports the gap in the place meant for such things, an other-matter paragraph, and leaves the opinion alone.",
-          "followups": [
-            "How is this different from an omitted note?",
-            "What does the other-matter paragraph say?",
-            "Does the auditor write the missing MD&A?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-supplementary-information.omitted-mda.card-example.v1",
-          "preset": "card-example",
-          "text": "Two towns, two gaps.\n\n**Town of Cub** presents all its basic statements and notes but no MD&A. The finance director resigned, and nobody wrote it. The auditor gives an **unmodified** opinion and adds an other-matter paragraph saying that the town omitted the MD&A that the GASB requires.\n\n**Town of Kodiak** presents its MD&A but leaves the pension note out of its financial statements. Notes are part of the statements, so this is a departure from GAAP. If it is material, the auditor **modifies** the opinion.\n\nA missing item counts against the opinion only when it belongs to the statements.",
-          "followups": [
-            "What if Kodiak had omitted the pension RSI schedules?",
-            "Would an issuer's report mention the omission?",
-            "Which other problems with RSI must be reported?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-supplementary-information.omitted-mda.card-matters.v2",
-          "preset": "card-matters",
-          "text": "A qualified opinion can cost a city real money. Lenders and rating agencies read it as a problem with the accounts, and borrowing may cost more. If the accounts are right and only a narrative is missing, taxpayers would pay for an error in the auditor's report.\n\nSaying nothing would hurt others. The MD&A is where management explains, in ordinary words, why the year went as it did. A council member who never sees one should be told that the rules call for it, so that somebody can ask why it is not there.",
+          "id": "aud-supplementary-information.omitted-mda.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A qualified opinion says that the financial statements are fairly presented **except for** something in them. Here there is nothing to put after \"except for.\" Every statement and every note is present and right. The MD&A is a required companion to them and not one of them.\n\nThe city has still broken a GASB requirement, and readers should know. So the auditor keeps the opinion as it is and uses the RSI section to say that the city omitted the MD&A that the GASB requires. The auditor does not write the missing MD&A, because that is management's explanation to give.\n\nThree wrong answers are common.\n\n- **Qualified, for a departure from GAAP.** The departure is in the RSI, not in the statements.\n- **Qualified or disclaimed, for a scope limitation.** Nothing kept the auditor from gathering evidence about the statements.\n- **Unmodified, with no mention.** The opinion is right, but the omission must be reported.\n\nThe case to compare it with is an omitted **note**. Notes are part of the financial statements. If a required note is missing and the effect is material, the statements are misstated, and the opinion is modified. So when something is missing, first ask whether it belongs to the statements. The word \"required\" does not settle that, because both the note and the MD&A are required.",
           "followups": [
             "What other RSI problems must the report describe?",
-            "What belongs in the MD&A category besides the MD&A?",
-            "What if the city refuses to explain the omission?"
+            "What items besides the MD&A are RSI?",
+            "What does the section say when the MD&A is in order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-supplementary-information.omitted-mda.card-example.v2",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits two towns, and each has left something out.\n\n1. **Town of Cub** presents all of its basic statements and notes, but no MD&A. The finance director resigned, and nobody wrote it.\n   - Is the MD&A part of the statements? No. It is RSI.\n   - The opinion is **unmodified**. The RSI section of the report says that the town has omitted the MD&A that the GASB requires.\n2. **Town of Kodiak** presents its MD&A, but leaves its pension note out of the financial statements. The omission is material.\n   - Is the note part of the statements? Yes.\n   - The statements are misstated by the omission, so the opinion is **modified**.\n\n**Change one fact.** Kodiak adds the pension note and instead leaves out its schedule of pension contributions. The topic is still pensions, but the schedule is RSI. The opinion becomes **unmodified**, and the omission moves to the RSI section.\n\nA missing item counts against the opinion only when it belongs to the statements.",
+          "followups": [
+            "What limited procedures apply to an MD&A that is presented?",
+            "What if Cub's management refuses to discuss the omission?",
+            "Would the answer differ for a combining fund statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-supplementary-information.omitted-mda.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The opinion has a price. Lenders and rating agencies read a qualified opinion as a problem with the accounts, and they charge for the risk.\n\nSuppose Grizzly City plans to borrow $50,000,000 for a water plant. Its accounts are right, but the MD&A is not finished in time. The auditor wrongly qualifies the opinion.\n\n- Lenders assume that something in the statements is misstated.\n- The city pays an extra half of one percent: $50,000,000 × 0.5% = $250,000 a year.\n- Taxpayers carry that cost for years because of a missing narrative and a mistake in the auditor's report.\n\nKeeping the opinion unmodified avoids this. Saying nothing at all would hurt a different group. The MD&A is where management explains in ordinary words why the year went as it did: why spending rose, why reserves fell. A council member who has never been told that the rules call for one has no reason to ask where it is.\n\nThe RSI section tells the council what is missing without telling lenders that the accounts are wrong. Each reader gets the message that is true, and the word \"except\" keeps its meaning for statements that actually have a problem.",
+          "followups": [
+            "How does an omitted note differ from omitted RSI?",
+            "Does the auditor give assurance on an MD&A that is presented?",
+            "Would an issuer's auditor also report an omission?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +235,9 @@
       ],
       "versions": {
         "aud-supplementary-information.omitted-mda.card-plain": 1,
-        "aud-supplementary-information.omitted-mda.card-example": 1,
-        "aud-supplementary-information.omitted-mda.card-matters": 2
+        "aud-supplementary-information.omitted-mda.card-example": 2,
+        "aud-supplementary-information.omitted-mda.card-matters": 3,
+        "aud-supplementary-information.omitted-mda.card-detail": 1
       }
     },
     {
@@ -241,37 +245,37 @@
       "hash": "3f052b933c7b",
       "answers": [
         {
-          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The two rulebooks take different views of silence.\n\nFor a private company or a government, the auditor always writes a paragraph, so readers are told each time what was and was not done. For a public company, the auditor speaks up only if something is wrong, the way a smoke alarm does. No mention means that the auditor found no exception to report, not that the information was audited.\n\nThe limited procedures are much the same under both. Only the reporting differs.",
+          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two sets of standards agree on the work and differ on when to speak.\n\n**Nonissuers (AU-C 730).** The report always has a separate section on RSI. If all is well, it says that the framework requires the information, that limited procedures were applied, and that no assurance is given. If something is wrong, it says that as well. Most RSI is in governments' reports, and governments are nonissuers, so this is the version to know best for the exam.\n\n**Issuers (AS 2705).** The report is silent unless one of four exceptions exists: the RSI is omitted, it departs materially from the guidelines, the auditor could not complete the limited procedures, or the auditor has unresolved doubts about it.\n\nWhat silence means is therefore different. In a city's report, a missing paragraph is a mistake by the auditor. In a public company's report, a missing paragraph means that there was no exception to report. It does **not** mean that the information was audited.\n\nTwo things are the same under both. No assurance is given on RSI. And no exception ever changes the opinion on the financial statements.\n\nOn the exam, find the type of entity first. \"The auditor's report need not refer to RSI because the procedures revealed no problems\" is right for an issuer and wrong for a city or a private company.",
           "followups": [
-            "Which exceptions make an issuer's report mention RSI?",
-            "Does the PCAOB give any assurance on RSI?",
-            "Which standards apply to each?"
+            "What is an example of a material departure from the guidelines?",
+            "Why is this not in an emphasis-of-matter paragraph?",
+            "What are the limited procedures under these standards?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-example.v1",
+          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-example.v2",
           "preset": "card-example",
-          "text": "Two energy companies present the supplementary information on oil and gas reserves that the FASB requires of public companies. Both are issuers.\n\n- **Polar Petroleum's** disclosures are complete and follow the guidelines. Its auditor's report does not mention them.\n- **Grizzly Drilling** left out one of the required tables and will not add it. Its auditor's report has a paragraph describing the omission, and the opinion on the statements stays unqualified.\n\nNow take the City of Bruin, a nonissuer whose MD&A and pension schedules are all in order. Its report still carries an other-matter paragraph about them, saying that limited procedures were applied and that no assurance is given.",
+          "text": "Compare three audit reports on entities that present RSI.\n\n1. **City of Bruin, a nonissuer.** Its MD&A and pension schedules are complete and in order. The report **includes** a section on RSI: the information is required, limited procedures were applied, and no assurance is given.\n2. **Polar Petroleum, an issuer.** It presents the supplementary information on oil and gas reserves that the FASB requires of public companies. It is complete and follows the guidelines. The report **does not mention** it.\n3. **Grizzly Drilling, an issuer.** It left out one of the required tables and will not add it. The report **includes** a paragraph that describes the omission. The opinion on the statements stays unqualified.\n\n**Change one fact.** Bruin's pension schedule uses the wrong discount rate, and the city will not correct it. Its paragraph does not appear because of the problem, since it was there already. It gets longer: it now also says that the schedule departs materially from the guidelines, and how. The opinion on Bruin's basic statements stays unmodified.",
           "followups": [
-            "What would Bruin's paragraph add if MD&A were missing?",
-            "Why does the opinion on Grizzly stay unqualified?",
-            "Is most RSI found in governments' reports?"
+            "Which four exceptions call for a report by an issuer's auditor?",
+            "What if Polar Petroleum refuses to answer the auditor's questions?",
+            "How would Bruin's report treat its combining statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters.v2",
+          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters.v3",
           "preset": "card-matters",
-          "text": "A reader who knows only one system misreads the other. A municipal bond analyst used to seeing the paragraph every year may take its absence in a public company's report as a slip, or as a sign that the supplementary figures were audited along with the rest. They were not.\n\nFor the auditor, each habit is a trap. Leave the paragraph out of a city's clean report, and the report is incomplete under AICPA standards. Stay quiet about a public company's missing disclosure, and investors never learn of a gap the PCAOB says they must be told about.",
+          "text": "Readers learn what a report means from the reports they are used to. Someone who knows one system can misread the other.\n\nSuppose an analyst has followed cities for years. Every report has a paragraph saying that RSI is unaudited. The analyst then studies Kodiak Drilling, a public company. Its report says nothing about the reserve information, and the analyst concludes that it was audited with the rest.\n\n- The reserves are management's estimates, and the auditor gave no assurance on them.\n- The analyst values the company as if they were certain and recommends the shares.\n- The estimate is later cut by 40%, and clients who followed the advice lose money.\n\nSilence meant \"no exception,\" not \"audited.\"\n\nThe auditor can fall into the same trap. A firm that mostly audits public companies may leave the section out of a city's report because everything was in order. That report does not meet AICPA standards. A firm that mostly audits cities may know that a public company's table is missing and describe it nowhere, thinking that routine wording would have been enough. Investors then never learn of a gap that the standards say they must be told about.",
           "followups": [
-            "What does a nonissuer's RSI paragraph say?",
-            "Are the limited procedures the same for both?",
-            "Does an exception ever change the opinion?"
+            "How does a city's report tell readers that RSI is unaudited?",
+            "Does an exception ever change the opinion?",
+            "What does the auditor compare RSI with?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +283,9 @@
       ],
       "versions": {
         "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-plain": 1,
-        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-example": 1,
-        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters": 2
+        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-example": 2,
+        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters": 3,
+        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-detail": 1
       }
     },
     {
@@ -288,46 +293,47 @@
       "hash": "7c12f82d8a55",
       "answers": [
         {
-          "id": "aud-supplementary-information.in-relation-to-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor has already audited the whole pie. Now someone wants to know whether this drawing of the slices is right. The auditor can say yes, measured against the size of the pie: any error in the slices is too small to matter to the whole.\n\nIt is not saying that each slice was weighed on its own scale. A $50,000 error may be nothing to a group with $80,000,000 of sales, yet a lot to a subsidiary with $400,000. The words \"in relation to the financial statements as a whole\" tell you which yardstick was used.",
+          "id": "aud-supplementary-information.in-relation-to-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "\"In relation to the financial statements as a whole\" names the yardstick. The auditor uses the same materiality for the schedule as it used for the consolidated statements. An error counts only if it is large enough to matter to the whole.\n\nThat is why the opinion is narrower than one on the schedule alone. An audit of one subsidiary would use a materiality based on that subsidiary, which could be far smaller. A $50,000 error may be nothing to a group with $80,000,000 of sales and a great deal to a subsidiary with $400,000.\n\nThe opinion still rests on real work, done in addition to the audit. The auditor:\n\n- compares and **reconciles** the schedule to the underlying records or the statements;\n- asks about its purpose, the criteria used, and significant assumptions;\n- evaluates whether it is appropriate and complete; and\n- obtains written representations.\n\nThis applies only when the auditor is **engaged to report** on the information. No accounting standard setter requires a consolidating schedule, which is what separates it from RSI. RSI gets limited procedures and no assurance. Here the auditor does more and gives an opinion.\n\nThe exam's wrong answers go too far or not far enough. \"Fairly presented in accordance with GAAP,\" with nothing about the whole, claims too much. \"No assurance\" claims too little, because it is the wording for RSI.",
           "followups": [
-            "What materiality does the auditor use for the schedule?",
-            "What work supports this opinion?",
-            "When can't the auditor give it?"
+            "What conditions must be met before giving this opinion?",
+            "Where in the report does the opinion appear?",
+            "What if the opinion on the statements was adverse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.in-relation-to-opinion.card-example.v1",
+          "id": "aud-supplementary-information.in-relation-to-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a private company with total expenses of $24,000,000, adds a detailed schedule of its operating expenses to its audited statements and engages the auditor to report on it.\n\nMateriality for the audit was $600,000, and the same figure applies here. The auditor agrees the schedule's totals to the income statement, traces its lines to the general ledger, asks how rent was allocated, and obtains written representations. It finds $20,000 of travel listed as training.\n\nAgainst $600,000 that is trivial, so the schedule is \"fairly stated, in all material respects, in relation to the financial statements as a whole.\" Someone who cares about the training budget alone might see it differently.",
+          "text": "Koala Co. is a private company with $24,000,000 of total expenses. It adds a detailed schedule of its expenses to its audited statements and engages the auditor to report on it.\n\n1. **Set the yardstick.** Materiality for the audit was $600,000. The auditor uses the same figure.\n2. **Reconcile.** The schedule's total agrees with the income statement, and its lines agree with the general ledger.\n3. **Ask and evaluate.** The auditor asks how rent was divided among departments and obtains written representations.\n4. **Weigh the errors.** It finds $20,000 of travel listed as training. Against $600,000, that is immaterial.\n\nThe schedule is \"**fairly stated, in all material respects, in relation to the financial statements as a whole**.\" Someone who cares only about the training budget might see the $20,000 differently, and the opinion does not speak to that reader's question.\n\n**Change one fact.** The auditor finds that $900,000 of advertising is listed as research. That is above $600,000, so the schedule is materially misstated even though total expenses are right. If Koala will not correct it, the auditor modifies the opinion on the schedule.",
           "followups": [
-            "Where does the auditor report this opinion?",
-            "What if management refused to fix a large error?",
-            "Why isn't this schedule RSI?"
+            "Would the $900,000 error affect the opinion on the statements?",
+            "Why isn't this schedule RSI?",
+            "Could the auditor issue this opinion in a separate report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.in-relation-to-opinion.card-matters.v1",
+          "id": "aud-supplementary-information.in-relation-to-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "A bank lending to one subsidiary may ask for the consolidating schedule and study only that subsidiary's column. If it reads the auditor's words as an opinion on the subsidiary, it can miss an error that is small for the group and huge for its borrower.\n\nThe wording also keeps the service affordable. An audit of each column to its own threshold would multiply the work. The auditor can offer something useful with modest extra procedures, as long as nobody is led to think it is more. A lender that needs more comfort can ask for an audit of the subsidiary itself.",
+          "text": "The wording lets the auditor offer something useful without a full audit of each piece, as long as nobody takes it for more than it is.\n\nSuppose a bank lends $500,000 to Cub Outfitters, a small subsidiary of Panda Industries. It studies Cub's column in Panda's consolidating schedule, which shows income of $120,000. The auditor's report says that the schedule is fairly stated in relation to the consolidated statements as a whole. Materiality for the group is $2,000,000.\n\n- An expense of $200,000 that belongs to Cub was charged to another subsidiary.\n- For the group, the error has no effect on the total and is far below $2,000,000. The auditor's opinion is right.\n- For Cub, it turns a loss of $200,000 - $120,000 = $80,000 into a profit of $120,000.\n\nThe bank read a group-sized opinion as if it were about Cub, and lent to a business that was losing money.\n\nThe opinion told the truth about the yardstick, in a phrase that is easy to skip. A lender that needs comfort about one subsidiary should ask for an audit of that subsidiary. A reader who wants to see how the group's total breaks down gets what it needs from the schedule, at a modest extra cost.",
           "followups": [
-            "Which schedules commonly get this opinion?",
-            "How does it compare with no assurance on RSI?",
-            "Does a qualified opinion carry over to the schedule?"
+            "What work would an auditor do on Cub's column?",
+            "What materiality applies to supplementary information?",
+            "How does this differ from the auditor's words about RSI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.in-relation-to-opinion.card-plain": 1,
-        "aud-supplementary-information.in-relation-to-opinion.card-example": 1,
-        "aud-supplementary-information.in-relation-to-opinion.card-matters": 1
+        "aud-supplementary-information.in-relation-to-opinion.card-example": 2,
+        "aud-supplementary-information.in-relation-to-opinion.card-matters": 2,
+        "aud-supplementary-information.in-relation-to-opinion.card-detail": 1
       }
     },
     {
@@ -335,37 +341,37 @@
       "hash": "9b3019a46cc5",
       "answers": [
         {
-          "id": "aud-supplementary-information.in-relation-to-conditions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This opinion borrows its strength from the audit. The auditor does little extra work, so the schedule has to be close enough to the audited statements for the audit to support it.\n\nSame records and same period: otherwise the audit tested something else. Audited by this firm: otherwise there is no work to lean on. No adverse opinion or disclaimer: you cannot vouch for the slices after saying that the whole is wrong, or that you could not tell. Statements at hand: the opinion compares the schedule with them, so the reader needs to be able to see them.",
+          "id": "aud-supplementary-information.in-relation-to-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "This opinion takes its support from the audit of the statements. The extra work on the schedule is modest, so the schedule has to be close enough to the audited statements for that audit to support it. Each condition protects the link.\n\n1. **Same records.** If the schedule comes from other data, such as a count of website visitors, the audit never tested its source.\n2. **Same period.** An audit of Year 2 says nothing about the first quarter of Year 3.\n3. **Audited by this auditor.** Another firm's audit, or a review, gives this auditor nothing of its own to rely on.\n4. **No adverse opinion or disclaimer.** The auditor cannot vouch for the parts after saying that the whole is wrong, or that it could not tell. A **qualified** opinion does not rule out the engagement. If the qualified matter affects the schedule, the opinion on the schedule says so.\n5. **Statements at hand.** The opinion compares the schedule with the statements, so the reader must be able to see them.\n\n\"**Readily available**\" has a precise meaning, and an exam question may use it: a user can get the statements without any further action by the entity. Statements on the company's website qualify. Statements that the company will send on request do not.\n\nThe other favorite is the difference between a qualified opinion and an adverse one. Only adverse opinions and disclaimers close the door.",
           "followups": [
-            "What does \"readily available\" mean?",
-            "Does a qualified opinion rule this out?",
-            "What happens after an adverse opinion?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-supplementary-information.in-relation-to-conditions.card-example.v1",
-          "preset": "card-example",
-          "text": "Panda Industries' auditor issued an unmodified opinion on Year 2. Panda's landlord then asks for an opinion on two schedules.\n\n**Year 2 sales by store.** It comes from the same general ledger, covers the same twelve months, and will be handed over with the audited statements. All five conditions hold, so the auditor can take the job.\n\n**Customer visits by store, January to March of Year 3.** The counts come from door sensors, not the accounting records, and the period is after the audit. It fails the first two conditions, so no \"in relation to\" opinion is possible, however accurate the counts are.",
-          "followups": [
-            "What if the sales schedule went out without the statements?",
-            "What procedures would the sales schedule need?",
-            "What if the Year 2 opinion had been a disclaimer?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-supplementary-information.in-relation-to-conditions.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Each condition closes off a way to dress up unaudited figures. Imagine a company whose auditor disclaimed an opinion because the sales records were lost. It then asks for a report on a neat schedule of sales by region. If the auditor could say \"fairly stated in relation to the statements as a whole,\" a lender would hold a good report on part of something nobody could audit.\n\nA schedule from a separate database, or for a different quarter, creates the same false comfort. A lender relying on it would believe that audit work stood behind numbers that no audit touched.",
-          "followups": [
+            "What does the report say when an opinion is precluded?",
             "How do PCAOB standards treat an adverse opinion here?",
-            "Can the auditor withdraw from the schedule engagement?",
-            "What does management represent when statements aren't attached?"
+            "What procedures does the auditor perform on the schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-supplementary-information.in-relation-to-conditions.card-example.v2",
+          "preset": "card-example",
+          "text": "Panda Industries' auditor gave an unmodified opinion on the Year 2 statements. Panda's landlord asks for an auditor's report on two schedules.\n\n1. **Year 2 sales by store.**\n   - Same records? Yes, the general ledger.\n   - Same period? Yes, Year 2.\n   - Audited by this auditor, with no adverse opinion or disclaimer? Yes.\n   - Statements at hand? Yes. Panda will hand them over with the schedule.\n   - The auditor **can** accept.\n2. **Customer visits by store, January to March of Year 3.**\n   - Same records? No. The counts come from door sensors.\n   - Same period? No.\n   - The auditor **cannot** give this opinion, however accurate the counts are.\n\n**Change one fact.** Panda wants to give the landlord the sales schedule alone and offers to email the statements if asked. That is a further action by Panda, so the statements are not readily available, and the fifth condition fails. If Panda posts them on its website before the schedule goes out, the condition is met.",
+          "followups": [
+            "What would a separate report on the sales schedule say?",
+            "What must Panda represent in writing about the statements?",
+            "What if the Year 2 opinion had been qualified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-supplementary-information.in-relation-to-conditions.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Without the conditions, a company could use this opinion to put an auditor's name on figures that no audit supports.\n\nSuppose Bear Co.'s auditor disclaims an opinion on Year 1 because half of the sales records were destroyed. Bear Co. then prepares a tidy schedule of sales by region, totaling $12,000,000, and asks the auditor to report on it. The auditor agrees and writes that the schedule is \"fairly stated, in all material respects, in relation to the financial statements as a whole.\"\n\n- The sentence compares the schedule with statements that nobody could audit.\n- Bear Co. shows the report to a supplier and does not mention the disclaimer.\n- The supplier sees an auditor's favorable words beside $12,000,000 of sales and extends $1,000,000 of credit. Real sales were $7,000,000.\n\nThe disclaimer was meant to warn exactly this kind of reader. The report on the schedule undid it.\n\nA schedule from other records, or for another period, creates the same false comfort in a quieter way. Nothing on the page tells the reader that the audit never touched the numbers. By insisting on the same records, the same period, and an opinion worth relying on, the conditions make sure that audit work really does stand behind the words.",
+          "followups": [
+            "Can the auditor withdraw from the engagement on the schedule?",
+            "Would a separate report have revealed the disclaimer?",
+            "What makes audited statements \"readily available\"?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,46 +379,47 @@
       ],
       "versions": {
         "aud-supplementary-information.in-relation-to-conditions.card-plain": 1,
-        "aud-supplementary-information.in-relation-to-conditions.card-example": 1,
-        "aud-supplementary-information.in-relation-to-conditions.card-matters": 2
+        "aud-supplementary-information.in-relation-to-conditions.card-example": 2,
+        "aud-supplementary-information.in-relation-to-conditions.card-matters": 3,
+        "aud-supplementary-information.in-relation-to-conditions.card-detail": 1
       }
     },
     {
       "question": "aud-supplementary-information.where-supplementary-is-reported",
-      "hash": "9b5886adae57",
+      "hash": "33e7041d401c",
       "answers": [
         {
-          "id": "aud-supplementary-information.where-supplementary-is-reported.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It depends on how the schedule travels.\n\nIf it is bound in with the audited statements, one report can do both jobs: the opinion on the statements, then a paragraph about the schedule. If the schedule is going off by itself, say to a bank months later, it needs a report of its own to go with it.\n\nThe opinion is the same either way. A separate report just has to explain more, because its reader may not have the first one: that the statements were audited, when, and what the opinion on them was.",
+          "id": "aud-supplementary-information.where-supplementary-is-reported.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The opinion is the same in both places. What decides between them is how the schedule reaches its readers.\n\n**A section of the audit report.** This fits when the schedule is issued together with the audited statements. The reader has the audit report in hand, so a section headed \"Supplementary Information\" in it is enough.\n\n**Separate report.** This fits when the schedule goes to someone on its own, perhaps months later. That reader may not have the audit report, so the separate report has to connect the two. It says that the auditor audited the statements and refers to the report on them, giving:\n\n- the **date** of that report;\n- the **nature of the opinion**; and\n- any **modification** of it.\n\nA separate report is dated no earlier than the day the auditor completed its procedures on the schedule. The statements must accompany the schedule or be readily available, which means that a user can get them without any further action by the entity.\n\nDo not mix this up with RSI. For a nonissuer, RSI has a section of the report too, but that section says that **no** assurance is given. The one on supplementary information gives an opinion. Both can appear in the same report on a government.\n\nTwo frequent wrong choices are an emphasis-of-matter paragraph, which points to something in the statements or notes, and an other-matter paragraph, where the opinion on the schedule went before SAS 140.",
           "followups": [
-            "What must the separate report say about the audit?",
-            "What date goes on a separate report?",
-            "Must the statements be available to that reader?"
+            "What happens to a separate report if the schedule is misstated?",
+            "What extra procedures support the opinion on the schedule?",
+            "Which conditions must be met before giving the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.where-supplementary-is-reported.card-example.v1",
+          "id": "aud-supplementary-information.where-supplementary-is-reported.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is private, and the report on its statements is dated March 10.\n\nIn the statements it issues that month, Cub includes a schedule of selling expenses. The auditor covers it in an **other-matter paragraph** in the March 10 report.\n\nIn June, Cub's franchisor asks for revenue by location with an auditor's report. The auditor does the added work and issues a **separate report** in June. It refers to the March 10 report and its unmodified opinion and gives the \"in relation to\" opinion on the revenue schedule. Cub posts its audited statements on its website, so they are readily available to the franchisor.",
+          "text": "Cub Co. is private. The auditor's report on its Year 1 statements is dated March 10 and contains an unmodified opinion.\n\n1. **March: a schedule of selling expenses.** Cub includes it with the statements. The auditor finishes its work on the schedule before March 10 and covers it in a **separate section** of the same report.\n2. **June: revenue by location.** Cub's franchisor asks for this schedule with an auditor's report. The auditor reconciles it to the Year 1 records, finishes on June 18, and issues a **separate report** dated June 18. It says that the statements were audited, refers to the March 10 report and its unmodified opinion, and gives the \"in relation to\" opinion on the schedule. Cub's audited statements are on its website, so they are readily available.\n\n**Change one fact.** The March 10 opinion was qualified because Cub recorded some franchise revenue too early. The June report must now say that the earlier opinion was qualified. The qualified matter also affects revenue by location, so the opinion on the schedule has to reflect it.",
           "followups": [
-            "What if Cub offered to send statements on request?",
-            "What added work does the June schedule need?",
-            "What if the auditor's opinion had been qualified?"
+            "What if Cub had offered to mail the statements on request?",
+            "Could the June report be dated March 10?",
+            "What if the March opinion had been a disclaimer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.where-supplementary-is-reported.card-matters.v2",
+          "id": "aud-supplementary-information.where-supplementary-is-reported.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that a restaurant owes its franchisor a schedule of revenue. Put the paragraph in the main report and hand over the schedule alone, and the franchisor has figures with no auditor's word attached. Issue a separate report that does not mention the audit, and the franchisor cannot tell whether the statements got a clean opinion or a qualified one.\n\nThat second gap can hide bad news. If revenue recognition was the reason for a qualification, a schedule of revenue is where it matters most. Tying the separate report to the audit report keeps the warning attached.",
+          "text": "A schedule often travels further than the statements it came from. The place where the auditor reports decides whether the warning travels with it.\n\nSuppose Sloth Bear Co. pays its landlord 5% of its sales. The landlord asks for an audited schedule of sales. The audit report on Sloth Bear's statements was qualified, because $2,000,000 of sales were left out. The auditor covers the schedule in a section of that report, and Sloth Bear sends the landlord the schedule alone.\n\n- The landlord sees $10,000,000 of sales and a note that \"the auditor has reported on this schedule.\"\n- Nothing on the page mentions a qualification.\n- The landlord collects $10,000,000 × 5% = $500,000. On all of the sales it would have been $12,000,000 × 5% = $600,000. It loses **$100,000**.\n\nA separate report would have had to state that the opinion on the statements was qualified. The landlord would have asked why, and the answer was about the very number that sets the rent.\n\nThat is the reason a separate report repeats facts that seem to belong elsewhere. Its reader may have nothing else from the auditor, so the report has to carry the bad news along with the good.",
           "followups": [
-            "How does a qualification carry over to the schedule?",
-            "Can the separate report be dated before the audit report?",
-            "Why is an other-matter paragraph used?"
+            "What date does a separate report carry?",
+            "How does a qualified opinion affect the opinion on the schedule?",
+            "What does \"in relation to\" tell the landlord about materiality?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +427,9 @@
       ],
       "versions": {
         "aud-supplementary-information.where-supplementary-is-reported.card-plain": 1,
-        "aud-supplementary-information.where-supplementary-is-reported.card-example": 1,
-        "aud-supplementary-information.where-supplementary-is-reported.card-matters": 2
+        "aud-supplementary-information.where-supplementary-is-reported.card-example": 2,
+        "aud-supplementary-information.where-supplementary-is-reported.card-matters": 3,
+        "aud-supplementary-information.where-supplementary-is-reported.card-detail": 1
       }
     },
     {
@@ -429,37 +437,37 @@
       "hash": "49bdffc85cea",
       "answers": [
         {
-          "id": "aud-supplementary-information.misstated-supplementary-information.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor finds a material error in the schedule, and management won't fix it. The auditor cannot say that the schedule is fairly stated.\n\nWhat comes next depends on where the message was going to appear. In the main audit report, the auditor changes the opinion on the schedule and explains the error; that report has to go out anyway for the statements. If the schedule was to have a report of its own, there is a simpler answer: don't issue it.\n\nThe statements are not wrong, so the opinion on them does not move.",
+          "id": "aud-supplementary-information.misstated-supplementary-information.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor first asks management to revise the schedule. The two responses apply only if the misstatement is **material** and management refuses.\n\n**When the opinion appears in the audit report,** the auditor cannot stay silent, because that report has to be issued for the statements anyway. So it modifies the opinion on the schedule and describes what is wrong. Readers see the schedule and the warning together.\n\n**When a separate report was planned,** nothing else depends on it. Management wanted it only to support the schedule, so the auditor withholds it. A schedule that the auditor knows to be misstated then goes out without the auditor's name.\n\nThe opinion on the **financial statements** does not move. A schedule can be wrong while the statements are right. Costs charged to the wrong product line change the lines of the schedule and leave the total as it was.\n\nMateriality is judged at the level of the statements as a whole, the same as in the audit. A small slip does not trigger either response.\n\nTwo neighbors are easy to confuse with this rule.\n\n- A material departure in **RSI** is described in the RSI section. There is no opinion on RSI to modify.\n- An **adverse opinion or disclaimer on the statements** stops the auditor from giving any \"in relation to\" opinion under AICPA standards. There, the problem starts in the statements and not in the schedule.",
           "followups": [
-            "Would the auditor ask management to fix it first?",
-            "What if the statements have the same error?",
-            "When may the auditor withdraw instead?"
+            "What if the opinion on the statements is only qualified?",
+            "What does the auditor compare the schedule with?",
+            "Does the same response apply to misstated other information?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.misstated-supplementary-information.card-example.v1",
+          "id": "aud-supplementary-information.misstated-supplementary-information.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, attaches a schedule of income by product line. The auditor finds that $3,000,000 of advertising for its new tents was charged to backpacks, which makes the tents look profitable. Total income is right. The error is material, and the president will not change the schedule.\n\nThe other-matter paragraph now says that, except for this misallocation, the schedule is fairly stated in relation to the statements as a whole, and it describes the $3,000,000. The opinion on the financial statements stays unmodified.\n\nIf Kodiak had wanted a separate report to show an investor in the tent line, the auditor would withhold it.",
+          "text": "Kodiak Co., a private company, attaches a schedule of income by product line to its audited statements and engages the auditor to report on it. The auditor finds that $3,000,000 of advertising for tents was charged to backpacks.\n\n1. **Are the statements wrong?** No. Total advertising and total income are right.\n2. **Is the schedule wrong?** Yes. It shows tents earning $1,000,000. With their own advertising, they lost $3,000,000 - $1,000,000 = $2,000,000.\n3. **Is it material?** Yes. Materiality for the audit was $800,000.\n4. **Will management fix it?** No.\n\nThe report's section on the schedule says that, except for this misallocation, the schedule is fairly stated in relation to the statements as a whole, and it describes the $3,000,000. The opinion on the financial statements stays **unmodified**.\n\n**Change one fact.** Kodiak wanted a separate report on the schedule to show to an investor in the tent line. The auditor **withholds** that report. The report on the statements goes out as usual, with nothing in it about the schedule.",
           "followups": [
-            "Why does the opinion on the statements stay clean?",
-            "What if the error were only $30,000?",
-            "How would a qualified opinion on the statements matter?"
+            "What if the misallocation were only $30,000?",
+            "Which procedures would have revealed the error?",
+            "Would the auditor's response differ if the schedule were RSI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.misstated-supplementary-information.card-matters.v2",
+          "id": "aud-supplementary-information.misstated-supplementary-information.card-matters.v3",
           "preset": "card-matters",
-          "text": "Schedules like these are often made for one decision: to fund a product, keep a store, or buy a division. If a schedule charges some of one product's costs to another, an investor may put money into a product that loses it. The company's total income is right, so nothing in the statements warns the investor.\n\nA clean report on the schedule would make the auditor part of that mistake. Withholding a separate report denies management the paper it wanted to show. In the main report, the description tells readers what is wrong.",
+          "text": "Schedules of this kind are usually made for one decision: to fund a product, keep a store open, or buy a division. An error in the schedule goes straight into that decision, and the statements give no warning, because their totals are right.\n\nSuppose Grizzly Inc. wants to sell its boat division for $6,000,000. Its schedule of income by division shows that boats earned $900,000. The auditor knows that $700,000 of the division's repair costs were charged to another division, and Grizzly will not fix it. The auditor issues a clean separate report on the schedule anyway.\n\n- The buyer sees $900,000 of income with an auditor's opinion.\n- The true figure is $900,000 - $700,000 = $200,000.\n- The buyer pays $6,000,000 for a business that earns far less than it was shown.\n\nGrizzly's total income was right, so a careful reading of the audited statements would not have helped.\n\nIf the auditor had withheld the report, Grizzly would have had to explain to the buyer why the auditor would not report on the schedule. In the main audit report, the same facts would have appeared as a modified opinion on the schedule. Either way, the buyer would have known to ask before paying.",
           "followups": [
-            "What materiality decides whether the schedule is misstated?",
-            "Does the same apply to misstated RSI?",
-            "What does management represent about the schedule?"
+            "Why does the opinion on the statements stay unmodified?",
+            "What level of materiality decides whether the schedule is misstated?",
+            "What must management represent about the schedule?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +475,9 @@
       ],
       "versions": {
         "aud-supplementary-information.misstated-supplementary-information.card-plain": 1,
-        "aud-supplementary-information.misstated-supplementary-information.card-example": 1,
-        "aud-supplementary-information.misstated-supplementary-information.card-matters": 2
+        "aud-supplementary-information.misstated-supplementary-information.card-example": 2,
+        "aud-supplementary-information.misstated-supplementary-information.card-matters": 3,
+        "aud-supplementary-information.misstated-supplementary-information.card-detail": 1
       }
     },
     {
@@ -476,46 +485,47 @@
       "hash": "dc6ca079c20a",
       "answers": [
         {
-          "id": "aud-supplementary-information.three-categories-compared.card-plain.v2",
-          "preset": "card-plain",
-          "text": "If a standard setter requires it, it is RSI: a few inquiries and comparisons, no assurance.\n\nIf the client asks the auditor to report on it, it is supplementary information: it is tied to the records and gets an \"in relation to\" opinion.\n\nOtherwise, if it is in the annual report, it is other information: read and considered, no assurance.",
+          "id": "aud-supplementary-information.three-categories-compared.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions, asked in order, sort any item that comes with audited statements.\n\n1. **Does an accounting standard setter require it?** If yes, it is **RSI**. The auditor asks management, compares, and gets written representations.\n2. **If not, was the auditor engaged to report on it?** If yes, it is **supplementary information**. The auditor reconciles it to the records, evaluates it, and gives an opinion in relation to the statements as a whole.\n\nIf both answers are no, and the item appears in the annual report, it is **other information**. The auditor reads it, considers whether it is materially inconsistent with the statements or with what the audit showed, and stays alert for material misstatement.\n\nThe order matters. RSI stays RSI even if it looks like a schedule, and the first question catches it.\n\nThe amount of work rises and falls with the assurance. Only supplementary information gets an opinion, so only it is tied back to the records. Reading and considering is the lightest work, and limited procedures sit between the two.\n\nTwo results surprise candidates. First, the category with the word \"required\" gets **no** assurance. \"Required\" describes what the entity must present, not what the auditor must verify. Second, **none** of the three changes the opinion on the financial statements.\n\nEach also has its own place in a nonissuer's report: a \"Required Supplementary Information\" section, a \"Supplementary Information\" section or a separate report, and an \"Other Information\" section.",
           "followups": [
-            "Where does each one appear in the auditor's report?",
-            "Which category do combining fund statements belong to?",
-            "Do any of these affect the main opinion?"
+            "Which category does a government's MD&A belong to?",
+            "What conditions apply before giving an \"in relation to\" opinion?",
+            "What makes information RSI rather than part of the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.three-categories-compared.card-example.v1",
+          "id": "aud-supplementary-information.three-categories-compared.card-example.v2",
           "preset": "card-example",
-          "text": "The City of Bruin's annual report contains three extras:\n\n- **Schedule of pension contributions.** The GASB requires it: RSI. The auditor inquires, compares, and obtains representations, with no assurance.\n- **Combining statements for the nonmajor funds.** Not required, but the city engaged the auditor to report on them: supplementary. The auditor reconciles them to the records and gives an \"in relation to\" opinion.\n- **Ten years of population and property tax data.** Neither: other information. The auditor reads it and notices that last year's tax revenue disagrees with the audited statement, so it asks the city to correct the table.\n\nOne binder holds three levels of work.",
+          "text": "The City of Bruin's annual report contains three extras along with the basic statements.\n\n1. **Schedule of pension contributions.** Does a standard setter require it? Yes, the GASB. It is **RSI**. The auditor inquires, compares, and obtains representations. No assurance.\n2. **Combining statements for the nonmajor funds.** Required? No. Engaged to report? Yes. They are **supplementary information**. The auditor reconciles them to the records and gives an \"in relation to\" opinion.\n3. **Ten years of population and tax data.** Required? No. Engaged to report? No. It is in the annual report, so it is **other information**. The auditor reads it and notices that last year's tax revenue disagrees with the audited statements, so it asks the city to correct the table.\n\n**Change one fact.** The city does not engage the auditor to report on the combining statements. The second answer becomes no, so they are now **other information**. The statements themselves are identical, but the auditor only reads and considers them, and gives no opinion. The engagement decides this category, while the standard setter decides the first.",
           "followups": [
-            "What if the city would not correct the table?",
-            "Why aren't combining statements RSI?",
-            "What does the MD&A count as?"
+            "What if the city refused to correct the tax table?",
+            "Where does the pension schedule appear in the auditor's report?",
+            "In which section of the report do combining statements appear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.three-categories-compared.card-matters.v1",
+          "id": "aud-supplementary-information.three-categories-compared.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reader sees one binder with one auditor's name and tends to trust every page the same amount. A bond buyer might give the ten-year tax table as much weight as the audited revenue figure, though the auditor only read it.\n\nMistakes by the auditor cost more. Treat a pension schedule as supplementary, and the firm may give an opinion on projections it never tested. Treat a combining schedule it was hired to report on as other information, and the city has paid for an opinion it did not get. The category decides how much work must stand behind the words.",
+          "text": "A reader holds one binder with one auditor's name on it and tends to trust every page the same amount. The categories exist so that the report can say how much trust each part has earned.\n\nSuppose the auditor of Bear City treats the ten-year pension schedule as supplementary information and gives an \"in relation to\" opinion on it. Nine of those years come from earlier audits, some by other firms, and from actuaries' reports that this auditor never tested.\n\n- The opinion claims support that does not exist.\n- One of the earlier years is overstated by $5,000,000, so the trend looks better than it is.\n- A bond fund buys on the strength of the trend and names the auditor when the error comes out.\n\nThe error can also go the other way. The city pays for an opinion on its combining fund statements. The auditor treats them as other information and only reads them. The state agency that asked for the opinion does not get it, and a grant is delayed.\n\nIn both cases the words and the work do not match. Sorting first, by who requires the information and whether the auditor was engaged to report on it, tells the auditor how much work must stand behind each sentence of the report.",
           "followups": [
-            "What is an \"in relation to\" opinion?",
-            "Is the client's request what makes information supplementary?",
-            "Who decides what counts as RSI?"
+            "What should the report have said about the pension schedule?",
+            "Does any of the three categories change the main opinion?",
+            "What does the auditor look for in other information?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.three-categories-compared.card-plain": 2,
-        "aud-supplementary-information.three-categories-compared.card-example": 1,
-        "aud-supplementary-information.three-categories-compared.card-matters": 1
+        "aud-supplementary-information.three-categories-compared.card-example": 2,
+        "aud-supplementary-information.three-categories-compared.card-matters": 2,
+        "aud-supplementary-information.three-categories-compared.card-detail": 1
       }
     }
   ]

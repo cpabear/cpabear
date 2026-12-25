@@ -6,46 +6,47 @@
       "hash": "b7c396c1423e",
       "answers": [
         {
-          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-plain.v1",
-          "preset": "card-plain",
-          "text": "MD&A goes in front because it helps you read what follows. The other extras go behind because they build on what you have just read.\n\nYou have seen the city's spending: here is how it compared with the budget. You have seen what the city owes for pensions: here is how that debt grew over ten years. And if the city reports its roads with no depreciation, here is proof that it keeps them in good shape.\n\nNone of these fits in a statement about a single year, but each answers a question that the statements raise.",
+          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "MD&A comes first because it helps a reader understand what follows. The other kinds of RSI come after the notes because they build on what the reader has just seen. Each one answers a question that the statements raise.\n\n- **Budgetary comparison schedules.** Did the government live within its legal budget? They cover the General Fund and each major special revenue fund with a legally adopted annual budget. They are always RSI now. The old option of presenting them as a basic statement is gone.\n- **Pension and OPEB schedules.** How did the liability get this large, and is the employer contributing what it should? They cover ten years, while the statement of net position shows one date.\n- **Modified approach schedules.** If roads or bridges are not depreciated, is the government really keeping them in good condition? They appear only when the modified approach is used.\n\n**What RSI means.** GAAP requires this information to accompany the basic financial statements, but it is not part of them. The auditor applies limited procedures and gives no opinion on it.\n\n**What comes after RSI.** Combining statements for nonmajor funds and individual fund schedules are next. They are **other** supplementary information. GASB does not require them to accompany the basic statements, so they are not RSI, though they sit close by. The statistical section is outside the financial section altogether.\n\nExam questions test both the order and the label. A schedule can come after the notes and still not be RSI.",
           "followups": [
-            "Why is RSI not part of the basic statements?",
-            "When are modified approach schedules needed?",
-            "What comes after RSI in the report?"
+            "Why does GASB keep RSI out of the basic statements?",
+            "What must a budgetary comparison schedule show?",
+            "What happens to the audit opinion if RSI is missing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-example.v1",
+          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-example.v2",
           "preset": "card-example",
-          "text": "Panda County's report for Year 2 has these pages. Which are RSI that comes after the notes?\n\n- MD&A: RSI, but it comes **before** the statements.\n- The General Fund's budgetary comparison: **yes**.\n- Ten years of changes in the net pension liability: **yes**.\n- Condition assessments of its bridges: **yes**, because the county uses the modified approach.\n- Combining statements for its nonmajor funds: **no**. They come later still, and are other supplementary information.\n- Ten years of property tax rates: **no**. They are in the statistical section.\n\nThe two \"no\" answers look like extras too, but GASB does not require them to go with the basic statements.",
+          "text": "Panda County's report for Year 2 has these pages. Which are RSI that comes after the notes?\n\n| Item | RSI after the notes? | Why |\n|---|---|---|\n| MD&A | No | It is RSI, but it comes before the statements |\n| General Fund budgetary comparison | Yes | Always RSI |\n| Ten years of changes in the net pension liability | Yes | Pension schedule |\n| Condition assessments of its bridges | Yes | The county uses the modified approach |\n| Combining statements for nonmajor funds | No | Other supplementary information |\n| Ten years of property tax rates | No | Statistical section |\n\nThe last two look like extras in the same way, but GASB does not require them to accompany the basic financial statements.\n\n**Change one fact.** The county depreciates its bridges. It has made no promise to keep them at a set condition, so the condition assessments are no longer required, and there is no modified approach schedule. The budgetary comparison and the pension schedules are unaffected, because they do not depend on how the bridges are reported.",
           "followups": [
-            "How does the auditor treat combining statements?",
-            "What if the county depreciated its bridges?",
-            "Which funds need a budgetary comparison?"
+            "How does the auditor treat the combining statements?",
+            "Which special revenue funds need a budgetary comparison?",
+            "Where would Panda County's OPEB schedule go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-matters.v2",
+          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-matters.v3",
           "preset": "card-matters",
-          "text": "Bond buyers care about trends: rising pension debt, worsening bridges, spending over budget. These pages show them, and stopping at the notes misses them. But sitting after audited notes does not make them audited. The auditor gives no opinion on RSI, so weigh it accordingly.",
+          "text": "The basic statements describe one year. Some of a government's biggest problems build up slowly and show only as a trend. RSI is where the trend is, and a reader who stops at the notes misses it.\n\nSuppose an investor is considering 20-year bonds of Kodiak City. The statements show a balanced General Fund and a net pension liability of $40,000,000, which looks bearable for a city its size. The investor stops there.\n\nThe pages after the notes tell more. The liability was $15,000,000 seven years ago. The city has contributed less than its actuary called for in each of the last six years. Its General Fund spent more than its final budget on public safety. Together these suggest that the city balances its books by putting off its pension bill. The investor who missed them buys the bonds at a price that is too high, and pays for it when the city's credit rating falls.\n\nThere is an opposite mistake too. RSI follows audited notes, so a reader may assume that it was audited. It was not. A pension trend from RSI deserves attention, but it carries less assurance than the statements in front of it.",
           "followups": [
             "What does the auditor do with RSI?",
-            "How many years do the pension schedules cover?",
-            "What do the notes to RSI explain?"
+            "What do the notes to RSI explain?",
+            "How do pension and OPEB schedules differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-required-supplementary-information.rsi-after-the-notes.card-plain": 1,
-        "bar-required-supplementary-information.rsi-after-the-notes.card-example": 1,
-        "bar-required-supplementary-information.rsi-after-the-notes.card-matters": 2
+        "bar-required-supplementary-information.rsi-after-the-notes.card-example": 2,
+        "bar-required-supplementary-information.rsi-after-the-notes.card-matters": 3,
+        "bar-required-supplementary-information.rsi-after-the-notes.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "66b3bcb9d242",
       "answers": [
         {
-          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor gives RSI a careful look, not a full examination. It is like a teacher who reads your lab notes to see that they fit with your report, but does not run the experiment again.\n\nThey ask management how the schedules were put together. They check that the figures agree with the statements and with what they learned during the audit. Then they say in their report what they did and whether they noticed a problem.\n\nThey stop short of saying that it is right. That would need real testing, and none has been done.",
+          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor gives RSI a careful look, not an audit. The work is meant to show whether RSI is there, whether it was prepared as GASB requires, and whether it fits with what the auditor already knows.\n\n1. **Inquiry.** The auditor asks management which methods were used, whether they changed from last year, and what assumptions matter.\n2. **Comparison.** The auditor checks the figures against the basic financial statements, against management's answers, and against knowledge gained in the audit.\n3. **Reporting.** A separate section of the auditor's report says what was done and that no opinion or other assurance is given. If RSI is missing, or departs from GASB's requirements, that section says so.\n\n**Why no opinion.** Inquiry and comparison do not provide enough evidence for one. The auditor has not tested the figures the way it tested the statements.\n\n**Why the main opinion does not change.** RSI is required to accompany the basic financial statements, but it is not part of them. The statements can be fairly presented even if a schedule beside them is missing or wrong. So the opinion on the statements is **not** modified.\n\n**How the other kinds of information compare.** Other supplementary information, such as combining statements, can receive an opinion \"in relation to\" the statements as a whole, when the auditor is engaged to give one. The introductory and statistical sections are only read for material inconsistencies. RSI falls between: more than reading, less than an opinion.",
           "followups": [
-            "What happens if RSI is missing?",
-            "How is this different from an in-relation-to opinion?",
-            "Can a problem in RSI change the audit opinion?"
+            "What if management refuses to answer the inquiries?",
+            "Which schedules are RSI for a government?",
+            "Why can combining statements receive an in-relation-to opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-example.v1",
+          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP audits Cub City. For the schedule of employer contributions, it asks the finance director how the figures were gathered and whether the methods changed from last year. It then compares the contributions with the pension expenditures it saw in the audit.\n\nOne figure does not fit: the schedule shows $950,000 for Year 2, but the audited records show $900,000. The auditor raises it, and the city corrects the schedule.\n\nHad the city refused, the auditor would describe the problem in the RSI section of its report. The opinion on the basic statements would stay the same, because they show the right amount.",
+          "text": "Honeycomb & Hollow LLP audits Grizzly City. It is working on the schedule of employer contributions.\n\n1. **Inquiry.** It asks the finance director how the figures were gathered and whether the method changed from last year.\n2. **Comparison.** The schedule shows $950,000 of employer contributions for Year 2. The audited records show $900,000.\n3. **Follow-up.** The auditor raises the $50,000 difference. The finance director finds that employee contributions were included by mistake, and the city corrects the schedule.\n4. **Reporting.** The RSI section of the report describes the limited procedures and says that no opinion is expressed.\n\n**Change one fact.** The city refuses to correct the schedule. The auditor now describes the departure in the RSI section. The opinion on the basic financial statements stays **unmodified**, because they show the right $900,000. If the $50,000 error were in the pension note, the result could be different. Notes are part of the basic statements, so a material error there would affect the opinion.",
           "followups": [
-            "What if management will not answer the inquiries?",
-            "Which pages of the report does the auditor only read?",
-            "Is MD&A given the same treatment?"
+            "What if the city left the schedule out entirely?",
+            "Which parts of the report does the auditor only read?",
+            "Does MD&A get the same procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters.v2",
+          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters.v3",
           "preset": "card-matters",
-          "text": "Some of RSI cannot be audited in the way a bank balance can. A bridge's condition rating or a trend from eight years ago rests on judgments and old records. Demanding a full opinion would cost taxpayers a great deal, and might still leave doubts.\n\nThe limited look still catches a good deal. A schedule that contradicts the audited figures will be noticed. What it will not catch is an error that fits neatly with everything else, so a bond buyer who treats a pension trend as audited is taking a risk. The report says \"no opinion\" to warn them.",
+          "text": "Some of RSI cannot be audited in the way a bank balance can. A bridge's condition rating, or a contribution made nine years ago, rests on judgments and old records. A full opinion would cost taxpayers a great deal and might still leave doubts. Leaving the schedules unchecked would let plain errors through. Limited procedures are the middle course, and a reader should know what they can and cannot find.\n\n**What they can find.** A schedule that contradicts the audited figures, or one that leaves out a required year.\n\n**What they can miss.** An error that fits neatly with everything else. Suppose Polar City's schedule reports the actuarially determined contribution as $1,500,000 when the actuary's report said $2,500,000. The city paid $1,500,000, and that matches the audited records. The schedule shows no deficiency. Unless the auditor's inquiries reach the actuary's report, nothing looks wrong.\n\nA bond buyer who takes the schedule as audited believes that the city is keeping up with its pensions. In fact it is $1,000,000 behind for the year, and the liability will grow. The investor lends too cheaply, and retirees depend on a plan that is weaker than it appears.\n\nThe words \"no opinion\" in the report are there to prevent that. They tell the reader to ask a few questions before relying on the figure.",
           "followups": [
             "Why does GASB require RSI at all?",
             "What is other supplementary information?",
-            "What happens if required RSI is missing?"
+            "Which two contributions figures does the schedule compare?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "bar-required-supplementary-information.limited-procedures-on-rsi.card-plain": 1,
-        "bar-required-supplementary-information.limited-procedures-on-rsi.card-example": 1,
-        "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters": 2
+        "bar-required-supplementary-information.limited-procedures-on-rsi.card-example": 2,
+        "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters": 3,
+        "bar-required-supplementary-information.limited-procedures-on-rsi.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "fe5a07dba8d6",
       "answers": [
         {
-          "id": "bar-required-supplementary-information.pension-schedules.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The first schedule shows how far behind the city is on its pensions, and what moved that figure each year. The second shows whether the city has been putting in what its actuary told it to.\n\nTogether they tell you whether the hole is getting deeper and whether the city is at fault. A hole can grow because investments did badly, although the city paid every dollar. Or it can grow because the city kept paying less than it should.\n\nOne year could be luck. Ten years are a pattern, which is why the schedules run that long.",
+          "id": "bar-required-supplementary-information.pension-schedules.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The net pension liability on the statement of net position is one number on one date. The two schedules explain how it got there and whether the employer is doing its part.\n\n**Schedule 1: changes in the net pension liability.** It rolls forward two amounts each year. The total pension liability grows with service cost and interest and falls with benefit payments. The plan's fiduciary net position grows with contributions and investment income and falls with benefit payments. The difference is the net pension liability. The related ratios include the plan's net position as a percentage of the total liability and the net liability as a percentage of covered payroll.\n\n**Schedule 2: employer contributions.** It compares what the employer should have contributed with what it did, and shows the deficiency or excess. Contributions withheld from employees' pay are not included.\n\n**Two different dates.** The first schedule is measured as of the plan's **measurement date**, which may be up to a year before year-end. The second is measured as of the employer's **fiscal year-end**.\n\n**Ten years, built up over time.** A government that has just adopted the standard shows the years it has and adds one each year. It does not go back and restate earlier years for new assumptions or benefit terms. The notes to RSI explain changes that affect the trend.\n\n**The trap.** An employer in a cost-sharing plan has a different first schedule, showing its proportionate share. The discount rate sensitivity belongs in the notes to the statements, not in RSI.",
           "followups": [
-            "What related ratios does the first schedule show?",
-            "How do a cost-sharing employer's schedules differ?",
-            "What if a government does not have ten years of data?"
+            "Why do benefit payments reduce both the liability and plan assets?",
+            "What does a cost-sharing employer present instead?",
+            "Do OPEB plans have similar schedules?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.pension-schedules.card-example.v1",
+          "id": "bar-required-supplementary-information.pension-schedules.card-example.v2",
           "preset": "card-example",
-          "text": "In Kodiak City's schedules, two years stand out.\n\n**Changes in the net pension liability.** It rose from $10,000,000 to $13,000,000 in Year 2, mostly because the plan's investments lost money. In Year 3 it rose to $14,500,000, although investments did well.\n\n**Employer contributions.** In Year 2 the city paid the full $1,600,000 that its actuary called for. In Year 3 it paid $900,000 of $1,900,000, a deficiency of $1,000,000.\n\nThe first schedule shows that the hole got deeper in both years. Only with the second can you see that the markets caused much of it in Year 2, and that the city's own choice added to it in Year 3.",
+          "text": "In Kodiak City's schedules, two years stand out.\n\n| | Year 2 | Year 3 |\n|---|---:|---:|\n| Net pension liability, beginning | $10,000,000 | $13,000,000 |\n| Net pension liability, ending | $13,000,000 | $14,500,000 |\n| Actuarially determined contribution | $1,600,000 | $1,900,000 |\n| Employer contribution | $1,600,000 | $900,000 |\n| Deficiency | $0 | $1,000,000 |\n\nThe first schedule shows that the liability grew by $3,000,000 in Year 2 and by $1,500,000 in Year 3. Its details show poor investment results in Year 2 and good ones in Year 3.\n\nOnly the second schedule shows why Year 3 is more troubling. In Year 2 the city paid everything its actuary called for, and the markets caused the increase. In Year 3 the city held back $1,000,000 by its own choice.\n\n**Change one fact.** Kodiak pays the full $1,900,000 in Year 3. The deficiency is zero, plan assets are $1,000,000 higher, and the ending liability is about $13,500,000. The smaller increase that remains comes from the plan itself, not from the city's budget.",
           "followups": [
-            "How is the contribution deficiency computed?",
-            "Do employee contributions appear in either schedule?",
-            "What does a percentage of covered payroll tell me?"
+            "What are the related ratios in the first schedule?",
+            "Would employee contributions appear in either schedule?",
+            "What would the notes to RSI say about Year 2?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.pension-schedules.card-matters.v1",
+          "id": "bar-required-supplementary-information.pension-schedules.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skipping a pension payment is the easiest way to balance a city's budget. Nobody's street goes unplowed this year. The bill, with lost investment earnings added, falls on people who may not live there yet, or on retirees if the plan runs dry.\n\nThe statement of net position shows the size of the debt on one day, but not how it came about. Ten years of required and actual contributions side by side make a habit of underpaying impossible to miss. Lenders look for it, because a city that will not keep its promise to its own workers may not keep its promise to them.",
+          "text": "Skipping a pension payment is the easiest way to balance a city's budget. Nobody's street goes unplowed this year. The bill, with lost investment earnings added, falls on people who may not live there yet, or on retirees if the plan runs short.\n\nSuppose Sloth City's council holds back $2,000,000 a year for five years to avoid a tax increase. The General Fund looks healthy, because money not sent to the plan stays in it. The statement of net position does show a larger liability, but a council member can blame it on the stock market, and one balance cannot prove otherwise.\n\nThe two schedules side by side can. The first separates investment results from everything else. The second shows five years in a row with a $2,000,000 deficiency. The habit is impossible to miss.\n\nLenders look for exactly this. A city that does not keep up with its promise to its own workers may struggle to keep its promise to bondholders, since both must come from the same taxes. If the city sells bonds, it may have to pay a higher interest rate. Taxpayers then pay twice: once for the missed contributions and again for the damage to the city's credit.",
           "followups": [
             "Which date is each schedule measured at?",
-            "What goes in the notes to these schedules?",
-            "What does the plan itself report as RSI?"
+            "What does the net liability's share of covered payroll show?",
+            "What goes in the notes to these schedules?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-required-supplementary-information.pension-schedules.card-plain": 1,
-        "bar-required-supplementary-information.pension-schedules.card-example": 1,
-        "bar-required-supplementary-information.pension-schedules.card-matters": 1
+        "bar-required-supplementary-information.pension-schedules.card-example": 2,
+        "bar-required-supplementary-information.pension-schedules.card-matters": 2,
+        "bar-required-supplementary-information.pension-schedules.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "d2ea88ba4f45",
       "answers": [
         {
-          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The actuary worked out what the city should put in this year: $1,800,000. It put in $1,500,000, so it is $300,000 behind.\n\nThe $400,000 from employees came out of their own paychecks. It does help the plan, but it is not the city keeping its side of the bargain. If two roommates owe rent, one paying in full does not mean that the other has paid.\n\nThe actuary's figure is already the city's share alone, so the only thing to compare it with is what the city paid.",
+          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The schedule asks one question: did the employer pay what its funding policy called for? The actuary worked out that the city should put in $1,800,000 this year. It put in $1,500,000, so it is $300,000 behind.\n\n**Why the employees' money is left out.** The $400,000 came out of their own pay. It helps the plan, and it appears in the other pension schedule as an addition to plan net position. But it is not the city keeping its side of the bargain. If two roommates owe rent, one paying in full does not mean that the other has paid. The actuary's figure is the **employer's** contribution, so the only fair comparison is with what the employer paid.\n\n**What the schedule shows for each year.** The actuarially determined contribution, the actual employer contribution, the deficiency or excess, covered payroll, and contributions as a percentage of covered payroll. It covers ten years and is measured as of the employer's fiscal year-end.\n\n**When there is no actuarial amount.** If contributions are set by statute or contract, the required amount takes the place of the actuarial one, and the comparison works in the same way.\n\n**Direction.** A positive result is a deficiency. If the city had paid $2,000,000, the same subtraction would give -$200,000, an excess, shown in the same column.\n\nA deficiency is not itself a separate liability in the statements. Its effect is in the net pension liability, which is larger because the plan holds less.",
           "followups": [
-            "What if the city had paid $2,000,000?",
-            "How does the plan make up a shortfall?",
-            "Who calculates the required contribution?"
+            "Where are the actuary's assumptions described?",
+            "What is covered payroll used for?",
+            "How would a cost-sharing employer fill in this schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-steps.v1",
+          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Take the actuarially determined contribution:** $1,800,000. It is what the employer should pay for the year.\n2. **Pick out what the employer paid:** $1,500,000. Leave out the $400,000, since it came from employees' pay.\n3. **Subtract:** $1,800,000 - $1,500,000 = **$300,000 deficiency**.\n\nThe tempting slip is to add both contributions: $1,500,000 + $400,000 = $1,900,000. That is more than $1,800,000, so the schedule would show an excess of $100,000. A city that fell short would seem to have paid more than it needed to.\n\nIf covered payroll were given, the last column would divide the $1,500,000 by it.",
+          "text": "1. **Take the actuarially determined contribution:** $1,800,000. This is what the actuary calculates the employer should pay for the year.\n2. **Pick out what the employer paid:** $1,500,000. Leave out the $400,000, because it was withheld from employees' pay and the schedule counts only the employer's contributions.\n3. **Subtract the payment from the requirement:** $1,800,000 - $1,500,000 = **$300,000 deficiency**.\n4. **Check the direction.** The city paid less than the requirement, so the result is a deficiency. The city covered $1,500,000 ÷ $1,800,000, or about 83%, of what was called for.\n\nThe usual mistake is to add both contributions: $1,500,000 + $400,000 = $1,900,000. That is more than $1,800,000, so the schedule would show an excess of $100,000. A city that fell short would seem to have paid more than it needed to.\n\nSubtracting the employees' share from the requirement first is the same mistake in another form: $1,800,000 - $400,000 = $1,400,000, which also makes the city look $100,000 ahead.",
           "followups": [
-            "What would covered payroll of $12,000,000 give?",
-            "What if contributions are set by law instead?",
-            "Is an excess shown in the same column?"
+            "What if covered payroll were $12,000,000?",
+            "What if the city had paid exactly $1,800,000?",
+            "What if state law required a contribution of $1,600,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-matters.v1",
+          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Counting the employees' money would turn a $300,000 shortfall into a $100,000 surplus. Council members would believe that the city was ahead on its pensions, and might cut the payment next year. The workers, who paid their full share, would be covering for an employer that did not.\n\nA shortfall does not go away. The $300,000 is missing from the plan's investments, so it earns nothing, and the actuary will ask for more in later years to make up for it. Future taxpayers pay that, for work that was done for today's residents.",
+          "text": "This one line decides whether a council believes it is ahead or behind on a promise that runs for decades.\n\nSuppose Koala City's finance office counts the employees' $400,000 with the city's $1,500,000. The schedule shows a $100,000 excess instead of a $300,000 deficiency. Council members, thinking that the city has overpaid, cut next year's contribution by $100,000. The true shortfall for that year may then be $400,000 or more, and it is hidden in the same way.\n\nA shortfall does not go away. The missing $300,000 is not invested, so it earns nothing for the plan. At a 7% return, it would have grown to about $590,000 in ten years. The actuary will ask for larger contributions later to make up for it, and future taxpayers will pay them for work done for today's residents.\n\nThe employees are hurt in a particular way. They paid their full share, and the schedule used their money to cover for an employer that did not. A union bargaining over wages, or a lender studying the city's credit, would read the schedule and draw the wrong conclusion about who kept their word.",
           "followups": [
             "What does a deficiency do to the net pension liability?",
-            "For how many years is this schedule shown?",
-            "Where are the actuary's assumptions described?"
+            "For how many years is this comparison shown?",
+            "Does the auditor give an opinion on this schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-required-supplementary-information.contribution-deficiency-computation.card-plain": 1,
-        "bar-required-supplementary-information.contribution-deficiency-computation.card-steps": 1,
-        "bar-required-supplementary-information.contribution-deficiency-computation.card-matters": 1
+        "bar-required-supplementary-information.contribution-deficiency-computation.card-steps": 2,
+        "bar-required-supplementary-information.contribution-deficiency-computation.card-matters": 2,
+        "bar-required-supplementary-information.contribution-deficiency-computation.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "8530dd7d3e07",
       "answers": [
         {
-          "id": "bar-required-supplementary-information.opeb-first-schedule.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Many cities promise to help pay for their retirees' health care. Some save for it in a locked account, called a trust, that can be used for nothing else. Many simply pay the bills as they come.\n\nIf there are savings, what matters is the promise less the savings: the net liability. If there are none, there is nothing to take off, so the city shows the whole promise: the total liability.\n\nMoney that the city just hopes to use for this, sitting in its ordinary accounts, does not count as savings. It could be spent on anything tomorrow.",
+          "id": "bar-required-supplementary-information.opeb-first-schedule.card-detail.v1",
+          "preset": "card-detail",
+          "text": "OPEB is mainly retiree health care. Every employer that promises it has a **total** OPEB liability: the present value of the benefits earned so far. Whether anything may be subtracted depends on where the savings are kept.\n\n**With a qualifying trust,** plan assets are set against the promise. The liability reported, and the one the schedule follows, is the **net** OPEB liability: total liability less the plan's fiduciary net position. The schedule rolls forward both parts.\n\n**Without one,** there are no plan assets in the accounting sense, so the schedule follows the total liability alone.\n\n**What makes a trust qualify.** All three are needed:\n\n1. Contributions are irrevocable, so the employer cannot take the money back.\n2. The assets are dedicated to paying benefits under the plan.\n3. The assets are legally protected from creditors of the employer, the plan administrator, and the members.\n\nMoney the city has set aside in its own accounts fails these tests, however firm its intentions are.\n\n**Other differences that follow.**\n\n- The non-trust schedule carries a note that no assets are accumulated in a qualifying trust.\n- Its ratio is the total liability as a percentage of covered-employee payroll.\n- With no trust, there is no schedule of employer contributions. With a trust, there is one if a contribution is set by an actuary, a statute, or a contract.\n\nA common wrong answer is that a pay-as-you-go government has no OPEB schedule. It has one, for the total liability.",
           "followups": [
-            "What makes a trust qualify?",
-            "Is a contribution schedule needed without a trust?",
-            "What extra note does the non-trust schedule carry?"
+            "Where are health care cost trend effects disclosed?",
+            "What does \"pay-as-you-go\" mean for the General Fund?",
+            "Is the ten-year schedule restated for new assumptions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.opeb-first-schedule.card-example.v1",
+          "id": "bar-required-supplementary-information.opeb-first-schedule.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City and Polar City each owe retiree health benefits worth $20,000,000.\n\nBear City has $6,000,000 in a qualifying trust. Its schedule follows the **net** OPEB liability: $20,000,000 - $6,000,000 = $14,000,000.\n\nPolar City has set aside $6,000,000 too, but in its General Fund, where the council could redirect it at any meeting. Its schedule follows the **total** OPEB liability, all $20,000,000, with a note that no assets are accumulated in a qualifying trust.\n\nThe two cities have saved the same amount. Only one of them has put it where retirees can count on it.",
+          "text": "Bear City and Polar City each owe retiree health benefits worth $20,000,000, and each has put $6,000,000 aside.\n\n**Bear City** has its $6,000,000 in a qualifying trust. Its schedule follows the **net** OPEB liability: $20,000,000 - $6,000,000 = $14,000,000.\n\n**Polar City** has its $6,000,000 in the General Fund, where the council could redirect it at any meeting. Its schedule follows the **total** OPEB liability, all $20,000,000, with a note that no assets are accumulated in a qualifying trust. The $6,000,000 is still a General Fund asset. It is simply not a plan asset.\n\nThe two cities have saved the same amount, yet the liabilities they report differ by $6,000,000.\n\n**Change one fact.** Polar City moves its $6,000,000 into a trust that is irrevocable, dedicated to the benefits, and protected from creditors. It now reports a net OPEB liability of $14,000,000, and its schedule follows the net amount from then on. The promise to retirees has not changed. The city has given up the power to spend the money on anything else.",
           "followups": [
-            "What if Polar City moved the money into a trust?",
-            "Which covered payroll figure does each schedule use?",
-            "Where does Polar City report its $6,000,000?"
+            "What if the trust's assets could be reached by creditors?",
+            "Would Polar City then need a contribution schedule?",
+            "What ratio does each city's schedule show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.opeb-first-schedule.card-matters.v1",
+          "id": "bar-required-supplementary-information.opeb-first-schedule.card-matters.v2",
           "preset": "card-matters",
-          "text": "If a city without a trust could subtract money it merely meant to use, its debt to retirees would look smaller than it is. In a bad year the council would spend that money on something else, and retirees would discover that the savings behind their health coverage had never been theirs.\n\nThe word \"total\" is a signal to anyone reading the schedule. It says that this city is paying as it goes, and that every dollar of future benefits must come from future budgets. A lender comparing two cities can see at a glance which of them has begun to save.",
+          "text": "The size of a promise matters less to a retiree than whether money stands behind it. The choice between \"net\" and \"total\" tells a reader which case this is.\n\nSuppose Grizzly City owes $30,000,000 of retiree health benefits and has $10,000,000 in a reserve that its council can spend. If the city were allowed to subtract the reserve, its liability would appear as $20,000,000. Lenders would rate it as a city that had funded a third of its promise.\n\nThen a recession cuts tax revenue. The council uses the reserve to keep the fire stations open, as it is entitled to do. The liability jumps to $30,000,000 with no change in the benefits. Retirees find that the savings behind their coverage were never theirs, and the city may cut the benefits or raise taxes at the worst moment.\n\nRequiring the total avoids this. It says from the start that every dollar of these benefits must come from future budgets. A lender comparing Grizzly with a city that has a real trust sees the difference at a glance.\n\nIt also gives governments a reason to act. The only way to report a lower liability for money saved is to put the money where it cannot be taken back.",
           "followups": [
-            "What ratio goes with the total OPEB liability?",
-            "How do changes in health care costs get disclosed?",
-            "Is the OPEB liability on the statement of net position?"
+            "What are the conditions for a qualifying trust?",
+            "How is the OPEB liability tested for discount rate changes?",
+            "Does the auditor give an opinion on this schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-required-supplementary-information.opeb-first-schedule.card-plain": 1,
-        "bar-required-supplementary-information.opeb-first-schedule.card-example": 1,
-        "bar-required-supplementary-information.opeb-first-schedule.card-matters": 1
+        "bar-required-supplementary-information.opeb-first-schedule.card-example": 2,
+        "bar-required-supplementary-information.opeb-first-schedule.card-matters": 2,
+        "bar-required-supplementary-information.opeb-first-schedule.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "ca4f60e218f6",
       "answers": [
         {
-          "id": "bar-required-supplementary-information.modified-approach-schedules.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A city may choose not to depreciate its roads if it promises to keep them in good repair. It is a bit like telling a landlord, \"Don't charge me for wear, I will look after the place.\" The landlord would want to see proof.\n\nThese two schedules are the proof. One shows the roads' grades from the last three inspections. The other shows, for five years, what the city said it would need to spend on upkeep and what it really spent.\n\nA city that simply depreciates its roads made no such promise, so it owes no proof.",
+          "id": "bar-required-supplementary-information.modified-approach-schedules.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A government may choose not to depreciate an infrastructure network, such as its roads, if it promises to keep the network at a set condition. The two schedules are the evidence that it is keeping the promise. One shows results, and the other shows effort.\n\n**Assessed condition: three assessments.** The schedule gives the results of the three most recent **complete** assessments and their dates. Assessments must be performed at least every three years, so three of them can cover about six years.\n\n**Preservation costs: five periods.** For each of the past five years, it compares what the government estimated it would need to spend with what it actually expensed. A shortfall in spending often comes before a fall in condition.\n\n**What goes with them.** The basis for the measurement and the scale used, the condition level the government intends to maintain, and factors that significantly affect the trends. Without the scale, a rating of 71 would mean nothing.\n\n**Each network separately.** A government that uses the approach for both roads and bridges presents the two schedules for each. A network that is depreciated needs neither.\n\n**If the promise is not kept.** When the requirements are no longer met, the government begins to depreciate the network. It does so prospectively, as a change in accounting estimate, with no restatement of earlier years.\n\nThe numbers are the usual trap. Choices swap the three and the five, or offer the ten years that belong to pension and OPEB schedules.",
+          "followups": [
+            "How are preservation costs treated, as expense or as assets?",
+            "Who sets the condition level?",
+            "Which government assets can use the modified approach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-required-supplementary-information.modified-approach-schedules.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly City uses the modified approach for its bridges and has set 70 out of 100 as the lowest average rating it will accept. Its RSI for Year 7 shows:\n\n| Assessment | Rating |\n|---|---:|\n| Year 7 | 71 |\n| Year 4 | 75 |\n| Year 1 | 78 |\n\nFor preservation costs, Year 7 shows an estimate of $2,000,000 and actual spending of $1,400,000. Years 3 to 6 are shown in the same way.\n\nThe bridges still meet the target. But the rating has dropped at each assessment, and the city spent $2,000,000 - $1,400,000 = $600,000 less than it said it needed. A reader can see where this is heading.\n\n**Change one fact.** The Year 7 rating is 66. The bridges are below the level the city promised, so it can no longer use the modified approach. It begins to depreciate the bridges prospectively. Years 1 to 6 are not restated, and the two schedules are no longer required for the bridges once the city stops using the approach.",
+          "followups": [
+            "When is the next assessment due after Year 7?",
+            "What else must accompany these two schedules?",
+            "Would Grizzly's roads need schedules of their own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-required-supplementary-information.modified-approach-schedules.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Depreciation is the signal that an asset is wearing out. The modified approach turns that signal off, so something else has to warn readers when a road network is falling apart.\n\nSuppose Bear City would report $5,000,000 of depreciation a year on its roads. Under the modified approach, it reports what it spends on preservation instead. In a tight year, the council cuts that spending from $5,000,000 to $2,000,000. The government-wide statements **improve** by $3,000,000. The roads are getting worse, and the numbers say that the city is doing better.\n\nIf nobody outside sees this, the council has every reason to do it again. Small cracks that could have been sealed become roads that must be rebuilt. Drivers pay for damaged cars, and taxpayers ten years later pay several times what the skipped repairs would have cost.\n\nThe schedules break the pattern. A $3,000,000 gap between estimated and actual spending appears in the first year, before the roads show it. The next condition assessment shows the result. Residents, lenders, and council members can then object while repairs are still cheap.\n\nThese figures are RSI, so they are not covered by the audit opinion. A reader who relies on the ratings should look at who performed the assessment and how.",
           "followups": [
             "How often must the condition be assessed?",
-            "What happens if the roads fall below the promised level?",
-            "How are preservation costs recorded?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-required-supplementary-information.modified-approach-schedules.card-example.v1",
-          "preset": "card-example",
-          "text": "Grizzly City uses the modified approach for its bridges and has promised to keep the average rating at 70 or above, out of 100. Its RSI shows:\n\n- **Assessed condition:** 78 in Year 1, 75 in Year 4, 71 in Year 7\n- **Preservation costs, Year 7:** estimated $2,000,000, actual $1,400,000, with the four years before it shown in the same way\n\nThe bridges still pass. But the two schedules together show where things are going: the rating is sliding, and the city spent $600,000 less than it said it needed. If the next rating is below 70, the city must begin to depreciate the bridges.",
-          "followups": [
-            "Is the change to depreciation retroactive?",
-            "What else must be disclosed with these schedules?",
-            "Would the city's roads need separate schedules?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-required-supplementary-information.modified-approach-schedules.card-matters.v2",
-          "preset": "card-matters",
-          "text": "The modified approach skips depreciation, so nothing in the statements would show that a road network was falling apart. A city could skip repairs for years, report better results because of it, and leave drivers with potholes and future taxpayers with a bill to rebuild from the ground up.\n\nThe schedules close that gap. A drop in the condition ratings, or spending that is always below the estimate, is the only early warning that readers get. If the network falls below the condition the city promised, the city must start depreciating it, and the cost of wear comes back into its results.",
-          "followups": [
-            "Which assets can use the modified approach?",
-            "Who sets the condition level to be maintained?",
-            "Does the auditor check the condition ratings?"
+            "What limited work does the auditor do on these schedules?",
+            "How does a city return to depreciating its roads?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "bar-required-supplementary-information.modified-approach-schedules.card-plain": 1,
-        "bar-required-supplementary-information.modified-approach-schedules.card-example": 1,
-        "bar-required-supplementary-information.modified-approach-schedules.card-matters": 2
+        "bar-required-supplementary-information.modified-approach-schedules.card-example": 2,
+        "bar-required-supplementary-information.modified-approach-schedules.card-matters": 3,
+        "bar-required-supplementary-information.modified-approach-schedules.card-detail": 1
       }
     }
   ]

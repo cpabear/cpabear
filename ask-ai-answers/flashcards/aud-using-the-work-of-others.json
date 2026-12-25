@@ -6,46 +6,47 @@
       "hash": "8e98ac68839a",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company's internal auditors can help the outside auditor in two ways, and the difference is who is giving the instructions.\n\nIn the first, the internal auditors have already finished a project for their own bosses, and the outside auditor reads and tests it to see if it is good enough to use. It is like borrowing a classmate's notes.\n\nIn the second, an internal auditor joins the outside auditor's work for a while and does what the outside auditor assigns: \"Count these items, then show me.\" The outside auditor plans it, watches over it, and checks it, as with any junior on the team.",
+          "id": "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is who planned the work and who was in charge while it was done. When the external auditor uses internal audit's work, that work already exists. The function planned it, supervised it, and reviewed it for its own purposes. With direct assistance, the external auditor plans the procedure, assigns it, watches over it, and reviews the result.\n\nThat difference decides the safeguards:\n\n| | Using the work | Direct assistance |\n|---|---|---|\n| **What is evaluated** | The function as a whole: objectivity, competence, and a systematic and disciplined approach | Each internal auditor's objectivity and competence |\n| **What is done to the work** | Procedures on it, including reperforming some of it | Direction, supervision, and review, as for any team member |\n| **In writing first** | None are specific to it | The entity acknowledges that the internal auditors may follow the auditor's instructions and that it will not intervene |\n\nDirect assistance also has a list of barred work, such as procedures that involve significant judgments.\n\nTwo points hold for both. The external auditor makes all significant judgments, and it keeps sole responsibility for the opinion. Help from internal audit changes who does some of the work, never who answers for it.\n\nOn the exam, look for the time and the boss. \"Tests completed earlier in the year under the internal audit plan\" points to using the work. \"Assigned by the audit senior\" points to direct assistance.",
           "followups": [
-            "Can the auditor use both approaches in one audit?",
-            "What agreements does direct assistance require?",
-            "Does either approach reduce the auditor's responsibility?"
+            "What work may internal auditors not do as direct assistance?",
+            "What makes an internal audit function objective?",
+            "Do PCAOB standards permit direct assistance too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-example.v1",
+          "id": "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-example.v2",
           "preset": "card-example",
-          "text": "In the spring, Panda Industries' internal audit department tested 60 purchase approvals for its own annual plan. In November, the external auditor reads those workpapers, reperforms 10 of the 60 tests, and relies on the results. That is **using the work**.\n\nIn January, the external auditor needs people to attend inventory counts at six warehouses. Two of Panda's internal auditors help. They follow the external auditor's written count procedures, report to the external auditor's senior, and have their count sheets reviewed. That is **direct assistance**: the work did not exist until the external auditor asked for it.",
+          "text": "Panda Industries has a strong internal audit department, and Honeycomb & Hollow LLP uses it in both ways.\n\n1. **Using the work.** In the spring, internal audit tested 60 purchase approvals for its own annual plan. In November, Honeycomb evaluates the function, reads the workpapers, and reperforms 10 of the 60 tests. The results agree, so it relies on the work.\n2. **Direct assistance.** In January, Honeycomb needs more people for inventory counts at six warehouses. Two internal auditors help. They follow Honeycomb's written count procedures, take instructions from its senior, and hand in count sheets for review. This work did not exist until Honeycomb asked for it.\n\n**Change one fact.** Suppose that the two internal auditors had counted the same warehouses in October for internal audit's own project. Honeycomb did not direct that work, so it would now be **using the work** of the function. Instead of supervising the counts, Honeycomb would perform procedures on them, including reperforming some, and ask whether October counts suit a December 31 audit.",
           "followups": [
-            "Why reperform 10 of the 60 tests?",
-            "What must Panda agree to in writing?",
-            "Which tasks could the internal auditors not be given?"
+            "What must Panda agree to in writing for the counts?",
+            "What if one internal auditor used to manage a warehouse?",
+            "What does the audit file record about the approval tests?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-matters.v1",
+          "id": "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-matters.v2",
           "preset": "card-matters",
-          "text": "The safeguards differ, so mixing the two up leaves a gap. Work that is already finished was planned for management's purposes, perhaps with a different scope or period, so the external auditor has to test whether it fits the audit. Work done as direct assistance fits by design, but it is being done by the client's own employees, who may be asked by their employer to go easy.\n\nAn external auditor who hands out tasks and then files the results unreviewed has, in effect, let the company audit itself. The bank reading the report believes that someone independent looked.",
+          "text": "Each approach has its own weak spot, so using the safeguards of one for the other leaves a gap.\n\n- **Finished work** was planned for management's purposes. It may cover the wrong period, a different scope, or too few items.\n- **Assigned work** fits the audit by design, but the people doing it are paid by the client and may be asked to go easy.\n\nSuppose that Sloth Bear Co.'s internal auditors confirm receivables as direct assistance. The external auditor treats their file as finished work from a trusted department and skips the supervision and the detailed review. One internal auditor was told by the sales director not to press a customer who disputes a $700,000 balance. The disputed balance is noted only as \"no reply\".\n\nNobody on the audit team asks about it. Receivables and income stay overstated, and a bank lends against a balance that will not be collected. The external auditor signed alone, so it answers for the error.\n\nSupervision would have caught the problem at two points. The client's written acknowledgment says that it will not intervene, so pressure on the internal auditor would have broken it, and a close supervisor would have heard about it. A review of the file would have raised the question of what was done after \"no reply\".",
           "followups": [
-            "What if management interferes with an internal auditor's work?",
-            "How does the auditor supervise internal auditors?",
-            "Do PCAOB standards also allow direct assistance?"
+            "Can using internal audit reduce the auditor's responsibility?",
+            "What if management interferes with an internal auditor?",
+            "Which higher-risk work is barred from direct assistance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-plain": 1,
-        "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-example": 1,
-        "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-matters": 1
+        "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-example": 2,
+        "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-matters": 2,
+        "aud-using-the-work-of-others.using-work-vs-direct-assistance.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "f22b9aa771d0",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Before leaning on someone else's work, you would want to know three things: are they free to tell the truth, do they know what they are doing, and do they work carefully?\n\nThose are the three tests here. Internal auditors who report to the audit committee can speak freely. Those who report to the controller they are checking may not. Training and experience show whether they can do the job. Written programs, supervision, and review show whether they do it the same careful way each time.\n\nA brilliant record on two of the three does not make up for failing the third.",
+          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The external auditor must be satisfied that internal audit is free to report what it finds, able to find it, and careful in how it works. Each test guards against a different failure.\n\n1. **Objectivity** asks whether the function is free from pressure. Look at its organizational status and policies. Reporting to the audit committee supports objectivity. Reporting to a manager whose area it tests weakens it, and so does running operations, because the function would be checking its own work.\n2. **Competence** asks whether its people can do the job. Look at education, certifications such as the CIA, experience, and training.\n3. **A systematic and disciplined approach** asks whether the work is done to a standard every time. Look for documented audit programs, supervision, review, and quality control.\n\nThe tests are separate thresholds, not scores to be averaged. Excellent people with neat files cannot make up for a function that is not objective. When any one of the three is lacking, the function's work cannot be used at all, not even for routine areas.\n\nPassing is only the start. The degree of objectivity and competence then affects **how much** of the work can be used: the weaker they are, the more the external auditor does directly.\n\nThe third test is easy to forget on the exam. It is also what separates an internal audit function from other employees who happen to check things. A credit manager who reviews accounts now and then may be honest and skilled, but has no audit program, supervision, or quality control.",
           "followups": [
-            "What supports an internal audit function's objectivity?",
-            "What does a systematic approach look like in practice?",
-            "Who should the head of internal audit report to?"
+            "What must be done to the work before relying on it?",
+            "How does AS 2201 treat work by other company personnel?",
+            "What does the audit documentation record about the evaluation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-example.v1",
+          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a private company, has an internal audit department of four, all experienced and two of them Certified Internal Auditors. Their files are neat: written programs, signed reviews, clear conclusions. Competence and approach look strong.\n\nThen the external auditor learns that the department also runs the company's payroll and that its head reports to the chief financial officer, who sets the head's bonus. **Objectivity** is not adequately supported, because the department would be checking its own work and its boss's.\n\nThe external auditor uses none of its work and tests the controls directly, whatever the certificates on the wall say.",
+          "text": "Grizzly Inc., a private company, has an internal audit department of four. The external auditor would like to use its tests of controls over purchases and takes the three questions in order.\n\n1. **Competence.** All four are experienced, and two are Certified Internal Auditors. This looks strong.\n2. **Systematic and disciplined approach.** The files have written programs, signed reviews, and clear conclusions. This looks strong too.\n3. **Objectivity.** The head of the department reports to the chief financial officer, who also sets the head's bonus. The department also processes the company's vendor payments. It has operating duties and reports to someone whose area it tests, so objectivity is **not** adequately supported.\n\nThe external auditor cannot use the department's work and tests the purchase controls itself.\n\n**Change one fact.** At the start of the year, the department stopped processing payments and began reporting to the audit committee, which now sets the head's pay. Objectivity is supported, so all three tests are met and the work can be considered. The external auditor still performs procedures on it, including reperforming some.",
           "followups": [
-            "Could the function be used for areas other than payroll?",
-            "What change would fix the objectivity problem?",
-            "Does the same rule apply in an issuer's audit?"
+            "Which parts of the work would the auditor still do directly?",
+            "Could these internal auditors give direct assistance instead?",
+            "How would the evaluation differ in an integrated audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-matters.v2",
+          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-matters.v3",
           "preset": "card-matters",
-          "text": "It is tempting to accept internal audit's work because it saves hours. But if internal auditors report to those they check, embarrassing findings may be missing. Relying on that file could cut testing, miss a failed control, and leave lenders with a clean opinion on wrong numbers.",
+          "text": "Internal audit's work can save many hours, so there is a real temptation to accept it because it exists. The evaluation makes sure that the hours are saved only where the work deserves trust.\n\nSuppose that Kodiak Co.'s internal audit head reports to the controller. In August the team finds that a clerk can both create vendors and approve payments. The controller calls it \"a minor point\" and has it taken out of the final report. The external auditor sees certified staff and tidy files, does not ask about reporting lines, and relies on a conclusion that the payment controls are effective.\n\n- **In the audit,** the external auditor assesses control risk as low and tests fewer payments.\n- **In the statements,** $500,000 paid to a vendor that does not exist is recorded as consulting expense. The theft goes unnoticed.\n- **For readers,** lenders see a clean opinion on a company that is being robbed.\n\nThe external auditor cannot pass the blame to internal audit, because using its work does not reduce the auditor's responsibility.\n\nOne question about whom the department reports to would have changed everything that followed. That is why objectivity is examined through status and policies, and not judged by how honest the people seem.",
           "followups": [
-            "What must the auditor document about the evaluation?",
-            "How is internal audit's work tested before use?",
-            "Who else's work can an integrated audit use?"
+            "What if objectivity is supported but not strongly?",
+            "What does direct assistance require of each internal auditor?",
+            "Which standard covers internal audit's work for a nonissuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.evaluating-internal-audit.card-plain": 1,
-        "aud-using-the-work-of-others.evaluating-internal-audit.card-example": 1,
-        "aud-using-the-work-of-others.evaluating-internal-audit.card-matters": 2
+        "aud-using-the-work-of-others.evaluating-internal-audit.card-example": 2,
+        "aud-using-the-work-of-others.evaluating-internal-audit.card-matters": 3,
+        "aud-using-the-work-of-others.evaluating-internal-audit.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "231932c5b592",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.external-auditor-does-more.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Using internal audit is not all or nothing. Think of a sliding scale. At one end sit routine tasks, such as checking whether 50 invoices were approved, where two careful people would reach the same answer. Good internal auditors can carry much of that.\n\nAt the other end sit questions such as whether a reserve for lawsuits is large enough, where the answer depends on whose judgment you trust. The external auditor moves toward doing the work alone as the question gets harder, the risk gets higher, or the internal auditors look less independent or less skilled. The truly important calls were never shareable.",
+          "id": "aud-using-the-work-of-others.external-auditor-does-more.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The external auditor does more of the work itself when an error would be easier to make, more harmful, or harder to trust others to catch. The four reasons fall into two pairs.\n\n**About the work:**\n\n- **More judgment.** Two careful people will agree on whether an invoice was approved. They may not agree on whether a reserve is large enough. The more an answer depends on judgment, the more it needs to be the external auditor's own.\n- **Higher assessed risk.** Where a material misstatement is more likely, the evidence must be more persuasive, and evidence the auditor obtains directly usually is.\n\n**About the function:**\n\n- **Less support for objectivity.** The less free internal auditors are from pressure, the less their conclusions can carry.\n- **Lower competence.** The less able they are, the more likely it is that they missed something.\n\nThis is a sliding scale, and it applies only after the function has passed the basic evaluation. If objectivity or competence is lacking altogether, the answer is not \"do more\". It is to use none of the function's work.\n\nAt the other end, the scale never reaches everything. Even with a superb function, the external auditor makes all significant judgments, such as assessing risks, setting materiality, and evaluating accounting estimates.\n\nThe same thinking runs through an integrated audit under AS 2201. As the risk associated with a control increases, the auditor does more of the work on that control.",
           "followups": [
-            "Which judgments always belong to the external auditor?",
-            "How weak can objectivity be before the work is unusable?",
-            "How does this work in an integrated audit?"
+            "What are the three things to evaluate about the function?",
+            "How does the auditor check work it decides to use?",
+            "Whose work besides internal audit's can AS 2201 allow?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.external-auditor-does-more.card-example.v1",
+          "id": "aud-using-the-work-of-others.external-auditor-does-more.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has a capable internal audit function that reports to the audit committee. The external auditor looks at two areas.\n\n- **Payroll disbursements:** thousands of similar payments, low risk, clear rules. The external auditor uses internal audit's tests and reperforms a few of them.\n- **The warranty reserve:** a $4,000,000 estimate that depends on predicting how many products will fail, and one that Kodiak got badly wrong last year. It involves more judgment and higher risk, so the external auditor does nearly all of the work directly.\n\nThe people in internal audit are the same in both cases. What changed is the work.",
+          "text": "Kodiak Co.'s internal audit function is capable and reports to the audit committee. The external auditor decides how much of its work to use in two areas.\n\n1. **Payroll payments.** There are thousands of similar payments, the rules are clear, and the assessed risk is low. The external auditor uses internal audit's tests and reperforms a few of them.\n2. **The warranty reserve.** This is a $4,000,000 estimate of how many products will fail, and last year's was badly wrong. It involves more judgment and higher risk, so the external auditor does nearly all of the work directly. The final judgment on whether the reserve is reasonable is its own in any case.\n\nThe internal auditors are the same people in both areas. The work is different.\n\n**Change one fact.** Half of the internal audit staff left in the summer, and their replacements have little training. Competence is now lower, though not lacking. The external auditor does more even in payroll: it tests additional payments itself and reperforms more of what the new staff did.",
           "followups": [
-            "What if the function's competence were lower?",
-            "Could internal audit gather data for the warranty reserve?",
-            "What does reperforming a few tests accomplish?"
+            "Could internal audit gather sales data for the warranty reserve?",
+            "What if the replacements had no audit experience at all?",
+            "What does the file say about internal audit's payroll tests?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.external-auditor-does-more.card-matters.v1",
+          "id": "aud-using-the-work-of-others.external-auditor-does-more.card-matters.v2",
           "preset": "card-matters",
-          "text": "The areas where help would save the most time, such as big estimates and high-risk balances, are also where a mistake does the most damage. An auditor who hands those over is relying on the client's employees to challenge the client's own optimism.\n\nIf the warranty reserve is $1,000,000 too low, profit is overstated by that much before tax, and an investor buys in at a price that assumes it is real. Matching the external auditor's own effort to judgment and risk puts independent eyes on the numbers most likely to be bent, and leaves routine checking to people who can do it well for less.",
+          "text": "Help from internal audit would save the most time in the hardest areas, and those are the areas where relying on it does the most harm. The four reasons push the external auditor's own effort toward the numbers most likely to be wrong.\n\nSuppose that Polar Inc.'s inventory includes $6,000,000 of last season's electronics. Whether it must be written down is a matter of judgment, and prices are falling. The external auditor uses internal audit's review, which concluded that no write-down was needed. The internal auditors had accepted the sales team's forecast because they had no reason to doubt colleagues they work with every day.\n\n- **What is wrong:** the goods can be sold for only $4,500,000 after selling costs, so inventory and pretax income are overstated by $6,000,000 - $4,500,000 = $1,500,000.\n- **Who is hurt:** a supplier extends credit, and an investor buys shares, on profits that vanish the next year.\n- **What the file shows:** plenty of hours on routine approvals, and almost none on the riskiest balance.\n\nUsed well, the rule saves money without losing protection. Internal audit handles repetitive work that it does well. The external auditor's more expensive hours go where an independent opinion is what readers need.",
           "followups": [
-            "How does assessed risk change the mix of work?",
-            "What supports a function's objectivity more strongly?",
-            "Does the audit file show who did which work?"
+            "Which tasks are barred even with close supervision?",
+            "Is the auditor less responsible for areas tested by others?",
+            "What supports a function's objectivity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.external-auditor-does-more.card-plain": 1,
-        "aud-using-the-work-of-others.external-auditor-does-more.card-example": 1,
-        "aud-using-the-work-of-others.external-auditor-does-more.card-matters": 1
+        "aud-using-the-work-of-others.external-auditor-does-more.card-example": 2,
+        "aud-using-the-work-of-others.external-auditor-does-more.card-matters": 2,
+        "aud-using-the-work-of-others.external-auditor-does-more.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "fcab9f5be6ab",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.testing-internal-audit-work.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Knowing that a cook is trained and honest does not tell you how tonight's soup turned out. You still have to taste it.\n\nThe external auditor has already decided that the internal auditors are objective, competent, and careful. That is a judgment about people. This step is about one particular piece of work: did it cover the right period, did they pick proper samples, and does the conclusion follow from what they found? The auditor reads the files and also redoes some of the tests from the original documents, to see whether the same answers come out.",
+          "id": "aud-using-the-work-of-others.testing-internal-audit-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Before relying on a piece of internal audit's work, the external auditor must test that piece of work. Evaluating the function and testing its work answer different questions. The first asks whether these people can generally be trusted. The second asks whether this file, on this control, for this period, supports the conclusion the audit needs.\n\nA good function can still produce work that does not fit. When reading the file, the external auditor asks:\n\n- Did the work cover the right period and the right population?\n- Were enough items tested, and were they chosen properly?\n- Was the work supervised, reviewed, and documented?\n- Do the conclusions follow from what was found?\n\nReading alone is not enough, because a file shows only what someone wrote down. So the external auditor also **reperforms** some of the tests from the original documents and compares the answers. If they agree, the rest of the file is more believable. If they differ, the auditor finds out why and may decide that the work is not adequate.\n\nOnly **some** of the work is reperformed, not all of it. Redoing everything would mean that the external auditor was not using the work of others at all.\n\nThe audit documentation records the evaluation of the function, the work used, and the procedures performed on that work.\n\nA common wrong choice says that a strong evaluation, with certified staff who report to the audit committee, is enough to rely on the results. It is a necessary step, but the work itself must still be tested.",
           "followups": [
-            "How much of the work must be reperformed?",
-            "What if the reperformed results differ?",
-            "When is this step done, before or after relying?"
+            "When does the external auditor do more work directly?",
+            "How is work done as direct assistance checked?",
+            "Is a specialist's work evaluated in the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.testing-internal-audit-work.card-example.v1",
+          "id": "aud-using-the-work-of-others.testing-internal-audit-work.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s internal auditors tested 80 sales orders for credit approval and reported no exceptions. The external auditor plans to rely on that.\n\nThe auditor picks 15 of the 80, pulls the original orders, and checks them again. Fourteen match. The fifteenth has no approval at all, although the workpaper says \"approved\".\n\nThat one item changes the plan. The auditor asks how it was missed, looks at more of the 80, and may decide that the work is not adequate for the audit. Reading the summary alone would have shown a perfect record.",
+          "text": "Bear Co.'s internal auditors tested 80 sales orders for credit approval and reported no exceptions. The external auditor has already evaluated the function and wants to rely on the result.\n\n1. **Read the file.** The sample covers January to December, the orders were chosen at random, and a manager reviewed the work.\n2. **Reperform some of it.** The external auditor picks 15 of the 80, pulls the original orders, and checks each one again. Fourteen agree. The fifteenth has no approval, although the file says \"approved\".\n3. **Follow up.** The auditor asks how it was missed and reperforms more of the 80. Until it has an answer, it does not rely on the conclusion.\n\nReading the summary alone would have shown a perfect record.\n\n**Change one fact.** All 15 agree, but the 80 orders were all from January to March. The work was done well and still does not cover the year. The external auditor can use it for those months and needs its own evidence about the controls from April to December.",
           "followups": [
-            "Would the auditor then test new items as well?",
-            "Does one error mean the function lacks competence?",
-            "What goes into the audit documentation?"
+            "What if internal audit's staff could not explain the missing approval?",
+            "How does higher risk change the number reperformed?",
+            "What must the audit file say about these procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.testing-internal-audit-work.card-matters.v1",
+          "id": "aud-using-the-work-of-others.testing-internal-audit-work.card-matters.v2",
           "preset": "card-matters",
-          "text": "Even good people have bad weeks. A rushed internal auditor may copy last year's results, test only the first quarter, or mark a missing approval as present. Nothing in a résumé reveals that. Only the documents do.\n\nIf the external auditor stops at \"the department is excellent\", an ineffective control gets treated as effective, other testing is cut back because of it, and the errors that control should have caught flow through to the statements. The external auditor signs alone, so a creditor who is misled will not be told that the mistake began in internal audit's file.",
+          "text": "Good people sometimes do poor work, and only the documents show it. A rushed internal auditor may copy last year's results or mark a missing approval as present. Nothing in a certificate or an organization chart reveals that.\n\nSuppose that the external auditor of Panda Industries concludes that its internal audit department is excellent and files its report on shipping controls without reperforming any of it. The report says that every shipment in the sample matched a customer order. In fact, the staff member ran out of time and filled in the last 20 items without looking.\n\nThe error then passes through the audit:\n\n- The control is treated as effective, so control risk is assessed too low.\n- Because of that, fewer sales are traced to shipping documents.\n- Sales of $900,000 that were recorded before the goods left are not found, and revenue and receivables are overstated.\n\nA lender relies on the statements and raises Panda's credit line. When the sales are reversed, the external auditor must explain its opinion. Saying that internal audit made the mistake does not help, because the responsibility was never shared.\n\nReperforming even a few of those last 20 items would have exposed the problem within an hour or so.",
           "followups": [
-            "What makes internal audit's work adequate for the audit?",
-            "Can the auditor observe internal audit's work instead?",
-            "Is work done as direct assistance reviewed too?"
+            "What if internal audit's work turns out to be inadequate?",
+            "What are the three evaluations made before this step?",
+            "Does an issuer's auditor also test internal audit's work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.testing-internal-audit-work.card-plain": 1,
-        "aud-using-the-work-of-others.testing-internal-audit-work.card-example": 1,
-        "aud-using-the-work-of-others.testing-internal-audit-work.card-matters": 1
+        "aud-using-the-work-of-others.testing-internal-audit-work.card-example": 2,
+        "aud-using-the-work-of-others.testing-internal-audit-work.card-matters": 2,
+        "aud-using-the-work-of-others.testing-internal-audit-work.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "666d43bf9706",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Internal auditors who lend a hand are still on the client's payroll. They can fetch, count, compare, and recalculate under supervision. They should not be put where their loyalty to the employer, or to their own past work, could tilt the answer.\n\nThat is what the four bars have in common. Big judgment calls and risky, subjective areas need someone independent. Nobody should check work that their own department is reporting on. And nobody should help decide how much to trust their own department, which would be like letting a student help choose whether the test needs a proctor.",
+          "id": "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The four bars keep internal auditors away from work where being the client's employee, or having done the work before, could tilt the answer.\n\n1. **Significant judgments.** These belong to the external auditor whoever is helping. Examples are deciding whether an estimate is reasonable or whether a misstatement is material.\n2. **Higher risks that need more than limited judgment.** Read both halves. A higher-risk area is not closed entirely. An internal auditor could still do a mechanical step there, such as agreeing amounts to invoices. What is barred is higher risk **together with** more than limited judgment.\n3. **Work they were involved in and that internal audit reports on.** If internal audit has reported on it to management or those charged with governance, or will do so, those involved would be checking their own conclusions.\n4. **Decisions about using internal audit.** Nobody should help decide how far their own department can be trusted.\n\nWhat remains is still useful: counting inventory, matching documents, recalculating, and similar work with clear right answers.\n\nThese bars are about the **task**. A separate check looks at the **person**. An internal auditor with significant threats to objectivity, or without the competence for the work, cannot be used even for an allowed task.\n\nA written acknowledgment comes first as well. The entity confirms that the internal auditors may follow the external auditor's instructions and that it will not intervene in their work.",
           "followups": [
-            "What kinds of work are fine for direct assistance?",
-            "What does \"more than limited judgment\" mean?",
-            "Do PCAOB standards list the same bars?"
+            "How does direct assistance differ from using finished work?",
+            "Who reviews the work of internal auditors who assist?",
+            "What does AS 2605 require when internal auditors assist?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-example.v1",
+          "id": "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a private company, lends its external auditor two internal auditors in January. The senior goes through the task list:\n\n- Match 100 supplier invoices to receiving reports: **allowed**. It is routine and low risk.\n- Decide whether the $900,000 lawsuit reserve is reasonable: **barred**, a significant judgment.\n- Retest the shipping controls that internal audit reviewed in June and reported to the audit committee: **barred**, since they were involved in that work.\n- Recommend how much of internal audit's work to rely on: **barred**.\n\nThe two spend their month on invoices and inventory counts, with the senior reviewing every sheet.",
+          "text": "Cub Co., a private company, lends its external auditor two internal auditors in January. Cub has given its written acknowledgment, and the audit senior goes through the task list.\n\n1. **Match 100 supplier invoices to receiving reports.** Allowed. It is routine and low risk.\n2. **Decide whether the $900,000 lawsuit reserve is reasonable.** Barred. It is a significant judgment.\n3. **Retest the shipping controls that the two tested in June and that internal audit reported on to the audit committee.** Barred. They would be checking their own work.\n4. **Recommend how much of internal audit's work to rely on.** Barred. It is a decision about using internal audit.\n\nThe two spend the month on invoices and inventory counts, and the senior reviews what they do.\n\n**Change one fact.** One of them is married to Cub's accounts payable supervisor. Matching supplier invoices is still an allowed task, but this person now faces a significant threat to objectivity in that area. The senior does not use that internal auditor for the invoices and gives the work to someone else.",
           "followups": [
-            "What must Cub and its internal auditors sign first?",
-            "Who should test the shipping controls instead?",
-            "Could one of them be barred for personal reasons?"
+            "Who should retest the shipping controls instead?",
+            "What must Cub's written acknowledgment say?",
+            "Could they gather documents for the lawsuit reserve?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-matters.v1",
+          "id": "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who depends on the company for a paycheck will find it hard to write that the chief executive's favorite estimate is too rosy. Put that person on the lawsuit reserve and the audit file may show careful work that was never going to reach an unwelcome answer.\n\nThe harm lands on people who assume that an outsider asked the hard questions. A lender prices a loan on a reserve that is too low, and the CPA firm has to explain why a client employee made the call. Keeping direct assistance to routine tasks gets the savings without giving up what the lender is paying for.",
+          "text": "An outside audit is worth paying for because someone who does not work for the company asked the hard questions. Direct assistance puts company employees on the audit, so the rules must say which questions they may not answer.\n\nSuppose that Grizzly Inc. guaranteed a supplier's loan, and the supplier is failing. Management's estimate of the loss is $400,000. The external auditor is short of staff and asks an internal auditor to review it. The internal auditor thinks that $1,600,000 is more likely. The estimate is a favorite of the chief executive, who will be reading internal audit's budget request next month. The internal auditor writes that $400,000 is \"within a reasonable range\".\n\n- **In the file,** the estimate looks tested.\n- **In the statements,** the liability is too low by $1,600,000 - $400,000 = $1,200,000, and income is too high by the same amount before tax.\n- **For the bank,** a loan is priced on a company healthier than the real one.\n\nNo supervision fully cures this, because the reviewer sees a calm conclusion and not the pressure behind it. So the rules move the judgment itself to someone whose pay does not depend on Grizzly. Routine work can stay with the internal auditors, where there is little room to shade an answer.",
           "followups": [
-            "How does the auditor assess an internal auditor's objectivity?",
-            "What if an internal auditor feels pressure from management?",
-            "Who reviews work done as direct assistance?"
+            "What should an internal auditor do when pressured?",
+            "How is an internal auditor's objectivity evaluated?",
+            "Can the auditor share responsibility with internal audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-plain": 1,
-        "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-example": 1,
-        "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-matters": 1
+        "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-example": 2,
+        "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-matters": 2,
+        "aud-using-the-work-of-others.direct-assistance-prohibited-work.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "ec9b4e834f5f",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.specialist-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Auditors know accounting and auditing. They usually do not know how much oil lies under a field or how long a group of retirees will live. When a number in the statements depends on that kind of knowledge, the auditor brings in someone who has it, and the standards call that person a specialist.\n\nThe word is narrower than it sounds. An expert in lease accounting or audit sampling, however brilliant, is not a \"specialist\" here, because those skills are inside the auditor's own field. The label goes to outside knowledge only.",
+          "id": "aud-using-the-work-of-others.specialist-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In the auditing standards, \"specialist\" means expertise from outside the auditor's own field. The auditor is expected to know accounting and auditing. The auditor is not expected to know how much oil lies under a field or how long a group of retirees will live. When an amount in the statements depends on that kind of knowledge, someone with it is needed.\n\nCommon matches between accounts and specialists:\n\n- **Valuation experts:** complex financial instruments, real estate, and business combinations\n- **Actuaries:** pension obligations and insurance reserves\n- **Engineers:** estimates of environmental cleanup costs\n- **Geologists:** oil, gas, and mineral reserves\n\nThe word is narrower than in everyday speech. An expert on lease accounting or audit sampling may know far more than anyone on the team, but that knowledge is accounting or auditing. Asking that person is a consultation, and the specialist rules do not apply.\n\nIT auditors from the firm are another case that an exam question may use. They have special skills, but they are members of the engagement team, directed and reviewed like everyone else on it.\n\nA specialist can be an individual or an organization, and can work for either side. Management's specialist produces information the company uses to prepare its statements. The auditor's specialist helps the auditor obtain evidence. The field of expertise makes someone a specialist. Who hired that person decides which kind. In both cases the auditor evaluates the specialist's competence, capabilities, and objectivity.",
           "followups": [
-            "What does the auditor check about a specialist?",
-            "Is the firm's IT auditor treated as a specialist?",
-            "When does the auditor need a specialist?"
+            "What does the auditor agree on with its own specialist?",
+            "Can an auditor's specialist be employed by the firm?",
+            "When may the audit report mention a specialist?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.specialist-definition.card-example.v1",
+          "id": "aud-using-the-work-of-others.specialist-definition.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. owns a gravel quarry, and its depreciation depends on how many tons remain in the ground. The audit team asks two people for help.\n\nA **geologist** estimates the remaining tons from drilling samples. Geology is not accounting or auditing, so the geologist is a specialist, and the team must evaluate the geologist's competence, objectivity, and work.\n\nA **partner from the firm's national office** advises on how to account for the cost of restoring the land. That is accounting. The partner is an expert, but not a specialist under these standards. It is a consultation within the firm's own field.",
+          "text": "Polar Inc. owns a gravel quarry, and its depletion depends on how many tons remain in the ground. The audit team asks two people for help.\n\n1. **A geologist** estimates the remaining tons from drilling samples. Geology is not accounting or auditing, so the geologist is a **specialist**. The team evaluates the geologist's competence, capabilities, and objectivity, agrees on the scope, and evaluates the work.\n2. **A partner in the firm's national office** advises on how to account for the cost of restoring the land. That is accounting. The partner is an expert, but **not a specialist** under these standards. This is a consultation inside the firm's own field.\n\n**Change one fact.** The question about the land is now how much the restoration will cost, not how to record it. Estimating the cost of moving earth and replanting takes engineering knowledge. An engineer who makes that estimate for the team is a specialist. The subject is the same piece of land, but the expertise needed is different.",
           "followups": [
-            "What would the team check in the geologist's work?",
-            "Would an engineer estimating restoration costs be a specialist?",
-            "What if Polar had hired the geologist?"
+            "What if Polar had hired the geologist?",
+            "What source data would the team check in the geologist's work?",
+            "What if the geologist owned shares of Polar?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.specialist-definition.card-matters.v2",
+          "id": "aud-using-the-work-of-others.specialist-definition.card-matters.v3",
           "preset": "card-matters",
-          "text": "Calling someone a specialist triggers duties: check their competence and objectivity, agree on the scope, and evaluate their assumptions and data. Missing that an estimate needs one, such as mineral reserves or pensions, can leave the team approving huge figures nobody on it can judge.",
+          "text": "The definition tells the team when it has reached the edge of its own knowledge, and that is where large errors can pass without a question.\n\nSuppose that Kodiak Co. records a $5,000,000 liability for cleaning up a chemical spill. The audit team includes a manager known in the firm as an expert on contingencies. The manager confirms that the liability is recorded in the right period and disclosed properly, and the team moves on. The manager knows the accounting rules but cannot tell whether $5,000,000 would pay for the cleanup.\n\n- An engineer would have seen that the plan covers the soil and leaves out the groundwater, which would cost another $7,000,000.\n- The liability is understated by $7,000,000, and income is overstated by the same amount before tax.\n- Lenders believe that they know the full cost of the spill, and they do not.\n\nThe team thought that it had expert help. It had help in the wrong field.\n\nApplying the label too widely causes trouble as well. If the team treated its colleague as an outside specialist, it might file the advice as someone else's conclusion. Accounting questions belong to the auditor, and the auditor is expected to reach its own answer.",
           "followups": [
-            "How does an auditor spot the need for a specialist?",
-            "Which accounts most often involve specialists?",
-            "What does the auditor agree on with a specialist?"
+            "What is checked before relying on a specialist's findings?",
+            "Why are the firm's IT auditors not outside specialists?",
+            "Does a specialist share responsibility for the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.specialist-definition.card-plain": 1,
-        "aud-using-the-work-of-others.specialist-definition.card-example": 1,
-        "aud-using-the-work-of-others.specialist-definition.card-matters": 2
+        "aud-using-the-work-of-others.specialist-definition.card-example": 2,
+        "aud-using-the-work-of-others.specialist-definition.card-matters": 3,
+        "aud-using-the-work-of-others.specialist-definition.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "c0faac50cd4a",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two experts, two different employers. In a house sale, the seller's appraiser helps set the asking price, and the buyer's appraiser helps the buyer decide whether to believe it. They may have the same license, but they play opposite roles.\n\nHere the client's actuary helped produce the pension number that is being audited, so that work is part of what gets checked. The audit firm's appraiser helps with the checking. The auditor still sizes up both of them, since a wrong or biased expert can mislead from either side of the table.",
+          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Who the specialist works for decides the role, because one helps to make the number and the other helps to test it.\n\n- **Management's specialist** works for the entity. The client's actuary calculates the pension obligation that goes into the statements. That calculation is part of what is being audited.\n- **The auditor's specialist** works for the auditor, either employed by the firm or engaged from outside. The appraiser develops or tests a value so that the auditor has evidence to compare with management's.\n\nThe auditor evaluates the competence, capabilities, and objectivity of both, but what follows differs:\n\n| | Management's specialist | Auditor's specialist |\n|---|---|---|\n| **Scope of the work** | Set by management | Agreed with the auditor, in writing when appropriate |\n| **What the auditor decides** | Whether the work is appropriate evidence for the assertion | Whether the findings, assumptions, methods, and source data are adequate |\n| **AICPA standard** | AU-C 500 | AU-C 620 |\n\nObjectivity needs care on both sides. Management's specialist is paid by the client, which does not make the work useless, but the auditor should consider how it might affect the result. The auditor's specialist may have financial or other ties to the client.\n\nA license settles nothing. The same appraiser would be management's specialist on one engagement and the auditor's specialist on another. On the exam, ask who engaged the person and what the work was for.\n\nNeither kind reduces the auditor's responsibility for the opinion.",
           "followups": [
-            "Can the same person serve as both?",
-            "What does the auditor agree on with its own specialist?",
-            "Does management's specialist lack objectivity by definition?"
+            "Which PCAOB standards cover each kind of specialist?",
+            "When may the audit report refer to a specialist?",
+            "What if the auditor's specialist's work is inadequate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-example.v1",
+          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. reports a building at a fair value of $9,000,000 in an impairment test, based on a report from an appraiser that Koala hired. That appraiser is **management's specialist**. The auditor looks into the appraiser's credentials, asks whether the fee depends on the result, and tests the rents used in the report.\n\nBecause the amount is large, the audit firm also hires its own appraiser, who estimates $7,800,000. That appraiser is the **auditor's specialist**. The auditor checks this one's credentials and ties to Koala too, evaluates the methods, and then asks why the two estimates are $1,200,000 apart.",
+          "text": "Koala Co. writes a building down to a fair value of $9,000,000, based on a report from an appraiser that Koala hired.\n\n1. **Koala's appraiser is management's specialist.** The report was used to prepare the statements. The auditor looks into the appraiser's credentials, asks whether the fee depends on the result, and tests the rents used in the report.\n2. **The firm's appraiser is the auditor's specialist.** Because the amount is large, the audit firm engages its own appraiser, who estimates $7,800,000. The auditor checks this appraiser's credentials and any ties to Koala, agrees on the scope, and evaluates the methods and data.\n3. **Compare.** $9,000,000 - $7,800,000 = $1,200,000. The auditor finds out which assumptions cause the gap before deciding whether the building is misstated.\n\n**Change one fact.** The firm engages no appraiser, because the team has enough valuation knowledge to test the report. There is now only one specialist, **management's**. The auditor must still evaluate that appraiser and decide whether the work is appropriate evidence for the building's value.",
           "followups": [
-            "How would the auditor resolve the $1,200,000 gap?",
             "Why does a fee tied to the result matter?",
-            "Must the auditor always hire its own specialist?"
+            "What must the auditor and its appraiser agree on?",
+            "Could the report mention the auditor's appraiser?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters.v2",
+          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters.v3",
           "preset": "card-matters",
-          "text": "An impressive report on an expert's letterhead can stop people from asking who paid for it. If the auditor treats the client's actuary as though the actuary were on the audit side, management's own number is being used to support itself, and a pension liability that is too low goes to the bank unquestioned.\n\nThe opposite mistake is trusting the firm's own expert blindly. An appraiser with a stake in the client is no more use than the client's own expert. Knowing which role each one plays tells the auditor what the work is worth as evidence, and what still needs an independent look.",
+          "text": "Knowing whose specialist it is tells the auditor whether a report is evidence or part of what needs evidence. A polished report on an expert's letterhead can stop people from asking who paid for it.\n\nSuppose that Bear Co. hires an actuary to compute its pension obligation. The actuary reports $20,000,000, using a discount rate that Bear's treasurer suggested. The audit team files the report as independent evidence and does no work on the rate. A rate in line with the market would have given $23,500,000.\n\n- **The audit:** management's own number has been used to support itself.\n- **The statements:** the pension liability is too low by $23,500,000 - $20,000,000 = $3,500,000.\n- **The people hurt:** employees believe that their plan is better funded than it is, and a bank lends to a company with more debt than it shows.\n\nThe opposite confusion does harm too. If the team trusts its own appraiser without a check, it may miss that the appraiser does most of its business with the client. That opinion is worth no more than one from management's side.",
           "followups": [
-            "What threatens a specialist's objectivity?",
-            "What does the auditor test in management's specialist's work?",
-            "Which standards cover each kind of specialist?"
+            "What source data would the auditor test in the actuary's work?",
+            "Can a specialist with ties to the client still be used?",
+            "Who is responsible if the specialist is wrong?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "aud-using-the-work-of-others.management-vs-auditor-specialist.card-plain": 1,
-        "aud-using-the-work-of-others.management-vs-auditor-specialist.card-example": 1,
-        "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters": 2
+        "aud-using-the-work-of-others.management-vs-auditor-specialist.card-example": 2,
+        "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters": 3,
+        "aud-using-the-work-of-others.management-vs-auditor-specialist.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "d9914535849a",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.specialist-in-the-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine that a clean report said, \"An appraiser helped us with the real estate.\" One reader would think, \"So they're not sure about the real estate.\" Another would think, \"So if it's wrong, that's the appraiser's fault.\" Neither is true, and the auditor meant only to be open.\n\nTo avoid that, a clean report leaves the appraiser out. When the opinion is not clean, the appraiser's findings may be the reason why, and naming the source helps the reader follow. Even then the auditor adds that it alone answers for the opinion.",
+          "id": "aud-using-the-work-of-others.specialist-in-the-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An unmodified report leaves the auditor's specialist out, because a mention could only confuse the reader. A sentence such as \"we engaged an appraiser to value the real estate\" can be read in two wrong ways:\n\n- **As a qualification.** The reader wonders whether the auditor has doubts about the real estate.\n- **As a division of responsibility.** The reader concludes that the appraiser answers for that amount.\n\nNeither is true. Using a specialist is an ordinary way to obtain evidence, and it needs no more mention than any other procedure.\n\nA **modified** report is different, because it has to explain what went wrong. If the auditor disagrees with management's estimate, the specialist's findings may be part of the reason. Two conditions apply:\n\n1. The reference helps the reader understand the reason for the modification.\n2. The report says that the reference does not reduce the auditor's responsibility for the opinion.\n\nIt remains a choice. Nothing requires a modified report to mention the specialist.\n\nDo not carry this over to group audits. There, a reference to another auditor's audit of a component is allowed in an unmodified report, and it does divide responsibility. The two references look alike on the page and have opposite effects. The other auditor did a full audit and issued its own report. The specialist did neither.\n\nExpect a wrong choice that lets the auditor name the specialist \"with the specialist's permission\". Permission does not make the reference proper in an unmodified report.",
           "followups": [
-            "Why doesn't hiring an expert shift the responsibility?",
-            "Is making reference to another auditor different?",
-            "Who is responsible if the specialist was wrong?"
+            "What are the conditions for making reference to another auditor?",
+            "When would a problem with the specialist's work modify the opinion?",
+            "Who evaluates the specialist's assumptions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.specialist-in-the-report.card-example.v1",
+          "id": "aud-using-the-work-of-others.specialist-in-the-report.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, carries a warehouse site with no liability for pollution. The auditor hires an environmental engineer.\n\n**Clean outcome.** The engineer finds no contamination. The auditor issues an unmodified report and does not mention the engineer.\n\n**Modified outcome.** The engineer estimates a $2,000,000 cleanup, and Bear refuses to record it. The auditor issues a qualified opinion. Describing the engineer's estimate helps explain why the auditor disagrees with management, so the report may refer to it. It must also say that the reference does not reduce the auditor's responsibility for the opinion.",
+          "text": "Bear Co., a private company, owns a former fuel depot and records no liability for pollution. The auditor engages an environmental engineer to examine the site.\n\n1. **The engineer finds no contamination.** The auditor is satisfied and issues an **unmodified** report. It does not mention the engineer.\n2. **The engineer estimates a $2,000,000 cleanup instead, and Bear refuses to record it.** The auditor evaluates the estimate, agrees with it, and issues a qualified opinion. Describing the engineer's estimate helps explain the modification, so the report **may** refer to it. It must also say that the reference does not reduce the auditor's responsibility.\n\n**Change one fact.** After the second finding, Bear records the $2,000,000 and makes the disclosures. The statements are now fairly presented, so the opinion is unmodified again and the reason for mentioning the engineer has gone. The report leaves the engineer out, although the engineer's work was the reason that the statements were corrected. The work stays in the audit documentation.",
           "followups": [
-            "Could the opinion be adverse rather than qualified?",
-            "Where in the report would the reference go?",
-            "What if Bear's own engineer disagreed?"
+            "What would the auditor evaluate in the engineer's estimate?",
+            "What if Bear's own engineer had reached a different amount?",
+            "Would a reference to another audit firm be treated the same?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.specialist-in-the-report.card-matters.v1",
+          "id": "aud-using-the-work-of-others.specialist-in-the-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "Bankers read audit reports for signs of trouble, and one extra sentence can look like one. A stray mention of an appraiser in a clean report might lead a loan officer to hold back a loan over a doubt that the auditor never had.\n\nIt could also shift blame. If the property values proved wrong, the firm could point at the sentence and the reader would be left chasing an appraiser with whom the reader has no dealings. Staying silent in a clean report keeps one name on the opinion, and one party answerable for all of it.",
+          "text": "Readers look at an audit report for signs of trouble, so an extra sentence in a clean one does harm even if every word is true.\n\nSuppose that Panda Homes applies for a $10,000,000 loan. Its auditor issues an unmodified opinion and adds that \"the fair value of the land was determined by an independent appraiser\". The loan officer has never seen this sentence in other reports and takes it as a warning. The bank asks for a second appraisal and delays the loan by two months. The auditor had no doubt about the land at all.\n\nA year later the opposite reading does the damage. The land proves to be worth far less, and the auditor points to the sentence and says that the value was the appraiser's. The bank has no contract with the appraiser and never agreed to rely on one. It relied on the audit firm.\n\n- **For the reader,** silence in a clean report means one firm answers for every number.\n- **For the auditor,** it is a reason to test the appraiser's assumptions and data, since there is no one to pass the blame to.\n\nIn a modified report the balance changes. The reader now needs to know why the auditor disagrees, and the specialist's findings may be the clearest explanation.",
           "followups": [
-            "Is there any case where responsibility is divided?",
-            "How does a modified report explain its reasons?",
-            "Does the auditor document the specialist's work anyway?"
+            "What did the auditor need to test in the appraiser's work?",
+            "Which report wording does divide responsibility?",
+            "Must the auditor evaluate the appraiser's ties to the client?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.specialist-in-the-report.card-plain": 1,
-        "aud-using-the-work-of-others.specialist-in-the-report.card-example": 1,
-        "aud-using-the-work-of-others.specialist-in-the-report.card-matters": 1
+        "aud-using-the-work-of-others.specialist-in-the-report.card-example": 2,
+        "aud-using-the-work-of-others.specialist-in-the-report.card-matters": 2,
+        "aud-using-the-work-of-others.specialist-in-the-report.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "102330bfd685",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.evaluating-specialist-work.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You do not need to be a chef to notice that a recipe calls for spoiled milk. The auditor cannot redo the specialist's expert work, but can still ask three sensible questions.\n\nDoes the answer fit with everything else we know? Do the assumptions and the method make sense for this situation? And were the facts that went in correct and complete?\n\nA superb expert who is handed the wrong facts will produce a polished wrong answer. That is why hiring someone with excellent credentials is where the work starts, not where it ends.",
+          "id": "aud-using-the-work-of-others.evaluating-specialist-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Good credentials show that a specialist can do the work. They do not show that this piece of work is right for this audit, so the auditor evaluates the result as well.\n\nThe auditor cannot redo the expert's work, but can test it at three points: what came out, how it was done, and what went in.\n\n1. **Findings (what came out).** Do they answer the question the audit asked? Are they reasonable? Do they fit the other evidence, such as contracts, last year's figures, and what the team saw for itself?\n2. **Significant assumptions and methods (how it was done).** Is the method one that suits this asset or obligation? Do the assumptions, such as a growth rate or a discount rate, make sense in the current market?\n3. **Significant source data (what went in).** Is it relevant, complete, and accurate? Much of it comes from the client, so the team can compare it with records it has already tested.\n\nA weakness at any point is enough to make the work inadequate, because an expert who starts from wrong data produces a well-written wrong answer.\n\nIf the work falls short, the auditor does not go straight to a modified opinion. It first agrees with the specialist on further work or performs additional procedures itself. Only a problem that still cannot be resolved is a scope limitation, which may call for a modified opinion.\n\nThese steps apply to a specialist employed by the firm too, though the firm's own quality management may affect how much checking is needed.",
           "followups": [
-            "What if the work turns out to be inadequate?",
-            "Who tests the source data, auditor or specialist?",
-            "Does this apply to a specialist employed by the firm?"
+            "What four matters are agreed with the specialist beforehand?",
+            "What decides how closely the auditor examines the work?",
+            "How is management's specialist's work evaluated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.evaluating-specialist-work.card-example.v1",
+          "id": "aud-using-the-work-of-others.evaluating-specialist-work.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor engages an actuary to estimate the company's pension obligation. The actuary returns $12,000,000 with a clear explanation. The auditor evaluates:\n\n- **Findings:** last year's figure was $11,600,000, and nothing much changed. The result is plausible.\n- **Assumptions and methods:** the discount rate agrees with market yields on high-quality bonds.\n- **Source data:** the actuary used a list of 410 employees, but payroll shows 460. Fifty new hires are missing.\n\nTwo parts pass and one does not. The auditor has the actuary rerun the calculation with the complete list before relying on any number.",
+          "text": "Grizzly Inc.'s auditor engages an actuary to estimate the company's pension obligation. The actuary reports $12,000,000.\n\n1. **Findings.** Last year's obligation was $11,600,000, and the plan has not changed. The result looks reasonable and fits the other evidence so far.\n2. **Assumptions and methods.** The actuary's method is standard for pension plans. The auditor compares the discount rate with market yields on high-quality bonds, and they agree.\n3. **Source data.** The actuary used a list of 410 employees. The payroll records the team has tested show 460, so 460 - 410 = 50 people are missing. The data is **not complete**.\n\nTwo parts pass and one does not, so the auditor cannot rely on the $12,000,000. It asks the actuary to run the calculation again with the full list, then evaluates the new result.\n\n**Change one fact.** The list is complete, but the actuary assumed that employees retire at 70, while Grizzly's records show that most leave at 62. Now the source data passes and an **assumption** fails. The remedy is the same: further work before any reliance.",
           "followups": [
-            "Where did the incomplete employee list come from?",
-            "What if the actuary refused to redo the work?",
-            "Why compare the result with last year's?"
+            "What if the actuary could not get a complete list?",
+            "Would the report mention the actuary?",
+            "What if the actuary also advised Grizzly's management?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.evaluating-specialist-work.card-matters.v1",
+          "id": "aud-using-the-work-of-others.evaluating-specialist-work.card-matters.v2",
           "preset": "card-matters",
-          "text": "An expert's number tends to end the discussion, and for just that reason an error in it can travel all the way into the audit opinion. Old rent rolls, a missing plant, or a hopeful growth rate can shift an estimate by millions while the report still reads beautifully.\n\nThe auditor who files it without these checks has swapped its own judgment for someone else's letterhead. If the pension liability is too low, employees and lenders think that the plan is better funded than it is. When it surfaces, the audit firm answers for it, since the responsibility was never the specialist's.",
+          "text": "An expert's number tends to end the discussion, so an error in it can travel all the way to the audit opinion. The three checks reopen the discussion at the places where experts most often go wrong.\n\nSuppose that Panda Industries holds an office building, and the audit firm's appraiser values it at $15,000,000. The report is 80 pages long and well argued. It uses a rent list that Panda supplied, dated before a tenant with a third of the space moved out. Nobody on the team compares the list with the current leases.\n\n- **The estimate** agrees with management's $15,000,000, so the audit file shows strong support.\n- **The truth** is that the building is worth about $10,500,000 with the space empty.\n- **The error** hides a loss of $15,000,000 - $10,500,000 = $4,500,000.\n\nA lender takes the building as security for a loan it could not cover if Panda failed.\n\nThe appraiser did nothing foolish. The figures supplied were wrong, and the team was in the best position to know it, because the current leases were in its own files. The specialist brings expertise, and the auditor brings knowledge of the client. The evaluation is where the two meet. If it is skipped, the audit firm still answers for the result alone.",
           "followups": [
-            "Can an unresolved problem lead to a modified opinion?",
-            "What does the auditor agree on before the work starts?",
-            "How does risk affect how closely the work is reviewed?"
+            "What should the team do once it finds the old rent list?",
+            "When does an unresolved problem become a scope limitation?",
+            "What does the auditor consider before using a specialist?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.evaluating-specialist-work.card-plain": 1,
-        "aud-using-the-work-of-others.evaluating-specialist-work.card-example": 1,
-        "aud-using-the-work-of-others.evaluating-specialist-work.card-matters": 1
+        "aud-using-the-work-of-others.evaluating-specialist-work.card-example": 2,
+        "aud-using-the-work-of-others.evaluating-specialist-work.card-matters": 2,
+        "aud-using-the-work-of-others.evaluating-specialist-work.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "75d84731b2b8",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.it-auditor-status.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The audit firm's IT auditor may speak a different technical language, but is one of the team, not a hired outsider like an appraiser. On a film crew, the sound engineer has skills the director lacks and still takes direction, follows the schedule, and has the work checked before the film is released.\n\nSo there is no separate set of rules for relying on this person. The engagement leaders direct and review the work, and the IT auditor has to be independent of the client, just like the person counting inventory.",
+          "id": "aud-using-the-work-of-others.it-auditor-status.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The firm's IT auditor is simply another member of the team who happens to know systems. The rules for specialists do not apply, because testing IT controls and automated calculations for an audit is audit work, not a field outside auditing.\n\nThree things follow from that status:\n\n1. **Direction.** The engagement leaders tell the IT auditor what the audit needs, such as whether a system report can be relied on as evidence.\n2. **Supervision and review.** Someone on the team reviews the work and asks questions about it, even when it is technical.\n3. **Independence and quality management.** The IT auditor must be independent of the client and follow the firm's policies, as every other member must.\n\nA team usually brings in an IT auditor in one of these situations:\n\n- the client's systems are complex\n- general controls over access, program changes, or IT operations must be evaluated\n- automated application controls will be tested\n- data integrity or cybersecurity is a concern\n\nThe results have to feed back into the audit plan. If general controls are weak, the team may not be able to rely on automated controls or on the reports the system produces, and it needs other evidence.\n\nAn exam question may offer \"auditor's specialist\" as the tempting answer. A specialist works in a field such as valuation or geology. Other wrong choices say that the IT auditor's work needs no review because it is technical, or that the IT auditor shares responsibility for the opinion.",
           "followups": [
-            "What do IT auditors usually test?",
-            "Why isn't the IT auditor a specialist?",
-            "How can a partner review work this technical?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-using-the-work-of-others.it-auditor-status.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc. bills customers through an automated system. Dana, an IT auditor at Polar's audit firm, spends two weeks testing who can change prices in the system and how program changes are approved.\n\nThe engagement manager plans Dana's work, reads the workpapers, and asks about one finding: three programmers can move code into live use without approval. The team then changes its plan and tests more billing records directly.\n\nBefore any of this, Dana confirmed owning no Polar shares. Had Dana owned some, the firm would have needed someone else, exactly as with any other team member.",
-          "followups": [
-            "What is wrong with programmers releasing their own code?",
-            "What if the IT expert came from the client?",
-            "When does a team need an IT auditor?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-using-the-work-of-others.it-auditor-status.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Technical work is easy to leave unreviewed, because the people in charge may not follow it. If a manager treats the IT auditor as a separate expert whose memo goes straight into the file, nobody connects \"programmers can change prices\" with \"revenue may be wrong\", and the team relies on system reports that it should have questioned.\n\nIndependence can slip too. An IT auditor who helped install the client's billing system last year would be testing his or her own work. Investors would be relying on an audit with a soft spot in the very system that produces the revenue number.",
-          "followups": [
-            "How do IT findings change the rest of the audit?",
             "What are IT general controls?",
-            "Does the client's own IT staff count as a specialist?"
+            "Who counts as a specialist in an audit?",
+            "Can responsibility for the opinion ever be divided?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-using-the-work-of-others.it-auditor-status.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc. bills its customers through an automated system. An IT auditor from Polar's audit firm joins the engagement for two weeks.\n\n1. **Before the work.** The IT auditor confirms being independent of Polar, as every member of the engagement team does.\n2. **Direction.** The engagement manager explains the goal: find out whether the billing reports can be used as audit evidence.\n3. **The work.** The IT auditor tests who can change prices and how program changes are approved, and finds that three programmers can put changes into live use without approval.\n4. **Review.** The manager reads the workpapers and asks what those three could have altered. The team then tests more billing records directly.\n\n**Change one fact.** The person testing the system works for Polar's internal audit department instead, and does the tests at the external auditor's direction. This is no longer an engagement team member but **direct assistance**. The external auditor evaluates that person's objectivity and competence, obtains the entity's written acknowledgment, and keeps to the list of barred work.",
+          "followups": [
+            "Why does access to program changes affect the billing reports?",
+            "What must the entity put in writing before direct assistance starts?",
+            "What if the IT auditor lacked independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-using-the-work-of-others.it-auditor-status.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Technical work is easy to leave alone, because the people in charge may not feel able to question it. Treating the IT auditor as a team member means that someone must review the work and connect it with the rest of the audit.\n\nSuppose that Kodiak Insurance's audit team treats its IT auditor as an outside expert. The IT auditor writes a memo: \"Two users can edit policy premiums with no log of the change.\" It goes into the file with a note that IT work is complete. Nobody asks what it means for revenue.\n\n- **The team** goes on using premium reports from that system as if they were reliable.\n- **One of the two users** has been lowering premiums for friends and hiding the difference in a receivable account that no one can collect, $800,000 by year-end.\n- **The statements** show the $800,000 as an asset, so receivables and income are overstated.\n\nThe warning was in the audit file all along. A manager reviewing it as ordinary team work would have asked the next question.\n\nIndependence matters for the same reason. If the IT auditor on the team owned shares of Kodiak, the finding might have been softened, and investors would be relying on a team member with something to gain from good numbers.",
+          "followups": [
+            "When is an IT auditor usually needed on a team?",
+            "What does the team do when general controls are weak?",
+            "Who is responsible for the IT auditor's conclusions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.it-auditor-status.card-plain": 1,
-        "aud-using-the-work-of-others.it-auditor-status.card-example": 1,
-        "aud-using-the-work-of-others.it-auditor-status.card-matters": 1
+        "aud-using-the-work-of-others.it-auditor-status.card-example": 2,
+        "aud-using-the-work-of-others.it-auditor-status.card-matters": 2,
+        "aud-using-the-work-of-others.it-auditor-status.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "7f62b1249c2e",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.group-audit-scoping.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company with twelve subsidiaries cannot be audited by treating every one the same. The older approach began by sorting subsidiaries into important and unimportant ones, partly by size. The current approach starts from a different question: where could the combined financial statements be materially wrong?\n\nThe answer might be the biggest subsidiary, or a small one with a messy contract, or one account that runs through all twelve. The work goes where the risk is. It is how a doctor decides which tests to order: by what could be wrong with the whole patient, not by which organ is largest.",
+          "id": "aud-using-the-work-of-others.group-audit-scoping.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The group auditor starts with the consolidated statements and asks where they could be materially wrong. The answer decides what work is done, on which components, and by whom. A component is a part of the group, such as a subsidiary, division, or branch.\n\nStarting from risk can lead to different kinds of work:\n\n- a full set of procedures at one component\n- work on a single account or transaction at another\n- one test that covers an account across many components, when they share a system\n- little or no work at a component where nothing could go materially wrong for the group\n\nSize still counts, because a large component often holds large balances and so more of the risk. It is one factor, though, not the starting point. A small component with complex derivatives may need more attention than a large one with simple cash sales.\n\n**What changed.** Under the earlier AU-C 600, the auditor first identified \"significant components\" and built the work around them. SAS 149 dropped that concept. It applies to audits of group financial statements for periods ending on or after December 15, 2026, and it is testable from January 1, 2027. Older study materials will still use the old term, so treat a choice that asks for \"significant components\" as outdated.\n\nThe group engagement partner is responsible for the group audit. Component auditors may help to assess risk and do the work, under the group auditor's direction, supervision, and review.",
           "followups": [
-            "Who decides the scope of a group audit?",
-            "Can a small component still need a lot of work?",
-            "What did the older standard require?"
+            "Are component auditors part of the engagement team?",
+            "Why is materiality lower for a component than for the group?",
+            "What do the group auditor and component auditors tell each other?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.group-audit-scoping.card-example.v1",
+          "id": "aud-using-the-work-of-others.group-audit-scoping.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, owns three subsidiaries. The group auditor assesses the risks to the consolidated statements.\n\n- **Retail, 60% of revenue:** simple cash sales and strong controls. The auditor tests revenue centrally, from the shared sales system.\n- **Trading, 4% of revenue:** holds complex derivatives whose values are hard to estimate. The auditor plans detailed work there.\n- **Leasing, 36% of revenue:** the main risk is one large new contract. The auditor plans to test that contract and the receivables.\n\nThe smallest subsidiary gets some of the closest attention, because a misstated derivative there could be material to the group.",
+          "text": "Bear Co., a private company, owns three subsidiaries. The group auditor assesses the risks of material misstatement of the consolidated statements and plans from there.\n\n1. **Retail, 60% of revenue.** Sales are simple, controls are strong, and all stores use one system. The auditor tests revenue centrally through that system.\n2. **Leasing, 36% of revenue.** The main risk is one large, unusual contract signed this year. The auditor plans work on that contract and the receivable from it.\n3. **Trading, 4% of revenue.** It holds derivatives that are hard to value. An error there could be material to the group, so the auditor plans detailed work, with help from a valuation specialist.\n\nThe smallest subsidiary gets some of the closest attention.\n\n**Change one fact.** Trading closed all of its derivatives before year-end and now holds only cash. The valuation risk at the balance sheet date is gone. The auditor cuts back that work and looks instead at the gains and losses on closing the contracts and at the cash. The size of the subsidiary did not decide the scope in either case.",
           "followups": [
-            "How is materiality set for each subsidiary?",
-            "Who would perform the work at the trading unit?",
-            "What if risks change partway through the audit?"
+            "Who would do the work at the trading subsidiary?",
+            "How would performance materiality be set for each subsidiary?",
+            "What if another firm already audits the leasing subsidiary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.group-audit-scoping.card-matters.v1",
+          "id": "aud-using-the-work-of-others.group-audit-scoping.card-matters.v2",
           "preset": "card-matters",
-          "text": "Size is a poor guide to trouble. A tiny overseas unit with one employee who both trades and records the trades can lose more than a large, dull subsidiary earns. Scoping by size would send a dozen staff to the dull one and a questionnaire to the other.\n\nThen the loss surfaces, the group's shareholders absorb it, and the audit file shows many hours spent where nothing was likely to go wrong. Starting from the group's risks also keeps cost in line, since low-risk units need not get a full audit just because they are big.",
+          "text": "Audit hours are limited, and scoping decides where they go. When the plan follows size alone, the hours go to big, simple units, while the unit that could sink the group gets a questionnaire.\n\nSuppose that Grizzly Group has a retail subsidiary with 80% of its assets and a small overseas office with 2%. The auditor ranks them by size, spends 1,500 hours on retail, and asks the overseas manager to fill in a form. One employee in that office both makes currency trades and records them. Losses of $30,000,000 are booked as amounts due from a broker.\n\n- **The consolidated statements** overstate receivables and pretax income by $30,000,000.\n- **The audit file** looks thorough, with binders of retail tests.\n- **The shareholders** learn of the loss when the broker demands payment.\n\nA risk assessment would have asked different questions: where are the hard-to-value items, and where does one person control a whole process? Both point straight to the small office.\n\nRisk-based scoping also prevents waste. A large unit with simple transactions and good controls does not need a full audit just because it is large. The hours saved there can pay for the visit overseas.",
           "followups": [
-            "What is a component in a group audit?",
-            "How does the group auditor learn about distant units?",
-            "Do issuer audits follow this standard too?"
+            "What is aggregation risk?",
+            "When can the group auditor refer to another firm's audit?",
+            "Which standards apply to an issuer's group audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.group-audit-scoping.card-plain": 1,
-        "aud-using-the-work-of-others.group-audit-scoping.card-example": 1,
-        "aud-using-the-work-of-others.group-audit-scoping.card-matters": 1
+        "aud-using-the-work-of-others.group-audit-scoping.card-example": 2,
+        "aud-using-the-work-of-others.group-audit-scoping.card-matters": 2,
+        "aud-using-the-work-of-others.group-audit-scoping.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "76ae7003d66e",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.component-performance-materiality.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine that ten friends split a trip, and each may go \"a little\" over budget. If a little means $100 for each, the group can end up $1,000 over, and nobody did anything they thought was wrong.\n\nSubsidiaries work the same way. If each one's auditor may ignore errors up to the group's full $600,000 working limit, several can have errors just under it, and the total for the group is far too big. Giving each subsidiary a **smaller** limit leaves room for the leftovers to be added together without the sum getting out of hand.",
+          "id": "aud-using-the-work-of-others.component-performance-materiality.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Component performance materiality must be below $600,000, because each component is only one of several places where errors can be left behind.\n\nPerformance materiality is the working limit that the auditor uses to plan tests. It is set below materiality to leave room for misstatements that are never found and for small ones that are found and not corrected. In a group, those leftovers exist in every component, and consolidation adds them together.\n\n**Aggregation risk** is the chance that the combined leftovers exceed what is material to the group. It grows as the work is spread over more components, since there are more places for errors to remain. A lower limit at each component means more detailed testing there, so less is left behind.\n\nSome points to keep straight:\n\n- **No formula.** The amount is a matter of professional judgment. It does not have to be the group amount divided by the number of components.\n- **Different amounts.** Components need not all have the same one.\n- **Who sets it.** The group auditor does, because only the group auditor sees the whole picture. It then tells the component auditors what amount to use.\n\nAn exam question may offer two tempting wrong choices. One sets the component amount equal to the group amount, on the idea that one group should have one standard. The other sets it higher, on the idea that a component is less important. Both let more errors remain in each part, which is the opposite of what is needed.",
           "followups": [
-            "How much lower should it be?",
-            "Do all components get the same amount?",
-            "How does performance materiality differ from materiality?"
+            "What else does the group auditor communicate to component auditors?",
+            "What do component auditors report back?",
+            "How does the group auditor decide where work is needed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.component-performance-materiality.card-example.v1",
+          "id": "aud-using-the-work-of-others.component-performance-materiality.card-example.v2",
           "preset": "card-example",
-          "text": "A private group, Panda Industries, has materiality of $800,000 and performance materiality of $600,000. It has four subsidiaries.\n\nSuppose each were tested at $600,000 and each held undetected errors of $350,000 in the same direction. No subsidiary comes near its limit, yet together the errors are 4 × $350,000 = $1,400,000, well over the group's $800,000.\n\nSo the group auditor sets a lower amount, say $250,000, for each. The testing in each subsidiary has to be more detailed, and it is far more likely to find an error of $350,000. The $250,000 is a judgment, not a formula.",
+          "text": "Panda Industries, a private group, has materiality of $800,000 and performance materiality of $600,000. It has four subsidiaries, each audited by a component auditor.\n\n1. **Try the group amount.** Suppose that each subsidiary is tested with a limit of $600,000, and each holds an undetected overstatement of $350,000. No component auditor sees anything near the limit.\n2. **Add them up.** 4 × $350,000 = $1,400,000. That is well over the $800,000 that is material to the group, although every component file looks fine.\n3. **Set a lower amount.** The group auditor chooses $250,000 for each. Testing becomes more detailed, and an error of $350,000 is now much more likely to be found. The $250,000 is a judgment, not the result of a formula.\n\n**Change one fact.** Panda has twelve subsidiaries instead of four. There are more places for small errors to remain, so aggregation risk is higher. The group auditor would probably choose an amount lower than $250,000.",
           "followups": [
-            "Must the component amounts add up to the group's?",
-            "What would justify a different amount for one subsidiary?",
-            "Who sets the amount, the group or component auditor?"
+            "Could one subsidiary get a lower amount than the others?",
+            "What should a component auditor do with errors it finds?",
+            "What if one subsidiary is audited by a referred-to auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.component-performance-materiality.card-matters.v2",
+          "id": "aud-using-the-work-of-others.component-performance-materiality.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each component auditor sees only one piece. If the local limit is too loose, everyone can report honestly that nothing large was found, and the consolidated profit can still be materially wrong. No single file would show it.\n\nShareholders own the group, not the pieces, so the total is the number they are hurt by. The error would also be hard to defend afterward: the group auditor picked limits that made it likely. A lower component amount costs more testing in each place, and buys a fair chance that the leftovers, once combined, stay under what would matter to an investor.",
+          "text": "Each component auditor sees one piece of the group, and shareholders own the whole. A limit that is safe for the group is too loose for a piece, and no one looking at a single piece can tell.\n\nSuppose that Kodiak Group's auditor saves time by giving all five component auditors the group's own performance materiality of $900,000. Group materiality is $1,200,000. Each component auditor finds errors of about $400,000 that management declines to correct. Each decides that the amount is below the limit and mentions it only in the last line of a memo.\n\n- **Each report is honest.** Nothing above the limit was found.\n- **The total is not small.** 5 × $400,000 = $2,000,000, all of it overstating income.\n- **The group statements** are materially misstated, and the audit opinion says otherwise.\n\nInvestors pay a price based on profit that is $2,000,000 too high. The group auditor cannot blame the component auditors, because it chose the limit that made the errors look unimportant.\n\nA lower amount has a cost, since each component needs more testing. That cost buys two things: fewer errors left behind in each place, and a better chance that those that remain are reported to the one person who can add them up.",
           "followups": [
-            "Who sets component performance materiality?",
-            "How are uncorrected component misstatements reported upward?",
-            "Does having more components increase aggregation risk?"
+            "What must component auditors report to the group auditor?",
+            "Who takes responsibility for the group opinion?",
+            "How is the scope of work chosen across components?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "aud-using-the-work-of-others.component-performance-materiality.card-plain": 1,
-        "aud-using-the-work-of-others.component-performance-materiality.card-example": 1,
-        "aud-using-the-work-of-others.component-performance-materiality.card-matters": 2
+        "aud-using-the-work-of-others.component-performance-materiality.card-example": 2,
+        "aud-using-the-work-of-others.component-performance-materiality.card-matters": 3,
+        "aud-using-the-work-of-others.component-performance-materiality.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "9ef64d842f08",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.effect-on-group-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "There are two ways to deal with another firm's work on a subsidiary, and the report makes clear which was used.\n\nIn the first, the group's lead partner supervised the other firm as part of the team. The lead partner is vouching for everything, so there is nothing to tell the reader.\n\nIn the second, the lead auditor did not supervise the other firm and is relying on that firm's own report for that slice. The reader deserves to know that, and how big the slice is: \"Another auditor audited the subsidiary that makes up 20% of total assets.\"",
+          "id": "aud-using-the-work-of-others.effect-on-group-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report tells the reader about another auditor only when responsibility is divided. Two approaches lead to two reports.\n\n**(a) The partner is involved.** The other firm is a component auditor and a member of the engagement team. The group engagement partner communicates the work required, evaluates the firm's competence and independence, and reviews as much of its work as needed. Having supervised it, the partner answers for it. Naming the firm would suggest a split that does not exist, so the report says nothing.\n\n**(b) Reference is made.** The other firm is a **referred-to auditor**. It audited the component on its own, issued its own report, and is not on the engagement team. The group report says three things:\n\n- that part of the group was audited by another auditor\n- how large that part is, in dollars or percentages\n- that the opinion on that part rests on the other auditor's report\n\nThe size matters because it tells the reader how much depends on someone else. A reference to 2% of assets means something different from a reference to 45%.\n\nA reference is **not** a modification. The opinion can still be unmodified, and this is a trap to watch for on the exam. The reference divides responsibility, which is not the same as a doubt about the numbers.\n\nEven in (b), the group auditor evaluates the other firm's competence and independence. For issuers, PCAOB standards draw the same line: supervising other auditors under AS 1201, or dividing responsibility under AS 1206.",
           "followups": [
-            "Does mentioning another auditor qualify the opinion?",
-            "When is each approach available?",
-            "Is the other auditor named in the report?"
+            "What conditions must be met to make reference?",
+            "When may the referred-to auditor be named?",
+            "Can the partner be required to make reference?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.effect-on-group-report.card-example.v1",
+          "id": "aud-using-the-work-of-others.effect-on-group-report.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s group has total assets of $50,000,000. A subsidiary with $10,000,000 of them is audited by another firm.\n\n**Partner involved.** The group partner instructs the other firm, reviews its key workpapers, and treats it as part of the team. The group report says nothing about it.\n\n**Reference made.** The other firm issues its own audit report on the subsidiary, and the group auditor decides to refer to it. The group report states that the subsidiary, with total assets of $10,000,000, or 20% of the group's, was audited by other auditors, and that the opinion, as it relates to that subsidiary, rests on their report. The opinion can still be unmodified.",
+          "text": "Kodiak Co., a private group, has total assets of $50,000,000. Another firm audits a subsidiary with assets of $10,000,000. The group auditor has two ways to use that work.\n\n1. **Get involved.** The group engagement partner sends instructions, sets component performance materiality, and reviews the firm's key workpapers. The firm is on the engagement team. The group report says **nothing** about it.\n2. **Make reference.** The firm issues its own audit report on the subsidiary, and the conditions for a reference are met. The group report says that other auditors audited the subsidiary. It gives the size, $10,000,000 of total assets, or $10,000,000 ÷ $50,000,000 = 20%, and says that the opinion on that part rests on their report.\n\nThe group opinion can be unmodified in both cases.\n\n**Change one fact.** In the second case, the other firm is found not to be independent. The group auditor can no longer refer to its report, and getting involved in its work would not help either. The evidence on the subsidiary has to come from the group's own team or from another firm that is independent.",
           "followups": [
-            "What conditions allow the group auditor to make reference?",
-            "Does revenue have to be disclosed as well?",
-            "Which approach means more work for the group auditor?"
+            "Must the other firm be named in the group report?",
+            "What if the other firm's report is restricted?",
+            "Which approach treats the firm as a team member?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.effect-on-group-report.card-matters.v2",
+          "id": "aud-using-the-work-of-others.effect-on-group-report.card-matters.v3",
           "preset": "card-matters",
-          "text": "A lender reading the group report assumes that the firm that signed it stands behind all of it. If a different firm audited a fifth of the assets and the report stays silent although the signing auditor never supervised that work, the lender has been misled about whom to rely on, and whom to hold to account if the subsidiary's numbers fail.\n\nSaying too much misleads as well. Mentioning a supervised component auditor suggests that responsibility is shared when it is not. Tying the wording to the approach actually used keeps the report honest about who checked what.",
+          "text": "A reader relies on the firm that signed the report, so the report must say when another firm's audit supports part of it.\n\n**Silent when it should speak.** Suppose that Polar Group's auditor uses another firm's report on a subsidiary with 30% of revenue. It never directed or reviewed that work, and its own report says nothing. A bank lends to Polar, believing that the signing firm checked every part. The subsidiary's sales then prove to be inflated by $6,000,000. The bank learns that the firm it trusted had only read someone else's report, and nobody had told it.\n\n**Speaking when it should be silent.** Now suppose that the group partner directed and reviewed the other firm's work, and the report mentions the firm anyway. The bank thinks that the partner is responsible for only 70% of the group. It may spend money looking into the other firm, or discount the audit, for no reason.\n\nThe rules match the words to what was done:\n\n- supervised work, no mention, full responsibility\n- another auditor's own audit, a mention with its size, divided responsibility\n\nThe wording tells a lender whom to rely on for each part of the group, and how much of the group each firm answers for.",
           "followups": [
-            "When may the group report name the other auditor?",
-            "Does the group auditor check the other firm anyway?",
-            "What does the PCAOB call this approach?"
+            "What does the partner evaluate before involving another firm?",
+            "How does a reference to a specialist differ?",
+            "Which standards govern this for public companies?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-using-the-work-of-others.effect-on-group-report.card-plain": 1,
-        "aud-using-the-work-of-others.effect-on-group-report.card-example": 1,
-        "aud-using-the-work-of-others.effect-on-group-report.card-matters": 2
+        "aud-using-the-work-of-others.effect-on-group-report.card-example": 2,
+        "aud-using-the-work-of-others.effect-on-group-report.card-matters": 3,
+        "aud-using-the-work-of-others.effect-on-group-report.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "3a60187eab1f",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.making-reference-conditions.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Referring to another auditor means relying on its report, so that report must be dependable.\n\nIt must come from an audit under GAAS or PCAOB standards, not be restricted, and involve the same reporting framework, or the group auditor checks the adjustments. Even then, the group auditor may choose to supervise the work instead.",
+          "id": "aud-using-the-work-of-others.making-reference-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A reference puts another firm's report in place of the group auditor's own evidence on a component, so that report has to be good enough to stand there. Each condition checks one part of that.\n\n1. **GAAS or PCAOB standards.** The group opinion says that the audit followed certain standards. An audit of a component done under weaker rules would leave a hole in that statement.\n2. **Not restricted.** A report meant only for named users, such as a tax office, was not written for the readers of the group statements. They could not properly rely on it.\n3. **Same framework, or adjustments evaluated.** The group statements combine the component's figures with the rest. If the component reports under IFRS and the group under U.S. GAAP, someone has to convert the figures, and the other auditor's report does not cover that conversion. The group auditor evaluates the adjustments.\n\nThe group auditor also evaluates the other auditor's **competence and independence**. A reference is not a way around a problem with either one.\n\nWhen all of this is satisfied, the group auditor still has a choice. It may refer, or it may get involved in the other firm's work and take full responsibility. No client, component, or other firm can require a reference.\n\nKeep these conditions apart from those for giving the other auditor's **name**, which are its permission and the presentation of its report. A proper reference can be made without naming anyone.",
           "followups": [
-            "Must the referred-to auditor also be independent?",
-            "What if one of the conditions is not met?",
-            "What are the adjustments the group auditor evaluates?"
+            "What does the group report say when reference is made?",
+            "Does a reference make the opinion qualified?",
+            "What if the other auditor is not independent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.making-reference-conditions.card-example.v1",
+          "id": "aud-using-the-work-of-others.making-reference-conditions.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a private U.S. GAAP group, has two foreign subsidiaries audited by other firms.\n\n- **Subsidiary A** reports under IFRS. Its auditor followed GAAS and issued an unrestricted report. The group auditor tests the adjustments that convert A's figures to U.S. GAAP and may then **make reference**.\n- **Subsidiary B** reports under U.S. GAAP, but its auditor's report says it is intended solely for the local tax office. The restriction rules out a reference.\n\nFor B, the group auditor needs another route, such as directing and reviewing the other firm's work as a component auditor, or doing the work with its own team.",
+          "text": "Koala Co., a private group that reports under U.S. GAAP, has two foreign subsidiaries audited by other firms. Both firms are competent and independent. The group auditor tests each against the conditions.\n\n**Subsidiary A**\n\n1. Audited under GAAS: yes.\n2. Report not restricted: yes.\n3. Same framework: no, A reports under IFRS. But the group auditor evaluates the adjustments that convert A's figures to U.S. GAAP.\n\nThe group auditor **may make reference**.\n\n**Subsidiary B**\n\n1. Audited under GAAS: yes.\n2. Report not restricted: **no**. It is intended solely for the local tax office.\n\nOne failed condition is enough, so **no reference** is possible. The group auditor could get involved in the firm's work as a component auditor, or do the work with its own team.\n\n**Change one fact.** B's auditor issues a report on the same statements with no restriction. B already uses U.S. GAAP, so all three conditions are now met. The group auditor may refer to it, though it is still free to choose involvement instead.",
           "followups": [
-            "What does the group report say about Subsidiary A?",
-            "Could B's auditor issue a new, unrestricted report?",
-            "Who prepares the conversion adjustments?"
+            "How large a part must be disclosed for Subsidiary A?",
+            "Could Subsidiary A's auditor be named in the report?",
+            "What if A's auditor lacked experience in the industry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.making-reference-conditions.card-matters.v1",
+          "id": "aud-using-the-work-of-others.making-reference-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "The reader of a group report cannot see how the other firm worked. If its audit followed weak local rules, or its figures follow a different accounting framework that nobody converted properly, then a part of the group's balance sheet has never been checked to the standard the reader expects, and the report hides it behind a respectable sentence.\n\nThe choice is also a safeguard for the group auditor. Nobody can force it to lean on a firm it does not trust. If something about the other firm feels wrong, the group auditor can step in and get the evidence itself.",
+          "text": "The reader of a group report sees one sentence about the other auditor and cannot look behind it. The conditions make sure that there is something solid behind the sentence.\n\nSuppose that Grizzly Group's auditor refers to a local firm's audit of a mining subsidiary with 35% of group assets. The local firm followed national rules that do not require it to observe inventory or confirm receivables. The group auditor reads the report, sees a clean opinion, and makes the reference without asking which standards were used.\n\n- **What readers believe:** all of the group was audited to the standard named in the report.\n- **What is true:** more than a third of the assets never were.\n- **What goes wrong:** $12,000,000 of ore listed as inventory was sold months earlier. Inventory is overstated, and nobody was required to go and look.\n\nAn investor who buys shares on those figures bears the loss.\n\nThe freedom to refuse protects readers as well. Suppose that all of the conditions are met on paper, but the group auditor is uneasy about how the subsidiary's results always meet the forecast. It does not have to accept the other firm's report. It can become involved in the work, ask its own questions, and take responsibility for the answers.",
           "followups": [
             "How does the group auditor evaluate the other firm's competence?",
-            "Do issuer audits allow dividing responsibility too?",
-            "How does the report describe the part audited by others?"
+            "What does it mean for the partner to be involved?",
+            "Can an issuer's auditor also make reference?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.making-reference-conditions.card-plain": 2,
-        "aud-using-the-work-of-others.making-reference-conditions.card-example": 1,
-        "aud-using-the-work-of-others.making-reference-conditions.card-matters": 1
+        "aud-using-the-work-of-others.making-reference-conditions.card-example": 2,
+        "aud-using-the-work-of-others.making-reference-conditions.card-matters": 2,
+        "aud-using-the-work-of-others.making-reference-conditions.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "e697971ecc18",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.naming-the-other-auditor.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A group report can say \"other auditors\" and leave it there. Using the firm's actual name is different, because it brings that firm in front of a new audience.\n\nTwo courtesies come first, one to the firm and one to the reader. The firm has to agree to have its name used, since people may now come to it with questions or claims. And the reader has to be able to see what the firm actually said, so its own report must be included alongside. Naming a firm without its report would be like quoting someone and refusing to show the quotation.",
+          "id": "aud-using-the-work-of-others.naming-the-other-auditor.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A group report that makes reference usually says only \"other auditors\". Using the firm's name is an extra step, and each condition protects someone.\n\n- **Permission protects the other firm.** It agreed to audit one component for one set of readers. Its name in the group report brings it before lenders and investors in the whole group, who may come to it with questions or claims. It should decide whether to accept that.\n- **Presenting its report protects the reader.** A well-known name suggests comfort. The reader should be able to see what that firm said, including any modification or limit in its report.\n\nBoth are needed. Permission without the report leaves the reader with a name and no opinion to read. The report without permission exposes a firm that never agreed.\n\nThese conditions concern **the name only**. If either one is missing, the group auditor can still make reference. The report says that other auditors audited part of the group and gives the size of that part in dollars or percentages. That disclosure of size is required whether or not the firm is named.\n\nNaming the firm also changes nothing about responsibility. It is the reference that divides responsibility, and it does so equally with or without a name.\n\nThe exam may describe a component auditor who is on the engagement team and gives permission to be named. The answer there is different. The group engagement partner takes full responsibility, so the report does not mention that firm at all.",
           "followups": [
-            "What does the report say if the firm isn't named?",
-            "Must the size of the other auditor's part be disclosed?",
-            "Is a component auditor on the team ever named?"
+            "What are the conditions for making the reference itself?",
+            "Does a reference mean the opinion is modified?",
+            "What must be known about the other auditor's independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.naming-the-other-auditor.card-example.v1",
+          "id": "aud-using-the-work-of-others.naming-the-other-auditor.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s group auditor makes reference to the audit of a subsidiary by Birch & Fern CPAs.\n\nIf Birch & Fern gives permission and its report on the subsidiary is bound in with the group auditor's report, the group report may say \"audited by Birch & Fern CPAs\".\n\nIf the firm agrees by email but its report is not presented, only one condition is met. The group report then says that the subsidiary, representing 15% of total assets, was audited by \"other auditors\". The reference is still proper, and the 15% must still be given. Only the name is left out.",
+          "text": "Cub Co.'s group auditor makes reference to the audit of a subsidiary with 15% of total assets. Birch & Fern CPAs audited the subsidiary.\n\n1. **Permission?** Birch & Fern agrees in writing to be named.\n2. **Report presented?** Its report on the subsidiary will be included in the document that contains the group auditor's report.\n\nBoth conditions are met, so the group report **may** say that the subsidiary was audited by Birch & Fern CPAs.\n\n**Change one fact.** Cub decides not to include Birch & Fern's report in the document. Permission alone is not enough, so the name comes out. The group report now says that the subsidiary, representing 15% of total assets, was audited by **other auditors**, and that the opinion on that part rests on their report.\n\nLook at what stays the same. The reference is still proper, the 15% is still disclosed, and responsibility is still divided. A reader who wants to know who the other auditors were can ask Cub, but the report does not say.",
           "followups": [
-            "Why might a firm refuse to be named?",
-            "Does leaving out the name weaken the reference?",
-            "Who asks for the permission, client or auditor?"
+            "Could the 15% be given in dollars instead?",
+            "What if Birch & Fern had been a component auditor instead?",
+            "What if Birch & Fern's report were restricted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.naming-the-other-auditor.card-matters.v1",
+          "id": "aud-using-the-work-of-others.naming-the-other-auditor.card-matters.v2",
           "preset": "card-matters",
-          "text": "A well-known name lends comfort. A group auditor could mention a large firm to make a shaky subsidiary look sound, while that firm's report, perhaps with a qualified opinion, stays in a drawer. An investor would take the name as a stamp of approval that was never given.\n\nPresenting the report lets the investor read the actual words. Asking permission protects the other firm, which agreed to audit one subsidiary for one set of readers and could find itself facing claims from the investors of a whole group it knows little about.",
+          "text": "A respected name can lend comfort that nobody intended to give. The two conditions keep the name from doing more work than the report behind it.\n\nSuppose that Sloth Group's subsidiary was audited by a large, well-known firm. That firm's report was qualified, because it could not observe $4,000,000 of inventory. The group auditor writes that the subsidiary \"was audited by\" the firm, using its name. It does not present the firm's report or mention the qualification.\n\n- **An investor** sees the famous name, assumes that all is well, and pays more for the shares.\n- **The inventory** later proves to be mostly missing.\n- **The named firm** had said so as plainly as an auditor can, in a report the investor never saw. Now it has to answer angry investors in a group it never audited.\n\nAsking permission would have warned the firm, which could have refused. Presenting its report would have warned the investor.\n\nWithout a name, the reader is less likely to be misled in this way. \"Other auditors\" carries no reputation, so the reader looks at what the sentence does give: that someone else audited the part, and how large it is.",
           "followups": [
-            "What if the other auditor's report was modified?",
-            "When can the group auditor make reference at all?",
-            "Does the referred-to auditor join the engagement team?"
+            "What must the group auditor evaluate before making reference?",
+            "Why must the size of the other auditor's part be given?",
+            "When does the group report say nothing about another firm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.naming-the-other-auditor.card-plain": 1,
-        "aud-using-the-work-of-others.naming-the-other-auditor.card-example": 1,
-        "aud-using-the-work-of-others.naming-the-other-auditor.card-matters": 1
+        "aud-using-the-work-of-others.naming-the-other-auditor.card-example": 2,
+        "aud-using-the-work-of-others.naming-the-other-auditor.card-matters": 2,
+        "aud-using-the-work-of-others.naming-the-other-auditor.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "6634248c1255",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.component-auditor-not-independent.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some problems shrink when you watch more closely. A judge who is new to the job can be guided by a senior colleague. A judge whose sister is the defendant cannot hear the case at all, however many people sit in the room.\n\nIndependence is the second kind of problem. If a component auditor owns shares in the group, more instructions and more review do not remove the interest in how things turn out. Referring to its report does not help either, because the report came from a firm with a stake. That firm's work is out, and someone independent has to do it.",
+          "id": "aud-using-the-work-of-others.component-auditor-not-independent.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Neither supervision nor a reference works, because both would still use evidence from a firm that has something to gain from the result. Independence concerns the firm itself, not the quality of its working papers, so nothing the group auditor does to the papers can repair it.\n\n- **Supervising does not help.** More instructions, visits, and review can improve how the work is done. They cannot remove a financial interest or a close relationship.\n- **Making reference does not help.** The group auditor must evaluate the other firm's independence before it refers to its report. A report from a firm that is not independent fails that step.\n\nThe other kind of shortfall, competence, is a matter of degree:\n\n| Problem | What the group auditor does |\n|---|---|\n| Not independent | Cannot use the firm's work at all |\n| Serious concerns about competence | Cannot use the firm's work |\n| Less serious concerns, such as little industry experience | Can use it with more involvement: detailed instructions, frequent communication, visits, and more review |\n\nThe firm must be independent under the requirements that apply to **the group audit**. Meeting the rules of its own country is not enough if those rules are looser.\n\nThe group engagement partner should settle this before the component auditor starts. Component auditors are members of the engagement team under SAS 149, so the independence requirement reaches them as it reaches anyone else on the team.",
           "followups": [
-            "How is a lack of competence handled differently?",
-            "Which independence rules apply to a foreign firm?",
-            "What if the shares are sold right away?"
+            "What else is evaluated before involving a component auditor?",
+            "What does a referred-to auditor's report have to be like?",
+            "Who takes responsibility for a component auditor's work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.component-auditor-not-independent.card-example.v1",
+          "id": "aud-using-the-work-of-others.component-auditor-not-independent.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s group auditor plans to use a firm in Chile for a subsidiary there. In the questionnaire, the Chilean firm reveals that the partner in charge has a loan from the subsidiary. The firm is not independent.\n\nThe group partner considers sending a manager to sit with the team in Chile. That would help if the firm were short of industry experience. It does nothing about the loan. Making reference to the firm's own audit report fails for the same reason.\n\nThe group auditor hires a different Chilean firm, checks its independence and competence, and directs its work.",
+          "text": "Grizzly Inc.'s group auditor plans to use a firm in Chile as component auditor for a subsidiary there. In its reply to the group auditor's questions, the firm says that the partner who would lead the work on the subsidiary has a personal loan from that subsidiary.\n\n1. **Classify the problem.** The person leading the component work owes money to the entity being audited. This is a lack of independence, not of skill.\n2. **Try more supervision.** The group partner could send a manager to Chile for a month. The loan would still be there.\n3. **Try a reference.** The report would come from the same firm, so this fails too.\n4. **Find other evidence.** The group auditor engages a different Chilean firm, confirms its independence and competence, and directs its work.\n\n**Change one fact.** There is no loan, and the firm is independent, but it has never audited a mining company. This is a less serious concern about **competence**. The group auditor can use the firm, with more detailed instructions, more frequent calls, and a review of more of its working papers.",
           "followups": [
-            "When in the audit should independence be checked?",
-            "What if the problem surfaces after the work is done?",
-            "Could the group's own team do the work remotely?"
+            "What if the competence concerns were serious?",
+            "Could the group auditor's own team do the work instead?",
+            "What materiality would the new firm be given?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.component-auditor-not-independent.card-matters.v1",
+          "id": "aud-using-the-work-of-others.component-auditor-not-independent.card-matters.v2",
           "preset": "card-matters",
-          "text": "An audit is worth something because the auditor does not gain from the answer. If the firm that checks a subsidiary owes it money, a doubtful receivable or a missing liability may be passed over, and the group auditor, reading tidy workpapers from abroad, has little chance of noticing.\n\nEveryone who relies on the group report then relies on a piece that was never independently audited. For the group auditor, discovering it late means redoing the work under pressure or facing a scope limitation. Asking at the start costs one letter.",
+          "text": "Evidence from a component auditor is worth something only because that firm does not care how the numbers turn out. If it does care, the group auditor may be the last to know.\n\nSuppose that Panda Group's component auditor in Peru has a senior manager on the engagement whose spouse is the subsidiary's finance director. The group partner learns of it in November and decides to \"review the file more carefully\". The file is tidy. It says that a $5,000,000 receivable from a local distributor is collectible. It does not say that the distributor has stopped paying, because the manager heard that at home and left it out.\n\n- **The review** finds nothing, since a reviewer can check only what is written down.\n- **The group statements** overstate receivables and income.\n- **The investors** hold an opinion that rests partly on work by someone with a family interest in the answer.\n\nIf the problem comes out before the report is issued, the subsidiary's work must be done again in a hurry, or the group auditor faces a scope limitation. If it comes out later, the damage is already done.\n\nAsking about independence before the work starts costs very little. The partner could have chosen another firm in the spring, with months to spare.",
           "followups": [
-            "What else is evaluated before using a component auditor?",
-            "What if competence concerns are serious?",
-            "Who is responsible if the independence check is missed?"
+            "How are weaker skills handled differently from lost independence?",
+            "What does a scope limitation do to the opinion?",
+            "When must the partner evaluate a component auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.component-auditor-not-independent.card-plain": 1,
-        "aud-using-the-work-of-others.component-auditor-not-independent.card-example": 1,
-        "aud-using-the-work-of-others.component-auditor-not-independent.card-matters": 1
+        "aud-using-the-work-of-others.component-auditor-not-independent.card-example": 2,
+        "aud-using-the-work-of-others.component-auditor-not-independent.card-matters": 2,
+        "aud-using-the-work-of-others.component-auditor-not-independent.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "dbf61c53434d",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.dividing-responsibility.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Many people can help with an audit, but the auditor stays responsible for the opinion, just as a general contractor answers for the electrician's work.\n\nThe one exception is another firm that audited a component and issued its own report. The group auditor may then refer to it, sharing responsibility.",
+          "id": "aud-using-the-work-of-others.dividing-responsibility.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Responsibility can be divided only with another auditor that did its own audit of a component and issued its own report. Everyone else helps the auditor gather evidence, and the auditor alone gives the opinion.\n\n- **Specialist.** An appraiser or actuary supplies evidence on one amount. The specialist gives no audit opinion, so there is nothing to divide.\n- **IT auditor.** The firm's IT auditor is a member of the engagement team. That work is the auditor's own work.\n- **Internal auditors.** They are part of the client. Sharing responsibility with them would mean sharing it with the company being audited.\n- **Component auditor.** This is also a team member, directed and reviewed by the group engagement partner, who takes full responsibility.\n- **Referred-to auditor.** This firm audited the component independently of the group team. The group report can make reference to it, and that is what divides responsibility.\n\nSo the last two may both be other CPA firms, with opposite results. What matters is not that another firm did the work but **how** its work is used. If the group auditor directs and reviews it, there is no division. If the group auditor relies on the firm's own report and says so, there is.\n\nThe division has to be visible. It happens through the wording of the group report, which gives the size of the other auditor's part. A private understanding between the two firms divides nothing as far as readers are concerned.",
           "followups": [
-            "Why can't responsibility be divided with a specialist?",
-            "How does the report show the division?",
-            "Does a component auditor on the team share responsibility?"
+            "What are the conditions for making reference?",
+            "Can a report ever mention a specialist?",
+            "What must the auditor evaluate in a specialist's work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.dividing-responsibility.card-example.v2",
+          "id": "aud-using-the-work-of-others.dividing-responsibility.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc.'s group audit uses an appraiser, its own IT auditor, Polar's internal auditors, and Oak Ridge CPAs, which audited a subsidiary with 18% of revenue.\n\nIf the appraiser's land value is wrong, the group auditor answers for it. If the report refers to Oak Ridge, Oak Ridge answers for its audit of the subsidiary, though the group auditor must still justify relying on it.",
+          "text": "Honeycomb & Hollow LLP audits Polar Inc. and its subsidiaries and gets help from four sources. Who answers for each if the work is wrong?\n\n1. **An appraiser it engaged** values Polar's land. Honeycomb answers. It should have evaluated the assumptions, methods, and data.\n2. **Its own IT auditor** tests the billing system. Honeycomb answers, because the IT auditor is on its team.\n3. **Polar's internal auditors** count inventory under its direction. Honeycomb answers, because it supervised and reviewed the counts.\n4. **Oak Ridge CPAs** audited a subsidiary with 18% of revenue and issued its own report. Honeycomb **makes reference** to that audit. Oak Ridge answers for its audit of the subsidiary. Honeycomb answers for the rest, and for having properly decided to refer to Oak Ridge.\n\n**Change one fact.** Honeycomb instead directs Oak Ridge's work and reviews its working papers. Oak Ridge is now a component auditor on the engagement team. The group report does not mention it, and Honeycomb takes **full responsibility** for that 18% as well.",
           "followups": [
-            "What if the group auditor had not made reference?",
-            "How does the group auditor vet a referred-to auditor?",
-            "What must the auditor evaluate in the appraiser's work?"
+            "What does the group report say about the 18%?",
+            "What must Honeycomb check about Oak Ridge before referring?",
+            "Could the internal auditors have valued the land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-using-the-work-of-others.dividing-responsibility.card-matters.v1",
+          "id": "aud-using-the-work-of-others.dividing-responsibility.card-matters.v2",
           "preset": "card-matters",
-          "text": "If blame could be spread among every helper, a harmed investor would face a circle of people pointing at each other: the auditor at the appraiser, the appraiser at the data, the data at the client. Nobody would have a strong reason to question the work of the others.\n\nLeaving the whole opinion with one firm gives that firm every reason to test what it borrows. The exception is narrow because the substitute is as strong: another firm that did its own audit, signed its own report, and is disclosed to the reader, along with the size of its part.",
+          "text": "Keeping responsibility in one place gives the auditor a reason to test everything it borrows. If blame could be shared with every helper, each of them would have less reason to be careful.\n\nSuppose that Bear Co. fails, and a bank that lent $20,000,000 finds that the audited statements overstated a mine by $14,000,000. Imagine that auditors could divide responsibility with anyone.\n\n- The audit firm says that the geologist estimated the ore.\n- The geologist says that Bear's staff supplied the drilling data.\n- Bear's internal auditors say that they only checked the arithmetic.\n\nThe bank relied on one signature and now faces three parties who point at one another. The auditor, knowing that this defense was available, had little reason to question the drilling data in the first place.\n\nUnder the actual rule, the audit firm answers for the opinion. So it has every reason to compare the geologist's data with the mine's records before it signs.\n\nThe exception for another auditor does not weaken this. The other firm has performed an audit, issued a report under its own name, and is disclosed to readers along with the size of its part. The bank still has one identified auditor answerable for each part of the group, and it can see where the line falls before it lends.",
           "followups": [
-            "What conditions allow reference to another auditor?",
-            "Which standard covers this for public companies?",
-            "Does the client's management share responsibility for the statements?"
+            "Which standards allow divided responsibility for issuers?",
+            "When does a component auditor become a team member?",
+            "What does the auditor evaluate in a geologist's work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.dividing-responsibility.card-plain": 2,
-        "aud-using-the-work-of-others.dividing-responsibility.card-example": 2,
-        "aud-using-the-work-of-others.dividing-responsibility.card-matters": 1
+        "aud-using-the-work-of-others.dividing-responsibility.card-example": 3,
+        "aud-using-the-work-of-others.dividing-responsibility.card-matters": 2,
+        "aud-using-the-work-of-others.dividing-responsibility.card-detail": 1
       }
     }
   ]

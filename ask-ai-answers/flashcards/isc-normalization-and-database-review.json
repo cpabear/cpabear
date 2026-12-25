@@ -6,46 +6,47 @@
       "hash": "8e3f2e02a038",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.normalization-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If you write your sister's phone number in five notebooks, she will change it, and you will update four of them. Normalization means writing it in one place and having the notebooks say \"see the address book\".\n\nThe key test tells you whether a fact is in the right notebook. Each row is about one thing, named by its key. Every other box on the row should be about **that thing**: all of it, not half of it, and not about some other thing mentioned on the row. A box that fails the test belongs in a table of its own.",
+          "id": "isc-normalization-and-database-review.normalization-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Normalization decides which table each fact belongs in. A table should be about one kind of thing, and the key says which one a row describes. Every other field should then be a fact about that thing. A field that describes something else gets copied onto every row that mentions it, and the copies can drift apart.\n\nTo apply the test, take each non-key field and ask, \"What do I need to know to fill this in?\"\n\n- **The key.** Each row must have a key that identifies it, and each field must hold one value. That is first normal form, the starting point.\n- **The whole key.** If the key has two fields, the fact must need both. A field that needs only one of them is a partial dependency, which breaks second normal form.\n- **Nothing but the key.** The fact must not depend on another non-key field. If it does, the chain is a transitive dependency, which breaks third normal form.\n\nThe repair is the same in each case. Move the misplaced field to a table keyed by whatever it depends on, and leave that key behind as a foreign key so the tables can be joined again.\n\n\"Each fact once\" does not mean \"each value once\", and an exam question may test the difference. A customer number appears on many invoices because that is how each invoice points to its customer. A price on an invoice line may equal the list price and still be a separate fact.",
           "followups": [
             "What goes wrong when a fact is stored twice?",
-            "Where does first normal form fit in?",
-            "Can a table be normalized too far?"
+            "Does 3NF remove every kind of redundancy?",
+            "Can redundancy ever be a good design choice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.normalization-test.card-example.v1",
+          "id": "isc-normalization-and-database-review.normalization-test.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. books meeting rooms. The table's key is (RoomID, BookingDate), with three other fields:\n\n- **BookedBy:** you need both the room and the date to know it. It depends on the whole key, so it stays.\n- **RoomCapacity:** you need only the room. It fails \"the whole key\" and moves to a Rooms table.\n- **BookerPhone:** it depends on who booked, not on the room or the date. It fails \"nothing but the key\" and moves to an Employees table.\n\nAfter the split, room 3's capacity is written once, not on each of its 200 bookings.",
+          "text": "Koala Co. books meeting rooms. The table's key is (RoomID, BookingDate), and it has four other fields. Ask what you need to know to fill in each one:\n\n1. **BookedBy** (an employee number) needs the room and the date. It depends on the whole key, so it stays.\n2. **Purpose** needs both as well. It stays.\n3. **RoomCapacity** needs only the room. It fails \"the whole key\" and moves to a Rooms table keyed by RoomID.\n4. **BookerPhone** follows the employee who booked, and BookedBy is not a key. It fails \"nothing but the key\" and moves to an Employees table.\n\nRoomID and BookedBy remain as foreign keys, so a report can still show the capacity and the phone. Room 3's capacity is now written once, not on each of its 200 bookings.\n\n**Change one fact.** The rooms have folding walls, and the staff set a capacity for each booking. The same room can now hold 20 people on Monday and 45 on Tuesday. You need both the room and the date to know the capacity, so RoomCapacity passes the test and stays where it was.",
           "followups": [
-            "What stays in the bookings table to link them?",
-            "Which normal form does each misplaced field break?",
-            "How do I test a field I am unsure about?"
+            "How could I confirm that a room has one capacity?",
+            "Which anomaly would a room with no bookings cause?",
+            "Is RoomID repeating on many bookings a problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.normalization-test.card-matters.v1",
+          "id": "isc-normalization-and-database-review.normalization-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "A database that holds one fact in several places will sooner or later hold several versions of it. A customer's credit limit is cut to $10,000 on one row and left at $50,000 on another. The order desk happens to read the second row and ships goods on credit that the company had decided not to give.\n\nNo constraint catches this, because both values are legal. Each row looks fine by itself.\n\nStoring the limit **once** makes the disagreement impossible, and nobody has to remember to update the copies. That is why a reviewer looks at the table design as well as the data.",
+          "text": "A database that holds one fact in several places will sooner or later hold several versions of it. The software cannot tell which version is right, and neither can the person reading it.\n\nSuppose Grizzly Inc. repeats each customer's credit limit on every order. One customer starts paying late, and the credit manager cuts the limit from $50,000 to $10,000. The change reaches the newest order row but not the older ones.\n\n1. A clerk checks the limit for a new order and happens to read an old row that says $50,000.\n2. The system releases $38,000 of goods to a customer who was approved for $10,000.\n3. The customer fails. Grizzly has a credit loss on a sale it had already decided not to make, and receivables were overstated until someone noticed.\n\nNo constraint would have stopped this. Both limits are valid numbers, and each row looks fine by itself. The fault is in the table design, not in any one value.\n\nWith the limit stored once, in a Customers table, there is nothing to disagree with. That is why an examiner tests the design as well as the data. Clean data today does not help if the design lets it drift tomorrow.",
           "followups": [
-            "Is repeated data always a design fault?",
             "How would I find facts that already disagree?",
-            "Does normalization slow down reports?"
+            "When is repeated data not a design fault?",
+            "What else does an examiner check besides normalization?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.normalization-test.card-plain": 1,
-        "isc-normalization-and-database-review.normalization-test.card-example": 1,
-        "isc-normalization-and-database-review.normalization-test.card-matters": 1
+        "isc-normalization-and-database-review.normalization-test.card-example": 2,
+        "isc-normalization-and-database-review.normalization-test.card-matters": 2,
+        "isc-normalization-and-database-review.normalization-test.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "fa686ca94638",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.three-anomalies.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When one table tries to hold everything, three ordinary actions go wrong.\n\nYou change something, and because it was written in ten places, one copy keeps the old version. You want to add something, such as a new customer, but the table is a list of sales, and this customer has not bought anything yet, so there is no line to put them on. You remove something, such as a cancelled sale, and find that it was the only line that mentioned the customer, who is now gone too.\n\nChanging, adding, removing: each one trips over facts that were **tied together for no reason**.",
+          "id": "isc-normalization-and-database-review.three-anomalies.card-detail.v1",
+          "preset": "card-detail",
+          "text": "All three anomalies have one cause: a table holds facts about several kinds of things, so a fact about one of them can be reached only through a row about another. Each anomaly is what happens to an ordinary action on such a table.\n\n- **Update.** You change a fact. Because it sits on many rows, every copy must be found, and one that is missed keeps the old value. The database now contradicts itself.\n- **Insert.** You add a fact. The table's rows are about something else, such as invoices, so a customer who has bought nothing has no row to go on. The fact stays out of the system.\n- **Delete.** You remove a row for a good reason, such as a voided invoice. If it was the only row that mentioned the customer, the customer's details go with it.\n\nAn anomaly is a fault in the design, not in the people. Careful staff only make it rarer. The cure is to give each kind of thing its own table, which the normal forms do step by step.\n\nFirst normal form alone is not enough. Turning a list in one cell into separate rows makes the data easy to query, but it often repeats the customer's name and credit limit on more rows than before. The anomalies go away when the partial dependencies (second normal form) and transitive dependencies (third normal form) are removed.",
           "followups": [
-            "Which normal form removes these anomalies?",
-            "Which of the three is hardest to notice?",
-            "Can a constraint prevent an update anomaly?"
+            "How do I name an anomaly from a short scenario?",
+            "What are partial and transitive dependencies?",
+            "Why are anomalies not a worry in a data warehouse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.three-anomalies.card-example.v1",
+          "id": "isc-normalization-and-database-review.three-anomalies.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. tracks training in one table, with a row for each person on each course: employee, course, and course fee.\n\n- **Update:** the fee for First Aid rises from $300 to $350. Eleven of the 12 rows are changed, so the course now has two prices.\n- **Insert:** a new Forklift course is approved at $500, but nobody has signed up, so there is no row to hold its fee.\n- **Delete:** the only person on the Welding course quits. Their row is removed, and with it goes the only record that the course costs $900.\n\nA Courses table with one row per course fixes all three.",
+          "text": "Cub Co. tracks training in one table, with a row for each person on each course: employee, course, and course fee.\n\n1. **Update.** The fee for First Aid rises from $300 to $350. Clerks change 11 of its 12 rows, so the course now has two fees, and nothing in the database says which is right.\n2. **Insert.** A Forklift course is approved at $500, but nobody has signed up. A row needs an employee, so there is nowhere to store the fee.\n3. **Delete.** The only person on the Welding course quits, and the row is removed. The only record that the course costs $900 goes with it.\n\nA Courses table with one row per course cures all three. The fee changes on one row, Forklift can be listed before anyone enrolls, and Welding stays after its last student leaves. The training table keeps the employee and the course.\n\n**Change one fact.** Cub negotiates a separate fee for each person on each course. The fee then describes the enrollment, not the course. It belongs in the training table, and two fees for First Aid are no longer a contradiction.",
           "followups": [
-            "What would the training table keep?",
-            "How would Cub find courses with two fees?",
-            "What is the key of each new table?"
+            "Which normal form does Cub's original table break?",
+            "What would the key of the training table be?",
+            "How would a query list courses with two fees?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.three-anomalies.card-matters.v1",
+          "id": "isc-normalization-and-database-review.three-anomalies.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each one takes something different from the business.\n\nAn update anomaly makes the database **contradict itself**, so two people looking up the same customer's credit limit get two answers and act on both. An insert anomaly drives people off the system: the new vendor cannot be entered, so its details go into someone's notebook, where no control reaches them. A delete anomaly destroys information nobody meant to lose, and usually nobody notices until the day they need it.\n\nThey also arise from honest, careful work. Training the staff better does not help, because the table is what is at fault.",
+          "text": "Each anomaly takes something different from the business. An update anomaly takes away certainty, an insert anomaly drives facts out of the system, and a delete anomaly loses facts that nobody meant to lose.\n\nFollow the insert anomaly at Sloth Bear Co., which keeps vendor details only on its purchase orders.\n\n1. The controller wants every vendor checked and approved before the first order. The system cannot hold a vendor that has no order, so the approvals go into a private spreadsheet.\n2. A buyer in a hurry places a $14,000 order with a vendor that is not in the spreadsheet. The system has no list of approved vendors to compare it with, so it accepts the order.\n3. Goods of poor quality arrive, or none do. Sloth Bear has recorded a payable, and perhaps paid it, for a vendor that nobody ever checked.\n\nA Vendors table would have held the approval first, and a foreign key could have refused the order.\n\nThe design made a sound control impossible to run inside the system. That is why an examiner treats a table that mixes several subjects as a weakness, even when no bad row has been found yet.",
           "followups": [
-            "Can a normalized table still have these problems?",
-            "How do I spot a table at risk?",
-            "Are they a concern in a read-only warehouse?"
+            "How would a foreign key refuse the order?",
+            "What does a delete anomaly look like for vendors?",
+            "What should a finding about this table state?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.three-anomalies.card-plain": 1,
-        "isc-normalization-and-database-review.three-anomalies.card-example": 1,
-        "isc-normalization-and-database-review.three-anomalies.card-matters": 1
+        "isc-normalization-and-database-review.three-anomalies.card-example": 2,
+        "isc-normalization-and-database-review.three-anomalies.card-matters": 2,
+        "isc-normalization-and-database-review.three-anomalies.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "ffcc5a0e2413",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.classify-anomalies.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask what someone was **trying to do** when it went wrong.\n\nTrying to add a vendor, and the table would not take it? Insert. Changed a vendor's address, and now two versions exist? Update. Removed an order, and the vendor vanished with it? Delete. The name matches the action, not the damage.\n\nThe cause is the same each time: vendors have no home of their own, and live as passengers on purchase orders. Give them their own list, and a vendor can arrive before any order, have one address, and stay after its last order is gone.",
+          "id": "isc-normalization-and-database-review.classify-anomalies.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Name the anomaly by the action someone was taking, not by the damage it left behind.\n\n1. **Adding.** Someone tried to record a vendor and could not, because a row needs an order. That is an insert anomaly. The words to look for are \"cannot be entered until\" or \"has no row\".\n2. **Changing.** Someone changed an address on some orders and not on others, so one vendor shows two. That is an update anomaly. The words to look for are \"two versions\" or \"conflicting values\".\n3. **Removing.** Someone deleted an order, and the vendor went with it. That is a delete anomaly. The words to look for are \"no longer knows\" or \"lost when\".\n\nThe cause is the same each time. Vendor facts depend on the vendor, yet they are stored on orders, so they come, change, and go with orders.\n\nDo not confuse these with problems that look similar but break another rule:\n\n- A database that refuses an order for a vendor not on file is not showing an insert anomaly. A foreign key is doing its job.\n- Two vendor records with the same tax number are duplicate records, which a unique constraint would stop. They are not two copies of one fact on several orders.\n- An order that points to a missing vendor is an orphan, a failure of referential integrity.\n\nThe new Vendors table cures all three anomalies only if the address also leaves the orders. VendorID stays there as the link.",
           "followups": [
-            "Which one shows up as conflicting data?",
-            "What links orders to the new Vendors table?",
-            "Could a constraint fix this without a new table?"
+            "Which normal form does the vendor's address break?",
+            "What would enforce the link to the Vendors table?",
+            "How do I query for a vendor with two addresses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.classify-anomalies.card-example.v1",
+          "id": "isc-normalization-and-database-review.classify-anomalies.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. writes the warehouse manager's name on every stock row.\n\n1. Warehouse R sells its last item, the row is removed, and nobody can look up who manages R: a **delete** anomaly.\n2. Warehouse T gets a new manager. Forty rows show the new name, and three show the old one: an **update** anomaly.\n3. Kodiak opens warehouse V. It has a manager but no stock, so the name cannot be entered: an **insert** anomaly.\n\nA Warehouses table, one row each, holds the manager's name. The stock rows then need only the warehouse ID.",
+          "text": "Kodiak Co. writes the warehouse manager's name on every stock row, and three things happen in one month:\n\n1. Warehouse R sells its last item, and the row is removed. Nobody can look up who manages R any more. Removing one fact destroyed another: a **delete** anomaly.\n2. Warehouse T gets a new manager. Of its 43 rows, 40 show the new name and 3 still show the old one. A change missed some copies: an **update** anomaly.\n3. Kodiak opens warehouse V. It has a manager but no stock, so there is no row for the name. A fact had to wait for an unrelated one: an **insert** anomaly.\n\nA Warehouses table with one row for each warehouse holds the manager's name. The stock rows then need only the warehouse ID.\n\n**Change one fact.** After that fix, a clerk tries to add stock for warehouse W, which is not in the Warehouses table, and the database refuses. This is not an insert anomaly. The two facts are related, because stock has to be somewhere, and the foreign key is preventing a row that points to nothing.",
           "followups": [
-            "Which normal form does Kodiak's table break?",
             "What query would reveal warehouse T's problem?",
-            "What if a warehouse had two managers?"
+            "Why is the repeated warehouse ID not redundant?",
+            "What if warehouse R had to be deleted later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.classify-anomalies.card-matters.v1",
+          "id": "isc-normalization-and-database-review.classify-anomalies.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two addresses are the costly one here. A check goes to the old address, comes back or is cashed by someone else, and the vendor charges interest while accounts payable insists that it was sent. Which address is right? The database cannot say, since it holds both.\n\nThe other two leave holes in place of conflicts. A vendor that cannot be entered in advance cannot be **approved** in advance, so the first order goes out before anyone has checked it. And a vendor erased with its order takes its history along, which is an odd thing to have to explain to an auditor.",
+          "text": "The name points to the evidence an examiner should look for, and each kind leaves a different trace. An update anomaly leaves conflicting values, which a query can find. An insert or delete anomaly leaves a gap, and a query over the existing rows cannot show what was never there.\n\nTake the vendor with two addresses at Polar Inc.\n\n1. The vendor moves. New orders show the new address, and six open orders still show the old one.\n2. Accounts payable mails a $9,000 check to the address on an old order. It comes back weeks later, or somebody else gets it.\n3. The vendor adds a late charge and holds the next delivery, while Polar's records say the invoice was paid.\n\nAn examiner who reports \"an address was wrong\" gets one address corrected. An examiner who reports an update anomaly explains that the design allows it for every vendor, and asks for a query of all vendors with more than one address.\n\nThe label also leads to the right repair. Better typing, or a rule on the address field, would not help, since both addresses are valid. Only a single home for the vendor's details stops the next conflict.",
           "followups": [
-            "How would you correct the two addresses?",
-            "Which data quality dimension do two addresses break?",
-            "What should happen to a vendor with no orders?"
+            "What are the four parts of a database finding?",
+            "Could a CHECK constraint have caught the old address?",
+            "How are duplicate vendor records different from this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.classify-anomalies.card-plain": 1,
-        "isc-normalization-and-database-review.classify-anomalies.card-example": 1,
-        "isc-normalization-and-database-review.classify-anomalies.card-matters": 1
+        "isc-normalization-and-database-review.classify-anomalies.card-example": 2,
+        "isc-normalization-and-database-review.classify-anomalies.card-matters": 2,
+        "isc-normalization-and-database-review.classify-anomalies.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "edc2f223ba01",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.first-normal-form.card-plain.v1",
-          "preset": "card-plain",
-          "text": "First normal form asks for a tidy grid: one thing in each box, no box repeated under numbered names, and a way to point to each row.\n\nA cell that says \"tent, stove, lantern\" is easy for a person to read, but a computer sees one long word. It cannot count stoves. Splitting the list into Product1, Product2, and Product3 looks tidier and is the same problem lying on its side: a fourth product has nowhere to go, and to find stoves you must look in three places.\n\nThe fix is to add **rows**, not columns. Three products take three rows.",
+          "id": "isc-normalization-and-database-review.first-normal-form.card-detail.v1",
+          "preset": "card-detail",
+          "text": "First normal form asks for a plain grid: one value in each box, one kind of value in each column, and a way to identify each row. Queries work on whole fields and whole rows, so the data has to be laid out that way.\n\n1. **Atomic values.** A field that says \"Trail Tent, 20; Camp Stove, 50\" is one piece of text to the database. It cannot add up the 50 stoves or join them to a product.\n2. **No repeating groups.** Splitting the list into Product1, Qty1, Product2, Qty2 is the same fault in another shape. A third product has nowhere to go, and every search has to read each numbered column.\n3. **A key.** After the split, several rows share an invoice number, so that number no longer identifies one row. The key becomes the pair (InvoiceID, ProductID).\n\nThe fix adds rows, never columns. An invoice for three products takes three rows.\n\nFirst normal form does not remove redundancy, and wrong answer choices often say that it does. The customer's name and credit limit now repeat on every line of the invoice, so there may be more repetition than before. What you gain is a table that can be queried and that is ready for the next two tests. Second and third normal form then move the repeated facts out.",
           "followups": [
-            "What becomes the key after the split?",
-            "Is a full address in one field atomic?",
-            "Does 1NF get rid of repeated data?"
+            "Which fields break second normal form after this split?",
+            "How does third normal form finish the job?",
+            "Is a table in 1NF still open to update anomalies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.first-normal-form.card-example.v1",
+          "id": "isc-normalization-and-database-review.first-normal-form.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. stores each employee's certificates like this:\n\n| EmployeeID | Cert1 | Cert2 |\n|---|---|---|\n| 5 | Forklift | First Aid |\n| 6 | First Aid | NULL |\n\nFirst Aid is in Cert2 for one person and in Cert1 for the other, so a search of Cert1 finds only employee 6. In 1NF, each certificate gets a row:\n\n| EmployeeID | Certificate |\n|---|---|\n| 5 | Forklift |\n| 5 | First Aid |\n| 6 | First Aid |\n\nOne search now finds both people, a third certificate fits, and the key is the **pair** of fields.",
+          "text": "Grizzly Inc. stores each employee's certificates like this:\n\n| EmployeeID | Cert1 | Cert2 |\n|---|---|---|\n| 5 | Forklift | First Aid |\n| 6 | First Aid | NULL |\n\n1. **Find the fault.** Cert1 and Cert2 hold the same kind of fact under numbered names, which is a repeating group.\n2. **See what it costs.** A search of Cert1 for First Aid finds only employee 6 and misses employee 5.\n3. **Fix it with rows.** Each certificate gets its own:\n\n| EmployeeID | Certificate |\n|---|---|\n| 5 | Forklift |\n| 5 | First Aid |\n| 6 | First Aid |\n\nOne search now finds both people. EmployeeID alone no longer identifies a row, so the key is the pair of fields.\n\n**Change one fact.** The two columns are HomePhone and WorkPhone instead. They look alike, but each has its own meaning, and a home number never belongs in the other column. That is not the numbered list that Cert1 and Cert2 are. If Grizzly wanted any number of phones for each person, though, a table of phones would again be the better design.",
           "followups": [
-            "Where would the certificate's expiry date go?",
-            "Is this table also in second normal form?",
-            "What if a certificate were entered twice?"
+            "Why does the pair make a good key here?",
+            "Which form does the new table satisfy beyond 1NF?",
+            "How should a certificate's issuing body be stored?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.first-normal-form.card-matters.v1",
+          "id": "isc-normalization-and-database-review.first-normal-form.card-matters.v2",
           "preset": "card-matters",
-          "text": "Numbered columns hide things from anyone who checks only the first. An auditor compares vendors' bank accounts with employees' accounts, looking for a match that would suggest fraud. If the vendor table has BankAccount1 and BankAccount2 and the test reads only the first, an employee's account sitting in the second is never compared.\n\nThe design also forces people to destroy evidence. When a vendor gets a third account, someone types over an old one, and the record of **where past payments went** is gone.\n\nA separate row for each account keeps every one, with room for the date it was added and who approved it.",
+          "text": "Numbered columns hide data from anyone who reads only the first one, and that includes the auditor. A test can be run correctly, return nothing, and still have looked at only half of the data.\n\nSuppose Honeycomb & Hollow LLP looks for employees who may be posing as vendors at Kodiak Co. The team compares employees' bank accounts with the BankAccount1 field in the vendor file and finds no match.\n\n1. The vendor table also has BankAccount2. An employee's account sits there, on a vendor with a very ordinary name.\n2. The test never reads that column, so the working papers say that no matches were found.\n3. Payments go on. Expenses are overstated by services that Kodiak never received, and the money goes to the employee.\n\nThe layout also destroys evidence. When a vendor gives a third account, someone types over an old one, and the record of where past payments went is gone.\n\nA table with one row for each account puts every account in the same column, so one search reads them all. It also has room for the date each account was added and who approved it, which is what an investigator would ask for first.",
           "followups": [
-            "How do I search numbered columns in the meantime?",
-            "What table would hold vendor bank accounts?",
-            "Can a list in one cell pass a CHECK?"
+            "What key would a vendor bank accounts table have?",
+            "How can I search both columns until this is fixed?",
+            "Which part of the examination finds repeating columns?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.first-normal-form.card-plain": 1,
-        "isc-normalization-and-database-review.first-normal-form.card-example": 1,
-        "isc-normalization-and-database-review.first-normal-form.card-matters": 1
+        "isc-normalization-and-database-review.first-normal-form.card-example": 2,
+        "isc-normalization-and-database-review.first-normal-form.card-matters": 2,
+        "isc-normalization-and-database-review.first-normal-form.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "fde5849d7a52",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.second-normal-form.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some rows need two facts to identify them, such as which invoice and which product. Every other box on such a row should be about that **combination**.\n\nQuantity is: 20 of this product on this invoice. The product's name is not. It is about the product alone and would be the same on any invoice. It has attached itself to half of the key, and so it gets copied onto every invoice that includes the product.\n\nSecond normal form sends those half-attached facts home, to a table about products. What stays behind truly needs both halves.",
+          "id": "isc-normalization-and-database-review.second-normal-form.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Second normal form is about rows that need two or more fields to identify them. If the key is (InvoiceID, ProductID), the row is about one product on one invoice, and every other field should describe that combination.\n\nTest each field by asking what determines it:\n\n| Field | Needs | Result |\n|---|---|---|\n| Quantity | Invoice and product | Stays |\n| UnitPrice | Invoice and product | Stays |\n| ProductName | Product alone | Partial dependency |\n| CustomerID | Invoice alone | Partial dependency |\n\nA partial dependency causes trouble because half of a composite key repeats. Product 201 appears on many invoices, so its name is written on many rows, and a product that has not sold has no row at all.\n\nThe repair moves each such field to a table keyed by the part it depends on. ProductName goes to Products and CustomerID to Invoices. What stays behind truly needs both halves.\n\nTwo points decide many exam questions:\n\n- **It builds on first normal form.** A table that still has a list in a cell fails 1NF, and that comes first.\n- **It does not catch everything.** After the split, Invoices may hold the customer's credit limit beside the customer number. That table has a single-field key, so it is in second normal form, yet the limit depends on a non-key field. Third normal form removes it.",
           "followups": [
-            "What is a composite key?",
-            "Can a table with a one-field key fail this?",
-            "Does passing 2NF mean the table is finished?"
+            "Why does UnitPrice depend on the whole key?",
+            "Would a surrogate key fix a partial dependency?",
+            "What is a candidate key?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.second-normal-form.card-example.v1",
+          "id": "isc-normalization-and-database-review.second-normal-form.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. counts stock with the key (StoreID, ProductID):\n\n| StoreID | ProductID | OnHand | StoreManager |\n|---|---|---:|---|\n| 1 | 17 | 40 | Ana Ruiz |\n| 1 | 30 | 12 | Ana Ruiz |\n| 2 | 17 | 25 | Sam Okoye |\n\nOnHand needs both the store and the product. StoreManager needs only the store, so it is a **partial dependency**, and Ana's name repeats for every product in her store.\n\nMove StoreManager to a Stores table keyed by StoreID. The stock table keeps StoreID, ProductID, and OnHand. When Ana leaves, one row changes, not hundreds.",
+          "text": "Polar Inc. counts stock in a table with the key (StoreID, ProductID):\n\n| StoreID | ProductID | OnHand | StoreManager |\n|---|---|---:|---|\n| 1 | 17 | 40 | Ana Ruiz |\n| 1 | 30 | 12 | Ana Ruiz |\n| 2 | 17 | 25 | Sam Okoye |\n\n1. **Test OnHand.** Store 1 alone gives 40 or 12, and product 17 alone gives 40 or 25. It takes both fields to know the count, so OnHand stays.\n2. **Test StoreManager.** Store 1 gives Ana Ruiz whatever the product. It needs only part of the key, so it is a **partial dependency**.\n3. **Fix it.** Move StoreManager to a Stores table keyed by StoreID. The stock table keeps StoreID, ProductID, and OnHand.\n\nWhen Ana leaves, one row changes instead of one for every product in the store.\n\n**Change one fact.** Each store has a different manager for each product. Now you need both the store and the product to name the manager. The field depends on the whole key and stays in the stock table, even though the names would still repeat.",
           "followups": [
-            "Which fields become foreign keys?",
-            "How do I test a field for this?",
-            "What if a product's color were in the table?"
+            "What if the product's color were in this table?",
+            "Can a new store now be added before it has stock?",
+            "Which fields should be declared foreign keys?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.second-normal-form.card-matters.v2",
+          "id": "isc-normalization-and-database-review.second-normal-form.card-matters.v3",
           "preset": "card-matters",
-          "text": "A partial dependency repeats one fact on every row that shares it. A product sold on 5,000 invoices has its name stored 5,000 times. Rename it and miss a few, and reports show two products, each with part of the sales. A new product also cannot be entered until it is sold.",
+          "text": "A partial dependency spreads one fact over every row that shares half of the key, so the busiest products and customers have the most copies to keep in step.\n\nSuppose Bear Co. stores ProductName on its invoice lines, and the Trail Tent appears on 5,000 of them. Marketing renames it \"Ridge Tent\". The update misses 1,200 older rows.\n\n1. Sales by product name now show two tents: 3,800 lines under one name and 1,200 under the other.\n2. Each looks like a modest seller, though together they are Bear's best product.\n3. The purchasing manager sets the reorder level from the report and orders too few. In spring, Bear runs out and loses the sales.\n\nTotal revenue in the ledger is right the whole time, so nothing in the closing process points to the error. It harms the decisions that depend on the detail.\n\nThe same weakness reaches an auditor who analyzes margins by product. Two names give two partial histories, and an unusual change in one of them may be nothing more than the rename. With the name stored once, in a Products table keyed by ProductID, a rename is one change, and every old line follows it.",
           "followups": [
-            "How would I find a product with two names?",
-            "Which anomaly blocks next season's products?",
-            "Does a surrogate key solve this?"
+            "How could a query find products with two names?",
+            "Which anomaly keeps an unsold product off the file?",
+            "Should the price also move to the Products table?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.second-normal-form.card-plain": 1,
-        "isc-normalization-and-database-review.second-normal-form.card-example": 1,
-        "isc-normalization-and-database-review.second-normal-form.card-matters": 2
+        "isc-normalization-and-database-review.second-normal-form.card-example": 2,
+        "isc-normalization-and-database-review.second-normal-form.card-matters": 3,
+        "isc-normalization-and-database-review.second-normal-form.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "8bb1b1b1c62b",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.single-field-key.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Second normal form forbids a fact from hanging on to **half** the key. If the key is one field, there is no half to hang on to.\n\nIt is like asking which half of a one-person team did the work. The question needs at least two people.\n\nSuch a table can still have a fact in the wrong place. The fact will be attached to some ordinary field instead, the way a customer's credit limit follows the customer number and not the invoice number. That is a real fault with a different name: third normal form.",
+          "id": "isc-normalization-and-database-review.single-field-key.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partial dependency means that a field depends on only part of the key. If the only key is a single field, it has no parts, so the fault cannot occur. Once such a table is in first normal form, it is in second normal form automatically.\n\nThat does not make the design sound. A field can still be in the wrong table by depending on an ordinary field. In an Orders table keyed by OrderID, CustomerCity follows CustomerID. The key has one field, so the fault has another name: a transitive dependency, which breaks third normal form.\n\nA quick way to sort them:\n\n1. **Look at the key.** If it is composite, test each field against its parts. If it is one field, skip that step.\n2. **Look at the non-key fields.** Ask whether any of them determines another. If so, the table breaks third normal form.\n\nThe word \"only\" on the front matters. The test applies to every candidate key, meaning every combination of fields that identifies a row, not just the one declared primary. If a table is keyed by a system-assigned LineID, but InvoiceID and ProductID together also identify each row, that pair is still a key, and ProductName still depends on part of it. A question that says a composite key was \"replaced by a single number\" is testing this point.",
           "followups": [
-            "What if another pair of fields also identifies each row?",
-            "What does a third normal form problem look like?",
-            "Must such a table still meet first normal form?"
+            "Must a table with one key field still pass 1NF?",
+            "How would I fix CustomerCity in the Orders table?",
+            "Why is a system-assigned key popular anyway?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.single-field-key.card-example.v1",
+          "id": "isc-normalization-and-database-review.single-field-key.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries lists its vans in a table with the single key VanID:\n\n| VanID | Model | MaxLoadLbs |\n|---|---|---:|\n| 1 | Hauler | 3000 |\n| 2 | Hauler | 3000 |\n| 3 | Swift | 1200 |\n\nThe load limit repeats, and something is clearly wrong. It is tempting to say \"partial dependency\", but VanID has no parts.\n\nMaxLoadLbs follows **Model**, which is not a key. That makes it a third normal form problem. A Models table with two rows, Hauler and Swift, would hold the limits, and the Vans table would keep VanID and Model.",
+          "text": "Panda Industries lists its vans in a table with the single key VanID:\n\n| VanID | Model | MaxLoadLbs |\n|---|---|---:|\n| 1 | Hauler | 3000 |\n| 2 | Hauler | 3000 |\n| 3 | Swift | 1200 |\n\n1. **Spot the repeat.** The 3,000-pound limit is written twice, so something looks misplaced.\n2. **Test second normal form.** VanID is one field, and nothing else identifies a van. A partial dependency is impossible.\n3. **Test third normal form.** MaxLoadLbs follows Model: a Hauler carries 3,000 pounds whichever van it is. Model is not a key, so this is a **transitive dependency**.\n4. **Fix it.** A Models table with two rows holds the limits. The Vans table keeps VanID and Model.\n\n**Change one fact.** Van 2 has been fitted with stronger springs and can carry 3,500 pounds. Model no longer determines the load, because two Haulers now have different limits. MaxLoadLbs is a fact about each van. It stays in the Vans table, and there is nothing to fix.",
           "followups": [
-            "How do I tell the two problems apart quickly?",
-            "What would the key of the Models table be?",
-            "What if one van had been modified?"
+            "Could three sample rows prove that Model decides the load?",
+            "What links the Vans table to the Models table?",
+            "Which anomaly would a new model with no vans cause?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.single-field-key.card-matters.v1",
+          "id": "isc-normalization-and-database-review.single-field-key.card-matters.v2",
           "preset": "card-matters",
-          "text": "Naming the wrong rule leads to the wrong repair. A reviewer who reports a \"second normal form violation\" on an invoice table keyed by InvoiceID sends the developer looking for a composite key that is not there. The finding comes back as mistaken, and the real fault, customer details copied onto every invoice, stays.\n\nThe customers are the ones who notice. Their credit limit or address is right on some invoices and stale on others.\n\nChecking the key first saves the trouble: one field means **skip straight to third normal form**, unless some other pair of fields also identifies each row.",
+          "text": "Naming the wrong rule leads to the wrong repair, or to none. A reviewer's report is read by a developer, who will look for exactly the fault it describes.\n\nSuppose an examiner reviews Sloth Bear Co.'s Invoices table, keyed by InvoiceID, which also stores the customer's address and credit limit. The report says the table \"violates second normal form\".\n\n1. The developer looks for a composite key, finds none, and answers that the finding is mistaken. On its wording, the developer is right.\n2. The finding is closed, and the customer details stay on every invoice.\n3. A customer moves. Statements built from older invoices go to the old address, payment arrives late, and staff chase a customer who never received the bill.\n\nThe report was right that something was wrong. It lost the argument because it named the wrong rule, and the company kept the problem.\n\nThe correct wording also tells the developer what to do. \"CreditLimit depends on CustomerID, a non-key field, which breaks third normal form\" points straight to a Customers table keyed by CustomerID. Checking the number of key fields first takes a few seconds and prevents the mistake.",
           "followups": [
-            "What is a candidate key?",
-            "Does adding a surrogate key avoid the 2NF test?",
-            "What do I check in a table with a composite key?"
+            "What else should the finding say besides the rule?",
+            "How do I check for hidden candidate keys?",
+            "What stays in Invoices after the repair?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.single-field-key.card-plain": 1,
-        "isc-normalization-and-database-review.single-field-key.card-example": 1,
-        "isc-normalization-and-database-review.single-field-key.card-matters": 1
+        "isc-normalization-and-database-review.single-field-key.card-example": 2,
+        "isc-normalization-and-database-review.single-field-key.card-matters": 2,
+        "isc-normalization-and-database-review.single-field-key.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "c4aa69f0b539",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.partial-dependency-scenario.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each row says, \"On this job, we used this many of this part.\" For the quantity, you must know both the job and the part. Change either one, and the number changes.\n\nFor the description, you need only the part. Part 88 is a brass valve on every job it was ever used for. So the description has nothing to do with the job, yet it is copied out again each time.\n\nThat is what \"depends on part of the key\" means: the box would hold the **same answer** whichever job you picked. It belongs on a list of parts.",
+          "id": "isc-normalization-and-database-review.partial-dependency-scenario.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each row says, \"On this job, we used this many of this part.\" The key has two fields because it takes both the job and the part to point to one row. Second normal form asks whether every other field needs both as well.\n\n- **QuantityUsed** does. Job 1 may use three of part 88, and job 2 may use ten. Change either half of the key, and the number changes.\n- **PartDescription** does not. Part 88 is a brass valve on every job. Knowing the part is enough, so the field depends on half of the key. That is a partial dependency.\n\nWhy this form and not another? The table passes first normal form: each field holds one value, there are no numbered columns, and there is a key. It does not fail third normal form first, because PartID is part of the key. A third normal form problem needs one non-key field to depend on another non-key field.\n\nAfter the split, the Parts table has one row for each part, keyed by PartID. PartID also stays in the work order table, where it does two jobs. It is half of the key there, and it is a foreign key that leads to the description. Students often remove it along with the description, which would leave quantities of nothing in particular.\n\nThe new table also lets a part be recorded before any job uses it.",
           "followups": [
-            "What links the Parts table to this one?",
-            "Would the part's cost also move?",
-            "Which anomaly does the repeated description invite?"
+            "What kind of field would break third normal form here?",
+            "Where would the date of the work order go?",
+            "How would a report show the description again?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.partial-dependency-scenario.card-example.v1",
+          "id": "isc-normalization-and-database-review.partial-dependency-scenario.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. records test scores with the key (EmployeeID, CourseID):\n\n| EmployeeID | CourseID | Score | CourseTitle |\n|---|---|---:|---|\n| 7 | C1 | 88 | Safety |\n| 9 | C1 | 74 | Safety |\n| 7 | C2 | 91 | Privacy |\n\nAsk what you need to know to fill in each box. For Score: the person **and** the course. For CourseTitle: the course only, since C1 is \"Safety\" for everyone.\n\nSo CourseTitle breaks second normal form. It moves to a Courses table with two rows, C1 and C2, and the scores table keeps EmployeeID, CourseID, and Score.",
+          "text": "Koala Co. records test scores in a table with the key (EmployeeID, CourseID):\n\n| EmployeeID | CourseID | Score | CourseTitle |\n|---|---|---:|---|\n| 7 | C1 | 88 | Safety |\n| 9 | C1 | 74 | Safety |\n| 7 | C2 | 91 | Privacy |\n\n1. **Test Score.** Employee 7 has 88 and 91, and course C1 has 88 and 74. It takes the person and the course to know the score, so Score stays.\n2. **Test CourseTitle.** C1 is \"Safety\" for everyone. The course alone is enough, so this is a partial dependency, and the table breaks **second normal form**.\n3. **Fix it.** A Courses table holds two rows, C1 and C2, with their titles. The scores table keeps EmployeeID, CourseID, and Score.\n\n**Change one fact.** The table also stores Trainer, and each employee is assigned a different trainer for each course. The trainer depends on the person and the course together, so it stays beside Score. If one trainer always taught a course, Trainer would move to Courses with the title.",
           "followups": [
-            "What if the test date were stored here too?",
             "Where would the employee's name go?",
-            "Could a course now exist with no scores?"
+            "Could a course now exist with no scores?",
+            "Does the split lose any of the original rows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.partial-dependency-scenario.card-matters.v1",
+          "id": "isc-normalization-and-database-review.partial-dependency-scenario.card-matters.v2",
           "preset": "card-matters",
-          "text": "When descriptions are typed on every work order, part 88 becomes \"Brass valve\", \"Valve, brass\", and \"BRS VLV\". A usage report by description shows three slow-moving parts where there is one fast one. The purchasing clerk lets it run out, and jobs wait.\n\nThe cost of the parts goes wrong as well if someone matches prices by description and two spellings find no match.\n\nWith a Parts table, there is **one spelling** to keep right. A new part can be added before its first use, and voiding the only work order that used a part does not erase the part.",
+          "text": "Copied descriptions turn one part into several, and anything grouped by description goes wrong from there.\n\nAt Grizzly Inc., technicians type the description on each work order. Over a year, part 88 becomes \"Brass valve\" on 300 lines, \"Valve, brass\" on 120, and \"BRS VLV\" on 80.\n\n1. The usage report by description shows three slow-moving parts, with 300, 120, and 80 used. The real figure is 300 + 120 + 80 = 500, if each line used one.\n2. The purchasing clerk sets the reorder level for a part that seems to be used 300 times a year. Stock runs out in August.\n3. Two repair jobs wait for valves, a customer cancels, and revenue is lost over a spelling.\n\nThe inventory count on the balance sheet may be perfectly right. The error sits in the information that managers use to buy.\n\nThe split fixes the cause, though not by itself the history. Someone has to decide which of the three spellings is correct before the Parts table is loaded, since a table keyed by PartID has room for one description. That question was always there. The old design never forced anyone to ask it.",
           "followups": [
             "How would I list parts with several descriptions?",
-            "What must be cleaned up before the split?",
-            "Does the split lose any information?"
+            "What if a part's only work order is voided?",
+            "Would grouping by PartID have avoided the problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.partial-dependency-scenario.card-plain": 1,
-        "isc-normalization-and-database-review.partial-dependency-scenario.card-example": 1,
-        "isc-normalization-and-database-review.partial-dependency-scenario.card-matters": 1
+        "isc-normalization-and-database-review.partial-dependency-scenario.card-example": 2,
+        "isc-normalization-and-database-review.partial-dependency-scenario.card-matters": 2,
+        "isc-normalization-and-database-review.partial-dependency-scenario.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "4ddc5fd442a0",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.surrogate-does-not-cure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Putting a new number on a box does not change what is inside it.\n\nSuppose each row was known by \"invoice 5001, product 201\", and the product's name was copied onto every such row. Now you add a line number and call that the key. The product's name is still copied onto every row. Nothing moved.\n\nThe old pair still points to exactly one row, so it could still serve as the key. That is why the test looks at **every possible key**, not only the one you happened to choose. Otherwise, any untidy table could be declared tidy by numbering its rows.",
+          "id": "isc-normalization-and-database-review.surrogate-does-not-cure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A surrogate key is a number that the system assigns, such as RowID, with no meaning of its own. Adding one changes how rows are identified. It does not change what each field depends on, and the dependency is the problem.\n\nTake invoice lines keyed by (InvoiceID, ProductID), with ProductName on each row. Replace the key with LineID, and compare:\n\n- **What changed.** A single number now points to each row, and the table looks as though it passes second normal form.\n- **What did not change.** ProductName still follows ProductID, and it is still copied onto every line that sells the product. A rename still has to reach every copy.\n\nThe rule closes this loophole by looking at every **candidate key**, meaning every smallest set of fields that identifies a row. The old pair still appears only once in the table, so it is still a candidate key, declared or not. A field that depends on part of it is still a partial dependency.\n\nThe cure is to move the field: a Products table keyed by ProductID, with ProductID left behind as the link.\n\nA surrogate key is not a fault. It is often a good choice, because it never changes and is easy to refer to. It is only the wrong tool for redundancy. When you see one on the exam, ask what identified the row before the number was added, and test each field against that.",
           "followups": [
-            "What would actually cure it?",
-            "When is a surrogate key a good idea?",
-            "What is a candidate key?"
+            "What constraint should protect the old pair?",
+            "Does the table also need testing for third normal form?",
+            "Which anomalies survive when a surrogate key is added?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.surrogate-does-not-cure.card-example.v1",
+          "id": "isc-normalization-and-database-review.surrogate-does-not-cure.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. adds RowID to its skills table to \"fix\" it:\n\n| RowID | EmployeeID | SkillID | Level | SkillName |\n|---|---|---|---|---|\n| 1 | 7 | S1 | High | Welding |\n| 2 | 9 | S1 | Low | Welding |\n| 3 | 7 | S4 | High | Wiring |\n\nRowID is unique, but so is the pair (EmployeeID, SkillID). SkillName still depends on SkillID alone, and \"Welding\" is still there twice. Rename the skill, and both rows have to change.\n\nThe cure is to **move the field**: a Skills table with S1 Welding and S4 Wiring. RowID can stay or go.",
+          "text": "Bear Co. adds RowID to its skills table to \"fix\" the repeated names:\n\n| RowID | EmployeeID | SkillID | Level | SkillName |\n|---|---|---|---|---|\n| 1 | 7 | S1 | High | Welding |\n| 2 | 9 | S1 | Low | Welding |\n| 3 | 7 | S4 | High | Wiring |\n\n1. **Look for other keys.** Each employee has one row for each skill, so (EmployeeID, SkillID) also identifies every row. It is still a candidate key.\n2. **Test the fields against it.** Level needs both the employee and the skill. SkillName needs only the skill, so the partial dependency remains.\n3. **Check the redundancy.** \"Welding\" is still written twice, and a rename still means two changes.\n4. **Fix it.** Move SkillName to a Skills table with two rows, S1 and S4. RowID can stay or go.\n\n**Change one fact.** Bear records a new row each time an employee is retested, so the same pair can appear again. The pair is no longer a key, and RowID is the only one. SkillName is still misplaced, but it now depends on SkillID as a non-key field, so the table breaks **third** normal form. The repair is the same.",
           "followups": [
-            "Should the pair be declared UNIQUE if RowID stays?",
-            "What new problem can RowID bring?",
-            "Does Level depend on the whole pair?"
+            "Does Level depend on RowID in the second case?",
+            "How would I test whether the pair is unique?",
+            "What does the Skills table use as its key?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.surrogate-does-not-cure.card-matters.v1",
+          "id": "isc-normalization-and-database-review.surrogate-does-not-cure.card-matters.v2",
           "preset": "card-matters",
-          "text": "The change gives a false all-clear. Someone checks the table, sees a neat one-field key, recalls that such tables cannot break second normal form, and moves on. The product names keep drifting apart, and the next report still splits one product's sales in two.\n\nIt can even make things worse. While (InvoiceID, ProductID) was the primary key, the database refused a second row for the same product on the same invoice. With only a RowID, it accepts one, and the customer can be **billed twice** for the same line.\n\nSo when you see a surrogate key, ask what identified the row before it.",
+          "text": "Adding a number gives a false all-clear, and it can remove a control that was working.\n\nWhile (InvoiceID, ProductID) was the primary key of Polar Inc.'s invoice lines, the database refused a second row for the same product on the same invoice. Then a developer replaces the pair with LineID and declares nothing else.\n\n1. An import runs twice. Each repeated line gets a fresh LineID, so the database accepts it.\n2. Invoice 5001 now lists 20 tents at $400 twice. The customer is billed 2 × $8,000 = $16,000 for goods worth $8,000.\n3. Revenue and receivables are overstated by $8,000, and the customer disputes the bill.\n\nMeanwhile, the fault that the change was meant to cure is still there. Product names keep drifting apart, and sales reports split one product into two.\n\nA reviewer who sees a neat one-field key, recalls that such tables cannot break second normal form, and moves on will miss both problems. Asking what else identifies each row finds the redundancy, and it leads to the missing safeguard: if a surrogate stays, the old pair should be declared unique.",
           "followups": [
-            "What constraint keeps the old pair unique?",
-            "How would I spot the repeated field?",
-            "Do most accounting systems use surrogate keys?"
+            "How would a query find the duplicated lines?",
+            "Is a unique constraint as strong as a primary key?",
+            "What is the real repair for the product names?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.surrogate-does-not-cure.card-plain": 1,
-        "isc-normalization-and-database-review.surrogate-does-not-cure.card-example": 1,
-        "isc-normalization-and-database-review.surrogate-does-not-cure.card-matters": 1
+        "isc-normalization-and-database-review.surrogate-does-not-cure.card-example": 2,
+        "isc-normalization-and-database-review.surrogate-does-not-cure.card-matters": 2,
+        "isc-normalization-and-database-review.surrogate-does-not-cure.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "6e71e660b1e5",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.price-on-invoice-line.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Your grocery receipt from last year says that milk cost $3. The shelf label today says $4. The receipt is not out of date. It records what you paid, and that will never change.\n\nThe price on the invoice line is the receipt, and the list price on the product is the shelf label. They may show the same number on the day of the sale, which makes one look like a copy of the other. But they answer different questions: \"What did we **charge** on this invoice?\" and \"What do we **ask** today?\"\n\nBecause they are two facts, storing both is not repetition.",
+          "id": "isc-normalization-and-database-review.price-on-invoice-line.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two fields can hold the same number and still be two facts. ListPrice answers \"What do we ask for this product today?\" UnitPrice answers \"What did we charge for it on this invoice?\" They often agree on the day of the sale, which is why one looks like a copy of the other.\n\nThe dependency test settles it. To know the list price, you need only the product. To know the price charged, you need the product **and** the invoice, because another customer may have had a discount and another date may have had another price. UnitPrice depends on the whole key of the invoice line, so it passes second normal form where it is.\n\nAsk one more question: if the first value changes, should the second change too? When a customer's name is corrected, every copy of it should follow, so those copies are redundant. When the list price rises, last year's invoices must not follow. That difference marks a separate fact.\n\nThe same reasoning protects other fields that record a moment, such as the unit cost agreed on a purchase order.\n\nIt does not protect everything on the line. ProductName describes the product, not the sale, and it should be stored once. A stored line total can be worked out from quantity and unit price, so it repeats what the row already says. An exam question may put one of these beside UnitPrice and ask which field is misplaced.",
           "followups": [
-            "What if every invoice used the list price?",
-            "Would a stored line total be redundant?",
-            "How do I tell a copy from a separate fact?"
+            "What if every invoice always used the list price?",
+            "Why does a stored line total break third normal form?",
+            "How do I test a dependency from sample rows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.price-on-invoice-line.card-example.v1",
+          "id": "isc-normalization-and-database-review.price-on-invoice-line.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. sells 100 lanterns to Cub Co. in March at $30 each and bills 100 × $30 = $3,000. Cub pays in full. In June, Polar raises the list price to $34.\n\nIf the invoice line stored no price and looked it up in Products, the March invoice would now read 100 × $34 = $3,400. Against the $3,000 received, it would seem that Cub still owes **$400** it was never charged.\n\nWith UnitPrice stored on the line, March still says $30, and the invoice stays settled.",
+          "text": "Polar Inc. sells 100 lanterns to Cub Co. in March at $30 each. The invoice is 100 × $30 = $3,000, and Cub pays it in full. In June, Polar raises the list price to $34.\n\n1. **With UnitPrice on the line.** The March line still says $30. The invoice still totals $3,000, and nothing is owed.\n2. **Without it.** The system would look the price up in Products each time. The March invoice would now read 100 × $34 = $3,400. Against the $3,000 received, Cub would seem to owe **$400** that it was never charged.\n\nSo UnitPrice is not a copy of ListPrice. It is the only record of what was agreed in March.\n\n**Change one fact.** The invoice line also stores ListPrice, copied from Products when the sale is made and labeled in the dictionary as \"list price on the invoice date\". That is a fact about the sale too, and it is useful for measuring discounts. If the field were meant to show today's list price, however, it would be a redundant copy that goes wrong at the next price change.",
           "followups": [
-            "Which key does UnitPrice depend on?",
-            "What if Polar gave Cub a discount?",
-            "Where else does a past price have to be kept?"
+            "What if Polar gave Cub a discount in March?",
+            "Would it be safe to store the $3,000 as well?",
+            "Which fields on the line depend on ProductID alone?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.price-on-invoice-line.card-matters.v1",
+          "id": "isc-normalization-and-database-review.price-on-invoice-line.card-matters.v2",
           "preset": "card-matters",
-          "text": "A well-meaning developer who \"cleans up the duplication\" would rewrite history. Every past invoice would change whenever someone edits the price list. Reported revenue for closed years would shift, statements sent to customers would not match the system, and an auditor who recalculates an old invoice would find that it no longer agrees with the signed copy.\n\nThe opposite slip is just as real: a reviewer reports the field as a fault, and the client spends money fixing something that was right.\n\nThe question that prevents both is simple. **Does this field describe the record it sits in?** Here it does.",
+          "text": "An invoice is evidence of a past event, and a past event does not change when a price list does. A design that looks up today's price has thrown away the evidence.\n\nSuppose a developer at Panda Industries removes UnitPrice from the invoice lines to \"clean up the duplication\". In January of Year 2, list prices rise by 5%. Year 1 sales had been $2,000,000, all at list price.\n\n1. Every report of Year 1 sales now multiplies old quantities by new prices: $2,000,000 × 1.05 = $2,100,000.\n2. Year 1 revenue appears overstated by $100,000 in a year that is already closed. It no longer agrees with the general ledger.\n3. Statements show old invoices as underpaid, and customers are chased for money they do not owe.\n4. An auditor who recalculates a sample of invoices finds that none agrees with the copy the customer received.\n\nThe opposite mistake costs money too. A reviewer who reports UnitPrice as a normalization fault sends the client to repair something that was right, and following the advice would cause the damage above.\n\nOne question prevents both: does the field describe the record it sits in?",
           "followups": [
-            "Which other fields look redundant but are not?",
             "How could an auditor use both prices together?",
-            "Does the same hold for a unit cost on orders?"
+            "Is a unit cost on a purchase order the same case?",
+            "What should the data dictionary say about UnitPrice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.price-on-invoice-line.card-plain": 1,
-        "isc-normalization-and-database-review.price-on-invoice-line.card-example": 1,
-        "isc-normalization-and-database-review.price-on-invoice-line.card-matters": 1
+        "isc-normalization-and-database-review.price-on-invoice-line.card-example": 2,
+        "isc-normalization-and-database-review.price-on-invoice-line.card-matters": 2,
+        "isc-normalization-and-database-review.price-on-invoice-line.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "b54cd493637d",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.third-normal-form.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A row about an invoice may say who the customer is. It should not go on to tell you the customer's life story.\n\nThe credit limit is about the customer, not the invoice. It sits on the invoice row only because the customer's number does. That is the chain: the invoice leads to the customer, and the customer leads to the limit. A fact that arrives second hand, through another field, belongs in a table about **that other thing**.\n\nSo the invoice keeps the customer's number, and the limit goes to the customer list, where it is written once.",
+          "id": "isc-normalization-and-database-review.third-normal-form.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Third normal form deals with facts that arrive second hand. In an Invoices table keyed by InvoiceID, the credit limit can be found from the invoice, but only by way of the customer: the invoice tells you the customer, and the customer tells you the limit. The limit is a fact about the customer, stored on a row about an invoice.\n\n**How to find it.** Set the key aside and compare the other fields with one another. If knowing one tells you another, as CustomerID tells you CustomerName, the second is misplaced.\n\n**How to fix it.** Move CustomerName and CreditLimit to a Customers table keyed by CustomerID. Leave CustomerID in Invoices as a foreign key. CustomerID was never the problem, because it is a fact about the invoice: it says who was billed.\n\n**How it differs from second normal form.** In both, a field depends on the wrong thing. In a partial dependency, that thing is part of a composite key. In a transitive dependency, it is a field outside the key. So a table with a single-field key can fail the third test but not the second.\n\n**Why stop here.** Higher forms exist (Boyce-Codd, fourth, and fifth), but they deal with rarer dependencies. In third normal form, each fact about a customer, product, or invoice already has one home, which is what a system that records daily transactions needs.\n\nFields calculated from others in the same row, such as a stored line total, fail this test as well.",
           "followups": [
-            "How is this different from second normal form?",
-            "Are there normal forms beyond the third?",
-            "Why does the customer number stay on the invoice?"
+            "How do I confirm that one field determines another?",
+            "When is it reasonable to stop short of 3NF?",
+            "What makes a split lossless?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.third-normal-form.card-example.v1",
+          "id": "isc-normalization-and-database-review.third-normal-form.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s Employees table has one key, EmployeeID:\n\n| EmployeeID | Name | JobCode | JobTitle |\n|---|---|---|---|\n| 1 | Ana Ruiz | W2 | Welder |\n| 2 | Sam Okoye | W2 | Welder |\n| 3 | Lena Park | D1 | Driver |\n\nName is about the employee. JobCode is too: it says which job this person holds. JobTitle is about the **job code**: W2 means Welder whoever holds it.\n\nSo JobTitle moves to a Jobs table keyed by JobCode, with two rows. If \"Welder\" becomes \"Fabricator\", one row changes, and everyone with code W2 follows.",
+          "text": "Grizzly Inc.'s Employees table has one key, EmployeeID:\n\n| EmployeeID | Name | JobCode | JobTitle |\n|---|---|---|---|\n| 1 | Ana Ruiz | W2 | Welder |\n| 2 | Sam Okoye | W2 | Welder |\n| 3 | Lena Park | D1 | Driver |\n\n1. **Check the first two forms.** Each field holds one value, and the key is a single field. The table is in second normal form.\n2. **Compare the non-key fields.** Name and JobCode each describe the employee. JobTitle follows JobCode: W2 means Welder whoever holds it.\n3. **Name the fault.** EmployeeID leads to JobCode, and JobCode leads to JobTitle. That is a **transitive dependency**.\n4. **Fix it.** A Jobs table keyed by JobCode holds W2 and D1 with their titles. JobCode stays in Employees.\n\nIf \"Welder\" becomes \"Fabricator\", one row changes.\n\n**Change one fact.** Managers may give each employee a personal title, so Ana is \"Senior Welder\" and Sam is \"Welder\", both with code W2. JobCode no longer determines the title. JobTitle is now a fact about the employee, and it belongs in the Employees table.",
           "followups": [
-            "Would each person's pay rate also move?",
-            "What is a transitive dependency?",
-            "Is this table in second normal form already?"
+            "Would an hourly rate set by job code also move?",
+            "What would stop someone from entering code X9?",
+            "Where would I confirm that W2 has one title?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.third-normal-form.card-matters.v1",
+          "id": "isc-normalization-and-database-review.third-normal-form.card-matters.v2",
           "preset": "card-matters",
-          "text": "Most messy business tables have exactly this fault, because it is so convenient to have the customer's name, city, and credit limit right there on each order.\n\nThen the customer moves. Orders from before and after show different cities, and nobody can tell whether that is history or an error. Sales by city is wrong, and so is the sales tax if it is worked out from the city on the order.\n\nGoing as far as third normal form is usually **enough** for a system that records transactions. Each fact has one home, and the staff who key orders never have to know how many copies exist.",
+          "text": "This is the fault that busy systems collect most easily, because it is convenient to have the customer's name, city, and credit limit right there on each order. The convenience lasts until something about the customer changes.\n\nSuppose Koala Co. stores CustomerCity on every order, and a large customer moves from Reno to Salem in July. Orders from January to June totaled $400,000, and later ones total $500,000.\n\n1. A clerk, meaning well, changes the city on some of the old orders but not on all of them.\n2. Sales by city now depend on which rows were changed. Neither the Reno figure nor the Salem figure can be trusted, though total sales of $900,000 are right.\n3. Management closes the Reno sales office because the report shows little business there, and customers who are still in Reno go elsewhere.\n\nNobody can repair the report from the database alone, because an old city might be history or might be an error.\n\nWith the city stored once, in Customers, there is no doubt about where the customer is now. If Koala needs to know where each order was shipped, that is a different fact, and it deserves its own field on the order with a name that says so.",
           "followups": [
-            "When is stopping short of 3NF acceptable?",
             "How would I list customers with two cities?",
-            "What constraint should link orders to customers?"
+            "Which anomaly did the clerk's change cause?",
+            "What does referential integrity add after the split?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.third-normal-form.card-plain": 1,
-        "isc-normalization-and-database-review.third-normal-form.card-example": 1,
-        "isc-normalization-and-database-review.third-normal-form.card-matters": 1
+        "isc-normalization-and-database-review.third-normal-form.card-example": 2,
+        "isc-normalization-and-database-review.third-normal-form.card-matters": 2,
+        "isc-normalization-and-database-review.third-normal-form.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "fddcb10dca21",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.transitive-dependency-scenario.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start with the key. It is one field, ShipmentID, so nothing can be hanging on to half of it. That rules out second normal form.\n\nNext, ask of each box, \"Is this about the shipment?\" CarrierID is: it says who carried this one. CarrierName is not. It is about the carrier and would be the same on every shipment that carrier ever took.\n\nSo the name reaches the shipment **through** the carrier's ID. Give carriers their own list, and leave the ID behind as the pointer.",
+          "id": "isc-normalization-and-database-review.transitive-dependency-scenario.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Work through the forms in order, and the answer appears at the third.\n\n1. **First normal form.** Each field holds one value, there are no numbered columns, and ShipmentID identifies each row. It passes.\n2. **Second normal form.** The key is one field, so nothing can depend on half of it. It passes.\n3. **Third normal form.** Compare the two non-key fields. CarrierID is about the shipment: it says who carried this one. CarrierName is about the carrier. It is the same on every shipment that carrier takes, and it follows CarrierID. One non-key field determines another, so it fails.\n\nThe chain runs from ShipmentID to CarrierID to CarrierName. The name does depend on the key, but only by way of the carrier.\n\nThe repair moves the name and keeps the ID. The Carriers table has one row for each carrier, and CarrierID in Shipments becomes a foreign key. It is tempting to move both fields out of Shipments, but then no shipment would say who carried it. It is equally wrong to leave the name in both places, since that keeps the redundancy.\n\nAll of this rests on a business rule: each CarrierID has exactly one name. That is what an ID is for, so an exam question may expect you to accept it unless the facts say otherwise. In practice, an examiner confirms it in the data dictionary.",
           "followups": [
             "What if the table also stored the carrier's phone?",
-            "What would enforce the link to Carriers?",
-            "How do I know the ID determines the name?"
+            "Is CarrierID repeating on many shipments redundant?",
+            "How could rows show that the ID does not determine the name?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.transitive-dependency-scenario.card-example.v1",
+          "id": "isc-normalization-and-database-review.transitive-dependency-scenario.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s expense reports look like this, with ReportID as the key:\n\n| ReportID | Amount | CostCenterID | CostCenterName |\n|---|---:|---|---|\n| 1 | 200 | 40 | Sales West |\n| 2 | 90 | 40 | Sales West |\n| 3 | 310 | 55 | Repairs |\n\nAmount and CostCenterID describe the report. CostCenterName describes cost center 40 or 55, a non-key field, so the table breaks **third normal form**.\n\nThe fix is a CostCenters table with two rows. Reports 1 and 2 keep the number 40 and look the name up when a statement is printed.",
+          "text": "Bear Co.'s expense reports are stored like this, with ReportID as the key:\n\n| ReportID | Amount | CostCenterID | CostCenterName |\n|---|---:|---|---|\n| 1 | 200 | 40 | Sales West |\n| 2 | 90 | 40 | Sales West |\n| 3 | 310 | 55 | Repairs |\n\n1. **Sort the fields by what they describe.** Amount and CostCenterID describe the report. CostCenterName describes the cost center.\n2. **Name the fault.** CostCenterName follows CostCenterID, a non-key field, so the table breaks **third normal form**.\n3. **Split it.** A CostCenters table holds two rows, 40 and 55. The reports keep the number, and a join on CostCenterID brings the name back for printing.\n\nRename cost center 40, and one row changes instead of two.\n\n**Change one fact.** One report may be shared by several cost centers, with an amount for each. ReportID alone no longer identifies a row, so the key becomes (ReportID, CostCenterID). CostCenterName now follows part of the key. The same field breaks **second normal form** instead, and the repair is still a CostCenters table.",
           "followups": [
-            "How would a query bring the name back?",
-            "What if cost center 40 were renamed?",
-            "Is Amount a calculated field here?"
+            "Which anomaly would a new, unused cost center show?",
+            "What constraint would stop a report for cost center 99?",
+            "Does Amount depend on the whole key in the second case?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.transitive-dependency-scenario.card-matters.v1",
+          "id": "isc-normalization-and-database-review.transitive-dependency-scenario.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that pays its carriers by adding up shipments may group them by name. If \"Alder Freight\" is typed as \"Alder Frt\" on 30 rows, those 30 shipments fall into a separate group. The carrier's bill then looks **higher than the shipments support**, and someone wastes a week disputing charges that are right.\n\nChanging the name after a merger is just as awkward, with thousands of old rows to edit and no way of knowing whether all were found.\n\nWith one Carriers row, neither can happen, and an order for a carrier that is not on the list can be refused.",
+          "text": "A company that checks bills against its own records needs all of a supplier's activity in one place. Names typed again and again scatter it.\n\nPanda Industries checks each carrier's monthly bill by adding up shipments grouped by CarrierName. Alder Freight carried 500 shipments at $40 each and bills 500 × $40 = $20,000. On 30 rows, the name was typed \"Alder Frt\".\n\n1. Panda's report shows 470 shipments for Alder Freight: 470 × $40 = $18,800.\n2. The bill looks $20,000 - $18,800 = $1,200 too high. Accounts payable holds the payment and disputes a charge that is correct.\n3. If nobody finds the other 30 rows, Panda accrues only $18,800. Freight expense and payables are understated by $1,200, and a carrier that did its job goes unpaid.\n\nThe error could also run the other way. A shipment charged to a made-up carrier with a similar name could pass unnoticed among the misspellings.\n\nWith one row in a Carriers table, a shipment holds only the number, so there is no name to misspell. An enforced foreign key also refuses a shipment for a carrier that nobody has set up.",
           "followups": [
-            "Which anomaly does the misspelling show?",
             "How would a query find carriers with two names?",
-            "Should the old name be kept for history?"
+            "Would grouping by CarrierID have fixed the report?",
+            "What if a carrier changes its name after a merger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.transitive-dependency-scenario.card-plain": 1,
-        "isc-normalization-and-database-review.transitive-dependency-scenario.card-example": 1,
-        "isc-normalization-and-database-review.transitive-dependency-scenario.card-matters": 1
+        "isc-normalization-and-database-review.transitive-dependency-scenario.card-example": 2,
+        "isc-normalization-and-database-review.transitive-dependency-scenario.card-matters": 2,
+        "isc-normalization-and-database-review.transitive-dependency-scenario.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "762ded06f803",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.lossless-split.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A split is lossless if joining the pieces gives back every original row, no more and no fewer. The surprise is \"no more\": a bad split can invent combinations that never happened, and you cannot tell them from real ones. Splitting on a proper key gives each row exactly one partner.",
+          "id": "isc-normalization-and-database-review.lossless-split.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Normalization cuts one table into several, so there has to be proof that nothing was lost in the cutting. The proof is to join the pieces on their keys and compare the result with the original. It must have every original row, and no others.\n\nBoth halves of that test matter:\n\n- **No missing rows.** If a row does not come back, a fact has gone. This can happen when a row in one new table has no partner in the other, such as an invoice whose customer was never loaded.\n- **No extra rows.** This one is less obvious. A bad split can produce combinations that never happened. They look like real rows, so the true ones can no longer be told apart. More rows means less information.\n\nWhat prevents extra rows is the field the two tables share. It should be the key of at least one of them, so that each row on the other side finds exactly one partner. Splitting customer details into a table keyed by CustomerID meets this condition. Two tables that share a field which repeats in both do not.\n\nThis is why each normal form moves a field to a table keyed by whatever determines it, and leaves that key behind. Do the step properly, and the split is lossless.\n\nLossless does not mean that the data was right. A conversion can faithfully carry over an error. Bear Co. still had to decide which of two credit limits was correct.",
           "followups": [
-            "How do I test whether a split was lossless?",
-            "Why does a bad split create extra rows?",
-            "Does every normalization step need this check?"
+            "How would I test a split with a query?",
+            "Why did Bear have to pick one credit limit?",
+            "Does a lossless split also guarantee third normal form?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.lossless-split.card-example.v2",
+          "id": "isc-normalization-and-database-review.lossless-split.card-example.v3",
           "preset": "card-example",
-          "text": "At Panda Industries, Ana is **Lead** on project A and **Tester** on project B.\n\n- **Bad split:** one table lists Ana's projects and another Ana's roles. Joining gives four rows, including a false \"Lead on B\".\n- **Good split:** project and role stay together, and only Ana's name moves to an Employees table. Joining on employee ID gives back the two real rows.",
+          "text": "At Panda Industries, Ana is Lead on project A and Tester on project B. The original table has two rows for her.\n\n**A bad split.** One table lists Ana's projects (A and B), and another lists her roles (Lead and Tester). The two share only her employee ID, which repeats in both.\n\n1. Join them on the employee ID. Each of the 2 projects meets each of the 2 roles: 2 × 2 = 4 rows.\n2. Two are true: Lead on A and Tester on B.\n3. Two never happened: Tester on A and Lead on B. Nothing marks them as false.\n\n**A good split.** Project and role stay together in one row, and only Ana's name moves to an Employees table keyed by employee ID. Each assignment finds one employee, so the join gives back the 2 real rows. This split is **lossless**.\n\n**Change one fact.** Ana works only on project A, as Lead. The bad split now gives 1 × 1 = 1 row, which happens to be right. The design is still unsafe. The first employee with two projects will break it, so a test on a few simple rows proves little.",
           "followups": [
             "What is the key of the assignments table?",
-            "How many rows would three projects and roles give?",
-            "Would a total of hours be wrong after the bad split?"
+            "Which field is shared in a safe split of invoices?",
+            "What would an inner join do to an unmatched row?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.lossless-split.card-matters.v1",
+          "id": "isc-normalization-and-database-review.lossless-split.card-matters.v2",
           "preset": "card-matters",
-          "text": "When a company moves from one big spreadsheet to a proper database, the old file is cut into tables and usually put away. If the cut was wrong, the original facts cannot be recovered from the new system. Nobody can say which customer was charged which price, and the invoices that are rebuilt for a dispute may be fiction.\n\nThe totals give it away. Join the new tables, count the rows, and add up the amounts. If 8,000 rows went in and 8,300 come out, sales are **overstated** by the rows that were invented.\n\nThe time to run that test is before the old file is retired.",
+          "text": "A conversion happens once, and the old file is usually put away afterward. If the split was wrong, the original facts may be impossible to recover from the new system.\n\nSuppose Kodiak Co. moves 8,000 invoice lines, worth $4,000,000, from a spreadsheet into new tables. Nobody joins them back to compare.\n\n1. The split separated prices from the invoices they belonged to. When the tables are joined, 8,300 rows come out.\n2. The 300 invented rows add $150,000, so the sales report shows $4,150,000. Revenue and receivables from the report are overstated by $150,000.\n3. A customer disputes an invoice. Kodiak rebuilds it from the new tables and sends a line that was never sold. The customer wins the dispute, and trust in every other bill suffers.\n\nThe test that would have caught this is short. Count the rows, and add up the amounts, before and after. Compare a sample of rebuilt rows with the originals too, because matching totals can hide errors that offset.\n\nThe time to run it is before the old file is retired. An auditor who relies on the new system will ask for evidence that it was done.",
           "followups": [
-            "What if the join returns fewer rows?",
-            "Who should sign off on the conversion?",
-            "Can matching totals still hide a bad split?"
+            "Why did the split create rows that never existed?",
+            "What if fewer than 8,000 rows had come back?",
+            "How should the new tables have been designed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.lossless-split.card-plain": 2,
-        "isc-normalization-and-database-review.lossless-split.card-example": 2,
-        "isc-normalization-and-database-review.lossless-split.card-matters": 1
+        "isc-normalization-and-database-review.lossless-split.card-example": 3,
+        "isc-normalization-and-database-review.lossless-split.card-matters": 2,
+        "isc-normalization-and-database-review.lossless-split.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "632457d4ed16",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.stored-calculated-field.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Writing \"the baby is 20 days old\" on a photo is true on the day you write it. Two months later, the note still says 20. The baby has gone on growing, and the note has not.\n\nA stored DaysOutstanding is that note. On March 21, somebody touched the record, and the system wrote down 20. Nobody touched it again, so on May 30 it still says 20, while the invoice is 90 days old.\n\nThe date on the invoice never goes stale. So keep the **date**, and work out the age at the moment someone asks.",
+          "id": "isc-normalization-and-database-review.stored-calculated-field.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The invoice date is a fact that never changes. The number of days since then is a calculation, and it changes every midnight. Storing the result keeps one day's answer and lets the calendar move on.\n\nFollow the dates. March 21 is 20 days after March 1, so the system saved 20. Nobody touched the invoice again, so nothing recalculated it. May 30 is 30 days to March 31, another 30 to April 30, and another 30 to May 30, or 90 in all. The field still says 20.\n\nThere are two kinds of calculated fields, and they go wrong in different ways:\n\n- **Calculated from the row.** A line total depends on quantity and unit price. It goes wrong when someone changes one of them and not the total. A computed column, which the database maintains itself, prevents that.\n- **Calculated from the calendar.** Age and days outstanding go wrong with nobody doing anything at all, so controls over changes do not help.\n\nNormalization treats both as a fact stored a second time, since each can be worked out from data already there. The cure is to store the source, here InvoiceDate, and calculate when reading.\n\nA nightly update would narrow the gap, but it adds a process that can fail without anyone noticing. A calculated value stored on purpose should be documented in the dictionary and reconciled to its source.",
           "followups": [
-            "How does a query work out the days?",
-            "Would updating the field every night solve it?",
-            "What other fields go stale like this?"
+            "When is it acceptable to store a calculated total?",
+            "Which normal form does a stored line total break?",
+            "What would the aging query look like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.stored-calculated-field.card-example.v1",
+          "id": "isc-normalization-and-database-review.stored-calculated-field.card-example.v2",
           "preset": "card-example",
-          "text": "Lena Park joins Kodiak Co. in June of Year 1, aged 39, and the HR system stores Age = 39. She turns 40 that September.\n\nIn December of Year 3, Kodiak offers a health check to everyone aged 40 or over and pulls the list with `Age >= 40`. Lena is now 42, but the field still says 39, because nobody has edited her record. She is **not on the list**.\n\nHer birth date was in the system all along. A query that compares it with today's date would have included her, without anyone updating anything.",
+          "text": "Lena Park joins Kodiak Co. in June of Year 1, aged 39. The HR system stores Age = 39. She turns 40 that September.\n\nIn December of Year 3, Kodiak offers a health check to every employee aged 40 or over, and HR pulls the list with `Age >= 40`.\n\n1. **What the field says.** Nobody has edited Lena's record since she joined, so Age is still 39.\n2. **What is true.** She turned 40 in Year 1, 41 in Year 2, and 42 in September of Year 3.\n3. **The result.** The query tests 39 >= 40, which is false. Lena is **not on the list**.\n\nHer birth date was in the system all along. A query that works out the age from it on the day it runs would have included her.\n\n**Change one fact.** The field is HireAge, defined in the dictionary as \"age on the hire date\". Now 39 is right, and it will always be right, because the date it refers to is fixed. It still repeats what the birth date and hire date already show, so it is redundant, but it does not go stale as the calendar moves.",
           "followups": [
-            "What if the calculated field uses only the same row?",
-            "What is a computed column?",
-            "How would Kodiak find other stale ages?"
+            "How would Kodiak find other ages that are out of date?",
+            "Could a computed column hold today's age?",
+            "What else in an HR file changes with the calendar?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.stored-calculated-field.card-matters.v1",
+          "id": "isc-normalization-and-database-review.stored-calculated-field.card-matters.v2",
           "preset": "card-matters",
-          "text": "An aging report sorts receivables by how late they are, and the older ones get a bigger allowance. If a 90-day invoice claims to be 20 days old, it sits in the healthy column. The allowance for credit losses is **too small**, receivables and income are too high, and nobody phones a customer who is in trouble.\n\nThe error leans one way, too. A stale figure is always younger than the truth, never older, so the report always flatters the company.\n\nAn auditor can expose it in minutes by working out the days from the invoice dates and comparing the two.",
+          "text": "An aging report decides which customers get a phone call and how large the allowance for credit losses should be. Both depend on the age of each invoice, so a stale age does harm in two places.\n\nSuppose Grizzly Inc. reserves 2% of invoices up to 30 days old and 30% of those 90 days or older. A $100,000 invoice is 90 days old, but the stored field still says 20.\n\n1. The report puts it with the current invoices: $100,000 × 2% = $2,000.\n2. Its true age calls for $100,000 × 30% = $30,000.\n3. The allowance is $28,000 too small. Net receivables and income before tax are overstated by $28,000, and nobody calls a customer who may be about to fail.\n\nThe error leans one way. A stored age is never older than the truth, only younger, so the report always makes receivables look healthier than they are. The invoices that nobody has touched for months are the most wrong, and they are often the ones in trouble.\n\nAn auditor can test the whole file quickly by working out the days from the invoice dates and comparing them with the field.",
           "followups": [
-            "Which invoices would be the most wrong?",
-            "Is a stored invoice total just as risky?",
-            "Which date should the age be counted from?"
+            "Which invoices would show the largest differences?",
+            "Does a stored invoice total carry the same risk?",
+            "What should be done with the DaysOutstanding field?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.stored-calculated-field.card-plain": 1,
-        "isc-normalization-and-database-review.stored-calculated-field.card-example": 1,
-        "isc-normalization-and-database-review.stored-calculated-field.card-matters": 1
+        "isc-normalization-and-database-review.stored-calculated-field.card-example": 2,
+        "isc-normalization-and-database-review.stored-calculated-field.card-matters": 2,
+        "isc-normalization-and-database-review.stored-calculated-field.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "23c9c8d240d6",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.judging-redundancy.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Finding the same fact in two places is not a verdict. It is a reason to ask three things, much as you would about a spare key under a doormat.\n\nDid someone put it there on purpose? Is it written down, so that people know it exists? And does anyone check that it still fits the lock?\n\nA copy that passes all three is a choice, usually made for speed. A copy that nobody planned, nobody knows about, and nobody checks is an accident waiting to happen: one day the original will change, and **the copy will not**.",
+          "id": "isc-normalization-and-database-review.judging-redundancy.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Finding the same fact in two places is a reason to ask questions, not a conclusion. Storing data twice on purpose is called denormalization, and it can be a sound choice, usually to make reading faster. The three questions separate a choice from an accident.\n\n1. **Is it deliberate?** Someone should be able to say why the copy exists. A stored invoice total saves adding up lines each time a statement or aging runs. \"It has always been there\" is not a reason.\n2. **Is it documented?** The data dictionary should say that the field is a copy or a calculation, and of what. Otherwise, a clerk or developer may treat it as an independent fact and change one side only.\n3. **Is it reconciled?** Someone compares the copy with its source on a schedule and looks into differences. This tells you whether the two agree today. The first two only tell you that they were meant to.\n\nAll three are needed. A documented total that nobody checks may already be wrong, and one failed question is enough for a finding.\n\nThe setting matters as well. In a warehouse table that only a controlled load can change, copies cannot be edited apart. In a table that clerks edit every day, they can, so the same repetition needs much closer control.\n\nFirst make sure that it really is a copy. A foreign key repeats by design, and the price charged on an invoice line is a fact of its own.",
           "followups": [
-            "What does \"reconciled\" mean for a stored total?",
-            "Where is deliberate redundancy written down?",
-            "Is one failed question enough for a finding?"
+            "What query reconciles a stored total with its lines?",
+            "Could a constraint keep the copy and its source equal?",
+            "Why is a warehouse table a safer place for copies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.judging-redundancy.card-example.v1",
+          "id": "isc-normalization-and-database-review.judging-redundancy.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s Projects table stores TotalCost, though the cost lines already add up to it. The examiner asks:\n\n1. **Deliberate?** Yes. The project screen was slow when it added up thousands of lines.\n2. **Documented?** Yes. The dictionary says, \"Sum of the project's cost lines.\"\n3. **Reconciled?** No. Nobody has ever compared the two.\n\nSo the design is reasonable, and the missing check is the finding. The examiner runs the comparison: project 12 shows $84,000, and its lines add up to $79,000. A $5,000 line had been deleted, and the total never followed.",
+          "text": "Cub Co.'s Projects table stores TotalCost, although the cost lines already add up to it. The examiner asks the three questions:\n\n1. **Deliberate?** Yes. The project screen was slow when it added up thousands of lines each time.\n2. **Documented?** Yes. The dictionary says, \"Sum of the project's cost lines.\"\n3. **Reconciled?** No. Nobody has ever compared the two.\n\nThe design is reasonable, and the missing check is the finding. The examiner runs the comparison. Project 12 shows $84,000, but its lines add up to $79,000. The difference of $84,000 - $79,000 = $5,000 is a line that was deleted without the total being updated.\n\nThe fix is to correct project 12, find out who deleted the line and why, and run the comparison on a schedule from now on.\n\n**Change one fact.** Nobody at Cub knows why the total is stored, and the dictionary does not mention it, though every project happens to agree with its lines today. The result is still a finding. Agreement on one day is luck when nobody planned the copy and nobody checks it.",
           "followups": [
-            "How often should Cub reconcile the totals?",
-            "What query compares the total with the lines?",
-            "Would removing the stored total be better?"
+            "What would the comparison query look like?",
+            "Would calculating the total when reading be better?",
+            "Does an inner join miss projects with no lines?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.judging-redundancy.card-matters.v1",
+          "id": "isc-normalization-and-database-review.judging-redundancy.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without these questions, a reviewer makes one of two poor calls.\n\nCondemn every repeat, and the company is told to rebuild a warehouse that works well, or to drop a stored total that keeps its billing screen usable. Accept every repeat as \"for performance\", and a copied credit limit goes on drifting from the real one until a customer is allowed to run up a debt the company **never approved**.\n\nThe third question does the heaviest lifting. An invoice total that no longer equals its lines means that a customer is being billed the wrong amount right now, however good the original reason was.",
+          "text": "Without these questions, a reviewer tends to make one of two poor calls.\n\n**Condemning every repeat.** The company is told to split up a warehouse that works, or to drop a stored total that keeps its billing screen usable. It spends money to make a sound system slower.\n\n**Accepting every repeat.** \"It is there for performance\" is taken as the end of the matter. Suppose Bear Co. stores Amount on each invoice as well as the lines. A clerk corrects a quantity from 60 to 50 at $400, and the total does not follow.\n\n1. The lines now add up to 50 × $400 = $20,000, while Amount still says $24,000.\n2. The statement and the aging read Amount. The customer is billed $4,000 too much, and receivables are overstated by $4,000.\n3. If the general ledger is posted from the lines, the two reports disagree at month end, and staff spend days looking for the reason.\n\nThe original decision to store the total was a good one. The missing reconciliation is what let the error reach a customer.\n\nThe third question therefore does the most work. The first two describe the design, and the third shows whether the numbers are right now.",
           "followups": [
-            "Which copies are riskiest in an accounting system?",
-            "Who should perform the reconciliation?",
-            "Do warehouse tables need all three answers?"
+            "Who should run the reconciliation, and how often?",
+            "Which stored fields go stale without anyone editing them?",
+            "What four things should the finding state?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.judging-redundancy.card-plain": 1,
-        "isc-normalization-and-database-review.judging-redundancy.card-example": 1,
-        "isc-normalization-and-database-review.judging-redundancy.card-matters": 1
+        "isc-normalization-and-database-review.judging-redundancy.card-example": 2,
+        "isc-normalization-and-database-review.judging-redundancy.card-matters": 2,
+        "isc-normalization-and-database-review.judging-redundancy.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "308e9f859917",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Repeated data causes trouble when someone edits one copy and misses others. In a warehouse, users only read. An automatic load process delivers the data, and errors are fixed at the source and reloaded. So the repetition is safe, and reports run faster with fewer joins.",
+          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Normal forms protect data that people change. Update, insert, and delete anomalies all begin with somebody adding, editing, or removing a single row. A warehouse is built so that nobody does that, which takes away the reason for the rule.\n\n**How changes reach the warehouse.** An ETL process extracts data from the source systems, transforms it, and loads it. If a region is renamed, the change is made once in the source, and the load writes it to every row that needs it. No person has to find the copies.\n\n**What the repetition buys.** In a star schema, each dimension, such as customer or store, is one wide table around a central fact table. The region name sits right on the store row, so a report of sales by region needs one join instead of two or three. That matters when a report reads millions of rows.\n\n**What the argument depends on.** Both parts of the answer must hold:\n\n- The load is controlled, meaning that it is tested, monitored, and reconciled to the source.\n- Users can read the tables but cannot edit them.\n\nIf users can change rows directly, the anomalies come back, and the design becomes a deficiency.\n\nAn exam question may use this in both directions. A reviewer who reports a star schema as a normalization failure is wrong. So is one who excuses repeated customer details in an order entry system because \"warehouses do it\".",
           "followups": [
-            "What if users could edit the warehouse tables?",
-            "Where are corrections made instead?",
-            "Does the source system still need normalizing?"
+            "How does a snowflake schema treat the repetition?",
+            "Does the source system still need third normal form?",
+            "Should the warehouse design be in the data dictionary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-example.v1",
+          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s warehouse has a store table with 400 rows, and the region name \"Mountain West\" appears on 60 of them. The region is renamed \"Mountain\".\n\nIn the **source system**, the name lives in one row of a Regions table, and someone changes it there. That night, the load rewrites the warehouse's store table, and all 60 rows say \"Mountain\" by morning. No one touched them by hand.\n\nIf a clerk had been able to open the warehouse table and change rows one at a time, a missed row would have split the region in two, exactly as in a badly designed order system.",
+          "text": "Polar Inc.'s warehouse has a store table with 400 rows, and the region name \"Mountain West\" appears on 60 of them. The region is renamed \"Mountain\".\n\n1. **In the source system,** the name lives on one row of a Regions table. An administrator changes that row.\n2. **During the nightly load,** the ETL process rebuilds the warehouse's store table from the source. All 60 rows say \"Mountain\" by morning.\n3. **After the load,** a check compares the number of stores in each region with the source. Both show 60, so the load is accepted.\n\nThe name is written 60 times, and there was never a moment when a person could change 59 of them and miss one.\n\n**Change one fact.** The regional manager can open the warehouse table and edit rows, and changes 55 of the 60 by hand and misses 5. That morning's report shows two regions, \"Mountain\" with 55 stores and \"Mountain West\" with 5. The repetition is the same as before. The control over who can change it is gone, and that turns an acceptable design into a finding.",
           "followups": [
-            "What check follows each nightly load?",
-            "How many joins does the repetition save?",
-            "What if the load failed halfway?"
+            "What if the source itself had two names for the region?",
+            "Would the next load repair the manager's edits?",
+            "What evidence shows that users have read access only?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-matters.v1",
+          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reviewer who applies the rules for order systems to a warehouse reports a fault that is not one. The company may spend months splitting tables, and its reports come out slower for the effort.\n\nThe comfort rests on two conditions, though, and it is worth testing them. Are the loads **controlled**, with each one agreed to its source? And are users truly unable to edit the tables? If a sales manager has been fixing region names directly in the warehouse, the repeats are as dangerous as anywhere else, and next quarter's bonus figures may be built on the result.",
+          "text": "A rule applied without its reason does harm in both directions, and a warehouse is where it happens most.\n\n**Reporting a fault that is not there.** A reviewer tells Kodiak Co. to split its customer dimension into five tables. The project takes months. Reports now need more joins and run slower, and no error has been prevented, because users could never edit those tables.\n\n**Missing a fault that is there.** Suppose the sales team at Kodiak can edit the warehouse, and somebody \"corrects\" the region on some rows of a large customer.\n\n1. Sales to that customer were $2,000,000, and $600,000 of them now fall under the wrong region.\n2. Regional bonuses are paid at 1% of sales: $600,000 × 1% = $6,000 goes to the wrong people.\n3. The next load may overwrite the change, so the report that supported the bonuses can no longer be reproduced.\n\nTotal sales were right throughout, so the ledger gave no warning.\n\nAn examiner therefore does not ask whether a warehouse repeats data. It does. The useful questions are who can change the tables, whether each load is agreed to its source, and whether the dictionary says that the repetition is intended.",
           "followups": [
-            "How would I test that users cannot edit?",
-            "What is a snowflake schema's answer to repetition?",
-            "Is a warehouse ever fully normalized?"
+            "How do I test that users cannot edit the tables?",
+            "Where should the region error have been corrected?",
+            "Which kinds of anomaly could edited warehouse rows show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.warehouse-denormalization.card-plain": 2,
-        "isc-normalization-and-database-review.warehouse-denormalization.card-example": 1,
-        "isc-normalization-and-database-review.warehouse-denormalization.card-matters": 1
+        "isc-normalization-and-database-review.warehouse-denormalization.card-example": 2,
+        "isc-normalization-and-database-review.warehouse-denormalization.card-matters": 2,
+        "isc-normalization-and-database-review.warehouse-denormalization.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "d4ac707b2d55",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If you see one black swan, \"all swans are white\" is finished. If you see a hundred white ones, it might be true, or you might not have met the black one yet.\n\nSample rows work the same way. Suppose you wonder whether each item code always goes with one description. A single code with two descriptions settles it: no. But ten rows with no conflict prove nothing about the eleventh.\n\nSo the rows can say \"definitely not\" and never \"definitely\". For a yes, you need **the rule itself**, from the dictionary or from whoever is responsible for the data.",
+          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One field determines another when each value of the first always goes with exactly one value of the second. \"Always\" is a claim about every row, including rows not yet entered. That is why evidence from a few rows is lopsided.\n\n**Against a dependency, one conflict is enough.** If item A10 appears with Lantern on one row and Tarp on another, ItemCode does not determine Description. No further rows can undo that.\n\n**For a dependency, no number of rows is enough.** Ten rows without a conflict may reflect the rule, or only the rows you happened to get. Even the whole table shows only what has happened so far.\n\nSo the work goes in two steps:\n\n1. Use the rows to rule dependencies out.\n2. Take those that survive to the data dictionary or the data's owner, and ask about the rule: must each item have one description, or may it differ by warehouse?\n\nOnly then can you say which normal form a table breaks, since each one is a test of dependencies.\n\nDirection matters. CustomerID determines CustomerName, but two customers may share a name, so the name may not determine the ID. Look for repeats in the field that is supposed to do the determining.\n\nOne more caution: a conflict in the rows may be a typing error rather than a true exception. It shows that the rule was not enforced. Whether there is meant to be a rule is again a question for the owner.",
           "followups": [
-            "What does it mean for a field to determine another?",
-            "Would testing the whole table prove it?",
-            "What if the dictionary and the rows disagree?"
+            "What if the dictionary states a rule that the rows break?",
+            "Which constraint can make a dependency hold?",
+            "Do unique values in a column prove it is a key?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-example.v1",
+          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-example.v2",
           "preset": "card-example",
-          "text": "Look at three rows of Koala Co.'s staff list:\n\n| EmployeeID | Department | Floor |\n|---|---|---|\n| 1 | Sales | 2 |\n| 2 | Sales | 2 |\n| 3 | IT | 2 |\n\n- **Does Floor determine Department?** No. Floor 2 goes with both Sales and IT, so it is disproved.\n- **Does Department determine Floor?** Perhaps. Sales is on floor 2 both times, but next month half of Sales could move to floor 5.\n\nWhether a department must sit on one floor is a business rule. The facilities manager knows the answer, and these rows do not.",
+          "text": "Look at three rows of Koala Co.'s staff list:\n\n| EmployeeID | Department | Floor |\n|---|---|---|\n| 1 | Sales | 2 |\n| 2 | Sales | 2 |\n| 3 | IT | 2 |\n\n1. **Does Floor determine Department?** Find a floor that repeats. Floor 2 goes with Sales and with IT, so the answer is no. This is settled.\n2. **Does Department determine Floor?** Find a department that repeats. Sales is on floor 2 both times, so there is no conflict. The answer is \"possibly\".\n3. **Settle the second one.** Ask the facilities manager whether a department must sit on one floor. If that is the rule, Floor belongs in a Departments table, because it follows a non-key field. If not, it describes the employee and stays.\n\n**Change one fact.** A fourth row shows employee 4 in Sales on floor 5. Department does not determine Floor in this data either. Either the company allows a department to spread over floors, or somebody typed the wrong floor. The facilities manager can say which, and the design follows from the answer.",
           "followups": [
-            "Which way around should a dependency be tested?",
-            "What if a fourth row put Sales on floor 5?",
-            "Does EmployeeID determine both fields here?"
+            "Which normal form would Floor break if the rule holds?",
+            "Does EmployeeID determine both other fields?",
+            "What should the dictionary say about the Floor field?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters.v2",
+          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters.v3",
           "preset": "card-matters",
-          "text": "A design built on a coincidence breaks later. If every sampled item sits in one warehouse and you move Warehouse to the items table, an item later stocked in two places has room for only one. A review finding built on an unconfirmed dependency can also collapse. Ask the data's owner first.",
+          "text": "A table design turns a dependency into a rule that the database enforces. If the dependency was only a coincidence, the design refuses facts that are true.\n\nSuppose Sloth Bear Co. looks at 20 sample rows, sees each item in one warehouse, and moves Warehouse into the Items table, which has one row for each item.\n\n1. In March, the company starts stocking item 40 in both East and West. The Items table has room for one warehouse.\n2. The clerk leaves it as East. The 500 units in West, at $12 each, have nowhere to be recorded: 500 × $12 = $6,000.\n3. Inventory in the system is understated by $6,000. A customer in the west is told that the item is out of stock, and buyers order more of what the company already has.\n\nThe opposite mistake wastes a reviewer's credibility. A finding that \"the table breaks third normal form\" falls apart if the owner replies that the two fields were never tied together, and the sample only made it look that way.\n\nOne question to the data's owner, asked before the tables change, would have prevented both. The rows could not have answered it, however many were read.",
           "followups": [
-            "Who counts as the data's owner?",
-            "What should the dictionary say to confirm it?",
-            "Can a constraint enforce a dependency?"
+            "Who is the data's owner for an items table?",
+            "How should the item and warehouse fields be stored instead?",
+            "What could the 20 rows have legitimately shown?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.sample-rows-and-dependencies.card-plain": 1,
-        "isc-normalization-and-database-review.sample-rows-and-dependencies.card-example": 1,
-        "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters": 2
+        "isc-normalization-and-database-review.sample-rows-and-dependencies.card-example": 2,
+        "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters": 3,
+        "isc-normalization-and-database-review.sample-rows-and-dependencies.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "c2519ffa5aa7",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.dependency-from-rows.card-plain.v2",
-          "preset": "card-plain",
-          "text": "For A10, the rows show both East and West, so the item code does not determine the warehouse. For A10 both rows say Lantern, and B20 has only one row, so the idea that the code determines the description survives. Surviving is not proof. Another row could break it, so check the data dictionary.",
+          "id": "isc-normalization-and-database-review.dependency-from-rows.card-detail.v1",
+          "preset": "card-detail",
+          "text": "To test whether ItemCode determines something, look only at codes that appear more than once. Here that means A10, since a code with a single row has nothing to conflict with.\n\n- **Warehouse.** A10 appears with East and with West. One code goes with two warehouses, so the code does not determine the warehouse. That is final.\n- **Description.** A10 appears with Lantern both times. There is no conflict, so the dependency survives. But the support is thin: it rests on two rows for one code. B20 appears once and tells you nothing.\n\n\"Not ruled out\" is as far as rows can go. The dictionary or the owner of the item data must say whether each code has exactly one description.\n\nThe answer decides the design. ItemCode and Warehouse together seem to identify each row, so the pair is the likely key. If the code alone determines the description, Description depends on part of that key. The table then breaks second normal form, and Description moves to an Items table.\n\nReverse directions are separate questions, and an exam question may mix them in. Does Warehouse determine ItemCode? No, because East holds both A10 and B20. Does Description determine ItemCode? The rows do not rule it out, but two products could easily share the name \"Lantern\". A dependency that holds one way tells you nothing about the other.",
           "followups": [
-            "What would a conflicting row look like?",
-            "If the dependency holds, where should Description live?",
-            "Could the key be ItemCode plus Warehouse?"
+            "What would a row that rules out Description look like?",
+            "Where would the quantity on hand belong?",
+            "What if the dictionary says descriptions vary by warehouse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.dependency-from-rows.card-example.v1",
+          "id": "isc-normalization-and-database-review.dependency-from-rows.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. leases tools under plans:\n\n| PlanCode | Fee | Region |\n|---|---:|---|\n| G1 | 40 | North |\n| G1 | 45 | North |\n| S2 | 40 | South |\n\n- **PlanCode determines Fee?** Ruled out: G1 has both 40 and 45.\n- **Fee determines PlanCode?** Ruled out: 40 goes with both G1 and S2.\n- **PlanCode determines Region?** Still possible. G1 is North both times.\n\nThe first result says that a table of plans, one row each, **cannot hold the fee**, because G1 would need two. Something else, perhaps the customer or the contract date, must decide it.",
+          "text": "Grizzly Inc. leases tools under plans:\n\n| PlanCode | Fee | Region |\n|---|---:|---|\n| G1 | 40 | North |\n| G1 | 45 | North |\n| S2 | 40 | South |\n\n1. **Does PlanCode determine Fee?** G1 repeats, with fees of 40 and 45. Ruled out.\n2. **Does Fee determine PlanCode?** The fee of 40 repeats, with G1 and S2. Ruled out.\n3. **Does PlanCode determine Region?** G1 repeats, and it is North both times. Not ruled out, and not proved.\n4. **Does Region determine PlanCode?** North repeats, with G1 both times. Again, only possible.\n\nThe first result matters for the design. A Plans table with one row for each plan cannot hold the fee, because G1 would need two. Something else must decide it, perhaps the customer or the date of the contract, and Grizzly has to ask.\n\n**Change one fact.** The second row's fee is 40 instead of 45. PlanCode now survives the first test, because G1 is 40 both times. That still does not prove that every G1 contract has the same fee. The question moves from the rows to the dictionary.",
           "followups": [
-            "How would I find out what decides the fee?",
-            "What does it take to confirm PlanCode and Region?",
-            "Could the 45 be an error?"
+            "What if the 45 turns out to be a typing error?",
+            "How would the owner confirm the rule about regions?",
+            "Could any single field here be the key?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.dependency-from-rows.card-matters.v2",
+          "id": "isc-normalization-and-database-review.dependency-from-rows.card-matters.v3",
           "preset": "card-matters",
-          "text": "If someone assumed the item code determines the warehouse, a table with one row per item could not record lanterns in both East and West. Some stock would go unrecorded. Testing pairs of fields against sample rows catches this before anyone redesigns the tables.",
+          "text": "Two different mistakes come from reading these rows carelessly, and each one damages a different table.\n\n**Ignoring the conflict.** Someone assumes that each item has one warehouse and builds an Items table with a Warehouse field. A10 can now be listed in East or in West, but not both. If West holds 200 lanterns at $25, then 200 × $25 = $5,000 of inventory has no place in the system, and the balance reported from it is too low.\n\n**Trusting the pattern.** Someone sees Lantern twice and builds an Items table with one description for each code, without asking. Later, it turns out that West uses A10 for a larger lantern that sells for more. The table can hold one description, so orders for the large lantern are filled with the small one. Customers return them, and Bear Co. refunds the sales.\n\nThe first mistake could have been avoided by reading the rows. The second could not, because nothing in them was wrong. Only the person responsible for item codes knew that the two warehouses used the code differently.\n\nThat is why an examiner uses both sources, and uses each for the question it can answer.",
           "followups": [
-            "Which normal form would the repeated description break?",
-            "What is the key of this three-row table?",
-            "Who can confirm that a code has one description?"
+            "How would I store an item held in two warehouses?",
+            "Should two different lanterns ever share a code?",
+            "What does an examiner look for in the dictionary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.dependency-from-rows.card-plain": 2,
-        "isc-normalization-and-database-review.dependency-from-rows.card-example": 1,
-        "isc-normalization-and-database-review.dependency-from-rows.card-matters": 2
+        "isc-normalization-and-database-review.dependency-from-rows.card-example": 2,
+        "isc-normalization-and-database-review.dependency-from-rows.card-matters": 3,
+        "isc-normalization-and-database-review.dependency-from-rows.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "aa62d32e783d",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.orders-after-the-split.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you move your books to a new shelf, you leave a note on the desk that says where they went. CustomerID is that note. The name and the city now live on the customer list, and the order keeps the number that leads to them.\n\nTake the number away as well, and you would have a list of orders and a list of customers with nothing to say who ordered what.\n\nThe note is useful only if there is something at the other end. So the database should **refuse any order** whose number is not on the customer list.",
+          "id": "isc-normalization-and-database-review.orders-after-the-split.card-detail.v1",
+          "preset": "card-detail",
+          "text": "CustomerID is a fact about the order: it says who placed it. The name and the city are facts about the customer. Third normal form moves out only the second kind, so the ID is meant to stay.\n\nThe two tables then share one field, with a different role in each:\n\n- In **Customers**, CustomerID is the primary key. Each value appears once.\n- In **Orders**, it is a foreign key. The same value may appear on many orders, because one customer can order many times. That repetition is not redundancy. It is the link.\n\nA report that needs the city joins the tables on CustomerID and finds exactly one customer for each order, so nothing was lost.\n\nThe link is only as good as the rows at the other end. **Referential integrity** means that every CustomerID in Orders matches a row in Customers. Declaring the foreign key and turning enforcement on makes the database refuse an order for a customer who is not on file. It also controls what happens when someone tries to delete a customer who has orders.\n\nOne limit is worth knowing. A foreign key checks that a match exists. It does not check that the match is the right one. An order keyed to customer 102 instead of 101 passes, as long as 102 exists.\n\nThe exam also tests whether you leave CustomerName behind \"for convenience\". A copy left in Orders keeps the third normal form problem.",
           "followups": [
-            "How does a report show the name again?",
-            "Can the same CustomerID appear on many orders?",
-            "What if a customer is deleted later?"
+            "Which delete rule is safe for a customer with orders?",
+            "Can a foreign key be left empty?",
+            "How do I show each order with the customer's city?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-after-the-split.card-example.v1",
+          "id": "isc-normalization-and-database-review.orders-after-the-split.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. moves DriverName and DriverPhone out of its Deliveries table:\n\n| DeliveryID | DriverID |\n|---|---|\n| 1 | 6 |\n| 2 | 8 |\n| 3 | 6 |\n\nDriverID stays, and a Drivers table holds one row each for drivers 6 and 8. DriverID repeats for deliveries 1 and 3, and that is **not** redundancy: it is how two deliveries point to the same person.\n\nWith the foreign key enforced, a delivery for driver 9 is refused until driver 9 is on file. When driver 6 gets a new phone, one row changes, and both deliveries lead to it.",
+          "text": "Koala Co. moves DriverName and DriverPhone out of its Deliveries table and keeps this:\n\n| DeliveryID | DriverID |\n|---|---|\n| 1 | 6 |\n| 2 | 8 |\n| 3 | 6 |\n\n1. **The new table.** Drivers has two rows, 6 and 8, each with a name and a phone.\n2. **The link.** DriverID stays in Deliveries as a foreign key. The number 6 appears twice because driver 6 made two deliveries.\n3. **A change.** Driver 6 gets a new phone. One row in Drivers changes, and deliveries 1 and 3 both lead to it.\n4. **A refusal.** Someone enters a delivery for driver 9, who is not on file. With the foreign key enforced, the database refuses the row until driver 9 is added.\n\n**Change one fact.** Enforcement was switched off to load old deliveries and never switched back on. The delivery for driver 9 is accepted. It has no name or phone to join to, so a report of deliveries by driver leaves it out. The schema still shows a foreign key, and only a query of the data reveals that it is not working.",
           "followups": [
-            "What if a delivery has no driver yet?",
-            "How would the original table be rebuilt?",
-            "What delete rule suits this link?"
+            "What query would find the delivery for driver 9?",
+            "Must driver 9 be added before enforcement is restored?",
+            "Which normal form did the original table break?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-after-the-split.card-matters.v2",
+          "id": "isc-normalization-and-database-review.orders-after-the-split.card-matters.v3",
           "preset": "card-matters",
-          "text": "Once customer details leave Orders, an order with a CustomerID that matches nobody has no customer to bill. It also drops out of reports that join the tables, so sales by customer fall short of total sales. Enforce the foreign key, and after a data conversion, search for orders with no match.",
+          "text": "Once the customer's details leave Orders, the ID is the only path from an order to someone who can pay for it. A broken path means a sale with nobody to bill.\n\nSuppose Panda Industries splits its Orders table during a conversion and does not enforce the foreign key. Total orders are $900,000, and $45,000 of them carry a CustomerID that matches no customer.\n\n1. Sales by customer joins the two tables. Orders with no match drop out, so the report shows $900,000 - $45,000 = $855,000.\n2. Statements are printed from the same join. The $45,000 is never billed, though the goods were shipped.\n3. At year end, receivables include $45,000 that nobody has asked anyone to pay. Much of it may never be collected, so receivables and income are overstated.\n\nAn unknown customer number could also be hiding something worse, such as goods shipped to a friend of an employee.\n\nTwo steps prevent this. Before the old table is retired, search the new Orders table for customer numbers with no match. Then turn enforcement on, so that the database refuses the next one. The search cleans up the past, and the constraint protects the future.",
           "followups": [
-            "What query finds orders with no customer?",
-            "Why might enforcement be off after a migration?",
-            "What should be done with orphans that are found?"
+            "How does a left join find orders with no customer?",
+            "Why might enforcement be off after a conversion?",
+            "Could the total still agree with orphans in the data?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.orders-after-the-split.card-plain": 1,
-        "isc-normalization-and-database-review.orders-after-the-split.card-example": 1,
-        "isc-normalization-and-database-review.orders-after-the-split.card-matters": 2
+        "isc-normalization-and-database-review.orders-after-the-split.card-example": 2,
+        "isc-normalization-and-database-review.orders-after-the-split.card-matters": 3,
+        "isc-normalization-and-database-review.orders-after-the-split.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "5ee9f65377f5",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.timesheet-partial-dependencies.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The row is about a person **on** a project. Three boxes hang on it, and each gets the same question: what do I need to know to fill this in?\n\nFor the name, just the person. For the budget, just the project. For the hours, both, since the hours are what this person spent on this project.\n\nSo two boxes are visitors, each from a different home. They go back to a list of people and a list of projects. What is left is a slim table that says who worked on what, and for how long.",
+          "id": "isc-normalization-and-database-review.timesheet-partial-dependencies.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each row records one person's work on one project, so it takes both IDs to identify it. Every other field gets the same question: what do I need to know to fill it in?\n\n- **EmployeeName.** Only the employee. The name is the same on every project the person works on.\n- **ProjectBudget.** Only the project. The budget is the same whoever is working on it.\n- **HoursWorked.** Both. One person spends different hours on different projects, and one project takes different hours from different people.\n\nThe first two are partial dependencies, one on each half of the key, so the table breaks second normal form twice. Each needs its own new table. Putting the name and the budget together in one \"details\" table would not work, because the name follows the employee and the budget follows the project.\n\nWhat remains is (EmployeeID, ProjectID, HoursWorked). This is a **junction table**. An employee can work on many projects, and a project can have many employees. A relational database handles that many-to-many relationship with a table that holds one row for each pairing. Each ID is half of the primary key, and each is also a foreign key to its own table.\n\nHoursWorked stays even though the same number may appear on many rows. Two people who each worked 40 hours are two facts. Repetition of a value is not the test. What determines the value is.",
           "followups": [
-            "What kind of table is left after the split?",
-            "Which normal form did the original break?",
-            "Where would the employee's pay rate go?"
+            "Where would the employee's hourly rate go?",
+            "What if hours were recorded for each day?",
+            "How would a report bring the names back?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.timesheet-partial-dependencies.card-example.v1",
+          "id": "isc-normalization-and-database-review.timesheet-partial-dependencies.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. compares suppliers in a table with the key (VendorID, ProductID):\n\n| VendorID | ProductID | QuotedCost | VendorCity | ProductWeight |\n|---|---|---:|---|---:|\n| 3 | 17 | 12 | Reno | 5 |\n| 3 | 20 | 30 | Reno | 9 |\n| 8 | 17 | 11 | Salem | 5 |\n\n- **VendorCity** follows VendorID alone: it moves to Vendors.\n- **ProductWeight** follows ProductID alone: it moves to Products.\n- **QuotedCost** needs both. Vendor 3 quotes $12 for product 17, and vendor 8 quotes $11.\n\nOne table becomes three, and \"Reno\" is written once.",
+          "text": "Bear Co. compares suppliers in a table with the key (VendorID, ProductID):\n\n| VendorID | ProductID | QuotedCost | VendorCity | ProductWeight |\n|---|---|---:|---|---:|\n| 3 | 17 | 12 | Reno | 5 |\n| 3 | 20 | 30 | Reno | 9 |\n| 8 | 17 | 11 | Salem | 5 |\n\n1. **VendorCity.** Vendor 3 is in Reno on both rows, whatever the product. It follows VendorID alone and moves to Vendors.\n2. **ProductWeight.** Product 17 weighs 5 pounds whoever sells it. It follows ProductID alone and moves to Products.\n3. **QuotedCost.** Vendor 3 quotes $12 and $30, and product 17 is quoted at $12 and $11. It takes both to know the cost, so it stays.\n\nOne table becomes three, and \"Reno\" is written once.\n\n**Change one fact.** Each vendor packs product 17 differently, and the field is the packed weight, 5 pounds from vendor 3 and 7 from vendor 8. The weight now needs the vendor and the product. It stays beside QuotedCost, and only VendorCity has to move.",
           "followups": [
             "What are the foreign keys in the quotes table?",
-            "How would the date of each quote fit in?",
-            "Can a vendor now exist without quotes?"
+            "Can a vendor now be added before it quotes?",
+            "How would an auditor confirm the rule about weight?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.timesheet-partial-dependencies.card-matters.v1",
+          "id": "isc-normalization-and-database-review.timesheet-partial-dependencies.card-matters.v2",
           "preset": "card-matters",
-          "text": "Budgets are what managers steer by. With ProjectBudget copied onto a row for each person, a project with eight people has its budget written eight times. Someone raises it to $60,000 on seven rows, and the eighth still says $50,000. Is the project over budget? It depends which row you read.\n\nAdding up the column is worse. A total of ProjectBudget counts a $60,000 project once **for each person** on it, so the company's planned spending looks many times larger than it is.\n\nIn a Projects table, the budget is stored once, and it can be set before anyone has logged an hour.",
+          "text": "Managers approve spending by comparing hours and costs with a budget. If the budget is copied onto a row for each person, there are two ways for it to go wrong.\n\n**It can contradict itself.** Kodiak Co. raises a project's budget from $50,000 to $60,000. The project has eight people, so there are eight copies. Seven are changed. With $56,000 spent, the project is within its budget on seven rows and over it on the eighth, and the answer depends on which row the report reads.\n\n**It can be counted many times.** Suppose all eight rows say $60,000. A total of the ProjectBudget column gives 8 × $60,000 = $480,000 for a project with a budget of $60,000. Planned spending is overstated by $420,000. A manager who trusts that total thinks there is far more room than there is and approves work the company cannot afford.\n\nA Projects table holds the budget once, so it can neither disagree with itself nor add up to too much. It also lets a budget be set before anyone has recorded an hour, which is when it should be set.\n\nAfter the split, one caution remains. A report that joins projects to timesheets repeats the budget again on each row, so it should not be added up there.",
           "followups": [
-            "How would I detect projects with two budgets?",
             "Which anomaly is the seven-of-eight update?",
-            "How do I avoid double counting after a join?"
+            "How would I detect projects with two budgets?",
+            "Which anomaly keeps a new project off the file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.timesheet-partial-dependencies.card-plain": 1,
-        "isc-normalization-and-database-review.timesheet-partial-dependencies.card-example": 1,
-        "isc-normalization-and-database-review.timesheet-partial-dependencies.card-matters": 1
+        "isc-normalization-and-database-review.timesheet-partial-dependencies.card-example": 2,
+        "isc-normalization-and-database-review.timesheet-partial-dependencies.card-matters": 2,
+        "isc-normalization-and-database-review.timesheet-partial-dependencies.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "91167e7ba419",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.reporting-a-finding.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine telling a homeowner, \"Your back door has no lock.\" They will ask why that is a problem, whether anyone has come in, and what to do. A good finding answers before they ask.\n\nThe four parts are: what should have been there, what can happen without it, whether it **has** happened, and how to put it right.\n\nThe order of the repair matters. Clear out whoever is already inside, and then fit the lock. In a database, the lock often will not go on until the bad records are gone, because the new rule refuses data that already breaks it.",
+          "id": "isc-normalization-and-database-review.reporting-a-finding.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A finding has to persuade someone who did not do the examination. The four parts answer that reader's questions in order: What should be there? Why does it matter? Did it cost us anything? What do we do?\n\n1. **The rule.** Name the standard that the design breaks, such as entity integrity, a dictionary definition, or third normal form.\n2. **The error it allows.** Say what could happen because of it, in terms of the business: two orders under one number, or a payment to a vendor that is not on file.\n3. **Whether it has happened.** Query the data. A weakness with no error so far still needs a fix. One with errors also needs those errors investigated, and perhaps money recovered.\n4. **The fix.** It has two halves. Correct the existing records, then change the design so the error cannot return.\n\nThe order inside the fix is practical. A database will usually refuse a new constraint while existing rows break it. You cannot declare a primary key over duplicates, or a unique tax ID while two vendors share one.\n\nNeither half is enough alone. Correct the data only, and the same error can come back. Change the design without looking into the bad rows, and evidence of a fraud may be tidied away before anyone has asked how it got there. So \"correct\" means finding out which record is right, not deleting the one that is in the way.",
           "followups": [
-            "How do I find out whether it has happened?",
-            "Who should correct the existing records?",
-            "What if the data turns out to be clean?"
+            "What if the data turns out to be clean?",
+            "How do I find the errors that already exist?",
+            "Is an application check an acceptable fix?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.reporting-a-finding.card-example.v1",
+          "id": "isc-normalization-and-database-review.reporting-a-finding.card-example.v2",
           "preset": "card-example",
-          "text": "An auditor writes up Grizzly Inc.'s Assets table:\n\n1. **Rule:** AssetTag should be the primary key, but none is declared, so entity integrity is not enforced.\n2. **Error it allows:** two assets can share a tag, so a disposal could be recorded against the wrong one.\n3. **Has it happened?** Yes. Tag T-114 is on a $30,000 lathe and on a $900 printer.\n4. **Fix:** inspect both, give one a new tag, and then declare the primary key.\n\n\"The Assets table lacks a primary key\" would have been true and easy to ignore. A $30,000 lathe that shares a tag with a printer is not.",
+          "text": "An auditor writes up Grizzly Inc.'s Assets table:\n\n1. **Rule.** AssetTag should be the primary key, according to the dictionary, but the schema declares none. Entity integrity is not enforced.\n2. **Error it allows.** Two assets can carry the same tag, so a disposal or a repair can be recorded against the wrong one.\n3. **Has it happened?** Yes. A query that groups assets by tag and keeps groups of more than one returns T-114, which is on a $30,000 lathe and on a $900 printer.\n4. **Fix.** Inspect both assets, give one a new tag, and check past entries for T-114. Then declare the primary key.\n\n\"The Assets table lacks a primary key\" would have been true and easy to ignore. A $30,000 lathe that shares a tag with a printer is harder to put off.\n\n**Change one fact.** The query returns nothing, so every tag is unique today. Part 3 now says that no duplicates were found among the rows tested, and there is nothing to correct in part 4. The finding stands, because nothing prevents a duplicate tomorrow. It is less urgent, and the key can be declared at once.",
           "followups": [
-            "What query found the shared tag?",
-            "Why can't the key be declared first?",
-            "Should the auditor test past disposals too?"
+            "Why can't the key be declared before the tags are fixed?",
+            "Should the finding say who found the duplicate, and when?",
+            "How would a normalization problem be written up this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.reporting-a-finding.card-matters.v1",
+          "id": "isc-normalization-and-database-review.reporting-a-finding.card-matters.v2",
           "preset": "card-matters",
-          "text": "A finding that names only the broken rule tends to be filed away. \"Foreign key not enforced\" means nothing to the controller who has to pay for the fix. \"$12,000 was ordered from a vendor that is not on file\" does.\n\nThe third part separates a weakness from a loss. Leave it out, and management may believe that nothing has gone wrong yet, while a payment is on its way to **a company that does not exist**.\n\nThe fourth part keeps it from coming back. Correct the one record and add no rule, and the same finding will be written again next year.",
+          "text": "A finding earns nothing until somebody acts on it, and the person with the budget is rarely a database specialist. Each missing part gives that person a reason to wait.\n\nSuppose an auditor at Polar Inc. reports only this: \"The foreign key from purchase orders to vendors is not enforced.\"\n\n1. The controller reads it as a technical matter and schedules it for next year.\n2. The auditor knew, but did not write, that a $12,000 order already points to a vendor that is not on file.\n3. The vendor's invoice arrives, and accounts payable pays it. Expense is overstated by $12,000 for services that may never have been received, and the money is unlikely to come back.\n\n\"One $12,000 order has already gone to a vendor that does not exist in our records\" would have stopped the payment the same day.\n\nThe fourth part protects next year. If Polar corrects that one order and leaves enforcement off, the next unknown vendor gets in by the same door. The auditor will write the same finding again, and management will wonder why the first repair did not work.\n\nA clear finding also protects the auditor, who can show what was reported, on what evidence, and when.",
           "followups": [
-            "Why is the data corrected before the design?",
-            "Should the finding state the amount involved?",
-            "Is a redundant field written up the same way?"
+            "What should be done with the $12,000 order now?",
+            "How did an unknown vendor get past the foreign key?",
+            "Which query supports the third part of this finding?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.reporting-a-finding.card-plain": 1,
-        "isc-normalization-and-database-review.reporting-a-finding.card-example": 1,
-        "isc-normalization-and-database-review.reporting-a-finding.card-matters": 1
+        "isc-normalization-and-database-review.reporting-a-finding.card-example": 2,
+        "isc-normalization-and-database-review.reporting-a-finding.card-matters": 2,
+        "isc-normalization-and-database-review.reporting-a-finding.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "4337b18cc459",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.examining-a-database.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You are inspecting a filing room. Does every folder have its own number? Do the cross-references lead to folders that exist? Is what is written in the folders sensible? Is there a guide that explains the system, and does it match what is on the shelves? And is anything filed twice without a good reason?\n\nThose are the five checks, in order. The first three ask whether the database **refuses** bad data. The fourth asks whether anyone wrote down what good data is. The fifth asks whether facts are kept in one place.\n\nFor each, look at the design, and then at the data itself.",
+          "id": "isc-normalization-and-database-review.examining-a-database.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The five checks come from the three tests in the blueprint task: integrity rules, a data dictionary, and normalization. The integrity rules make up the first three.\n\n1. **Entity integrity.** Can each row be identified? Look for a primary key on every table, then query for duplicate and missing keys.\n2. **Referential integrity.** Does each reference lead somewhere? Look for declared foreign keys, check that enforcement is on, and search for orphans. Read the delete rules too. A cascade from a master file could wipe out financial transactions.\n3. **Domain integrity.** Is each value allowed? Look at data types, `NOT NULL`, `UNIQUE` on alternate keys, and `CHECK` constraints or lookup tables, then query for values that break the rules.\n4. **Data dictionary.** Does it cover every field, match the schema, and name an owner for each table? Its rules are also the yardstick for check 3. If it says that a quantity must exceed zero and the schema says nothing, the gap is a finding.\n5. **Normalization.** Is any fact stored twice, and if so, is that deliberate, documented, and reconciled?\n\nTwo habits run through all five. Gather the evidence first: the schema, the dictionary, a diagram if there is one, and read access to the data. Then test the rows as well as the design. Constraints can be switched off, so a rule on paper proves nothing until the data agrees with it.",
           "followups": [
-            "What evidence should I gather first?",
-            "Why test the data if the design looks right?",
-            "Which check is most often failed?"
+            "Which problems can none of the constraints prevent?",
+            "How should each problem be written up?",
+            "What does an orphan show about enforcement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.examining-a-database.card-example.v1",
+          "id": "isc-normalization-and-database-review.examining-a-database.card-example.v2",
           "preset": "card-example",
-          "text": "An examiner spends a day on Panda Industries' equipment rental database:\n\n- Every table has a primary key. **Pass.**\n- Rentals point to Machines through an enforced foreign key. **Pass.**\n- The Status field accepts any text, and \"Retruned\" appears 9 times. **Fail.**\n- The dictionary exists but does not mention the LateFee field. **Fail.**\n- The customer's phone number is stored on every rental, with no reason given. **Fail.**\n\nTwo passes at the top do not carry the rest. The misspelled statuses mean that nine machines still look as if they are out on rental, though they are back in the yard.",
+          "text": "An examiner works through Panda Industries' equipment rental database:\n\n1. **Entity integrity.** Every table has a primary key, and no key repeats. Pass.\n2. **Referential integrity.** Rentals point to Machines through an enforced foreign key, and a search finds no orphans. Pass.\n3. **Domain integrity.** The Status field accepts any text, and \"Retruned\" appears 9 times. **Fail.** Those nine machines still look as if they are out on rental, though they are back in the yard.\n4. **Data dictionary.** It exists but does not mention the LateFee field. **Fail.** Nobody can say how the fee should be calculated.\n5. **Normalization.** The customer's phone number is stored on every rental, with no reason given. **Fail.** It describes the customer, not the rental.\n\nTwo passes at the top do not carry the rest. Each check looks where the others do not.\n\n**Change one fact.** The search in check 2 finds four rentals of machines that are not on file, although the foreign key is declared. The check now fails. Enforcement must have been off when those rows were saved, so the declaration alone was no evidence.",
           "followups": [
-            "How would Panda enforce the list of statuses?",
-            "What should be done about the LateFee field?",
-            "Which normal form does the phone number break?"
+            "How would Panda limit Status to a list of values?",
+            "Which normal form does the phone number break?",
+            "What should be done about the LateFee field?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.examining-a-database.card-matters.v1",
+          "id": "isc-normalization-and-database-review.examining-a-database.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skipping a check leaves a whole kind of error unseen, because each looks where the others do not. A database can pass the first three perfectly and still hold two credit limits for one customer. It can be beautifully designed on paper and full of invoices for customers who do not exist, because enforcement was switched off.\n\nAn auditor who relies on the system's reports relies on **all five** at once. If a weakness turns up in November, there is time to test the affected records another way. If it turns up after the opinion is signed, the audit firm has a much worse conversation ahead.",
+          "text": "An auditor who relies on a report from a system relies on the design underneath it. Each check covers a kind of error that the other four would let through.\n\nSuppose the team auditing Kodiak Co. runs the first four checks, finds nothing wrong, and skips the fifth because the database \"looks well built\". The credit limit is stored on every order as well as in the customer file, and nobody has explained why.\n\n1. The credit control report reads the limit from the order. For one customer it shows $80,000, while the approved limit in the customer file is $30,000.\n2. The report lists no exceptions, and the team relies on it as evidence that sales were made within approved credit.\n3. The customer owes $75,000, fails after year end, and pays nothing. The allowance was set as if the account were in good order, so receivables and income were overstated.\n\nEvery integrity rule passed. Both limits were legal numbers on properly keyed rows. Only the question \"is this fact stored twice, and why?\" would have raised the matter.\n\nTiming matters as well. A weakness found during planning leaves room to test the affected records another way. One found after the report is issued does not.",
           "followups": [
-            "How do the five checks relate to SQL queries?",
-            "What does a CASCADE rule tell the examiner?",
-            "Who should receive the findings?"
+            "What evidence should be gathered before the first check?",
+            "Why test the rows if the constraints are declared?",
+            "How can the two credit limits be compared?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.examining-a-database.card-plain": 1,
-        "isc-normalization-and-database-review.examining-a-database.card-example": 1,
-        "isc-normalization-and-database-review.examining-a-database.card-matters": 1
+        "isc-normalization-and-database-review.examining-a-database.card-example": 2,
+        "isc-normalization-and-database-review.examining-a-database.card-matters": 2,
+        "isc-normalization-and-database-review.examining-a-database.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "3f34bbf1b7b3",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.limits-of-check.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A `CHECK` sees only the row being saved, like a cashier holding one item. Quantity times unit cost uses that row alone, so it works. An invoice total needs many line rows, and a payment date needs a row from another table. The application or a trigger must enforce those.",
+          "id": "isc-normalization-and-database-review.limits-of-check.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A `CHECK` runs when a row is saved, and it sees that row only. Within the row it can do a good deal: compare two fields, multiply them, or test a value against a list. What it cannot do, in most databases, is go and read another row.\n\n1. **Quantity × UnitCost at most $50,000.** Both fields are on the row being saved. `CHECK (Quantity * UnitCost <= 50000)` works.\n2. **Amount equals the sum of its lines.** The lines are other rows in another table, and they have to be added up.\n3. **Payment not dated before its invoice.** The invoice date is on a row in another table.\n\nThe other constraints do not fill the gap. `UNIQUE` and the primary key compare a value across rows, and a foreign key finds one matching row in another table, but none of them adds anything up or compares dates.\n\nThat leaves two places for such rules. The application can test them before it saves, or a trigger, which is code that the database runs when data changes, can query other tables and refuse the change. Either works only when it runs. An import can go around the application, and an administrator can switch a trigger off for a bulk load.\n\nSo the examiner asks where each rule is applied, then queries the data to see whether it held. To classify a rule on the exam, ask which rows it needs. If the answer is \"only this one\", a `CHECK` will do.",
           "followups": [
-            "What is a trigger?",
-            "How do I test rules a CHECK cannot apply?",
-            "Can a foreign key do any of these?"
+            "Which constraint limits a field to values in another table?",
+            "What query tests whether invoice totals held?",
+            "Can a CHECK apply a purchase approval limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.limits-of-check.card-example.v1",
+          "id": "isc-normalization-and-database-review.limits-of-check.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. wants three rules on its Orders table:\n\n1. **ShipDate is not before OrderDate.** Both fields are on the same row, so a `CHECK` works: `CHECK (ShipDate >= OrderDate)`.\n2. **A customer has no more than five open orders.** This means counting other rows. A `CHECK` cannot do it.\n3. **The customer is not on credit hold.** The hold flag is in the Customers table. A `CHECK` cannot do it either.\n\nRules 2 and 3 go into the order screen. An overnight import from the web store skips that screen, so Kodiak also runs a daily query that lists any orders breaking them.",
+          "text": "Kodiak Co. wants three rules on its Orders table:\n\n1. **ShipDate is not before OrderDate.** Both dates are on the row being saved, so a constraint works: `CHECK (ShipDate >= OrderDate)`.\n2. **A customer has no more than five open orders.** This means counting the customer's other rows. A `CHECK` cannot do it in most databases.\n3. **The customer is not on credit hold.** The hold flag is in the Customers table. A `CHECK` cannot look there.\n\nRules 2 and 3 go into the order screen. Orders from the web store arrive through an overnight import that skips the screen, so Kodiak also runs a daily query that lists any customer with more than five open orders, or with an order while on hold.\n\n**Change one fact.** Rule 3 becomes \"the customer must exist\". That also needs another table, but only to look up one matching row, which is exactly what a foreign key does. No trigger or screen check is needed. The size of a rule matters less than what it has to read.",
           "followups": [
-            "What if ShipDate is still empty?",
-            "Could a trigger enforce rules 2 and 3?",
-            "What would the daily query for rule 2 look like?"
+            "Could a trigger apply rules 2 and 3 instead?",
+            "Why run the query if the screen already checks?",
+            "How would a rule on order size be classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.limits-of-check.card-matters.v2",
+          "id": "isc-normalization-and-database-review.limits-of-check.card-matters.v3",
           "preset": "card-matters",
-          "text": "Rules that protect money, such as credit limits and invoice totals, often cannot go in a `CHECK`. They depend on the application or triggers, which an import can bypass or an administrator can switch off. If nobody queries whether the rules held, a company may ship beyond a credit limit or pay an unsupported invoice.",
+          "text": "The rules that protect the most money usually need more than one row: credit limits, invoice totals, approval limits. If someone believes that the database enforces them when it does not, nobody checks whether they held.\n\nSuppose Grizzly Inc.'s policy is that a customer's open invoices stay within its credit limit. The order screen applies it. An auditor sees constraints on every table and concludes that the rule is enforced by the database.\n\n1. In December, 600 orders from an acquired company are imported directly into the tables. The screen never sees them.\n2. One customer with a limit of $50,000 now has open invoices of $140,000. Nothing refuses them, and nothing reports them.\n3. The customer defaults and pays nothing. The $90,000 above the limit ($140,000 - $50,000) is credit that Grizzly never approved, and the allowance for credit losses did not cover it.\n\nHad the auditor asked where the rule lives, the answer would have been \"in the screen\", and the next question would have been \"what does not go through the screen?\"\n\nA query that totals open invoices by customer and compares them with the limits would have found the account in minutes. It tests the result, so it does not matter which route the data took.",
           "followups": [
-            "Who can disable a trigger?",
-            "How do I compare invoice totals with their lines?",
-            "What evidence shows a rule was active all year?"
+            "Why can't a CHECK compare invoices with a credit limit?",
+            "Would a trigger have stopped the import?",
+            "What evidence shows that a rule was active all year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.limits-of-check.card-plain": 2,
-        "isc-normalization-and-database-review.limits-of-check.card-example": 1,
-        "isc-normalization-and-database-review.limits-of-check.card-matters": 2
+        "isc-normalization-and-database-review.limits-of-check.card-example": 2,
+        "isc-normalization-and-database-review.limits-of-check.card-matters": 3,
+        "isc-normalization-and-database-review.limits-of-check.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "539652348481",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.one-id-two-names.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The query makes one pile of orders for each buyer number. In each pile, it counts how many **different names** it sees. One name is normal. More than one means that the same person has been written down in two ways, and those are the piles it shows you.\n\nIt could happen only because the name was typed on every order. If buyers had a list of their own, each number would have one name, and this question would have nothing to find.\n\nSo the query is both a detector and a proof: a result shows that the design has already let the data drift.",
+          "id": "isc-normalization-and-database-review.one-id-two-names.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Read the query in the order the database runs it.\n\n1. **`FROM PurchaseOrders`** takes every order.\n2. **`GROUP BY BuyerID`** makes one group of orders for each buyer number.\n3. **`COUNT(DISTINCT BuyerName)`** counts the different names in each group. `DISTINCT` is essential. Without it, the query would count orders, and any buyer with two orders would be listed.\n4. **`HAVING ... > 1`** keeps only groups with more than one name. `HAVING` tests groups, while `WHERE` would test single rows before the groups exist.\n\nIf BuyerID determined BuyerName, as an employee number should, every group would hold one name and the query would return nothing. A row in the result means that the same number has two names, so the dependency was broken in the data.\n\nThat could happen only because the name is stored on every order. PONumber leads to BuyerID, and BuyerID leads to BuyerName. The name describes the buyer, not the order, which is a transitive dependency, and each copy can be typed differently.\n\nAn empty result needs care. It shows that the names agree today, but the design still allows them to drift, so the third normal form finding stands. `COUNT` also ignores missing names, so an order with no buyer name is not reported.\n\nThe query says that names conflict, not which one is right or why. \"Dana Cole\" and \"D. Cole\" may be one person, or two people using one number.",
           "followups": [
-            "What if the query returns no rows?",
-            "How can I see the different names themselves?",
-            "Why use DISTINCT here?"
+            "How can I list the different names for each buyer?",
+            "What stays in PurchaseOrders after the fix?",
+            "Would the same query work for vendors and tax IDs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.one-id-two-names.card-example.v1",
+          "id": "isc-normalization-and-database-review.one-id-two-names.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. types the driver's name on every shipment:\n\n| ShipmentID | DriverID | DriverName |\n|---|---|---|\n| 1 | 4 | Ana Ruiz |\n| 2 | 4 | A. Ruiz |\n| 3 | 6 | Sam Okoye |\n| 4 | 6 | Sam Okoye |\n\n```sql\nSELECT DriverID\nFROM Shipments\nGROUP BY DriverID\nHAVING\n  COUNT(DISTINCT DriverName) > 1;\n```\n\nDriver 4 has two different names, and driver 6 has one, repeated. The result is a single row: **4**.\n\nWithout `DISTINCT`, the count would be 2 for both drivers, and Sam would be listed by mistake.",
+          "text": "Cub Co. types the driver's name on every shipment:\n\n| ShipmentID | DriverID | DriverName |\n|---|---|---|\n| 1 | 4 | Ana Ruiz |\n| 2 | 4 | A. Ruiz |\n| 3 | 6 | Sam Okoye |\n| 4 | 6 | Sam Okoye |\n\n```sql\nSELECT DriverID\nFROM Shipments\nGROUP BY DriverID\nHAVING\n  COUNT(DISTINCT DriverName) > 1;\n```\n\n1. **Group.** Driver 4 has shipments 1 and 2. Driver 6 has shipments 3 and 4.\n2. **Count different names.** Driver 4 has two. Driver 6 has one, repeated.\n3. **Keep groups above 1.** The result is a single row: **4**.\n\nCub confirms that both names are Ana, corrects shipment 2, and moves the names to a Drivers table keyed by DriverID.\n\n**Change one fact.** Remove `DISTINCT`. The count is now the number of shipments with a name, which is 2 for each driver. The query returns 4 and 6, and Sam is reported as a problem when his name was typed the same way both times.",
           "followups": [
-            "What would a missing name do to the count?",
-            "How should Cub fix the table?",
-            "Which name should be kept?"
+            "What if shipment 2 had no driver name at all?",
+            "Why is the condition in HAVING and not WHERE?",
+            "Which anomaly does \"A. Ruiz\" show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.one-id-two-names.card-matters.v1",
+          "id": "isc-normalization-and-database-review.one-id-two-names.card-matters.v2",
           "preset": "card-matters",
-          "text": "A review of spending by buyer usually groups by name, because names are what people read. If Dana Cole is also \"D. Cole\", Dana's purchases are split in two. A buyer who placed $90,000 of orders with one vendor appears as two people with smaller amounts, and a pattern that should have raised questions **does not stand out**.\n\nSomebody may even do it on purpose, putting the awkward order under a slightly different name.\n\nRunning the query first shows whether names can be trusted. If they cannot, group by the ID, and send the list of double names to whoever looks after the data.",
+          "text": "People read names, so reports are often grouped by name. If one buyer has two names, every such report splits that buyer in two.\n\nSuppose Panda Industries' internal auditor looks for buyers who place more than $75,000 of orders with one vendor in a year. The report groups by BuyerName.\n\n1. Buyer 31 placed $90,000 with one vendor: $50,000 as \"Dana Cole\" and $40,000 as \"D. Cole\".\n2. The report shows two buyers, both under $75,000. Neither is flagged.\n3. Nobody asks why so much business goes to one vendor. If the buyer has an interest in that vendor, or prices are padded, the company goes on overpaying.\n\nA buyer who wants to hide an order can use the weakness on purpose, by typing a slightly different name on the awkward one.\n\nRunning this query first tells the auditor whether names can be trusted. If any buyer is listed, group by BuyerID instead, and pass the list to the owner of the data.\n\nThe query does not cover the opposite case, one person with two buyer numbers. That needs a different test, such as comparing the names across numbers.",
           "followups": [
-            "Why is grouping by BuyerID safer?",
-            "Could one buyer have two IDs instead?",
-            "What constraint would the Buyers table need?"
+            "Why is grouping by BuyerID more reliable?",
+            "What would the Buyers table hold besides the name?",
+            "How should the auditor word this as a finding?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.one-id-two-names.card-plain": 1,
-        "isc-normalization-and-database-review.one-id-two-names.card-example": 1,
-        "isc-normalization-and-database-review.one-id-two-names.card-matters": 1
+        "isc-normalization-and-database-review.one-id-two-names.card-example": 2,
+        "isc-normalization-and-database-review.one-id-two-names.card-matters": 2,
+        "isc-normalization-and-database-review.one-id-two-names.card-detail": 1
       }
     },
     {
@@ -1087,37 +1110,37 @@
       "hash": "49f19388edc1",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The report is built by matching each order line to its order and then to its vendor. Two things can go wrong with matching.\n\nIf there is **no partner**, the line is left out. One order names a vendor who is not on file, so its $8,000 vanishes. If there are **two partners**, the line is counted once for each. One order is listed twice, so its $1,500 shows up twice.\n\nOne error pulls the total down, and the other pushes it up. The report gives no warning about either. It simply prints a number that is not the $50,000 the lines add up to.",
+          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report has to join three tables: lines to orders by PO number, and orders to vendors by vendor number. An inner join keeps a row only when it finds a partner, and it keeps one row for **each** partner it finds. Both halves of that sentence cause an error here.\n\n- **No partner.** One PO names a vendor that is not in the vendor file. The line finds its order, but the order finds no vendor, so the $8,000 drops out. This is an orphan, and it means that referential integrity was not enforced.\n- **Two partners.** One PO number is listed twice. Each of its lines matches both orders, so the $1,500 is counted once for each. This means that entity integrity was not enforced: PONumber was never declared the primary key.\n\nThe true total is what the lines add up to, because each line is stored once. The report is wrong by the net of the two, $8,000 - $1,500 = $6,500, and it gives no warning.\n\nA reconciliation is the control that reveals it. Compare the report with a simple total of the lines, then explain the difference item by item. A net difference can hide errors in opposite directions, and a difference of zero does not prove that there are none.\n\nA left join would bring the missing $8,000 back, with no vendor name beside it. It would not stop the double count, which goes away only when the duplicate PO number is resolved.",
           "followups": [
-            "What if the two errors were the same size?",
-            "Which queries would find each problem?",
-            "Would a left join fix the report?"
+            "Which query lists orders whose vendor does not exist?",
+            "Which query finds a PO number used twice?",
+            "Why can't PO lines have a foreign key here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps.v2",
+          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the true total:** the PO lines add to $50,000.\n2. **Remove the orphan:** an inner join drops the PO with no vendor, $50,000 - $8,000 = $42,000.\n3. **Count the duplicate again:** the twice-listed PO matches its lines twice, so $42,000 + $1,500 = **$43,500**.\n\nAdd only $1,500, not $3,000. The first copy is already in the total.",
+          "text": "1. **Start with the true total.** Each line is stored once, so the PO lines add up to the right amount: $50,000. Every adjustment starts from here.\n2. **Remove the orphan.** The report joins orders to vendors with an inner join, which keeps only orders that find a vendor. The PO with a nonexistent vendor finds none, so its lines disappear: $50,000 - $8,000 = $42,000.\n3. **Add the duplicate's second copy.** The PO listed twice matches its lines twice, so they appear twice. The first $1,500 is already in the $42,000. Add one more: $42,000 + $1,500 = **$43,500**.\n4. **Prove it with the gap.** The report is short by $50,000 - $43,500 = $6,500. That equals the $8,000 omitted less the $1,500 counted again, so both errors are explained.\n\nThe most common mistake is to add $3,000 in step 3, on the reasoning that the PO \"counts twice\". That gives $42,000 + $3,000 = $45,000, which counts the PO three times. Only the extra copy is added.",
           "followups": [
             "What if that PO were listed three times?",
-            "Which integrity rule does each problem break?",
-            "How would fixing the PO table change the total?"
+            "What would the total be with a left join to vendors?",
+            "Which integrity rule does each error break?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters.v2",
+          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters.v3",
           "preset": "card-matters",
-          "text": "Someone reading the report sees $43,500 of orders and has no reason to doubt it. Yet the largest problem is the one it leaves out: $8,000 ordered from a vendor that is not on file, which is just what a **fictitious vendor** would look like. The report hides the order from the people who would have questioned it.\n\nThe two errors also partly cancel. A $6,500 gap might be waved off as timing, when it is really an $8,000 omission and a $1,500 double count.\n\nComparing the report with the lines takes one query. Then explain the gap piece by piece, not as one net figure.",
+          "text": "A report that is wrong gives no sign of it. Someone at Polar Inc. reads \"$43,500 of orders by vendor\", sees familiar names and sensible amounts, and has no reason to doubt it.\n\nWhat the report leaves out is the order that most needed a second look. An $8,000 order to a vendor that is not on file is what a fictitious vendor looks like.\n\n1. The purchasing manager reviews orders by vendor each month. The $8,000 order is not on the list, so nobody questions it.\n2. An invoice arrives, and the three-way match compares it with the PO, which exists. It is paid.\n3. If the services were never received, expense is overstated by $8,000, and the money is gone.\n\nThe two errors also partly cancel. A $6,500 difference may be waved off as timing, when it is really an $8,000 omission and a $1,500 double count. If the duplicate had been $8,000 as well, the totals would have agreed, with both problems still there.\n\nSo the comparison is only the first step. Someone has to explain the difference piece by piece, down to the orders that caused it, and then fix the missing key and the missing enforcement.",
           "followups": [
-            "Which kind of join would show the missing order?",
             "What should happen to the $8,000 order now?",
-            "Could a report agree and still be wrong?"
+            "What could cause one PO number to be used twice?",
+            "How would the auditor test for these errors when totals agree?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1125,8 +1148,9 @@
       ],
       "versions": {
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-plain": 1,
-        "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps": 2,
-        "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters": 2
+        "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps": 3,
+        "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters": 3,
+        "isc-normalization-and-database-review.orders-by-vendor-gap.card-detail": 1
       }
     }
   ]

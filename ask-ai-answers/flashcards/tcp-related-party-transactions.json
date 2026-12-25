@@ -6,46 +6,47 @@
       "hash": "54ff339df763",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.related-family-members.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Tax law has its own idea of family, and it is a narrow one. Picture a family tree with you in the middle. Straight up are your parents and grandparents, straight down are your children and grandchildren, and right beside you are your spouse, brothers, and sisters. That is the whole group.\n\nAnyone you reach by turning a corner is out: your sister's son, your father's brother, your child's spouse. A half-sister still shares a parent with you, so she counts fully. How close people feel, or how often they meet, has nothing to do with it.",
+          "id": "tcp-related-party-transactions.related-family-members.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For the loss rules, a family is a short, fixed list, and nothing about how close people feel can add to it. Picture a family tree with the seller in the middle.\n\n- **Straight up:** parents, grandparents, and further back. The grandparent is related.\n- **Straight down:** children, grandchildren, and further on.\n- **Beside the seller:** the spouse, brothers, and sisters. Sharing one parent is enough, so the half-sister is related.\n\nAnyone reached by turning a corner is outside the list. The nephew is a sibling's child, which takes a step sideways and then down. The daughter-in-law comes through a marriage. Both are out, along with aunts, uncles, cousins, and a sibling's spouse.\n\n**Why so narrow.** The rule assumes that these relatives act as one economic unit, without asking whether they do. A fixed list is easy to apply. The price is that it catches siblings who never speak and misses a nephew who lives in the house.\n\n**What the list controls.** A loss on a sale to someone on it is disallowed, even at a fair price. The same list decides whose stock counts as yours when a sale is to a company.\n\n**A list not to mix up with it.** The stock redemption rules use a different family group. It leaves out siblings and grandparents, so a sister can be related for one purpose and not for the other.",
           "followups": [
-            "Are my spouse's parents related to me?",
-            "Does the same list apply to stock redemptions?",
-            "Can a company be related to a person?"
+            "Which rule applies to a sale to my spouse?",
+            "Can a trust or an estate be a related party?",
+            "Does this list decide when a gain becomes ordinary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-family-members.card-example.v1",
+          "id": "tcp-related-party-transactions.related-family-members.card-example.v2",
           "preset": "card-example",
-          "text": "Mira owns land that has dropped in value and wants to deduct the $12,000 loss. Two relatives offer to buy it at its fair market value.\n\n- **Mira's cousin:** cousins are not on the list. If the sale is real, Mira's $12,000 loss is **allowed**.\n- **Mira's grandchild:** a grandchild is a lineal descendant. The $12,000 loss is **disallowed**, even at the same price and on the same terms.\n\nIf the buyer were the grandchild's spouse, the loss would be allowed again, because in-laws are not related under this rule. One step across the tree changes the answer.",
+          "text": "Mira owns investment land with a basis of $62,000 that is now worth $50,000. Mira wants to deduct the $12,000 loss, and several relatives offer to pay $50,000.\n\n1. **Mira's cousin.** A cousin is not on the list. The sale is real and the price is fair, so the $12,000 loss is **allowed**.\n2. **Mira's grandchild.** A grandchild is a lineal descendant. The $12,000 loss is **disallowed**, even at the same price and on the same terms.\n3. **The grandchild's spouse.** An in-law is not on the list. The loss is **allowed**.\n\n**Change one fact.** The cousin buys through a corporation owned entirely by Mira's brother. The cousin only arranged the sale, and the buyer is the corporation. The brother's stock counts as Mira's, so Mira constructively owns 100% of the buyer, and the loss is **disallowed**. The person at the closing table is not the test. The buyer named on the deed is.",
           "followups": [
-            "What happens to the grandchild's basis in the land?",
-            "What if Mira sold to the cousin's company?",
-            "What if the buyer were Mira's own spouse?"
+            "What basis does the grandchild take in the land?",
+            "What if Mira sold to a former spouse?",
+            "What if the land had been sold at a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-family-members.card-matters.v1",
+          "id": "tcp-related-party-transactions.related-family-members.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client who sells to the wrong relative loses the deduction for good. On a $50,000 loss that could have offset capital gains taxed at 15%, that is $7,500, and nothing can be done once the sale has closed. Had the client asked first, a sale to a niece or a stranger at the same price would have saved it.\n\nPreparers can err on the strict side as well. Disallowing a loss because the buyer is \"family\" costs the client money when the buyer is a nephew or a son-in-law. Ask exactly how the two are related, and write it down.",
+          "text": "The rule stops a family from creating deductions while the property never really leaves it. Without the rule, a parent could sell every losing investment to a child in December, deduct the losses, and keep the assets in the family.\n\nBecause the list is fixed, a mistake about who is on it has a definite cost. Suppose Ben has $50,000 of gains this year and sells land to a grandparent at a $50,000 loss, planning for the two to cancel.\n\n- **As planned:** no taxable gain.\n- **Correct result:** the loss is disallowed, and the $50,000 of gains is taxed. At 15%, that is $7,500.\n\nBen cannot carry the loss forward or undo the sale. Selling to a niece or a stranger at the same price would have saved the $7,500.\n\nPreparers also err on the strict side. One who sees the same last name on both sides of a sale and disallows the loss may be costing the client money, because the buyer could be a nephew. The question to ask is not \"are you family?\" but \"exactly how are you related?\"",
           "followups": [
-            "Which other tax rules use this family list?",
             "How do family members' shares count toward ownership?",
-            "What can the related buyer do with the lost deduction?"
+            "Can the related buyer ever use the lost deduction?",
+            "How should a client sell property at a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.related-family-members.card-plain": 1,
-        "tcp-related-party-transactions.related-family-members.card-example": 1,
-        "tcp-related-party-transactions.related-family-members.card-matters": 1
+        "tcp-related-party-transactions.related-family-members.card-example": 2,
+        "tcp-related-party-transactions.related-family-members.card-matters": 2,
+        "tcp-related-party-transactions.related-family-members.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "62ffe7bd80b4",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.related-entities.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You and your company are separate on paper, but if you control it, a sale between the two is close to moving money from one pocket to the other. The law draws the line at owning more than half. Past that point, your word decides, so the two of you are treated as related.\n\nThe same idea links a corporation and a partnership when the same people control both. And you cannot get under the line by putting shares in your spouse's or child's name, since those count as yours. At exactly half, you do not control anything alone, so you are not related.",
+          "id": "tcp-related-party-transactions.related-entities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test is control. A sale between an owner and a business the owner controls is close to moving money from one pocket to another, so the law treats the two as related. More than half of the ownership is where control begins.\n\n**Individual and corporation.** Measure the individual's share of the **value** of the stock, not only the votes. More than 50% makes them related.\n\n**Corporation and partnership.** The same persons must be on both sides: more than 50% of the corporation's stock, and more than 50% of the partnership's capital or profits. Owning 80% of one and 30% of the other does not link them.\n\n**Two corporations.** They are related when they belong to the same controlled group, again with a more-than-50% test.\n\n**Constructive ownership is always added.** Shares held by a spouse, a sibling, a parent, or a child count in full. Shares held by an entity count in proportion to the person's interest in it. That is why someone with 30% in their own name can still be over the line.\n\n**\"More than\" is exact.** At 50%, nobody controls the company alone, so the parties are not related. At 50.1%, they are.\n\nExam questions may give a direct holding below 50% together with one relative's shares. Add before comparing. They also like exactly 50%, which looks like control and is not.",
           "followups": [
-            "How are shares held through another company counted?",
-            "Is a sister's stock counted as mine?",
-            "Are two corporations ever related?"
+            "Which test applies to a partner and a partnership?",
+            "Does an S corporation follow the same 50% test?",
+            "What happens to a loss inside a controlled group?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-entities.card-example.v1",
+          "id": "tcp-related-party-transactions.related-entities.card-example.v2",
           "preset": "card-example",
-          "text": "Two owners each sell land to a corporation at a $30,000 loss.\n\n- **Ava** owns 45% of Bear Co., and Ava's child owns 10%. The child's shares count as Ava's, so Ava is at 45% + 10% = 55%. That is more than 50%, so they are related, and the loss is **disallowed**.\n- **Ben** owns exactly 50% of Polar Inc. The other half belongs to a stranger, and nobody in Ben's family owns any. Ben is not over the line, so the loss is **allowed**.\n\nBen holds a larger share directly than Ava does, yet only Ava is related to the company.",
+          "text": "Two owners each sell land to a corporation at a $30,000 loss.\n\n1. **Ava** owns 45% of Bear Co., and Ava's child owns 10%. The child's shares count as Ava's: 45% + 10% = 55%. That is more than 50%, so Ava and Bear are related, and the loss is **disallowed**.\n2. **Ben** owns exactly 50% of Polar Inc. A stranger owns the other half, and nobody in Ben's family owns any. Ben is not over the line, so the loss is **allowed**.\n\nBen holds a larger direct share than Ava does, yet only Ava is related to the company.\n\n**Change one fact.** Ben's sister buys 1% of Polar from the stranger before the sale. Ben is now treated as owning 50% + 1% = 51%. Ben and Polar are related, and the $30,000 loss is disallowed. Ben bought nothing and sold nothing. One small purchase by a relative was enough.",
           "followups": [
-            "What if Ben's partner in another business owned Polar shares?",
+            "What if the 1% belonged to Ben's nephew?",
             "What if Bear were a partnership?",
-            "What if Ben's sister owned one share?"
+            "What if Ava sold the land at a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-entities.card-matters.v1",
+          "id": "tcp-related-party-transactions.related-entities.card-matters.v2",
           "preset": "card-matters",
-          "text": "Owners tend to count only their own shares. Someone with 40% sells a building to the company at a loss, forgets that a parent owns 15%, and deducts $80,000 that the law disallows. The tax, with interest, comes back to the owner.\n\nThe threshold also decides whether a gain on depreciable property becomes ordinary and when a bonus to an owner can be deducted, so one wrong percentage can spoil several lines on the return. Before any sale between an owner and a business, get the full list of shareholders, their families, and the entities behind them.",
+          "text": "The more-than-50% line is used by several rules, so one wrong percentage can put several errors on a return.\n\nSuppose Sam owns 40% of Koala Co. and tells the preparer \"I'm a minority owner.\" Sam's mother owns 15%, and nobody mentions it. Sam is really at 55%. During the year:\n\n- Sam sells Koala land at an $80,000 loss and deducts it. The loss is disallowed. Against gains taxed at 15%, that is $12,000 of tax understated.\n- Koala accrues a $60,000 bonus to Sam in December and pays it in February. Koala deducts it a year too early.\n- If Sam had sold Koala a building at a gain, all of the gain would have been ordinary income.\n\nEach item was entered correctly for an unrelated party. The mistake was made once, in the ownership figure, and repeated through every deal between the two.\n\nWhen it is found, Sam and Koala both owe tax with interest. An ownership chart that lists the shareholders, their relatives, and any entities behind them should be in the file before the first sale.",
           "followups": [
-            "Can an owner drop to 50% before selling?",
             "How is ownership through a partnership counted?",
-            "Which test applies to a partner and a partnership?"
+            "Can an owner sell shares to fall to 50% first?",
+            "Are two companies owned by siblings related?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.related-entities.card-plain": 1,
-        "tcp-related-party-transactions.related-entities.card-example": 1,
-        "tcp-related-party-transactions.related-entities.card-matters": 1
+        "tcp-related-party-transactions.related-entities.card-example": 2,
+        "tcp-related-party-transactions.related-entities.card-matters": 2,
+        "tcp-related-party-transactions.related-entities.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "1072679cd0d2",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.accrued-bonus-to-owner.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company wants the deduction now, and the owner would rather have the income later. If both got their way, the same $40,000 would lower tax this year and raise it only next year, just because one of them records promises and the other records cash.\n\nWith an outside employee, the law accepts that, because the two are bargaining in earnest. When the employee controls the company, the delay is too easy to arrange. So the law lines them up: the company deducts the bonus in the year the owner is taxed on it. The deduction is not lost, only moved.",
-          "followups": [
-            "What if the bonus were paid on December 30, Year 1?",
-            "Does the rule cover interest and rent too?",
-            "What if the shareholder owned 45%?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-related-party-transactions.accrued-bonus-to-owner.card-example.v1",
-          "preset": "card-example",
-          "text": "Koala Co., an accrual-method, calendar-year C corporation, owes interest at the end of Year 1 on two loans. It pays both in March, Year 2.\n\n- **$15,000 to a bank.** The bank is unrelated, so Koala deducts the interest in **Year 1**, as it accrues.\n- **$15,000 to Mira,** who owns 80% of Koala and uses the cash method. Mira reports the interest in Year 2, so Koala deducts it in **Year 2**.\n\nIf Koala had paid Mira by December 31, Year 1, both sides would have used Year 1. The payment date, not the accrual, controls the timing here.",
-          "followups": [
-            "What if Mira used the accrual method?",
-            "What if Mira owned half of Koala?",
-            "What if Koala were an S corporation?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-related-party-transactions.accrued-bonus-to-owner.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Deducting the $40,000 a year early understates Year 1 tax by $8,400 at the 21% corporate rate. The deduction comes back in Year 2, but the interest on the late tax does not, and a return with a known rule broken reflects on the preparer.\n\nThe cure costs nothing if it happens on time: pay the owner's bonus by December 31. Many closely held companies decide on bonuses in January, after seeing the year's results, and assume the 2½-month rule covers everyone. It covers unrelated employees. The question to ask at year-end is who, on the bonus list, owns the company or belongs to the owner's family.",
+          "id": "tcp-related-party-transactions.accrued-bonus-to-owner.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Normally an accrual-method company deducts a bonus in the year the obligation becomes fixed, as long as it pays within 2½ months after year-end. The matching rule overrides that when the person owed is related and uses the cash method.\n\n**What the rule prevents.** The company records the $40,000 when it is owed. The shareholder records it when it is received. Left alone, the pair would lower tax in Year 1 and raise it only in Year 2. Unrelated parties bargain over timing, but someone who controls the company can simply choose it.\n\n**How it works.** The company's deduction waits for the day the shareholder includes the amount in income. The deduction is moved, not lost. That is a real difference from a loss on a sale to a related party, which is gone for good.\n\n**What must be true:**\n\n- The payer uses the accrual method, and the person owed uses the cash method. If both used the accrual method, their years would already match.\n- The two are related. For a C corporation, that means the person owns more than 50%, directly or constructively. At 70%, this shareholder is well past it.\n- The amount is deductible. Interest and rent are covered as well as pay.\n\nOn the exam, \"paid within 2½ months\" is the bait. It is the right test for an unrelated employee and the wrong one for an owner.",
           "followups": [
             "How is the rule different for an S corporation?",
-            "Is a bonus to the owner's child covered?",
+            "What if the shareholder's child earns the bonus?",
             "What if the bonus is never paid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-related-party-transactions.accrued-bonus-to-owner.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co., an accrual-method, calendar-year C corporation, owes interest at the end of Year 1 on two loans. It pays both in March of Year 2.\n\n1. **$15,000 to a bank.** The bank is unrelated, so Koala deducts the interest in **Year 1**, as it accrues.\n2. **$15,000 to Mira,** who owns 80% of Koala and uses the cash method. Mira reports the interest when it is received, in Year 2. Koala's deduction waits for that, so it falls in **Year 2**.\n\nThe expense, the amount, and the payment date are the same. Only the relationship differs.\n\n**Change one fact.** Mira uses the accrual method. Mira now reports the $15,000 in Year 1, as it is earned, so income and deduction fall in the same year without help. Koala deducts it in **Year 1**, even though the cash moves in March. The rule is about a mismatch of methods between related parties, not about owners as such.",
+          "followups": [
+            "What if Koala had paid Mira on December 30?",
+            "What if Mira owned exactly 50%?",
+            "What if Mira never collects the interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-related-party-transactions.accrued-bonus-to-owner.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The mistake usually starts with a sensible business habit. Owners wait to see the year's results, set bonuses in January, and pay them by March 15.\n\nSuppose Panda Industries' only shareholder does this every year. For Year 1, Panda accrues $40,000 and deducts it. The shareholder reports it in Year 2.\n\n- **Year 1 tax** is understated by 21% × $40,000 = $8,400.\n- **Year 2 tax** is overstated by the same amount, because the deduction belonged there.\n\nIt looks like a wash, but it is not. If the Year 1 return is examined, Panda owes the $8,400 with interest and has to amend Year 2 to get its deduction back. And if the habit is several years old, each year has to be reworked.\n\nThe books themselves are fine. The bonus is a Year 1 expense for financial reporting, so nothing in the trial balance warns the preparer. The difference exists only on the tax return.\n\nThe cure is free if it comes in time: pay the owner's bonus by December 31. At year-end, someone should read the bonus list and mark every owner and every owner's relative on it.",
+          "followups": [
+            "Which other accrued expenses should be checked?",
+            "Does the rule apply to a personal service corporation?",
+            "Are bonuses to unrelated managers affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.accrued-bonus-to-owner.card-plain": 1,
-        "tcp-related-party-transactions.accrued-bonus-to-owner.card-example": 1,
-        "tcp-related-party-transactions.accrued-bonus-to-owner.card-matters": 1
+        "tcp-related-party-transactions.accrued-bonus-to-owner.card-example": 2,
+        "tcp-related-party-transactions.accrued-bonus-to-owner.card-matters": 2,
+        "tcp-related-party-transactions.accrued-bonus-to-owner.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "59cea38e6ab1",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.accrued-bonus-s-corporation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An S corporation's income goes straight onto its owners' own returns. So when the company takes a deduction, each owner's tax falls right away, even an owner with a tiny stake. An owner who is also an employee could be taxed less this year through the company and report the bonus only next year.\n\nTo stop that, the law makes a special, stricter version of the rule for S corporations. Owning any stock at all is enough. The company waits and deducts the bonus in the year that the owner reports it.",
+          "id": "tcp-related-party-transactions.accrued-bonus-s-corporation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The matching rule is stricter for an S corporation because the company's deductions go straight to its owners. A deduction taken in Year 1 lowers every shareholder's own tax for Year 1, even a shareholder with a small stake. One who is also an employee could benefit from the deduction now and report the bonus a year later.\n\n**Who counts as related.** For this rule alone:\n\n- **Every shareholder,** at 3% or 0.1%. The more-than-50% test does not apply.\n- **Anyone who owns shares constructively,** such as a shareholder's child, sibling, or spouse, even with no shares in their own name.\n\n**What happens.** The company deducts the bonus in the year the employee reports it. Here the employee is paid in January, so the deduction is one year later than the accrual.\n\n**Who is unaffected.** An employee who owns nothing and is related to no shareholder. The usual rule applies: deduct in the year of accrual if the bonus is fixed by year-end and paid within 2½ months.\n\n**How far the special rule goes.** It covers only the matching of expenses. For a **loss** on a sale to the S corporation, the ordinary more-than-50% test still decides, so a 3% shareholder could deduct one.\n\nA personal service corporation, such as an incorporated medical practice, is treated in the same way for employees who own any of its stock.",
           "followups": [
-            "What if the employee's parent is the shareholder?",
-            "Does the 3% owner count as related for losses too?",
-            "What is a personal service corporation?"
+            "Does the rule cover interest owed to a shareholder?",
+            "How would paying by December 31 change the result?",
+            "Why is a C corporation treated differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.accrued-bonus-s-corporation.card-example.v1",
+          "id": "tcp-related-party-transactions.accrued-bonus-s-corporation.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., an accrual-method, calendar-year S corporation, fixes two $10,000 bonuses on December 31, Year 1, and pays them on January 20, Year 2. Both employees use the cash method.\n\n- **Riley** owns no stock, but Riley's parent owns 5%. The parent's shares count as Riley's, so Riley is related to Cub. The deduction waits until **Year 2**.\n- **Jordan** owns nothing and is related to no shareholder. The bonus was fixed by year-end and paid within 2½ months, so Cub deducts it in **Year 1**.\n\nA bonus list that shows only names and amounts would never reveal the difference.",
+          "text": "Cub Co., an accrual-method, calendar-year S corporation, fixes three $10,000 bonuses on December 31, Year 1, and pays them on January 20, Year 2. All three employees use the cash method.\n\n1. **Sam** owns 1% of Cub. Any stake is enough, so the deduction waits until **Year 2**.\n2. **Riley** owns nothing, but Riley's parent owns 5%. The parent's shares count as Riley's, so the deduction also waits until **Year 2**.\n3. **Jordan** owns nothing and is related to no shareholder. The bonus was fixed by year-end and paid within 2½ months, so Cub deducts it in **Year 1**.\n\nCub deducts $10,000 in Year 1 and $20,000 in Year 2.\n\n**Change one fact.** Cub is a C corporation that is not a personal service corporation. Now the more-than-50% test applies. Sam's 1% and Riley's 5% are far below it, so nobody on the list is related. Cub deducts all $30,000 in **Year 1**.",
           "followups": [
             "What if Cub paid Riley on December 31, Year 1?",
-            "Would a C corporation treat Riley the same way?",
-            "What if Riley were a shareholder's nephew?"
+            "What if Riley were a shareholder's nephew?",
+            "What if Sam sold Cub land at a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.accrued-bonus-s-corporation.card-matters.v1",
+          "id": "tcp-related-party-transactions.accrued-bonus-s-corporation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Small S corporations often give key employees a sliver of stock, and nobody thinks of a 1% holder as an owner. If such a company accrues $200,000 of year-end bonuses to five of these employees, all of it is deducted a year early. Every shareholder's K-1 is then wrong, and every shareholder's own return may have to be amended.\n\nThat spread is what makes the mistake costly: one entry in the company's books leads to several people paying back tax with interest. Paying shareholder bonuses before December 31 avoids the problem. So does checking the stock ledger, and the shareholders' families, before the deduction is claimed.",
+          "text": "Small companies often reward key employees with a little stock, and nobody thinks of a 1% holder as an \"owner.\" That is how the special rule gets missed.\n\nSuppose Grizzly Inc. is an S corporation with 10 shareholders. Five of them are managers with 2% each. In December it accrues $200,000 of bonuses to the five and pays them in February. The controller deducts everything in Year 1.\n\n- Grizzly's Year 1 income is $200,000 too low.\n- All 10 shareholders receive Schedule K-1s that are too low, in proportion to their shares.\n- A shareholder with 40% reports $80,000 too little. At 35%, that is $28,000 of tax.\n\nThe error is in one line of one return, but it spreads to 10 others. Fixing it may mean amending all of them, with interest for each owner, including those who received no bonus.\n\nA payroll list shows names and amounts. It does not show who holds stock or whose parent does. Someone has to compare it with the stock records and ask about relatives before the deduction is claimed. Paying shareholder bonuses by December 31 removes the question altogether.",
           "followups": [
-            "Do accrued rent and interest follow this rule too?",
-            "What records show who the shareholders' relatives are?",
-            "Are employees who own no stock affected?"
+            "Do shareholders get the deduction back in Year 2?",
+            "Which relatives of a shareholder should be checked?",
+            "Does the rule reach partners in a partnership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.accrued-bonus-s-corporation.card-plain": 1,
-        "tcp-related-party-transactions.accrued-bonus-s-corporation.card-example": 1,
-        "tcp-related-party-transactions.accrued-bonus-s-corporation.card-matters": 1
+        "tcp-related-party-transactions.accrued-bonus-s-corporation.card-example": 2,
+        "tcp-related-party-transactions.accrued-bonus-s-corporation.card-matters": 2,
+        "tcp-related-party-transactions.accrued-bonus-s-corporation.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "fca38bcd82c2",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.partner-partnership-sales.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A partner who holds more than half of a partnership is largely dealing with themselves when they sell it something. So the law refuses the two tax advantages such a sale could produce.\n\nFirst, a loss is not allowed, because the property has not really left the partner's control. Second, a gain may not get the low capital gain rate if the partnership will use the property as an ordinary asset, such as inventory or equipment. Otherwise a partner could take a lightly taxed gain just before the business turned the same property into ordinary income or deductions.",
+          "id": "tcp-related-party-transactions.partner-partnership-sales.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partner with more than half of a partnership is largely selling to themselves, so the law takes away the two tax advantages that such a sale could create.\n\n**The loss.** It is disallowed, as it would be with a controlled corporation. If the partnership later sells the property to an outsider at a gain, the disallowed loss can reduce that gain.\n\n**The gain.** Here the test looks at the **buyer's** use of the property. If the property is a capital asset in the buyer's hands, such as land held for investment, the gain keeps its normal character. If it is anything else, such as inventory, equipment, or a rental building used in the business, the whole gain is ordinary.\n\n**Why the buyer's use matters.** The partnership may soon turn the property into ordinary income or ordinary deductions. Without the rule, the partner could take a lightly taxed capital gain just before that happened, and the higher price would reduce the partnership's ordinary income.\n\n**Measuring the 50%.** Use the partner's share of capital or profits, whichever is greater, and add constructive ownership. More than 50% is needed.\n\n**Both directions.** The rule applies whether the partner sells to the partnership or the partnership sells to the partner.\n\nThe trap is to look at how the seller held the property. Ten years as an investment does not protect a gain when the buyer will treat the property as inventory.",
           "followups": [
+            "How does Section 1239 differ from this rule?",
             "What if the partner owns exactly 50%?",
-            "Can the partnership use the disallowed loss later?",
-            "Does this apply when the partnership sells to the partner?"
+            "Can a partner sell property to the partnership in installments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.partner-partnership-sales.card-example.v1",
+          "id": "tcp-related-party-transactions.partner-partnership-sales.card-example.v2",
           "preset": "card-example",
-          "text": "Dana owns 60% of Kodiak Partners, which develops and sells lots. Dana sells it two parcels of land that Dana held for years as investments.\n\n- **Parcel A,** at a $20,000 loss. Dana owns more than 50%, so the loss is **disallowed**.\n- **Parcel B,** at a $50,000 gain. In Kodiak's hands the land is inventory, not a capital asset, so the whole gain is **ordinary income**.\n\nHad Dana sold Parcel B to an unrelated investor, the $50,000 would have been a long-term capital gain. The land and the profit are the same. The buyer, and what the buyer will do with it, changed the character.",
+          "text": "Dana owns 60% of Kodiak Partners, which develops and sells lots. Dana sells it two parcels of land that Dana held for years as investments.\n\n1. **Is Dana over the line?** 60% is more than 50%, so the special rules apply.\n2. **Parcel A,** sold at a $20,000 loss. The loss is **disallowed**.\n3. **Parcel B,** sold at a $50,000 gain. Kodiak will divide it into lots and sell them, so in Kodiak's hands it is inventory, not a capital asset. All $50,000 is **ordinary income**.\n4. **No netting.** The $20,000 loss cannot be used against the $50,000.\n\n**Change one fact.** Kodiak buys Parcel B to hold for appreciation, not to develop. The land is now a capital asset in Kodiak's hands, so Dana's $50,000 keeps its normal character: long-term capital gain. The ownership and the price are the same. Kodiak's plan for the land decided the result.",
           "followups": [
-            "What if Kodiak held Parcel B as an investment?",
             "What if Dana owned 40% and a sibling 15%?",
-            "Do the $20,000 loss and $50,000 gain net?"
+            "What if Kodiak later sells Parcel A at a gain?",
+            "What if another partnership Dana controls were the buyer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.partner-partnership-sales.card-matters.v2",
+          "id": "tcp-related-party-transactions.partner-partnership-sales.card-matters.v3",
           "preset": "card-matters",
-          "text": "A partner who sells appreciated land to a development partnership may be counting on a 15% rate and face 35% instead. On a $500,000 gain, that is $100,000 more in tax, enough to change the price the partner should have asked for.\n\nSince the test turns on the partnership's use of the land, the partner's own long holding period does not help. An owner who sees this early may bring in other partners or sell to someone else. Whoever prepares the return has to look past the sale contract to the ownership percentages, including a spouse's, a sibling's, or a child's interest.",
+          "text": "Partners often sell land to their own development partnership, and many set the price on the assumption that the gain will be taxed as a long-term capital gain.\n\nSuppose Alex owns 55% of a partnership that builds houses and sells it a tract with a $100,000 basis for $600,000. Alex has owned the land for 12 years.\n\n- **What Alex expects:** 15% × $500,000 = $75,000 of tax.\n- **What is due:** the land is inventory to the partnership, so the gain is ordinary. At 35%, the tax is $175,000.\n- **Difference:** $100,000.\n\nAlex might have asked for a higher price, or not sold at all.\n\nSeen early, the problem has solutions. Alex could sell to an unrelated developer, or hold 50% or less when the sale takes place, counting the interests of a spouse, siblings, parents, and children. After the closing, none of these is available. A preparer who sees only the sale contract will miss it too, since the contract does not mention that the seller controls the buyer.",
           "followups": [
             "How is a partner's percentage measured?",
-            "How does Section 1239 overlap with this rule?",
-            "What if the partner owns exactly 50%?"
+            "Does the partnership's basis rise to the price paid?",
+            "What if the buyer were Alex's corporation instead?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.partner-partnership-sales.card-plain": 1,
-        "tcp-related-party-transactions.partner-partnership-sales.card-example": 1,
-        "tcp-related-party-transactions.partner-partnership-sales.card-matters": 2
+        "tcp-related-party-transactions.partner-partnership-sales.card-example": 2,
+        "tcp-related-party-transactions.partner-partnership-sales.card-matters": 3,
+        "tcp-related-party-transactions.partner-partnership-sales.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "0480036d6518",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The law counts some shares as yours even though your name is not on them. How many depends on who holds them.\n\nIf a sister or a parent holds them, all of them count, because the law treats the family as acting as one. If a company you partly own holds them, only your slice counts. Owning 80% of a company is like owning 80% of everything in its closet, including the stock. When one company owns another, you multiply the slices one after another. So add for people, and multiply for companies.",
+          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Constructive ownership counts shares that are not in your name but that you are thought to influence. How much counts depends on who holds them.\n\n**Family: add in full.** If your parent, sibling, spouse, child, or grandchild owns 10%, all 10% counts as yours. The law assumes that close relatives act together, so there is no reason to count only part.\n\n**Entity: count your slice.** If you own 80% of a corporation that owns 70% of another, you are treated as owning 80% × 70% = 56% of the second. The other 20% of the first company belongs to somebody else, and so does that part of what it holds. This applies to corporations, partnerships, estates, and trusts, in proportion to your interest.\n\n**Longer chains.** Keep multiplying, one step for each entity. A 50% interest in a company that owns 60% of a company that owns 40% gives 50% × 60% × 40% = 12%.\n\n**Putting them together.** Add three things: shares you own directly, relatives' shares in full, and your slice of entities' shares. Compare the total with 50%.\n\n**Partners.** Someone who owns stock directly or through an entity is also treated as owning stock held by their partners.\n\nThe usual error is to swap the methods: multiplying a relative's shares by something, or taking all of an entity's holding because you control the entity. Control of the entity does not matter here. The percentage does.",
           "followups": [
-            "Can shares count as owned by two people at once?",
-            "Can stock attributed from a company be passed on?",
-            "What about stock owned by a partner?"
+            "What stops family attribution from going on forever?",
+            "Do the redemption rules count shares in the same way?",
+            "Can the same shares belong to two people at once?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-example.v1",
+          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-example.v2",
           "preset": "card-example",
-          "text": "Kai wants to sell land at a loss to Polar Inc. and owns no Polar shares directly.\n\n- Kai owns 75% of Cub Corp., which owns 48% of Polar. Through Cub, Kai is treated as owning 75% × 48% = 36%.\n- Kai's sister owns 10% of Polar. All 10% counts.\n\nThe total is 36% + 10% = **46%**, so Kai and Polar are not related, and the loss is allowed.\n\nSomeone who counted all of Cub's 48% would get 58% and wrongly disallow the loss. Someone who left out the sister would get 36%, which gives the right answer here only by luck.",
+          "text": "Kai wants to sell land at a loss to Polar Inc. and owns no Polar shares directly.\n\n1. **Through an entity.** Kai owns 75% of Cub Corp., which owns 48% of Polar. Kai's slice is 75% × 48% = 36%.\n2. **Through family.** Kai's sister owns 10% of Polar. All 10% counts.\n3. **Total.** 0% + 36% + 10% = **46%**. That is not more than 50%, so Kai and Polar are not related, and the loss is allowed.\n\nCounting all of Cub's 48% would give 58% and wrongly disallow the loss.\n\n**Change one fact.** Kai's sister owns 15% instead of 10%. The total becomes 36% + 15% = **51%**. Kai and Polar are now related, and the loss is disallowed. Five more points in a relative's hands count in full. Five more points in Cub's hands would have added only 75% × 5% = 3.75% and left Kai at 49.75%.",
           "followups": [
-            "What if the sister owned 15%?",
             "What if Kai owned all of Cub?",
-            "Are Kai and Cub related?"
+            "Are Kai and Cub related to each other?",
+            "What if the 10% belonged to Kai's cousin?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-matters.v1",
+          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "A few percentage points can decide the whole question, because the line is at 50%. Adding an entity's full holding can push a client over it and cost a loss that was deductible. Taking only part of a relative's shares can leave a client under it, claiming a loss of $100,000 that will be thrown out later.\n\nThe answer often depends on people the client has not mentioned. \"Who else in your family owns stock, and who owns the companies on this list?\" gets the facts. Then a small diagram with percentages on each line settles the arithmetic and gives the file something to show.",
+          "text": "The whole question often turns on a few points around 50%, so using the wrong method for one line can reverse the answer.\n\nSuppose Jordan owns 60% of a holding company that owns 70% of Sloth Inc., and has no family shareholders. Jordan sells Sloth land at a $100,000 loss.\n\n- **Correct:** 60% × 70% = 42%. Jordan and Sloth are not related, and the loss is allowed.\n- **Preparer's method:** \"Jordan controls the holding company, so count all 70%.\" The loss is disallowed.\n\nIf Jordan had $100,000 of gains taxed at 15%, the error costs $15,000. The IRS will not write to say that a deduction was missed.\n\nThe opposite error is to count only part of a relative's shares. That leaves the total too low, and the client claims a loss that will be thrown out years later, with interest.\n\nGood advice starts with facts the client may not volunteer. Who else in the family owns stock? Who owns the companies on the shareholder list? A small diagram, with a percentage on every line, settles the arithmetic and shows a reviewer how the number was reached.",
           "followups": [
-            "How many levels of companies can the chain have?",
-            "Which attribution rules apply to redemptions?",
-            "What stops family attribution from going on forever?"
+            "Would the holding company itself be related to Sloth?",
+            "Which attribution rules apply to a stock redemption?",
+            "How does an estate's or trust's stock count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.family-vs-entity-attribution.card-plain": 1,
-        "tcp-related-party-transactions.family-vs-entity-attribution.card-example": 1,
-        "tcp-related-party-transactions.family-vs-entity-attribution.card-matters": 1
+        "tcp-related-party-transactions.family-vs-entity-attribution.card-example": 2,
+        "tcp-related-party-transactions.family-vs-entity-attribution.card-matters": 2,
+        "tcp-related-party-transactions.family-vs-entity-attribution.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "e543bf279055",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.no-double-family-attribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Shares can pass from one relative to another for this test, but only once. Drew's shares count as Quinn's because they are siblings. Quinn's shares count as the spouse's because they are married. But Drew's shares do not make a second hop, from Quinn to the spouse.\n\nWithout that stop, ownership would spread through marriages and siblings until whole towns were related. It also fits the family list, which leaves out in-laws. Drew is only the spouse's brother-in-law, so the law does not treat Drew's shares as the spouse's.",
+          "id": "tcp-related-party-transactions.no-double-family-attribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Shares can move from one relative to another for this test, but only one step.\n\n**The first step.** Quinn is treated as owning Drew's 40%, because siblings are family: 20% + 40% = 60%. The spouse is treated as owning Quinn's 20%, because spouses are family.\n\n**The step that is not allowed.** Drew's 40% reached Quinn by family attribution. It is not treated as Quinn's own stock for the purpose of passing it to someone else. So it stops with Quinn, and the spouse has 20%.\n\n**Why there is a stop.** Without one, shares would travel from sibling to spouse to that spouse's sibling and so on, until distant strangers were related. It also agrees with the family list. Drew is the spouse's brother-in-law, and in-laws are not on it.\n\n**The exception for entities.** Stock attributed from a corporation, partnership, estate, or trust is treated as **actually** owned by the person who receives it. It can then take a family step. If Drew's 40% were held by a corporation that Quinn owned entirely, Quinn would be treated as really owning it, and it would pass to the spouse in full.\n\n**Each person is tested separately.** Two spouses can get different totals from the same facts, as these two do: 60% and 20%.\n\nSo when shares reach someone, ask how they arrived. From a relative, the chain ends. From an entity, it can go on for one more family step.",
           "followups": [
             "What is Drew's own constructive percentage?",
-            "Why can stock from an entity be attributed again?",
-            "What if the spouse owned shares directly?"
+            "Does the same stop apply to a partner's shares?",
+            "Do the redemption rules treat siblings the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.no-double-family-attribution.card-example.v1",
+          "id": "tcp-related-party-transactions.no-double-family-attribution.card-example.v2",
           "preset": "card-example",
-          "text": "Kai owns 35% of Polar Inc., Kai's spouse Mira owns 10%, and Mira's sibling Ben owns 20%. Strangers own the rest.\n\n- **Mira:** 10% + Kai's 35% + Ben's 20% = **65%**. Mira is related to Polar.\n- **Kai:** 35% + Mira's 10% = **45%**. Ben's 20% reached Mira through family, so it cannot go on to Kai. Kai is not related to Polar.\n\nIf each spouse sold land to Polar at a $20,000 loss, Mira's would be disallowed and Kai's allowed. A couple can get two different answers from the same set of shares.",
+          "text": "Kai owns 35% of Polar Inc., Kai's spouse Mira owns 10%, and Mira's sibling Ben owns 20%. Strangers own the rest.\n\n1. **Mira.** Mira's own 10%, plus Kai's 35% as a spouse, plus Ben's 20% as a sibling: 10% + 35% + 20% = **65%**. Mira is related to Polar.\n2. **Kai.** Kai's own 35%, plus Mira's own 10%: **45%**. Ben's 20% reached Mira through family, so it cannot go on to Kai. Kai is not related to Polar.\n\nIf each sold land to Polar at a $20,000 loss, Mira's would be disallowed and Kai's allowed.\n\n**Change one fact.** The 20% belongs to a corporation that Mira owns entirely, not to Ben. Stock from an entity is treated as actually owned, so Mira really has 10% + 20% = 30% for this test, and all 30% passes to Kai. Kai's total becomes 35% + 30% = **65%**, and Kai's loss is now disallowed too.",
           "followups": [
-            "What is Ben's percentage?",
-            "What if Ben held the shares through a company?",
+            "What is Ben's percentage in the first case?",
+            "What if Mira owned only half of that corporation?",
             "What if Kai and Ben were business partners?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.no-double-family-attribution.card-matters.v1",
+          "id": "tcp-related-party-transactions.no-double-family-attribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "Over-counting has a price. A preparer who carries Drew's 40% through to the spouse reaches 60% and disallows a loss the law allows. On a $60,000 loss, a client in the 15% capital gain bracket with gains to offset pays $9,000 too much, and nobody at the IRS will point it out.\n\nThe exception for entities matters just as much. Shares that come through a corporation or partnership are treated as really owned, so they do move on to family members. Before you stop a chain, ask how the shares arrived: from a person or through an entity.",
+          "text": "Over-counting feels cautious, but it costs clients deductions they are entitled to.\n\nSuppose the spouse in this case sells Bear Co. land at a $60,000 loss. The preparer draws the family tree, adds everybody's shares, and gets 60%.\n\n- **On the return:** the loss is disallowed.\n- **Correct:** the spouse is at 20%, so the loss is allowed.\n- **Cost:** with $60,000 of gains taxed at 15%, the client overpays $9,000.\n\nNobody at the IRS will point it out, and the client has been told that the law requires it.\n\nThe entity exception causes the opposite error. A preparer who remembers only \"attribution stops after one step\" may stop too soon. If the shares came to Quinn through a corporation, they do pass on to the spouse, and a loss that looked safe is disallowed. The client then hears about it from an examiner, with interest added.\n\nBoth errors come from adding shares without asking how each block reached the person. Writing the source beside every number, \"own,\" \"through spouse,\" or \"through Cub Corp.,\" makes the right stopping point easy to see.",
           "followups": [
-            "Can you show a chain through an entity and a relative?",
-            "Does the same stop apply to partners' shares?",
-            "Do siblings count in the redemption rules?"
+            "How is a chain through an entity and a relative computed?",
+            "Which sales does this percentage affect?",
+            "Is a brother-in-law ever a related party?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.no-double-family-attribution.card-plain": 1,
-        "tcp-related-party-transactions.no-double-family-attribution.card-example": 1,
-        "tcp-related-party-transactions.no-double-family-attribution.card-matters": 1
+        "tcp-related-party-transactions.no-double-family-attribution.card-example": 2,
+        "tcp-related-party-transactions.no-double-family-attribution.card-matters": 2,
+        "tcp-related-party-transactions.no-double-family-attribution.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "b623d9115518",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.ownership-chain-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Robin has no Sloth shares, yet the law sees Robin behind more than half of them. Part sits inside Cub, a company in which Robin holds a 60% slice, so 60% of what Cub owns counts as Robin's. The rest belongs to Robin's mother, and a parent's shares count in full.\n\nNeither piece alone is enough: 30% and 25% are both under half. Together they make 55%, and that crosses the line. That is the purpose of these rules, to add up influence that has been split among several names.",
+          "id": "tcp-related-party-transactions.ownership-chain-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Robin has no Sloth shares, yet the law sees Robin behind more than half of them. The rules add up influence that is spread over several names, and here it comes from two places.\n\n**Through Cub: 30%.** Robin owns 60% of Cub, so 60% of whatever Cub owns counts as Robin's. The other 40% of Cub belongs to other people, and so does their part of the Sloth shares. That is why the percentages are multiplied, even though Robin controls Cub.\n\n**Through the mother: 25%.** A parent is on the family list. Family shares count in full, because the law treats close relatives as acting together. Nothing is multiplied.\n\n**Together: 55%.** Neither piece is enough alone. The sum is more than 50%, so Robin and Sloth are related.\n\n**What follows from that:**\n\n- A loss on a sale between them is disallowed.\n- If Robin sells Sloth depreciable property at a gain, the gain is ordinary income.\n- If Sloth uses the accrual method and owes a cash-method Robin interest or pay, its deduction waits for Robin's income.\n\n**One more pair to notice.** Cub and Sloth are not related through Cub's holding alone, since Cub owns exactly 50% of Sloth and the test is more than 50%.\n\nOn the exam, write each source on its own line, multiply only where an entity stands in between, and compare the total at the end.",
           "followups": [
-            "What if the mother owned 20%?",
-            "Are Cub and Sloth related to each other?",
-            "Is the mother related to Sloth?"
+            "Is Robin's mother related to Sloth?",
+            "What if the 25% belonged to Robin's aunt?",
+            "Does direct ownership change how the rest is counted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.ownership-chain-computation.card-steps.v1",
+          "id": "tcp-related-party-transactions.ownership-chain-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Direct shares:** Robin owns none, 0%.\n2. **Through Cub.** An entity's stock counts in proportion, so multiply: 60% × 50% = 30%.\n3. **Through family.** A parent's shares count in full: 25%.\n4. **Add them up:** 0% + 30% + 25% = **55%**.\n5. **Compare with the line.** 55% is more than 50%, so Robin and Sloth are **related**.\n\nA common error is to count all of Cub's 50% because Robin controls Cub. That gives 75%. The conclusion happens to survive here, but with a smaller family stake it would not: at 5% for the mother, the right total is 35%, not 55%.",
+          "text": "1. **Direct shares.** Robin owns none: 0%.\n2. **Shares through Cub.** An entity's stock counts in proportion to the owner's interest, so multiply: 60% × 50% = 30%.\n3. **Shares through family.** A parent's stock counts in full, so take all of it: 25%.\n4. **Add the sources.** 0% + 30% + 25% = **55%**.\n5. **Compare with the line.** 55% is more than 50%, so Robin and Sloth are **related**.\n\nThe mistake that most often gives a wrong amount is counting all of Cub's 50% because Robin controls Cub. That gives 50% + 25% = 75%. The conclusion happens to be right here, but it would not be if the mother owned 5%: the correct total would be 35%, and the wrong method would say 55%. The other slip is to stop at 0%, because Robin's name is not on Sloth's share register.",
           "followups": [
             "What if Robin owned 50% of Cub?",
-            "What if the 25% belonged to Robin's aunt?",
-            "What happens if Robin sells Sloth a building at a gain?"
+            "What if the mother owned 20%?",
+            "What if the mother's shares were held by her own company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.ownership-chain-computation.card-matters.v1",
+          "id": "tcp-related-party-transactions.ownership-chain-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Robin could honestly say, \"I do not own any stock in Sloth,\" and claim a loss on a sale to it. The loss would be disallowed all the same. If it were $40,000, set against gains taxed at 15%, Robin would owe $6,000 plus interest for relying on the share register.\n\nThe same 55% has other effects. If Robin sells Sloth a building at a gain, the gain is ordinary. If Sloth accrues interest it owes Robin, its deduction may have to wait. So the percentage should be worked out once, carefully, and kept in the file for every deal between them.",
+          "text": "A share register lists names. It does not show who stands behind them, and a person can be related to a company without appearing on it at all.\n\nSuppose Robin sells Sloth a parcel of land at a $40,000 loss and tells the preparer, truthfully, \"I don't own any stock in Sloth.\" The preparer deducts the loss.\n\n- The loss is disallowed at 55%.\n- With gains taxed at 15%, tax is understated by $6,000.\n- If the return is examined, Robin owes it with interest, on advice that rested on one incomplete question.\n\nIt could be worse with a gain. If Robin sold Sloth a warehouse at a $200,000 gain and reported it at capital gain rates, all $200,000 would be recharacterized as ordinary. At 35% instead of 15%, that is $40,000 more tax.\n\nThe arithmetic takes a minute. Finding the facts takes longer, because the preparer has to learn who owns Cub and that Robin's mother holds stock. So the percentage should be worked out once, written down with its sources, and checked again whenever shares change hands.",
           "followups": [
-            "What other rules use the 50% line?",
-            "Does Section 1239 count ownership the same way?",
-            "What if the mother gives her shares to a friend?"
+            "Why is the installment method often barred in such sales?",
+            "Can Robin and Sloth plan their way below 50%?",
+            "Can Sloth ever use Robin's disallowed loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.ownership-chain-computation.card-plain": 1,
-        "tcp-related-party-transactions.ownership-chain-computation.card-steps": 1,
-        "tcp-related-party-transactions.ownership-chain-computation.card-matters": 1
+        "tcp-related-party-transactions.ownership-chain-computation.card-steps": 2,
+        "tcp-related-party-transactions.ownership-chain-computation.card-matters": 2,
+        "tcp-related-party-transactions.ownership-chain-computation.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "ab28c39cf39c",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.related-party-loss-rule.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You own a company outright and sell it a piece of land that has lost value. On paper you have a loss. In life, you still control the land. Nothing has been given up, so the law does not let you deduct anything.\n\nIt does not ask whether you were trying to trick anyone. A fair price and a sensible reason make no difference, because checking everyone's motives would be hopeless. The loss does not wait for you, either. At most, your company may use it to shrink its own gain if it later sells the land to an outsider for more.",
+          "id": "tcp-related-party-transactions.related-party-loss-rule.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The seller has a loss on paper and still controls the property. Nothing has really been given up, so the law gives no deduction.\n\n**The disallowance is permanent for the seller.** The loss is not suspended, carried forward, or added to anything. That makes it harsher than the wash sale rule, which saves the loss in the basis of new shares.\n\n**Motive and price do not matter.** A sale at an appraised value, made for a sound business reason, gets the same answer as a scheme. The law uses a fixed test because checking everyone's reasons would be hopeless.\n\n**What the buyer gets.** The corporation's basis is what it paid. If it later sells the land to an unrelated buyer at a gain, the disallowed loss can reduce that gain, though never below zero. This is a limited benefit, and it goes to the buyer.\n\n**The controlled group exception.** When both parties are corporations in the same group, the loss is deferred. The selling corporation deducts it when the property leaves the group.\n\n**Sales between spouses are outside this rule.** They follow another one, under which no gain or loss is recognized and the basis carries over.\n\nOn the exam, words such as \"at fair market value\" and \"for a valid business purpose\" are there to tempt you. Once the parties are related and there is a loss, the answer is settled.",
           "followups": [
-            "What basis does the corporation take?",
-            "What if I own only half of the corporation?",
-            "Why are two corporations treated differently?"
+            "What if the owner held only 50% of the corporation?",
+            "Does the rule apply to property used in a business?",
+            "What if the land were sold at a gain instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-party-loss-rule.card-example.v1",
+          "id": "tcp-related-party-transactions.related-party-loss-rule.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. sells a used truck to Mira, who owns all of its stock. The truck's adjusted basis is $18,000, and Mira pays its $12,000 fair market value.\n\nBear's $6,000 loss is **disallowed**. Mira's basis is the $12,000 paid, and Mira uses the truck in another business.\n\nBear could have sold the truck to a dealer for the same $12,000 and deducted the $6,000. At a 21% rate, that deduction is worth **$1,260**. Mira could then have bought a similar truck elsewhere. The family would hold the same kind of asset, and the loss would have counted.",
+          "text": "Bear Co. sells a used truck to Mira, who owns all of its stock. The truck's adjusted basis is $18,000, and Mira pays its $12,000 fair market value.\n\n1. **Loss.** $18,000 - $12,000 = $6,000.\n2. **Related?** Mira owns 100% of Bear, more than 50%, so yes. The rule works in both directions: owner to company and company to owner.\n3. **Result.** The $6,000 loss is **disallowed**, and Mira's basis is the $12,000 paid.\n\nAt a 21% rate, Bear gives up a deduction worth 21% × $6,000 = $1,260.\n\n**Change one fact.** Bear sells the truck to an unrelated dealer for the same $12,000. The $6,000 loss is now **deductible**. If Mira needs a truck, Mira can buy a similar one elsewhere for $12,000. The family ends up with the same cash and the same kind of truck, and Bear has saved $1,260. Only the name of the buyer is different.",
           "followups": [
             "What if Mira later sells the truck at a gain?",
-            "What if the truck had been sold to Mira at a gain?",
-            "Does the rule work in both directions?"
+            "What if Mira owned only 40% of Bear?",
+            "What if the buyer were another corporation Mira owns?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-party-loss-rule.card-matters.v1",
+          "id": "tcp-related-party-transactions.related-party-loss-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "This is the most expensive kind of mistake to discover in April, because it cannot be undone. The owner meant to \"take the loss\" before year-end and moved the land to the company to do it. A $100,000 loss that could have offset gains taxed at 20% is worth $20,000, and now the owner gets nothing for it.\n\nThe advice is short and has to come first: to deduct a loss, sell to someone unrelated. If keeping the property in the family matters more, the owner should at least know what the choice costs. A preparer should therefore check the buyer's name on every loss sale.",
+          "text": "Clients often look for losses in December, and moving a losing property to their own company looks like the easiest way to \"realize\" one. It is the one sale that gives them nothing.\n\nSuppose Alex has $100,000 of long-term gains taxed at 20% and owns land with a $100,000 loss in it. On December 20, Alex sells the land at its appraised value to a wholly owned corporation.\n\n- **What Alex expects:** the loss cancels the gains and saves $20,000.\n- **What happens:** the loss is disallowed, and Alex pays the $20,000.\n- **What is left:** the corporation may use the loss someday, but only if the land recovers and is sold to an outsider at a gain.\n\nBy the time the preparer sees the closing papers in March, the year is over and nothing can be changed. A sale to any unrelated buyer in December, at the same price, would have worked.\n\nSo the advice has to come before the sale, and it is short: to deduct a loss, sell to someone unrelated. On the return, every loss sale deserves one question: who was the buyer?",
           "followups": [
-            "When does the buyer get some benefit from the loss?",
+            "How does the buyer use the disallowed loss later?",
             "Is a sale to a sibling's company covered?",
-            "What happens to a deferred loss inside a controlled group?"
+            "How does this compare with a sale to a spouse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.related-party-loss-rule.card-plain": 1,
-        "tcp-related-party-transactions.related-party-loss-rule.card-example": 1,
-        "tcp-related-party-transactions.related-party-loss-rule.card-matters": 1
+        "tcp-related-party-transactions.related-party-loss-rule.card-example": 2,
+        "tcp-related-party-transactions.related-party-loss-rule.card-matters": 2,
+        "tcp-related-party-transactions.related-party-loss-rule.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "86ebe60dd600",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.later-sale-large-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Alex lost $20,000 on the sale to Blake and was not allowed to deduct it. The law does not forget that loss entirely. It hands Blake a kind of voucher: if Blake sells the land to an outsider for a profit, up to $20,000 of the profit is free of tax.\n\nBlake made $35,000 and uses the whole voucher, so $15,000 is taxed. Look at the two siblings together: the land cost Alex $80,000 and finally sold for $95,000. That is a $15,000 profit, and that is what gets taxed.",
+          "id": "tcp-related-party-transactions.later-sale-large-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Alex's $20,000 loss was refused, but the law does not ignore it completely. It lets the related buyer use it to shrink a gain when the property finally leaves the family.\n\n**Blake's basis is cost.** Blake paid $60,000, so that is the basis. The $20,000 is not added to it. It is kept to one side and applied only if there is a gain.\n\n**The offset.** Blake's realized gain is $35,000. The disallowed loss takes off up to its own amount, so $15,000 is recognized. Because the whole $20,000 was used, the two siblings together are taxed on exactly what they made: $95,000 at the end less Alex's $80,000 at the start.\n\n**The conditions:**\n\n- The seller's loss was disallowed under the related party rule.\n- The later buyer is **unrelated**.\n- The person selling is the **original** related buyer. Someone who received the land from Blake as a gift gets nothing from Alex's loss.\n- There is a gain. The offset can bring it down to zero and no further.\n\n**What does not come along.** Blake's holding period starts on the day Blake bought the land. If Blake resells within a year, the $15,000 is short-term, however long Alex had owned it.\n\nA tempting wrong answer is $35,000, which forgets the disallowed loss. It also gives facts about Alex's long ownership, which have no effect on Blake's sale.",
           "followups": [
-            "What if Blake sold to another sibling?",
-            "What if Blake had sold for $75,000?",
-            "Is Blake's gain long-term or short-term?"
+            "What happens if Blake's gain is smaller than $20,000?",
+            "Does Alex report anything when Blake resells?",
+            "What if Blake sells to another relative first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-large-gain.card-steps.v1",
+          "id": "tcp-related-party-transactions.later-sale-large-gain.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find Alex's disallowed loss:** $60,000 - $80,000 = a $20,000 loss, not deductible.\n2. **Find Blake's basis.** It is what Blake paid: $60,000.\n3. **Find Blake's realized gain:** $95,000 - $60,000 = $35,000.\n4. **Take off the disallowed loss:** $35,000 - $20,000 = **$15,000**.\n5. **Check it.** When the whole loss is used, the taxed gain equals the final price less the first owner's basis: $95,000 - $80,000 = $15,000.\n\nThe usual slip is to give Blake an $80,000 basis. It gives the same gain here, but it would create a loss if Blake sold for less than $80,000, which the rule never allows.",
+          "text": "1. **Find Alex's disallowed loss.** $80,000 - $60,000 = $20,000. Siblings are related, so Alex cannot deduct it.\n2. **Find Blake's basis.** It is Blake's cost, $60,000. The disallowed loss does not change it.\n3. **Find Blake's realized gain.** $95,000 - $60,000 = $35,000.\n4. **Apply the disallowed loss.** The buyer is an outsider, so Blake may use it: $35,000 - $20,000 = **$15,000**.\n5. **Check it.** When the whole loss is used, the taxed gain equals the last price less the first owner's basis: $95,000 - $80,000 = $15,000.\n\nThe most common wrong amount is $35,000, from skipping step 4. A second mistake reaches the right number for the wrong reason: giving Blake an $80,000 basis. It works here, but if Blake had sold for $70,000, it would show a $10,000 loss, when the correct result is no gain and no loss.",
           "followups": [
             "What if Blake sold for exactly $80,000?",
-            "What if Blake's selling costs were $5,000?",
-            "Does Alex report anything on the resale?"
+            "What if Blake paid $5,000 of selling costs?",
+            "What if Blake sold for $55,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-large-gain.card-matters.v1",
+          "id": "tcp-related-party-transactions.later-sale-large-gain.card-matters.v2",
           "preset": "card-matters",
-          "text": "If nobody tells Blake about the $20,000, Blake pays tax on $35,000. At 15%, that is $3,000 too much. The information sits on Alex's old return, or in the memory of someone who may not think to mention it years later.\n\nSo when a client sells property at a gain, ask who sold it to them. If it was a parent, a sibling, or a company they control, find out whether that person had a loss. Blake should also know that the benefit is personal: giving the land to a child before the sale throws the $20,000 away.",
+          "text": "The offset is a benefit nobody will remind Blake about. No tax form reports it, and the information sits on another person's old return.\n\nSuppose Blake sells six years after buying from Alex. Blake brings the preparer two closing statements, one for $60,000 and one for $95,000.\n\n- **Reported:** a $35,000 gain. At 15%, the tax is $5,250.\n- **Correct:** a $15,000 gain and $2,250 of tax.\n- **Overpaid:** $3,000.\n\nThe return looks right, matches the documents, and will never be questioned. Alex may not even remember the loss.\n\nOne question would have caught it: who sold you this property? If the answer is a parent, a sibling, or a company the client controls, the next question is what that person had paid.\n\nThe benefit can also be thrown away. If Blake gives the land to a child to sell, hoping for a lower tax bracket, the child takes Blake's $60,000 basis and none of the $20,000. The whole $35,000 is taxed. Selling first and giving the cash would have kept the offset.",
           "followups": [
-            "What if Blake's gain were only $12,000?",
-            "Does Alex's holding period help Blake?",
-            "What if Blake resells within a year?"
+            "What records should Alex give Blake at the sale?",
+            "Is Blake's gain long-term or short-term?",
+            "How would a sale between spouses have worked?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.later-sale-large-gain.card-plain": 1,
-        "tcp-related-party-transactions.later-sale-large-gain.card-steps": 1,
-        "tcp-related-party-transactions.later-sale-large-gain.card-matters": 1
+        "tcp-related-party-transactions.later-sale-large-gain.card-steps": 2,
+        "tcp-related-party-transactions.later-sale-large-gain.card-matters": 2,
+        "tcp-related-party-transactions.later-sale-large-gain.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "0fac9a12619a",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.later-sale-small-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The shareholder's $25,000 loss was not deductible, but it can still wipe out a gain that Kodiak makes on the same land. Kodiak made $15,000, and the old loss covers all of it. So Kodiak owes nothing on the sale.\n\nWhat about the other $10,000 of the old loss? It simply disappears. The rule can bring a gain down to zero, and it stops there. It is like a store credit that covers your purchase but gives no change. Letting the leftover become a loss would give back the deduction the law refused in the first place.",
+          "id": "tcp-related-party-transactions.later-sale-small-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Kodiak made $15,000 on the land, and the shareholder's old disallowed loss covers all of it. So nothing is taxed, and nothing is deducted.\n\n**Why the offset stops at zero.** The loss rule refused the shareholder a deduction. If the leftover $10,000 could turn Kodiak's gain into a loss, the owner and the company together would get back part of what the law refused. So the disallowed loss may cancel a gain, but it can never produce a loss.\n\n**Why the leftover vanishes.** It does not belong to Kodiak as a carryforward, and it does not go back to the shareholder. The offset exists only for this sale of this property.\n\n**The zone of no gain and no loss.** Any resale price from Kodiak's cost, $75,000, up to the shareholder's old basis, $100,000, gives $0. Above $100,000, Kodiak has a gain, measured by the excess. Below $75,000, Kodiak has its own loss, measured from its own cost.\n\nA gift of property worth less than the donor's basis creates a similar zone, but the two rules are different. There the donee has two possible bases. Here Kodiak has one basis, its cost, and a separate offset.\n\nOn the exam, compare two amounts: the buyer's realized gain and the disallowed loss. If the loss is larger, the answer is zero, and you should expect a wrong choice that shows a $10,000 loss.",
           "followups": [
-            "Can the shareholder deduct the leftover $10,000?",
-            "What price would have used the whole loss?",
-            "What if Kodiak sold for $70,000?"
+            "Can Kodiak use the leftover against another gain?",
+            "What if Kodiak sold for $70,000?",
+            "What if Kodiak resold to another related party?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-small-gain.card-steps.v1",
+          "id": "tcp-related-party-transactions.later-sale-small-gain.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the shareholder's disallowed loss:** $75,000 - $100,000 = a $25,000 loss.\n2. **Find Kodiak's basis:** its $75,000 cost.\n3. **Find Kodiak's realized gain:** $90,000 - $75,000 = $15,000.\n4. **Use the disallowed loss, up to the gain:** $15,000 - $15,000 = **$0** recognized.\n5. **Find what is wasted:** $25,000 - $15,000 = $10,000, gone for good.\n\nDo not subtract the whole $25,000 and report a $10,000 loss, and do not carry the $10,000 forward. Neither is allowed. Any price from $75,000 to $100,000 gives Kodiak no gain and no loss.",
+          "text": "1. **Find the disallowed loss.** The shareholder sold at $100,000 - $75,000 = $25,000 below basis. A sole shareholder and the corporation are related, so the loss is not deductible.\n2. **Find Kodiak's basis.** It is the $75,000 cost.\n3. **Find Kodiak's realized gain.** $90,000 - $75,000 = $15,000.\n4. **Apply the disallowed loss, only up to the gain.** $15,000 of the $25,000 is used, and $15,000 - $15,000 = **$0** is recognized.\n5. **Find what is wasted.** $25,000 - $15,000 = $10,000. It is gone for good.\n\nThe mistake that most often gives a wrong amount is subtracting the full $25,000, which shows a $10,000 loss. The disallowed loss cannot go past zero. The other is to report the $15,000 gain and forget that the land came from the shareholder. Carrying the unused $10,000 to a later year is also wrong.",
           "followups": [
             "What if Kodiak sold for $110,000?",
-            "Who benefits if the land keeps falling?",
-            "What if Kodiak sold to another related party?"
+            "What if Kodiak sold for exactly $75,000?",
+            "What if the shareholder had owned only 50%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-small-gain.card-matters.v2",
+          "id": "tcp-related-party-transactions.later-sale-small-gain.card-matters.v3",
           "preset": "card-matters",
-          "text": "Together, the owner and the company really lost $10,000: land with a $100,000 basis was finally sold for $90,000. No one will ever deduct it. If the shareholder had sold straight to the outsider at $90,000, that $10,000 would have been an allowable loss.\n\nA preparer can go wrong in either direction. Report the $15,000 gain, and at 21% Kodiak pays $3,150 it does not owe. Report a $10,000 loss, and Kodiak claims a deduction the law bars. The shareholder's old basis is the missing piece, so it should be written into Kodiak's file when Kodiak buys the land.",
+          "text": "Two owners of the same land, one after the other, lost $10,000 between them: it started at $100,000 and ended at $90,000. No one will ever deduct it. That is the hidden price of the first sale.\n\nIf the shareholder had kept the land and sold it to the outsider for $90,000, the $10,000 loss would have been allowed. Moving the land through the company turned a deductible loss into nothing.\n\nThe return can still be made worse:\n\n- **Reporting the $15,000 gain.** At 21%, Kodiak pays $3,150 it does not owe. This happens when nobody tells the preparer who sold Kodiak the land.\n- **Reporting a $10,000 loss.** Kodiak could save $2,100 that the law does not allow, and the IRS can collect it later with interest.\n\nBoth errors trace to one missing number, the shareholder's $100,000 basis. It appears nowhere in Kodiak's books, because Kodiak recorded the land at its own cost.\n\nSo the time to write it down is when Kodiak buys the land. A note in the fixed asset file, \"bought from the sole shareholder, disallowed loss $25,000,\" will still be there when somebody sells the land ten years later.",
           "followups": [
-            "What if Kodiak had resold the land for $110,000?",
-            "Does the rule apply to stock as well as land?",
-            "How would Kodiak's own loss be treated?"
+            "What if the land had been stock instead?",
+            "What price would have used the whole disallowed loss?",
+            "Would a lease to Kodiak have avoided the problem?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.later-sale-small-gain.card-plain": 1,
-        "tcp-related-party-transactions.later-sale-small-gain.card-steps": 1,
-        "tcp-related-party-transactions.later-sale-small-gain.card-matters": 2
+        "tcp-related-party-transactions.later-sale-small-gain.card-steps": 2,
+        "tcp-related-party-transactions.later-sale-small-gain.card-matters": 3,
+        "tcp-related-party-transactions.later-sale-small-gain.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "c17c95f09a4d",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.later-sale-loss.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The stock fell twice: from $50,000 to $38,000 while Kai owned it, and from $38,000 to $30,000 while the daughter did. Each owner is judged on their own part.\n\nThe daughter's $8,000 loss came from a sale to an outsider, so it counts. Kai's $12,000 loss came from a sale inside the family, so it was refused. It could have helped the daughter only by shrinking a gain, and there is no gain here. It cannot be added to her loss, so it fades away. The family lost $20,000 and may deduct $8,000.",
+          "id": "tcp-related-party-transactions.later-sale-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The stock fell twice, and each fall belongs to a different owner. The law looks at each owner's sale separately.\n\n**Kai's fall: $50,000 to $38,000.** Kai sold to a daughter, a lineal descendant, so the $12,000 loss is disallowed. Kai can never deduct it.\n\n**The daughter's fall: $38,000 to $30,000.** She paid $38,000, so that is her basis. She sold to an outsider, so her $8,000 loss is real and allowed.\n\n**Why Kai's loss does not help her.** A disallowed loss can do one thing only: reduce the related buyer's gain on a later sale. She has no gain, so there is nothing to reduce. Adding the $12,000 to her loss would let the family deduct through her exactly what was refused to Kai.\n\n**The family's total.** The stock lost $50,000 - $30,000 = $20,000, and the family deducts $8,000. The other $12,000 is gone for good.\n\n**The basis does not carry over.** This was a sale, so her basis is what she paid. A spouse would have been different: a transfer to a spouse carries over the full $50,000 basis, and the whole $20,000 would be deductible on the later sale.\n\nIn exam questions, both the $20,000 and the $12,000 appear as choices. Ask what the person now selling paid, and compare only that with the price.",
           "followups": [
-            "What if the stock had recovered to $45,000?",
-            "What if Kai had given her the stock instead?",
-            "What if Kai had sold directly to the outsider?"
+            "When does the daughter's holding period begin?",
+            "What if she had sold for $45,000?",
+            "Would the result differ if Kai had given her the stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-loss.card-steps.v1",
+          "id": "tcp-related-party-transactions.later-sale-loss.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find Kai's disallowed loss:** $38,000 - $50,000 = a $12,000 loss, not deductible.\n2. **Find the daughter's basis:** her cost, $38,000.\n3. **Find her result on the resale:** $30,000 - $38,000 = an **$8,000 loss**. The buyer is an outsider, so it is allowed.\n4. **Try to use Kai's loss.** It can only reduce a gain. There is none, so it gives nothing.\n\nThe usual slip is to use Kai's $50,000 basis and deduct $20,000, or to add the $12,000 to her loss, which comes to the same thing. That would let the family deduct through her what the law refused to Kai.",
+          "text": "1. **Find Kai's loss and test it.** $50,000 - $38,000 = $12,000. A daughter is a lineal descendant, so the loss is disallowed.\n2. **Find the daughter's basis.** She bought the stock, so it is her cost, $38,000.\n3. **Compare it with her sale price.** $38,000 - $30,000 = $8,000 loss.\n4. **Test her buyer.** An outsider is unrelated, so the **$8,000** is allowed. It is a capital loss, subject to the usual limits.\n5. **Ask whether Kai's loss can be used.** It can only reduce a gain, and there is none. It adds nothing.\n\nThe mistake that most often gives a wrong amount is a $20,000 loss. It comes from using Kai's $50,000 basis or from adding the $12,000 to the daughter's $8,000. Both give the same number, and both put back a loss the law has refused.",
           "followups": [
-            "When does her holding period begin?",
-            "Is her loss limited to $3,000 a year?",
-            "What if the daughter sold to Kai's sibling?"
+            "What if she sold the stock for $42,000?",
+            "What if she sold to Kai's sibling instead?",
+            "What if the buyer had been Kai's son-in-law?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-loss.card-matters.v1",
+          "id": "tcp-related-party-transactions.later-sale-loss.card-matters.v2",
           "preset": "card-matters",
-          "text": "Overstating the daughter's loss by $12,000 is easy, because she may know what her parent paid and think of $50,000 as the real cost. If it is caught, she owes the tax back with interest.\n\nFor Kai, the lesson comes too late. Selling the stock on the market would have given Kai a $12,000 loss to use against gains, and the daughter could have invested her $38,000 in something else. A falling investment is the worst thing to sell to a relative: the further it falls, the more certain it is that the first loss will never help anyone.",
+          "text": "A falling investment is the worst thing to sell to a relative. The buyer can use the seller's loss only if the price recovers, so the further it falls, the more certain it is that the loss is wasted.\n\nSuppose Kai wanted to raise cash and use the loss against gains taxed at 15%.\n\n- **Selling to the daughter:** Kai's $12,000 is disallowed. Kai loses 15% × $12,000 = $1,800 of tax savings.\n- **Selling on the market:** the $12,000 is deductible. The daughter could have bought something else with her $38,000.\n\nThe family also risks a second mistake. The daughter remembers that the stock \"cost $50,000\" and gives that figure to her preparer. The return shows a $20,000 loss instead of $8,000, so $12,000 too much is deducted. The broker's or closing records show her $38,000 purchase, and the difference is easy for an examiner to find. She then repays the tax with interest, for a loss that was never hers.\n\nA preparer can prevent it by asking two questions about any loss: what did **you** pay, and whom did you buy it from?",
           "followups": [
-            "What should Kai do with other losing stocks?",
-            "How do capital losses offset other income?",
-            "Would a sale to a son-in-law have been allowed?"
+            "How should Kai handle other losing stocks?",
+            "How much capital loss can she deduct each year?",
+            "Does the wash sale rule matter here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.later-sale-loss.card-plain": 1,
-        "tcp-related-party-transactions.later-sale-loss.card-steps": 1,
-        "tcp-related-party-transactions.later-sale-loss.card-matters": 1
+        "tcp-related-party-transactions.later-sale-loss.card-steps": 2,
+        "tcp-related-party-transactions.later-sale-loss.card-matters": 2,
+        "tcp-related-party-transactions.later-sale-loss.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "334747c308b9",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both rules refuse a loss when you have not really let go. They differ in how kind they are afterward.\n\nA wash sale is about you: you sold shares and bought the same ones back almost at once. You still own the investment, so the loss is saved inside the new shares and comes out when you finally sell. A related party sale is about someone else: your sibling or your company now owns the property. The loss does not go with it in full. It can only soften the buyer's gain later, and if there is no gain, it is lost.",
+          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both rules refuse a loss when the taxpayer has not really let go of the property. They differ in who holds it afterward, and that decides how the loss is treated.\n\n**Wash sale: you still own it.** You sold stock at a loss and bought substantially identical stock within 30 days before or after. Your investment never changed, so the law only postpones the loss. It is added to the basis of the new shares, and it comes out when you finally sell them. The old holding period is added to the new one.\n\n**Related party sale: a relative or your company owns it.** The loss is refused to you for good. The buyer takes a cost basis and starts a new holding period. Your loss can reduce the buyer's gain on a later sale to an outsider, down to zero. If there is no gain, it disappears.\n\n**Which property is covered.** The wash sale rule reaches only stock and securities. The related party rule reaches anything: land, trucks, art. Under current law, bitcoin and other digital assets that are not securities fall outside the wash sale rule. Selling them at a loss directly to a related party is still disallowed.\n\n**How to tell which one applies.** Ask who has the property now. If the same taxpayer bought it back, think wash sale. If someone else on the related list bought it, use the related party rule. Never add a related party's disallowed loss to the buyer's basis.",
           "followups": [
-            "Why is the wash sale loss added to basis?",
-            "Does the wash sale rule cover cryptocurrency?",
-            "Does either rule apply to land?"
+            "How does a sale between spouses differ from both?",
+            "Can the disallowed loss ever create a loss for the buyer?",
+            "Why does the related buyer's holding period start over?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-example.v1",
+          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-example.v2",
           "preset": "card-example",
-          "text": "Riley sells stock with a $10,000 basis for $7,000, a $3,000 loss. Compare two ways it might happen.\n\n- **Wash sale:** Riley buys the same stock back a week later for $7,000. The loss is added to basis: $7,000 + $3,000 = $10,000. When Riley later sells for $9,000, Riley deducts a **$1,000 loss**.\n- **Related party sale:** Riley's brother buys the stock for $7,000 and later sells it to an outsider for $9,000. His $2,000 gain is reduced to **$0**, and the last $1,000 of Riley's loss is gone.\n\nThe wash sale saved the whole loss for later. The family sale did not.",
+          "text": "Riley owns stock with a $10,000 basis and sells it for $7,000, a $3,000 loss. Compare two ways it might happen.\n\n1. **Wash sale.** Riley buys the same stock back a week later for $7,000. The $3,000 is added to basis: $7,000 + $3,000 = $10,000. When Riley later sells for $9,000, Riley deducts $10,000 - $9,000 = **$1,000**.\n2. **Related party sale.** Riley's sibling Blake buys the stock for $7,000 and later sells it to an outsider for $9,000. Blake's gain is $2,000. Riley's disallowed loss reduces it to **$0**, and the other $1,000 is lost.\n\n**Change one fact.** The final sale price is $6,000 in both cases. After the wash sale, Riley deducts $10,000 - $6,000 = **$4,000**, the full drop from the start. After the family sale, Blake deducts only $7,000 - $6,000 = **$1,000**, and Riley's $3,000 is gone. The lower the price goes, the more the family sale costs.",
           "followups": [
-            "What if the brother sold for $12,000?",
-            "What if Riley's new shares were sold for $6,000?",
-            "What is the brother's holding period?"
+            "What if Blake sold for $12,000?",
+            "What if the property had been land?",
+            "What is Blake's holding period when the stock is sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters.v2",
+          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters.v3",
           "preset": "card-matters",
-          "text": "Confuse them and the buyer's basis is wrong: adding a sibling's disallowed loss to basis lets a lost loss be deducted. Scope differs too. Bitcoin sold at a loss and rebought on an exchange stays deductible, but sold to a parent, it does not. First ask who the buyer was.",
+          "text": "Both rules say \"disallowed,\" and a preparer who treats them as one will get the basis wrong or deny a loss that is allowed.\n\n**The wrong basis.** Suppose Dana buys stock from a parent for $40,000. The parent's basis was $65,000, and the $25,000 loss was disallowed. Dana sells to an outsider for $35,000. A preparer who remembers the wash sale rule adds the $25,000 to basis and reports a $30,000 loss. The correct loss is $40,000 - $35,000 = $5,000. At 15%, the $25,000 difference is $3,750 of tax that Dana must repay with interest.\n\n**The wrong scope.** Suppose Sam sells bitcoin at a $20,000 loss on an exchange and buys it back the next day. A preparer who applies the wash sale rule disallows the loss, and Sam pays $3,000 too much on gains taxed at 15%. If Sam had sold the bitcoin directly to a sibling, disallowing it would have been right, under the other rule.\n\nSo two facts come before any computation: who bought the property, and what kind of property it is. The word \"disallowed\" on last year's worksheet is not enough to go on.",
           "followups": [
-            "How do I tell which rule applies?",
-            "Which of the two is worse for the taxpayer?",
-            "How does a sale between spouses differ from both?"
+            "Which rule is worse for the taxpayer?",
+            "What if my own company buys the stock I sell?",
+            "Does either rule ever apply to a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.related-sale-vs-wash-sale.card-plain": 1,
-        "tcp-related-party-transactions.related-sale-vs-wash-sale.card-example": 1,
-        "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters": 2
+        "tcp-related-party-transactions.related-sale-vs-wash-sale.card-example": 2,
+        "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters": 3,
+        "tcp-related-party-transactions.related-sale-vs-wash-sale.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "7bb470fd323f",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.sale-between-spouses.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The tax law treats a married couple as one owner. Selling stock to your spouse is like moving it from your left hand to your right. Nothing has happened, so there is no gain or loss, whatever price you write down.\n\nBecause nothing happened, the original cost stays attached: $40,000, not the $28,000 the spouse paid. When the stock finally goes to an outsider for $25,000, the couple's whole $15,000 loss appears at once, on the spouse's side. That is kinder than a sale to a sibling, where Dana's part of the loss would be refused.",
+          "id": "tcp-related-party-transactions.sale-between-spouses.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For this purpose, the tax law treats a married couple as one owner. A sale from one spouse to the other changes nothing that matters, so it is ignored: no gain, no loss, whatever the price.\n\n**The basis carries over in full.** The buying spouse takes Dana's $40,000 basis. The $28,000 paid has no effect. This is also where the rule differs from an ordinary gift. A gift of property worth less than the donor's basis uses the lower value to figure a loss. Between spouses, the full basis carries over even then.\n\n**The holding period carries over too.** The spouse is treated as having owned the stock since Dana bought it.\n\n**So the loss is postponed.** When an outsider finally buys the stock, the whole drop from $40,000 to $25,000 is deductible at once.\n\n**Who is covered.** Spouses, and former spouses if the transfer is incident to divorce, meaning within 1 year after the marriage ends or related to ending it. A transfer to a spouse who is a nonresident alien is not covered.\n\n**Why the loss rule does not apply.** A spouse is on the list of related parties. But the related party rule steps aside for transfers covered by this one. If a question offers \"disallowed permanently\" for a sale between spouses, it has borrowed the answer for a sibling.",
           "followups": [
-            "What is the spouse's holding period?",
-            "What if they were divorced at the time of the sale?",
-            "What if the stock had gone up instead?"
+            "What if the stock had been sold at a gain instead?",
+            "Is a transfer in a divorce settlement taxed?",
+            "Does the spouse need Dana's purchase records?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.sale-between-spouses.card-steps.v1",
+          "id": "tcp-related-party-transactions.sale-between-spouses.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Dana's sale.** $28,000 - $40,000 = $12,000 of loss on paper, but none is recognized on a transfer to a spouse: **$0**.\n2. **The spouse's basis.** It carries over in full: $40,000, whatever price was paid and although the value was lower.\n3. **The later sale:** $25,000 - $40,000 = a **$15,000 loss**, deductible by the spouse, since the buyer is an outsider.\n4. **Compare a sibling.** Dana's $12,000 would be disallowed, and the sibling's basis would be $28,000, so the sibling would deduct $28,000 - $25,000 = $3,000.\n\nDo not use the $28,000 price as the spouse's basis. The cash paid between spouses has no tax effect at all.",
+          "text": "1. **Dana's sale.** On paper, $40,000 - $28,000 = $12,000 of loss. None is recognized on a transfer to a spouse: **$0**.\n2. **The spouse's basis.** It carries over in full, $40,000. The price paid and the lower value are both ignored.\n3. **The later sale.** $40,000 - $25,000 = **$15,000 loss**. The buyer is an outsider, so the spouse deducts it, subject to the capital loss limits.\n4. **Compare a sibling.** Dana's $12,000 would be disallowed. The sibling's basis would be the $28,000 cost, and the sibling would deduct only $28,000 - $25,000 = $3,000.\n\nThe mistake that most often gives a wrong amount is using the $28,000 price as the spouse's basis. That gives a $3,000 loss and drops $12,000 the couple may deduct. It is the sibling's answer, not the spouse's.",
           "followups": [
-            "Is the spouse's loss long-term?",
             "What if the spouse sold for $45,000?",
-            "What if the spouse is a nonresident alien?"
+            "Is the spouse's loss long-term?",
+            "What if the spouse were a nonresident alien?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.sale-between-spouses.card-matters.v1",
+          "id": "tcp-related-party-transactions.sale-between-spouses.card-matters.v2",
           "preset": "card-matters",
-          "text": "A preparer who treats this as an ordinary related party sale would deny Dana's loss and give the spouse a $28,000 basis. The couple would then deduct $3,000 instead of $15,000 and lose $12,000 of deductions they were entitled to.\n\nThe rule matters even more with gains, especially in a divorce. A former spouse who receives stock worth $200,000 with a $50,000 basis has also received the tax on $150,000 of growth. Two assets of equal value can be worth very different amounts after tax. Whoever takes the property should ask for its basis before agreeing to the split.",
+          "text": "With losses, the danger is losing a deduction. With gains, it is receiving a tax bill without knowing it.\n\n**A loss forgotten.** A preparer who treats this as an ordinary related party sale gives the spouse a $28,000 basis. The couple deducts $3,000 instead of $15,000. At 15%, the missing $12,000 costs them $1,800, and nothing on the return hints at it.\n\n**A gain inherited.** Suppose Kai and Mira divorce, and each takes assets worth $200,000. Kai gets cash. Mira gets stock with a basis of $50,000, and the split looks equal.\n\n- Mira recognizes nothing on receiving the stock, but takes the $50,000 basis.\n- When Mira sells, the gain is $200,000 - $50,000 = $150,000. At 15%, the tax is $22,500.\n- Mira ends up with $177,500, while Kai has $200,000.\n\nThe settlement was final before anyone mentioned basis. The rule that spares a couple tax at the time of the transfer passes the tax to whoever keeps the property.\n\nAn adviser to either spouse should ask for the basis and purchase date of each asset and compare values after tax, not before.",
           "followups": [
             "When is a transfer incident to divorce?",
-            "What records should the receiving spouse get?",
+            "What happens if the transfer comes years after the divorce?",
             "How does this compare with a gift to a child?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.sale-between-spouses.card-plain": 1,
-        "tcp-related-party-transactions.sale-between-spouses.card-steps": 1,
-        "tcp-related-party-transactions.sale-between-spouses.card-matters": 1
+        "tcp-related-party-transactions.sale-between-spouses.card-steps": 2,
+        "tcp-related-party-transactions.sale-between-spouses.card-matters": 2,
+        "tcp-related-party-transactions.sale-between-spouses.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "7e5c6885f425",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose you could sell a building to your own company, pay the low capital gain rate on the profit, and then have the company deduct the higher price, year after year, against income taxed at the regular rate. You would still control the building, and the tax savings would be larger than the tax.\n\nThe law closes that trade. When the buyer is your own entity and will depreciate the property, your whole profit is taxed as ordinary income. Land escapes, because it cannot be depreciated, so there are no new deductions to trade for.",
+          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule closes a trade that would otherwise be too good. An owner sells a building to their own company and pays the low capital gain rate on the profit. The company then depreciates the higher price against income taxed at regular rates. The owner still controls the building, and the deductions can save more than the sale cost.\n\nSection 1239 removes the low rate. The **whole** gain is ordinary, not only the part that recaptures depreciation.\n\n**Three conditions, all required:**\n\n1. **A gain.** Losses are handled by the related party loss rule.\n2. **Depreciable in the buyer's hands.** What the seller did with the property does not matter. Land is never depreciable, so if land and a building are sold together, the price is divided, and the part of the gain on the land keeps its character.\n3. **A related person on this rule's own list.** The main one is an entity the seller controls, with more than 50% of the stock's value or of a partnership's capital or profits. Two entities controlled by the same person also count.\n\n**Constructive ownership applies.** Family members' shares count in full, so a corporation owned by the seller's child is the seller's controlled entity.\n\n**A second cost.** A sale of depreciable property to a controlled entity generally cannot use the installment method, so the ordinary income is reported at once even if the price is paid over years.",
           "followups": [
-            "What if Quinn owned 50% of the corporation?",
-            "How would the sale to a stranger be taxed?",
-            "Can Quinn report the gain in installments?"
+            "What if the buyer were Quinn's brother personally?",
+            "What if Quinn owned exactly 50%?",
+            "How would the gain be taxed on a sale to a stranger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps.v2",
+          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gain:** $400,000 - $280,000 = $120,000.\n2. **Test the buyer:** Quinn owns 100%, more than 50%.\n3. **Test the property:** the corporation will depreciate it.\n4. **Set the character:** §1239 makes all **$120,000** ordinary income.\n\nDo not apply only ordinary recapture, which shows none for a straight-line building. Land sold with it would not count.",
+          "text": "1. **Find the gain.** $400,000 - $280,000 = $120,000. The rule applies only when there is one.\n2. **Test the buyer.** Quinn owns 100% of the corporation, more than 50%, so it is a controlled entity.\n3. **Test the property.** The corporation will depreciate the building, so it is depreciable in the buyer's hands.\n4. **Set the character.** All three conditions are met, so all **$120,000** is ordinary income under Section 1239.\n\nThe mistake that most often gives a wrong amount is stopping at depreciation recapture. A building depreciated by the straight-line method has no ordinary recapture for an individual seller. That reasoning reports $0 of ordinary income and taxes the gain as Section 1231 gain. It would be right for a sale to a stranger. Here Section 1239 turns the full gain into ordinary income, whatever depreciation was taken.",
           "followups": [
-            "How is a price divided between building and land?",
-            "What if Quinn had sold at a loss?",
-            "Where does this gain go on Form 4797?"
+            "What if $50,000 of the gain came from the land?",
+            "What if Quinn had sold for $250,000?",
+            "What if the corporation held the building as inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-matters.v1",
+          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-matters.v2",
           "preset": "card-matters",
-          "text": "On $120,000, the gap between a 35% ordinary rate and a 20% capital gain rate is $18,000. Owners usually learn of it after moving a rental building into their own corporation for liability reasons, with no tax plan in mind at all. The motive does not matter.\n\nThere may be cheaper ways to reach the same goal, such as leasing the building to the company or waiting, and those choices exist only before the deed is signed. The adviser should also ask who owns the buyer's shares. A corporation held entirely by the seller's child counts as the seller's own.",
+          "text": "Owners often move a rental building into their own corporation for reasons that have nothing to do with tax: to limit liability, to please a lender, or to tidy up the records. The motive does not matter, and the tax can be a shock.\n\nSuppose Quinn is in the 35% bracket and expects long-term gain rates: at most 25% on the part of the gain that comes from depreciation, and less on the rest.\n\n- **Expected:** 25% × $120,000 = $30,000 at most.\n- **Actual:** 35% × $120,000 = $42,000.\n- **Difference:** at least $12,000.\n\nIf Quinn took a note from the corporation instead of cash, it is harder still. The installment method is generally not available, so the $42,000 is due now, and the money to pay it is years away.\n\nThe corporation does get a $400,000 basis to depreciate, but over decades, so the savings come slowly.\n\nCheaper routes exist before the deed is signed, such as leasing the building to the corporation. Afterward there are none. An adviser should ask two things about any sale of business property: who owns the buyer, counting family, and will the buyer depreciate it?",
           "followups": [
-            "Do siblings' shares count toward control here?",
-            "Why is the installment method usually barred too?",
-            "Does the corporation's higher basis make up for the tax?"
+            "Would selling to a child's corporation avoid the rule?",
+            "Does the rule apply to sales between two companies Quinn controls?",
+            "How does this rule compare with the partnership rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.depreciable-property-controlled-entity.card-plain": 1,
-        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps": 2,
-        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-matters": 1
+        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps": 3,
+        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-matters": 2,
+        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "6e0f69b91017",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two rules watch sales between related people, and each keeps its own guest list. The loss rule worries about fake losses inside a family, so brothers and sisters are on its list. Section 1239 worries about someone selling to a business they control, to get fresh deductions while keeping charge of the property.\n\nA brother is not a business you control. When he buys your building, you have really parted with it. So your gain keeps its normal character. But if you sell to him at a loss, the family rule still steps in and refuses it.",
+          "id": "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each related party rule has its own list, because each worries about something different.\n\n**The loss rule** worries about paper losses inside a family. Its list includes siblings, spouses, ancestors, and descendants, as well as controlled entities. A brother is on it, so a loss on the sale is disallowed.\n\n**Section 1239** worries about a seller who keeps control of property while a new owner takes fresh depreciation. Its list is about entities: a business the seller controls, two businesses under the same control, certain trusts, and an estate and its beneficiary. A brother buying for himself is a separate owner. The seller has really given up the building, so the rule leaves the gain alone.\n\n**\"Not ordinary under Section 1239\" is not the same as \"capital gain.\"** The usual recapture rules still apply. A computer sold to a sibling at a gain can still produce ordinary income, because of the depreciation taken on it.\n\n**Where siblings do matter for Section 1239.** They count in measuring control. If the brother owns a corporation entirely, his shares are attributed to the seller, and that corporation becomes the seller's controlled entity.\n\nSo the same brother is related for losses, unrelated for a direct sale at a gain, and able to make his company related. On the exam, settle two facts first: is there a gain or a loss, and is the buyer a person or an entity?",
           "followups": [
-            "What if the brother's corporation buys the property?",
-            "Does normal depreciation recapture still apply?",
-            "Who is on Section 1239's list?"
+            "Which trusts are on Section 1239's list?",
+            "Can a gain on a sale to a sibling use the installment method?",
+            "Is a sale to a spouse covered by either rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-example.v1",
+          "id": "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-example.v2",
           "preset": "card-example",
-          "text": "Ben sells a rental building at a $60,000 gain, after $40,000 of straight-line depreciation.\n\n- **To Ben's sister directly:** Section 1239 does not apply. The gain is Section 1231 gain, with $40,000 taxed at up to 25% and $20,000 at the usual long-term rates, if Ben has no other Section 1231 items.\n- **To a corporation the sister owns entirely:** her shares count as Ben's, so the buyer is Ben's controlled entity. If it will depreciate the building, all **$60,000 is ordinary income**.\n\nThe same sister stands behind both purchases. Putting a corporation between them changes the character of the whole gain.",
+          "text": "Ben sells a rental building at a $60,000 gain, after taking $40,000 of straight-line depreciation. Ben has no other Section 1231 items.\n\n1. **To Ben's sister directly.** She is not on Section 1239's list. The gain is Section 1231 gain: $40,000 is taxed at up to 25%, because it comes from depreciation, and $20,000 at the usual long-term rates.\n2. **To a corporation the sister owns entirely.** Her shares count as Ben's in full, so Ben constructively owns 100% of the buyer. If the corporation will depreciate the building, all **$60,000 is ordinary income**.\n\n**Change one fact.** The sister owns 40% of the corporation, and strangers own the rest. Ben now constructively owns 40%, which is not more than 50%. The corporation is not Ben's controlled entity, and the gain goes back to being Section 1231 gain. The buyer's name is the same as in the second case. Its ownership is what changed the character of the gain.",
           "followups": [
-            "What if the sister owned 40% of the corporation?",
             "What if Ben sold at a loss to the sister?",
-            "What if the property were land?"
+            "What if the property were land?",
+            "What if Ben owned 15% of the corporation too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-matters.v1",
+          "id": "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-matters.v2",
           "preset": "card-matters",
-          "text": "Applying the wrong list costs money in both directions. A preparer who thinks \"related is related\" may tax a sale to a sibling as ordinary. On a $100,000 gain on a building, at 35% instead of 25% or less, that overcharges the client by at least $10,000.\n\nThe other mistake is to relax too much. Hearing that siblings are exempt, a client sells to the sibling's company instead and turns the entire gain into ordinary income. The person across the table may be the same, but the name on the deed decides which rule applies. Settle it before closing.",
+          "text": "Using one list for both rules costs money, and which way depends on the list chosen.\n\n**Too strict.** Suppose Morgan sells a building to a brother at a $100,000 gain, all of it from straight-line depreciation. A preparer who thinks \"a sibling is a related party\" reports ordinary income at 35%.\n\n- Reported tax: $35,000.\n- Correct tax, at 25% at most: $25,000.\n- Morgan overpays at least $10,000, and nobody will tell Morgan so.\n\n**Too relaxed.** Another adviser tells Morgan, correctly, that siblings are not on Section 1239's list. The brother then decides to take title through his wholly owned company, for liability reasons. Nobody asks again. The company is Morgan's controlled entity through attribution, and the $100,000 is now ordinary income. Morgan planned for $25,000 and owes $35,000.\n\nThe people at the closing are the same in both stories. The name on the deed is not. A client should be told that a late change of buyer, even to the same person's company, has to go back to the adviser before anyone signs.",
           "followups": [
-            "How does attribution make the sister's company count?",
-            "Can a sale to a sibling be reported in installments?",
-            "What if the buyer is a trust for the seller's child?"
+            "How does attribution make the brother's company count?",
+            "What if the brother's company bought only the land?",
+            "What can the brother do with a disallowed loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-plain": 1,
-        "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-example": 1,
-        "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-matters": 1
+        "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-example": 2,
+        "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-matters": 2,
+        "tcp-related-party-transactions.depreciable-property-sold-to-a-sibling.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "28da12c82731",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.federal-rate-categories.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The government publishes a minimum fair interest rate each month, so that people do not have to argue about what a reasonable loan would cost. Money lent for a long time usually costs a different rate than money lent briefly, so there are three.\n\nPick the one that matches the length of the loan. The two cutoffs are 3 and 9 years, and a loan exactly at a cutoff stays in the shorter group. A demand loan has no set length. The lender could call it tomorrow, so it is treated as short.",
+          "id": "tcp-related-party-transactions.federal-rate-categories.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The applicable federal rate (AFR) is the lowest rate the tax law accepts as fair interest on a loan. The IRS publishes new rates each month. There are three because lending for a long time usually costs a different rate from lending briefly.\n\n**Match the rate to the term.** The cutoffs are 3 and 9 years, and a loan exactly at a cutoff stays in the **shorter** group. That is why a 3-year loan is short-term and a 9-year loan is mid-term. One day past the cutoff moves it up.\n\n**Demand loans have no term.** The lender could ask for the money tomorrow, so the loan is treated as short, even if it stays outstanding for 20 years.\n\n**What the rate is used for:**\n\n- **Loans between related parties.** If the loan charges less than the AFR, the shortfall is treated as interest the lender earned and gave away.\n- **Seller-financed sales.** If the note charges less than the AFR, its payments are discounted at the AFR, and part of the price becomes interest.\n\nAn exam question will give the rates. It may give all three, or the rate for the wrong category beside the right one, so the job is to choose. First ask whether the loan is payable on demand. If not, count the years from the loan date to the final payment, and place the number carefully if it is exactly 3 or 9.",
           "followups": [
-            "Which rate applies to a 5-year loan?",
-            "What happens if the loan charges less than the rate?",
-            "How do I compute the forgone interest?"
+            "How is forgone interest computed on a demand loan?",
+            "What happens to a loan that charges the full AFR?",
+            "Which loans are too small to matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.federal-rate-categories.card-example.v1",
+          "id": "tcp-related-party-transactions.federal-rate-categories.card-example.v2",
           "preset": "card-example",
-          "text": "Suppose the federal rates this month are 4% short-term, 4.5% mid-term, and 5% long-term. Morgan is about to lend $100,000 to an adult child at 4%.\n\n- **Repaid in 3 years:** short-term. The loan charges the full 4%, so nothing is imputed.\n- **Repaid in 4 years:** mid-term. The loan charges 4% where 4.5% is called for, so it is a **below-market loan**.\n- **Repaid in 10 years:** long-term. It falls a full point short of 5%.\n\nMorgan charged the same rate each time. One extra year of patience moved the loan into the next category.",
+          "text": "Suppose this month's federal rates are 4% short-term, 4.5% mid-term, and 5% long-term. Morgan is about to lend $100,000 to an adult child at 4%.\n\n1. **Repaid in 3 years.** Exactly 3 years is still short-term. The loan charges the full 4%, so no interest is imputed.\n2. **Repaid in 4 years.** More than 3 years is mid-term. The loan charges 4% where 4.5% is called for, so it is a **below-market loan**.\n3. **Repaid in 10 years.** More than 9 years is long-term. The loan falls 5% - 4% = 1 point short.\n\n**Change one fact.** Morgan makes it a demand loan, with no repayment date, and expects the child to take about ten years. The expectation does not matter. A demand loan uses the short-term rate, so 4% is enough for now. But short-term rates change, and if they later rise above 4%, the loan falls below market for that time.",
           "followups": [
-            "What if Morgan made it a demand loan?",
-            "What is taxed if the loan is below market?",
-            "What amounts are small enough to ignore?"
+            "What would be imputed on the 10-year loan each year?",
+            "What if Morgan's loan were only $9,000?",
+            "Which category would a 9-year note fall in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.federal-rate-categories.card-matters.v2",
+          "id": "tcp-related-party-transactions.federal-rate-categories.card-matters.v3",
           "preset": "card-matters",
-          "text": "Use the wrong rate and it applies for the loan's life. A family's 10-year note charging the short-term rate looks safe, but the lender is treated as making a gift and has interest income never received. So look up the rate for the right term when the note is signed.",
+          "text": "A family that tries to do things properly can still get this wrong by charging a real rate from the wrong column.\n\nSuppose Alex lends $300,000 to a child for 10 years to buy a house. Alex looks up \"the federal rate,\" finds the short-term figure of 4%, and writes it into the note. The long-term rate that month is 5%.\n\n- The shortfall is 1% × $300,000 = $3,000 a year.\n- Alex is treated as earning that $3,000 as well as the $12,000 the child pays. At 32%, the extra tax is $960 a year.\n- Alex has also made a gift that may need reporting.\n\nThe mistake lasts as long as the note does, because a fixed-term loan is measured by the rate when it is made.\n\nIn a seller-financed sale, the same slip changes more. Payments discounted at the wrong rate give the wrong present value, so the seller's gain, the interest income, and the buyer's basis are all off.\n\nThe protection is simple. On the day the note is signed, find the rate for that month and that term, charge at least that much, and keep a copy of the table with the note.",
           "followups": [
-            "What should a family loan document include?",
-            "Does the rate matter in a seller-financed sale?",
-            "What is a gift loan?"
+            "What else should a family loan document include?",
+            "How is a gift term loan taxed?",
+            "Can loans under $100,000 avoid imputed income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.federal-rate-categories.card-plain": 1,
-        "tcp-related-party-transactions.federal-rate-categories.card-example": 1,
-        "tcp-related-party-transactions.federal-rate-categories.card-matters": 2
+        "tcp-related-party-transactions.federal-rate-categories.card-example": 2,
+        "tcp-related-party-transactions.federal-rate-categories.card-matters": 3,
+        "tcp-related-party-transactions.federal-rate-categories.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "76b5b8d0f97d",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.below-market-loan-transfers.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Lending someone money for free is a favor worth something: the interest they did not have to pay. The tax law puts a name on the favor by asking why the lender gave it.\n\nA parent does it out of love, so it is a gift. An employer does it as a perk, so it is pay. A corporation does it for an owner because they own it, so it is a dividend. Then the law pretends that the borrower hands the same amount back as interest. That second step is why the lender has income from a loan that earned nothing.",
+          "id": "tcp-related-party-transactions.below-market-loan-transfers.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A loan without fair interest gives the borrower something of value: the interest they did not have to pay. The law splits that favor into two deemed steps, as if cash had moved.\n\n**Step 1: the lender hands over the forgone interest.** The name of this transfer depends on why the lender made the loan.\n\n- A **parent** does it out of generosity, so it is a gift.\n- An **employer** does it to reward work, so it is compensation. The employee is taxed on it, and the employer may deduct it.\n- A **corporation** does it for an owner because of the ownership, so it is a dividend, up to earnings and profits (E&P). The corporation gets no deduction for a dividend.\n\n**Step 2: the borrower pays the same amount back as interest.** This step is the same in every case. The lender has interest income. The borrower can deduct the interest only if it qualifies, such as investment interest or home mortgage interest.\n\n**Why the label matters.** Step 2 always gives the lender income. Step 1 decides whether anything offsets it. The employer's compensation deduction does. The corporation's dividend does not, and the parent's gift does not.\n\nA borrower may be both an employee and a shareholder. Then the reason for the loan has to be worked out from the facts. On the exam, find the relationship first, name the transfer, and then give the lender its interest income.",
           "followups": [
-            "Is the borrower's imputed interest deductible?",
-            "What if a shareholder is also an employee?",
-            "How small must a loan be to escape this?"
+            "What if an owner lends to the corporation instead?",
+            "How is the yearly amount computed on a demand loan?",
+            "Are small loans exempt from these rules?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.below-market-loan-transfers.card-example.v1",
+          "id": "tcp-related-party-transactions.below-market-loan-transfers.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a C corporation with plenty of E&P, makes a $300,000 interest-free demand loan to its majority shareholder. Suppose the federal short-term rate is 4%. The forgone interest for a full year is 4% × $300,000 = $12,000.\n\n- **The shareholder** is treated as receiving a $12,000 **dividend**.\n- **Panda** has $12,000 of **interest income** and no deduction, since dividends are not deductible.\n\nHad the borrower been an employee with no stock, the $12,000 would have been **compensation**, which Panda could deduct against its $12,000 of interest income. The label moves $12,000 of taxable income.",
+          "text": "Panda Industries, a C corporation with ample E&P, makes a $300,000 interest-free demand loan to its majority shareholder. Suppose the short-term federal rate is 4%. The forgone interest for a full year is 4% × $300,000 = $12,000.\n\n1. **Panda to shareholder.** The shareholder is treated as receiving a $12,000 **dividend**.\n2. **Shareholder to Panda.** Panda is treated as receiving $12,000 of **interest income**.\n3. **Panda's net result.** Income rises by $12,000, because dividends are not deductible. At 21%, that is $2,520 of tax on a loan that brought in no cash.\n\n**Change one fact.** The borrower is an employee who owns no stock. The $12,000 is now **compensation**. Panda deducts $12,000 and reports $12,000 of interest income, so its net change is $0. The employee is taxed on $12,000 as pay. The loan and the rate are the same. The borrower's relationship to Panda moved the tax.",
           "followups": [
-            "Can the shareholder deduct the $12,000 of interest?",
             "What if Panda had no E&P?",
-            "What if this were a three-year term loan?"
+            "What if the loan ran for a fixed three years?",
+            "Can the shareholder deduct the $12,000 of interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.below-market-loan-transfers.card-matters.v1",
+          "id": "tcp-related-party-transactions.below-market-loan-transfers.card-matters.v2",
           "preset": "card-matters",
-          "text": "Closely held companies lend to their owners all the time, often with no paperwork. Each year such a loan stays open, the owner has a dividend and the company has interest income, and neither saw any cash. On $500,000 at a 4% rate, that is $20,000 on each return, every year.\n\nIf no one reports it, several years of tax and interest can come due together when an examiner finds a \"due from shareholder\" balance. The fix is dull and effective: a written note, interest at the federal rate or higher, and payments that are really made.",
+          "text": "The rule exists because an interest-free loan can do quietly what a gift, a bonus, or a dividend would do openly. Without it, a corporation could \"lend\" its owner money for 20 years and never pay a taxable dividend.\n\nOwners of small companies fall into this without trying. Suppose Kodiak Co., a C corporation, has a $500,000 balance called \"due from shareholder.\" There is no note and no interest. At a 4% federal rate, the forgone interest is $20,000 a year.\n\n- **Kodiak's return** leaves out $20,000 of interest income, or $4,200 of tax at 21%.\n- **The owner's return** leaves out a $20,000 dividend, or $3,000 at 15%.\n- **After three years,** the two returns are short $21,600 in all, before interest.\n\nThe balance sits in plain view on the balance sheet, so an examiner will ask about it. If there is no note and nothing has ever been repaid, the harder question is whether it was a loan at all. If not, the full $500,000 may be a dividend.\n\nA written note, interest at the federal rate or more, and payments actually made remove both problems.",
           "followups": [
             "When is the dividend taxed on a term loan?",
-            "How is interest imputed on a demand loan?",
-            "What about a loan from an owner to the company?"
+            "Which federal rate fits a five-year loan?",
+            "What is the exception for loans of $10,000 or less?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.below-market-loan-transfers.card-plain": 1,
-        "tcp-related-party-transactions.below-market-loan-transfers.card-example": 1,
-        "tcp-related-party-transactions.below-market-loan-transfers.card-matters": 1
+        "tcp-related-party-transactions.below-market-loan-transfers.card-example": 2,
+        "tcp-related-party-transactions.below-market-loan-transfers.card-matters": 2,
+        "tcp-related-party-transactions.below-market-loan-transfers.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "5a75e101921b",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Here the favor runs from the owner to the company. The owner lends money and asks for no interest. The law fills in what a normal loan would have looked like: the company pays interest, and the owner reports it.\n\nBut where did the company get the money to pay interest nobody paid? The law says that the owner must have put it in, as an extra investment in the business. So one imaginary amount goes in as capital and comes straight back out as interest. The owner ends up taxed on income that never showed up in a bank account.",
-          "followups": [
-            "Does the corporation get a deduction?",
-            "How do I compute the forgone interest?",
-            "Is a small loan exempt?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-example.v1",
-          "preset": "card-example",
-          "text": "Riley owns all of Cub Co., a C corporation, and lends it $250,000 on demand with no interest. Suppose the federal short-term rate is 4%. The forgone interest for the year is 4% × $250,000 = $10,000.\n\n- Riley is treated as **contributing $10,000 to Cub's capital**.\n- Cub is treated as **paying Riley $10,000 of interest**.\n\nRiley reports $10,000 of interest income. Cub has $10,000 of interest expense, deductible under the usual rules. No cash moved, but Riley may owe 32% × $10,000 = $3,200, while Cub's deduction could save 21% × $10,000 = $2,100.",
-          "followups": [
-            "What if Riley charged 3%?",
-            "What if the loan were only $9,000?",
-            "How would a loan in the other direction be taxed?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Owners see an interest-free loan to their own company as pure generosity and are startled to owe tax for it. In a start-up that is losing money, the result is worse: the owner has real income, and the company's deduction only adds to losses it cannot use yet.\n\nThere is a choice to make before the money goes in. A stated rate at or above the federal rate makes the income match real payments. Putting the money in as stock avoids interest altogether, though getting it out later may be taxed as a dividend. The adviser who raises this early saves the owner an annual surprise.",
+          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "This time the favor runs from the owner to the company, so the first deemed step has a different name. An owner who lets the company use money for free has, in effect, put more into the business.\n\n**Step 1: a contribution to capital.** The shareholder is treated as contributing the forgone interest. It is not a gift, because the reason is the ownership. It is not income to the corporation, and it adds to the shareholder's investment in the stock.\n\n**Step 2: interest paid back.** The corporation is treated as paying the same amount to the shareholder as interest. The shareholder reports it as ordinary interest income. The corporation has interest expense, deductible under the usual rules.\n\n**The uncomfortable part.** The shareholder is taxed on interest that never arrived. The only thing given in return is a higher investment in the company, which helps only when the stock is sold or the company is wound up.\n\n**Compare the other direction.** When the corporation lends to the shareholder, step 1 is a dividend. The corporation has the interest income then. The lender is always the one with interest income, whichever way the loan runs.\n\nThe $10,000 exception for small loans between a corporation and a shareholder applies here too, unless avoiding tax is a principal purpose.\n\nA frequent wrong choice says that nothing happens, because \"no one was favored but the company.\" The rule does not depend on who benefits.",
           "followups": [
             "What rate would avoid imputed interest?",
-            "What terms make the loan look like real debt?",
-            "Does the $10,000 exception apply here?"
+            "How is the amount figured on a demand loan?",
+            "Which federal rate applies to a demand loan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-example.v2",
+          "preset": "card-example",
+          "text": "Riley owns all of Cub Co., a C corporation, and lends it $250,000 on demand with no interest. Suppose the short-term federal rate is 4%.\n\n1. **Forgone interest.** 4% × $250,000 = $10,000 for a full year.\n2. **Riley to Cub.** Riley is treated as **contributing $10,000 to Cub's capital**.\n3. **Cub to Riley.** Cub is treated as **paying $10,000 of interest**.\n4. **Taxes.** Riley reports $10,000 of interest income and, at 32%, owes $3,200. Cub's $10,000 deduction can save 21% × $10,000 = $2,100.\n\nNo cash moved, yet the two together pay $1,100 more.\n\n**Change one fact.** Riley charges 3% and Cub pays it. The interest received is 3% × $250,000 = $7,500. The forgone part is only (4% - 3%) × $250,000 = $2,500, so the capital contribution is $2,500. Riley's income is still $7,500 + $2,500 = $10,000, but now $7,500 of it has arrived in cash to pay the tax.",
+          "followups": [
+            "What if the loan were only $9,000?",
+            "What if Cub lent the money to Riley?",
+            "What if Riley charged the full 4%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Owners lend to their companies in the first lean years and skip the interest because they want to help. The rule taxes them for it.\n\nSuppose Ava starts Koala Co., a C corporation, and lends it $400,000 with no interest. At a 4% federal rate, the deemed interest is $16,000 a year. Koala is losing money.\n\n- **Ava** has $16,000 of income. At 32%, that is $5,120 of tax a year, from an owner who may not be drawing a salary.\n- **Koala** has a $16,000 deduction it cannot use now, because it has no income. It only adds to its losses.\n- **Over three years,** Ava pays $15,360 on interest nobody paid.\n\nIf Ava leaves it off the returns, the bill comes later with interest added.\n\nThe choice belongs at the start. Charging a fair rate makes the income real, though the company must find the cash. Putting the money in as stock ends the interest question, but getting it back later may be taxed as a dividend. Either can be right. What hurts is choosing neither and learning about the rule from an IRS notice.",
+          "followups": [
+            "What makes an owner's loan look like real debt?",
+            "How would the result change for an S corporation?",
+            "Does the contribution to capital affect Ava's stock basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.shareholder-lends-to-corporation.card-plain": 1,
-        "tcp-related-party-transactions.shareholder-lends-to-corporation.card-example": 1,
-        "tcp-related-party-transactions.shareholder-lends-to-corporation.card-matters": 1
+        "tcp-related-party-transactions.shareholder-lends-to-corporation.card-example": 2,
+        "tcp-related-party-transactions.shareholder-lends-to-corporation.card-matters": 2,
+        "tcp-related-party-transactions.shareholder-lends-to-corporation.card-detail": 1
       }
     },
     {
@@ -899,37 +918,37 @@
       "hash": "bbe1a6431ae4",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.gift-demand-loan.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The parent charged 2% when a fair rate was 5%. The missing 3% is worth $4,500 a year to the child, and the law treats it as a present: the parent gave the child $4,500, and the child used it to pay proper interest.\n\nSo the parent is taxed on what a fair loan would have earned, $7,500, though only $3,000 came in. The child has in effect paid $7,500 of interest, but can deduct it only if it was for something that qualifies, such as buying a home or making investments, not for a vacation.",
+          "id": "tcp-related-party-transactions.gift-demand-loan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The parent charged 2% when the federal rate says a fair loan costs 5%. The missing 3% is worth $4,500 a year to the child, and the law treats it as a present followed by a payment.\n\n1. **A gift of $4,500** from the parent to the child, counted for gift tax. The annual exclusion may cover it.\n2. **Interest of $4,500** from the child back to the parent, which is income to the parent.\n\n**Why the parent's income is $7,500.** The parent really received 2%, or $3,000. Adding the imputed $4,500 gives the full 5%. The rule always brings the lender up to what the federal rate would have earned.\n\n**The child's side.** The child is treated as paying $7,500 of interest in all. It is deductible only if it qualifies, such as investment interest or home mortgage interest. Interest on money used for a car or a vacation gives nothing.\n\n**Why no cap applies.** For gift loans of $100,000 or less, imputed interest can be limited to the child's net investment income. This loan is $150,000, so that limit is not available. The $10,000 small-loan exception is out as well.\n\n**Demand loan.** The computation is repeated each year while the loan is outstanding, at the short-term federal rate, so the amount can change from year to year.\n\nRead the question carefully: \"imputed interest\" is $4,500, and \"interest income\" is $7,500.",
           "followups": [
-            "Does the parent owe gift tax on the $4,500?",
-            "What if the loan were $90,000 instead?",
-            "When is a gift loan too small to count?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-related-party-transactions.gift-demand-loan.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Find the rate gap:** 5% - 2% = 3%.\n2. **Find the imputed interest:** $150,000 × 3% = **$4,500**. This is also the deemed gift.\n3. **Find the interest really received:** $150,000 × 2% = $3,000.\n4. **Add them for the parent's income:** $3,000 + $4,500 = **$7,500**.\n5. **Check it.** That equals interest at the full federal rate: $150,000 × 5% = $7,500.\n\nThe loan is over $100,000, so the cap based on the child's net investment income does not apply. Two slips are common: reporting only the $4,500 as income, without the $3,000 the child paid, and calling the whole $7,500 a gift.",
-          "followups": [
-            "What if the loan lasted only six months?",
+            "How would a gift loan with a fixed term differ?",
             "What if the parent had charged 5%?",
-            "How would a fixed-term gift loan differ?"
+            "What happens if the child repays part of the loan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.gift-demand-loan.card-matters.v2",
+          "id": "tcp-related-party-transactions.gift-demand-loan.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Find the rate gap.** 5% - 2% = 3%. Only the part below the federal rate is imputed.\n2. **Find the imputed interest.** $150,000 × 3% = **$4,500**. The same amount is the deemed gift.\n3. **Find the interest actually received.** $150,000 × 2% = $3,000.\n4. **Add the two for the parent's income.** $3,000 + $4,500 = **$7,500**.\n5. **Check it.** At the full federal rate, the loan would earn $150,000 × 5% = $7,500.\n\nThe mistake that most often gives a wrong amount is reporting only the $4,500 as the parent's income and leaving out the $3,000 the child really paid. The opposite slip is calling the whole $7,500 imputed, or a gift. That ignores the interest the parent did charge. The gift is only what the parent gave up.",
+          "followups": [
+            "What if the loan were outstanding for only six months?",
+            "What if the loan were $90,000?",
+            "What if the parent charged no interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-related-party-transactions.gift-demand-loan.card-matters.v3",
           "preset": "card-matters",
-          "text": "The parent has two things to report and may know about neither: $4,500 of income that never arrived and a $4,500 gift. At a 32% rate, the extra income costs $1,440 a year for as long as the loan is outstanding.\n\nThe gift is often covered by the annual exclusion, unless other gifts to the same child that year have used it up. Then it needs a gift tax return. For a family that wants to help a child buy a house, charging the full federal rate and making a separate cash gift each year can reach the same place with cleaner records.",
+          "text": "A parent who lends to a child rarely thinks of it as an event for two tax systems, and the return usually shows neither.\n\nSuppose Jordan makes this loan and reports the $3,000 of interest received, which seems honest and complete.\n\n- **Income tax:** $4,500 of imputed interest is missing. At 32%, that is $1,440 a year.\n- **Gift tax:** the $4,500 is a gift. By itself the annual exclusion covers it. But if Jordan also gave the child cash equal to the full exclusion that year, the $4,500 is over the limit and needs a gift tax return.\n- **Length:** a demand loan has no end date. Over five years, the missed income tax is $7,200, plus interest.\n\nThe child is not helped either, unless the money paid for something whose interest is deductible.\n\nThere is a cleaner way to reach the same place. Jordan can charge the full federal rate and, separately, give the child cash each year. The income is then real, the gift is visible, and both are easy to document. For a loan this size, a written note with a payment record is worth the hour it takes.",
           "followups": [
             "Would a loan under $100,000 change the imputed amount?",
-            "What records should support a family loan?",
-            "What if the child buys investments with it?"
+            "What if the child buys investments with the money?",
+            "Is the forgiven balance of a loan a gift?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -937,8 +956,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.gift-demand-loan.card-plain": 1,
-        "tcp-related-party-transactions.gift-demand-loan.card-steps": 1,
-        "tcp-related-party-transactions.gift-demand-loan.card-matters": 2
+        "tcp-related-party-transactions.gift-demand-loan.card-steps": 2,
+        "tcp-related-party-transactions.gift-demand-loan.card-matters": 3,
+        "tcp-related-party-transactions.gift-demand-loan.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "78535c2b172b",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.employee-loan-effect.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The free loan is a perk worth $8,000 a year, and perks are pay. So the law treats Bear as handing the employee $8,000 in wages, and the employee as handing it back as interest.\n\nFor Bear, the two cancel: a deduction for wages and the same amount of interest income. For the employee they do not. The wages are taxed, and interest on personal debts is never deductible. The employee is no better off than someone who got an $8,000 raise and spent all of it on loan interest.",
+          "id": "tcp-related-party-transactions.employee-loan-effect.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A free loan is a perk, and perks are pay. The law treats Bear as giving the employee $8,000 of wages and the employee as handing it back as interest.\n\n**Bear's side cancels.** Compensation is deductible, so Bear has an $8,000 deduction. The interest is income, so Bear has $8,000 of that too. The net change is zero, but both amounts belong on the return.\n\n**The employee's side does not cancel.** The $8,000 of compensation is taxable. The $8,000 of interest would offset it only if it were deductible, and interest on personal debts is not. So the employee's income rises by the full amount.\n\n**What could change that:**\n\n- **How the money is used.** If the loan bought investments or a qualifying home, some or all of the interest might be deductible, and the employee could come closer to even.\n- **The size of the loan.** Loans totaling $10,000 or less between the two are generally exempt, unless tax avoidance is a principal purpose.\n- **Who the borrower is.** If the loan was made because the borrower is a shareholder, the first step is a dividend, not compensation. Bear would then have income with no deduction.\n\n**Demand loan.** The amount is figured each year on the balance outstanding, at the short-term federal rate.\n\nA typical wrong choice says that neither side is affected, because the two amounts are equal. That is true for the employer only.",
           "followups": [
-            "What if the employee used the loan to buy a home?",
-            "What if the employee also owned Bear stock?",
-            "What if the loan were $10,000?"
+            "Why is personal interest not deductible?",
+            "What if the employee also owns Bear stock?",
+            "How is a term loan to an employee handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.employee-loan-effect.card-steps.v1",
+          "id": "tcp-related-party-transactions.employee-loan-effect.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the forgone interest:** $200,000 × 4% = $8,000 for a full year.\n2. **Bear's side.** It deducts $8,000 of compensation and reports $8,000 of interest income: $8,000 - $8,000 = **$0** change.\n3. **The employee's side.** Compensation adds $8,000. The interest is on personal debts, so the deduction is $0: income rises by **$8,000**.\n\nIt is easy to assume that the employee comes out even too, since the same two amounts pass through both sides. That is true only when the interest is deductible, for example because the money was invested and the investment interest rules allow it.",
+          "text": "1. **Find the forgone interest.** The loan charges nothing, so the whole 4% is missing: $200,000 × 4% = $8,000 for a full year.\n2. **Work out Bear's side.** It deducts $8,000 of compensation and reports $8,000 of interest income: $8,000 - $8,000 = **$0** change.\n3. **Work out the employee's side.** Compensation adds $8,000. The money paid personal debts, so the deemed interest is personal interest and the deduction is $0. Taxable income rises by **$8,000**.\n\nThe mistake that most often gives a wrong amount is $0 for the employee, on the idea that the same two amounts pass through both sides. They do, but only one of them counts on the employee's return. Another is to show Bear with $8,000 of income, which forgets the compensation deduction. That would be the result for a loan to a shareholder.",
           "followups": [
             "What if the loan charged 1%?",
-            "How is a term loan to an employee different?",
-            "Which federal rate applies to a demand loan?"
+            "What if the employee invested the money?",
+            "What if the loan had been made on July 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.employee-loan-effect.card-matters.v1",
+          "id": "tcp-related-party-transactions.employee-loan-effect.card-matters.v2",
           "preset": "card-matters",
-          "text": "At a 24% rate, the employee owes $1,920 a year for a loan advertised as free. Few employees expect it, and an employer that says nothing may face unhappy staff and corrected wage reports. The loan is still a good deal, since a bank would charge far more than $1,920, but the cost should be known on the day it is offered.\n\nFor Bear, \"no change\" does not mean nothing to report. The wages and the interest both belong on its return, and leaving both out hides pay the employee should be taxed on. Loans that total $10,000 or less generally avoid all this.",
+          "text": "An employer may offer an interest-free loan as a friendly benefit and never mention that it is taxed.\n\nSuppose Panda Industries lends $200,000 to Dana, a manager, to clear personal debts. At 24%, Dana owes 24% × $8,000 = $1,920 a year on income that never arrived. Nothing on Dana's pay stub shows it.\n\nIf Panda leaves the $8,000 out of Dana's wages:\n\n- Dana's return is understated each year the loan is open, and Dana owes the tax with interest when it is found.\n- Panda's own income is right in total, because its two amounts cancel, so nothing in Panda's books points to a problem.\n- Panda has to correct its wage reports for each year.\n\n\"No effect on taxable income\" is what makes the employer careless. The harm lands on the employee.\n\nThe loan can still be a good deal. A bank might charge Dana $16,000 a year or more, so $1,920 is a small price. But it should be known on the day the loan is offered. An employer that would rather avoid the matter can charge the federal rate, or keep loans to any one employee at $10,000 or less.",
           "followups": [
-            "What if Bear charged interest at 4%?",
-            "When would the employee's interest be deductible?",
+            "What if Panda charged the full 4%?",
+            "When would Dana's interest be deductible?",
             "What if the borrower were a shareholder instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.employee-loan-effect.card-plain": 1,
-        "tcp-related-party-transactions.employee-loan-effect.card-steps": 1,
-        "tcp-related-party-transactions.employee-loan-effect.card-matters": 1
+        "tcp-related-party-transactions.employee-loan-effect.card-steps": 2,
+        "tcp-related-party-transactions.employee-loan-effect.card-matters": 2,
+        "tcp-related-party-transactions.employee-loan-effect.card-detail": 1
       }
     },
     {
@@ -993,37 +1014,37 @@
       "hash": "17939414524b",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The law does not chase every small favor in a family. Lend your brother a few thousand dollars for a car repair, and no one has to work out imaginary interest. The line is $10,000, counting everything outstanding between the two of you, not each loan alone.\n\nThere is one exception to the exception. If he uses the money to buy investments, the loan is a way of moving investment income from you to him. That is what the rules are meant to catch, so even a small loan counts then.",
+          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rules on below-market loans are meant for loans large enough to shift real income. For small ones, the trouble of computing the interest would be greater than the tax, so the law leaves them alone.\n\n**The line is $10,000 or less, in total.** Count everything outstanding between the same lender and borrower, not each loan alone. Two loans of $6,000 make $12,000 and are over the line.\n\n**The condition depends on the kind of loan:**\n\n- **Gift loans between individuals.** The exception is lost if the money is used to buy or carry income-producing assets, such as stocks or bonds. A parent who lends $9,000 for bonds is moving investment income to the child, which is exactly what the rules are meant to catch.\n- **Compensation-related and corporation-shareholder loans.** The exception is lost if avoiding tax is a principal purpose. How the money is used is not the test.\n\n**What happens above the line.** For gift loans from $10,000 up to $100,000, there is a separate limit based on the borrower's net investment income. It covers income tax only, and it does not apply to loans to employees or shareholders.\n\n**Do not confuse** this amount with $250,000. That figure divides two rules for seller-financed sales and has nothing to do with loans of cash.\n\nOn the exam, a loan just under $10,000 may come with a sentence about its purpose. That sentence decides the answer.",
           "followups": [
             "What if the balance rises above $10,000 later?",
-            "What happens between $10,000 and $100,000?",
-            "What counts as an income-producing asset?"
+            "How does the net investment income limit work?",
+            "Does the exception cover a loan from owner to company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-example.v1",
+          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-example.v2",
           "preset": "card-example",
-          "text": "Ava lends a sibling $9,000 with no interest. There are no other loans between them.\n\n- **The sibling pays for car repairs.** The total is under $10,000, and a repaired car earns no income. **No interest is imputed.**\n- **The sibling buys bonds.** Bonds produce income, so the exception is lost, whatever the size of the loan.\n- **Ava lends another $4,000** for rent while the $9,000 is still owed. The total is now $13,000, over the line, so the small-loan exception **no longer applies**, even though neither loan is above $10,000 alone.\n\nThe purpose of the loan and the running total both matter.",
+          "text": "Ava lends a sibling $9,000 with no interest. There are no other loans between them.\n\n1. **The sibling pays for car repairs.** The total is under $10,000, and a repaired car produces no income. **No interest is imputed.**\n2. **The sibling buys bonds instead.** Bonds are income-producing assets, so the exception is **lost**, however small the loan.\n3. **Ava lends another $4,000** for rent while the $9,000 is still owed. The total is $9,000 + $4,000 = $13,000. Neither loan is above $10,000 alone, but together they are, so the exception **no longer applies**.\n\n**Change one fact.** Ava's corporation, not Ava, lends the $9,000 to an employee, who buys bonds with it. The use of the money is not the test for a compensation-related loan. The total is $10,000 or less, so no interest is imputed, unless avoiding tax is one of the loan's principal purposes.",
           "followups": [
-            "What if the sibling repays $5,000?",
-            "Does the net investment income cap help at $13,000?",
-            "What if Ava's company made the loan?"
+            "What if the sibling repays $5,000 of the $13,000?",
+            "What if Ava lends $9,000 to each of two siblings?",
+            "Does another limit help Ava at $13,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-matters.v2",
+          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-matters.v3",
           "preset": "card-matters",
-          "text": "The exception spares ordinary families from tracking tiny amounts. At a 4% rate, the forgone interest on $10,000 is $400 a year, not worth anyone's trouble.\n\nTrouble starts when people remember \"$10,000\" and forget the rest. A parent who makes three $8,000 loans to one child has $24,000 outstanding and is over the line. A business owner who takes $9,000 from the company, repays it in December, and takes it again in January invites the question of tax avoidance. Adding up the balance between the same two people once a year is enough to know where a client stands.",
+          "text": "At a 4% rate, the forgone interest on $10,000 is $400 a year. Making every family compute, report, and document that would cost more than it raised. The exception is there for ordinary favors.\n\nTrouble comes when people remember the number and forget the conditions.\n\nSuppose Mira makes a child three loans of $8,000 over two years, all interest-free and all unpaid. Mira was told that \"loans under $10,000 don't count.\" The total is $24,000, and it passed $10,000 with the second loan. The child also used the money to buy dividend stocks that pay $1,500 a year, which alone would have ended the exception.\n\n- Forgone interest: 4% × $24,000 = $960.\n- The child's net investment income is $1,500, more than $1,000 and more than $960, so the limit for larger gift loans does not help.\n- Mira should report **$960** of interest income each year and has reported none.\n\nAt 32%, that is about $307 a year. The amount is small, but it is wrong every year until somebody adds up the balances.\n\nOne list of what is owed between the same two people, updated once a year, is enough to prevent it.",
           "followups": [
-            "Is there a separate limit for loans up to $100,000?",
+            "What if the child had bought a car instead?",
             "Does the limit apply to seller-financed sales?",
-            "How do I treat a loan slightly above the line?"
+            "Can repaying and borrowing again keep a loan exempt?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1031,8 +1052,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.de-minimis-loan-exception.card-plain": 1,
-        "tcp-related-party-transactions.de-minimis-loan-exception.card-example": 1,
-        "tcp-related-party-transactions.de-minimis-loan-exception.card-matters": 2
+        "tcp-related-party-transactions.de-minimis-loan-exception.card-example": 2,
+        "tcp-related-party-transactions.de-minimis-loan-exception.card-matters": 3,
+        "tcp-related-party-transactions.de-minimis-loan-exception.card-detail": 1
       }
     },
     {
@@ -1040,37 +1062,37 @@
       "hash": "0cbb1bb9e5e1",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The worry behind these rules is that a parent might shift investment income to a child by lending money the child can invest. If the child has hardly any investment income, that is clearly not happening, so for income tax the law lets it go.\n\nThe test is the child's own investment income for the year. At $1,000 or less, it is treated as nothing, so the parent reports no imputed interest. The gift side does not get this break. The child still had the use of $80,000 for free, and that favor is worth $3,200 whatever the child did with the money.",
+          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rules on gift loans are aimed at a parent who lends money so that a child, taxed at a lower rate, can earn the income on it. If the child has almost no investment income, that is plainly not happening, and the income tax rule stands down.\n\n**How the cap works.** It is available when gift loans between the two individuals total **$100,000 or less**.\n\n- Find the borrower's **net investment income** for the year.\n- If it is **$1,000 or less**, treat it as zero. Nothing is imputed.\n- If it is more than $1,000, imputed interest is the smaller of that income or the forgone interest.\n\nHere the child has $900, so the cap is $0.\n\n**What the cap does not touch: the gift.** The child had the use of $80,000 free of charge, and that favor is worth $3,200 whatever the child's income is. For gift tax, the full $3,200 counts. The annual exclusion may cover it.\n\n**When the cap is not available:**\n\n- The loans between the two total more than $100,000.\n- Avoiding tax is a principal purpose of the arrangement.\n- The loan is not a gift loan between individuals. Loans to employees or shareholders do not qualify.\n\n**Two traps in one question.** The $900 is there to tempt you to impute $900. And \"$0\" is right for income tax only, so read which tax the question asks about.",
           "followups": [
-            "What if the child's investment income were $2,000?",
-            "What if the loan were $120,000?",
-            "Does the parent have to file a gift tax return?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Check the total of the loans.** $80,000 is more than $10,000, so the small-loan exception is out. It is not more than $100,000, so the cap can apply.\n2. **Find the forgone interest:** $3,200, which is 4% × $80,000.\n3. **Find the cap.** It is the child's net investment income, $900. That is $1,000 or less, so it counts as **$0**.\n4. **Take the lesser** of the forgone interest ($3,200) and the cap ($0): **$0** is imputed for income tax.\n5. **Keep the gift.** For gift tax, the amount is still **$3,200**.\n\nWatch out for imputing $900. That would be right only if amounts of $1,000 or less were not rounded down to nothing.",
-          "followups": [
-            "What if the income were $5,000?",
+            "What if the child's net investment income were $2,000?",
             "Is the cap checked again every year?",
-            "What could make the cap unavailable?"
+            "How does the $10,000 exception fit with this one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters.v2",
-          "preset": "card-matters",
-          "text": "For a parent in the 32% bracket, the cap saves 32% × $3,200 = $1,024 this year. A preparer who applies the general rule without asking about the child's income would have the parent pay tax on interest nobody received and the law does not ask for.\n\nThe answer can change every year. If the child's savings bring in $4,000 of net investment income next year, all $3,200 is imputed. Raising the balance above $100,000 ends the cap altogether, so a parent who has lent $95,000 should think before adding $10,000 more. Ask for the child's figures and the loan balance each year.",
+          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Check the total of the loans.** $80,000 is more than $10,000, so the small-loan exception is out. It is not more than $100,000, so the cap can apply.\n2. **Take the forgone interest.** $3,200, which is $3,200 ÷ $80,000 = 4% of the loan. This is what would be imputed with no cap.\n3. **Find the cap.** The child's net investment income is $900. That is $1,000 or less, so it is treated as $0.\n4. **Use the smaller amount.** The smaller of $3,200 and $0 is **$0** for income tax.\n5. **Keep the gift separate.** For gift tax, the amount is still the full **$3,200**.\n\nThe most common wrong amount is $900, from using the child's actual income as the cap and missing the $1,000 threshold. The other is $3,200, from applying the general rule without checking the child's income at all.",
           "followups": [
-            "Does the cap cover a loan to an employee?",
-            "What if the loan were only $8,000?",
-            "How does the $10,000 exception fit with this one?"
+            "What if the child's investment income were $5,000?",
+            "What if the loan were $120,000?",
+            "What if the loan were only $8,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The cap lets a parent help a child with a real need, such as rent or school, without paying tax on interest nobody received. But it depends on facts that change, so last year's answer cannot simply be copied.\n\nSuppose Sam, in the 32% bracket, made this loan. In Year 1 the child has $900 of net investment income, and Sam correctly reports nothing. In Year 2 the child inherits some bonds, and net investment income is $4,000.\n\n- The cap is now $4,000, more than the forgone interest, so all $3,200 is imputed.\n- Sam should report $3,200 and owes 32% × $3,200 = $1,024.\n- The preparer rolls forward last year's file and reports $0.\n\nSam has no idea, because the change happened on the child's return.\n\nThe opposite mistake costs Sam money. A preparer who never heard of the cap reports $3,200 in Year 1 as well, and Sam pays $1,024 that was not owed.\n\nThe balance matters too. If Sam adds $25,000, the total is $105,000 and the cap is gone, whatever the child earns. Two questions each year settle it: how much is outstanding, and how much did the child's investments earn?",
+          "followups": [
+            "Could tax avoidance make the cap unavailable?",
+            "Is interest the child pays ever deductible?",
+            "Would charging the federal rate be simpler?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1078,8 +1100,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.gift-loan-investment-income-cap.card-plain": 1,
-        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps": 1,
-        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters": 2
+        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps": 2,
+        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters": 3,
+        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-detail": 1
       }
     },
     {
@@ -1087,46 +1110,47 @@
       "hash": "f923fee63c93",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.seller-financed-discount.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody lets a buyer wait four years for free. A price of $400,000 with no interest is really a lower price with the interest folded in. The law unfolds it: $330,000 is what the promise is worth today, so that is the true price. The other $70,000 is what the buyer pays for the wait.\n\nIt matters because the seller would prefer to call all of it profit on the land, which may be taxed at a lower rate. Interest is taxed as ordinary income, and it is counted a little each year, even before the buyer pays anything.",
+          "id": "tcp-related-party-transactions.seller-financed-discount.card-detail.v1",
+          "preset": "card-detail",
+          "text": "No seller lets a buyer wait four years for free. A price of $400,000 with no interest is really a lower price with the interest folded in. The law unfolds it.\n\n**The true price is the present value.** The payment is discounted at the federal rate for the note's term, which is mid-term for 4 years. That gives $330,000. It replaces the stated price for both sides: it is the seller's amount realized and the buyer's basis.\n\n**The rest is interest.** The $70,000 difference is called original issue discount (OID). The seller reports it as ordinary interest income, and the buyer treats it as interest expense. Both spread it over the four years as it accrues, although no cash moves until the end.\n\n**Why it matters to the government.** Profit on investment land may be taxed at a capital gain rate, and interest is not. Without the rule, a seller would raise the price and drop the interest.\n\n**When it applies:**\n\n- The stated rate is below the applicable federal rate. A note at a fair rate is left alone.\n- The price is above $250,000. For smaller sales, a similar rule under Section 483 does nearly the same job.\n- The parties do not have to be related.\n\nThe total is the same either way: $400,000 - $150,000 = $250,000. What changes is how much of it is gain, and when each part is taxed.",
           "followups": [
-            "What is the buyer allowed to deduct?",
-            "What if the note charged interest at the federal rate?",
-            "What applies to sales of $250,000 or less?"
+            "Can the seller use the installment method for the gain?",
+            "What does the buyer's lower basis mean later?",
+            "What if the buyer pays in yearly installments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.seller-financed-discount.card-steps.v1",
+          "id": "tcp-related-party-transactions.seller-financed-discount.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the true price.** The note charges less than the federal rate, so the amount realized is its present value: $330,000.\n2. **Find the gain:** $330,000 - $150,000 = **$180,000**.\n3. **Find the interest,** called original issue discount: $400,000 - $330,000 = **$70,000**, reported over the 4 years as it accrues.\n4. **Check the total:** $180,000 + $70,000 = $250,000, the same as $400,000 - $150,000.\n5. **Set the buyer's basis:** $330,000, not $400,000.\n\nThe usual slip is to report $250,000 of gain and no interest. The total is right, but $70,000 of it has the wrong character and the wrong timing.",
+          "text": "1. **Find the amount realized.** The note charges no interest, less than the federal rate, so the price is cut to the present value: $330,000.\n2. **Find the gain.** $330,000 - $150,000 = **$180,000**.\n3. **Find the interest.** $400,000 - $330,000 = **$70,000** of original issue discount, reported over the four years as it accrues.\n4. **Set the buyer's basis.** It matches the seller's amount realized: $330,000.\n5. **Check the total.** $180,000 + $70,000 = $250,000, which equals $400,000 - $150,000. Nothing has been lost or counted twice.\n\nThe mistake that most often gives a wrong amount is a gain of $400,000 - $150,000 = $250,000 with no interest. The total is right, but $70,000 of it has the wrong character and the wrong timing. A second mistake is to keep the $250,000 gain **and** add $70,000 of interest, which taxes the discount twice.",
           "followups": [
-            "How is the present value computed?",
-            "Can the $180,000 be reported on the installment method?",
-            "How much interest falls in the first year?"
+            "How is the $330,000 computed?",
+            "What if the basis were $350,000?",
+            "What if the note charged the full federal rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.seller-financed-discount.card-matters.v1",
+          "id": "tcp-related-party-transactions.seller-financed-discount.card-matters.v2",
           "preset": "card-matters",
-          "text": "Calling the $70,000 capital gain could save an individual seller 20% × $70,000 = $14,000, if ordinary income is taxed at 35% and the gain at 15%. The rule stops that, and a return that ignores it leaves the seller owing the difference.\n\nThere is a cash problem too. The seller reports interest each year although no money arrives until the fourth. On the other side, a buyer who records the land at $400,000 has a basis that is $70,000 too high and will understate the gain on a later sale. Charging a fair rate of interest in the note from the start avoids all of it.",
+          "text": "Both sides can go wrong with a note that says \"no interest,\" and each error lasts for years.\n\n**The seller.** Suppose Morgan reports $250,000 of capital gain and no interest. With ordinary income taxed at 35% and the gain at 15%, treating the $70,000 as gain saves 20% × $70,000 = $14,000. The rule does not allow it. If the return is examined, Morgan owes the difference with interest.\n\nReported correctly, there is still a cash problem. The interest is taxed a little each year, and Morgan receives nothing until the fourth. A seller who does not know this may have to borrow to pay tax on the note.\n\n**The buyer.** Suppose the buyer records the land at $400,000. The correct basis is $330,000. Years later the buyer sells for $450,000 and reports a $50,000 gain instead of $120,000. The buyer has also missed $70,000 of interest expense that might have been deductible along the way.\n\nIf the contract had charged a rate at or above the federal rate, the stated price would have been respected. Nothing would need to be recast, and the seller would have cash each year for the tax.",
           "followups": [
             "Which federal rate applies to a 4-year note?",
-            "Does this rule apply between strangers too?",
-            "How does the buyer benefit from the discount?"
+            "What rule covers sales of $250,000 or less?",
+            "What if the buyer is related and resells the land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.seller-financed-discount.card-plain": 1,
-        "tcp-related-party-transactions.seller-financed-discount.card-steps": 1,
-        "tcp-related-party-transactions.seller-financed-discount.card-matters": 1
+        "tcp-related-party-transactions.seller-financed-discount.card-steps": 2,
+        "tcp-related-party-transactions.seller-financed-discount.card-matters": 2,
+        "tcp-related-party-transactions.seller-financed-discount.card-detail": 1
       }
     },
     {
@@ -1134,37 +1158,37 @@
       "hash": "ad09b221e851",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.family-bargain-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The parent did two things at once: sold land for $100,000, and gave the child the other $60,000 of its value. The sale part is taxed simply. The parent took in $100,000 on land that cost $70,000, so the profit is $30,000. The $60,000 the parent chose not to collect is a gift, not income.\n\nThe child paid $100,000, so that becomes the child's cost. It is not $160,000. The growth the parent gave away has not been taxed yet, and it will be the child's to pay when the land is sold.",
+          "id": "tcp-related-party-transactions.family-bargain-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The parent did two things at once: sold land for $100,000 and gave away the other $60,000 of its value. Each part has its own rule.\n\n**The sale.** Compare the price with the parent's **entire** basis: $100,000 - $70,000 = $30,000 of gain. No basis is set aside for the part given away. If the price had been below $70,000, the parent would have had no gain and also no loss, because a gift never produces a loss.\n\n**The gift.** It is the value the child did not pay for: $160,000 - $100,000 = $60,000. It is not income to either of them, but it counts for gift tax. The annual exclusion may cover part.\n\n**The child's basis.** It is the greater of what the child paid ($100,000) or the parent's basis ($70,000), plus any gift tax paid on the appreciation. So the untaxed growth passes to the child. If the child sells at $160,000, there is a $60,000 gain.\n\n**A limit for losses.** For a later loss, the child's basis cannot be more than the land's value at the time of the transfer. Here that is $160,000, so the limit does nothing.\n\n**How a charity differs.** In a bargain sale to a charity, the seller must divide the basis between the part sold and the part given. Only part of the basis goes against the price, and the gain is larger. Using the charity method for a child is the mistake an exam question may look for.",
           "followups": [
             "What if the child paid only $50,000?",
-            "Does the parent owe gift tax?",
-            "How is a bargain sale to a charity different?"
+            "When does the parent have to file a gift tax return?",
+            "Is a sale to a spouse treated the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.family-bargain-sale.card-steps.v2",
+          "id": "tcp-related-party-transactions.family-bargain-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the parent's gain:** $100,000 - $70,000 entire basis = **$30,000**.\n2. **Find the gift:** $160,000 value - $100,000 price = **$60,000**.\n3. **Find the child's basis:** the greater of price ($100,000) or parent's basis ($70,000), so **$100,000**.\n\nDo not split the basis as in a charity sale. That would give a $56,250 gain.",
+          "text": "1. **Find the parent's gain.** Use the entire basis: $100,000 - $70,000 = **$30,000**.\n2. **Find the gift.** It is the value not paid for: $160,000 - $100,000 = **$60,000**.\n3. **Find the child's basis.** Take the greater of the price, $100,000, or the parent's basis, $70,000. No gift tax was paid, so nothing is added: **$100,000**.\n4. **Check it.** The land has grown by $160,000 - $70,000 = $90,000. The parent is taxed on $30,000, and the other $60,000 waits in the child's hands: $160,000 - $100,000 = $60,000.\n\nThe mistake that most often gives a wrong amount is dividing the basis as for a charity. The part sold would be $100,000 ÷ $160,000 = 62.5%, so the basis used would be 62.5% × $70,000 = $43,750, and the gain would be $56,250. That overstates the parent's gain by $26,250.",
           "followups": [
-            "What gain does the child have on a $170,000 sale?",
+            "What if the parent's basis were $120,000?",
             "What if gift tax had been paid?",
-            "What if the parent's basis were $120,000?"
+            "What is the child's gain on a $170,000 sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.family-bargain-sale.card-matters.v2",
+          "id": "tcp-related-party-transactions.family-bargain-sale.card-matters.v3",
           "preset": "card-matters",
-          "text": "A family that sells at a \"friendly price\" may report only the sale. The $60,000 gift is more than the annual exclusion covers, so the parent needs a gift tax return, even if no tax is due. Without an appraisal, the family also has little to show if the IRS says the land was worth $200,000.\n\nThe other cost falls on the child. A child who believes the basis is the $160,000 value will leave $60,000 of gain off the return on a later sale. Handing over the parent's basis records and the appraisal with the deed answers both questions in advance.",
+          "text": "Families call it \"a friendly price\" and see one event, a sale. The parent may report the $30,000 gain correctly and still leave something out.\n\n**The gift.** The $60,000 is more than the annual exclusion covers, so a gift tax return is due, even if no tax is owed because of the lifetime exclusion. If nobody files one, the IRS can question the value years later. Without an appraisal, the family cannot easily show that the land was worth $160,000 and not $200,000.\n\n**The child's basis.** Suppose Kai, the child, sells the land three years later for $170,000. Kai remembers that it was \"worth $160,000\" at the transfer and reports a $10,000 gain.\n\n- Correct gain: $170,000 - $100,000 = $70,000.\n- Understated by $60,000. At 15%, that is $9,000, plus interest.\n\nKai is the one who pays, for a fact the parent knew on the day of the sale.\n\nBoth problems have the same cure. With the deed, hand over an appraisal, the parent's basis records, and a short note of the price paid. It takes an afternoon and answers every question the IRS or a later preparer is likely to ask.",
           "followups": [
+            "How is a bargain sale to a charity taxed?",
             "What basis limits the child's loss later?",
-            "How would a bargain sale to a charity differ?",
-            "What happens if the child later sells below $100,000?"
+            "Would an outright gift give the child a different basis?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1172,8 +1196,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.family-bargain-sale.card-plain": 1,
-        "tcp-related-party-transactions.family-bargain-sale.card-steps": 2,
-        "tcp-related-party-transactions.family-bargain-sale.card-matters": 2
+        "tcp-related-party-transactions.family-bargain-sale.card-steps": 3,
+        "tcp-related-party-transactions.family-bargain-sale.card-matters": 3,
+        "tcp-related-party-transactions.family-bargain-sale.card-detail": 1
       }
     }
   ]

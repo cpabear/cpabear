@@ -151,7 +151,7 @@ Total support is \$500,000 + \$200,000 + \$100,000 + \$200,000 = \$1,000,000; th
 
 :::warning
 
-The political campaign prohibition is the one rule with no substantiality threshold. Endorsing a candidate, contributing to a campaign, or publishing statements for or against a candidate can cost a §501(c)(3) organization its exemption even if it happens only once. Lobbying on legislation, by contrast, is allowed as long as it is not substantial.
+The political campaign prohibition has no substantiality threshold, and neither does the ban on private inurement. Endorsing a candidate, contributing to a campaign, or publishing statements for or against a candidate can cost a §501(c)(3) organization its exemption even if it happens only once. Lobbying on legislation, by contrast, is allowed as long as it is not substantial.
 
 :::
 

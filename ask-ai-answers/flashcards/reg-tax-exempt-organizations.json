@@ -6,46 +6,47 @@
       "hash": "ecbe31e9b35a",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.charity-exempt-purposes.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Exemption is a bargain. The government gives up tax on the organization's income, and lets donors deduct their gifts, because the organization does something for the public that is worth supporting. The list says which causes count, from teaching and healing to protecting animals.\n\nThe second sentence keeps the bargain honest. A charity may pay its staff fairly and may even end the year with money left over. But the leftover belongs to the cause. Nobody who runs the organization may take it home, the way an owner would take profit from a business.",
+          "id": "reg-tax-exempt-organizations.charity-exempt-purposes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Exemption is a bargain. The government gives up tax on the organization's income and lets donors deduct their gifts. In return, the organization must work for the public. The list says which kinds of work count, and the second sentence says who may not profit from it.\n\n**The purposes.** An organization needs only one of them. They are broad: a hospital is charitable, a museum is educational, and an animal shelter prevents cruelty to animals. Being useful or popular is not enough. A trade association and a golf club may be exempt under other parts of Section 501(c), but not under this one.\n\n**Organized and operated.** The law looks at both. The founding documents must limit the organization to exempt purposes, and its daily activity must match them. \"Exclusively\" is less strict than it sounds. A small unrelated activity, such as a side business, does not end the exemption while the organization is still run primarily for its exempt purpose.\n\n**No private inurement.** Net earnings may not go to insiders, such as founders, board members, and their families. This does not forbid pay. A charity may hire its founder at a fair salary, and it may end the year with money left over, as long as the money stays with the cause.\n\nOn the exam, a charity that earns a surplus is fine. A charity that distributes a surplus is not. The word \"nonprofit\" describes who may receive the profit, not whether there is any.",
           "followups": [
-            "Can a charity make a profit?",
-            "What is private inurement?",
-            "What does \"organized and operated exclusively\" mean?"
+            "Which activities are banned outright for a charity?",
+            "What happens to income from a side business?",
+            "Is a new charity a public charity by default?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.charity-exempt-purposes.card-example.v1",
+          "id": "reg-tax-exempt-organizations.charity-exempt-purposes.card-example.v2",
           "preset": "card-example",
-          "text": "Ursa Reading Center teaches adults to read, which is an educational purpose. In Year 1 it takes in $200,000, pays its director $60,000, which is normal pay for the job, and has $15,000 left at year-end. It spends the $15,000 on books the next year. All of this fits a Section 501(c)(3) organization.\n\nNow suppose the board had paid the $15,000 to the center's founder as \"a share of the surplus\". The teaching is just as educational, but net earnings have gone to a private individual, and the center has put its exemption at risk.",
+          "text": "Ursa Reading Center teaches adults to read. In Year 1 it takes in $200,000 and pays its director $60,000, which is normal pay for the job. It has $15,000 left at year-end. Does it fit Section 501(c)(3)?\n\n1. **Purpose.** Teaching adults to read is educational, which is on the list.\n2. **Operation.** Its money and staff time go to teaching, so what it does matches its purpose.\n3. **Private benefit.** The director is paid a fair wage for work done. That is a cost, not a share of earnings.\n4. **The surplus.** The center keeps the $15,000 and spends it on books in Year 2. The money stays with the cause.\n\nIt qualifies.\n\n**Change one fact.** The board pays the $15,000 to the center's founder as \"a share of the surplus.\" The teaching is just as educational, but net earnings have now gone to a private individual. That is private inurement, and the center has put its exemption at risk.",
           "followups": [
-            "Would a loan to the founder be a problem too?",
-            "Is a hospital's purpose on the list?",
-            "Are gifts to the center deductible?"
+            "Are gifts to the center deductible?",
+            "What if the center endorsed a candidate for mayor?",
+            "Which annual return would the center file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.charity-exempt-purposes.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.charity-exempt-purposes.card-matters.v2",
           "preset": "card-matters",
-          "text": "Everyone else pays for a charity's exemption, through the tax it does not owe and the deductions its donors take. If insiders can skim the earnings, the public is paying for someone's private benefit.\n\nThe cost of a breach is out of proportion to the amount. An organization that slips $15,000 to its founder can lose the exemption itself. Its income then becomes taxable, donors can no longer deduct what they give, and the people it serves lose their funding. That is why a CPA on such an engagement looks closely at payments to founders, board members, and their relatives.",
+          "text": "Every taxpayer helps pay for a charity's exemption, through the tax it does not owe and the deductions its donors take. If insiders can take the earnings, the public is paying for someone's private benefit.\n\nThe breach is often dressed up as an ordinary transaction. Suppose Cub Animal Rescue needs a warehouse. The founder's brother owns one worth $180,000, and the board, which the founder leads, pays $300,000 for it. No one calls it a distribution, and the building is really used for the animals. But $120,000 of the charity's money has gone to the founder's family for nothing.\n\nThe cost is out of proportion to the amount. The rescue can lose its exemption. Its income is then taxable, its donors can no longer deduct their gifts, and the donations it lives on begin to dry up. The animals are the ones who lose.\n\nA CPA who sees only an approved purchase and a deed will miss this. The question to ask is who was on the other side, and whether the price was fair. Payments to founders, board members, and their relatives deserve that question every year, whether they are salaries, rent, loans, or purchases.",
           "followups": [
-            "Which other activities can cost a charity its exemption?",
-            "Are the rules tighter for private foundations?",
-            "Which exempt organizations may benefit their members?"
+            "Are the rules on insiders tighter for private foundations?",
+            "Can one large salary create an excise tax?",
+            "Which exempt organizations may serve their own members?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.charity-exempt-purposes.card-plain": 1,
-        "reg-tax-exempt-organizations.charity-exempt-purposes.card-example": 1,
-        "reg-tax-exempt-organizations.charity-exempt-purposes.card-matters": 1
+        "reg-tax-exempt-organizations.charity-exempt-purposes.card-example": 2,
+        "reg-tax-exempt-organizations.charity-exempt-purposes.card-matters": 2,
+        "reg-tax-exempt-organizations.charity-exempt-purposes.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "118b58773f6d",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Campaigning is about people: who should win an office. Lobbying is about laws: whether a bill should pass. A charity may never do the first, and may do a modest amount of the second.\n\nGifts to a charity are deductible, so every taxpayer helps to pay for what it does. Congress did not want deductible money electing candidates, so it drew a hard line there. Laws are different. A charity that runs shelters knows things that lawmakers should hear, so it may speak up, as long as that stays a small part of its work.",
+          "id": "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Campaigning is about people: who should win an office. Lobbying is about laws: whether a bill should pass. A Section 501(c)(3) organization may never do the first and may do a modest amount of the second.\n\n**Why the difference?** Gifts to a charity are deductible, so every taxpayer shares the cost of what it does. Congress did not want deductible money electing candidates, so it drew a hard line there. Laws are another matter. A charity that runs shelters knows things about housing that lawmakers should hear.\n\n**Campaigns.** The ban has no minimum. It covers support and opposition, a paid advertisement and a free post. Money spent this way is also subject to an excise tax, on top of the threat to the exemption. The ban applies to the organization. Its leaders may back a candidate as private citizens, if they do not use the charity's name or money.\n\n**Lobbying.** The test is one of proportion. Asking legislators to vote for a bill, or asking the public to press them, is allowed until it becomes a substantial part of the charity's activities. Then the exemption is at risk here too.\n\nOther exempt organizations have more freedom. A social welfare group may lobby without limit, and it may do some campaigning, but gifts to it are generally not deductible.\n\nOn the exam, first ask whether the target is a candidate or a bill. A small amount is a defense only for the bill.",
           "followups": [
-            "What happens if lobbying becomes substantial?",
-            "Which exempt organizations may support candidates?",
-            "Which organizations can lobby without limit?"
+            "How is political spending by a union taxed?",
+            "What is a Section 527 organization?",
+            "Can unrelated business income end a charity's exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-example.v1",
+          "id": "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Literacy Fund is a public charity with a $2,000,000 budget. It spends $10,000 asking state legislators to pass a bill that would fund school libraries. That is lobbying, and it is a tiny part of what the charity does, so it is allowed.\n\nThe same month, its director posts on the charity's website: \"Vote for Riley, a true friend of libraries.\" It cost nothing and took one minute, but it supports a candidate in the charity's name. That is campaign activity, which is prohibited in any amount, and the charity's exemption is at risk.",
+          "text": "Cub Literacy Fund is a public charity with a $2,000,000 budget. In one month it does two things.\n\n1. **A bill.** It spends $10,000 asking state legislators to pass a law that would fund school libraries. The target is legislation, so this is lobbying. It is $10,000 ÷ $2,000,000 = 0.5% of the budget, nowhere near a substantial part of its activities. It is **allowed**.\n2. **A candidate.** Its director posts on the charity's website: \"Vote for Riley, a true friend of libraries.\" It cost nothing and took a minute. But it supports a candidate in the charity's name, and the size of the act does not matter. It is **prohibited**, and the exemption is at risk.\n\nThe expensive act is the legal one.\n\n**Change one fact.** The website says instead: \"Call your senator and ask for a yes vote on the library bill.\" No one is being elected, so this is lobbying again. It is allowed, as long as all of the fund's lobbying together stays insubstantial.",
           "followups": [
-            "What if the post had criticized a candidate instead?",
-            "What if lobbying took half of its budget?",
-            "Is there also a tax on political spending?"
+            "What if the post had criticized Riley instead?",
+            "What if lobbying took half of the fund's budget?",
+            "Could a social welfare group have posted the endorsement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-matters.v2",
           "preset": "card-matters",
-          "text": "One enthusiastic person can do lasting harm here. An endorsement in a newsletter can cost the organization its exemption, and money spent on the campaign is subject to an excise tax as well. Donors then lose their deductions, and the people the charity serves lose its programs, all for something that most of them had no part in.\n\nMixing up the two rules hurts in the other direction too. Some boards believe a charity may say nothing about legislation and stay silent on a law that affects the people they help. A limited amount of lobbying is legal.",
+          "text": "The two rules pull a charity's leaders in opposite directions, and a mistake on either side hurts the people the charity serves.\n\n**Saying too much.** Suppose Polar Housing Trust, a charity, pays $20,000 for a mailing that attacks a candidate for mayor who opposes its projects. The board thinks of it as defending the mission. It is campaign activity:\n\n- The spending is subject to an excise tax.\n- The trust can lose its exemption, which makes its income taxable.\n- New gifts are no longer deductible, so large donors go elsewhere.\n\nOne mailing can undo years of work, and most of the people who lose by it had no part in the decision.\n\n**Saying too little.** After hearing this story, the board of another charity decides never to speak about any law. The next year, the state cuts the program that pays for half of its beds, and no legislator hears from the group that knows most about it. A limited amount of lobbying would have been legal.\n\nA CPA who serves on such a board, or prepares its return, can help by separating the two questions. Is this about a person running for office? If not, how much of the charity's activity does it take?",
           "followups": [
-            "What can a Section 501(c)(4) organization do instead?",
-            "How is a Section 527 organization different?",
-            "What is the excise tax on political spending?"
+            "Which exempt organizations may lobby without limit?",
+            "Are gifts to a Section 527 organization deductible?",
+            "What else can cost a charity its exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-plain": 1,
-        "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-example": 1,
-        "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-matters": 1
+        "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-example": 2,
+        "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-matters": 2,
+        "reg-tax-exempt-organizations.campaigns-vs-lobbying.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "e57044574192",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.charity-annual-return.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Paying no income tax does not mean telling nobody what you do with the money. The annual return is how a charity opens its books to the government and the public, and the amount of detail depends on who it is.\n\nA big charity explains a lot, and a tiny one sends in little more than a postcard. A private foundation always files the fuller form made for foundations, however small it is, because one family or company usually controls it and nobody else is watching. A church is left out of the requirement altogether.",
+          "id": "reg-tax-exempt-organizations.charity-annual-return.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An exempt organization usually pays no income tax, but it still has to report. The annual return shows the government and the public where the money came from and where it went. How much it must show depends on what kind of organization it is, and then on its size.\n\n- **Public charity.** Size decides the form. A large one files the full Form 990, a smaller one the shorter Form 990-EZ, and the smallest only an electronic notice, the Form 990-N e-postcard.\n- **Private foundation.** Size does not matter. Every one files Form 990-PF, even with a few thousand dollars in the bank. One family or company usually controls it, so the law wants to see its investments, its payouts, and its dealings with insiders each year.\n- **Church.** It is excused from the annual return altogether, however large it is.\n\nSo the first question is the type, and only a public charity needs the second question about size.\n\nThe annual return is separate from the return for unrelated business income. An organization with taxable business income reports it on Form 990-T, in addition to its annual return. That includes a church, whose exemption from filing does not cover a business it runs on the side.\n\nOn the exam, a tiny foundation is a trap to watch for. The small size suggests the e-postcard, but that form is only for small public charities and other exempt groups, never for a private foundation.",
           "followups": [
-            "Which organizations count as public charities?",
-            "Which form reports unrelated business income?",
-            "Can the public read these returns?"
+            "What makes income \"unrelated business\" income?",
+            "How does an organization become a public charity?",
+            "What excise tax is reported by a private foundation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.charity-annual-return.card-example.v1",
+          "id": "reg-tax-exempt-organizations.charity-annual-return.card-example.v2",
           "preset": "card-example",
-          "text": "Three organizations, all exempt under Section 501(c)(3):\n\n- **Panda Family Foundation** has $60,000 of investments and no staff. It files Form 990-PF, because every private foundation does.\n- **Polar Trail Volunteers**, a public charity, collects $8,000 a year from hikers. It files the Form 990-N e-postcard.\n- **A church** with a $3,000,000 budget files no annual return.\n\nSo size alone does not decide. The largest of the three files nothing, and a tiny foundation files a longer form than an equally small charity.",
+          "text": "Four organizations are exempt under Section 501(c)(3). Sort each by type first, then by size.\n\n1. **Panda Family Foundation** has $60,000 of investments and no staff. It is a private foundation, so it files **Form 990-PF**.\n2. **Polar Trail Volunteers**, a public charity, collects $8,000 a year from hikers. It is among the smallest, so it files the **Form 990-N** e-postcard.\n3. **Bruin Medical Center**, a public charity hospital with $90,000,000 of revenue, files the full **Form 990**.\n4. **A church** with a $3,000,000 budget files **no annual return**.\n\nSize alone would give the wrong order. The second-largest of the four files nothing, and one of the smallest files a long form.\n\n**Change one fact.** Polar Trail Volunteers gets all of its money from one founder and cannot show that it is a public charity. It is then a private foundation, and its $8,000 a year goes on Form 990-PF instead of a postcard.",
           "followups": [
-            "What if Polar Trail became a private foundation?",
             "What if the church ran an unrelated business?",
-            "Are gifts to all three deductible?"
+            "Are gifts to all four deductible?",
+            "What other rules would Polar Trail face as a foundation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.charity-annual-return.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.charity-annual-return.card-matters.v2",
           "preset": "card-matters",
-          "text": "The volunteers who run small charities often reason that no tax is due, so nothing has to be filed. An organization that is required to file and does not do so for three years in a row loses its exemption automatically. It then has to apply again, and gifts made in the meantime may not be deductible, which upsets the donors who trusted it.\n\nThe returns are also public. Donors and grantmakers read them to see how much goes to programs and what the leaders are paid, so a late or careless return can cost a charity money even when the IRS never writes.",
+          "text": "Donors and the public support a charity without owning any part of it, so they have no right to demand its books. The annual return fills that gap. It is open to the public, and grantmakers read it to see how much goes to programs and what the leaders are paid.\n\nThe people most likely to miss it are volunteers, who reason that no tax is due, so nothing has to be filed. Suppose Kodiak Youth Chess, a small public charity, owes only the yearly e-postcard and never sends it. After three years in a row with no filing, its exemption is revoked automatically. No one at the IRS has to decide anything.\n\nThe harm spreads from there:\n\n- The club has to apply for exemption again and pay a fee.\n- Until it is restored, its income may be taxable.\n- A donor who gives $10,000 in the meantime may lose the deduction.\n\nAll of this comes from skipping a notice that takes a few minutes. The same reasoning fails for a small family foundation, whose return is much longer. A preparer who takes on an exempt client should ask first what was filed in each of the last three years.",
           "followups": [
-            "What is unrelated business taxable income?",
-            "Do private foundations owe tax with their return?",
-            "What else can cost a charity its exemption?"
+            "Which form does a private foundation file?",
+            "Is a church ever required to report business income?",
+            "Which other missteps can end an exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.charity-annual-return.card-plain": 1,
-        "reg-tax-exempt-organizations.charity-annual-return.card-example": 1,
-        "reg-tax-exempt-organizations.charity-annual-return.card-matters": 1
+        "reg-tax-exempt-organizations.charity-annual-return.card-example": 2,
+        "reg-tax-exempt-organizations.charity-annual-return.card-matters": 2,
+        "reg-tax-exempt-organizations.charity-annual-return.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "e6f95d6d0715",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A charity is allowed to run a business on the side. It just pays tax on the profit, as any other business would. The exemption covers its mission, not everything it does to raise money.\n\nThe side business becomes a threat only when it takes over. If most of what the organization does is run the business, and the charitable work is an afterthought, it is hard to say that it still exists for charity. Paying the tax does not cure that problem, because the question is then what kind of organization it is.",
+          "id": "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two separate questions apply to a charity's side business. The first is whether the income is taxed. The second is whether the charity is still a charity.\n\n**Is the income taxed?** It is unrelated business taxable income if all three conditions hold:\n\n- It comes from a trade or business.\n- The organization carries it on regularly. A once-a-year bake sale does not meet this test.\n- The activity is not substantially related to the exempt purpose. What counts is the activity itself, not how the profit is spent. Using the money for the mission does not make the business related.\n\nThe tax is at the corporate rate, or at trust rates if the organization is a trust, and it is reported on Form 990-T.\n\n**Is the exemption at risk?** Only if the business grows so large that the organization is no longer operated primarily for its exempt purpose. Then paying the tax does not help, because the problem is what the organization has become, not what it owes.\n\nSo the usual result is an ordinary one: the charity pays tax on the profit and carries on. Compare this with campaign activity, where a single act can end the exemption.\n\nOn the exam, two wrong choices appear again and again. One says that any unrelated business ends the exemption. The other says that the income is exempt because it supports charity. The correct choice usually sits between them.",
           "followups": [
-            "What makes a business unrelated?",
-            "Which form reports the tax?",
-            "Does it help that the profit funds the charity?"
+            "Do private foundations also owe tax on unrelated income?",
+            "How strict is the limit on lobbying?",
+            "Does a church report unrelated business income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-example.v1",
+          "id": "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Animal Shelter is a public charity with $2,000,000 of donations a year. It also owns a parking lot that it runs every day for the public, which brings in $40,000 of profit.\n\nParking has nothing to do with sheltering animals, and the shelter runs it regularly, so the income is taxed at the corporate rate and reported on Form 990-T. The exemption is safe, because the shelter is still plainly run for animals.\n\nIf the lot grew into a chain of garages that took up most of the shelter's staff and money, while it housed a dozen cats, the exemption itself would be in question.",
+          "text": "Kodiak Animal Shelter is a public charity with $2,000,000 of donations a year. It also owns a parking lot that it runs every day for the public, which earns a profit of $40,000.\n\n1. **Is it a business?** Yes. It sells parking to the public.\n2. **Is it regular?** Yes. It is open every day.\n3. **Is it related?** No. Parking cars does nothing to protect animals, even though the profit buys cat food.\n4. **Result.** The $40,000 is **taxed** at the corporate rate and reported on Form 990-T.\n5. **Exemption.** The lot is a small part of what the shelter does. It is still plainly run for animals, so the exemption is safe.\n\n**Change one fact.** The lot grows into a chain of garages that takes up most of the shelter's staff and money, while the shelter houses a dozen cats. The profit is taxed as before, but now the organization is no longer operated primarily for animals. The exemption itself is in question.",
           "followups": [
-            "Would selling donated pet supplies be related?",
             "What if the parking lot were open one day a year?",
-            "Does it matter that profits pay for cat food?"
+            "Would fees for adopting an animal be unrelated income?",
+            "Are donations to the shelter still deductible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-matters.v2",
           "preset": "card-matters",
-          "text": "The tax is partly about fairness. A commercial garage next door pays income tax, and a charity that did not could undercut it. A charity that never reports the income ends up paying back taxes, interest, and penalties out of money that donors gave for something else.\n\nThe second half of the rule matters to cautious boards. Some turn down a useful source of income because they think any unrelated business would end the exemption. It would not. The cost is the tax on the profit, and what is left after tax can still support the mission.",
+          "text": "The tax keeps competition fair. If a charity could run a garage, a print shop, or a gym free of tax, it could charge less than the business next door, which pays tax on the same profit. The limit on size protects the public: an organization that is really a business should not collect deductible gifts.\n\nBoards go wrong in both directions.\n\n**Not reporting.** Suppose Grizzly Arts Center, a charity, rents its hall for weddings with full catering almost every weekend and earns $70,000 a year. Its treasurer believes that \"we are exempt\" covers everything. Four years later an examination finds the income. The center owes tax on four years of profit, plus penalties and interest, and it pays them with money that donors gave for art classes.\n\n**Refusing the income.** Another board hears about this and turns down a similar offer, believing that any unrelated business would end its exemption. At a 21% rate, $70,000 of profit would leave roughly $55,000 for its programs. The board gives that up to avoid a risk that did not exist at this size.\n\nThe right advice to both is the same: take the income, report it, and watch the proportion.",
           "followups": [
-            "What counts as regularly carried on?",
-            "How large is too large for a side business?",
-            "Do private foundations follow the same rule?"
+            "Which form reports unrelated business income?",
+            "What if the weddings became the center's main activity?",
+            "What else can put a charity's exemption at risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-plain": 1,
-        "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-example": 1,
-        "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-matters": 1
+        "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-example": 2,
+        "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-matters": 2,
+        "reg-tax-exempt-organizations.unrelated-business-and-exemption.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "90a129882c38",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.default-charity-status.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Every charity is one of two kinds, and the law starts by assuming the stricter one. Until an organization shows otherwise, it is treated as if a few people pay for it and control it, which calls for closer supervision.\n\nTo get out, it has to show one of two things: that the public or the government broadly supports it, or that it is the kind of organization that directly does charitable work, such as a church, school, or hospital. The burden is on the organization, not on the IRS.",
+          "id": "reg-tax-exempt-organizations.default-charity-status.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every Section 501(c)(3) organization is one of two kinds, and the law starts by assuming the stricter one. Until an organization shows otherwise, it is treated as a private foundation, as if a few people pay for it and control it.\n\nThe default makes sense when you think about who is watching. An organization with wide support answers to its supporters. One with a single source of money may answer to nobody, so the Code supervises it with excise taxes and payout rules. The IRS cannot know which kind a new organization is, so the organization has to show it.\n\nIt can show public charity status in either of two ways:\n\n- **By its support.** A substantial part of its money comes from the general public or from the government.\n- **By what it is.** Churches, schools, hospitals, and medical research organizations qualify because of their work, even if a few donors provide most of the money.\n\nThe default is not a penalty, and it does not affect the exemption. A private foundation is still a Section 501(c)(3) organization: it is exempt, and gifts to it are deductible. What changes is the set of rules around it and the size of the deduction its donors may take.\n\nOn the exam, watch for choices that say a new charity is \"presumed public,\" or that treat private foundation status as something an organization has to apply for. Both turn the rule around.",
           "followups": [
-            "What counts as broad public support?",
-            "What rules come with foundation status?",
-            "Do donors get different limits for each kind?"
+            "What excise tax does a private foundation pay?",
+            "Is a private operating foundation a public charity?",
+            "How are gifts to each kind limited?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.default-charity-status.card-example.v1",
+          "id": "reg-tax-exempt-organizations.default-charity-status.card-example.v2",
           "preset": "card-example",
-          "text": "Dana starts a nonprofit that cleans up rivers, and it qualifies under Section 501(c)(3).\n\n**Version 1:** it raises small gifts from several hundred families and wins a grant from the city. It can show broad support, so it is a public charity.\n\n**Version 2:** Dana pays for everything, and the nonprofit cannot show any other ground for public charity status. It is a private foundation, although the rivers get just as clean.\n\nNothing about the mission changed between the two versions. The difference is who stands behind the money, and whether the organization can prove it.",
+          "text": "Dana starts a nonprofit that cleans up rivers, and it qualifies under Section 501(c)(3). Its status depends on what it can show.\n\n**Version 1.** It raises small gifts from several hundred families and wins a grant from the city.\n\n1. Is it a school, church, hospital, or the like? No.\n2. Does a substantial part of its support come from the public or the government? Yes, and it has the records to prove it.\n3. It is a **public charity**.\n\n**Version 2.** Dana pays for everything.\n\n1. The first answer is still no.\n2. All of the support comes from one person, so the second answer is no too.\n3. With nothing to show, the default applies. It is a **private foundation**, although the rivers get just as clean.\n\n**Change one fact.** In Version 2, Dana's organization is a school of river ecology with regular classes, teachers, and students. A school is a public charity because of what it does, so Dana's being the main donor no longer decides the matter.",
           "followups": [
             "What if Dana's foundation runs the cleanups itself?",
             "Could Dana use a donor-advised fund instead?",
             "Which annual return does each version file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.default-charity-status.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.default-charity-status.card-matters.v2",
           "preset": "card-matters",
-          "text": "A group that does nothing to establish its status gets the harder set of rules: a tax on its investment income, required yearly payouts, a ban on most dealings with insiders, and Form 990-PF every year.\n\nIts donors feel it too. Suppose someone with AGI of $200,000 gives $100,000 in cash. To a public charity, the limit is 60% of AGI, or $120,000, so the whole gift fits. To a grantmaking private foundation, the limit is 30%, or $60,000, so $40,000 has to be carried to later years. A large donor may well give elsewhere.",
+          "text": "The default puts the burden where the facts are. The organization knows who supports it, and the IRS does not. The price is that a group which does nothing about its status lands under the harder rules without having chosen them.\n\nFollow the money when that happens. Polar Youth Theater is new, has three hundred small donors, and could have shown broad support, but no one on its board took care of it. It is treated as a private foundation. It now owes an excise tax on its investment income, must pay out a minimum each year, and files Form 990-PF.\n\nThen a supporter with AGI of $200,000 offers $100,000 in cash.\n\n- **To a public charity:** the limit is 60% of AGI, or $120,000, so the whole gift fits (before the small floor that applies to all itemized gifts).\n- **To a grantmaking private foundation:** the limit is 30%, or $60,000, so $40,000 has to wait for later years.\n\nThe supporter's adviser suggests another theater with public charity status. Polar loses a gift worth more than all of its ticket sales because nobody showed what its records would have proved.",
           "followups": [
-            "How long can excess gifts be carried forward?",
-            "Which organizations are public charities automatically?",
-            "What is the tax rate on investment income?"
+            "For how many years can the excess gift be carried forward?",
+            "What rate does the investment income tax use?",
+            "Which organizations qualify because of what they do?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.default-charity-status.card-plain": 1,
-        "reg-tax-exempt-organizations.default-charity-status.card-example": 1,
-        "reg-tax-exempt-organizations.default-charity-status.card-matters": 1
+        "reg-tax-exempt-organizations.default-charity-status.card-example": 2,
+        "reg-tax-exempt-organizations.default-charity-status.card-matters": 2,
+        "reg-tax-exempt-organizations.default-charity-status.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "e846821d8494",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask two questions: who pays for it, and what does it do? A public charity gets its money from many people or from the government, or it does hands-on work, like a hospital or a school. A private foundation usually gets its money from one family or company and passes it on to other groups.\n\nMany donors mean many watchful eyes, because an organization that wastes money will lose its supporters. A foundation answers to almost nobody outside the family, so the law steps in with tighter rules.",
+          "id": "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions separate the kinds: who pays for it, and what does it do?\n\n| | Public charity | Private foundation |\n|---|---|---|\n| Money comes from | Many people, or the government | One person, family, or company |\n| Main activity | Its own charitable work | Grants to other organizations |\n| Who watches it | Its supporters | The tax law |\n\nThe last row explains the rest. Many donors mean many eyes, and an organization that wastes money loses its support. A foundation answers to almost nobody outside the family, so the Code adds a tax on investment income, a required payout, and strict limits on dealing with insiders. Its donors also face lower deduction limits.\n\nA public charity needs only one of its two grounds. A hospital with one large donor is still a public charity because of what it does. A fund that only makes grants can be one because of its broad support, as a community foundation is.\n\nNeither the name nor the cause decides anything. An organization called a \"foundation\" may be a public charity, and two organizations that fight the same disease may be of different kinds.\n\nOne type sits between them. A private operating foundation has a single source of money but runs its own programs. It is still a private foundation, yet its donors get the public charity limits.\n\nOn the exam, look past the mission and find the source of support and the main activity.",
           "followups": [
-            "Which of the two is the default?",
+            "Which kind is the default for a new organization?",
             "Where does a donor-advised fund fit?",
-            "Can a private foundation run its own programs?"
+            "What share of its income must an operating foundation spend?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-example.v1",
+          "id": "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-example.v2",
           "preset": "card-example",
-          "text": "**Koala Food Bank** gets small gifts from 4,000 households and a grant from the state, and hands out groceries. It is a public charity.\n\n**The Mira Family Foundation** got one gift of $5,000,000 from Mira and invests it. Each year it writes checks to food banks, Koala among them. It is a private foundation.\n\nBoth are Section 501(c)(3) organizations, and both fight hunger. But only the foundation pays an excise tax on its investment income and must pay out a minimum each year, and people who give to it face lower deduction limits.",
+          "text": "Two organizations fight hunger in the same city.\n\n**Koala Food Bank** gets small gifts from 4,000 households and a grant from the state, and it hands out groceries.\n\n1. Who pays? The public and the government.\n2. What does it do? It feeds people directly.\n3. It is a **public charity**.\n\n**The Mira Family Foundation** got one gift of $5,000,000 from Mira and invests it. Each year it writes checks to food banks, Koala among them.\n\n1. Who pays? One person.\n2. What does it do? It makes grants.\n3. It is a **private foundation**.\n\nBoth are exempt under Section 501(c)(3), and gifts to both are deductible, within different limits.\n\n**Change one fact.** Mira's foundation stops making grants and spends nearly all of its income running its own soup kitchens. It may then be a private operating foundation. Mira is still the only source of money, so it stays private, but gifts to it follow the public charity limits.",
           "followups": [
-            "What if thousands of people also gave to the foundation?",
-            "How much must the foundation pay out?",
-            "Would a corporate foundation be treated the same?"
+            "How much must Mira's foundation pay out each year?",
+            "Would a company's foundation be treated the same way?",
+            "What if thousands of people also gave to the foundation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a donor, choosing the recipient can change the deduction by a lot. Say someone gives land with a basis of $25,000 and a fair value of $90,000, held for ten years. Given to a public charity, it is generally deductible at $90,000, within the AGI limit. Given to a grantmaking private foundation, it is generally deductible at only $25,000. A donor who asks afterward cannot take the land back.\n\nThe founders have a choice to make as well. A foundation keeps the family in charge, and the family pays for that control with excise taxes, required payouts, and extra filing.",
+          "text": "The kind of recipient can change a donor's deduction by a large amount, and it is usually too late to ask after the gift is made.\n\nSuppose Terry has held land for ten years, with a basis of $25,000 and a fair value of $90,000, and wants to use it to support local schools. Terry has two choices:\n\n- **A public charity:** the deduction is generally the $90,000 value, up to 30% of AGI in a year.\n- **A grantmaking private foundation:** the deduction is generally only the $25,000 basis, and the yearly limit is lower.\n\nTerry gives the land to a cousin's family foundation because the people are familiar, and reports $90,000. The deduction is overstated by $90,000 - $25,000 = $65,000. In a 32% bracket, that is $20,800 of tax to pay back with interest. Terry cannot take the land back and give it to someone else.\n\nThe choice matters to founders as well. A family that wants to stay in charge can have a foundation, but it pays for that control every year with excise tax, required payouts, and a longer return. Many families that choose one for the name would be better served by a gift to an existing charity.",
           "followups": [
-            "What are the AGI limits for each kind?",
             "Does publicly traded stock follow the same rule?",
-            "What is self-dealing?"
+            "What are the limits for cash gifts to each kind?",
+            "How long can Terry carry an unused deduction forward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-plain": 1,
-        "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-example": 1,
-        "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-matters": 1
+        "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-example": 2,
+        "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-matters": 2,
+        "reg-tax-exempt-organizations.public-charity-vs-private-foundation.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "687dc36b2817",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.foundation-restrictions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Picture a family that puts money in its own foundation and takes a tax deduction. It still controls that money. Without rules, it could leave the money invested forever, or use it for the family's own benefit.\n\nEach rule answers part of that. The required payout pushes money out to charity every year. The self-dealing rules keep the family from buying, selling, renting, or borrowing with its own foundation. The tax takes a small slice of investment income. A public charity has thousands of supporters keeping an eye on it, so it is spared all three.",
+          "id": "reg-tax-exempt-organizations.foundation-restrictions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A family can put money in its own foundation, take a deduction, and still control the money. Each rule closes off one way of abusing that position.\n\n1. **Tax on net investment income.** The rate is 1.39%. It is small, and it applies even when the foundation does everything right. Interest, dividends, and gains on the investments are the base, not the gifts it receives.\n2. **Minimum distribution.** About 5% of the value of investment assets must go to charitable purposes each year. Without it, the money could sit invested forever while the donor enjoyed the deduction long ago.\n3. **Self-dealing.** Most transactions with disqualified persons are banned: sales, leases, and loans between the foundation and its substantial contributors, managers, or their families. A fair price is no defense. The rule looks at who is on the other side, not at the terms.\n\nThere are more limits of the same kind: on owning too much of a business, on risky investments, and on lobbying and political spending.\n\nA public charity escapes these because its supporters watch it. It still may not let its earnings benefit insiders, but it can do business with a board member on fair terms.\n\nA private operating foundation escapes only the second rule. It has a spending test of its own in place of the 5%, while the self-dealing rules still apply.\n\nOn the exam, a \"bargain\" sale to the foundation is a trap to watch for.",
           "followups": [
-            "What is the rate of the excise tax?",
-            "Who counts as a disqualified person?",
-            "Do operating foundations escape any of these?"
+            "Which form does a private foundation file each year?",
+            "How low are the deduction limits for its donors?",
+            "What spending test does an operating foundation meet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.foundation-restrictions.card-example.v1",
+          "id": "reg-tax-exempt-organizations.foundation-restrictions.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Family Foundation makes grants to schools. It holds $2,000,000 of investments and earns $80,000 of net investment income in Year 1.\n\n- It pays an excise tax of 1.39% × $80,000 = $1,112.\n- It must pay out about 5% × $2,000,000 = $100,000 for charitable purposes.\n- It would like to rent an office from its founder at a fair rent. It may not: a lease between the foundation and a substantial contributor is self-dealing, even on fair terms.\n\nA public charity with the same investments would owe no such tax and have no required payout.",
+          "text": "Panda Family Foundation makes grants to schools. It holds $2,000,000 of investments and earns $80,000 of net investment income in Year 1. It also wants to rent an office from its founder at the market rate.\n\n1. **Excise tax.** 1.39% × $80,000 = **$1,112**.\n2. **Minimum distribution.** About 5% × $2,000,000 = **$100,000** must go to charitable purposes. This is more than the $80,000 it earned, so it has to use some of its principal.\n3. **The office.** The founder is a substantial contributor. A lease from the founder for rent is self-dealing, so the foundation **may not** sign it, although the rent is fair.\n\n**Change one fact.** Panda is a public charity with the same investments. It owes no excise tax on the $80,000 and has no required payout. It may rent the founder's office at a fair rent. The limit that remains is the ban on private benefit, so an inflated rent would still be a problem.",
           "followups": [
-            "Would an operating foundation have the same payout rule?",
-            "May it own most of a business?",
-            "What happens if it pays out too little?"
+            "What if Panda ran its own school instead of making grants?",
+            "May the foundation make a loan to the founder?",
+            "May Panda own most of the founder's company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.foundation-restrictions.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.foundation-restrictions.card-matters.v2",
           "preset": "card-matters",
-          "text": "A donor to a foundation gets the deduction now. Without the payout rule, the charities it was meant for could wait forever, and the public would have paid for a family investment account.\n\nFamilies are most often caught by self-dealing, because fairness is no defense. A founder who sells the foundation a building below market value, meaning to be generous, has still broken the rule and owes a tax personally. People who set up a foundation because it sounds prestigious should hear about this first, since a donor-advised fund at a public charity avoids all three rules in exchange for less control.",
+          "text": "A donor to a family foundation gets the deduction now, while charities may see the money years later. These rules make sure that they do see it, and that the family does not use it in the meantime.\n\nSelf-dealing catches generous people as often as greedy ones. Suppose Morgan set up a foundation and later sells it a building for $400,000, when the building is worth $500,000. Morgan thinks of the sale as a $100,000 gift. It is still a sale by a substantial contributor to the foundation:\n\n- Morgan personally owes an excise tax on the transaction.\n- The sale has to be undone, which costs time and legal fees.\n- The program that was moving into the building loses its home.\n\nIf Morgan had given the building outright, or sold it to a public charity on the same terms, there would have been no problem.\n\nA person thinking about a foundation should hear this before creating one. A donor-advised fund at a public charity avoids the investment tax and the payout rule and leaves no foundation to manage. The price is control, since the donor may only advise on the grants.",
           "followups": [
-            "What other foundation excise taxes are there?",
-            "How are gifts to foundations limited?",
-            "What control does a donor-advised fund give?"
+            "How does a donor-advised fund work?",
+            "What other excise taxes can a foundation face?",
+            "What is the AGI limit for cash gifts to a foundation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.foundation-restrictions.card-plain": 1,
-        "reg-tax-exempt-organizations.foundation-restrictions.card-example": 1,
-        "reg-tax-exempt-organizations.foundation-restrictions.card-matters": 1
+        "reg-tax-exempt-organizations.foundation-restrictions.card-example": 2,
+        "reg-tax-exempt-organizations.foundation-restrictions.card-matters": 2,
+        "reg-tax-exempt-organizations.foundation-restrictions.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "85748965d756",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A gift is complete when the money has left your hands for good, not when it reaches its last stop. Money put into a donor-advised fund belongs at once to the sponsoring charity. The donor cannot take it back or spend it, so the deduction comes in that year.\n\nAfter that, the donor can only make suggestions: \"please send some to the food bank\". The sponsor usually agrees, but it does not have to. When a grant goes out in a later year, the charity is giving away its own money, so the donor has nothing more to deduct.",
+          "id": "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A gift is complete when the donor gives up the money for good, not when it reaches the last charity in the chain. Money put into a donor-advised fund belongs at once to the sponsoring organization, usually a community foundation or a charity set up by a financial firm. The donor cannot take it back or spend it, so the deduction comes in that year.\n\n**What the donor keeps.** Only the right to give advice on which charities get grants and when. The sponsor usually follows it but does not have to. If the donor could *direct* the grants, it would be hard to say that the money had been given away.\n\n**Which limit applies.** The sponsor is a public charity, so cash is deductible up to 60% of AGI, compared with 30% for a grantmaking private foundation.\n\n**Who gets the deduction.** Among individuals, only someone who itemizes. The separate deduction for people who take the standard deduction does not cover gifts to these funds.\n\n**What happens at each grant.** Nothing, for the donor. The sponsor is giving away its own money, so a second deduction would count one gift twice.\n\nA donor-advised fund is often compared with a private foundation. Both let the donor give now and choose the charities later. The foundation gives real control, at the price of excise taxes, required payouts, and lower limits.\n\nOn the exam, the later grant dates and amounts are there to distract you. Find the date the money went to the sponsor.",
           "followups": [
-            "Who runs donor-advised funds?",
-            "What if the donor takes the standard deduction?",
-            "How does this compare with a private foundation?"
+            "What makes the sponsor a public charity?",
+            "What rules come with a private foundation instead?",
+            "How is a gift of appreciated property treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-example.v1",
+          "id": "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-example.v2",
           "preset": "card-example",
-          "text": "Alex itemizes and has AGI of $300,000 in Year 1. In December of Year 1, Alex gives $60,000 of cash to a donor-advised fund at a community foundation. On Alex's advice, the fund grants $20,000 to a school in Year 2 and $40,000 to a clinic in Year 3.\n\nAlex's deduction belongs to Year 1. The gift is well within the limit of 60% × $300,000 = $180,000. After the floor of 0.5% of AGI, or $1,500, Alex deducts $60,000 - $1,500 = **$58,500**.\n\nThe grants in Years 2 and 3 give Alex no further deduction.",
+          "text": "Alex itemizes and has AGI of $300,000 in Year 1. In December of Year 1, Alex gives $60,000 of cash to a donor-advised fund at a community foundation. On Alex's advice, the fund grants $20,000 to a school in Year 2 and $40,000 to a clinic in Year 3.\n\n1. **Year of the deduction.** The gift was complete in December, so it is Year 1.\n2. **AGI limit.** 60% × $300,000 = $180,000. The $60,000 is well within it.\n3. **Floor.** Starting in 2026, itemized gifts are reduced by 0.5% of AGI: 0.5% × $300,000 = $1,500.\n4. **Deduction.** $60,000 - $1,500 = **$58,500** in Year 1.\n5. **Years 2 and 3.** The grants give Alex nothing more.\n\n**Change one fact.** Alex takes the standard deduction in Year 1. The gift to the fund then gives no deduction at all. Waiting does not help, because the grants in Years 2 and 3 are not Alex's gifts, even if Alex itemizes by then.",
           "followups": [
-            "What if Alex gave appreciated stock instead?",
-            "What if the community foundation refused a grant?",
-            "What if the gift had been to Alex's own foundation?"
+            "What if the gift had been to Alex's own foundation?",
+            "What if the community foundation refused one of the grants?",
+            "What if Alex's AGI were only $80,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-matters.v2",
           "preset": "card-matters",
-          "text": "The timing lets a donor match a large deduction to a large income. Someone who sells a business in Year 1 can give that December, deduct the gift against the high income, and take years to decide which charities should benefit.\n\nTwo mistakes cost money. A donor who also deducts the later grants has claimed the same gift twice, and will repay the tax with interest. A donor who takes the standard deduction gets nothing at all for a gift to one of these funds. The price of the arrangement is control: the money cannot come back, even if the donor's own finances turn.",
+          "text": "Separating the gift from the grants lets a donor match a large deduction to a high-income year and then take time to choose the charities. The rule on timing is what makes that work, and misreading it wastes the benefit.\n\nSuppose Terry sells a business in Year 1 and is in the 35% bracket that year, then drops to 22%. Terry gives $60,000 to a donor-advised fund in December of Year 1. (Leave out the small floor on itemized gifts.)\n\n- **Deducted in Year 1:** 35% × $60,000 = $21,000 saved.\n- **Deducted as grants go out in Years 2 and 3:** 22% × $60,000 = $13,200 claimed.\n\nThe second return is wrong, not just worse. No gift was made in Years 2 and 3, so the IRS can disallow both deductions and charge interest. Terry then has to amend Year 1 to get the deduction that belonged there, and that is possible only while the year is still open.\n\nA donor should understand the other side of the bargain too. The money is gone. If Terry's finances turn in Year 3, the sponsor cannot return any of it, even though most of the grants have not been made.",
           "followups": [
-            "What AGI limits apply to the gift?",
-            "Can unused deductions be carried forward?",
-            "Why does the sponsor count as a public charity?"
+            "How long can gifts above the AGI limit be carried forward?",
+            "Would a private foundation give Terry the same limit?",
+            "Who legally decides where the grants go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-plain": 1,
-        "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-example": 1,
-        "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-matters": 1
+        "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-example": 2,
+        "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-matters": 2,
+        "reg-tax-exempt-organizations.donor-advised-fund-deduction.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "2f9ba3a0d3b3",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.private-operating-foundation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Most private foundations write checks and let others do the work. This kind does the work itself: a family pays for a museum or a library, and the foundation runs it.\n\nIt is still private, because one source usually funds it. But the money can be seen at work, so the law relaxes. The rule that forces ordinary foundations to pay out a minimum is replaced by a test of its own: nearly all of its income has to go into its programs. In return, its donors are treated as well as donors to a public charity.",
+          "id": "reg-tax-exempt-organizations.private-operating-foundation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most private foundations write checks and let others do the work. An operating foundation does the work itself: a family pays for a museum, a library, or a research center, and the foundation runs it. The law treats it as something between a grantmaking foundation and a public charity.\n\n**What it must do.** It has to spend 85% of the smaller of two figures directly on its own programs. One is its adjusted net income. The other is its minimum investment return, a set percentage of the value of its investments. Using the smaller one means that a foundation with a poor year is not asked to spend income it did not earn. It must also meet one of three other tests, based on its assets, endowment, or support.\n\n**What it gains.**\n\n- The ordinary minimum distribution rule does not apply, because the 85% test takes its place.\n- Cash gifts to it are deductible up to 60% of AGI.\n- Long-term capital gain property is deductible at fair value, up to 30% of AGI, rather than at basis.\n\n**What stays the same.** It is still a private foundation, because one source usually funds it. It files Form 990-PF, pays the tax on net investment income, and must follow the self-dealing rules.\n\nOn the exam, two shortcuts fail. \"It runs programs, so it is a public charity\" is wrong about its status. \"It is a private foundation, so the 30% cash limit applies\" is wrong about its donors.",
           "followups": [
-            "What are the other tests it must meet?",
-            "Do the self-dealing rules still apply?",
-            "Is it still a private foundation for filing purposes?"
+            "What limits apply to gifts to a grantmaking foundation?",
+            "Which transactions count as self-dealing?",
+            "What makes a museum a public charity instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.private-operating-foundation.card-example.v1",
+          "id": "reg-tax-exempt-organizations.private-operating-foundation.card-example.v2",
           "preset": "card-example",
-          "text": "Kai pays for the Grizzly Rail Museum, a private foundation that runs a museum open to the public. In Year 1 its adjusted net income is $400,000, and its minimum investment return is $500,000.\n\nThe test uses the smaller figure: 85% × $400,000 = $340,000. The museum spends $360,000 on staff, exhibits, and upkeep, so it passes the spending test. (It must also meet one of three tests based on its assets, endowment, or support.)\n\nIf it had sent most of that $360,000 to other museums as grants, it would look like an ordinary grantmaking foundation instead.",
+          "text": "Kai pays for the Grizzly Rail Museum, a private foundation that runs a museum open to the public. In Year 1 its adjusted net income is $400,000, and its minimum investment return is $500,000. It spends $360,000 on staff, exhibits, and upkeep.\n\n1. **Choose the base.** The smaller figure is $400,000.\n2. **Find the required spending.** 85% × $400,000 = $340,000.\n3. **Compare.** The museum spent $360,000 directly on its own program, so it **passes** the spending test.\n4. **Check the rest.** It must also meet one of the three tests based on assets, endowment, or support.\n\nIf it does, it is a private operating foundation for Year 1.\n\n**Change one fact.** Of the $360,000, the museum sends $100,000 to other museums as grants. Only $260,000 is spent on its own program, which is less than $340,000. It fails the test, although the total is the same and all of it went to charity.",
           "followups": [
             "What if the minimum investment return were $300,000?",
             "How would a gift of land to the museum be deducted?",
             "Does the museum pay tax on its investment income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.private-operating-foundation.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.private-operating-foundation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Donors gain the most. Someone with AGI of $500,000 who gives $250,000 in cash can fit all of it under the 60% limit, which is $300,000. Given to a grantmaking foundation, the limit is 30%, or $150,000, and $100,000 would have to wait for later years. Land and other appreciated property fare better too, since they can be deducted at fair value rather than at basis.\n\nThe status has to be earned with spending. A museum that lets its programs shrink while its investments grow can fail the 85% test, and donors who relied on the better limits will find that new gifts no longer get them.",
+          "text": "A family that builds a museum gives the public something it can visit and use. The law rewards that with better treatment for donors, and it takes the treatment away if the work stops.\n\nSuppose Avery has AGI of $500,000 and gives $250,000 in cash to a foundation that has long run a public garden. (Leave out the small floor on itemized gifts.)\n\n- **If it is an operating foundation,** the limit is 60% × $500,000 = $300,000, and Avery deducts all $250,000 this year.\n- **If it is not,** the limit is 30% × $500,000 = $150,000. The other $100,000 has to wait for later years.\n\nNow suppose the garden's trustees have let its programs shrink and spend most of the income on grants to friends' charities. It fails the 85% test, but its brochure still says \"operating foundation.\" Avery deducts $100,000 too much this year. In a 35% bracket, that is $35,000 of tax due sooner than planned, with interest.\n\nThe foundation is hurt as well. Without the operating status, the ordinary minimum distribution rule applies, and large donors start asking why their advisers no longer recommend it.",
           "followups": [
-            "Which foundation rules still apply to it?",
-            "How is a public charity museum different?",
-            "What replaces the minimum distribution rule?"
+            "How long does the $100,000 carry forward?",
+            "Would a gift of land be affected even more?",
+            "Which other tests must an operating foundation meet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.private-operating-foundation.card-plain": 1,
-        "reg-tax-exempt-organizations.private-operating-foundation.card-example": 1,
-        "reg-tax-exempt-organizations.private-operating-foundation.card-matters": 1
+        "reg-tax-exempt-organizations.private-operating-foundation.card-example": 2,
+        "reg-tax-exempt-organizations.private-operating-foundation.card-matters": 2,
+        "reg-tax-exempt-organizations.private-operating-foundation.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "fd28e1a6fa85",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.types-of-501c-organizations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The numbers sort groups by whom they serve. A (4) serves the community at large, a (5) serves workers and farmers, a (6) serves the businesses in a trade or a town, and a (7) serves its own members' leisure.\n\nThey pay no tax on the income from doing those things, but none of them is a charity. When you pay a union, a chamber of commerce, or a golf club, you mostly support people like yourself or a point of view, so the law does not treat the payment as a charitable gift.",
+          "id": "reg-tax-exempt-organizations.types-of-501c-organizations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each number stands for the group of people the organization serves.\n\n- **(c)(4): the whole community.** A civic league works for better parks, or a group argues for cleaner water. It may lobby without limit.\n- **(c)(5): people who work or farm.** Labor unions and farm bureaus improve the conditions of their members' work.\n- **(c)(6): businesses with a common interest.** A chamber of commerce promotes a town's businesses, and a trade association promotes an industry. It serves the whole line of business, not one company.\n- **(c)(7): members' own leisure.** Country clubs and hobby clubs pool their members' money for shared enjoyment. The exemption covers income from the members.\n\nAll four are exempt from income tax on what they do for their purpose, and all four owe tax on unrelated business income. None is a charity. A payment to one of them mostly supports the payer's own interests or point of view, so it is generally not a charitable contribution.\n\n\"Not a charitable contribution\" does not always mean \"not deductible.\" Dues to a business league can be an ordinary business expense for a company that joins to help its business.\n\nOn the exam, match by the group served, not by the name. \"Association\" could be any of the four. An association of retailers is (c)(6), one of dairy farmers is (c)(5), one of neighbors improving a town is (c)(4), and one of weekend sailors is (c)(7).",
           "followups": [
-            "Can members deduct any of these payments?",
-            "Do these organizations pay tax on any income?",
-            "Which other groups can receive deductible gifts?"
+            "Which other groups can receive deductible gifts?",
+            "What part of trade association dues is not deductible?",
+            "Can these organizations support political candidates?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.types-of-501c-organizations.card-example.v1",
+          "id": "reg-tax-exempt-organizations.types-of-501c-organizations.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan owns a hardware store and pays $500 to each of four groups: the neighborhood civic league, a farm bureau, the chamber of commerce, and a tennis club. They are, in order, (4), (5), (6), and (7) organizations.\n\nNone of the $2,000 is a charitable contribution, even though all four are exempt from income tax.\n\nThe chamber dues have another route. Jordan pays them to help the store, so they are an ordinary and necessary business expense, apart from any part the chamber spends on lobbying.",
+          "text": "Jordan owns a hardware store and pays $500 to each of four groups. Find each one's type by asking whom it serves:\n\n| Payment | Serves | Type |\n|---|---|---|\n| Neighborhood civic league | The community | (c)(4) |\n| Farm bureau | Farmers | (c)(5) |\n| Chamber of commerce | Local businesses | (c)(6) |\n| Tennis club | Its members' leisure | (c)(7) |\n\n1. **Charitable contribution?** None of the $2,000 qualifies, although all four groups are exempt from income tax.\n2. **Business expense?** Jordan joined the chamber to help the store, so the $500 of chamber dues is deductible as an ordinary and necessary business expense, except for any part the chamber spends on lobbying. The tennis club is personal.\n\n**Change one fact.** The $500 to the civic league goes to the town itself instead, to repair the public playground. A town is a governmental unit, and the gift is for a public purpose. It is now a charitable contribution, even though a town is not a Section 501(c)(3) organization.",
           "followups": [
             "How much lobbying may the civic league do?",
-            "What if Jordan gave $500 to a food bank?",
-            "What income of the tennis club is taxed?"
+            "What if the chamber spent 20% of its dues on lobbying?",
+            "What income of the tennis club could be taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.types-of-501c-organizations.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.types-of-501c-organizations.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"We are a tax-exempt organization\" is one of the most misread lines on a letterhead. It describes the group's own taxes, not the donor's. Someone who gives $5,000 to a (4) advocacy group and deducts it in the 24% bracket has underpaid by $1,200, and owes it back with interest.\n\nThe mix-up can cost a business too. Dues to a trade association are deductible as a business expense. Recorded as a charitable gift, they would face limits that do not belong to them, or be disallowed as a gift to a group that is not a charity.",
+          "text": "\"We are a tax-exempt organization\" is one of the most misread lines on a letterhead. It describes the group's own taxes. It says nothing about whether the person who pays it gets a deduction.\n\nSuppose Robin gives $5,000 to an advocacy group, a (c)(4) organization, and $2,000 to a food bank. Both sent thank-you letters that say \"tax-exempt,\" and Robin deducts $7,000 of charitable gifts.\n\n- Only the $2,000 qualifies.\n- In the 24% bracket, the extra $5,000 understates the tax by 24% × $5,000 = $1,200.\n- Robin repays the $1,200 with interest when the return is examined.\n\nThe type matters to organizers too. Suppose a group of neighbors wants to press the town for safer streets. Formed as a (c)(4), it can lobby as much as it needs to, but its donors get no deduction. Its founders should know this before they promise one on a fundraising page, because the donors who relied on the promise are the ones who pay.\n\nA preparer can prevent most of this with one habit. Do not ask whether the organization is exempt. Ask which paragraph it is exempt under.",
           "followups": [
-            "Which gifts are deductible besides those to charities?",
-            "Can these groups support political candidates?",
-            "Why are veterans' organizations treated differently?"
+            "Are gifts to veterans' organizations deductible?",
+            "How does a (c)(4) differ from a political organization?",
+            "Do these groups owe tax on unrelated business income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.types-of-501c-organizations.card-plain": 1,
-        "reg-tax-exempt-organizations.types-of-501c-organizations.card-example": 1,
-        "reg-tax-exempt-organizations.types-of-501c-organizations.card-matters": 1
+        "reg-tax-exempt-organizations.types-of-501c-organizations.card-example": 2,
+        "reg-tax-exempt-organizations.types-of-501c-organizations.card-matters": 2,
+        "reg-tax-exempt-organizations.types-of-501c-organizations.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "66fd80f6273e",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It is a trade between tax breaks and freedom to speak. When donors can deduct their gifts, every taxpayer is helping to pay, so the organization has to go easy on politics. When donors get no deduction, the money is fully their own, and the group may press lawmakers as hard as it likes.\n\nA social welfare group takes the second deal. Its one condition is that its main activity has to promote the good of the community, and lobbying for laws that do so can be a large part of that.",
+          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The law offers a trade between a tax benefit for donors and freedom to press for laws.\n\n- **Section 501(c)(3) charity.** Donors deduct their gifts, so every taxpayer helps to pay for what the charity does. In exchange, its lobbying must stay an insubstantial part of its activities.\n- **Section 501(c)(4) group.** Donors get no deduction, so the money is fully their own. The group may lobby as much as it likes.\n\nBoth are exempt from income tax. The difference lies with the donors and with the freedom to speak.\n\n**The one condition.** The primary activity of a (c)(4) group must be promoting social welfare, meaning the good of the community as a whole. Lobbying for a law that serves the community counts toward that, so lobbying can even be most of what the group does. Working mainly for its members' private benefit would not count.\n\n**Candidates are different.** Supporting or opposing a candidate does not count as promoting social welfare. A (c)(4) group may do some of it, but not as its primary activity, and it can owe tax when it does. A charity may do none.\n\nOn the exam, keep three facts together for each type: lobbying, campaigning, and deductible gifts. A wrong choice usually gets two of them right. The most common one says that a (c)(4) group may lobby freely and that gifts to it are deductible, which combines the best half of each deal.",
           "followups": [
-            "May a (c)(4) group support candidates?",
-            "Can one cause have both kinds of organization?",
-            "Is a (c)(4) group exempt from income tax?"
+            "How is a (c)(4) group's campaign spending taxed?",
+            "What happens if a charity's lobbying becomes substantial?",
+            "Could a business deduct a payment to such a group?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-example.v1",
+          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Valley Rivers Alliance is a Section 501(c)(4) organization that promotes clean water for the whole region. It spends 70% of its budget urging the legislature to pass stronger water rules. It keeps its exemption, because its primary activity still promotes social welfare.\n\nAva gives it $1,000 and gets no charitable deduction.\n\nIf a Section 501(c)(3) charity spent 70% of its budget the same way, lobbying would be a substantial part of its activities, and its exemption would be at risk, though Ava's gift to a charity in good standing would be deductible.",
+          "text": "Bear Valley Rivers Alliance is a Section 501(c)(4) organization that promotes clean water for the whole region. It spends 70% of its budget urging the legislature to pass stronger water rules. Ava gives it $1,000.\n\n1. **Is the lobbying allowed?** Yes. There is no limit on the amount.\n2. **Does it still meet its condition?** Clean water benefits the whole community, so lobbying for it promotes social welfare. That remains the primary activity.\n3. **Exemption.** It is safe.\n4. **Ava's gift.** It is not a charitable contribution, so she deducts nothing.\n\n**Change one fact.** The alliance also spends $30,000, a small part of its budget, on advertisements for a candidate for governor, and it has $10,000 of net investment income. It keeps its exemption, because campaigning is not its primary activity. But the spending brings a tax: the alliance includes the lesser of the two amounts, **$10,000**, in income taxed at 21%.",
           "followups": [
-            "What if the alliance endorsed a candidate for governor?",
-            "Could a business deduct a payment to the alliance?",
-            "How much lobbying could the charity do safely?"
+            "What if a Section 501(c)(3) charity spent 70% on lobbying?",
+            "What if the alliance had no investment income?",
+            "Could Ava deduct a gift to a river cleanup charity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-matters.v2",
           "preset": "card-matters",
-          "text": "Founders have to choose before they raise the first dollar. A cause that depends on changing a law can be crippled as a charity, while one that depends on large gifts may struggle without the deduction. Many causes therefore run two organizations: a charity for education and services, and a (4) group for lobbying.\n\nThat arrangement trips up donors. The two often have nearly the same name, and the check goes to one or the other. A donor in the 32% bracket who sends $10,000 to the lobbying arm loses $3,200 of tax savings they were counting on.",
+          "text": "Founders have to choose between the two deals before they raise the first dollar, and each choice closes a door. A cause that depends on changing a law is held back as a charity. A cause that depends on large gifts may struggle if donors cannot deduct them.\n\nMany causes answer this by running two organizations: a charity for education and services, and a (c)(4) group for lobbying. That works, but the two often have nearly the same name, and the harm falls on donors.\n\nSuppose Morgan, in the 32% bracket, wants to support Kodiak Clean Air. The website has two buttons, and Morgan sends $10,000 through the one marked \"Action Fund,\" which is the (c)(4) group.\n\n- **What Morgan expected:** 32% × $10,000 = $3,200 of tax saved.\n- **What Morgan gets:** nothing, and a tax bill with interest if the gift is deducted anyway.\n\nThe gift cannot be redirected once it is made.\n\nThe charity has a risk of its own. If it quietly pays for the action fund's lobbying, that spending can count as its own lobbying and put its exemption in question. The two need separate books, and a CPA who works for them should check that money moves between them only in ways the rules allow.",
           "followups": [
-            "What is the tax on a (c)(4) group's campaign spending?",
-            "How is a Section 527 organization different?",
-            "Which other groups may lobby freely?"
+            "What counts as a substantial part of a charity's activities?",
+            "Is a Section 527 organization a third option?",
+            "Do both organizations owe tax on unrelated business income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.social-welfare-lobbying.card-plain": 1,
-        "reg-tax-exempt-organizations.social-welfare-lobbying.card-example": 1,
-        "reg-tax-exempt-organizations.social-welfare-lobbying.card-matters": 1
+        "reg-tax-exempt-organizations.social-welfare-lobbying.card-example": 2,
+        "reg-tax-exempt-organizations.social-welfare-lobbying.card-matters": 2,
+        "reg-tax-exempt-organizations.social-welfare-lobbying.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "c8eae84aea93",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.trade-association-dues.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Polar belongs to the association because it is good for business: contacts, training, a voice for the industry. That makes the dues a business cost, like advertising. It is not generosity, so it is not a charitable gift.\n\nThere is one catch. A company may not deduct what it spends on lobbying itself, and paying an association to lobby for it would be an easy way around that. So the share of the dues that goes to lobbying is treated as if Polar had lobbied directly, and it is not deductible.",
+          "id": "reg-tax-exempt-organizations.trade-association-dues.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions decide the treatment: what kind of payment is it, and does any part of it pay for something that is not deductible?\n\n**The kind of payment.** Polar joins the association because membership helps its business: contacts, training, industry data, a voice for manufacturers. That makes the dues a cost of doing business, like advertising. A charitable contribution is different, because the payer gives without expecting a benefit of equal value, and it must go to a qualified recipient. A Section 501(c)(6) business league is not one.\n\n**The lobbying part.** A business may not deduct the cost of lobbying it does itself. Paying an association to lobby on its behalf would be an easy way around that rule. So the share of the dues that the association spends on lobbying is treated as Polar's own lobbying cost. The association normally tells its members what the share is.\n\n**What does not matter.** The association is exempt from income tax, but that concerns its own income. It neither helps nor hurts the member's deduction.\n\nOnly the lobbying share is lost. One lobbying activity does not spoil the rest of the dues, and the 25% is applied to the dues Polar paid, not to the association's total budget.\n\nOn the exam, each wrong choice may fail on one of the two questions: the right amount with the label \"charitable contribution,\" or the right label with the full $12,000.",
           "followups": [
-            "How does Polar learn what share went to lobbying?",
-            "What if Polar gave to the association's scholarship charity?",
-            "Is a chamber of commerce treated the same way?"
+            "Is a chamber of commerce treated the same way?",
+            "Can a business league support political candidates?",
+            "Which exempt organizations can receive charitable gifts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.trade-association-dues.card-steps.v1",
+          "id": "reg-tax-exempt-organizations.trade-association-dues.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the lobbying part.** $12,000 × 25% = $3,000, which is not deductible.\n2. **Take it off the dues.** $12,000 - $3,000 = **$9,000**, which is deductible.\n3. **Label the deduction.** The association is a business league, not a charity, so the $9,000 is an ordinary and necessary business expense.\n\nThere are two usual slips. One is to deduct the full $12,000. The other is to report the dues as a charitable contribution, because the association is \"tax-exempt\". Its exemption covers its own income and says nothing about what a member may deduct.",
+          "text": "1. **Decide what the payment is.** The payee is a Section 501(c)(6) business league, and Polar joined for business reasons. The dues are an ordinary and necessary business expense, not a gift.\n2. **Find the part that is not deductible.** 25% of the dues goes to lobbying: $12,000 × 25% = $3,000. Polar is treated as having spent this on lobbying itself.\n3. **Subtract it.** $12,000 - $3,000 = **$9,000** of deductible business expense.\n4. **Check with the other share.** The part not spent on lobbying is 75%, and $12,000 × 75% = $9,000.\n\nThe most common mistake is to deduct the full $12,000, because membership clearly helps the business. That ignores the lobbying rule and overstates the deduction by $3,000. The reverse mistake deducts nothing, on the theory that any lobbying makes all of the dues nondeductible.\n\nA third mistake gets the right $9,000 and puts it on the wrong line, with charitable contributions.",
           "followups": [
             "What if half of the dues went to lobbying?",
-            "What if none of the dues went to lobbying?",
-            "Would a sole proprietor deduct dues the same way?"
+            "What if Polar gave $12,000 to a public charity instead?",
+            "Where does Polar learn the lobbying percentage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.trade-association-dues.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.trade-association-dues.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label changes how the deduction is treated. A business expense is deductible in full, while a corporation's charitable gifts are capped by its taxable income, so dues filed under the wrong heading could be delayed or lost.\n\nOverstating is the other risk. Deducting the $3,000 of lobbying saves a C corporation $630 at the 21% rate, until someone compares the return with the dues notice, which normally states the lobbying share. A preparer who sees dues to a trade group should ask for that notice rather than post the whole invoice.",
+          "text": "The amount and the label both affect the tax, so a preparer who posts the invoice without reading it can go wrong in either direction.\n\nSuppose Polar is a C corporation with $600,000 of taxable income before this item.\n\n**Wrong amount.** Deducting all $12,000 includes the $3,000 of lobbying. At the 21% rate, the tax is understated by 21% × $3,000 = $630. The association's notice shows the lobbying share, so the error is easy to prove, and Polar pays it back with interest.\n\n**Wrong label.** A preparer sees \"tax-exempt\" on the invoice and records the $9,000 as a charitable contribution. Starting in 2026, a corporation's gifts count only above a floor of 1% of taxable income, which is $6,000 here. If Polar made no other gifts, only $3,000 would be deductible. The company loses a $6,000 deduction, worth 21% × $6,000 = $1,260, that it was fully entitled to as a business expense.\n\nThe second error costs more than the first, and nobody would write to Polar about it. That is why the first step with any payment to an exempt organization is to ask what Polar got for it and who received it.",
           "followups": [
-            "Why is lobbying not deductible?",
-            "Which exempt organizations can receive charitable gifts?",
-            "Does the association itself pay income tax?"
+            "Why is lobbying by a business not deductible?",
+            "Does the association pay tax on its members' dues?",
+            "Would dues to a social club be deductible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.trade-association-dues.card-plain": 1,
-        "reg-tax-exempt-organizations.trade-association-dues.card-steps": 1,
-        "reg-tax-exempt-organizations.trade-association-dues.card-matters": 1
+        "reg-tax-exempt-organizations.trade-association-dues.card-steps": 2,
+        "reg-tax-exempt-organizations.trade-association-dues.card-matters": 2,
+        "reg-tax-exempt-organizations.trade-association-dues.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "093aeda9d500",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The law keeps its own list of who can receive a deductible gift, and it is not the same as the list of charities. Giving to your city for a public library helps everyone, so it counts. Veterans' groups are on the list by name.\n\nTwo kinds of generosity are left out. A gift sent straight to a charity abroad does not count, because the organization has to be American. And a gift meant for one particular family is a present, however kind, because a charitable gift has to go to an organization's work, not to someone you picked.",
+          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The charitable deduction has its own list of recipients. It overlaps with the list of exempt organizations but is not the same, so \"Is it a charity?\" is the wrong question. Ask who received the money, and for what.\n\n**On the list, besides Section 501(c)(3) organizations:**\n\n- **Governments.** The United States, a state, a city, or a school district, if the gift is for exclusively public purposes.\n- **Veterans' organizations.**\n- **Domestic fraternal societies,** but only for gifts to be used for charitable, educational, or similar purposes, not for the lodge's own activities.\n- **Nonprofit cemetery companies,** but not for the care of the donor's own family plot.\n\n**Off the list:**\n\n- **Foreign charities.** The recipient must be organized in the United States. A gift sent directly abroad is generally not deductible, however good the work.\n- **Particular people.** A gift to a family in need is a personal gift. Sending it through a charity does not change that if the donor names the family, because the charity is then only passing the money along.\n\nThe common thread is that the gift must serve the public through an approved organization that decides how to use it.\n\nOn the exam, need and kindness are distractions. The neediest recipient in the list is often the one that does not qualify, and the city, which nobody thinks of as a charity, does.",
           "followups": [
-            "Must a gift to a city have a public purpose?",
-            "Are gifts to a fraternal lodge deductible?",
-            "Can a U.S. charity use my gift abroad?"
+            "Which exempt organizations cannot receive deductible gifts?",
+            "Is a gift to a political party deductible?",
+            "What limits apply to a deductible cash gift?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-example.v1",
+          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-example.v2",
           "preset": "card-example",
-          "text": "After a flood, Riley makes three payments: $2,000 to the city to rebuild its public park, $1,000 directly to a relief charity based in another country, and $500 to the family next door, who lost their home.\n\nOnly the **$2,000** is a charitable contribution. The city is a government, and the park serves the public. The foreign charity is not a domestic organization, and the $500 is a personal gift.\n\nIf Riley had given the $500 to a U.S. charity that decides for itself which flood victims to help, it would have counted as well.",
+          "text": "After a flood, Riley makes three payments and itemizes for the year:\n\n1. **$2,000 to the city to rebuild its public park.** The city is a governmental unit, and a park serves the public. It **qualifies**.\n2. **$1,000 sent directly to a relief charity based in another country.** The recipient is not a domestic organization. It **does not qualify**, even though the charity would be approved had it been organized in the United States.\n3. **$500 to the family next door, who lost their home.** The recipient is a family, not an organization. It is a **personal gift**.\n\nRiley's charitable contributions are $2,000 of the $3,500 paid.\n\n**Change one fact.** Riley gives the $500 to a U.S. relief charity that decides for itself which flood victims to help. The neighbors may even receive some of it. The $500 now qualifies, because Riley gave it to the charity's work and not to a chosen family.",
           "followups": [
             "What if Riley told the charity whom to help?",
             "Would a gift to a public school district count?",
-            "What if the city used the money for its mayor's party?"
+            "What if Riley gave to a lodge's scholarship fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters.v2",
           "preset": "card-matters",
-          "text": "People find out too late that kindness and deductibility are different things. Someone who sends $10,000 to an online fundraiser for one family's medical bills has made a personal gift. In a 24% bracket, deducting it would create $2,400 of tax to pay back, with interest.\n\nOthers miss deductions they could take. They assume only charities count and leave out gifts to the public library, the state university, or a veterans' post. Asking a client \"who exactly received the money?\" settles both, because the recipient decides the answer, not the donor's motive.",
+          "text": "A deduction lowers everyone's tax revenue, so the law limits it to recipients that must use the money for the public. A donor's good heart cannot be the test, because no one could check it. The result surprises generous people in both directions.\n\nSuppose Pat, in the 24% bracket, itemizes and gives money twice:\n\n- **$8,000 through an online fundraiser** for one coworker's medical bills. The page calls it a \"donation,\" and Pat deducts it.\n- **$3,000 to a public library run by the city.** Pat thinks only charities count and mentions it to no one.\n\nBoth are wrong. The $8,000 is a personal gift, so the return understates tax by 24% × $8,000 = $1,920, which comes back later with interest. The $3,000 was deductible, and leaving it out costs Pat 24% × $3,000 = $720 for good.\n\nA preparer who asks \"Did you give to charity?\" gets the same two wrong answers. A better question is \"Who exactly received the money?\" The name on the check decides the answer, not the reason Pat wrote it. (These amounts leave out the small floor on itemized gifts.)",
           "followups": [
-            "Are gifts to a nonprofit cemetery company deductible?",
-            "Why does a gift to a state count?",
-            "Which exempt organizations cannot receive deductible gifts?"
+            "Are gifts to a state or a school district deductible?",
+            "Is a gift to a social welfare group deductible?",
+            "When does a gift to a fraternal society qualify?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.deductible-gift-recipients.card-plain": 1,
-        "reg-tax-exempt-organizations.deductible-gift-recipients.card-example": 1,
-        "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters": 1
+        "reg-tax-exempt-organizations.deductible-gift-recipients.card-example": 2,
+        "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters": 2,
+        "reg-tax-exempt-organizations.deductible-gift-recipients.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "0cfd4b4d7b7a",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.political-organization-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A political committee collects money from supporters and spends it on elections. That money is just passing through for its purpose, so it is not taxed. Interest is different. It is ordinary investment income, and anyone else with a bank account would pay tax on it, so the committee does too.\n\nDonors do not get a deduction, because the government does not want to share the cost of anyone's politics. It does not treat the donation as a taxable gift either, since paying for a campaign is not the same as making someone richer.",
+          "id": "reg-tax-exempt-organizations.political-organization-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A Section 527 organization is a party, committee, or fund that works mainly to influence who is chosen for public office. Its exemption is narrow. It covers the money raised for politics, not the money that money earns.\n\n**Not taxed: exempt function income.** Contributions, membership dues, and proceeds of political fundraising events come from supporters, who gave so that the money would be spent on elections.\n\n**Taxed: everything else.** Interest and dividends are ordinary investment income. The costs of earning them come off, then a $100 deduction, and the rest is taxed at the highest corporate rate, 21%. Here that is ($2,000 - $100) × 21% = $399.\n\n**The donors.** Three taxes are easy to confuse:\n\n- **Income tax of the donor.** No deduction. The government does not share the cost of anyone's politics, whether the gift goes to a party, a candidate's committee, or a fund.\n- **Income tax of the organization.** The contribution is not income to it.\n- **Gift tax.** It does not apply, even to a large contribution.\n\nCompare this with a public charity. Its donors get a deduction, but it may not support a candidate at all.\n\nOn the exam, a wrong choice may tax the full $52,000, or treat interest as exempt because it will be spent on campaigns. What decides is where the money came from, not where it goes.",
           "followups": [
-            "What counts as exempt function income?",
-            "What rate applies to the interest?",
-            "How does a Section 527 group differ from a (c)(4)?"
+            "What if a union spends money on a campaign?",
+            "Can a social welfare group support candidates?",
+            "Are gifts to business leagues deductible either?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.political-organization-income.card-example.v1",
+          "id": "reg-tax-exempt-organizations.political-organization-income.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Valley Voters Fund, a Section 527 organization, supports candidates for the county board. In Year 1 it receives $30,000 of donations, $8,000 from a fundraising dinner, and $1,500 of dividends on its savings.\n\nThe donations and the dinner proceeds, $38,000 in all, are exempt function income and are not taxed. Only the **$1,500** of dividends is. After a $100 deduction, that is $1,400 at the highest corporate rate, 21%, or $294 of tax.\n\nBen gave $5,000 of the donations. Ben cannot deduct any of it, and does not count it as a gift for gift tax purposes.",
+          "text": "Cub Valley Voters Fund, a Section 527 organization, supports candidates for the county board. In Year 1 it receives $30,000 of donations, $8,000 from a fundraising dinner, and $1,500 of dividends on its savings. It had no costs of earning the dividends.\n\n1. **Exempt function income.** $30,000 + $8,000 = $38,000. None of it is taxed.\n2. **Other income.** The dividends of $1,500.\n3. **Deduction.** $1,500 - $100 = $1,400.\n4. **Tax.** 21% × $1,400 = **$294**.\n\nBen gave $5,000 of the donations. He cannot deduct any of it, and it is not subject to gift tax.\n\n**Change one fact.** The fund keeps its savings in a checking account that pays nothing. It has no dividends, so it has no taxable income and owes no tax, although it raised the same $38,000. How much it raises for politics never affects its tax.",
           "followups": [
             "What if the fund spent the dividends on campaign ads?",
-            "What if Ben gave to a public charity instead?",
+            "What if Ben had given to a public charity instead?",
             "Would membership dues be taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.political-organization-income.card-matters.v1",
+          "id": "reg-tax-exempt-organizations.political-organization-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "Donors often list political gifts beside their charitable ones. A preparer who lets $5,000 through for a client in the 32% bracket has understated the tax by $1,600, and the client pays it back with interest.\n\nOn the committee's side, the treasurer is often a volunteer who hears \"tax-exempt\" and files nothing, while tax on the interest goes unpaid. The gift tax rule matters to large donors: a check for $50,000 to a friend would normally call for a gift tax return, but the same check to a political organization does not.",
+          "text": "The rules keep the tax system neutral about politics. It neither helps to pay for campaigns through deductions nor taxes the money that citizens pool to run them. Mistakes appear on both the donor's return and the organization's.\n\n**The donor.** Suppose Quinn gives $5,000 to a candidate's committee and lists it beside gifts to a food bank and a museum. All three sent receipts. In the 32% bracket, deducting the $5,000 understates tax by 32% × $5,000 = $1,600, and Quinn pays it back with interest. A preparer who reads the names on the receipts, not only the total, catches it.\n\n**The committee.** Its volunteer treasurer hears \"tax-exempt\" and files nothing. Meanwhile $200,000 sits in savings between elections and earns $8,000 of interest. The tax is 21% × ($8,000 - $100) = $1,659 each year. When it is discovered, the money to pay it comes out of funds that supporters gave for the campaign.\n\nThe gift tax rule prevents a third mistake. A person who writes a $50,000 check to a friend would normally need a gift tax return. The same check to a political organization does not call for one.",
           "followups": [
-            "Can a charity give to a political organization?",
-            "What happens when a union spends on campaigns?",
-            "Is a gift to a candidate's own committee deductible?"
+            "How are business leagues taxed on campaign spending?",
+            "Which exempt organizations may never support a candidate?",
+            "What costs can the committee subtract from its interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-exempt-organizations.political-organization-income.card-plain": 1,
-        "reg-tax-exempt-organizations.political-organization-income.card-example": 1,
-        "reg-tax-exempt-organizations.political-organization-income.card-matters": 1
+        "reg-tax-exempt-organizations.political-organization-income.card-example": 2,
+        "reg-tax-exempt-organizations.political-organization-income.card-matters": 2,
+        "reg-tax-exempt-organizations.political-organization-income.card-detail": 1
       }
     }
   ]

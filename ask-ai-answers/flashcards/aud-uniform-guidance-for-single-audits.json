@@ -6,46 +6,47 @@
       "hash": "62b4c96bd915",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Only money spent counts. The $3,000,000 was promised and $1,400,000 received, but the nonprofit used just $900,000.\n\nThat is below $1,000,000, so no single audit is needed this year. The audit checks how federal money was used. Each year is judged separately, so later spending could trigger one.",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-detail.v1",
+          "preset": "card-detail",
+          "text": "No single audit is needed, because the nonprofit spent only $900,000 of federal awards during the year. The rule looks at spending because the audit exists to check how federal money was used. Until money is spent, there are no costs to test.\n\nSeveral things go into the total, or stay out of it:\n\n- **Direct and passed-through awards** both count. Money that comes through a state agency is still federal money when the entity receives it as a subrecipient.\n- **Noncash help**, such as donated property or food commodities, counts at fair market value when received.\n- **Loan programs** count new loans made during the year, plus beginning balances of earlier loans that still carry compliance requirements.\n- **Contractor payments** do not count. What an entity earns by selling goods or services under someone else's award is not a federal award to it.\n\nThe number of programs does not matter, only the total. Each fiscal year is judged separately, so this nonprofit could need a single audit next year as it spends the rest of the grant.\n\nCheck the dates too. The $1,000,000 threshold applies to fiscal years that begin on or after October 1, 2024, as this one does. For an earlier year the threshold was $750,000, and the same $900,000 would have required an audit.\n\nAn entity below the threshold still has a duty: its records must stay available to federal agencies, pass-through entities, and the GAO.",
           "followups": [
-            "Does money passed on to others count as spent?",
-            "What was the threshold for earlier years?",
-            "Must the nonprofit still keep its records?"
+            "What three sets of standards apply in a single audit?",
+            "When could an entity choose a program-specific audit instead?",
+            "How do I tell a subrecipient from a contractor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-example.v2",
           "preset": "card-example",
-          "text": "Under the $1,000,000 threshold, take three organizations.\n\n- **Koala Health Center**, a nonprofit, was awarded $800,000 this year. It spent that plus $350,000 left over from last year's grant: $800,000 + $350,000 = $1,150,000. A single audit **is required**, although this year's award was under the limit.\n- **Bear City** spent $600,000 of grants received directly and $450,000 of federal money that came through the state: $600,000 + $450,000 = $1,050,000. **Required.** Money passed through the state still counts.\n- **Grizzly Inc.**, a for-profit company, spent $5,000,000 of federal research money. **Not required**, because Subpart F does not cover for-profit entities.",
+          "text": "Koala Health Center, a nonprofit, was awarded $800,000 of federal grants this year. That is under $1,000,000, but the award is the wrong number to look at.\n\n1. **Is Koala covered?** Yes. Subpart F applies to nonprofits.\n2. **What did it spend?** It spent all $800,000, plus $350,000 left over from last year's grant: $800,000 + $350,000 = $1,150,000.\n3. **Compare.** $1,150,000 is over $1,000,000, so a single audit is **required**.\n\n**Change one fact.** Suppose that $200,000 of the $1,150,000 was not grant money. Koala earned it by running routine lab tests for the state, as it does for many customers. That makes Koala a contractor for the $200,000, so it does not count. Federal awards expended are $1,150,000 - $200,000 = $950,000, and **no single audit is required**.\n\nNow compare Grizzly Inc., a for-profit company that spends $5,000,000 of federal research money. Its amount is far larger, but no single audit is required, because Subpart F does not apply to for-profit entities.",
           "followups": [
             "What if Koala had spent exactly $1,000,000?",
-            "How is donated food or property counted?",
-            "Could any of them choose a program-specific audit?"
+            "How would donated food or property be counted?",
+            "Must Koala keep its records if no audit is required?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters.v2",
           "preset": "card-matters",
-          "text": "A nonprofit that looks at the wrong amount can waste its own money or lose someone else's. If it goes by the $3,000,000 award, it pays tens of thousands of dollars for an audit that nobody asked for, money that could have gone to its clients.\n\nThe opposite mistake is worse. An organization that thinks \"our new grant is only $800,000\" and forgets what it is still spending from last year misses a required audit. The package is late or never sent, and federal agencies can hold back payments until it is put right. Staff are paid from those payments.",
+          "text": "The threshold decides whether anyone independent looks at how the federal money was spent. It is set where it is for a reason: a full audit is worth its cost for a large recipient, while a small one is better off spending the money on its clients.\n\nThe usual mistake is to leave something out of the total. Bear City spends $600,000 of grants it received directly from federal agencies and $450,000 of federal money that came through the state. The finance director thinks of the second amount as state money and reports $600,000, so no audit is ordered. The correct total is $600,000 + $450,000 = $1,050,000, and an audit was required.\n\nThe harm builds from there:\n\n- Nobody tests whether the $1,050,000 went to eligible people or allowable costs.\n- Federal agencies can withhold payments, which the city was counting on for wages.\n- A late submission keeps the city from qualifying as a low-risk auditee, so its next audits must cover more of its spending.\n\nThe opposite mistake wastes money instead. A charity that goes by a $3,000,000 award, when it spent $700,000, pays for an audit that the rules never asked for.",
           "followups": [
-            "When is the single audit package due?",
-            "Who decides whether the audit is required?",
-            "What standards apply to a single audit?"
+            "When is the reporting package due?",
+            "How much coverage does a low-risk auditee need?",
+            "Where is the reporting package submitted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "3422b49bf1b8",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A city spends a grant feeding seniors. The group that picks eligible seniors and plans meals is running part of the program, so federal rules follow it: a subrecipient.\n\nA company that sells the city freezers in its ordinary business is a contractor. The agreement's title does not decide.",
+          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A subrecipient carries out part of the federal program. A contractor sells something the program happens to need. The question is what the organization does with the money, not what the agreement calls it.\n\nSigns of a **subrecipient**:\n\n- It determines who is eligible for assistance.\n- It makes programmatic decisions.\n- Its performance is measured against the program's objectives.\n- It must follow the program's compliance requirements and carries out its public purpose.\n\nSigns of a **contractor**:\n\n- It provides goods or services within its normal business operations.\n- It sells much the same thing to many different purchasers.\n- It normally operates in a competitive environment.\n- What it provides is ancillary to the program, and the program's compliance requirements do not apply to it.\n\nThe pass-through entity makes the decision, using judgment. No single characteristic settles it, so weigh them together. One organization can even be a subrecipient under one agreement and a contractor under another.\n\nThe label has consequences for the $1,000,000 threshold. A subrecipient counts what it spends from the subaward as federal awards expended. A contractor counts nothing, because it was paid for goods or services.\n\nThe trap on the exam is the pass-through entity's own total. It counts **both** kinds of payment as its expenditures. Handing money to a subrecipient does not take that money off the pass-through entity's books for this purpose.",
           "followups": [
-            "Who decides which one an organization is?",
-            "Can one organization be both?",
-            "How does the city count each payment?"
+            "Which compliance requirement covers watching over subrecipients?",
+            "How do payments to subrecipients appear on the SEFA?",
+            "Does Subpart F apply to a for-profit company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-example.v2",
           "preset": "card-example",
-          "text": "Bear County has a federal grant to help people find jobs. It pays Cub Center $700,000. The contract calls Cub a \"service provider\". But Cub decides who may join, chooses the training, and is measured by how many people get work. Under the substance of the deal, Cub is a **subrecipient**.\n\nThe county also pays Polar Inc. $60,000 for the same software that Polar sells to hundreds of offices. Polar is a **contractor**.\n\nCub counts the $700,000 it spends toward its own $1,000,000 threshold. With $400,000 of other federal spending, it would need a single audit. Polar counts nothing. The county counts both payments as its own spending.",
+          "text": "Bear County has a federal grant to help people find jobs. It pays Cub Center, a nonprofit, $700,000 under a contract that calls Cub a \"service provider\".\n\n1. **Look past the title.** Cub decides who may join, chooses the training, and is measured by how many people find work.\n2. **Classify.** Cub is running part of the program, so it is a **subrecipient**.\n3. **Follow the money.** Cub spends the $700,000 and counts it as federal awards expended. With $400,000 of other federal spending, its total is $700,000 + $400,000 = $1,100,000, so Cub needs a single audit.\n\nThe county counts the $700,000 as its own expenditure too.\n\n**Change one fact.** The county picks the participants and designs the program. Cub only teaches the same interview course that it sells to many employers. Cub is now a **contractor**. The $700,000 is payment for a service, so Cub counts only its other $400,000, and no single audit is required. The county's total does not change, because it counts payments to contractors as well.",
           "followups": [
-            "What must the county do to monitor Cub?",
-            "Would a different contract title change the answer?",
-            "What if Polar also chose the participants?"
+            "What if Cub were a contractor for one agreement only?",
+            "What must the county do to oversee a subrecipient?",
+            "Could Cub choose a program-specific audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that a county pays a nonprofit $700,000 of federal money to run a job program. Call the nonprofit a contractor, and nobody is watching. The county does not monitor how it picks participants, it does not count the money toward an audit, and no one checks whether the people it helped were eligible. When the federal agency finds out, it turns to the county.\n\nCall a contractor a subrecipient, and a small software seller is buried in rules that have nothing to do with its business. It may raise its price or walk away.",
+          "text": "Federal rules are supposed to follow federal money to whoever runs the program. The classification decides whether they do.\n\nSuppose that Sloth County pays Panda Homes, a nonprofit, $1,200,000 of federal money to choose which families get help with heating bills. The county files the agreement under \"vendors\" and treats Panda Homes as a contractor. Several things then go wrong:\n\n- The county does not monitor how Panda Homes checks family income.\n- The county's SEFA shows nothing passed through to subrecipients.\n- Panda Homes does not count the $1,200,000, so it has no single audit, though it should have one.\n\nIf a third of the families earned too much to qualify, no one finds out. Help that was meant for poorer families is gone, and when the federal agency learns of it, the county must answer for costs that broke the program's rules.\n\nThe reverse mistake costs less but is still real. A software company that sells the same product to hundreds of offices is told to follow the program's rules and open its files to monitoring. None of that has anything to do with selling software. It may raise its price or stop bidding, and the program pays more for the same thing.",
           "followups": [
-            "What are the signs of a contractor?",
-            "Where do payments to subrecipients appear on the SEFA?",
-            "Which compliance requirement covers monitoring?"
+            "What happens to costs that break the program's rules?",
+            "Can one organization be both, under different agreements?",
+            "What does the SEFA show for a pass-through award?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters": 2
+        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters": 3,
+        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "fa386ceeb0ef",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A single audit covers the whole organization: its statements, and then a selection of its federal programs. If there is only one federal program, there is nothing to select. So an organization may choose a smaller audit that looks at that program alone.\n\nThere is one obstacle. If the program's own rules say that the organization's financial statements must be audited, the smaller audit cannot satisfy them, since it does not cover those statements.\n\nBoth conditions have to hold, and \"only one\" is meant literally. A little money from a second program brings back the full version.",
+          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A program-specific audit is a narrower choice for an auditee whose federal money all comes from one program. A single audit looks at the whole entity and then picks which federal programs to test. With only one program there is nothing to pick, so the rules let the auditee elect an audit of that program alone.\n\nBoth conditions must hold:\n\n1. **One federal program.** This is meant literally. A small amount spent under a second program brings back the full single audit.\n2. **No required financial statement audit.** If the program's statutes, regulations, or award terms call for an audit of the auditee's financial statements, the narrower audit cannot satisfy them, because it does not cover those statements.\n\nResearch and development is stricter. All of the R&D awards must come from the same federal agency (or the same agency and the same pass-through entity), and that agency or pass-through entity must approve the election **in advance**.\n\nThe auditor then reports on the program's financial statements (at a minimum, a schedule of its expenditures), internal control over the program, and compliance with its requirements. There is no opinion on the entity's own statements and no selection of major programs.\n\nDo not confuse this with an exemption. The election matters only for an auditee that has reached $1,000,000 of federal awards expended. It changes the kind of audit, not whether one is needed. The auditee makes the election, not the auditor.",
           "followups": [
-            "What does a program-specific audit report on?",
-            "What are the stricter rules for research?",
-            "Is the choice made by the auditee or the auditor?"
+            "What reports does a full single audit produce?",
+            "What is a cluster of programs?",
+            "Which awards count toward the $1,000,000 threshold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Theater, a nonprofit, spends $1,200,000 of federal money, all under one arts program. The grant terms do not ask for audited financial statements. It **may elect** a program-specific audit, which would cover the program's expenditures, the controls over it, and its compliance.\n\nIn November it takes a $15,000 federal grant from a different program, for emergency repairs, and spends it by year-end. Now there are **two programs**. The election is gone, and it needs a full single audit.\n\nAt Koala Clinic there is only one program, but the award terms require an audit of the clinic's financial statements. It **cannot** elect the smaller audit either.",
+          "text": "Polar Theater, a nonprofit, spends $1,200,000 of federal awards, all under one arts program. The award terms do not ask for audited financial statements.\n\n1. **Is an audit required?** Yes. $1,200,000 is over $1,000,000.\n2. **Only one program?** Yes.\n3. **Any requirement for a financial statement audit?** No.\n\nPolar Theater **may elect** a program-specific audit. The auditor reports on the arts program's expenditures, the controls over it, and its compliance.\n\n**Change one fact.** In November the theater receives a $15,000 federal grant for emergency repairs, under a different program, and spends it by year-end. Now it has two programs. The $15,000 is only about 1% of its federal spending, but size does not matter here. The election is gone, and a **single audit** is required.\n\n**Change another instead.** There is still one program, but its award terms require audited financial statements from every grantee. The election is unavailable again, this time because the program's own terms ask for more than a program-specific audit provides.",
           "followups": [
-            "How much smaller is the program-specific audit?",
-            "Could Polar Theater have avoided the second program's effect?",
-            "What if total spending were under $1,000,000?"
+            "What if the theater had spent only $900,000 in all?",
+            "Which program would be major in the full single audit?",
+            "How would the rule differ for research awards?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters.v3",
           "preset": "card-matters",
-          "text": "For a small charity, the difference may be a good part of a yearly salary. An election that it did not know about means paying for an audit of its whole organization when the government only needed a look at one grant.\n\nChoosing it wrongly costs more. Suppose that a theater forgets $15,000 that it spent under a second program, and sends in a program-specific audit. It is the wrong kind, so the requirement has not been met. The full audit has to be done anyway, after the deadline, and the theater pays for both.",
+          "text": "The election keeps a simple organization from paying for a complicated audit. A nonprofit with one grant gains little from an audit of its whole operation when the government wants to know about that grant. The fee saved can go into the program.\n\nThe two conditions protect readers who need more. When an entity has several programs, someone must decide which deserve testing. When a program's terms call for audited statements, the agency wants to see the whole entity's finances.\n\nSuppose that Panda Arts elects a program-specific audit after spending $1,300,000 under one program. Its bookkeeper forgot $30,000 spent under a second federal program. The audit is done and submitted, but it is the wrong kind:\n\n- The requirement for a single audit has not been met.\n- No one has given an opinion on Panda's financial statements or on a complete SEFA.\n- The full audit must be done after the deadline, and Panda pays for two audits.\n\nBecause the right audit is late, federal agencies may impose sanctions such as withholding payments. The bookkeeper's slip was only $30,000, yet it can hold up a program more than 40 times that size. That is why the first step is a complete list of federal awards, not a choice of audit.",
           "followups": [
-            "What is the deadline for the audit?",
-            "Why do research programs have stricter conditions?",
-            "Who checks that the right audit was done?"
+            "Who prepares the list of federal awards?",
+            "When is the audit submission due?",
+            "Does a late filing affect low-risk status?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.program-specific-audit.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.program-specific-audit.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters": 2
+        "aud-uniform-guidance-for-single-audits.program-specific-audit.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters": 3,
+        "aud-uniform-guidance-for-single-audits.program-specific-audit.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "63bbdf13e1ae",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The SEFA is a list of all the federal money that the organization spent in the year, program by program. The organization knows what it spent, so it makes the list. It is the same split as with financial statements: the client prepares, and the auditor checks.\n\nThe auditor's opinion on it has an odd ending, \"in relation to the financial statements as a whole\". That means that the list is judged as a companion to the statements and not as a stand-alone report. Is it fair, given the statements that it goes with and the size of error that would matter to them?",
+          "id": "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The SEFA is the auditee's own statement of the federal money it spent, so the auditee prepares it. The split is the same as for the financial statements: the client makes the assertions, and the auditor tests them and reports.\n\nThe schedule covers every federal award expended in the period, not only the ones that will be tested. It shows:\n\n- each program, grouped by federal agency, with its Assistance Listing Number and total expenditures\n- for awards that came through another entity, that entity's name and the award number it assigned\n- amounts passed through to subrecipients\n- balances outstanding at year-end for loan programs\n- notes on significant accounting policies and on whether the auditee elected the de minimis indirect cost rate\n\nThe auditor's opinion says that the SEFA is fairly stated **in relation to the financial statements as a whole**. This is the approach used for supplementary information. The auditor judges the schedule as a companion to the audited statements, using what would matter to those statements, and not as a separate report with its own smaller measure of materiality.\n\nTwo confusions are easy to make on the exam. First, the auditor audits the SEFA but does not prepare it. What the auditor does prepare is the schedule of findings and questioned costs. Second, the SEFA opinion covers amounts, not behavior. It says that the spending is fairly listed. Whether the spending followed the rules is covered by the separate opinion on each major program.",
           "followups": [
-            "What information does the SEFA show?",
-            "Why does the auditor need an accurate SEFA?",
-            "What if the auditee cannot prepare one?"
+            "Which other documents does the auditee prepare?",
+            "How does the SEFA total set the Type A threshold?",
+            "Are donated food commodities included in the SEFA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City's finance director asks the auditor to \"do the federal schedule, since you know the rules\". The auditor explains that the schedule is the **city's** to prepare.\n\nThe city lists nine programs with their Assistance Listing Numbers and amounts, $6.2 million in total, including $800,000 passed on to subrecipients. The auditor compares the amounts with the ledger and the grant agreements, and finds that a $450,000 highway grant that came through the state is missing. The city adds it.\n\nThe auditor then reports that the schedule is fairly stated, in all material respects, **in relation to the financial statements as a whole**.",
+          "text": "Bear City's finance director asks the auditor to \"do the federal schedule, since you know the rules\". The auditor explains that the SEFA is the **city's** to prepare.\n\n1. **The city prepares it.** It lists eight programs with their Assistance Listing Numbers, $5,750,000 in all.\n2. **The auditor tests it.** Comparing the list with the ledger and the grant agreements, the auditor finds a $450,000 federal highway grant, received through the state, that is not there.\n3. **The city corrects it.** It adds the program, the state's name, and the award number the state assigned. The total becomes $5,750,000 + $450,000 = $6,200,000.\n4. **The auditor reports** that the SEFA is fairly stated, in all material respects, in relation to the financial statements as a whole.\n\n**Change one fact.** The $450,000 was what the state paid the city to plow state roads, at the rate it pays private companies for the same job. The city earned it as a contractor, so it is not a federal award to the city. Leaving it off was right, and the total stays at $5,750,000.",
           "followups": [
-            "Why was the highway grant easy to miss?",
-            "Could the missing grant have changed the major programs?",
-            "Does the auditor give compliance opinions here too?"
+            "Would the highway grant be Type A or Type B?",
+            "What if the city passed some of the grant to others?",
+            "How much must the major programs cover with $6,200,000 expended?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-matters.v2",
           "preset": "card-matters",
-          "text": "Everything in a single audit starts from this list. The total decides whether an audit is needed and where the Type A line falls. The amounts decide which programs are tested. If a $2 million program is left off, nobody will choose it, test it, or notice that half of it went to people who did not qualify.\n\nThat is also why the auditor should not be its author. Someone who makes the list and then gives an opinion on it is checking its own work. A program that the auditor forgot while writing it would be forgotten again when testing it.",
+          "text": "Everything in a single audit is built from this list, so an error in it spreads. The total decides whether an audit is required, where the Type A line falls, and how many dollars the major programs must cover. The separate amounts decide which programs are tested.\n\nSuppose that Sloth County leaves a $2,000,000 housing program off its SEFA, and the auditor accepts the list without comparing it with the ledger. The other programs total $12,000,000, so the auditor works from that figure instead of $14,000,000.\n\n- The housing program is never classified. It should be Type A, but no one considers testing it.\n- The coverage target is too low: 40% of $12,000,000 is $4,800,000, when it should be 40% of $14,000,000, or $5,600,000.\n- If the program gave homes to families who did not qualify, the report says nothing about it.\n\nThe housing agency assumes that the audit covered its money and renews the grant.\n\nThis is also why the author and the auditor should be different people. Someone who prepares the list and then gives an opinion on it is checking its own work. A program forgotten while writing the list would be forgotten again while testing it.",
           "followups": [
-            "Which programs does a missing amount affect?",
-            "What notes go with the SEFA?",
-            "Is the SEFA part of the reporting package?"
+            "When is a Type A program treated as low risk?",
+            "Is the SEFA part of the reporting package?",
+            "What is the coverage percentage for a low-risk auditee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.sefa-responsibility.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "f3308fb86afa",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-plain.v2",
-          "preset": "card-plain",
-          "text": "What counts as a big program depends on total federal spending, so the Type A line moves. Up to $34 million it is $1,000,000, and above that, up to $100 million, 3%.\n\nAt $50 million the line is $1,500,000, so $1,300,000 is Type B. It can still be tested.",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The threshold is a share of the auditee's total federal spending, so a program that is large for one entity can be small for another. At $50 million in total, the line sits at $1,500,000, and a $1,300,000 program falls below it.\n\nThe full scale alternates between fixed amounts and percentages of the total:\n\n| Total federal awards expended | Type A threshold |\n|---|---|\n| $1,000,000 to $34 million | $1,000,000 |\n| Over $34 million to $100 million | 3% of the total |\n| Over $100 million to $1 billion | $3 million |\n| Over $1 billion to $10 billion | 0.3% of the total |\n| Over $10 billion to $20 billion | $30 million |\n| Over $20 billion | 0.15% of the total |\n\nThe tiers join smoothly. At $100 million, 3% gives $3 million, which is the fixed amount for the next tier.\n\nThe label sets where the auditor starts. A Type A program is a major program unless it is shown to be low risk. A Type B program is usually left alone unless it is found to be high risk or is needed for coverage. So Type B does not mean exempt.\n\nBefore classifying anything, combine the programs in a cluster. A cluster, such as student financial assistance, counts as one program.\n\nWatch for old figures. Before the 2024 revision, the first tier was $750,000 and the 3% rate began above $25 million, so older questions may expect different answers.",
           "followups": [
-            "What happens above $100 million?",
-            "How are Type B programs picked for testing?",
-            "Does a cluster count as one program?"
+            "Which Type B programs must be assessed for risk?",
+            "What makes a Type A program low risk?",
+            "What kinds of clusters are there?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps.v2",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the tier:** $50 million is over $34 million and at most $100 million, so use 3%.\n2. **Threshold:** $50,000,000 × 3% = **$1,500,000**.\n3. **Compare:** $1,300,000 does not exceed it, so the program is **Type B**.\n\nDo not use the flat $1,000,000, which applies only up to $34 million.",
+          "text": "1. **Take the right total.** Use all federal awards expended by the auditee in the year, $50,000,000. The size of the one program plays no part yet.\n2. **Find the tier.** $50 million is over $34 million and not over $100 million, so the threshold is 3% of the total.\n3. **Compute the threshold.** $50,000,000 × 3% = **$1,500,000**.\n4. **Compare the program.** Type A programs are those that exceed the threshold. The program spent $1,300,000, which is $200,000 below it, so it is **Type B**.\n5. **Check the result another way.** $1,300,000 ÷ $50,000,000 = 2.6% of the total, less than the 3% needed.\n\nThe mistake that most often gives a wrong answer is using the flat **$1,000,000**. That amount applies only when the total is $34 million or less, and here it would make the program Type A.\n\nAnother slip is to apply 3% only to the part above $34 million: $16,000,000 × 3% = $480,000. The rate applies to the whole total, not to the excess.",
           "followups": [
+            "What would the threshold be with $30 million expended?",
             "Would this Type B program be assessed for risk?",
-            "What if the total were $30 million?",
             "What is the threshold at $200 million?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters.v3",
           "preset": "card-matters",
-          "text": "Type A programs are tested unless shown to be low risk, while Type B programs are tested mainly when risky. A line set too low wastes audit time on middling programs. A line set too high lets a large program go untested, possibly for years.",
+          "text": "The auditor cannot test every program, so the threshold directs the work to where most of the money is. If it is set wrongly, every later step inherits the error.\n\n**Too low.** Polar University expends $80 million, so its line should be $80,000,000 × 3% = $2,400,000. Suppose that its auditor uses the flat $1,000,000. Each program between $1,000,000 and $2,400,000 becomes Type A, and any that was not audited recently must now be tested. The university pays for that work, and it draws hours away from programs that matter more.\n\n**Too high.** The auditor of a city with $30 million of awards uses $3 million, the amount for a much larger auditee. The line should be $1,000,000. A $2,500,000 housing program is then treated as Type B and is tested only if someone finds it to be high risk or needs it for coverage. It may go for years without a test, though it holds a twelfth of the city's federal money.\n\nThe second error is worse, because nothing looks wrong. The report names its major programs and gives clean opinions on them. The housing agency has no sign that its own program should have been on the list.",
           "followups": [
-            "When is a Type A program low risk?",
-            "Where is the threshold reported?",
-            "Who relies on the choice of major programs?"
+            "Where is the Type A threshold reported?",
+            "When does the 20% coverage rule apply?",
+            "How often must a low-risk Type A program be tested?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.type-a-threshold.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps": 2,
-        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters": 2
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps": 3,
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters": 3,
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "2dbdfdd7aad0",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A large program can skip testing only with a clean recent record.\n\nThis one was major last year, but its $240,000 of likely questioned costs is 6% of $4,000,000, above the 5% limit. So it is not low risk and must be tested again. \"Likely\" costs count, not just those actually found.",
+          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-detail.v1",
+          "preset": "card-detail",
+          "text": "This program cannot be low risk, because its questioned costs last year were too large a share of its spending: 6%, over the 5% limit. A large program may skip testing only when recent evidence shows that it is well run.\n\nThere are two tests, and the program must pass both.\n\n1. **Recent.** It was audited as a major program in at least one of the two most recent audit periods. Without that, no one knows how it is doing.\n2. **Clean.** In the most recent audit period, it had **none** of these:\n   - a material weakness in internal control over compliance\n   - a modified opinion on the program\n   - known or likely questioned costs above 5% of its expenditures\n\nOne failure is enough. Here the program passes the first test and fails the last part of the second.\n\nNotice the words \"known or likely\". Known costs are those the auditor identified specifically. Likely costs are the auditor's estimate for the whole program, based on what was tested. Either can break the limit.\n\nPassing both tests makes low risk possible, not automatic. The auditor may still treat the program as high risk because of findings, weak oversight by the federal agency, or changes in personnel or systems.\n\nDo not mix this up with a low-risk **auditee**. That status belongs to the whole entity, looks at each of the two preceding audit periods, and lowers the coverage percentage.",
           "followups": [
-            "What else would keep a program from being low risk?",
-            "What if it was last tested three years ago?",
-            "What is the difference between known and likely?"
+            "How do low-risk Type A programs limit the Type B search?",
+            "Can a low-risk Type A program still be audited as major?",
+            "What conditions make the whole auditee low risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps.v2",
+          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Recently audited?** Yes, it was major last year.\n2. **Questioned cost rate:** $240,000 ÷ $4,000,000 = 6%.\n3. **Compare with 5%:** $4,000,000 × 5% = $200,000, so $240,000 is over.\n4. **Conclude:** **not low risk**, so audit it as major.\n\nLikely costs count, not only known ones, and the test uses this program's spending.",
+          "text": "1. **Was it audited recently?** The program was major last year, which is within the two most recent audit periods. It passes this test, so go on to its results.\n2. **Find the questioned cost rate.** Likely questioned costs count as well as known ones: $240,000 ÷ $4,000,000 = **6%**.\n3. **Compare with the limit.** The limit in dollars is $4,000,000 × 5% = $200,000. The $240,000 is $40,000 over it.\n4. **Conclude.** One failed condition is enough, so the program is **not low risk**. There is no need to ask about a material weakness or a modified opinion. As a Type A program that is not low risk, it must be audited as a major program this year.\n\nThe usual mistake is dividing by the wrong base. The rate uses this program's own expenditures, not the auditee's total. If the auditee expended $20,000,000 in all, the wrong base would give $240,000 ÷ $20,000,000 = 1.2%, and the program would seem to pass easily.",
           "followups": [
             "What if likely questioned costs were exactly $200,000?",
-            "Can the auditor call it high risk anyway?",
-            "Does this affect the auditee's own low-risk status?"
+            "What if it was last audited three years ago?",
+            "Does this result affect the auditee's own low-risk status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-matters.v2",
           "preset": "card-matters",
-          "text": "Calling this program low risk would be the easiest way to save audit hours, and the most harmful. A program that lost track of $240,000 last year would go untested, and if the cause was never fixed, another $240,000 could go the same way with no one looking.\n\nThe federal agency relies on this step to send auditors back to where trouble was found. The auditee feels it as well: repeated testing is a nuisance, and the way to end it is to fix the problem. A rule that let programs off after a bad year would take away that reason.",
+          "text": "Skipping a large program is a real saving, so the rules make the program earn it with a recent clean result. The low-risk label is the only way for a Type A program to avoid testing.\n\nSuppose that Kodiak County's food program had $240,000 of likely questioned costs last year on $4,000,000 of spending. The cause was simple: staff approved purchases without checking them against the grant. The auditor notes that the opinion was unmodified, overlooks the 5% limit, and calls the program low risk.\n\n- No one tests it this year, so no one learns whether staff now check purchases.\n- If they do not, about the same amount may be misspent again.\n- The federal agency sees that the program was not selected as major, and may read that as good news.\n\nThe county loses too. When the problem comes out later, it faces two years of costs to answer for instead of one.\n\nThe rule also gives a useful push. Repeated testing takes staff time and audit fees, and the way to end it is to fix the cause and come through the next audit clean. If programs with bad results could be set aside anyway, that push would be gone.",
           "followups": [
-            "How many low-risk programs can there be?",
-            "What does the auditee do about last year's findings?",
-            "How does this step affect Type B programs?"
+            "Which document reports the status of last year's findings?",
+            "What happens if that status is misstated?",
+            "What percentage of federal spending must be tested?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps": 2,
-        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps": 3,
+        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "706c3eb56231",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor has a pile of smaller programs and wants to find the risky ones. Looking into each takes time, and for the tiniest it is not worth it: even if everything went wrong, little money would be involved.\n\nSo there is a floor. Anything at or below a quarter of the \"large program\" line is set aside without study. Here the large line is $1,000,000, so the floor is $250,000.\n\nTwo programs clear it. The $240,000 one does not, by a hair. That says nothing good or bad about how it is run, only that it is too small to examine for this purpose.",
+          "id": "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only the $300,000 and $700,000 programs are assessed, because only they are above the floor of $250,000. The floor is 25% of the Type A threshold, so it moves with the size of the auditee.\n\nThe reason for a floor is cost. Assessing risk takes time, and for a very small program little federal money would be at stake even if everything went wrong. The rules let the auditor set such programs aside without study. The $240,000 program misses by only $10,000, but that says nothing about how well it is run.\n\nBeing assessed is not the same as being tested:\n\n- **Assessed.** The auditor looks for signs of trouble, such as recent findings.\n- **High risk.** A Type B program found to be high risk becomes a major program and is tested.\n- **Not high risk.** It is left out, unless it is needed for coverage.\n\nThere is also a limit on the search. The auditor need not identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs. The two are linked on purpose: hours saved on low-risk Type A programs pay for a look at risky smaller ones.\n\nAn exam question may mix up the two uses of 25%. One is applied to **dollars**, to find which Type B programs to assess. The other is applied to a **count** of programs, to find how many high-risk ones must be identified.",
           "followups": [
-            "What makes a Type B program high risk?",
-            "How many high-risk programs must be found?",
-            "Are the small programs ever tested?"
+            "What makes a Type A program low risk?",
+            "Can a program under the floor still become major?",
+            "How is the Type A threshold set for a larger auditee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-steps.v1",
+          "id": "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the floor.** Only Type B programs over 25% of the Type A threshold are assessed: $1,000,000 × 25% = $250,000.\n2. **Compare each program with it.**\n   - $150,000: below, not assessed\n   - $240,000: below, not assessed\n   - $300,000: above, **assessed**\n   - $700,000: above, **assessed**\n\nSo the auditor assesses two programs, the **$300,000 and $700,000** ones.\n\nThe slip to avoid is taking 25% of something else, such as total federal awards or total Type B spending. Here Type B spending is $1,390,000, and 25% of that is $347,500, which would wrongly leave out the $300,000 program. The base is always the Type A threshold.",
+          "text": "1. **Find the floor.** The auditor assesses only Type B programs that exceed 25% of the Type A threshold: $1,000,000 × 25% = **$250,000**.\n2. **Compare each program with it.**\n   - $150,000: below, not assessed\n   - $240,000: below by $10,000, not assessed\n   - $300,000: above by $50,000, **assessed**\n   - $700,000: above by $450,000, **assessed**\n3. **State the result.** Two programs, the **$300,000 and $700,000** ones, get a risk assessment. Whether either is audited as major depends on what the assessment finds and on the coverage rule.\n\nThe slip to avoid is taking 25% of the wrong base. Type B spending here totals $150,000 + $240,000 + $300,000 + $700,000 = $1,390,000, and 25% of that is $347,500. That floor would wrongly leave out the $300,000 program. The base is always the Type A threshold, not total Type B spending or total federal awards.",
           "followups": [
             "What if the Type A threshold were $1,500,000?",
-            "Are both of these programs automatically major?",
-            "When can the auditor stop looking for risky ones?"
+            "How many high-risk Type B programs must be found?",
+            "What if both programs turn out to be low risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without a floor, an auditor of a county with sixty small grants would spend its time writing risk assessments for $20,000 programs, and the county would pay for them. The rule accepts that some small problems will go unseen, in exchange for real attention to the larger ones.\n\nAn auditor who misplaces the floor does harm quietly. Leave out the $300,000 program, and nobody asks whether its new manager knows the rules or why last year's report was late. If it was the risky one, it will not be tested, and the report will not say that it was skipped by mistake.",
+          "text": "The floor settles a trade-off: how much effort to spend looking for trouble in small programs. Without it, the auditor of a county with sixty small grants would write a risk assessment for each $20,000 program, and the county would pay for all of them. With it, some small problems go unseen, and the larger programs get real attention.\n\nAn auditor who puts the floor in the wrong place causes harm that is hard to notice. Suppose that Grizzly County has a $300,000 youth program. Its longtime manager left, and last year's report to the agency was late. The auditor works out the floor from the wrong base, gets $347,500, and never looks at the program.\n\n- No one asks whether the new manager knows the eligibility rules.\n- The program is not identified as high risk, so it is not tested.\n- The single audit report lists the major programs without a word about the one that was skipped by mistake.\n\nThe agency that funds the program may go on paying for participants who do not qualify. Placing the floor too low hurts in the other direction. The auditor spends hours on programs that the rules allow it to ignore, and the county's fee goes up for no gain.",
           "followups": [
-            "What does a risk assessment look at?",
-            "What happens once a high-risk program is found?",
-            "How does coverage bring in other programs?"
+            "What is the coverage rule for major programs?",
+            "Which compliance requirement covers late reports to the agency?",
+            "Who sets the rules for choosing major programs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-steps": 1,
-        "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-steps": 2,
+        "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.type-b-risk-assessment.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "c09f4d5140b2",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Which programs get a close look? The auditor builds the list in three passes.\n\nFirst, the big ones, except those with a good recent record. Then the smaller ones that look risky. Then it steps back and asks, \"Have I covered enough of the money?\" If not, it adds more until it has.\n\nEach pass makes up for a weakness in the others. Size alone would never reach a small, badly run program. Risk alone could leave most of the dollars untouched. The last pass makes sure that the total is respectable, whatever the first two turned up.",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Major programs are the ones whose compliance the auditor will actually test, and each group on the list covers a weakness in the others.\n\n1. **Type A programs that are not low risk.** These are the large ones without a recent clean record. They go in first, because the most money is at stake and nothing recent shows that it is well handled.\n2. **High-risk Type B programs.** Going by size alone would never reach a smaller, badly run program. The search has limits: only programs over 25% of the Type A threshold are assessed, and the auditor need not identify more high-risk ones than one-fourth of the number of low-risk Type A programs.\n3. **Programs added for coverage.** After the first two groups, the auditor adds up the expenditures. The major programs must cover at least 40% of total federal awards expended, or 20% for a low-risk auditee. If they fall short, more programs are added until they do.\n\nThe order matters. The first two groups are chosen on risk, and coverage is checked at the end. A program added in the third group may be low risk. It is there for its dollars, not because anything is wrong with it.\n\nThe list is a minimum, so meeting the percentage never excuses leaving out a program from the first two groups. If one Type A program alone covers 45%, the other Type A programs that are not low risk still have to be tested.",
           "followups": [
-            "How much coverage is enough?",
-            "Which programs can be added in the last pass?",
-            "When is a Type A program low risk?"
+            "What makes an auditee low risk?",
+            "What does the auditor test in each major program?",
+            "How are clusters treated when choosing major programs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example.v2",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example.v3",
           "preset": "card-example",
-          "text": "Polar University, not low risk, spends $15 million, so it needs 40% coverage, $6,000,000.\n\nIts one Type A program that is not low risk, $2 million, is in. A $900,000 high-risk Type B program is also in, bringing the total to $2.9 million. The auditor adds a $4 million program, low risk, reaching $6.9 million. That is three major programs.",
+          "text": "Polar University expends $15,000,000 of federal awards and is not a low-risk auditee. Three of its programs are Type A: $5,000,000 and $4,000,000, both low risk, and $2,000,000, which is not.\n\n1. **Type A, not low risk.** The $2,000,000 program is in.\n2. **High-risk Type B.** The risk assessment finds one, a $900,000 program. The total so far is $2,900,000.\n3. **Coverage.** The major programs must reach $15,000,000 × 40% = $6,000,000, so $6,000,000 - $2,900,000 = $3,100,000 is still needed. The auditor adds the $4,000,000 program and reaches $6,900,000, or 46%.\n\nThere are **three major programs**. The $4,000,000 program is tested even though it is low risk.\n\n**Change one fact.** Suppose that the university is a low-risk auditee. It now needs $15,000,000 × 20% = $3,000,000. The first two programs are still tested, and they fall short by only $100,000. The auditor still needs a third program, but a small one would be enough.",
           "followups": [
-            "Could the auditor have added the $5 million program instead?",
-            "What if the university were a low-risk auditee?",
-            "Why was only one Type B program needed?"
+            "Could the auditor add the $5,000,000 program instead?",
+            "Does each of the three programs get its own opinion?",
+            "What if a Type B program of $240,000 looked risky?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each major program gets its own opinion on compliance, so the list decides which federal agencies receive an answer about their money. An agency whose $2 million program was wrongly left off gets nothing. It may keep paying for ineligible students for another year.\n\nThe auditor pays as well. If a federal review finds that a required program was not tested, the single audit does not meet the requirements, and the work has to be done after the fact. Choosing by feel, or testing whatever was easy last year, is what these three groups were written to prevent.",
+          "text": "Each major program gets its own opinion on compliance, so this list decides which federal agencies receive an answer about their money. A program left off the list gets no testing and no opinion.\n\nSuppose that Panda College has a $2,000,000 student aid program that was last audited as major four years ago. The auditor finds the research program easier to test, sees that it alone covers 42% of federal spending, and stops there. Coverage is met, but the first group was ignored: a Type A program with no recent audit cannot be low risk.\n\n- **The agency** hears nothing about student aid. It may go on paying for students who do not qualify.\n- **The auditor** has not met the requirements for a single audit. If a later review finds the omission, the work must be done after the fact.\n- **The college** may face questions about several years of aid instead of one.\n\nWritten rules exist here because the choice is tempting to bend. It is quicker to test what was easy last year, and the client may prefer it. Risk first and coverage second keeps the auditor from choosing by convenience.",
           "followups": [
-            "What is tested in each major program?",
-            "How are clusters treated in this step?",
-            "Is every Type B program assessed for risk?"
+            "What does the opinion on each major program say?",
+            "When does a Type A program count as low risk?",
+            "Where are the major programs listed in the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.major-program-minimum.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example": 2,
-        "aud-uniform-guidance-for-single-audits.major-program-minimum.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example": 3,
+        "aud-uniform-guidance-for-single-audits.major-program-minimum.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.major-program-minimum.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "128877164068",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The programs tested must cover enough of the federal money spent: 20% for a low-risk auditee, 40% for others.\n\nThis auditee is low risk, so it needs $2,400,000 of its $12,000,000. Programs so far total $2,100,000, so the auditor adds at least $300,000 more.",
+          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The major programs must add up to a minimum share of all the federal money the auditee spent, and this auditee is $300,000 short of its 20%. Risk alone could point to a few small programs and leave most of the dollars untested. The percentage prevents that.\n\n**Two rates.** The standard rate is 40%. A low-risk auditee needs only 20%, a reward for a good record. To qualify, it must meet all of these for **each of the two preceding audit periods**:\n\n- single audits performed annually and submitted on time\n- unmodified opinions on the financial statements and on the SEFA\n- no material weaknesses in internal control reported under GAGAS\n- no substantial doubt reported about its ability to continue as a going concern\n- no Type A program with a material weakness in internal control over compliance, a modified compliance opinion, or questioned costs above 5% of its expenditures\n\n**The base.** The percentage applies to total federal awards expended, not to Type A programs only and not to the entity's whole budget.\n\n**How the gap is filled.** Programs are added whole, so coverage usually ends somewhat above the minimum. An added program does not have to be risky.\n\nAn exam question may blur two labels. A low-risk **auditee** is about the entity and sets the coverage rate. A low-risk **Type A program** is about one program and decides whether it can skip testing.",
           "followups": [
-            "How does an auditee become low risk?",
-            "Can the auditor test part of a program to reach 20%?",
-            "Does the added program have to be risky?"
+            "When is a Type A program itself low risk?",
+            "What if the major programs already cover 30%?",
+            "What happens if the auditee files its audit late?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps.v1",
+          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Pick the rate.** The organization is a low-risk auditee, so the major programs must cover at least 20% of federal awards expended.\n2. **Compute the coverage needed.** $12,000,000 × 20% = $2,400,000.\n3. **Compare with what has been picked.** $2,100,000 ÷ $12,000,000 = 17.5%, which is short.\n4. **Find the gap.** $2,400,000 - $2,100,000 = **$300,000**.\n\nPrograms are added whole. If the next one chosen has $750,000 of expenditures, coverage becomes $2,850,000, or 23.75%, which is fine, since 20% is a minimum.\n\nThe slip is to use 40%, which gives $4,800,000 and a gap of $2,700,000. That is the rate for an auditee that is **not** low risk.",
+          "text": "1. **Pick the rate.** The auditee is low risk, so the major programs must cover at least 20% of federal awards expended.\n2. **Compute the coverage needed.** $12,000,000 × 20% = $2,400,000.\n3. **Measure what is already covered.** $2,100,000 ÷ $12,000,000 = 17.5%, which is short of 20%.\n4. **Find the gap.** $2,400,000 - $2,100,000 = **$300,000**. The auditor must add one or more programs with at least that much in expenditures.\n5. **Check the new total.** A program counts whole. If the next one has $750,000 of expenditures, coverage becomes $2,100,000 + $750,000 = $2,850,000, or 23.75%. Going over is fine, because 20% is a minimum.\n\nThe mistake that most often gives a wrong amount is using 40%, the rate for an auditee that is **not** low risk. It gives $12,000,000 × 40% = $4,800,000 and a gap of $4,800,000 - $2,100,000 = $2,700,000, nine times too large.",
           "followups": [
-            "Which program would the auditor add?",
-            "What if the picked programs already covered 30%?",
-            "What would end the low-risk status?"
+            "Must the added program be a high-risk one?",
+            "What conditions made this auditee low risk?",
+            "Which programs were chosen before the coverage check?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client with a few risky programs that are all small could pass the first steps with hardly any of its money looked at. The minimum share stops that, so a federal agency reading the report knows that at least a fifth of the spending, or two fifths, was tested.\n\nMistaking the rate hurts either way. Use 20% for an organization with a material weakness last year, and half of the testing that it called for is never done. Use 40% for one with a clean record, and it pays for work that it had earned the right to skip.",
+          "text": "The coverage rule guarantees that a fair share of the federal money is tested, whatever the risk assessment turns up. An agency that reads the report knows that at least 40% of the spending was looked at, or 20% where the auditee has earned it with two clean years.\n\nUsing the wrong rate hurts someone either way. Suppose that Kodiak Foundation expends $10,000,000, and its auditor reported a material weakness last year.\n\n- **The right rate** is 40%, so $4,000,000 must be covered.\n- **The auditor uses 20%** because the foundation was low risk two years ago, and stops at $2,000,000.\n\nHalf of the required testing is never done, just when the foundation's controls had shown a problem. If a $2,000,000 nutrition program would have been the next one added, its spending goes unexamined. The agency behind it may not learn that meals were claimed for children who were not there.\n\nThe opposite error falls on the auditee. A charity with two clean years that is held to 40% pays for about twice the coverage it needs. It also loses the benefit of its good record, and that benefit is part of what makes on-time filing and strong controls worth the effort.",
           "followups": [
-            "What conditions must hold for two years?",
-            "Does a late filing affect the rate?",
-            "Where is the auditee's status reported?"
+            "Where does the report say whether the auditee is low risk?",
+            "Does a qualified opinion on one program end low-risk status?",
+            "How does the auditor choose which program to add?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps": 1,
-        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps": 2,
+        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "346ff3b71b9e",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The auditor tests only rules that could directly and materially affect the program, such as who may receive money and what it may be spent on.\n\nThe yearly OMB Compliance Supplement sorts rules into 12 types and shows which apply. For programs it omits, use its general guidance and the award terms.",
+          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor tests only the rules that could change whether the program's money was used properly. A federal program may carry hundreds of rules, and many would not matter much if broken. \"Direct and material\" narrows them to the ones that would.\n\nThe work goes in stages:\n\n1. **Start with the Compliance Supplement.** It sorts requirements into 12 types, such as eligibility, allowable costs, cash management, and reporting. For each program it covers, it identifies which types apply and are subject to audit, and it suggests audit procedures.\n2. **Narrow the list to this auditee.** A type can apply to a program in general and still have no direct and material effect here. Subrecipient monitoring means little to an entity that passes nothing on.\n3. **Test controls and compliance.** For each type that remains, the auditor tests the controls over it as well as compliance itself.\n\n**Programs the Supplement does not cover.** The auditor is not excused. It works out the applicable requirements from the Supplement's general guidance and the terms of the award. Those terms are the agreement the auditee signed, so they show what it promised to do.\n\nThe year matters, because the Supplement is updated annually. The auditor needs the edition for the period being audited.\n\nOn the exam, watch for two wrong choices. One says that all 12 types must be tested for every major program. The other says that a program missing from the Supplement needs no compliance testing.",
           "followups": [
             "What are the 12 types of requirements?",
-            "What does \"direct and material\" mean?",
-            "Can the auditor test more than the guide says?"
+            "How does the auditor test controls over compliance?",
+            "Are programs that are not major tested for compliance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Health Center has a $1.6 million federal program that gives free vaccines to low-income families. It is a major program.\n\nThe Compliance Supplement marks **eligibility**, **allowable costs**, and **reporting**, among others, for this program. The auditor tests whether families met the income limit, whether the costs charged were permitted, and whether the quarterly reports agree with the records.\n\n**Program income** does not apply, because the vaccines are free and the program earns nothing. The auditor notes why and does not test it.\n\nFor a second major program, a new grant that the Supplement does not cover, it builds the list from the **award terms** and the Supplement's general guidance.",
+          "text": "Koala Health Center has a $1,600,000 federal program that gives free vaccines to low-income families. It is a major program.\n\n1. **Look up the program.** The Compliance Supplement marks eligibility, allowable costs, and reporting, among others, as applying to it.\n2. **Decide what is direct and material here.** All three are. Vaccines given to the wrong families, or costs that are not allowed, would go to the heart of the program.\n3. **Test each one.** The auditor checks a sample of families against the income limit, compares costs with the federal cost principles, and agrees the quarterly reports to the records.\n4. **Record what is left out.** Program income has no effect, because the vaccines are free and the program earns nothing. The auditor documents why it is not tested.\n\n**Change one fact.** The major program is a new grant that the Supplement does not cover. The auditor still tests compliance, but it builds the list itself from the award terms and the Supplement's general guidance. If the award limits spending to three counties, that limit goes on the list.",
           "followups": [
-            "How would the auditor test eligibility?",
             "What if the clinic charged a small fee?",
-            "Must controls over each requirement be tested as well?"
+            "What happens if some families were over the income limit?",
+            "What else could the auditor look at for reporting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-matters.v2",
           "preset": "card-matters",
-          "text": "Test the wrong rules, and the opinion misses what matters. Suppose that the auditor checks every report's filing date and never looks at who received the money. A program for families under an income limit may have paid half of its benefits to families above it, and the opinion says that the program complied.\n\nUsing last year's guide is a quieter form of the same mistake. The rules for a program can change, and the Supplement is updated each year. An auditor working from the old one can pass a grantee that broke a new requirement, and the families whom the program was meant for lose out.",
+          "text": "An opinion on compliance is only as useful as the rules behind it. The agency reads \"complied, in all material respects\" and assumes that the rules it cares about were checked.\n\nSuppose that the auditor of Bear City's child care program tests the filing dates of all four quarterly reports, because dates are easy to check. It never tests eligibility. The program is for families under an income limit, and half of the $900,000 of benefits went to families above it.\n\n- **The opinion** is unmodified, though the program failed at its main purpose.\n- **The agency** sends the same money next year.\n- **The families** who did qualify are still on a waiting list, because the places are full.\n\nTesting too much does harm as well, though less. If the auditor worked through all 12 types for every program, the city would pay for hours spent on rules that could not matter, such as real property rules for a program that owns no property.\n\nAn old edition of the Supplement causes a quieter failure. The rules for a program can change from year to year. An auditor who uses last year's list may pass a program that broke this year's new requirement, and nothing in the report would show the gap.",
           "followups": [
-            "What does an opinion on a major program cover?",
-            "What happens when a requirement is broken?",
-            "How does the auditor pick samples for these tests?"
+            "What does a qualified opinion on a program mean?",
+            "When are questioned costs reported as a finding?",
+            "How are major programs chosen in the first place?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "d95985b30853",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each kind of rule answers a simple question about the money.\n\nWho may receive it? That is eligibility, so you look at the person's income. When may it be spent? That is the period of performance, so you look at the date of the cost. From whom may we buy? That is procurement, and it includes making sure that the seller has not been banned from federal work.\n\nTo match a test with a requirement, ask what the auditor is looking at. A person's file points to who, a date to when, and a vendor's record to from whom.",
+          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "To match a test with its requirement, look at what the auditor compares with what. The three tests here ask three different questions about federal money.\n\n- **Who receives it?** Income is compared with the program's limits, so the test is about whether a person qualifies: **eligibility**.\n- **When was the cost incurred?** A cost date is compared with the grant period: **period of performance**. A cost that is reasonable and allowed in every other way still fails if it falls outside the period.\n- **From whom was it bought?** The seller's standing is checked, because federal money may not go to a contractor that is suspended or debarred, meaning barred from federal work: **procurement and suspension and debarment**. The same requirement covers whether purchases followed federal procurement standards.\n\nSeveral of the other types are easy to confuse:\n\n| If the test looks at | The requirement is |\n|---|---|\n| Whether the purpose is authorized | Activities allowed or unallowed |\n| Whether a cost is reasonable, allocable, and consistently treated | Allowable costs/cost principles |\n| How long federal cash is held before it is spent | Cash management |\n| Whether the auditee paid its own share | Matching, level of effort, earmarking |\n| How the auditee oversees those it passes money to | Subrecipient monitoring |\n\nThe pair that causes the most trouble is period of performance and cash management, since both involve dates. The first is about when a cost was incurred. The second is about when the cash was drawn down.",
           "followups": [
-            "Which requirement covers what money is spent on?",
-            "How does cash management fit in?",
-            "Which requirement covers checking on subrecipients?"
+            "What falls under special tests and provisions?",
+            "Which requirements must be tested for a given program?",
+            "What would be tested under equipment management?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-example.v2",
           "preset": "card-example",
-          "text": "At Bear City's job training program, a major program, the auditor does four things.\n\n- It compares 60 trainees' pay records with the income limit: **eligibility**.\n- It finds a $4,000 laptop bought on July 9, when the grant ended on June 30: **period of performance**.\n- It looks up the firm that repaired the classrooms in the federal list of banned contractors: **procurement and suspension and debarment**.\n- It checks that federal cash was drawn shortly before the bills were paid, and not months earlier: **cash management**.\n\nThe laptop may be a perfectly sensible purchase. It still fails, because the question under that heading is only about when.",
+          "text": "Bear City runs a federal job training program, which is a major program. Its grant ends June 30. The auditor performs four tests:\n\n1. It compares pay records for 60 trainees with the income limit: **eligibility**.\n2. It looks up the firm that repaired the classrooms on the federal list of barred contractors: **procurement and suspension and debarment**.\n3. It compares the dates federal cash was drawn with the dates bills were paid: **cash management**.\n4. It checks purchases near the end of the grant and finds a $4,000 laptop bought on July 9: **period of performance**. The purchase was after June 30, so it fails.\n\nA laptop may be exactly what a training program needs. That does not help, because this requirement asks only when the cost was incurred.\n\n**Change one fact.** The laptop was bought on June 9, but for the mayor's office. Now the date is fine. The problem is that the money was used for something outside the program, so the requirement is **activities allowed or unallowed**. The same item and the same $4,000 now fail for a different reason.",
           "followups": [
-            "What happens to the $4,000?",
-            "Could one cost fail two requirements?",
-            "What if the repair firm was on the list?"
+            "When would a $4,000 problem have to be reported?",
+            "What if the repair firm was on the barred list?",
+            "Which requirement covers late performance reports?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters.v3",
           "preset": "card-matters",
-          "text": "The heading decides what gets fixed. Suppose that a city charges a grant for a laptop bought after the grant ended. If that is written up as an unallowable cost, the city will tell staff not to buy laptops. The real trouble was that nobody watched the end date, so the next grant will have late bills too.\n\nIt also affects whether the matter is reported. Questioned costs are added up for each type of requirement in a program. Split the late costs between two types, and neither may reach the reporting limit.",
+          "text": "Naming the right requirement decides two things: whether the problem is reported, and whether the right thing gets fixed.\n\n**Reporting.** Questioned costs are judged separately for each type of requirement in a major program, and the limit is $25,000. Suppose that Sloth County charged a grant $16,000 of rent and $14,000 of supplies, all for months after the grant ended. Both belong under period of performance: $16,000 + $14,000 = $30,000, which is over the limit. If the auditor files the supplies under allowable costs instead, neither type passes $25,000, and neither may be reported.\n\n**The fix.** A finding leads to a corrective action plan. If late costs are written up as costs that were not allowable, the county tells its staff which items not to buy. The real cause was that nobody watched the end date. The next grant ends, the late bills come in, and the same thing happens again.\n\nThe federal agency is hurt both ways. It either hears nothing about $30,000 charged to an expired grant, or it reads a plan that solves a problem the county did not have. The county is hurt later, when the repeated costs are questioned together.",
           "followups": [
-            "What is the reporting limit for each type?",
-            "Which types are tested most often?",
-            "What are special tests and provisions?"
+            "What must each federal award finding include?",
+            "Who prepares the corrective action plan?",
+            "What are the three reasons a cost can be questioned?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters": 2
+        "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters": 3,
+        "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "c3e40780e76a",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-plain.v2",
-          "preset": "card-plain",
-          "text": "In a financial statement audit, testing controls is optional. For a major program, the auditor generally must test them, planning for low control risk, because the government cares whether money stays properly spent.\n\nIf controls are clearly ineffective, the auditor reports the weakness and tests spending more directly.",
+          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For a major program, testing controls over compliance is part of the job, not a choice about efficiency. In a financial statement audit, the auditor may skip tests of controls and rely on substantive work. A single audit has a further aim: the federal government wants to know whether the auditee has a system that will keep the program in compliance.\n\nFor each direct and material compliance requirement, the auditor must:\n\n1. **Understand** the controls over it.\n2. **Plan** tests that would support a low assessed level of control risk. This means enough testing to conclude that the controls work, if they do.\n3. **Perform** the tests as planned.\n4. **Evaluate** deficiencies, and report significant deficiencies and material weaknesses.\n\nPlanning for low control risk is not the same as reaching it. If the tests show that a control failed, the auditor assesses risk higher and reports the deficiency.\n\n**The exception.** When the controls over a requirement are likely to be ineffective, the auditor need not plan and perform those tests. There is no point in testing a control that does not exist. The auditor instead reports a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.\n\nThese controls are separate from controls over financial reporting. An entity can keep excellent books and still have no reliable way to check who qualifies for its program. The work also leads to a report, but not to an opinion on the controls.",
           "followups": [
-            "What does a low level of control risk require?",
-            "What is reported when controls are ineffective?",
-            "How is this different from controls over reporting?"
+            "Which report describes controls over compliance?",
+            "Must the auditor also test compliance itself?",
+            "Does a material weakness affect low-risk status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Foundation's food program is a major program. Its rule is that a supervisor signs each application after checking the family's income.\n\nThe auditor does not go straight to the incomes. It takes 40 applications and looks for the **supervisor's signature and evidence of the check**. That tests the control. Then, separately, it recomputes the incomes for a sample, which tests **compliance**.\n\nIn the foundation's travel program, also major, nobody approves anything. The control is likely to be ineffective, so there is nothing to test. The auditor reports a material weakness, sets control risk at the maximum, and considers testing more of the travel costs.",
+          "text": "Grizzly Foundation's food program is a major program. Its rule is that a supervisor checks each family's income and signs the application before any food is given out.\n\n1. **Understand the control.** The auditor learns who signs, when, and what the supervisor looks at.\n2. **Plan and test the control.** The auditor takes 40 applications and looks for the signature and evidence of the income check. All 40 have both.\n3. **Test compliance separately.** The auditor recomputes income for a sample of families and compares it with the limit. The signature shows that the control ran. The recomputation shows whether the families qualified.\n\n**Change one fact.** Nobody reviews the applications at all. The control over eligibility is likely to be ineffective, so there is nothing to test. The auditor reports a significant deficiency or, as is likely here, a material weakness. It sets control risk at the maximum and considers recomputing income for many more families.\n\nThe compliance test is done in both cases. Only the test of the control drops out.",
           "followups": [
             "What if the signatures were there but the incomes were wrong?",
-            "Would GAAS alone have required these tests?",
+            "What would a control over the grant period look like?",
             "Does the auditor give an opinion on these controls?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters.v2",
           "preset": "card-matters",
-          "text": "A program can comply by luck. Every family this year may have qualified because one careful worker turned the others away. She retires in March. If the auditor only tested the outcome, the report would be clean, and the agency would send another $2 million into an office with no system at all.\n\nAn auditor who brings the habits of a commercial audit and skips these tests has not done a single audit. The agency would be told nothing about controls over its program, although that is one of the things that the law set out to give it.",
+          "text": "A program can comply for a year by luck, and only a test of controls shows the difference. Federal awards often continue for years, so the agency needs to know whether the next grant will be handled properly too.\n\nSuppose that every family in Polar Center's housing program qualified this year because one careful clerk turned the others away. There is no written procedure and no review of the clerk's work. The auditor is used to commercial audits, where testing controls is optional. It tests a sample of families, finds no errors, and skips the controls.\n\n- **The report** says nothing about the missing review, so it looks as though controls were tested and found sound.\n- **The agency** awards another $2,000,000.\n- **The clerk** retires in March. The replacement approves whoever applies, and homes go to families who do not qualify while others wait.\n\nThe single audit was also not done properly. Tests of controls over compliance are required for a major program, and nothing suggested to the auditor that this control was ineffective, because it never looked.\n\nHad it looked, the report would have described a weakness before any money was lost. Polar Center would have had to write a corrective action plan, and next year's auditor would have followed up on it.",
           "followups": [
-            "Which reports describe these controls?",
-            "What makes a control deficiency a material weakness?",
-            "Who fixes the weakness, and how is it tracked?"
+            "What does the auditor do when controls are likely ineffective?",
+            "Where does the report on these controls appear?",
+            "What if the center misstates that a finding was fixed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "046330d9d639",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Opinions come where the auditor did enough work to judge: the financial statements, the SEFA in relation to them, and compliance for each major program.\n\nControls, and compliance under GAGAS, were tested only as far as needed, so the reports describe testing and findings without an opinion.",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor gives an opinion only where the work was designed to support one. Everything else is a report on what was tested and what was found.\n\n**Opinions:**\n\n- **Financial statements.** This is the ordinary GAAS opinion.\n- **SEFA.** The opinion is given in relation to the financial statements as a whole, not on the schedule standing alone.\n- **Compliance for each major program.** Each one gets its own opinion: unmodified, qualified, adverse, or a disclaimer.\n\n**No opinion:**\n\n- **Internal control over financial reporting.** The GAGAS report describes the scope of testing and any findings.\n- **Compliance under GAGAS.** The same report covers laws and agreements that could affect the financial statements. The auditor tests them for the financial statement audit, not to conclude on compliance as a whole.\n- **Internal control over compliance.** This report describes testing and any significant deficiencies or material weaknesses. It is usually combined with the report on major programs.\n\nThe word \"compliance\" is on both lists, and that is a trap to watch for on the exam. Compliance for a major program gets an opinion, because the auditor tested that program's direct and material requirements in depth. Compliance in the GAGAS report does not.\n\nControls never get an opinion in a single audit, even though the auditor must test controls over compliance for major programs. The tests support the auditor's risk assessment and the report of weaknesses. They are not planned to support a conclusion on whether controls as a whole are effective.",
           "followups": [
-            "How many documents do these reports make up?",
-            "What does \"in relation to\" mean for the SEFA?",
-            "Can one program's opinion differ from another's?"
+            "What does a qualified opinion on one program change?",
+            "Which findings go in the schedule of findings?",
+            "When is a disclaimer given on a major program?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-example.v2",
           "preset": "card-example",
-          "text": "Polar University has two major programs. Its auditor's package says:\n\n- Financial statements: **unmodified opinion**. The SEFA: fairly stated **in relation to** them.\n- Student aid: **unmodified opinion** on compliance. Research: **qualified opinion**, because $210,000 of costs broke the grant rules.\n- Internal control over financial reporting, and compliance under GAGAS: one significant deficiency described, **no opinion**.\n- Internal control over compliance: one material weakness in the research program, **no opinion**.\n\nThe university's press office writes, \"Auditors approve our controls.\" That is wrong twice over. There is no opinion on controls, and the report describes problems in both kinds.",
+          "text": "Polar University has two major programs, student aid and research. Its auditor's reports read, in brief:\n\n1. **Financial statements:** unmodified opinion. The SEFA is fairly stated in relation to them.\n2. **Student aid compliance:** unmodified opinion.\n3. **Research compliance:** qualified opinion, because $210,000 of costs broke the grant rules, which is material to that program but not pervasive.\n4. **Controls over financial reporting, and compliance under GAGAS:** one significant deficiency described, no opinion.\n5. **Controls over compliance:** one material weakness in research, no opinion.\n\nThe press office wants to announce, \"Auditors approve our controls.\" It may not say that. Items 4 and 5 give no opinion on controls, and both describe problems.\n\n**Change one fact.** The auditor finds no deficiencies of any kind. The announcement would still be wrong. The report would say that no material weaknesses were identified in the testing that was done. That describes the result of limited work and is not an opinion that controls are effective.",
           "followups": [
-            "Can the statements be clean if research is qualified?",
-            "Where are the $210,000 of costs listed?",
-            "Who receives this package?"
+            "How are the $210,000 of costs reported?",
+            "Is the university still a low-risk auditee next year?",
+            "Where is the reporting package sent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters.v3",
           "preset": "card-matters",
-          "text": "A federal grants officer reads for one thing: did my program follow the rules? If the reports ran together, a clean opinion on the statements could be taken as a clean opinion on the program, and nobody would ask about grant money that was misused.\n\nThe auditor faces the reverse risk. If its wording on controls sounded like an opinion, it would be answering for every control in the organization, when it tested a small part of them. Sorting the reports into verdicts and descriptions keeps each reader from leaning on something that was never offered.",
+          "text": "Several readers use the same package, and each needs to know which statements it can lean on. An opinion is a conclusion that the auditor stands behind. A report without an opinion passes on information. Confusing the two leads readers to trust something that was never offered.\n\nSuppose that an officer at a federal agency funds Grizzly County's transit program. The officer sees an unmodified opinion on the county's financial statements, takes it to cover the grant, and reads no further. The opinion on transit was qualified, because $300,000 of costs were not allowable.\n\n- The officer approves next year's $3,000,000 without asking about the costs.\n- The county has no pressure to correct its approval process.\n- The same kind of cost is charged again.\n\nThe other readers face the same risk from a different side. A bank may take the GAGAS report for assurance that controls are sound and lend on easier terms, when the auditor said plainly that it gave no opinion on them.\n\nThe auditor needs the separation too. If its wording on controls read like an opinion, it could be held to answer for every control in the entity, when it had tested only some of them.",
           "followups": [
-            "Which of these reports come from GAGAS?",
-            "What is in the schedule of findings?",
-            "How does a corporate audit's reporting compare?"
+            "What are the three parts of the schedule of findings?",
+            "When is an adverse opinion given on a program?",
+            "Which standards require the report on financial reporting controls?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.single-audit-reports.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters": 2
+        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters": 3,
+        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-detail": 1
       }
     },
     {
@@ -617,37 +630,37 @@
       "hash": "aaad1744bcb4",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each federal program belongs to somebody. The agency that pays for school lunches wants to know about school lunches, not about the county as a whole.\n\nSo the auditor measures a problem against the program it is in. Fifty thousand dollars may be a crumb in the county's budget and a large slice of one small program.\n\nAnd the bad news stays where it belongs. The lunch program's opinion becomes \"complied, except for this\". The road program did nothing wrong, so its opinion is untouched, and so is the one on the county's statements, where $50,000 changes nothing.",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only the program with the problem gets a qualified opinion, because compliance is judged one major program at a time. Each program has its own agency, its own rules, and its own money. The agency that pays for it wants to know about that program, not about the entity as a whole.\n\nThis gives a single audit two measures of materiality:\n\n- **Financial statements.** Misstatements are judged against the statements as a whole.\n- **Compliance.** Noncompliance is judged against the one major program it occurred in. An amount too small to matter to the entity can be material here.\n\nOnce noncompliance is material to a program, its spread and its cause decide the type of opinion:\n\n| Cause | Not pervasive to the program | Pervasive to the program |\n|---|---|---|\n| Noncompliance | Qualified | Adverse |\n| Not enough evidence | Qualified | Disclaimer |\n\n\"Pervasive\" is judged within the program as well. A problem that runs through most of a program's spending can bring an adverse opinion on that program while every other opinion stays unmodified.\n\nThe separation works in the other direction too. A clean opinion on the financial statements says nothing about whether any program followed its rules.\n\nA qualified opinion does not end the matter. Material noncompliance is also reported as a federal award finding, with any questioned costs, and the auditee must write a corrective action plan. A modified opinion on a Type A program also keeps the auditee from qualifying as low risk.",
           "followups": [
-            "What if the noncompliance were pervasive?",
-            "What if the auditor could not get the evidence?",
-            "How does the auditor set materiality for a program?"
+            "How does the auditor choose which programs are major?",
+            "What must a federal award finding include?",
+            "When do questioned costs have to be reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City has three major programs: housing $4,000,000, transit $2,500,000, and a senior center $500,000. Materiality for the city's own statements is $1,200,000.\n\nAt the senior center, the auditor finds $65,000 of repairs that the grant does not allow. $65,000 ÷ $500,000 = 13% of that program. It is material there, but limited to one kind of cost.\n\n- Senior center: **qualified** opinion on compliance.\n- Housing and transit: **unmodified**.\n- Financial statements: **unmodified**, since $65,000 is far below $1,200,000.\n\nThe $65,000 also appears in the schedule of findings as questioned costs, being over $25,000 for one type of requirement.",
+          "text": "Bear City has three major programs: housing ($4,000,000), transit ($2,500,000), and a senior center ($500,000). Materiality for its financial statements is $1,200,000. At the senior center, the auditor finds $65,000 of repairs that the grant does not allow.\n\n1. **Measure it against its own program.** $65,000 ÷ $500,000 = 13% of the senior center's spending, which the auditor judges material.\n2. **Ask how far it spreads.** It is limited to one kind of cost, so it is not pervasive.\n3. **Set the opinions.** Senior center: **qualified**. Housing and transit: **unmodified**. Financial statements: **unmodified**, since $65,000 is far below $1,200,000.\n\nThe $65,000 is also reported as questioned costs, because it exceeds $25,000 for one type of requirement.\n\n**Change one fact.** The auditor finds unallowed costs in nearly everything the center bought, $390,000 in all. $390,000 ÷ $500,000 = 78%, so the noncompliance is pervasive, and the opinion on the senior center becomes **adverse**. The other opinions still do not change, because $390,000 is also below the city's materiality.",
           "followups": [
-            "Would $65,000 be material to housing?",
-            "When would the senior center's opinion be adverse?",
-            "Must the city pay the $65,000 back?"
+            "What if the center could not produce its records?",
+            "What does the city have to prepare in response?",
+            "Would $65,000 be material to the housing program?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that a city's senior center program spends $65,000 of its $400,000 on repairs that the grant does not allow. Judge the $65,000 against the whole city, and it disappears. The agency that funds the center reads \"complied in all material respects\" and pays for next year's repairs too.\n\nSpreading the bad news too widely is unfair in another way. If one program's problem modified the opinion on housing, a housing agency might freeze money for tenants over repairs at a senior center. Keeping the opinions separate lets each agency act on its own program.",
+          "text": "Judging each program separately keeps a small program's trouble from vanishing inside a large entity. It also keeps that trouble from spreading to programs that did nothing wrong.\n\nSuppose that Sloth County's $400,000 youth program charges $72,000 for months after the grant ended. The county's budget is $90,000,000. An auditor who measures the $72,000 against the whole county finds that it is less than a tenth of 1% and gives an unmodified opinion on the program.\n\n- **What the agency reads:** the youth program complied, in all material respects.\n- **What happened:** $72,000 ÷ $400,000 = 18% of the program's money paid for costs outside the grant period.\n- **What follows:** the agency renews the grant, and the late charges go on.\n\nNow take the opposite error. The auditor lets the youth program's problem modify the opinions on the county's housing and food programs as well. Their agencies may hold back money over something that had nothing to do with them, and tenants and families pay for a mistake made in another office.",
           "followups": [
-            "What is a direct and material requirement?",
-            "Does the finding affect low-risk status next year?",
-            "Can several small breaches add up within a program?"
+            "What kind of finding would the $72,000 be?",
+            "What is a direct and material compliance requirement?",
+            "Does a qualified program opinion affect next year's program selection?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -655,8 +668,9 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.major-program-materiality.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.major-program-materiality.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters": 2
+        "aud-uniform-guidance-for-single-audits.major-program-materiality.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters": 3,
+        "aud-uniform-guidance-for-single-audits.major-program-materiality.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "76e6ec95969d",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine a school report. The first page gives the grades at a glance. Then come the teachers' comments, sorted by subject.\n\nThe schedule works the same way. Part one is the summary: what kind of opinions, any serious weaknesses, which programs were tested. Someone with two minutes reads only that. Part two holds the problems found in the audit of the financial statements. Part three holds the problems found in the federal programs, with the dollar amounts in question.\n\nThe auditor writes it, since these are its results. The organization answers in documents of its own.",
+          "id": "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The schedule gathers the auditor's results in one document, sorted so that each reader can find the part it needs. The auditor prepares it, because the findings are the auditor's own conclusions.\n\n1. **Summary of the auditor's results.** A quick overview: the type of opinion on the financial statements, whether significant deficiencies or material weaknesses were found, the type of opinion on each major program, the list of major programs, the Type A threshold, and whether the auditee qualified as low risk.\n2. **Financial statement findings.** Matters that GAGAS requires to be reported, such as a material weakness in internal control over financial reporting.\n3. **Federal award findings and questioned costs.** Problems in the federal programs, such as material noncompliance, weaknesses in controls over compliance, and questioned costs above the reporting limit.\n\nEach federal award finding is written in a set form. It gives the program and award, the criteria (what should have happened), the condition (what did happen), the cause, the effect, any questioned costs, whether it repeats a prior finding, a recommendation, and the views of responsible officials. An agency can then act on it without calling the auditor.\n\nAn exam question may test who prepares what. The **auditee** prepares the SEFA, the summary schedule of prior audit findings, and the corrective action plan. The names are close, so read them carefully. The schedule of findings and questioned costs covers this year and is the auditor's. The summary schedule of prior audit findings covers earlier years and is the auditee's.",
           "followups": [
-            "What does the auditee prepare in response?",
-            "What details does each federal finding need?",
-            "What if there are no findings at all?"
+            "What are the three reasons for questioning a cost?",
+            "When are questioned costs large enough to report?",
+            "What does the auditor do about prior findings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-example.v2",
           "preset": "card-example",
-          "text": "For Grizzly County, the auditor's schedule reads, in brief:\n\n**1. Summary.** Statements: unmodified. Compliance: qualified for transit, unmodified for housing. Type A threshold: $1,000,000. Not a low-risk auditee.\n\n**2. Financial statement findings.** One person both opens the mail and records receipts: a significant deficiency in internal control over financial reporting.\n\n**3. Federal award findings.** Transit: $85,000 of travel that the grant does not allow, with the cause, the effect, and a recommendation.\n\nA bank would read part 2. The transit agency goes straight to part 3. If the mail weakness also affected how a federal program's cash was handled, it could belong in **both** parts.",
+          "text": "Grizzly County's auditor has finished its work and sorts the results into the schedule.\n\n1. **Summary.** Financial statements: unmodified opinion. Transit: qualified opinion on compliance. Housing: unmodified opinion. Type A threshold: $1,000,000. The county is not a low-risk auditee.\n2. **Financial statement findings.** One person both opens the mail and records the receipts. This is a significant deficiency in internal control over financial reporting.\n3. **Federal award findings.** Transit was charged $85,000 for travel that the grant does not allow. The finding gives the criteria, condition, cause, effect, questioned costs of $85,000, and a recommendation.\n\nA bank that lends to the county will read part 2. The transit agency goes to part 3.\n\n**Change one fact.** The person who opens the mail also handles repayments under the housing program and records them. The weakness now concerns a federal program too. It may be a deficiency in internal control over compliance, and if it is significant, the auditor reports it in part 3 as well as in part 2.",
           "followups": [
-            "What does the county's corrective action plan say?",
-            "Does the travel cost appear in part 2 as well?",
-            "Who follows up on these findings next year?"
+            "What does the county's corrective action plan cover?",
+            "Who follows up on the travel finding next year?",
+            "Why was the county not a low-risk auditee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-matters.v2",
           "preset": "card-matters",
-          "text": "Dozens of agencies may read the same package, and none of them wants to search 200 pages. The summary tells each one at once whether its program was tested and what came of it. Put a finding in the wrong part, and the agency that should act on it may never see it.\n\nWho writes it matters too. If the organization drafted its own list of problems, it would be tempted to soften a few. The auditor writes the findings, and the organization writes what it will do about them. When the two are mixed up, nobody can tell a finding from an excuse.",
+          "text": "The schedule is how a problem reaches the person who can do something about it. A reporting package can run to hundreds of pages, and an officer at a federal agency wants to know one thing: was my program tested, and what came of it?\n\nSuppose that Panda Community Clinic's auditor finds that $140,000 of a nutrition grant was spent on people who did not qualify. The auditor mentions it only among the financial statement findings, in general words, and lists no questioned costs in part 3.\n\n- **The nutrition agency** looks at part 3, sees nothing, and closes its file.\n- **The clinic** gets no request to repay or explain the $140,000.\n- **Next year's auditor** has no federal award finding to follow up on.\n\nThe spending continues, though the auditor knew about it.\n\nWho writes the schedule matters as well. If the clinic drafted its own findings, it would be tempted to soften the condition and leave out the cause. So the auditor writes what went wrong, and the clinic writes its response in a separate corrective action plan. A reader can always tell a finding from an explanation, and can judge whether the plan answers the problem.",
           "followups": [
-            "What is the summary schedule of prior audit findings?",
-            "Where is the whole package sent?",
-            "What counts as a questioned cost?"
+            "Where is the reporting package submitted?",
+            "What details must each federal award finding give?",
+            "What is the data collection form?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.schedule-of-findings-parts.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "22c90577d64d",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Questioned\" is a careful word. The auditor is not saying that the money was stolen, or that it must be paid back. It is saying, \"Someone needs to answer for this.\"\n\nThere are three ways for a cost to raise that question. It broke a rule. Or there is no paper to show what it was. Or it is out of line with common sense, such as $900 for an office chair.\n\nThe three are independent. A cost can have a perfect receipt and still break a rule, and a cost that was entirely proper can be questioned because the receipt was lost.",
+          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A questioned cost is one that the auditor cannot accept as a proper charge to the federal program. \"Questioned\" is a careful word. It does not say that money was stolen, or that it must be repaid. It says that someone has to answer for the cost.\n\nThe three reasons are separate, and any one is enough:\n\n1. **Violation.** The cost broke a requirement, such as a law, a regulation, or a term of the award. A perfect invoice does not help. The question is whether the program may pay for this at all.\n2. **Not supported.** There is not enough documentation to show what the cost was for. It may have been entirely proper, but the auditee cannot prove it, and proving it is the auditee's job.\n3. **Unreasonable.** The cost was of an allowed kind and is documented, but it appears to be more than a careful person would have paid.\n\nThe remedy differs too. Missing support can sometimes be found, and then the question goes away. A violation cannot be cured with paper.\n\nQuestioned costs also have a use beyond the finding itself. If known or likely questioned costs exceed 5% of a Type A program's expenditures, the program cannot be low risk the next year.\n\nOn the exam, watch for the choice that limits questioned costs to fraud, or to spending that broke a rule. An honest cost with a lost receipt can be questioned as well.",
           "followups": [
-            "Who decides whether the money is repaid?",
-            "What is the difference between known and likely costs?",
-            "When must questioned costs be reported?"
+            "When must questioned costs be reported as a finding?",
+            "What does a finding say besides the amount?",
+            "What do the federal cost principles require of a cost?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Health Center runs a federal nutrition program. The auditor questions three costs:\n\n- **$12,000** for a staff party. The receipt is there and the price was fair, but the grant does not allow entertainment: a **violation**.\n- **$7,500** paid to \"consultant\", with no contract and no invoice: **not supported**.\n- **$3,000** a night for a hotel during a two-day training, when others nearby charged $200: **unreasonable**.\n\nIt leaves alone $40,000 of food, although it is the largest item, because the invoices, prices, and purpose are all in order.\n\nIf the center finds the consultant's contract and invoice, the second question may be answered. The first cannot be, whatever papers turn up.",
+          "text": "Koala Health Center runs a federal nutrition program. The auditor takes four costs in turn and asks the same three questions of each: allowed, supported, reasonable?\n\n1. **$12,000 staff party.** The receipt is in the file and the price was fair, but the grant does not allow entertainment. Questioned as a **violation**.\n2. **$7,500 paid to \"consultant\".** There is no contract and no invoice. Questioned as **not supported**.\n3. **$3,000 a night for a hotel** during a two-day training. Similar hotels nearby charged $200. The cost has a receipt and training is allowed, but the price appears **unreasonable**.\n4. **$40,000 of food.** The invoices, prices, and purpose are all in order. **Not questioned**, though it is the largest item.\n\n**Change one fact.** The center finds the consultant's contract, invoice, and report, and they show useful work for the program. The $7,500 is now supported, so the reason for questioning it is gone. No document would do the same for the party, because its problem is the rule, not the paper.",
           "followups": [
-            "Would these three be added together for reporting?",
-            "Could the hotel cost be partly allowed?",
-            "How should the finding describe the party?"
+            "Would these costs all fall under one compliance requirement?",
+            "What if the consultant was debarred from federal work?",
+            "When would these costs lead to a reported finding?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-matters.v2",
           "preset": "card-matters",
-          "text": "For the grantee, a questioned cost can turn into a bill. If the federal agency agrees with the auditor, the money goes back, and it has to come from somewhere else, such as donations that were meant for clients.\n\nThat is why missing paper is on the list next to broken rules. An auditor who only looked for violations would pass over $7,500 paid to nobody in particular, which is just what a dishonest manager would hope for. And a grantee that knows this keeps its receipts, the cheapest protection that it has.",
+          "text": "A questioned cost is how the auditor tells the federal agency that a charge needs an answer. If the agency agrees with the auditor, the money may have to go back, and a nonprofit usually has to find it somewhere else.\n\nAll three reasons are needed, because each stops a different way of losing money. Suppose that an auditor of Panda Shelter looks only for broken rules.\n\n- **Nothing on paper.** A manager has paid $48,000 over the year to a \"maintenance service\" that does not exist. No rule forbids maintenance, so the auditor passes it, though there is not one invoice.\n- **A friend's price.** The shelter bought $20,000 of furniture worth $6,000 from the manager's cousin. The furniture exists and is allowed, so the auditor passes that too.\n\nThe agency is told that costs were in order. The shelter has lost $48,000 + $14,000 = $62,000, which could have paid for beds, and the manager is still in charge.\n\nThe rule on documents also protects honest grantees who take it seriously. A shelter that keeps its contracts, invoices, and time records can answer a question in an afternoon. One that does not may have to repay money that it spent exactly as it should have.",
           "followups": [
-            "Which cost principles do federal grants follow?",
-            "Does a questioned cost change the opinion?",
-            "What can the grantee say in its defense?"
+            "What must the auditor report about fraud in a federal program?",
+            "Which requirement covers whether costs are allowable?",
+            "What does the auditee prepare in response to a finding?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-example": 2,
+        "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.questioned-costs-sources.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "849a6cca3009",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor tested a sample and found $9,000 of bad costs. That is what it knows. But it looked at only a part of the spending, and if the rest is like the sample, about $40,000 is probably bad.\n\nThe rule asks about the larger question: how much is likely wrong here in all? More than $25,000 means that the agency should hear about it.\n\nWhat goes into the report as the questioned cost is the $9,000 that the auditor can point to, item by item. The $40,000 is what makes it worth reporting.",
+          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A finding must be reported because the likely amount, $40,000, is over $25,000. The $9,000 is under the limit, but the rule asks about known **or** likely costs, and either one is enough.\n\nThe two amounts mean different things:\n\n- **Known questioned costs** are the ones the auditor has identified, item by item. Here they total $9,000.\n- **Likely questioned costs** are the auditor's best estimate of the total. The auditor tested only a sample, so the estimate carries the sample's results over to the spending that was not tested. The $40,000 includes the $9,000, so about $31,000 more is probably wrong and has not been located.\n\nThe likely amount decides **whether** to report. The known amount is **what** is reported as the questioned cost, because the auditor can support it with specific items.\n\nThe limit has a scope as well. It applies to one type of compliance requirement in one major program. Amounts for eligibility and amounts for allowable costs are not added together, and neither are amounts from two programs.\n\nDo not read $25,000 as a measure of materiality for the opinion. A program's opinion depends on whether noncompliance is material to that program. A finding can be reported although the opinion is unmodified.\n\nOther matters go into the findings on their own terms, whatever the dollar amount: material noncompliance, significant deficiencies and material weaknesses in internal control over major programs, and known or likely fraud affecting a federal award.",
           "followups": [
-            "How is the likely amount estimated?",
-            "Is the likely amount disclosed as well?",
-            "What if both amounts were under $25,000?"
+            "What information does a finding have to include?",
+            "How do questioned costs affect a program's low-risk status?",
+            "What are the 12 types of compliance requirements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example.v2",
+          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Health Center's auditor tests three requirements. Allowable costs have $6,000 known but $31,000 likely, so report a finding, stating the $6,000.\n\nEquipment has $4,000 known and $18,000 likely, both under $25,000, so no finding. Matching has $27,000 known, so report it. Each requirement is judged separately, not added together.",
+          "text": "Koala Health Center's auditor has results for three types of requirements in one major program and takes them one at a time.\n\n1. **Allowable costs:** $6,000 known, $31,000 likely. The likely amount is over $25,000, so **report** a finding, with known questioned costs of $6,000.\n2. **Equipment:** $4,000 known, $18,000 likely. Both are under $25,000, so these costs do **not** require a finding.\n3. **Matching:** $27,000 known. The known amount alone is over $25,000, so **report** it.\n\nThe likely amounts for the first two types would total $31,000 + $18,000 = $49,000, but that sum is never used. Each type of requirement is judged alone.\n\n**Change one fact.** The $4,000 of equipment costs came from an employee who bought tools with program money and sold them. That is fraud affecting a federal award, so the auditor **reports** it even though the amounts are small. The $25,000 limit is for ordinary questioned costs and does not shield fraud.",
           "followups": [
-            "How is the likely amount estimated?",
-            "Would these findings change the compliance opinion?",
-            "What else must the finding include?"
+            "Could the opinion on this program still be unmodified?",
+            "Would the result change if equipment were in another program?",
+            "What else must the allowable costs finding include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-matters.v2",
           "preset": "card-matters",
-          "text": "If only known costs counted, the size of the sample would decide what the agency hears. An auditor who tested ten items could find $9,000, stay under the limit, and say nothing, while the same program at another firm that tested sixty would be reported. The less an auditor looked, the cleaner the grantee would seem.\n\nCounting the likely amount removes that reward. The agency learns of a problem that probably runs to $40,000 while it can still ask for records. The grantee is told to look for the other $31,000 before somebody else does.",
+          "text": "Counting likely costs keeps the size of the auditor's sample from deciding what the agency hears. If only known costs counted, the less an auditor tested, the cleaner the program would look.\n\nSuppose that two firms audit two similar programs, each with about $60,000 of improper payroll charges. One firm tests 60 items and finds $28,000 of them. The other tests 10 items and finds $5,000. On known costs alone, the first program has a finding and the second has none, although their problems are the same size. With likely costs included, the second firm estimates about $60,000 and must report as well.\n\nIf that second firm looked only at its $5,000:\n\n- **The agency** would be told nothing and would keep paying.\n- **The grantee** would not be asked to look for the other $55,000, or to fix its payroll records.\n- **Next year** the same error would continue, with twice as much to explain.\n\nThe reported amount stays at the $5,000 that can be shown, which is fair to the grantee. It is not billed for an estimate. It is put on notice that the problem is probably larger, and the agency can ask for the records while they still exist.",
           "followups": [
-            "Who has to find the rest of the bad costs?",
-            "Does the limit apply to nonmajor programs?",
-            "How is fraud in a federal program reported?"
+            "Who writes the plan to correct the problem?",
+            "How long must the auditor keep its documentation?",
+            "Does a corrected finding still appear next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example": 2,
-        "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example": 3,
+        "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-detail": 1
       }
     }
   ]

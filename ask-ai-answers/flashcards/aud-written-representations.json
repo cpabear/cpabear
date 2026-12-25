@@ -6,46 +6,47 @@
       "hash": "dd83c2f76e8c",
       "answers": [
         {
-          "id": "aud-written-representations.two-purposes.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The letter does two jobs. First, it settles who owns the statements. Management signs to say, \"These are ours. We prepared them, and we gave you what you needed to check them.\" An audit makes no sense if the people behind the numbers will not stand behind them.\n\nSecond, it records things that live in people's heads. No invoice shows whether a company intends to close a factory or has made a secret promise to a customer. The auditor asks, and then has the answer put in writing next to whatever other evidence exists.",
+          "id": "aud-written-representations.two-purposes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The letter does one job for the statements as a whole and another for particular facts.\n\n**Confirming responsibility.** An audit rests on the idea that management prepares the statements and the auditor gives an opinion on them. The engagement letter sets that out at the start. The representation letter closes the loop: management confirms in writing that it did its part, by preparing the statements, looking after internal control, giving full information and access, and recording all transactions. If management will not stand behind its own statements, there is nothing sound to audit.\n\n**Supporting other evidence.** Some facts leave little trace in the records:\n\n- what management intends to do, such as holding a bond to maturity or refinancing a short-term loan\n- whether something exists that nobody recorded, such as a side agreement with a customer\n- what management believes, such as whether its assumptions for an estimate are appropriate\n\nFor these, the auditor asks and has the answer put in writing. The auditor still looks for support elsewhere. With a stated intention, it considers whether management's past actions fit the plan.\n\nThe word \"support\" is the one to remember. A representation adds to other evidence and does not stand in for it. An exam question may describe a letter that is used as the only evidence for a balance that could have been tested, such as inventory or cash. That is wrong, however senior the person who signs.",
           "followups": [
-            "Which matters are hardest to verify another way?",
-            "Can the letter replace other audit work?",
-            "Who signs the letter?"
+            "Who should sign the letter?",
+            "Which representations are required in every audit?",
+            "What date does the letter carry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.two-purposes.card-example.v1",
+          "id": "aud-written-representations.two-purposes.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s letter to its auditor contains these two sentences:\n\n- \"We have fulfilled our responsibility for the preparation and fair presentation of the financial statements.\" This **confirms responsibility**. It is not evidence about any one balance.\n- \"We have no plans to close the Elmwood plant.\" This **supports other evidence**. The plant's remaining life, and so its depreciation, depends on that intention.\n\nThe auditor does not rely on the second sentence alone. It also reads the board minutes and the budget, which includes new equipment for Elmwood in Year 2. The sentence and the records agree.",
+          "text": "Koala Co.'s letter to its auditor contains these two sentences.\n\n1. **\"We have fulfilled our responsibility for the preparation and fair presentation of the financial statements.\"** This confirms responsibility. It is not evidence about any one balance.\n2. **\"We intend to keep operating the Elmwood plant for at least ten more years.\"** This supports other evidence. The plant's useful life, and so its yearly depreciation, depends on that plan.\n\nThe auditor does not stop at the second sentence. It reads the board minutes and the budget, which includes new equipment for Elmwood in Year 2. The records and the sentence agree, so together they support the ten-year life.\n\n**Change one fact.** The minutes show that the board has asked for bids to sell Elmwood. The sentence now conflicts with other evidence, so it cannot settle the question. The auditor asks management to explain, looks at the bids, and works out what the evidence as a whole says about the plant's life. The first sentence is still needed whatever the answer turns out to be.",
           "followups": [
-            "What if the minutes discussed closing Elmwood?",
-            "What other intentions affect the accounting?",
-            "Which responsibilities does the letter have to cover?"
+            "What if management cannot explain the conflict?",
+            "What other plans of management affect the accounting?",
+            "Would Koala's lawyer also sign this letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.two-purposes.card-matters.v1",
+          "id": "aud-written-representations.two-purposes.card-matters.v2",
           "preset": "card-matters",
-          "text": "After a fraud comes to light, managers sometimes say, \"We thought the auditors handled that.\" The signed letter closes off that excuse. It shows that management knew the statements were its own and claimed to have handed over everything.\n\nThe second purpose matters for the numbers. Whether a debt is shown as current can turn on what the company intends and is able to do. If nobody asks for that intention in writing, a lender may be looking at a balance sheet built on a remark someone made in a hallway, and no one can later say who made it.",
+          "text": "Without the letter, two important things would rest on memory and goodwill: who answers for the statements, and what management told the auditor.\n\nTake the first. After a fraud comes out, officers sometimes say, \"We thought the auditors handled that.\" A signed letter closes off that excuse. It shows that management knew the statements were its own and claimed to have handed over everything.\n\nThe second affects the numbers directly. Suppose that Panda Industries has a $3,000,000 loan due in four months. The CFO mentions in a meeting that the bank will surely refinance it for five years, and the staff auditor leaves it classified as long term. Nobody asks for the plan in writing or looks at the bank's correspondence. In fact, the bank has not been asked.\n\n- **The balance sheet** understates current liabilities by $3,000,000.\n- **A supplier** sees comfortable liquidity and ships goods on credit.\n- **When the loan falls due,** Panda cannot pay it, and no one can agree on what the CFO said.\n\nBeing asked to sign makes people more careful. A CFO who will say \"surely\" across a table may stop and check before signing it, and that check is often what brings out the truth.",
           "followups": [
-            "How does the auditor test stated intentions?",
-            "What happens if management will not confirm its responsibilities?",
-            "Does the letter reduce the auditor's own responsibility?"
+            "How do past actions help test a stated intention?",
+            "What happens if management refuses to confirm its responsibilities?",
+            "Can the letter say \"to the best of our knowledge\"?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.two-purposes.card-plain": 1,
-        "aud-written-representations.two-purposes.card-example": 1,
-        "aud-written-representations.two-purposes.card-matters": 1
+        "aud-written-representations.two-purposes.card-example": 2,
+        "aud-written-representations.two-purposes.card-matters": 2,
+        "aud-written-representations.two-purposes.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "47421004399e",
       "answers": [
         {
-          "id": "aud-written-representations.value-as-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If you buy a used car, you ask the seller whether it has ever been in an accident, and you would be uneasy if they refused to answer. You would also have a mechanic look under it.\n\nThe letter is the seller's answer. An audit cannot do without it, because a refusal says a lot and some facts are known only to management. But it comes from the very people whose work is being checked, so it adds to the auditor's own tests and never takes their place.",
+          "id": "aud-written-representations.value-as-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Representations cannot replace procedures, because they come from the people whose work is being audited. Someone who made an honest mistake will sign in good faith, and someone who committed fraud will sign as well. In both cases the signature proves nothing about the number.\n\n**Necessary.** The auditor cannot do without them. They are required in every audit. Some facts, such as what management intends, can be learned only by asking. And a refusal to sign is one of the clearest warning signs an auditor can get.\n\n**Not sufficient.** The auditor still performs every procedure it would have performed without the letter. If inventory should be counted, it is counted. A sentence in the letter does not shorten the list of tests.\n\nHow much a representation adds depends on the matter:\n\n- For something that can be tested, such as cash or receivables, it adds little.\n- For a matter of judgment or intent, it adds more, because other evidence is limited. Even then, the auditor considers whether management's past actions fit what it says.\n\nIf a representation **contradicts** other evidence, it does not win by being signed. The conflict is a problem to investigate.\n\nOn the exam, look for a stem in which a procedure is hard, costly, or late, and a choice offers to \"obtain a representation from management instead\". That choice is wrong. If a needed procedure cannot be done and no other evidence is available, the auditor has a scope limitation, and the letter does not cure it.",
           "followups": [
-            "For which matters is the letter most valuable?",
-            "What if the letter contradicts other evidence?",
-            "Why is a refusal such a serious sign?"
+            "What are the two purposes of the letter?",
+            "What does the auditor do about a contradiction?",
+            "Which refusals lead to a disclaimer or withdrawal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.value-as-evidence.card-example.v2",
+          "id": "aud-written-representations.value-as-evidence.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries has $600,000 of inventory in a distant warehouse, and the CFO offers to put its existence in the representation letter. The auditor still must check it, by counting or by confirming and inspecting records. The letter only supports that.\n\nFor plans, such as keeping a product line, the letter carries more weight.",
+          "text": "Panda Industries has $600,000 of inventory in a distant warehouse. The audit is running late, and the CFO offers to state in the representation letter that the goods are there.\n\n1. **What would the auditor do without the letter?** It would count the goods, or confirm them with the warehouse and inspect records if that gives enough evidence.\n2. **Does the letter change that?** No. The auditor performs those procedures anyway.\n3. **What is the letter for, then?** It supports the result, and it records that management claims the inventory as its own.\n\nThe count finds $540,000 of goods, $60,000 less than recorded. The sentence would have hidden the shortage, even if the CFO believed it.\n\n**Change one fact.** The question is whether Panda will keep selling a slow product line, which affects how the goods are valued. No count can show that. The CFO's written statement now carries more weight. Even so, the auditor compares it with the sales plan and with what Panda did with other slow lines.",
           "followups": [
-            "How does past behavior support a stated intent?",
-            "What if the count cannot be performed?",
-            "Does the letter ever reduce the tests needed?"
+            "What if the CFO refused to sign after the count?",
+            "What if the inventory could not be counted at all?",
+            "Is the $60,000 listed in the letter if not corrected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.value-as-evidence.card-matters.v1",
+          "id": "aud-written-representations.value-as-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "Deadlines make the letter tempting. It costs one sentence, while testing costs days. An auditor who takes the sentence ends up with a file that says management believes its own numbers, which was never in doubt.\n\nSomeone inventing sales will sign a letter saying that the sales are real. So relying on it fails in exactly the audits where it matters, and the investors who lose money will ask what the auditor did apart from asking. The answer needs to be a list of tests, with the letter at the end of it.",
+          "text": "A representation costs one sentence, and testing costs days, so near a deadline the letter starts to look like a bargain. An auditor who accepts it ends up with a file that says only that management believes its own numbers.\n\nSuppose that Grizzly Inc.'s sales manager recorded $2,500,000 of false sales in December. The auditor sends confirmations, but many are not returned. Checking shipping records for the missing replies would take a week. Instead, the auditor adds a line to the letter that all receivables are valid, and the CFO signs. The CFO has been fooled too.\n\n- **Receivables and revenue** are overstated by $2,500,000.\n- **The opinion** is unmodified.\n- **A bank** lends against receivables that no customer owes.\n\nThe shipping records would have shown that nothing left the warehouse.\n\nThe example also shows why a sincere signature is no protection. The CFO did not lie. A representation can be no better than what the signer knows, and here the signer knew less than the documents did.\n\nWhen investors later ask what the auditor did about the sales, \"we asked management\" is not an answer. The answer has to be a list of tests, with the letter at the end of it.",
           "followups": [
-            "Is a missing letter a scope limitation?",
-            "How reliable is evidence that comes from management?",
-            "What does \"necessary but not sufficient\" mean here?"
+            "For which matters is a representation most valuable?",
+            "How might the CFO make inquiries before signing?",
+            "What if a document contradicts the letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.value-as-evidence.card-plain": 1,
-        "aud-written-representations.value-as-evidence.card-example": 2,
-        "aud-written-representations.value-as-evidence.card-matters": 1
+        "aud-written-representations.value-as-evidence.card-example": 3,
+        "aud-written-representations.value-as-evidence.card-matters": 2,
+        "aud-written-representations.value-as-evidence.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "28cb4cc02aba",
       "answers": [
         {
-          "id": "aud-written-representations.who-provides-representations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A signature is worth something only if the signer has the authority to make the promise and knows whether it is true. For financial statements, that is normally the person who runs the company and the person who runs its finances.\n\nThey cannot know every detail firsthand, so they may ask others in the company before signing. That is fine and even expected. But the people they ask do not sign in their place. The promise has to come from the top, where the responsibility sits.",
+          "id": "aud-written-representations.who-provides-representations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The signers need two things at once: the authority to answer for the statements and enough knowledge to know whether what they sign is true. The CEO and CFO normally have both. At an entity with different titles, the auditor looks for the people in equivalent roles, such as an owner-manager.\n\n**Knowledge does not have to be firsthand.** The CFO of a large company cannot know what every salesperson promised. Before signing, the officers may ask division controllers, the general counsel, or whoever prepared an account. The auditor may ask them to state in the letter that they made the inquiries they considered appropriate. The people they ask support the letter, but they do not sign in place of the officers.\n\n**\"To the best of our knowledge and belief\" is acceptable.** The auditor may accept that wording if the signers have the right responsibilities and knowledge. It does not allow management to leave out a required representation.\n\n**Those charged with governance** may be asked too, when appropriate. Their representations are in addition to management's and do not replace them.\n\nWatch for signers who do not fit:\n\n- A bookkeeper or staff accountant may know the records but does not carry responsibility for the statements.\n- Outside legal counsel is not management. Counsel's own letter about litigation is a separate piece of evidence.\n\nThe letter is addressed to the auditor, because it is evidence for the audit.",
           "followups": [
-            "May the signers say \"to the best of our knowledge\"?",
-            "When would the board be asked as well?",
-            "What if the CFO refuses but the CEO signs?"
+            "What if the CFO refuses but the CEO signs?",
+            "Do new officers have to cover earlier years?",
+            "What responsibilities do the signers confirm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.who-provides-representations.card-example.v1",
+          "id": "aud-written-representations.who-provides-representations.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. returns its representation letter signed by the controller and the company's outside lawyer. The CEO is traveling, and the CFO \"didn't want to hold things up.\"\n\nThe auditor sends it back. The lawyer is not part of management, and the lawyer's own letter about litigation is a separate piece of evidence. The controller knows the books but does not carry overall responsibility for the statements.\n\nThe auditor asks for the **CEO and CFO**. The CFO first checks with the controller and the sales director about side agreements, which is good practice, and then both officers sign.",
+          "text": "Grizzly Inc. returns its representation letter signed by the controller and the company's outside lawyer. The CEO is traveling, and the CFO \"didn't want to hold things up\". The auditor looks at each signer.\n\n1. **The lawyer** is not part of Grizzly's management. A lawyer's letter about litigation is useful, but it is different evidence.\n2. **The controller** knows the accounts but does not have overall responsibility for the statements.\n3. **The CEO and CFO** have that responsibility, and neither has signed.\n\nThe auditor sends the letter back and asks for the **CEO and CFO**. Before signing, the CFO asks the controller and the sales director about side agreements. Both officers then sign, to the best of their knowledge and belief.\n\n**Change one fact.** Grizzly is a small company with no CFO. The owner runs the business, and an outside bookkeeper keeps the records. The auditor asks for the owner's signature, because the owner has the role that a CEO and CFO would share. The bookkeeper can help the owner prepare but does not sign instead.",
           "followups": [
-            "Who signs at a small company with no CFO?",
             "Can the letter mention the inquiries the CFO made?",
-            "To whom is the letter addressed?"
+            "When might the auditor also ask the board?",
+            "What if the CEO refused to sign on return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.who-provides-representations.card-matters.v2",
+          "id": "aud-written-representations.who-provides-representations.card-matters.v3",
           "preset": "card-matters",
-          "text": "If a staff accountant signs, the letter fails at both of its jobs. The accountant may not know that the CEO promised a customer free returns, so the statement is worth little as evidence. And when the promise surfaces, the CEO can say, truthfully, \"I never signed anything.\"\n\nAsking the two top officers takes that way out. It also puts pressure on the right people: a CFO who has to sign personally tends to ask division managers some pointed questions first, and those questions sometimes bring out a problem before the statements reach a lender.",
+          "text": "The right signature puts the promise on the person who can be held to it, and who is able to find out whether it is true.\n\nSuppose that Sloth Bear Co. lets a staff accountant sign the letter. The CEO has promised the largest customer that it may return $1,800,000 of goods at any time. The accountant has never heard of this and signs that there are no side agreements.\n\n- **As evidence, the letter is empty.** The signer had no way to know.\n- **As a confirmation of responsibility, it is empty too.** When the goods come back, the CEO can say truthfully, \"I never signed anything.\"\n- **In the statements,** revenue of $1,800,000 was recorded with no allowance for returns or disclosure of the terms, and a lender relied on it.\n\nAsking the CEO would have put the question to the one person who knew the answer. The CEO would have had to disclose the promise or sign something false.\n\nThe requirement also has a useful effect before anyone signs. Officers who must put their own names to a page tend to ask their division heads some pointed questions first. Those questions sometimes bring out a problem while there is still time to correct the statements.",
           "followups": [
-            "Can a new CFO sign for earlier years?",
-            "What makes a signer knowledgeable enough?",
-            "Can the board sign in place of management?"
+            "What if the letter contradicts a customer's confirmation?",
+            "Does \"to the best of our knowledge\" weaken the letter?",
+            "What date should the CEO's signature support?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "aud-written-representations.who-provides-representations.card-plain": 1,
-        "aud-written-representations.who-provides-representations.card-example": 1,
-        "aud-written-representations.who-provides-representations.card-matters": 2
+        "aud-written-representations.who-provides-representations.card-example": 2,
+        "aud-written-representations.who-provides-representations.card-matters": 3,
+        "aud-written-representations.who-provides-representations.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "2808ec42fa87",
       "answers": [
         {
-          "id": "aud-written-representations.responsibility-representations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These four statements are management saying: \"The statements are our work. We looked after the system that produces them. We did not keep anything from you. And nothing was left out.\"\n\nAn audit is built on top of them. The auditor tests samples of what the company provides, so it has to be able to assume that management accepts the job of producing the statements and has opened the books. If any of the four is missing, the tests may have been run on an incomplete set of records, and nobody would know.",
+          "id": "aud-written-representations.responsibility-representations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These four statements are the conditions under which an audit makes sense, so the auditor needs all of them in every audit.\n\n1. **Preparing the statements.** Management says that the statements are its own work and are fairly presented under the framework agreed in the terms of the engagement. The auditor's role is to give an opinion on them, not to produce them.\n2. **Internal control.** Management says that it designed, put in place, and maintained the controls needed to keep the statements free from material misstatement, whether from error or fraud. This is a statement about its responsibility. It does not claim that every control worked.\n3. **Information and access.** Management says that nothing relevant was held back. The auditor tests only what it is shown.\n4. **All transactions recorded.** Management says that the records are complete. Testing recorded items cannot fully show what was left out.\n\nThe third and fourth are easy to mix up. The third is about what the **auditor** was given. The fourth is about what the **books** contain. A company can hand over every record it has, and still have made sales that were never written down.\n\nThese representations are not limited by materiality where they have no amount attached. \"We gave you all relevant information\" does not become \"all material information\".\n\nA refusal of any of the four has one result: the auditor disclaims an opinion or withdraws. The same holds if the four are signed but cannot be believed, because of serious doubts about management's integrity.",
           "followups": [
-            "What happens if management refuses one of these?",
-            "Can these four be limited to material matters?",
-            "How do these differ from the fraud representations?"
+            "Why can't a qualified opinion fix such a refusal?",
+            "What does management represent about fraud?",
+            "Who signs these representations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.responsibility-representations.card-example.v1",
+          "id": "aud-written-representations.responsibility-representations.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. changes the wording of its letter. Where the auditor had asked for \"all relevant information and access,\" Cub writes, \"We have provided the records we considered useful to you.\"\n\nIt looks like a small edit, but it changes the promise. Someone at Cub decided what was useful and may have held something back. The auditor asks what was left out and learns of a second bank account that \"hardly gets used.\"\n\nThe auditor gets the statements for that account and tests its activity. It also insists on the full wording, because a promise about the records that management chose to share says nothing about the rest.",
+          "text": "Cub Co. sends back its letter with one line reworded. The auditor had asked Cub to confirm that it provided \"all relevant information and access\". Cub writes, \"We have provided the records we considered useful to you.\"\n\n1. **Compare the promises.** The first covers everything relevant. The second covers what Cub chose to share.\n2. **Ask what the change leaves out.** The auditor asks, and learns of a second bank account that \"hardly gets used\".\n3. **Follow it up.** The auditor gets the statements for that account, tests its activity, and checks whether the transactions are in the books.\n4. **Get the full wording.** Cub signs the original line, because a promise about selected records says nothing about the rest.\n\n**Change one fact.** Cub gives the auditor the statements but still will not restore the wording. The auditor now lacks a required representation about management's responsibilities. Finding one account does not show that there is no third. After discussing it with management, the auditor **disclaims an opinion or withdraws**.",
           "followups": [
-            "What does the second account say about recorded transactions?",
-            "What if Cub will not restore the wording?",
-            "What did management agree to in the engagement letter?"
+            "What would the account's activity say about recorded transactions?",
+            "Could the auditor issue a qualified opinion instead?",
+            "What does the refusal suggest about Cub's other representations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.responsibility-representations.card-matters.v1",
+          "id": "aud-written-representations.responsibility-representations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Testing can show that recorded sales are real. It is much weaker at finding things nobody recorded, such as a loan from a friend of the owner or a bank account used for private deals. Here the auditor depends partly on management saying that everything is there, and a missing liability makes the company look safer than it is to the next lender.\n\nThat is why losing one of these four is treated so severely. A doubt about one balance can be fenced off with a qualified opinion. A doubt about whether the auditor saw the whole set of books cannot.",
+          "text": "An auditor can test what is in the records much better than what is missing from them. These four statements cover that blind side, and they also fix who is responsible for what.\n\nSuppose that Kodiak Co.'s owner borrowed $2,000,000 in the company's name from a friend. The loan was never recorded, and the money went to an account that the auditor was not told about. Every recorded balance passes its tests.\n\nIf the auditor asks for the four representations, the owner has to choose:\n\n- **Disclose the loan.** The liability goes on the balance sheet, and the next lender sees it.\n- **Refuse to sign.** The auditor disclaims an opinion or withdraws, and lenders know that something is wrong.\n- **Sign falsely.** The owner now has a signed lie to answer for.\n\nIf the auditor does not ask, the owner never has to choose. Liabilities are understated by $2,000,000, and a bank lends to a company that already owes more than it shows.\n\nThis is why the result of a refusal is so severe. A doubt about one balance can be set apart in a qualified opinion. A doubt about whether the auditor saw the whole set of books cannot be, because no one can say which numbers it touches.",
           "followups": [
-            "Which procedures look for unrecorded transactions?",
-            "Why does the letter mention internal control?",
-            "What opinion follows if these representations are unreliable?"
+            "Can materiality limit these four representations?",
+            "What if the auditor doubts the owner's integrity?",
+            "What else must the letter say about related parties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.responsibility-representations.card-plain": 1,
-        "aud-written-representations.responsibility-representations.card-example": 1,
-        "aud-written-representations.responsibility-representations.card-matters": 1
+        "aud-written-representations.responsibility-representations.card-example": 2,
+        "aud-written-representations.responsibility-representations.card-matters": 2,
+        "aud-written-representations.responsibility-representations.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "6b1c892a87bd",
       "answers": [
         {
-          "id": "aud-written-representations.fraud-representations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody volunteers that they are stealing, so what is the use of asking? Quite a lot. Management may know about someone else's theft, may have heard a rumor, or may be worried about a weak spot in the business. These statements ask it to say so.\n\nThey run from general to specific: preventing fraud is our job, here is where we think the risk is, here is what we know or suspect, and here is what others have told us. The last one covers accusations management does not believe. The auditor wants to judge those for itself.",
+          "id": "aud-written-representations.fraud-representations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The four statements ask management for everything it knows about fraud, from its general duty down to the rumors it has heard.\n\n1. **Responsibility.** Management accepts that preventing and detecting fraud, through internal control, is its job. The audit does not take that job over.\n2. **Risk assessment.** Management has shared where it thinks the statements could be misstated because of fraud. The auditor can compare that view with its own.\n3. **Known or suspected fraud.** The scope depends on who is involved. Fraud by **management** or by **employees with significant roles in internal control** is always covered. Fraud by **others** is covered when it could have a material effect.\n4. **Allegations.** These are claims made by employees, former employees, regulators, or others. Management must disclose them even if it does not believe them.\n\nThe third point carries the main trap. A theft of $500 by a stockroom clerk may fall below the line. The same theft by the controller does not, because the audit relies on that person's work and honesty.\n\nThe fourth has a trap as well. Management may not filter allegations by saying that they are unfounded. Whether they deserve attention is for the auditor to judge.\n\nA related representation covers noncompliance. Management has disclosed all known or suspected violations of laws and regulations whose effects should be considered in preparing the statements.\n\nNone of this replaces the auditor's own procedures to respond to the risk of fraud.",
           "followups": [
-            "Which known fraud must be disclosed whatever its size?",
-            "Does an anonymous tip count as an allegation?",
-            "What does the auditor do with an allegation?"
+            "What if a fraud representation conflicts with other evidence?",
+            "Does the letter for an integrated audit cover fraud differently?",
+            "What if management refuses a fraud representation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.fraud-representations.card-example.v1",
+          "id": "aud-written-representations.fraud-representations.card-example.v2",
           "preset": "card-example",
-          "text": "In October, a dismissed employee of Bear Co. emails the CEO, claiming that the warehouse manager sells stock on the side. The CEO thinks it is revenge and deletes the message.\n\nAt year-end, the CEO is ready to sign that Bear has disclosed any allegations of fraud. The auditor reads out what that covers: claims by employees, **former employees**, regulators, or others. It does not say \"claims we believe.\"\n\nThe CEO mentions the email. The auditor looks into it, compares the warehouse's shipping records with its sales, and counts selected items again. Whatever the outcome, the allegation had to be disclosed.",
+          "text": "In October, a dismissed employee of Bear Co. emails the CEO, claiming that the warehouse manager sells company stock on the side. The CEO thinks that it is revenge and deletes the message. At year-end, the auditor asks for the representation about allegations.\n\n1. **Is this an allegation of fraud?** Yes. It claims theft.\n2. **Does the source count?** Yes. The representation covers **former employees** by name.\n3. **Does the CEO's disbelief matter?** No. The representation covers allegations, not only proven ones.\n\nSo the CEO must tell the auditor. The auditor then compares shipping records with sales, recounts selected items, and draws its own conclusion.\n\n**Change one fact.** The CEO signs without mentioning the email, and the auditor learns of it from another employee. Now there are two problems. The allegation still has to be looked into, and a signed representation has turned out to be untrue. The auditor reconsiders the CEO's integrity and how far to trust everything else the CEO signed.",
           "followups": [
-            "What if the CEO had signed without mentioning the email?",
-            "Does the auditor have to investigate every allegation?",
-            "What if the warehouse manager really was stealing?"
+            "What if the warehouse manager really was stealing?",
+            "What if the claim had come from a regulator?",
+            "Would a small theft by the warehouse manager be covered?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.fraud-representations.card-matters.v1",
+          "id": "aud-written-representations.fraud-representations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many frauds are known to someone inside the company before the auditor finds them, and the news often stops at an officer who decides it is nothing. Being asked to sign about allegations is sometimes the only moment when that officer has to choose between telling the auditor and lying in writing.\n\nIf the officer lies, the auditor has learned something important as soon as the truth comes out: every other answer from that person is now in doubt. If the officer tells, the auditor can test the right area before a false inventory figure reaches the bank that lends against it.",
+          "text": "Many frauds are known, or at least suspected, by someone inside the company before the auditor finds them. The news often stops at an officer who decides that it is nothing. These representations put a direct question to that officer.\n\nSuppose that Panda Industries' CFO hears from a payroll clerk that the plant manager has added invented workers to the payroll. The CFO plans to \"deal with it quietly after the audit\". There have been $340,000 of payments in the year.\n\n- **If nobody asks,** the CFO says nothing. The auditor relies on the plant manager's approvals, and wages paid to people who do not exist stay in the cost of inventory and goods sold.\n- **If the letter asks,** the CFO must tell the auditor or sign a false statement.\n\nTelling lets the auditor test the right area before the statements go out. It can also ask what else the plant manager approved. Signing falsely is worse for the CFO, but it still helps the audit once the truth is known, because every other answer from that person is then in doubt.\n\nInvestors gain in both cases. The question costs one paragraph, and it reaches facts that no sample of invoices might ever show.",
           "followups": [
-            "What about suspected violations of laws and regulations?",
-            "How do these support the auditor's own fraud procedures?",
-            "Is management's fraud risk assessment itself tested?"
+            "Which employees have significant roles in internal control?",
+            "Can the CFO leave this out as immaterial?",
+            "What does management say about its fraud risk assessment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.fraud-representations.card-plain": 1,
-        "aud-written-representations.fraud-representations.card-example": 1,
-        "aud-written-representations.fraud-representations.card-matters": 1
+        "aud-written-representations.fraud-representations.card-example": 2,
+        "aud-written-representations.fraud-representations.card-matters": 2,
+        "aud-written-representations.fraud-representations.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "ec7f5583ea10",
       "answers": [
         {
-          "id": "aud-written-representations.specific-matters.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These five are the places where management knows more than any document shows: errors it has decided not to fix, disputes that could cost money, numbers based on its own judgment, dealings with insiders, and news since year-end.\n\nFor each one, the auditor has already done its own work. The letter then asks management to commit: \"you have seen everything we know about this, and we believe it is treated properly.\" The list of unfixed errors is attached so that no one can later claim not to have seen it.",
+          "id": "aud-written-representations.specific-matters.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These five subjects are the places where management is likely to know more than the documents show, so the auditor asks it to commit to each one in writing.\n\n- **Uncorrected misstatements.** Management believes that their effects are immaterial, one by one and together. A summary of them is attached, so management cannot say later that it never saw them.\n- **Litigation and claims.** All known actual or possible claims have been disclosed to the auditor and properly accounted for and disclosed.\n- **Accounting estimates.** The methods, data, and significant assumptions are appropriate.\n- **Related parties.** Management has named all of them, and disclosed all relationships and transactions with them.\n- **Subsequent events.** Every event after year-end that requires adjustment or disclosure has been adjusted for or disclosed.\n\nEach one supports audit work that has already been done. The auditor still tests estimates, searches for related parties, and performs subsequent events procedures. For litigation, the letter from the entity's legal counsel is separate evidence, and the representation does not replace it.\n\n\"Immaterial\" in the first item is management's belief. The auditor makes its own evaluation and is not bound by management's.\n\nThe list is a minimum. The auditor adds others when they are needed to support other evidence. Examples are management's plans when there is substantial doubt about going concern, and its intent and ability to carry out a planned action. For an issuer's integrated audit, representations about internal control are added too.",
           "followups": [
-            "Can other representations be added to these five?",
-            "What if management disagrees with an item on the list?",
-            "Do these replace a letter from legal counsel?"
+            "What if management disputes an item on the summary?",
+            "What opinion follows if management refuses one of these?",
+            "Which representations can be limited to material matters?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.specific-matters.card-example.v1",
+          "id": "aud-written-representations.specific-matters.card-example.v2",
           "preset": "card-example",
-          "text": "During the audit of private Kodiak Co., the auditor found three errors that Kodiak chose not to correct: $20,000, $15,000, and $10,000, for a total of $45,000. Materiality is $300,000.\n\nA summary of the three is attached to the letter, and management represents that their effects are immaterial, one by one and together. The CFO sees the $45,000 total for the first time and decides to correct the largest one after all.\n\nThe litigation line does its work too. Reading it, the CEO remembers a claim letter that arrived in January. The auditor asks to see it before the report is dated.",
+          "text": "At private Kodiak Co., the auditor found three errors that Kodiak chose not to correct: $20,000, $15,000, and $10,000. Materiality is $300,000. The letter is ready for signature.\n\n1. **Uncorrected misstatements.** The summary lists the three, $20,000 + $15,000 + $10,000 = $45,000. Management represents that they are immaterial, individually and together. The auditor has reached the same view on its own.\n2. **Litigation and claims.** Reading this line, the CEO remembers a claim that arrived in January from an injured visitor. It had not been mentioned. The auditor asks for the papers before the report is dated.\n3. **Subsequent events.** The claim may matter here too, since the auditor has to learn whether the injury happened before or after December 31.\n\nThe letter did its work before anyone signed it.\n\n**Change one fact.** The CEO signs without mentioning the claim, and the auditor finds it in the lawyer's reply. The representation now conflicts with other evidence. The auditor looks into the claim and asks why it was left out. If the answer is not convincing, the auditor reconsiders how far to trust the rest of the letter.",
           "followups": [
-            "What would the auditor do with the January claim?",
-            "Is the January claim also a subsequent event?",
-            "Who decides whether $45,000 is immaterial?"
+            "Would the auditor need a corrected letter?",
+            "Who else is told about the $45,000?",
+            "What does management represent about its estimates?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.specific-matters.card-matters.v1",
+          "id": "aud-written-representations.specific-matters.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each of these is a common hiding place. A lawsuit no one mentioned, an estimate stretched to meet a target, a sale to the owner's cousin: none leaves an obvious mark in the ledger, and each can turn a profit into a loss once it surfaces.\n\nThe attached summary protects against a quieter problem. Officers who never saw the list of errors may tell the board that the audit was \"clean.\" With the list stapled to a letter they signed, the directors and the auditor can hold them to it, and shareholders are less likely to be told half the story.",
+          "text": "Each of the five is a place where a problem can sit without leaving a clear mark in the ledger. Asking about each by name makes it hard to forget, and harder to hide.\n\nSuppose that Grizzly Inc. bought a warehouse during the year for $5,000,000. The seller was a company owned by the CEO's brother, and similar warehouses sell for $3,200,000. The deed and the payment are in order, so ordinary tests of the purchase find nothing. The auditor's general question, \"Is there anything else we should know?\", gets a polite no.\n\nThe related party representation is not general. It asks management to confirm that it has disclosed **all** related party relationships and transactions. The CEO must now tell the auditor or deny it in writing.\n\n- **If it stays hidden,** the statements disclose no related party transaction, and shareholders do not know that $5,000,000 - $3,200,000 = $1,800,000 more than the going price went to the CEO's family.\n- **If it is disclosed,** the auditor can look at the terms, and shareholders can ask the board who approved the price.\n\nThe attached summary of uncorrected misstatements works in the same way. Officers who have signed beneath a list of errors cannot tell the board that the auditor found nothing.",
           "followups": [
-            "How are uncorrected misstatements communicated to the board?",
-            "What does management say about its estimates?",
-            "What if a representation turns out to be false?"
+            "What if management refuses the related party representation?",
+            "How is legal counsel's letter different from this one?",
+            "What if an estimate is not reasonable in the auditor's view?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.specific-matters.card-plain": 1,
-        "aud-written-representations.specific-matters.card-example": 1,
-        "aud-written-representations.specific-matters.card-matters": 1
+        "aud-written-representations.specific-matters.card-example": 2,
+        "aud-written-representations.specific-matters.card-matters": 2,
+        "aud-written-representations.specific-matters.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "a4bf48fce72c",
       "answers": [
         {
-          "id": "aud-written-representations.materiality-limits.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Most statements in the letter can carry an unspoken \"apart from trivial amounts.\" No one expects a CEO to swear that every $12 parking receipt was recorded.\n\nFor two kinds, size is not the point. Some have no amount at all: \"we gave you all the records\" is either true or not. And when the person who steals $200 is a manager or someone who runs a key control, the $200 hardly matters. What matters is that the auditor has been relying on that person.",
+          "id": "aud-written-representations.materiality-limits.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most representations can carry a threshold, but size is beside the point for these two kinds.\n\n**How the limit works.** Management and the auditor first agree on what \"material\" means for the letter, and the letter often includes a paragraph that defines it. Representations tied to amounts may then be limited to material matters, individually or taken together. No one expects a CEO to swear that every $12 receipt was recorded.\n\n**Not tied to amounts.** Some promises have no amount to compare with a threshold. Management either accepts its responsibilities or does not. All records were made available, or they were not. A letter that promises \"all material records\" would let management decide what the auditor gets to see.\n\n**Fraud by key people.** Here there is an amount, but it is the wrong thing to look at. The audit relies on management's answers and on the people who run key controls. If one of them steals $200, what matters is not the $200 but every reconciliation and approval that person signed. AS 2805 states this rule explicitly for issuers.\n\nFraud by **other** employees is different. It has to be disclosed when it could have a material effect on the statements.\n\nSo on an exam question about a small fraud, look first at **who** did it, and only then at how much. A choice that says \"no disclosure is needed because the amount is below materiality\" is wrong for a controller and may be right for a junior clerk with no control duties.",
           "followups": [
-            "How do the auditor and management agree on \"material\"?",
-            "Which representations may be limited?",
-            "Why does the thief's position matter so much?"
+            "What are the four representations about fraud?",
+            "Which representations confirm management's responsibilities?",
+            "What if management insists on \"all material records\"?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.materiality-limits.card-example.v1",
+          "id": "aud-written-representations.materiality-limits.card-example.v2",
           "preset": "card-example",
-          "text": "Materiality for the audit of Cub Co. is $100,000, and the letter defines it. Management wonders whether it has to mention two things:\n\n- An unpaid claim from a customer for $600. This concerns an amount far below the limit agreed in the letter, so it can be left out.\n- The payroll manager was caught paying a $900 personal bill with company money. This is also small, but this person has a significant role in the controls over payroll. It **must be disclosed**.\n\nAfter hearing about the $900, the auditor takes another look at the payroll tests, since they assumed that the manager's reviews were honest.",
+          "text": "Materiality for the audit of Cub Co. is $100,000, and the letter defines it for its representations. Management asks whether it must mention three things.\n\n1. **A customer's unpaid claim for $600.** This is tied to an amount far below the agreed limit. It can be left out.\n2. **A $900 personal bill that the payroll manager paid with company money.** The amount is small, but this is fraud by an employee with a **significant role in internal control**. It must be disclosed.\n3. **A box of old contracts that Cub has not mentioned.** No amount is attached to a promise that all relevant records were made available. Cub must tell the auditor about the box.\n\nAfter hearing about the $900, the auditor looks again at its payroll tests, because they assumed that the manager's reviews were honest.\n\n**Change one fact.** A driver with no control duties took the $900. This is fraud by someone else, so the question becomes whether it could have a material effect. On its own, $900 could not, and this representation does not require Cub to disclose it.",
           "followups": [
-            "What if a warehouse clerk had taken the $900?",
-            "Can Cub say it provided all \"material\" records?",
-            "What would the auditor change in the payroll tests?"
+            "Which other representations can the $100,000 limit apply to?",
+            "What if several drivers were stealing together?",
+            "Would the answer change if Cub were an issuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.materiality-limits.card-matters.v1",
+          "id": "aud-written-representations.materiality-limits.card-matters.v2",
           "preset": "card-matters",
-          "text": "A letter that limits everything to material matters gives management a polite way to stay silent. The CFO could think, \"The controller's fake expense claims were only $4,000,\" and sign with a clear conscience. The auditor, unaware, would go on trusting reconciliations prepared by someone known to falsify documents.\n\nA small theft by such a person is often the visible corner of a larger one. If the auditor hears about it, it can widen its tests. If it does not, the misstatement that finally surfaces may be big enough to hurt the lenders who relied on the report.",
+          "text": "A threshold on everything would give management a polite way to stay silent about the facts that matter most.\n\nSuppose that Bear Co.'s controller has been filing false expense claims. The CFO finds out, collects the $4,000, and lets the matter drop. Materiality is $250,000. If the whole letter were limited to material matters, the CFO could sign with a clear conscience, and the auditor would hear nothing.\n\n- **The auditor goes on trusting the controller,** who prepares the bank reconciliations and approves journal entries.\n- **The false claims were the small, visible part.** The controller has also covered a $900,000 shortage in customer receipts with false entries.\n- **Receivables are overstated by $900,000,** and a lender sets Bear's borrowing limit on that figure.\n\nKnowing about the $4,000 would have changed the audit. The auditor would have asked what else the controller handled, checked the reconciliations against bank statements directly, and tested the journal entries.\n\nThe same reasoning protects access to records. A box of contracts that management calls \"not material\" may hold the one that shows a sale was never final. Whether it matters is a judgment for the auditor to make after opening it, not for management to make beforehand.",
           "followups": [
-            "Does PCAOB guidance say the same about fraud?",
-            "Is the acknowledgment of responsibility ever limited?",
-            "What other fraud must management disclose?"
+            "How do management and the auditor agree on \"material\"?",
+            "Does management have to disclose fraud that is only suspected?",
+            "What happens when the auditor doubts management's integrity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.materiality-limits.card-plain": 1,
-        "aud-written-representations.materiality-limits.card-example": 1,
-        "aud-written-representations.materiality-limits.card-matters": 1
+        "aud-written-representations.materiality-limits.card-example": 2,
+        "aud-written-representations.materiality-limits.card-matters": 2,
+        "aud-written-representations.materiality-limits.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "06709f7a883e",
       "answers": [
         {
-          "id": "aud-written-representations.disputed-misstatement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A player can argue with the referee, and the argument can go in the match report, but the call stands unless the referee is persuaded. Here the auditor is the referee on what counts as an error.\n\nManagement gets a fair hearing. The auditor listens to its reasons and may change its mind. If it does not, the item stays on the list and is added in with the rest. The letter can then show both things honestly: what the auditor concluded, and that management sees it differently.",
+          "id": "aud-written-representations.disputed-misstatement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The disputed item stays and counts in full, because deciding what is a misstatement is part of forming the opinion, and the opinion is the auditor's.\n\nThe steps run like this:\n\n1. **Listen.** The auditor considers management's reasons. They may be good. If they show that the item is not a misstatement after all, it comes off the list.\n2. **Keep it if unpersuaded.** The item remains on the summary attached to the letter.\n3. **Record both views.** Management may add wording such as \"We do not agree that item X constitutes a misstatement because...\" and give its reasons.\n4. **Evaluate everything.** The auditor judges the disputed item with all the others, individually and in the aggregate.\n5. **Communicate.** Those charged with governance hear about uncorrected misstatements, this one included.\n\nThree situations should be kept apart. Management may **correct** an item, and then it is no longer an uncorrected misstatement. It may **decline** to correct one that it accepts as an error. Or it may **dispute** that the item is an error at all. The second and third are treated alike in the auditor's evaluation. Only the wording of the letter differs.\n\nThe dispute itself does not modify the opinion. If the total is immaterial, the opinion can be unmodified, with the disagreement still on record. If the total is material and management will not correct enough of it, the auditor modifies the opinion, however strongly management argues.",
           "followups": [
-            "What wording may management add to the letter?",
-            "What if management's reasons are convincing?",
-            "Who else hears about the uncorrected items?"
+            "What does management represent about uncorrected misstatements?",
+            "Can management refuse to sign over this dispute?",
+            "Who signs the letter with the added wording?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.disputed-misstatement.card-example.v1",
+          "id": "aud-written-representations.disputed-misstatement.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor believes that the allowance for credit losses is $70,000 too low. Management insists that its estimate is reasonable. Other uncorrected errors, which management accepts and which also overstate income, total $50,000. Materiality is $100,000.\n\nManagement's version of the list would show $50,000, safely below the line. The auditor has studied Grizzly's reasons and still disagrees, so it evaluates $50,000 + $70,000 = $120,000. That is **material**.\n\nGrizzly may write in the letter why it objects. But unless it corrects enough of the errors, the opinion will be modified.",
+          "text": "Grizzly Inc.'s auditor believes that the allowance for credit losses is $70,000 too low. Management insists that its estimate is reasonable. Other uncorrected errors, which management accepts, total $50,000. All of them overstate income. Materiality is $100,000.\n\n1. **Consider the reasons.** Management points to one good month of collections. The auditor compares that with three years of losses and is not persuaded.\n2. **Keep the item.** The $70,000 stays on the summary. Management adds its objection to the letter.\n3. **Evaluate the total.** $50,000 + $70,000 = $120,000, which is over $100,000. The uncorrected misstatements are **material**.\n\nCounting only what management accepts would have given $50,000, safely under the line. Unless Grizzly corrects enough of the total, the auditor will modify the opinion.\n\n**Change one fact.** Before the report is dated, the customers behind most of the $70,000 pay in full. That is real evidence for management's estimate. The auditor recalculates and finds that the allowance is only $10,000 too low. The total becomes $50,000 + $10,000 = $60,000, which is not material.",
           "followups": [
-            "How much would Grizzly need to correct?",
-            "What if the total had stayed below materiality?",
-            "Would the opinion be qualified or adverse?"
+            "What happens to the $60,000 that stays uncorrected?",
+            "What wording might Grizzly add to its letter?",
+            "Does Grizzly's board hear about the dispute?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.disputed-misstatement.card-matters.v1",
+          "id": "aud-written-representations.disputed-misstatement.card-matters.v2",
           "preset": "card-matters",
-          "text": "If management could strike an item by disagreeing with it, the list would shrink to whatever management was happy to admit. The large, awkward items would be the first to go, and the total that decides the opinion would always come out small enough.\n\nInvestors rely on the auditor's count because it is independent. Keeping the disputed item, with management's objection beside it, also helps the board. Its members can see that there is a disagreement and ask both sides about it, instead of learning after a restatement that there had been a dispute all along.",
+          "text": "If management could remove an item by disagreeing with it, the list would shrink to whatever management was happy to admit. The largest and most awkward items would go first, and the total that decides the opinion would always come out small enough.\n\nSuppose that Polar Inc.'s auditor finds $500,000 of repairs recorded as equipment. Polar says that the work \"improved\" the machines. The auditor has read the invoices, which show routine servicing. Materiality is $400,000, and Polar needs its reported profit to meet a loan covenant.\n\n- **If Polar's view decided it,** the item would vanish from the summary. Assets and pretax income would be too high by up to $500,000, the opinion would be clean, and the bank would think that the covenant was met.\n- **Under the rule,** the item stays. It is material by itself, so Polar must correct it or receive a modified opinion.\n\nThe bank gets the truth either way.\n\nShowing management's objection matters too. It is fair to Polar, whose reasons are on record in its own words. It also helps the board. Directors who see the item and the objection together can ask both sides about it now, and do not learn of a dispute for the first time when the statements have to be restated.",
           "followups": [
-            "Is a disputed estimate always a misstatement?",
             "What is attached to the representation letter?",
-            "Can management refuse to attach the summary?"
+            "When could the auditor accept management's reasons?",
+            "What if management refuses to sign the letter at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.disputed-misstatement.card-plain": 1,
-        "aud-written-representations.disputed-misstatement.card-example": 1,
-        "aud-written-representations.disputed-misstatement.card-matters": 1
+        "aud-written-representations.disputed-misstatement.card-example": 2,
+        "aud-written-representations.disputed-misstatement.card-matters": 2,
+        "aud-written-representations.disputed-misstatement.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "5dabb5f64d24",
       "answers": [
         {
-          "id": "aud-written-representations.icfr-assessment-representations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management of a public company has to grade its own controls, using a published standard, and state the grade. Then the auditor grades the same controls separately. Two independent looks are the point.\n\nSo management signs that it did its own work, against a named yardstick, and reached a definite answer. And it signs that it did not copy from the auditor. If management's grade rested on the auditor's tests, there would be only one look, dressed up as two.",
+          "id": "aud-written-representations.icfr-assessment-representations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In an integrated audit there are supposed to be two separate looks at internal control over financial reporting (ICFR), management's and the auditor's. These representations confirm that management's look really took place.\n\n**Stated criteria.** \"Our controls are good\" means nothing until the reader knows what \"good\" was measured against. Management names a framework, and COSO is the usual one.\n\n**A stated conclusion.** Management must reach an answer, effective or not effective. A phrase such as \"generally in good shape\" is not a conclusion.\n\n**As of year-end.** The conclusion speaks at one date. A control that failed in May and was fixed and working by December can be effective at year-end. One that broke down in December may not be.\n\n**Not based on the auditor's procedures.** If management copied the auditor's results, there would be only one look, presented as two. The restriction runs one way. Under AS 2201, the auditor may use work done by competent and objective people in the company, but management may not use the auditor's work for its assessment.\n\nThe letter in an integrated audit adds other representations about ICFR. Management accepts responsibility for it. It has disclosed all deficiencies it found, marking those it believes are significant deficiencies or material weaknesses, and has described certain fraud. It says whether deficiencies reported in earlier years were fixed, and whether ICFR changed significantly after year-end.\n\nThese come on top of the usual representations for the financial statements and do not replace them.",
           "followups": [
-            "What else must management represent about ICFR?",
-            "What is an example of suitable criteria?",
-            "Can the auditor use management's tests?"
+            "What happens if management refuses these representations?",
+            "Which kinds of fraud must management describe?",
+            "Who signs the letter in an integrated audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.icfr-assessment-representations.card-example.v1",
+          "id": "aud-written-representations.icfr-assessment-representations.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company. Its draft letter says, \"Based in part on the tests performed by our auditor, we believe our controls were in good shape during the year.\"\n\nThe auditor points out three faults. Polar relied on the **auditor's procedures**. It named no **criteria**. And \"in good shape during the year\" is not a **conclusion as of year-end**.\n\nPolar's internal audit group had in fact run its own tests using the COSO framework. The final letter says that management evaluated its controls against COSO, concluded that they were effective as of December 31, and did not use the auditor's procedures as part of the basis for its assessment.",
+          "text": "Polar Inc. is a public company. Its draft letter says, \"Based in part on the tests performed by our auditor, we believe our controls were in good shape during the year.\" The auditor compares the sentence with what is required.\n\n1. **Own basis?** No. Polar relied on the auditor's procedures.\n2. **Criteria?** No framework is named.\n3. **Conclusion?** \"In good shape\" is not a statement that ICFR was effective.\n4. **Date?** \"During the year\" is not as of year-end.\n\nPolar's internal audit group had in fact run its own tests using COSO. The final letter says that management evaluated ICFR against the COSO framework, concluded that it was effective as of December 31, and did not use the auditor's procedures as part of the basis.\n\n**Change one fact.** Polar did no testing of its own. Better wording cannot fix that, because the representation would be false. Polar has to perform an assessment. If it does not, it cannot give the representation, and the auditor has a scope limitation.",
           "followups": [
-            "What if Polar had done no testing of its own?",
+            "What would the auditor's choices be after that limitation?",
             "What would Polar say about deficiencies it found?",
-            "What if Polar refuses to give these representations?"
+            "What if Polar changed a key control in January?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.icfr-assessment-representations.card-matters.v1",
+          "id": "aud-written-representations.icfr-assessment-representations.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that leans on its auditor's tests stops looking for its own weaknesses. The auditor visits for part of the year and tests samples. Management is there every day and is the only one who can fix a broken approval process in April rather than find out about it in January.\n\nThe stated criteria matter to investors. \"Our controls are effective\" means little if nobody knows what it was measured against, and a company could pick an easy test each year. Naming a framework such as COSO lets an investor compare one company's claim with another's.",
+          "text": "Management is in the company every day, and the auditor is there for part of the year. Only management can find a broken control in April and fix it before it does damage. The representations keep management from leaving that job to the auditor.\n\nSuppose that Grizzly Inc., an issuer, stops testing its own controls to save money and plans to rely on what the auditor finds. In March, a new system lets one clerk both approve and record supplier payments. The auditor tests that control in November and finds the problem.\n\n- **For eight months,** nobody was watching. The clerk has paid $1,100,000 to a supplier that does not exist.\n- **In the first three quarterly reports,** investors saw expenses that included payments to a fake supplier, and nothing about the weakness.\n- **At year-end,** Grizzly has a loss and a material weakness that its own testing might have caught in April.\n\nNaming the criteria protects investors in another way. Without a stated framework, a company could choose an easy test each year and call the result \"effective\". When it names COSO, an investor knows what was measured, and can compare one company's claim with another's.",
           "followups": [
-            "Which companies have an integrated audit?",
-            "Why is the conclusion stated as of year-end?",
-            "Must management disclose changes in controls after year-end?"
+            "Must management list the deficiencies it found itself?",
+            "Why is the auditor's opinion on ICFR never qualified?",
+            "Do nonissuers have to give these representations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.icfr-assessment-representations.card-plain": 1,
-        "aud-written-representations.icfr-assessment-representations.card-example": 1,
-        "aud-written-representations.icfr-assessment-representations.card-matters": 1
+        "aud-written-representations.icfr-assessment-representations.card-example": 2,
+        "aud-written-representations.icfr-assessment-representations.card-matters": 2,
+        "aud-written-representations.icfr-assessment-representations.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "2388877e7a86",
       "answers": [
         {
-          "id": "aud-written-representations.icfr-refusal.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In an audit of the financial statements, a problem can sometimes be fenced off: \"everything is fair except inventory.\" Controls do not divide that way. The auditor gives one answer about whether the system as a whole works, and if management will not sign the basic statements about it, the auditor lacks what it needs for that answer.\n\nSo there is no \"except for\" to offer. The auditor either says, \"We cannot give an opinion,\" or leaves.",
+          "id": "aud-written-representations.icfr-refusal.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Withdraw or disclaim are the only choices, because the auditor is missing evidence that it needs for the one conclusion it was asked to give.\n\n**Why it is a scope limitation.** The representations are required evidence in an audit of internal control over financial reporting (ICFR). When management will not give them, the auditor cannot finish the work, whatever its own tests have shown.\n\n**Why there is no qualified opinion.** In a financial statement audit, a problem with one balance can be set apart: \"except for inventory\". An opinion on ICFR gives a single answer for the whole system, effective or not as of year-end. There is no way to say \"effective, except for a part we could not examine\".\n\nKeep two situations apart:\n\n| Situation | Result for ICFR |\n|---|---|\n| The scope is limited, for example by a refusal | Withdraw or disclaim |\n| A material weakness exists at year-end | Adverse opinion |\n\nIn the first, the auditor does not know enough. In the second, it knows, and the answer is bad.\n\n**The effect goes beyond ICFR.** The auditor also evaluates whether it can rely on management's other representations, including those for the financial statements. Management that will not confirm what it knows about its controls may be holding back something else.\n\nThe rule here is stricter than for the financial statements alone, where refusing one representation can sometimes lead to a qualified opinion.",
           "followups": [
-            "Which representations about internal control are required?",
-            "What does the refusal mean for the financial statement audit?",
-            "When does internal control get an adverse opinion?"
+            "Which ICFR representations does management have to give?",
+            "What if management refuses a representation on related parties?",
+            "When does a financial statement audit end in a disclaimer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.icfr-refusal.card-example.v1",
+          "id": "aud-written-representations.icfr-refusal.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., a public company, signs every representation on its financial statements. It will not sign that it has disclosed **all** the control deficiencies it found, because \"legal is uncomfortable with that word.\"\n\nA new staff member suggests a qualified opinion on internal control, since only one item is missing. That option does not exist. The auditor must disclaim an opinion on internal control or withdraw.\n\nIt cannot treat the matter as limited to controls, either. If Polar is holding back a deficiency, what else is it holding back? The auditor reconsiders how far to rely on Polar's other representations, including those on the financial statements.",
+          "text": "Polar Inc., a public company, signs every representation on its financial statements. It will not sign that it has disclosed **all** the control deficiencies it found, because \"legal is uncomfortable with that word\".\n\n1. **Is it a required representation?** Yes. AS 2201 calls for disclosure of all deficiencies that management identified.\n2. **What is the refusal?** A limitation on the scope of the audit of ICFR.\n3. **What are the choices?** Withdraw, or disclaim an opinion on ICFR. A new staff member suggests a qualified opinion, since only one item is missing. That option does not exist.\n4. **What else is affected?** If Polar is holding back a deficiency, it may be holding back other things. The auditor reconsiders its other representations, including those on the financial statements.\n\n**Change one fact.** Polar signs the sentence and lists its deficiencies, and one of them is a material weakness that still existed at December 31. There is no scope limitation now. The auditor has what it needs, and its opinion on ICFR is **adverse**.",
           "followups": [
-            "What if Polar then changes its mind and signs?",
-            "How would the auditor decide between withdrawing and disclaiming?",
-            "Would a nonissuer's refusal be treated the same way?"
+            "What if Polar signed after talking with its board?",
+            "Could the financial statement opinion still be qualified?",
+            "What would Polar say about last year's deficiencies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.icfr-refusal.card-matters.v1",
+          "id": "aud-written-representations.icfr-refusal.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors in public companies are told whether the controls behind the numbers can be trusted. A \"qualified\" opinion would give them a fuzzy answer: mostly fine, apart from something management would not confirm. They might reasonably read that as good enough.\n\nA disclaimer is harder to brush aside. It tells the market that nobody has been able to vouch for the controls, and management then has to explain why to its board and its shareholders. That prospect is often what persuades a reluctant officer to sign, or to admit the weakness that made signing uncomfortable.",
+          "text": "Investors in public companies are told whether the system behind the numbers can be trusted. A soft answer to that question would mislead them more than no answer.\n\nSuppose that Kodiak Corp.'s management will not confirm that it has disclosed all known fraud involving senior management. Imagine that the auditor could issue a qualified opinion: \"effective, except for a matter that management did not confirm\". Many investors would read that as good enough.\n\nWhat management is not saying is that the chief operating officer approved $3,000,000 of payments to a company the officer owns. Investors buy shares in the belief that controls at the top are sound. When the payments come out, the share price falls, and they find that the warning was buried in a phrase.\n\nA disclaimer cannot be read that way:\n\n- **Investors** see that nobody has been able to vouch for the controls.\n- **The board** has to ask management why.\n- **Management** has a strong reason to sign honestly or to admit the problem.\n\nThe strict rule also helps the auditor when a client presses for a compromise. No middle opinion is on offer, so there is nothing to negotiate. The company provides the representation, or it does without an opinion.",
           "followups": [
-            "What must management say about fraud in this letter?",
-            "Does the audit committee hear about the refusal?",
-            "Is a material weakness a scope limitation?"
+            "What must management represent about fraud in this audit?",
+            "How does the refusal affect the financial statement audit?",
+            "Which standard covers representations for issuers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.icfr-refusal.card-plain": 1,
-        "aud-written-representations.icfr-refusal.card-example": 1,
-        "aud-written-representations.icfr-refusal.card-matters": 1
+        "aud-written-representations.icfr-refusal.card-example": 2,
+        "aud-written-representations.icfr-refusal.card-matters": 2,
+        "aud-written-representations.icfr-refusal.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "38697a399863",
       "answers": [
         {
-          "id": "aud-written-representations.date-of-the-letter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor's report says, in effect, \"We looked for problems up to this day.\" Management's promises have to reach the same day, or there will be a stretch of time that the auditor covered and management did not.\n\nThink about \"we have told you about all later events.\" Signed on January 5, it says nothing about February. The balance sheet date would be even worse, since the statements had not been prepared and the audit was hardly under way. So both documents carry one date, at the finish.",
+          "id": "aud-written-representations.date-of-the-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The letter carries the report date so that management's promises and the auditor's work end on the same day.\n\nThe auditor's report covers events up to its date. Through that day, the auditor performs subsequent events procedures, such as reading minutes and asking about new lawsuits. Several representations cover the same ground: all litigation has been disclosed, all subsequent events have been adjusted for or disclosed. A promise reaches only as far as its date.\n\nCompare the wrong answers with that idea:\n\n- **The balance sheet date.** The statements had not been prepared, and none of the later events had happened. The letter would say nothing about the whole period of the audit.\n- **An earlier date, such as the end of fieldwork in the client's office.** This leaves a gap between the letter and the report. The auditor needs an updated letter.\n\n**When the report date slips,** the letter has to follow it. A letter signed for February 20 does not support a report dated March 12.\n\n**When the report is dual dated** for a later event, the auditor may need an additional representation about that event as of the later date. The original letter still covers everything else.\n\nDo not confuse the date of the letter with the periods it covers. The date is one day, the date of the report. The coverage is all of the financial statements and periods that the report refers to, which may be two years or more.",
           "followups": [
-            "What if the report date slips by two weeks?",
-            "What if the report is dual dated?",
-            "Can the letter be drafted before it is signed?"
+            "What if management will not sign an updated letter?",
+            "Which subsequent events must management have disclosed?",
+            "Does the letter cover years before current management arrived?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.date-of-the-letter.card-example.v1",
+          "id": "aud-written-representations.date-of-the-letter.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s officers sign the representation letter on February 20, when the auditor expects to finish. Then a question about inventory takes three more weeks, and the report will be dated March 12.\n\nOn March 3, a customer sues Kodiak. The signed letter says that all litigation has been disclosed, and on February 20 that was true. No one has said anything untrue, yet the auditor does not know about the suit.\n\nThe auditor asks for an updated letter **dated March 12**. Preparing it, the CFO goes through the litigation paragraph again and mentions the March 3 lawsuit.",
+          "text": "Kodiak Co.'s officers sign the representation letter on February 20, when the auditor expects to finish. Then a question about inventory takes three more weeks, and the report will be dated March 12.\n\n1. **Find the gap.** The letter covers events through February 20. The report covers events through March 12.\n2. **See what could fall into it.** On March 3, a customer sues Kodiak. The signed letter says that all litigation has been disclosed, which was true when it was signed.\n3. **Close it.** The auditor asks for an updated letter **dated March 12**. Going through the litigation paragraph again, the CFO mentions the lawsuit.\n\nNobody had told a lie, yet without the update the auditor might not have heard about the suit from management.\n\n**Change one fact.** The auditor finishes on February 20 as planned, but on March 3, before the report is released, a warehouse burns down. Kodiak discloses the fire in a note, and the auditor dual dates the report for that note only. The February 20 letter stands. The auditor may need an additional representation about the fire, dated as of the later date.",
           "followups": [
-            "What does the auditor do about the lawsuit?",
-            "Would a phone call in place of a new letter do?",
-            "Which other evidence should be close to the report date?"
+            "How would the lawsuit be treated in the statements?",
+            "Why not have officers sign at year-end?",
+            "Would a new CFO hired March 1 sign the letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.date-of-the-letter.card-matters.v2",
+          "id": "aud-written-representations.date-of-the-letter.card-matters.v3",
           "preset": "card-matters",
-          "text": "Early letters are convenient, because officers travel and deadlines loom. The danger is in the gap. Weeks before a report are often when the worst news arrives: a covenant is broken, a big customer leaves, a regulator calls. If the letter stops before the report does, management can stay quiet about all of it and still have told no lie.\n\nThe reader sees one date on the auditor's report and assumes that it covers everything. A lender who relies on it should not have to wonder whether management's word ran out three weeks earlier.",
+          "text": "Bad news often arrives in the weeks just before a report is issued, and a letter that stops early lets it go unmentioned.\n\nSuppose that Panda Industries' officers are leaving on a trip, so the auditor collects the signed letter on January 31. The report is dated March 5. On February 14, Panda's largest customer, which owes $4,000,000, files for bankruptcy after years of losses. The CFO knows. Nobody asks again.\n\n- **Has the CFO lied?** No. On January 31 there was no bankruptcy to report.\n- **What do the statements show?** The full $4,000,000 receivable, although the customer was already failing at year-end and the loss should have been recorded.\n- **Who is hurt?** A lender that sees a report dated March 5 and assumes that it covers everything known by then.\n\nAn updated letter would have changed this. The CFO would have been asked to confirm, on March 5, that all subsequent events had been adjusted for or disclosed. The honest answer would have brought out the bankruptcy.\n\nThe auditor's own procedures might have found it too. But the letter is a second chance, and it is the only one that asks the people who hear bad news first.",
           "followups": [
-            "Does a dual-dated report need another representation?",
-            "Why not date the letter when the report is released?",
-            "Does a single later report date require a new letter?"
+            "When would a later event need its own representation?",
+            "What if a representation proves to be untrue?",
+            "What does the letter say about litigation?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "aud-written-representations.date-of-the-letter.card-plain": 1,
-        "aud-written-representations.date-of-the-letter.card-example": 1,
-        "aud-written-representations.date-of-the-letter.card-matters": 2
+        "aud-written-representations.date-of-the-letter.card-example": 2,
+        "aud-written-representations.date-of-the-letter.card-matters": 3,
+        "aud-written-representations.date-of-the-letter.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "477a1f602a57",
       "answers": [
         {
-          "id": "aud-written-representations.periods-covered.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management signs for the statements, not for its own time in the job. This year's report covers two sets of numbers, and today's management is the one presenting both to readers. So it has to stand behind both.\n\nThat may feel unfair to someone who joined last month. But the current officers now hold the earlier records, can ask the people who were there, and can say \"to the best of our knowledge and belief.\" If they will not vouch for Year 1 at all, they should not be putting Year 1 in front of investors.",
+          "id": "aud-written-representations.periods-covered.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The letter follows the report. The report gives an opinion on two years of statements, so management's representations have to stand behind both.\n\nThe reason is that management presents both years to readers. This year's officers issue the comparative statements, and they are responsible for what those statements say, whoever was in office when the transactions took place. They sign for the statements, not for their own time in the job.\n\nNew officers can do this honestly in three ways:\n\n- **Inquiry.** They can ask people who were there in Year 1, such as controllers and division heads, and can read the records and last year's letter.\n- **Wording.** The letter may say that the representations are made \"to the best of our knowledge and belief\", after the inquiries they considered appropriate.\n- **Correction.** If they find an error in Year 1, they can deal with it before signing.\n\nWhat they cannot do is leave Year 1 out. If they refuse to cover it, the auditor treats the matter as a refusal to provide representations and considers the effect on the opinion.\n\nLook for these wrong choices on the exam: the letter covers only the latest year, or only the time since the new officers were hired, or former management must sign for the earlier year.\n\nIf the auditor's report covers one year only, the letter covers that year. The report decides, not the number of years that happen to be printed.",
           "followups": [
-            "Would former managers sign for Year 1?",
-            "What does \"to the best of our knowledge\" allow?",
-            "What if the new managers refuse to cover Year 1?"
+            "What date goes on a letter covering both years?",
+            "What happens if management refuses the responsibility representations?",
+            "Can the officers limit the letter to material matters?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.periods-covered.card-example.v1",
+          "id": "aud-written-representations.periods-covered.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor is reporting on Cub Co.'s statements for Years 1 and 2. The CFO was hired in June of Year 2 and wants the letter to begin on that date.\n\nThe auditor explains that the letter follows the **report**, and the report covers both years. The CFO goes back to the controller, who was there in Year 1, asks about litigation, related parties, and side agreements, and reads the Year 1 letter.\n\nSatisfied, the CFO signs with the CEO for both years, with wording that the representations are made to the best of their knowledge and belief after appropriate inquiries.",
+          "text": "The auditor is reporting on Cub Co.'s statements for Years 1 and 2. The CFO was hired in June of Year 2 and wants the letter to begin on that date.\n\n1. **Read the report.** It covers both years, so the letter must cover both. The hiring date does not matter.\n2. **Get the knowledge.** The CFO asks the controller, who was there in Year 1, about litigation, related parties, and side agreements, and reads the Year 1 letter.\n3. **Sign.** The CEO and CFO sign for both years, to the best of their knowledge and belief, after making the inquiries they considered appropriate.\n\n**Change one fact.** The controller tells the CFO about a Year 1 loan from a director that was never disclosed. The CFO cannot sign that all related party transactions have been disclosed until it has been. Cub adds the disclosure and tells the auditor, who looks into the loan. Then the letter can be signed.\n\nHad the letter been allowed to start in June of Year 2, nobody would have asked about the loan.",
           "followups": [
-            "Is that qualifying wording acceptable?",
-            "What if the controller had left too?",
-            "What if the report covered only Year 2?"
+            "What if the CFO still refused to cover Year 1?",
+            "Does the CEO's signature alone cover Year 1?",
+            "Could the former CFO sign for Year 1 instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.periods-covered.card-matters.v2",
+          "id": "aud-written-representations.periods-covered.card-matters.v3",
           "preset": "card-matters",
-          "text": "A change of management is a moment of higher risk, since people sometimes leave because of what they did. If the letter could begin with the new team's first day, nobody would answer for the earlier year, and that is where an old problem would sit.\n\nReaders compare the two years to judge a trend. If Year 1 sales were inflated, an ordinary Year 2 looks like a decline. Requiring the new officers to cover both years makes them ask questions about the past, and those questions are how many inherited misstatements come to light.",
+          "text": "A change of management is a time when old problems are easiest to bury. If the letter began with the new team's first day, no one would answer for the earlier year.\n\nSuppose that Sloth Bear Co.'s old CEO recorded $3,000,000 of Year 1 sales that really belonged to Year 2, then left. Correct sales were $20,000,000 in each year. The statements show $23,000,000 for Year 1 and $17,000,000 for Year 2.\n\n- **Readers see a collapse.** Sales seem to have fallen by $6,000,000, or 26%, when they did not change at all.\n- **The new team gets the blame** for a decline that never happened.\n- **The bank** cuts Sloth Bear's credit line because of a trend that is false.\n\nIf the new CEO must sign for both years, the first question is, \"What do I need to know about Year 1?\" The sales staff remember shipping those orders in January. The error comes to light, and both years are corrected.\n\nStatements are presented for two years so that readers can compare them. The comparison is worth nothing unless someone stands behind each side of it, and current management is the only management there is to ask.",
           "followups": [
-            "What if the new CFO finds a Year 1 error?",
-            "Does this rule apply to private companies too?",
-            "What if a different auditor audited Year 1?"
+            "How do officers get information they lack firsthand?",
+            "Is \"to the best of our knowledge\" acceptable for Year 1?",
+            "Must Year 1 fraud allegations be disclosed too?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "aud-written-representations.periods-covered.card-plain": 1,
-        "aud-written-representations.periods-covered.card-example": 1,
-        "aud-written-representations.periods-covered.card-matters": 2
+        "aud-written-representations.periods-covered.card-example": 2,
+        "aud-written-representations.periods-covered.card-matters": 3,
+        "aud-written-representations.periods-covered.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "7dc3266c284c",
       "answers": [
         {
-          "id": "aud-written-representations.conflict-with-other-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When what someone tells you does not match what you can see, you do not just pick one. You find out why. There may be an innocent reason: a misunderstanding, an old document, a manager who did not know.\n\nSo the auditor digs first. If the mismatch is cleared up, fine. If it is not, the problem grows beyond that one point. Someone who may have been wrong, or worse, about this has also signed a page of other promises, and the auditor now has to ask how many of those can be believed.",
+          "id": "aud-written-representations.conflict-with-other-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor starts by finding out why the two disagree, because the conflict alone does not show which is right. Either could be. The document may be out of date, or the officer may not have known. A signature does not settle the question in management's favor.\n\n**First, resolve the matter.** The auditor performs procedures aimed at the conflict: asking management to explain, reading contracts and correspondence, or contacting the outside party. Often this is the end of it. Management made an honest mistake, the statements or the letter are corrected, and the audit goes on.\n\n**If it stays unresolved, look wider.** The problem now concerns the person as well as the fact. The auditor reconsiders:\n\n1. **Management's integrity.** Was the statement careless, or was it meant to mislead?\n2. **Other representations.** The same people signed all of them, including those about fraud, related parties, and litigation.\n3. **Other evidence.** Many records and explanations also came from management.\n4. **The opinion.** The effect can range from none to a disclaimer or withdrawal, depending on how far the doubt spreads.\n\nOne result is fixed. If serious doubts about integrity make the representations about management's **responsibilities** unreliable, the auditor disclaims an opinion or withdraws, even though the letter has been signed.\n\nAn exam question may use two tempting shortcuts. One accepts the representation because it is in writing. The other jumps straight to withdrawal. Both skip the step that comes first, which is to investigate.",
           "followups": [
-            "Does written evidence always outweigh the letter?",
-            "What if management was simply mistaken?",
-            "What effect could this have on the opinion?"
+            "Which representations are about management's responsibilities?",
+            "What else can raise concerns about reliability?",
+            "Is a representation ever enough evidence by itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.conflict-with-other-evidence.card-example.v1",
+          "id": "aud-written-representations.conflict-with-other-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s letter says that there are no side agreements with customers. Then a confirmation reply arrives from a customer: \"We may return the goods for a full refund until June, as agreed with your sales team.\" The sale was $450,000.\n\nThe auditor asks the CFO, reads the sales team's emails, and contacts the customer. It finds that a regional salesperson made the promise and told no one. The accounting for that sale is corrected, and the auditor checks the salesperson's other sales.\n\nHad the emails shown that the **CFO approved** the promise, the matter would go to management's integrity, and to whether anything else in the letter could be trusted.",
+          "text": "Bear Co.'s letter says that there are no side agreements with customers. Then a confirmation reply arrives from a customer: \"We may return the goods for a full refund until June, as agreed with your sales team.\" The sale was $450,000.\n\n1. **Do not choose yet.** The letter and the reply conflict, so the auditor investigates.\n2. **Perform procedures.** It asks the CFO, reads the sales team's emails, and contacts the customer.\n3. **Find the cause.** A regional salesperson made the promise and told no one. The CFO's statement was wrong but honest.\n4. **Resolve it.** The accounting for the sale is corrected, the auditor checks the salesperson's other sales, and the letter is corrected before it is relied on.\n\n**Change one fact.** The emails show that the **CFO approved** the promise in November. The accounting is corrected in the same way, but the matter does not end there. The CFO signed something known to be false. The auditor reconsiders the CFO's integrity, every other representation the CFO made, and the evidence that came through the CFO's office. The result may be a disclaimer or withdrawal.",
           "followups": [
-            "Would the auditor get a corrected letter?",
-            "What would the auditor do if the CFO had known?",
-            "Who should be told about the side agreement?"
+            "What if the CFO had asked the sales managers before signing?",
+            "Who else in the company should hear about this?",
+            "Does the corrected letter need a new date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.conflict-with-other-evidence.card-matters.v2",
+          "id": "aud-written-representations.conflict-with-other-evidence.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that a customer denies a sale that the CFO has confirmed in writing. The easy way out is to let the signature settle it. That uses the weaker evidence to dismiss the stronger, and it is how fake sales survive an audit in which someone actually saw the warning.\n\nThe wider question matters even more. If one signed statement was knowingly false, then answers about loans, lawsuits, and related parties came from the same source. An auditor who corrects one sale and moves on may leave investors exposed to all the others.",
+          "text": "A conflict is often the only visible sign of a larger problem, and letting a signature settle it throws that sign away.\n\nSuppose that a customer of Panda Industries denies owing $700,000. The CFO has confirmed in the letter that all receivables are valid, and says that the customer's clerk \"must be confused\". The auditor writes that down and closes the point.\n\nWhat the auditor had in hand was evidence from outside the company against a statement from inside it. It let the weaker one win. In fact, the sale was invented, and so were eleven others. Receivables and income are overstated by $6,000,000.\n\n- **Investors** pay for profits that do not exist.\n- **The auditor** has to explain why it saw the warning and did not follow it up.\n\nOne phone call to the customer's finance director, or a look at the shipping records, would have shown that nothing was delivered.\n\nThe wider step matters as much. Suppose that the auditor does uncover the false sale, corrects it, and moves on. The same CFO also signed that there were no unrecorded loans and no known fraud. If one signed statement was knowingly false, those cannot be taken as they stand, and the audit needs to go back to each of them.",
           "followups": [
-            "When does this lead to withdrawal?",
-            "What kinds of procedures could resolve a conflict?",
-            "How does the auditor document the conflict?"
+            "What does the auditor do if the matter stays unresolved?",
+            "How would this affect the opinion?",
+            "What must management disclose about known fraud?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-written-representations.conflict-with-other-evidence.card-plain": 1,
-        "aud-written-representations.conflict-with-other-evidence.card-example": 1,
-        "aud-written-representations.conflict-with-other-evidence.card-matters": 2
+        "aud-written-representations.conflict-with-other-evidence.card-example": 2,
+        "aud-written-representations.conflict-with-other-evidence.card-matters": 3,
+        "aud-written-representations.conflict-with-other-evidence.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "2f62072c9d7f",
       "answers": [
         {
-          "id": "aud-written-representations.refusing-responsibility-representations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose someone hands you their accounts to check and says, \"I'm not willing to say this is everything.\" You can check each page they gave you, and it would not help. The doubt is about the pages you never saw.\n\nThat is why there is no \"except for\" here. A qualified opinion works when the problem can be pointed to and set aside. This one touches every number, so the auditor either gives no opinion or leaves.",
+          "id": "aud-written-representations.refusing-responsibility-representations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor must disclaim or withdraw, because this refusal leaves a doubt that touches every number in the statements. \"All transactions are recorded\" is a statement about completeness. If management will not make it, the auditor does not know what is missing or how much.\n\n**Why not a qualified opinion?** A qualified opinion works when a problem can be named and set apart, such as one balance that could not be examined. Here nothing can be set apart. Unrecorded transactions could affect revenue, debt, cash, or taxes.\n\n**Why not just test more?** Tests start from records. More tests of recorded items cannot show what never entered the records.\n\nThe same result follows for any of the four representations about management's responsibilities:\n\n- preparing and fairly presenting the statements\n- designing and maintaining the related internal control\n- providing all relevant information and access\n- recording all transactions\n\n**Signed but not believed.** A signature does not avoid the result. If the auditor has serious doubts about management's integrity and concludes that these representations are unreliable, it disclaims or withdraws just as if they had been refused.\n\n**What happens first.** The auditor discusses the matter with management and reevaluates management's integrity and the reliability of its other representations. Management may have misunderstood the wording, and may sign once it is explained.\n\nContrast a refusal on another subject, such as related parties. There, a qualified opinion is possible.",
           "followups": [
-            "Which other representations have the same result?",
-            "How does the auditor choose between disclaiming and withdrawing?",
-            "Is the result the same for a public company?"
+            "How does the auditor decide on a qualified opinion elsewhere?",
+            "What can raise serious doubts about integrity?",
+            "How do PCAOB standards treat a refusal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.refusing-responsibility-representations.card-example.v1",
+          "id": "aud-written-representations.refusing-responsibility-representations.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is private. Before signing, its owner crosses out one line of the letter: \"All transactions have been recorded and are reflected in the financial statements.\" Asked why, the owner says that some weekend cash sales \"were handled separately\" and will not say more.\n\nThe auditor has tested $5,000,000 of recorded sales and found them in order. That does not matter now, because no one can say how much was never recorded.\n\nThe auditor talks to the owner once more, gets nowhere, and **disclaims an opinion**. Withdrawing from the engagement would be the other choice.",
+          "text": "Koala Co. is private. Before signing, its owner crosses out one line of the letter: \"All transactions have been recorded and are reflected in the financial statements.\"\n\n1. **Ask why.** The owner says that some weekend cash sales \"were handled separately\" and will not say more.\n2. **Classify the refusal.** The line is one of management's four responsibility representations.\n3. **Consider the work already done.** The auditor tested $5,000,000 of recorded sales and found them in order. That does not help, because no one can say how much was never recorded.\n4. **Conclude.** After one more discussion with the owner gets nowhere, the auditor **disclaims an opinion**. Withdrawing would be the other choice.\n\n**Change one fact.** The owner explains the weekend sales, produces the cash slips, and has $180,000 recorded. The owner then signs the full letter. The refusal is over, but the audit is not back where it began. The auditor tests the $180,000, asks whether there are other sales of this kind, and considers what the episode says about the owner's integrity. If serious doubts remain, a signed letter does not prevent a disclaimer.",
           "followups": [
-            "What do the unrecorded sales suggest about Koala's owner?",
-            "Could extra testing replace the missing representation?",
-            "What would the disclaimer say to readers?"
+            "What does this suggest about Koala's internal control?",
+            "What if the owner refused a related party line instead?",
+            "What date would the signed letter need?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.refusing-responsibility-representations.card-matters.v1",
+          "id": "aud-written-representations.refusing-responsibility-representations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Missing records nearly always flatter or hide something: unrecorded debts make a company look safer, and unrecorded sales may be hiding theft or unpaid taxes. If the auditor answered this refusal with a qualified opinion, a bank would think that the rest had been cleared.\n\nThe same thinking covers a signature the auditor does not believe. If an owner known to have lied signs every line, the letter exists on paper but supports nothing. Treating it as good would let the least honest clients through on a technicality.",
+          "text": "Readers of an audited balance sheet assume that it shows everything. When management will not say so, a milder report would hide the most important fact about the audit.\n\nSuppose that Grizzly Properties will not represent that all transactions are recorded. Its auditor, wanting to keep the client, issues a qualified opinion: \"except for the possible effects of unrecorded transactions\". A bank officer sees the word \"except\", checks that every listed balance was audited, and approves a $5,000,000 loan.\n\nGrizzly had left out $7,000,000 of notes owed to private lenders.\n\n- **The bank** thought that it was lending to a company with little debt. It joins a long line of creditors.\n- **The phrase** told the officer that something was uncertain, but not that the whole set of statements was in doubt.\n\nA disclaimer would have stopped the loan, or at least the approval, because it says that the auditor gives no opinion at all.\n\nThe same logic covers a signature that the auditor does not believe. If the least honest clients could avoid a disclaimer by signing anything put in front of them, the rule would catch only those who were honest enough to refuse. So the auditor looks at whether the representations are reliable, not only at whether they were signed.",
           "followups": [
-            "What raises serious doubts about management's integrity?",
-            "Does a signature under pressure solve the problem?",
-            "What happens if a related party representation is refused instead?"
+            "When is a qualified opinion acceptable after a refusal?",
+            "Who else should the auditor discuss a refusal with?",
+            "Can representations replace a search for unrecorded debts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.refusing-responsibility-representations.card-plain": 1,
-        "aud-written-representations.refusing-responsibility-representations.card-example": 1,
-        "aud-written-representations.refusing-responsibility-representations.card-matters": 1
+        "aud-written-representations.refusing-responsibility-representations.card-example": 2,
+        "aud-written-representations.refusing-responsibility-representations.card-matters": 2,
+        "aud-written-representations.refusing-responsibility-representations.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "828f84db0fee",
       "answers": [
         {
-          "id": "aud-written-representations.refusing-other-representations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Not every missing promise shakes the whole audit. If management accepts responsibility for the statements and has opened its books, but will not sign one line about a particular subject, the hole may be small enough to describe: \"fair, except that we could not get what we needed about this.\"\n\nWhether it is small depends on the subject. If insider dealings are minor, the hole is contained. If they run through sales, loans, and rent, it is not, and no opinion may be possible. Either way, the auditor asks why management is balking.",
+          "id": "aud-written-representations.refusing-other-representations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The opinion depends on how much of the statements the missing representation could affect. Management has accepted its responsibilities, so the foundation of the audit is still there. What is missing is support on one subject.\n\nThe auditor works through these steps:\n\n1. **Discuss it with management.** There may be a misunderstanding, or a reason that can be dealt with.\n2. **Reevaluate management's integrity.** Why is this one line a problem? \"I don't know whether my director's companies trade with us\" is different from \"I would rather not say\".\n3. **Reconsider other evidence.** If the refusal looks evasive, the other representations and explanations from the same people are worth less.\n4. **Judge the possible effect.** If it is material but limited to one area, the result is a **qualified opinion**. If it is so widespread that the auditor cannot form an opinion, the result is a **disclaimer**.\n\nThe result is a qualified opinion or a disclaimer, and not an adverse opinion, because the auditor lacks evidence. An adverse opinion says that the statements **are** materially misstated, and the auditor does not know that.\n\nThe boundary is worth learning exactly. Refusing a representation about management's **responsibilities** always means a disclaimer or withdrawal. Refusing one about a **specific matter** calls for judgment. And if step 2 raises serious doubts about integrity, the case can cross that boundary, because the responsibility representations may no longer be reliable even though they were signed.",
           "followups": [
-            "Which refusals never lead to a qualified opinion?",
-            "Does the auditor need to look for other evidence first?",
-            "Why reevaluate the other representations?"
+            "What four representations concern management's responsibilities?",
+            "Which specific matters does the letter cover?",
+            "Is the result the same in an issuer's audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.refusing-other-representations.card-example.v1",
+          "id": "aud-written-representations.refusing-other-representations.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. is private. Management signs everything except the statement that it has disclosed all related party transactions. The CEO explains that a director owns several small businesses and has not answered questions about them.\n\nThe auditor discusses it, looks for payments to those businesses, and finds that Kodiak buys only office supplies from one of them. Management has been open about everything else. The auditor judges the possible effect material but confined, and issues a **qualified opinion**.\n\nIf Kodiak's main supplier and its landlord might also have belonged to the director, the possible effects would be pervasive, and a **disclaimer** would fit better.",
+          "text": "Kodiak Co. is private. Management signs everything except the statement that it has disclosed all related party transactions. The CEO explains that a director owns several small businesses and has not answered questions about them.\n\n1. **Discuss and assess.** The reason is believable, and management has been open about everything else. The auditor sees no cause to doubt its integrity.\n2. **Look for other evidence.** The auditor searches the payment records for the director's businesses. Kodiak buys supplies from one of them. It cannot rule out others.\n3. **Judge the effect.** Purchases that could be involved are material, but they are limited to one group of suppliers.\n4. **Conclude.** The auditor issues a **qualified opinion**.\n\n**Change one fact.** Kodiak's main supplier, its landlord, and its largest customer may all belong to the director, and nobody will say. The missing information could now affect cost of sales, rent, revenue, and receivables. The possible effects are pervasive, so the auditor issues a **disclaimer**.",
           "followups": [
             "What if the director answers before the report date?",
-            "Is this a scope limitation or a GAAP departure?",
-            "What does this say about Kodiak's controls?"
+            "Would the result change if Kodiak were an issuer?",
+            "What if the CEO had refused to give any reason?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.refusing-other-representations.card-matters.v1",
+          "id": "aud-written-representations.refusing-other-representations.card-matters.v2",
           "preset": "card-matters",
-          "text": "An all-or-nothing rule would do harm in both directions. If every refusal meant a disclaimer, one stubborn officer could leave a sound company with a report its bank will not accept. If every refusal meant a mild qualification, management could decline the one line that would expose it and pay a small price.\n\nSo the auditor weighs what was refused, and why. Someone who says \"I don't know, and here is why\" is in a different position from someone who says \"I'd rather not.\" The second answer casts doubt on every other line they signed.",
+          "text": "The rule leaves room for judgment because refusals differ, and a single fixed result would hurt someone either way.\n\n**If every refusal meant a disclaimer,** a sound company could lose its financing over a small point. Suppose that Bear Co.'s CFO will not sign the line on litigation, because a $200,000 claim is still with an insurer and the CFO does not know its status. The rest of the audit is clean. A disclaimer would tell the bank that nothing in the statements can be relied on, which is not true. A qualified opinion tells the bank what is uncertain and leaves the rest standing.\n\n**If every refusal meant a mild qualification,** management could decline the one line that would expose it. Suppose that Bear's CEO will not sign the related party line and will not say why. Half of its revenue, $9,000,000, came from a company run by the CEO's daughter, at prices no one else would pay. A narrow \"except for\" would leave the bank thinking that a small matter was open, when half of the revenue was in doubt.\n\nSo the auditor weighs what was refused, how much it could affect, and why. The reason often tells more than the refusal, and a bad one puts every other signed line in doubt.",
           "followups": [
-            "How does the auditor judge a representation's importance?",
-            "Can the opinion ever stay unmodified after a refusal?",
-            "Who should the auditor tell about the refusal?"
+            "Which refusals can never lead to a qualified opinion?",
+            "What does management represent about litigation?",
+            "Does the refusal affect other evidence from management?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.refusing-other-representations.card-plain": 1,
-        "aud-written-representations.refusing-other-representations.card-example": 1,
-        "aud-written-representations.refusing-other-representations.card-matters": 1
+        "aud-written-representations.refusing-other-representations.card-example": 2,
+        "aud-written-representations.refusing-other-representations.card-matters": 2,
+        "aud-written-representations.refusing-other-representations.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "72008c6783e6",
       "answers": [
         {
-          "id": "aud-written-representations.refusal-for-issuer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For a public company, one thing is settled the moment management refuses: the auditor cannot give a clean opinion. A piece of required evidence is missing.\n\nWhat comes next is usually severe, because refusing to sign makes everything else management has said look doubtful. Giving no opinion or walking away is the normal result. The standard leaves a narrow opening for a milder answer when what was refused is limited and the circumstances do not cast doubt on the rest.",
+          "id": "aud-written-representations.refusal-for-issuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Under AS 2805, a refusal settles one thing at once and leaves another to judgment.\n\n**Settled: no unqualified opinion.** The representations are required evidence. Without them the scope of the audit is limited, so a clean opinion is impossible, whatever the other tests showed.\n\n**Judgment: how severe the result is.** Three outcomes are possible:\n\n- **Disclaim or withdraw.** This is the ordinary result. A refusal makes everything else management has said look doubtful, and the auditor depends on much of it.\n- **Qualified opinion.** The auditor may conclude that this is appropriate, depending on which representation was refused and on the circumstances. A narrow subject and a believable reason point this way.\n\nThe nonissuer rules in AU-C 580 come out close to this but are organized differently. AU-C 580 separates the representations about management's responsibilities, where the result must be a disclaimer or withdrawal, from the others, where a qualified opinion is possible. AS 2805 starts from the severe result for any refusal and allows an exception.\n\n**Do not carry this over to internal control.** In an integrated audit, a refusal of the representations on internal control over financial reporting comes under AS 2201. There the only choices are to withdraw or disclaim, because a qualified opinion on internal control does not exist.\n\nIn every case, the auditor also considers how the refusal affects its ability to rely on management's other representations.",
           "followups": [
-            "How does this compare with a nonissuer's audit?",
-            "What if the refusal concerns internal control?",
-            "Which circumstances might support a qualified opinion?"
+            "Which nonissuer refusals always lead to a disclaimer or withdrawal?",
+            "What does management represent about internal control?",
+            "Can materiality limit an issuer's fraud representations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.refusal-for-issuer.card-example.v1",
+          "id": "aud-written-representations.refusal-for-issuer.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is public. Two versions of its audit end differently.\n\nIn the first, the CEO will not sign that Polar disclosed all known fraud and gives no reason. The auditor can no longer trust the CEO's other answers. It **disclaims** or withdraws.\n\nIn the second, management signs everything except its intention to keep one investment for the long term, because the board has not decided. The reason is believable and only one classification is affected. The auditor may conclude that a **qualified opinion** is appropriate.\n\nIn neither version is an unqualified opinion possible.",
+          "text": "Polar Inc. is a public company. Its management signs the whole letter except for one line, its intent to hold a $2,000,000 bond to maturity.\n\n1. **Can the opinion be unqualified?** No. Refusing a representation that the auditor requested prevents that.\n2. **Why was it refused?** The board has not decided what to do with the bond. The minutes confirm this.\n3. **What could it affect?** The classification of one investment, which affects how it is measured.\n4. **Does it cast doubt on the rest?** No. The reason is believable, and management has been open.\n\nThe auditor may conclude that a **qualified opinion** is appropriate.\n\n**Change one fact.** Management signs the line about the bond. What it will not sign is that it has disclosed all known fraud, and the CEO gives no reason. This touches every account and every answer the CEO has given. The auditor follows the ordinary result and **disclaims an opinion or withdraws**. An unqualified opinion is out of the question in both versions, but only the second one undermines the whole audit.",
           "followups": [
             "What if the board decides before the report date?",
-            "Does \"unqualified\" mean the same as \"unmodified\"?",
-            "Who at Polar should hear about the refusal?"
+            "What if Polar had refused an internal control representation?",
+            "How would a private company's refusal be handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.refusal-for-issuer.card-matters.v1",
+          "id": "aud-written-representations.refusal-for-issuer.card-matters.v2",
           "preset": "card-matters",
-          "text": "Thousands of investors may trade on one public company's report. If management could refuse to sign and still receive a clean opinion, those buyers would have no sign that the people running the company would not vouch for its numbers.\n\nThe strict default gives the auditor something to hold on to when a powerful client pushes back. \"We cannot give you an unqualified opinion without this\" is a fact, not a negotiating position. Most officers sign at that point, and those who still will not have told the audit committee something it needs to know.",
+          "text": "Many people may buy a public company's shares on the strength of one audit report, and none of them can ask management a question. The rule makes sure that they learn when management would not stand behind its own numbers.\n\nSuppose that Kodiak Corp.'s CFO will not sign that all liabilities and guarantees known to management have been recorded or disclosed. The CEO offers the audit partner a compromise: \"Your tests came out fine. Give us a clean opinion, and we will sort out the letter next quarter.\"\n\nIf the partner agreed:\n\n- **Investors** would see an unqualified opinion with no hint of the refusal.\n- **The liability** the CFO was worried about, a $12,000,000 guarantee of a failing supplier's debt, would stay hidden.\n- **The share price** would fall when the supplier defaults, and those who bought after the report would bear the loss.\n\nThe standard gives the partner a short answer: without the representation, an unqualified opinion is not available. That is a rule and not a negotiating position. The CFO now has to sign, explain, or let the company go without the opinion it needs.\n\nThe problem often comes out at that point. The audit committee will want to know why its CFO will not sign, and that is a question it needed to ask.",
           "followups": [
-            "Which standard covers this for public companies?",
-            "Is a disclaimer acceptable in an SEC filing?",
-            "What does management's refusal suggest about its integrity?"
+            "When might a qualified opinion be appropriate for an issuer?",
+            "What date must an issuer's letter carry?",
+            "Which refusals does AU-C 580 treat most strictly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.refusal-for-issuer.card-plain": 1,
-        "aud-written-representations.refusal-for-issuer.card-example": 1,
-        "aud-written-representations.refusal-for-issuer.card-matters": 1
+        "aud-written-representations.refusal-for-issuer.card-example": 2,
+        "aud-written-representations.refusal-for-issuer.card-matters": 2,
+        "aud-written-representations.refusal-for-issuer.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "ced6eddebd10",
       "answers": [
         {
-          "id": "aud-written-representations.engagements-without-a-letter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A representation letter backs up assurance. When a CPA tells readers, \"we found these statements fair\" or \"we know of nothing wrong with them,\" it needs management's promises behind it.\n\nIn a compilation or a preparation engagement, the CPA says no such thing. It helps put the company's own numbers into the form of financial statements and does not vouch for them. With no conclusion to support, there is no evidence to gather, and the letter would have nothing to do.",
+          "id": "aud-written-representations.engagements-without-a-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "No letter is required in these two engagements, because the accountant reaches no conclusion that would need evidence behind it. A representation letter is evidence. It supports a statement by the accountant that the information can be relied on to some degree.\n\nThe dividing line is **assurance**:\n\n| Engagement | Assurance | Letter required? |\n|---|---|---|\n| Preparation | None | No |\n| Compilation | None | No |\n| Review | Limited | Yes |\n| Audit | Reasonable | Yes |\n\nIn a preparation or compilation engagement, the accountant helps management put its own figures into the form of financial statements. The accountant does not test them, and does not say that they are free of material misstatement.\n\nA review is where candidates slip, because it feels closer to a compilation than to an audit. But a review does give limited assurance, and it rests on inquiry and analytical procedures. Since so much of the evidence is what management says, having the answers confirmed in writing matters even more.\n\nLetters are also obtained in reviews of **interim financial information**, and from the responsible party in attestation **examinations and reviews**. The content follows the same logic everywhere: management takes responsibility for the subject matter and confirms that it provided all relevant information.\n\n\"Not required\" does not mean \"forbidden\". It also does not mean that management has no responsibility. The statements in a compilation are management's, just as they are in an audit.",
           "followups": [
-            "Does a review need a representation letter?",
-            "What about attestation examinations?",
-            "What does \"no assurance\" mean to a reader?"
+            "Who signs the letter in a review?",
+            "What would an audit's letter have to include?",
+            "Why do representations matter if they are not sufficient?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.engagements-without-a-letter.card-example.v1",
+          "id": "aud-written-representations.engagements-without-a-letter.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries is private and uses the same CPA two years running.\n\nIn Year 1, it only needs statements for its own managers. The CPA **compiles** them from Panda's records and gives no assurance. No representation letter is required.\n\nIn Year 2, a new lender asks for **reviewed** statements. Now the CPA will give limited assurance, based on inquiry and analytical procedures. Much of that evidence is what management says, so the CPA obtains a letter signed by management. Panda's CFO asks why it wasn't needed last year. The answer is that last year the CPA was not telling anyone that the numbers could be relied on.",
+          "text": "Panda Industries is private and uses the same CPA two years in a row.\n\n1. **Year 1.** Panda needs statements for its own managers. The CPA **compiles** them from Panda's records and gives no assurance. No representation letter is required.\n2. **Year 2.** A new lender asks for **reviewed** statements. The CPA will now give limited assurance, based on inquiry and analytical procedures. A signed letter from management **is required**.\n\nPanda's CFO asks why nobody wanted a letter last year. Last year the CPA told no one that the figures could be relied on. This year it tells the lender that it is not aware of any material modifications the statements need, and management's answers are a large part of the reason it can say so.\n\n**Change one fact.** In Year 2 the lender decides that compiled statements will do. The CPA performs another compilation, and no letter is required, although an outside lender will read the statements. The type of engagement decides, not who receives the result.",
           "followups": [
-            "What would the letter for the review contain?",
-            "What if Panda refuses to sign in Year 2?",
-            "Would an audit need a different letter?"
+            "What would the review letter contain?",
+            "What if the lender asked for an audit in Year 3?",
+            "Would an attestation examination need a letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-written-representations.engagements-without-a-letter.card-matters.v1",
+          "id": "aud-written-representations.engagements-without-a-letter.card-matters.v2",
           "preset": "card-matters",
-          "text": "The dividing line helps in both directions. Demanding a letter for a simple compilation costs a small client time and may suggest to it, and to its bank, that the CPA has checked the figures. It has not, and a lender who believes otherwise is relying on assurance nobody gave.\n\nSkipping the letter in a review is the opposite failure. A review rests largely on management's answers to questions. If those answers are never confirmed in writing, the CPA has given a conclusion without evidence it was required to have.",
+          "text": "The line shows readers and accountants where evidence is needed and where it is not, and mistakes on either side have a cost.\n\n**Skipping the letter in a review.** Suppose that Cub Co. hires a CPA to review its statements for a lender. The CPA asks whether any debts were left out, and the owner says no on the phone. The CPA forgets the representation letter and issues the report. Cub in fact owes $300,000 to a relative of the owner.\n\n- The CPA has given limited assurance without evidence that the engagement requires.\n- The owner was never asked to put the answer in writing, which might have prompted a more careful one.\n- The lender extends credit to a company with $300,000 more debt than it can see.\n\n**Asking for a letter as though it were required in a compilation.** The client spends time on a document that supports no conclusion. The client or its bank may also decide that the CPA has checked the figures, since that is what such a letter usually goes with. A bank that lends on that belief relies on assurance that nobody gave.\n\nSo the first question is always what the accountant is going to tell the reader. If the answer is \"nothing about reliability\", no representation letter is needed.",
           "followups": [
-            "Do interim reviews of public companies need a letter?",
-            "Who signs the letter in an attestation engagement?",
-            "Can a CPA still ask for a letter in a compilation?"
+            "Do reviews of interim information need a letter?",
+            "What if management refuses a representation in an audit?",
+            "Who gives representations in an attestation engagement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.engagements-without-a-letter.card-plain": 1,
-        "aud-written-representations.engagements-without-a-letter.card-example": 1,
-        "aud-written-representations.engagements-without-a-letter.card-matters": 1
+        "aud-written-representations.engagements-without-a-letter.card-example": 2,
+        "aud-written-representations.engagements-without-a-letter.card-matters": 2,
+        "aud-written-representations.engagements-without-a-letter.card-detail": 1
       }
     }
   ]

@@ -3,9 +3,9 @@
   "hash": "f9d873095e44",
   "answers": [
     {
-      "id": "MCQ-TCP-00472.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-00472.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Publishing a statement that endorses a candidate.\" Political campaign intervention is the one rule with no substantiality threshold, so doing it once can cost Panda its exemption.\n\n**Lobbying for a state literacy bill with 2% of its budget.** Lobbying on legislation is allowed as long as it is not a substantial part of the organization's activities. Panda has not made the §501(h) election, so the \"no substantial part\" test applies, and 2% of its budget is not substantial.\n\n**Selling advertising in its monthly magazine.** Advertising income is unrelated business income, taxed at the corporate rate. It threatens the exemption only if unrelated business becomes a primary activity, so that more than an insubstantial part of Panda's activities falls outside its exempt purposes.\n\n**Paying its director what similar charities pay.** Reasonable pay for services is not private inurement. Only pay above what comparable organizations pay is an excess benefit.\n\n**Publishing a statement that endorses a candidate.** This is the answer. Participating or intervening in any campaign for or against a candidate for public office is absolutely prohibited. A single published endorsement is enough for the IRS to revoke the exemption.\n\nThe fact that Panda has not elected §501(h) only sets the lobbying rule. The election would give Panda a formula for its lobbying; it does nothing for campaign activity.",
+      "text": "The answer is \"Publishing a statement that endorses a candidate.\" The ban on political campaign intervention has no substantiality threshold, so doing it once can cost Panda its exemption.\n\n**Lobbying for a state literacy bill with 2% of its budget.** Lobbying on legislation is allowed as long as it is not a substantial part of the organization's activities. Panda has not made the §501(h) election, so the \"no substantial part\" test applies, and 2% of its budget is not substantial.\n\n**Selling advertising in its monthly magazine.** Advertising income is unrelated business income, taxed at the corporate rate. It threatens the exemption only if unrelated business becomes a primary activity, so that more than an insubstantial part of Panda's activities falls outside its exempt purposes.\n\n**Paying its director what similar charities pay.** Reasonable pay for services is not private inurement. Only pay above what comparable organizations pay is an excess benefit.\n\n**Publishing a statement that endorses a candidate.** This is the answer. Participating or intervening in any campaign for or against a candidate for public office is absolutely prohibited. A single published endorsement is enough for the IRS to revoke the exemption.\n\nThe fact that Panda has not elected §501(h) only sets the lobbying rule. The election would give Panda a formula for its lobbying; it does nothing for campaign activity.",
       "followups": [
         "How would the §501(h) election change Panda's lobbying limit?",
         "When does unrelated business income threaten an exemption?",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00472.mcq-explain-choices": 4,
+    "MCQ-TCP-00472.mcq-explain-choices": 5,
     "MCQ-TCP-00472.mcq-concept": 4,
     "MCQ-TCP-00472.mcq-remember": 1
   }

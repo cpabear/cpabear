@@ -6,46 +6,47 @@
       "hash": "9371cdf3e076",
       "answers": [
         {
-          "id": "far-business-combinations.fair-value-not-book-value.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you buy a house, what the seller paid for it thirty years ago is not your concern. You are paying today's price, and today's value is what you own.\n\nA company that buys another is in the same position. It has just bought land, machines, and patents, and taken over debts, all at once. The seller's books show what those things cost long ago, less years of depreciation, and leave out anything the seller invented itself. So the buyer starts fresh, listing every item at what it is worth on the day it takes control.",
+          "id": "far-business-combinations.fair-value-not-book-value.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The acquirer has just bought every asset and taken on every debt of the other company, at today's prices. So it records each one at its fair value on the day it obtains control.\n\n**Why the old book values stop mattering.** They show what the **seller** paid, less its own depreciation. The acquirer made none of those purchases. Its cost is the price of the deal, and fair values show what that price bought.\n\n**Why the date of control.** From that day, the acquirer directs the business and answers for its results. Later changes in value belong to the time after the purchase, so they do not change what was acquired.\n\n**What the rule brings in:**\n\n- **Increases.** Land bought long ago, for example.\n- **Decreases.** A building in a weak market is written down.\n- **New items.** A patent or customer list that the seller developed was never on its books, but it is recorded now, if it can be identified.\n- **Debts.** Liabilities are at fair value too. Fixed-rate debt is worth more than its carrying amount when market rates have fallen since it was issued.\n\n**The exceptions** follow their own standards. Deferred taxes come from book and tax differences, and employee benefits have their own measurement rules.\n\nThe trap is to start from the acquiree's equity and stop there. Book equity is only the starting point. Every fair value difference has to be added or subtracted before you compute goodwill.",
           "followups": [
-            "Why is the date of control the one that matters?",
-            "Can fair value be below book value?",
-            "Which items are not measured at fair value?"
+            "Does the acquired company change its own books?",
+            "Which intangibles can be identified separately?",
+            "Are the acquirer's own assets remeasured as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.fair-value-not-book-value.card-example.v1",
+          "id": "far-business-combinations.fair-value-not-book-value.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries buys all of Cub Co. Three of Cub's assets need a second look:\n\n- Land bought decades ago: book value $100,000, worth $250,000\n- A patent Cub developed itself: not on its books, worth $80,000\n- Equipment in a weak market: book value $90,000, worth $70,000\n\nIn the consolidated balance sheet, they appear at **$250,000, $80,000, and $70,000**, a total of $400,000. Cub's own books show $190,000.\n\nFair value works in both directions. The equipment goes down even as the land goes up.",
+          "text": "Bear Co. buys all of Koala Co. On the day Bear takes control, Koala has:\n\n| | Book value | Fair value |\n|---|--:|--:|\n| Inventory | $60,000 | $75,000 |\n| Building | $200,000 | $170,000 |\n| Customer list | not recorded | $40,000 |\n| Notes payable | $100,000 | $106,000 |\n\n1. **Assets at fair value:** $75,000 + $170,000 + $40,000 = $285,000.\n2. **Less the notes at fair value:** $285,000 - $106,000 = **$179,000** of identifiable net assets.\n3. **Compare with book:** $60,000 + $200,000 - $100,000 = $160,000.\n\nThe notes are worth more than $100,000 because market rates have fallen since they were issued.\n\n**Change one fact.** Market rates have **risen**, and the notes are worth only $95,000. Bear has taken on a cheaper debt, so the net assets become $285,000 - $95,000 = $190,000. The assets are the same. With the same price, goodwill would be $11,000 lower.",
           "followups": [
-            "Do Cub's own books change?",
-            "How do these values affect goodwill?",
-            "What happens to the patent's value in later years?"
+            "What if Bear paid $210,000 for Koala?",
+            "What happens to the $30,000 write-down of the building?",
+            "How is the customer list expensed later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.fair-value-not-book-value.card-matters.v1",
+          "id": "far-business-combinations.fair-value-not-book-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "Carry over the old book values, and the difference does not disappear. It lands in goodwill, because goodwill is whatever is left after the identifiable net assets are counted. If old book values make those $200,000 too low, goodwill comes out $200,000 too high.\n\nThat flatters the years ahead. A public company does not amortize goodwill, but it does depreciate equipment and amortize patents. With too much in goodwill, too little reaches expense, and consolidated income is overstated. An investor would conclude that the purchase was paying off better than it was.",
+          "text": "If old book values carried over, a company could buy profits instead of earning them.\n\nSuppose Polar Inc. buys Kodiak Co., whose equipment has a book value of $200,000 and a fair value of $500,000. Polar's price covers the full $500,000. The equipment has 10 years left.\n\n- **At fair value,** depreciation is $50,000 a year.\n- **At the old book value,** it is $20,000. Polar's income looks $30,000 better every year, although it paid for the more expensive machine.\n\nIt gets worse if Polar sells. After one year, it finds a buyer at $450,000.\n\n- **At fair value,** the carrying amount is $450,000, so there is no gain.\n- **At the old book value,** the carrying amount is $180,000, and Polar reports a gain of $270,000.\n\nPolar did nothing except buy a machine and sell it for what it was worth. Its shareholders would see a splendid year and might pay more for the stock. The executives might collect a bonus. Measuring at fair value on the first day means that only what happens **afterward** can become income.",
           "followups": [
-            "How are the step-ups expensed later?",
-            "Which intangibles are recognized apart from goodwill?",
-            "What if fair values are still uncertain at closing?"
+            "How are step-ups expensed in later years?",
+            "What if a fair value is still provisional at year-end?",
+            "Where does a difference go if it is overlooked?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.fair-value-not-book-value.card-plain": 1,
-        "far-business-combinations.fair-value-not-book-value.card-example": 1,
-        "far-business-combinations.fair-value-not-book-value.card-matters": 1
+        "far-business-combinations.fair-value-not-book-value.card-example": 2,
+        "far-business-combinations.fair-value-not-book-value.card-matters": 2,
+        "far-business-combinations.fair-value-not-book-value.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "58a155ff452d",
       "answers": [
         {
-          "id": "far-business-combinations.goodwill-formula.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start with what the whole company is worth. The buyer's 80% cost $500,000, and the 20% that others still hold is worth $120,000, so the whole is worth $620,000.\n\nNow add up everything you could put on a list: buildings, patents, cash, less the debts. That comes to $540,000.\n\nThe other $80,000 was paid for things that cannot be listed, such as a trained staff and the savings expected from joining the two businesses. That is goodwill. It belongs to the whole company, so the outsiders' share is in it too.",
+          "id": "far-business-combinations.goodwill-formula.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Goodwill is a leftover. Add up what the whole company is worth, take away everything that can be identified, and what remains is goodwill.\n\n**What the whole company is worth.** The acquirer's $500,000 covers only 80%. The other 20% has an owner too, and its fair value is $120,000. Together they make $620,000.\n\n**What can be identified.** All assets, including intangibles that the company never recorded, less all liabilities, at fair value: $540,000. Use the full 100%, because consolidation brings in all of them, no matter how much the acquirer owns.\n\n**What is left over, $80,000,** stands for things that cannot be recorded one by one, such as an assembled workforce and expected synergies.\n\n**The noncontrolling interest has its own value.** Here $120,000 for 20% is less in proportion than $500,000 for 80%. That is common, because the acquirer's price often includes a **control premium**. Use the fair value that you are given, or shares times the market price, and do not scale up the acquirer's price.\n\n**What is kept out.** Lawyers' and advisers' fees are expensed and are not part of the consideration.\n\n**Afterward,** goodwill is not amortized by a public company. It is tested for impairment at least once a year. A private company may elect to amortize it over 10 years or less.\n\nIf the result were negative, it would be a bargain purchase, with a gain instead of goodwill.",
           "followups": [
-            "What if the result were negative?",
-            "How is the NCI's fair value found?",
-            "Is goodwill amortized after the purchase?"
+            "What if the company had an unrecorded patent?",
+            "How would IFRS measure the noncontrolling interest?",
+            "What entry records this goodwill?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.goodwill-formula.card-steps.v1",
+          "id": "far-business-combinations.goodwill-formula.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the value of the whole company.** Consideration plus the noncontrolling interest: $500,000 + $120,000 = $620,000.\n2. **Take all of the identifiable net assets at fair value.** $540,000, the full 100%.\n3. **Subtract.** $620,000 - $540,000 = **$80,000**.\n\nThere are two common slips. One matches 80% with 80%: $500,000 - (80% × $540,000) = $68,000, which leaves out the noncontrolling interest's share of goodwill. The other scales up the buyer's price, $500,000 ÷ 80% = $625,000, which gives $85,000. The buyer often pays extra for control, so its price per share does not tell you what the other shares are worth.",
+          "text": "1. **Add the two ownership values.** The acquirer paid $500,000 for 80%, and the other 20% is worth $120,000: $620,000 for the whole company.\n2. **Take the identifiable net assets at fair value.** $540,000, all of them.\n3. **Subtract.** $620,000 - $540,000 = **$80,000**.\n4. **Check that like is compared with like.** Both figures describe 100% of the company.\n\nThe most common mistake is to use only the acquirer's share: 80% × $540,000 = $432,000, and $500,000 - $432,000 = $68,000. The missing $12,000 is the noncontrolling interest's part of goodwill: $120,000 - (20% × $540,000) = $12,000.\n\nAnother is to leave out the noncontrolling interest and keep 100% of the net assets. $500,000 - $540,000 is -$40,000, which looks like a bargain purchase. A bargain that appears when the acquirer bought less than 100% is a sign that the $120,000 has been forgotten.",
           "followups": [
-            "What if the whole company had been bought?",
-            "What entry records the goodwill in consolidation?",
-            "What is a control premium?"
+            "What if the NCI's shares trade at a known price?",
+            "What if net assets were worth $640,000?",
+            "What if $15,000 of legal fees were also paid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.goodwill-formula.card-matters.v2",
+          "id": "far-business-combinations.goodwill-formula.card-matters.v3",
           "preset": "card-matters",
-          "text": "Goodwill tells shareholders how much of the price rests on expectations rather than on things that could be sold. Compare the price with only 80% of the net assets, and goodwill is $500,000 - $432,000 = $68,000. Total assets and the outsiders' equity are both $12,000 too low, so readers see a smaller bet than the group made.\n\nA public company tests goodwill for impairment at least once a year, so a wrong starting figure carries into later tests. If the purchase disappoints, the loss that investors see is measured from this amount.",
+          "text": "Goodwill collects everything that the acquirer could not name, and whatever it was too careless to name. For a public company, that difference decides how much cost ever reaches income.\n\nSuppose the $540,000 leaves out a patent worth $50,000 with 10 years of life.\n\n- **With the patent recorded:** net assets are $590,000, and goodwill is $30,000. The group records $50,000 ÷ 10 = $5,000 of amortization a year.\n- **Without it:** goodwill is $80,000, and there is no amortization. Income is $5,000 too high every year.\n\nInvestors would credit management for the higher income, and they would also be told that $80,000 was paid for workforce and synergies, when most of it was paid for a patent.\n\nThe amount is a warning as well. Goodwill cannot be sold on its own. If the savings that were expected from the deal do not come, the group has to record an impairment loss. A lender who sees that goodwill is a large part of total assets knows how much of the balance sheet rests on a plan working out.",
           "followups": [
-            "What belongs in goodwill rather than separate intangibles?",
-            "Can a private company amortize goodwill?",
-            "What if a liability were discovered months later?"
+            "What belongs in goodwill instead of a separate intangible?",
+            "Can goodwill change after the acquisition date?",
+            "Is internally generated goodwill ever recorded?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "far-business-combinations.goodwill-formula.card-plain": 1,
-        "far-business-combinations.goodwill-formula.card-steps": 1,
-        "far-business-combinations.goodwill-formula.card-matters": 2
+        "far-business-combinations.goodwill-formula.card-steps": 2,
+        "far-business-combinations.goodwill-formula.card-matters": 3,
+        "far-business-combinations.goodwill-formula.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "f147e9ffdabc",
       "answers": [
         {
-          "id": "far-business-combinations.bargain-purchase.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Someone sells you a company worth $340,000 for $300,000. Before celebrating, ask why. Most sellers know what they have. It is more likely that you have overvalued something, or missed a debt or a lawsuit, than that you have found a gift.\n\nSo the first step is to check your own work. If the numbers survive, the bargain is real. Perhaps the seller needed cash in a hurry. You are $40,000 better off on the day you take control, and that goes into this year's earnings.",
+          "id": "far-business-combinations.bargain-purchase.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A price below the value of what was bought is suspicious before it is lucky. So the rule asks for a second look first and allows the gain only if the result holds.\n\n**What reassessing means.** The acquirer goes back over two things:\n\n- **Completeness.** Has it identified every asset acquired and every liability assumed? An overlooked lawsuit or warranty obligation would lower net assets.\n- **Measurement.** Were the fair values worked out with sound procedures? An appraisal that is too high creates a bargain that does not exist.\n\n**If a bargain is left,** the acquirer records the net assets at their full fair value, $340,000. It paid $300,000. The $40,000 difference is a gain in **earnings**, recognized on the acquisition date.\n\n**What it is not.** It is not negative goodwill, and it is not deferred and spread over later years. It is not other comprehensive income. The acquired assets are not reduced to the price paid, either.\n\n**Why earnings.** On that day, the company is $40,000 better off, and the event is complete. Nothing more has to happen for it to be earned.\n\n**With a noncontrolling interest,** the test uses the whole formula. The gain is the amount by which identifiable net assets exceed the consideration **plus** the NCI at fair value. Here 100% was bought, so there is no NCI.\n\nReal bargains do occur, for example when an owner has to sell quickly.",
           "followups": [
-            "What if the recheck finds a missing liability?",
-            "Is there any goodwill in a bargain purchase?",
-            "How would an NCI change the calculation?"
+            "What if an unrecorded customer list were found?",
+            "Do acquisition fees reduce the gain?",
+            "Can the amounts be adjusted after the deal closes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.bargain-purchase.card-steps.v1",
+          "id": "far-business-combinations.bargain-purchase.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Compare the price with the net assets.** $300,000 is less than $340,000, so this looks like a bargain of $340,000 - $300,000 = $40,000.\n2. **Reassess before recording anything.** Have all the assets and liabilities been found, and are their fair values measured correctly?\n3. **If the bargain remains, record it.** Net identifiable assets of $340,000, cash of $300,000, and the difference as a **$40,000 gain** in earnings.\n\nThe usual slips are to skip the second step, or to record \"negative goodwill\". There is no goodwill here, and the assets are not cut to $300,000 either. They stay at fair value.",
+          "text": "1. **Compute the difference.** $340,000 - $300,000 = $40,000. Net assets are higher than the price, so there is no goodwill.\n2. **Reassess.** Go over the list of assets and liabilities and the way they were measured. Record nothing until this is done.\n3. **Suppose the amounts hold.** Debit the net identifiable assets for their full fair value, $340,000.\n4. **Credit cash** for what was paid, $300,000.\n5. **Credit the gain** for the rest: **$40,000**, in earnings on the acquisition date.\n\nThe most common mistake is to record the assets at $300,000, because that was the cost. That hides the bargain and leaves the assets $40,000 below fair value, so later depreciation will be too low.\n\nAnother is to go straight to the entry. If the question asks for the **first** step, the answer is the reassessment and not the gain. A choice that records goodwill of -$40,000 is also wrong, since goodwill is never negative.",
           "followups": [
-            "What if reassessment lowers net assets to $310,000?",
-            "When exactly is the gain recognized?",
-            "What if the buyer had acquired only 90%?"
+            "What if the review cut net assets to $320,000?",
+            "What if 90% had been bought for $300,000?",
+            "What does the consolidated balance sheet show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.bargain-purchase.card-matters.v1",
+          "id": "far-business-combinations.bargain-purchase.card-matters.v2",
           "preset": "card-matters",
-          "text": "This is income created by an appraisal. No customer bought anything, yet earnings jump by $40,000. If an unpaid tax bill of $40,000 had been overlooked, the \"gain\" would never have existed, and assets less liabilities would be overstated by the same amount.\n\nA management team that wanted a better year would have reason to value the acquired assets generously, and the required recheck stands in the way. For investors, the lesson is to set such a gain aside when judging the business. It happened once, on the day of the purchase, and says nothing about next year's profit.",
+          "text": "A missed debt can turn an ordinary purchase into a false success, and the recheck is there to find it.\n\nSuppose Panda Industries makes this purchase and skips the first step. The company it bought owes $55,000 for warranty repairs that nobody listed.\n\n- **As recorded:** net assets of $340,000 and a gain of $40,000.\n- **In truth:** net assets of $340,000 - $55,000 = $285,000. The price was $300,000, so there is **goodwill of $15,000** and no gain at all.\n\nPanda's pretax income is $40,000 too high. Its shareholders hear that management bought a business for less than it was worth, when it paid more than the identifiable net assets were worth. Then the repairs begin, and the $55,000 has to be paid.\n\nEven a real gain needs care from a reader. It brought in no cash, since cash went **out**. It will not come again next year. A lender who judges whether Panda can pay its interest should take the $40,000 out of income first and look at what the business itself earned.",
           "followups": [
-            "Where does the gain appear in the statements?",
-            "How does this compare with recording goodwill?",
-            "Can the numbers change after the acquisition date?"
+            "How long may the acquirer correct provisional amounts?",
+            "What would the entry be with goodwill instead?",
+            "Why isn't the gain spread over several years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.bargain-purchase.card-plain": 1,
-        "far-business-combinations.bargain-purchase.card-steps": 1,
-        "far-business-combinations.bargain-purchase.card-matters": 1
+        "far-business-combinations.bargain-purchase.card-steps": 2,
+        "far-business-combinations.bargain-purchase.card-matters": 2,
+        "far-business-combinations.bargain-purchase.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "5d24f4689650",
       "answers": [
         {
-          "id": "far-business-combinations.elimination-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The parent's own balance sheet shows Polar as a single line: an investment of $300,000. It is like a closed box with a price tag. Consolidated statements open the box and show what is inside.\n\nSo the entry takes the box away. It also removes Polar's own stock and retained earnings, because Polar is now inside the family. In their place come the values that matter to the group: the equipment at today's value, the goodwill, and the 25% that still belongs to outsiders.",
+          "id": "far-business-combinations.elimination-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The entry replaces one line on the parent's books, the investment, with what that line stands for. It is made in the consolidation worksheet only, so neither company records it in its own accounts.\n\n**The debits:**\n\n- **Polar's common stock, APIC, and retained earnings.** They total $300,000 and are removed in full. This equity belonged to Polar as a separate company. Inside the group, it would count the same net assets a second time.\n- **Equipment, $60,000.** Polar's books already bring in the equipment at book value, so only the difference is added.\n- **Goodwill, $40,000.** The value of the whole company, less the fair value of its identifiable net assets.\n\n**The credits:**\n\n- **Investment in Polar, $300,000.** A group cannot own an investment in itself.\n- **Noncontrolling interest, $100,000.** The 25% that others own, at fair value. It becomes part of consolidated equity.\n\n**Why everything is at 100%.** The parent controls all of Polar, so all of it is consolidated. The 25% appears once, in the NCI line, and not as a cut in every asset.\n\n**The memory aid** is CAR IN BIG: Common stock, APIC, Retained earnings; Investment, Noncontrolling interest; Book-to-fair-value adjustment, Identifiable intangibles, Goodwill.\n\nSince the entry is not on anyone's books, next year's worksheet starts again without it. It has to be recorded again, together with the expense that the step-up has caused.",
           "followups": [
-            "Where is this entry recorded?",
-            "What does CAR IN BIG stand for?",
-            "Why is Polar's equity removed in full?"
+            "What if Polar's equipment were worth less than book?",
+            "How does an unrecorded intangible enter the entry?",
+            "What is consolidated equity after this entry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.elimination-entry.card-steps.v1",
+          "id": "far-business-combinations.elimination-entry.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the full value of Polar.** $300,000 + $100,000 = $400,000.\n2. **Find its book net assets, which equal its equity.** $50,000 + $90,000 + $160,000 = $300,000.\n3. **Bring them to fair value.** $300,000 + $60,000 = $360,000.\n4. **Find goodwill.** $400,000 - $360,000 = **$40,000**.\n5. **Build and check the entry.** Debits: $300,000 of equity + $60,000 of equipment + $40,000 of goodwill = $400,000. Credits: $300,000 of investment + $100,000 of noncontrolling interest = $400,000.\n\nThe usual slip is to take only 75% of Polar's equity or of the step-up. The entry always uses 100%, and the outsiders' share appears as the noncontrolling interest.",
+          "text": "1. **Total Polar's equity.** $50,000 + $90,000 + $160,000 = $300,000. This is its net assets at book value. Debit all three accounts.\n2. **Add the step-up.** The equipment is worth $60,000 more, so identifiable net assets are $360,000 at fair value. Debit $60,000.\n3. **Value the whole company.** $300,000 for 75% plus $100,000 for the NCI is $400,000. Credit both.\n4. **Compute goodwill.** $400,000 - $360,000 = **$40,000**. Debit it.\n5. **Check the entry.** Debits: $300,000 + $60,000 + $40,000 = $400,000. Credits: $300,000 + $100,000 = $400,000.\n\nThe most common mistake is to forget the step-up when computing goodwill: $400,000 - $300,000 = $100,000. That puts $60,000 of equipment into goodwill.\n\nAnother is to eliminate only 75% of Polar's equity, or $225,000. The entry no longer balances: debits are $325,000, and credits are $400,000.",
           "followups": [
-            "What if the equipment were worth less than book?",
-            "What if Polar also had an unrecorded patent?",
-            "Is the same entry made the next year?"
+            "What if the NCI were worth $90,000?",
+            "What if Polar also had land worth $20,000 over book?",
+            "What extra entry is needed at the end of the year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.elimination-entry.card-matters.v1",
+          "id": "far-business-combinations.elimination-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the investment in, and Polar is counted twice: once as a $300,000 asset on the parent's books, and again as all of the assets inside Polar. Leave Polar's equity in, and the group seems to have $300,000 of capital that is really its own investment looking back at itself.\n\nA lender to the group would see more assets and more equity than there are. Leaving out the noncontrolling interest misleads the parent's shareholders in particular, since part of the equity shown would belong to Polar's other owners.",
+          "text": "Without this entry, adding two balance sheets together gives a company that does not exist.\n\nSuppose the parent, Bear Co., has total assets of $1,000,000, including the $300,000 investment, and liabilities of $400,000. Polar's assets are worth $500,000, and its liabilities are $140,000.\n\n- **Correct:** $1,000,000 - $300,000 + $500,000 + $40,000 of goodwill = $1,240,000 of assets. Liabilities are $540,000, about 44% of assets.\n- **With the investment left in:** assets are $1,540,000, and liabilities look like only 35% of them.\n\nA bank that lends up to 40% of assets would say yes to the second group and no to the first, and it is the same group. If the loan went bad, the bank would look for $300,000 of assets that were only Polar's own buildings and machines, listed under another name.\n\nThe parent's shareholders have a stake in the last line. Of the $700,000 of equity, $100,000 belongs to outsiders. Without the NCI line, they would believe that all of it was theirs.",
           "followups": [
-            "What does consolidated equity contain at acquisition?",
-            "How are step-ups expensed in later years?",
-            "How is the noncontrolling interest valued?"
+            "Why isn't the entry posted to Polar's own books?",
+            "What happens to Polar's retained earnings from before the purchase?",
+            "How is the NCI's fair value measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.elimination-entry.card-plain": 1,
-        "far-business-combinations.elimination-entry.card-steps": 1,
-        "far-business-combinations.elimination-entry.card-matters": 1
+        "far-business-combinations.elimination-entry.card-steps": 2,
+        "far-business-combinations.elimination-entry.card-matters": 2,
+        "far-business-combinations.elimination-entry.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "229c2880df13",
       "answers": [
         {
-          "id": "far-business-combinations.equity-at-acquisition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Buying a company does not mean that you earned what it earned before you came along. Those profits were made for the people who sold it to you, and they were paid for them in the price.\n\nSo on the first day, the group's history is the parent's history. Its retained earnings are the parent's, and its stock is the parent's. The only thing added to equity is the slice of the new company that outsiders still own, because they are owners in the group now too.",
+          "id": "far-business-combinations.equity-at-acquisition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "On the first day, consolidated equity is the parent's equity with one addition, the noncontrolling interest. Nothing from the subsidiary's own equity section survives.\n\n**What goes away.** The subsidiary's common stock, APIC, and retained earnings are all eliminated. They were the claims of its **former** owners. The parent's payment settled those claims, and the investment account that replaced them is eliminated in the same entry.\n\n**Why its retained earnings do not carry over.** The subsidiary earned those profits before it was part of the group. The parent paid for them in the price. Past income that has been bought is a cost and not income.\n\n**What is added.** The NCI at its acquisition-date fair value, on its own line within equity. If the parent bought 100%, there is no NCI, and consolidated equity equals the parent's equity exactly.\n\n**How the payment affects the total.** Cash or borrowed money leaves the parent's equity as it was. If the parent **issues shares** to pay, its own common stock and APIC go up by their fair value, less any stock issue costs, and consolidated equity includes them.\n\n**What reduces it.** Acquisition fees are an expense, so they lower the parent's retained earnings. A bargain purchase gain raises them.\n\n**From the next day on,** the subsidiary's income counts. The parent's share adds to consolidated retained earnings, and the outsiders' share adds to the NCI.",
           "followups": [
-            "What if the parent paid with its own shares?",
-            "When does the subsidiary start adding to retained earnings?",
-            "Is the noncontrolling interest a liability?"
+            "What if the parent paid with newly issued shares?",
+            "Does goodwill appear in equity?",
+            "Is the NCI part of retained earnings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.equity-at-acquisition.card-example.v1",
+          "id": "far-business-combinations.equity-at-acquisition.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has stock and APIC of $400,000 and retained earnings of $600,000, so its equity is $1,000,000. It pays cash for 90% of Kodiak Co., whose own equity is $350,000, including $250,000 of retained earnings. The noncontrolling interest is worth $50,000.\n\nConsolidated equity right after the purchase:\n\n- Grizzly's own equity: $1,000,000\n- Noncontrolling interest: $50,000\n- **Total: $1,050,000**\n\nConsolidated retained earnings is **$600,000**, not $850,000. Kodiak's $250,000 is eliminated. Paying cash did not change Grizzly's equity, because one asset replaced another.",
+          "text": "Panda Industries has common stock and APIC of $300,000 and retained earnings of $450,000. It issues new shares worth $200,000 to buy 80% of Polar Inc. The other 20% has a fair value of $45,000. Polar's own equity is $180,000, including $110,000 of retained earnings.\n\n1. **Panda's equity after issuing the shares:** $300,000 + $200,000 + $450,000 = $950,000.\n2. **Add the NCI:** $45,000.\n3. **Consolidated equity:** **$995,000**.\n4. **Consolidated retained earnings:** $450,000, Panda's alone.\n\nPolar's $180,000 does not appear anywhere in the total.\n\n**Change one fact.** Panda pays $200,000 in **cash** instead. It has swapped one asset for another, so its own equity stays at $750,000. Consolidated equity is $750,000 + $45,000 = **$795,000**. Retained earnings is still $450,000. The way of paying changes total equity, but it never brings in Polar's past profits.",
           "followups": [
-            "What if Grizzly had issued $200,000 of shares instead?",
-            "What if Kodiak earns $30,000 next year?",
-            "What if Grizzly had bought 100%?"
+            "What if Panda paid $10,000 of legal fees too?",
+            "What if Polar earns $50,000 in the following year?",
+            "What would change if Panda had bought 100%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.equity-at-acquisition.card-matters.v1",
+          "id": "far-business-combinations.equity-at-acquisition.card-matters.v2",
           "preset": "card-matters",
-          "text": "If a buyer could add the target's retained earnings to its own, it could purchase a history of success. A company with weak profits could buy an old, profitable one on December 31 and show decades of earnings the next day. Investors would take it for a record that management had built, and retained earnings would be overstated.\n\nLeaving out the noncontrolling interest hides something as well: some of the group's net assets belong to people who are not the parent's shareholders. Showing their share separately tells the parent's owners how much of the total is theirs.",
+          "text": "Retained earnings is a company's record of what it has earned and kept. It is worth reading only if it cannot be bought.\n\nSuppose Koala Co. has struggled for ten years and has $50,000 of retained earnings. On December 28, it borrows money and buys all of Grizzly Inc., which has $900,000.\n\n- **Correct:** consolidated retained earnings is $50,000 on December 31.\n- **If Grizzly's were added:** $950,000, three days after the deal.\n\nA new investor would see a company that seems to have earned nineteen times as much as it really has. Someone might buy shares because of that record, and the managers who produced ten poor years would be judged by the success of others.\n\nThe debt makes the picture worse. Koala has borrowed the whole price, so the group carries more risk than before. An inflated equity figure would make the new loan look small beside it.\n\nEquity that belongs to outsiders needs the same honesty. If Koala had bought only 80%, the NCI line would tell its shareholders which part of the net assets is not theirs.",
           "followups": [
-            "Which entry removes the subsidiary's equity?",
-            "How is the noncontrolling interest measured?",
-            "Is the subsidiary's common stock removed too?"
+            "When does the subsidiary's income begin to count?",
+            "What entry eliminates the $900,000?",
+            "Why is the NCI reported within equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.equity-at-acquisition.card-plain": 1,
-        "far-business-combinations.equity-at-acquisition.card-example": 1,
-        "far-business-combinations.equity-at-acquisition.card-matters": 1
+        "far-business-combinations.equity-at-acquisition.card-example": 2,
+        "far-business-combinations.equity-at-acquisition.card-matters": 2,
+        "far-business-combinations.equity-at-acquisition.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "979051cab5d9",
       "answers": [
         {
-          "id": "far-business-combinations.consolidated-total-assets.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The parent's list of assets has one odd entry: $240,000 called \"investment in subsidiary\". That is a price tag, not a thing the group uses. The group really has the subsidiary's cash, buildings, and patents.\n\nSo swap one for the other. Take out the $240,000, and put in what it bought: assets worth $400,000 today, plus $50,000 of goodwill. The parent's own assets are not touched, because nobody bought them. Only the newly acquired company is put at today's values.",
+          "id": "far-business-combinations.consolidated-total-assets.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Consolidated assets are the things the group controls, each counted once. The parent's $900,000 has to lose one item and gain two.\n\n**Out: the investment, $240,000.** It is the parent's claim on the subsidiary. In the consolidated statements, the subsidiary's own assets take its place, so keeping both would count them twice.\n\n**In: the subsidiary's assets at fair value, $400,000.** Use total assets here and not net assets, because its liabilities go on the other side. The fair value includes identifiable intangibles that the subsidiary never recorded. Include 100%, even if the parent owns less.\n\n**In: goodwill, $50,000.** It arises in the deal and is on neither company's books.\n\n**Unchanged: the parent's other assets, $660,000.** The parent was not acquired, so nothing about its own land or equipment is measured again. The $360,000 book value of the subsidiary's assets is not used at all.\n\n**If the parent paid in cash,** that cash has already left its $900,000. Do not subtract it a second time. The usual question gives the parent's balance sheet **after** it recorded the purchase. Check for the words \"including the investment.\"\n\n**How to check the total.** Add the parent's liabilities, the subsidiary's liabilities at fair value, the parent's equity, and any NCI. The sum should be $1,110,000.\n\nThis works only on the acquisition date. Later, the step-ups shrink, and amounts that the two companies owe each other have to be removed.",
           "followups": [
-            "Why do $450,000 of assets replace a $240,000 investment?",
-            "How would consolidated liabilities be computed?",
-            "What if the parent paid the $240,000 in cash?"
+            "How are consolidated liabilities computed?",
+            "What if the parent owned only 80%?",
+            "Does an unrecorded customer list count here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.consolidated-total-assets.card-steps.v1",
+          "id": "far-business-combinations.consolidated-total-assets.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Take out the investment.** $900,000 - $240,000 = $660,000, the parent's own assets.\n2. **Add the subsidiary's assets at fair value.** $660,000 + $400,000 = $1,060,000.\n3. **Add goodwill.** $1,060,000 + $50,000 = **$1,110,000**.\n\nThere are two common slips. One leaves the investment in: $900,000 + $400,000 + $50,000 = $1,350,000, which counts the subsidiary twice. The other uses its book value of $360,000, which gives $1,070,000.\n\nIf the acquired company is only partly owned, still add 100% of its assets. The outsiders' part shows up in equity.",
+          "text": "1. **Find the parent's own assets.** Its total includes the investment, so take that out: $900,000 - $240,000 = $660,000.\n2. **Choose the right value for the subsidiary.** Fair value, $400,000, not the $360,000 on its books.\n3. **Add it.** $660,000 + $400,000 = $1,060,000.\n4. **Add goodwill.** $1,060,000 + $50,000 = **$1,110,000**.\n5. **Check the change.** The group's assets are $210,000 above the parent's $900,000: $450,000 came in, and $240,000 went out.\n\nThe most common mistake is to skip step 1. That gives $1,350,000, with the subsidiary counted once as an investment and once as assets.\n\nUsing book value gives $1,070,000, and forgetting goodwill gives $1,060,000. Adding the parent's and the subsidiary's book totals without any change gives $1,260,000, which contains all three mistakes at once.",
           "followups": [
-            "How can I check the total with the other side?",
-            "What if the subsidiary had an unrecorded customer list?",
-            "Do intercompany balances matter on the first day?"
+            "What if goodwill were not given in the question?",
+            "What if the subsidiary's fair value were below book?",
+            "What is on the other side of the balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.consolidated-total-assets.card-matters.v1",
+          "id": "far-business-combinations.consolidated-total-assets.card-matters.v2",
           "preset": "card-matters",
-          "text": "Counting both the investment and the assets behind it would overstate total assets by $240,000, more than 20% here. The group would look larger, and its return on assets worse, than either really is. A lender who relies on assets as security would believe that there was more to seize.\n\nEven the correct total calls for care. The subsidiary's land is at today's value while the parent's may be at a price from long ago. So a group that grew by buying others can look bigger than one that grew on its own, though they own much the same things.",
+          "text": "Lenders often limit what a group may owe in proportion to its assets, so counting a subsidiary twice loosens the limit without anyone agreeing to it.\n\nSuppose Sloth Bear Co. is the parent, and the group has $555,000 of liabilities. Its bank allows liabilities of up to 45% of total assets.\n\n- **Correct:** $555,000 ÷ $1,110,000 = 50%. The group is over the limit.\n- **With the investment left in:** $555,000 ÷ $1,350,000 = about 41%. It seems to be safely inside.\n\nThe bank goes on lending. If the group fails, the bank finds $240,000 fewer assets than it was shown.\n\nTwo smaller errors point the other way. Using the subsidiary's book values leaves out $40,000 that the parent really paid for, and leaving out goodwill hides $50,000 of the price. Shareholders could not see how much was spent on the deal, or how much of it depends on benefits that have not arrived. A manager who has overpaid would be happy to leave that line out.",
           "followups": [
-            "Why do the parent's assets stay at carrying amounts?",
-            "What does consolidated equity include?",
-            "Is goodwill part of total assets every year?"
+            "How much of the total depends on goodwill?",
+            "What happens to these amounts one year later?",
+            "Why aren't the parent's assets at fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.consolidated-total-assets.card-plain": 1,
-        "far-business-combinations.consolidated-total-assets.card-steps": 1,
-        "far-business-combinations.consolidated-total-assets.card-matters": 1
+        "far-business-combinations.consolidated-total-assets.card-steps": 2,
+        "far-business-combinations.consolidated-total-assets.card-matters": 2,
+        "far-business-combinations.consolidated-total-assets.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "884c306efa83",
       "answers": [
         {
-          "id": "far-business-combinations.step-up-expense-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The group paid today's prices for the subsidiary's things, but the subsidiary's own books still show the old, lower ones. So as those things are used up, the subsidiary records too little cost from the group's point of view. The consolidation adds the missing part.\n\nIt follows how each item is used. The goods in stock were sold in the first year, so their extra $20,000 is gone at once. The equipment helps for 8 years and the customer list for 5, so their extra cost is spread over those years.",
+          "id": "far-business-combinations.step-up-expense-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The group paid $130,000 more for these items than the subsidiary's books show. That extra cost has to reach consolidated expense as the items are used up, each in its own way.\n\n**Inventory, $20,000.** All of it was sold in Year 1, so all of it goes to cost of goods sold in Year 1. If some were still in stock, that part would wait.\n\n**Equipment, $80,000.** It is depreciated over the **remaining** useful life, 8 years, and not over the life it had when new.\n\n**Customer list, $30,000.** The subsidiary never recorded it. The group amortizes it over its useful life of 5 years.\n\n**The whole schedule:**\n\n| | Year 1 | Years 2-5, each | Years 6-8, each |\n|---|--:|--:|--:|\n| Inventory | $20,000 | $0 | $0 |\n| Equipment | $10,000 | $10,000 | $10,000 |\n| Customer list | $6,000 | $6,000 | $0 |\n| **Total** | **$36,000** | **$16,000** | **$10,000** |\n\nIt adds up: $36,000 + (4 × $16,000) + (3 × $10,000) = $130,000.\n\n**Why it is only in the worksheet.** The subsidiary keeps its old amounts, unless it elects pushdown accounting. So its own statements never include this expense, and each year's worksheet has to add it.\n\n**What gets no yearly expense.** A step-up on land, an intangible with an indefinite life, and a public company's goodwill.",
           "followups": [
-            "What about a step-up on land?",
-            "Is goodwill part of the added expense?",
-            "What if only half the inventory was sold?"
+            "What are the remaining step-ups after Year 2?",
+            "What if the acquisition was on July 1?",
+            "What is pushdown accounting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.step-up-expense-computation.card-steps.v1",
+          "id": "far-business-combinations.step-up-expense-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Inventory.** All of it was sold in Year 1, so the full $20,000 goes to cost of goods sold that year.\n2. **Equipment.** $80,000 ÷ 8 = $10,000 of depreciation a year.\n3. **Customer list.** $30,000 ÷ 5 = $6,000 of amortization a year.\n4. **Year 1.** $20,000 + $10,000 + $6,000 = **$36,000**.\n5. **Year 2.** $10,000 + $6,000 = **$16,000**.\n\nThe usual slip is to carry the inventory amount into Year 2, or to forget that the other two go on. The step-ups appear only in the consolidation worksheet, so they have to be picked up again every year.",
+          "text": "1. **Inventory.** All of it was sold in Year 1: $20,000 to cost of goods sold, once.\n2. **Equipment.** $80,000 ÷ 8 years = $10,000 of depreciation every year.\n3. **Customer list.** $30,000 ÷ 5 years = $6,000 of amortization every year.\n4. **Year 1:** $20,000 + $10,000 + $6,000 = **$36,000**.\n5. **Year 2:** $10,000 + $6,000 = **$16,000**. Nothing is left of the inventory step-up.\n6. **Check the balances after Year 2.** Equipment: $80,000 - $20,000 = $60,000. Customer list: $30,000 - $12,000 = $18,000.\n\nThe most common mistake is to report $36,000 in Year 2 as well, which charges the inventory twice.\n\nAnother is to spread the inventory over several years, as if it were equipment. Leaving the customer list out, because the subsidiary's books do not show it, gives $30,000 and $10,000. That understates expense by $6,000 in each year.",
           "followups": [
-            "What entry records Year 1's added expense?",
-            "What are the step-ups' balances after Year 2?",
-            "What is the added expense in Year 6?"
+            "What if a quarter of the inventory were still unsold?",
+            "What is the added expense in Year 7?",
+            "What journal entry records Year 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.step-up-expense-computation.card-matters.v1",
+          "id": "far-business-combinations.step-up-expense-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without these amounts, consolidated income would be overstated by $36,000 in Year 1 and $16,000 in Year 2, and the equipment and customer list would stay on the balance sheet at values that are being used up. The purchase would look more profitable than it was, and managers would get credit for costs that nobody had counted.\n\nThere is a trap for readers in the correct figures too. The first year carries a $20,000 charge that will not come back, so margins look poor and then improve. An analyst who does not know why may praise a recovery that is only the inventory step-up running out.",
+          "text": "The added expense is what shows whether the purchase was a good one. Leave it out, and the seller's old costs are used to judge the buyer's new price.\n\nSuppose Grizzly Inc. paid $400,000 for all of this company, and the subsidiary reports $50,000 of income in Year 1 and again in Year 2. Ignore taxes.\n\n- **On the subsidiary's own figures,** the return on the price is $50,000 ÷ $400,000 = 12.5% each year.\n- **For the group,** Year 1 adds only $50,000 - $36,000 = $14,000, or 3.5%.\n- **Year 2** adds $50,000 - $16,000 = $34,000, or 8.5%.\n\nIf Grizzly's board looks at 12.5%, it will be keen to buy the next company on the same terms. At 8.5%, it might decide that the price was too high.\n\nYear 2 also needs careful reading. The jump from $14,000 to $34,000 is not an improvement. The subsidiary did just as well in both years, and the difference is the $20,000 of inventory step-up that was used up in Year 1.",
           "followups": [
-            "Why does the subsidiary not record the step-ups itself?",
-            "What is pushdown accounting?",
-            "Are the step-ups recorded again in Year 3?"
+            "Why doesn't goodwill add to this expense?",
+            "What if the equipment had been worth less than book?",
+            "Does the subsidiary's own income ever include this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.step-up-expense-computation.card-plain": 1,
-        "far-business-combinations.step-up-expense-computation.card-steps": 1,
-        "far-business-combinations.step-up-expense-computation.card-matters": 1
+        "far-business-combinations.step-up-expense-computation.card-steps": 2,
+        "far-business-combinations.step-up-expense-computation.card-matters": 2,
+        "far-business-combinations.step-up-expense-computation.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "09ae0543f129",
       "answers": [
         {
-          "id": "far-business-combinations.acquisition-costs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Did the money make the purchased business more valuable? Paying lawyers and advisers does not. The company you bought is worth the same whether their bill was $10,000 or $1,000,000. You paid for help, you used it, and so it is an expense.\n\nThe cost of raising the money is a different matter. If you borrow $1,000,000 and pay $20,000 to arrange it, you really got $980,000 from the loan. If you sell shares and pay to have them issued, you raised that much less from them. So those costs reduce what was raised.",
+          "id": "far-business-combinations.acquisition-costs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask what the money paid for. Help with the **deal** is an expense. The cost of raising **money** follows the debt or the shares that were issued.\n\n**Acquisition fees** include finder's fees, legal, accounting, and advisory fees, and due diligence. They are expensed as incurred, in the period when the service is received, even if the deal closes later or not at all.\n\n**Why they are not in goodwill.** The consideration is what the **sellers** receive for their business. Lawyers and advisers are paid for a service of their own, and it adds nothing to the business that was bought. So the fees change neither the consideration nor goodwill.\n\n**Debt issue costs** reduce the carrying amount of the debt, much like a discount. They reach income gradually, as part of interest expense over the life of the debt.\n\n**Stock issue costs** reduce APIC. Selling shares is a transaction with owners, so its cost is not an expense and never reaches income.\n\n**When this comes up in a question,** sort the costs before you do anything else:\n\n| Cost | Where it goes |\n|---|---|\n| Due diligence, legal, finder's fee | Expense now |\n| Issuing bonds | Lower carrying amount of the bonds |\n| Registering and issuing shares | Lower APIC |\n\nThe usual traps are a legal fee added to the purchase price and a stock issue cost added to expense. \"Legal fees\" can belong to either group, so read what the lawyers were hired to do.",
           "followups": [
-            "Which costs count as acquisition fees?",
-            "How are debt issue costs treated after the purchase?",
-            "Do any of these costs change goodwill?"
+            "What if fees are paid before the acquisition date?",
+            "Do acquisition fees affect a bargain purchase gain?",
+            "Is an earn-out an acquisition-related cost?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.acquisition-costs.card-example.v1",
+          "id": "far-business-combinations.acquisition-costs.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. buys a company, paying with cash from new bonds and with new shares. Along the way, it pays:\n\n- $30,000 to lawyers and advisers for the deal: **expense** of the period\n- $20,000 to issue $1,000,000 of bonds: the bonds are reported at **$980,000**\n- $15,000 to issue the shares: **APIC is $15,000 lower**\n\nOf the $65,000 spent, only $30,000 reaches the income statement now. Goodwill is the same as it would have been if every one of these services had been free.",
+          "text": "Grizzly Inc. buys all of Koala Co. for $900,000, when Koala's identifiable net assets are worth $820,000. It pays with $500,000 raised from new notes and with shares worth $400,000. It also pays:\n\n- $50,000 for due diligence and legal advice on the deal\n- $10,000 to issue the notes\n- $8,000 to issue the shares\n\n1. **Goodwill:** $900,000 - $820,000 = **$80,000**. None of the three costs is in it.\n2. **Expense now:** $50,000.\n3. **Notes:** reported at $500,000 - $10,000 = $490,000.\n4. **APIC:** $8,000 lower.\n\n**Change one fact.** After Grizzly has spent the $50,000, and before it has issued any notes or shares, the deal falls through. The $50,000 is still an expense. It never depended on the purchase, because it paid for a service that Grizzly received. There is no goodwill, no debt, and no change in APIC, since nothing was bought or issued.",
           "followups": [
-            "What entry records the $30,000?",
-            "How does the $20,000 reach income over time?",
-            "What entries record the two issue costs?"
+            "What if Koala's net assets were worth $950,000?",
+            "How does the $10,000 reach income later?",
+            "What entry records the $8,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.acquisition-costs.card-matters.v1",
+          "id": "far-business-combinations.acquisition-costs.card-matters.v2",
           "preset": "card-matters",
-          "text": "Adding the fees to goodwill would overstate assets and this year's income by the full amount. And because a public company does not amortize goodwill, the cost might not reach income for years, if ever. A company that buys several businesses a year could spend heavily on advisers and never appear to.\n\nExpensing them lets shareholders see what the deal-making costs. The opposite slip matters too: sending the cost of issuing shares to expense would understate income for something that was a transaction with owners, not a cost of running the business.",
+          "text": "Buying companies is expensive, and shareholders deserve to see what it costs in the year it is spent.\n\nSuppose Kodiak Co. buys five businesses a year and pays advisers $200,000 on each. It earns $3,000,000 a year before those fees.\n\n- **Expensed:** income is $3,000,000 - $1,000,000 = $2,000,000.\n- **Added to goodwill:** income is $3,000,000, half as much again.\n\nAfter four years of the second method, $4,000,000 of advisers' bills would be sitting on the balance sheet as an asset. Nobody would ever buy it. A public company does not amortize goodwill, so the cost would come out only through an impairment loss, perhaps under managers who made none of the deals.\n\nShareholders who see $2,000,000 can ask whether all this buying is worth it.\n\nCosts of raising money need the same care. Suppose Kodiak expensed $300,000 of stock issue costs. Income would drop, and the business would look weaker, although customers, prices, and running costs were the same. Taking the cost from APIC shows it for what it is: the owners put in a little less than the shares were sold for.",
           "followups": [
-            "What counts as consideration transferred?",
-            "Is contingent consideration part of the price?",
-            "Why do share issue costs reduce APIC?"
+            "What does consideration transferred include?",
+            "Why is goodwill not amortized by public companies?",
+            "Is contingent consideration measured on the first day?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.acquisition-costs.card-plain": 1,
-        "far-business-combinations.acquisition-costs.card-example": 1,
-        "far-business-combinations.acquisition-costs.card-matters": 1
+        "far-business-combinations.acquisition-costs.card-example": 2,
+        "far-business-combinations.acquisition-costs.card-matters": 2,
+        "far-business-combinations.acquisition-costs.card-detail": 1
       }
     }
   ]

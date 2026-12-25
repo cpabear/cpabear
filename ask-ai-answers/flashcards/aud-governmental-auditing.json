@@ -6,46 +6,47 @@
       "hash": "f23bc58da3f4",
       "answers": [
         {
-          "id": "aud-governmental-auditing.when-gagas-applies.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The client being a town or charity is not enough. Something must require GAGAS, such as a law, contract, grant agreement, or agency policy.\n\nGovernment grants often require it, which is why it is common for cities and nonprofits. So read the documents. A business can fall under it through one contract, and a privately funded charity may not.",
+          "id": "aud-governmental-auditing.when-gagas-applies.card-detail.v1",
+          "preset": "card-detail",
+          "text": "GAGAS applies because something **requires** it, not because of what the client is. The question to ask is \"What document or rule calls for it?\" The possible sources are:\n\n- **A law or regulation,** such as a state statute that requires its counties to have Yellow Book audits.\n- **A contract or grant agreement,** in which the agency that pays writes the requirement into the terms.\n- **A policy,** for example of the agency or organization that arranges the audit.\n\nGovernments and nonprofits meet these requirements often, because they spend public money and the people who provide it want more than an opinion on the numbers. But the match is not perfect. A business can fall under GAGAS through a single government contract. A charity that lives on private gifts may never meet it.\n\nThis is why the auditor reads the grant agreements and contracts before accepting the engagement, and not after. The answer affects who may work on the audit (GAGAS has its own training hours), which services the firm may provide, and which reports it must issue.\n\nThe standards come from the Comptroller General of the United States, who heads the GAO. They are not AICPA or PCAOB standards.\n\nOn the exam, wrong choices may name a type of entity: \"any nonprofit\", \"any city\", or \"any entity audited by a CPA firm\". Look for the choice that names a source of the requirement.",
+          "followups": [
+            "Which types of engagements does GAGAS cover?",
+            "What does GAGAS add to a financial audit?",
+            "When does federal money also require a single audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-governmental-auditing.when-gagas-applies.card-example.v2",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP has two nonprofit clients that look alike from the outside.\n\n**Koala Shelter** is funded by private donors.\n\n1. Is there a law, regulation, contract, grant agreement, or policy that calls for GAGAS? The firm finds none.\n2. The audit follows GAAS alone.\n\n**Polar Foundation** has a $300,000 state grant to run a food program.\n\n1. Clause 14 of the grant agreement says that the annual audit must be performed in accordance with *Government Auditing Standards*.\n2. The grant agreement makes **GAGAS apply**. The firm's team needs the GAGAS training hours, and the firm will issue a report on internal control and compliance along with its opinion.\n\nThe firm learned the difference by reading the agreements before it wrote the engagement letters.\n\n**Change one fact.** In Year 2, Koala Shelter accepts a $40,000 county grant whose terms require a Yellow Book audit. The grant is small, and Koala is the same organization as before. GAGAS applies to its Year 2 audit all the same, because the test is whether something requires it and not how much money is involved.",
+          "followups": [
+            "What would the extra report say if nothing was wrong?",
+            "How many training hours does the team need?",
+            "Could a private company fall under GAGAS too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-governmental-auditing.when-gagas-applies.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The auditor has to know which standards apply before the work starts, because some GAGAS requirements cannot be met afterward. Training hours cannot be added to last year, and a bookkeeping service that harmed independence cannot be undone.\n\nSuppose a small CPA firm audits Polar Foundation, which received $600,000 from a state agency. Nobody on the team reads the grant agreement, which requires GAGAS. The firm performs an ordinary GAAS audit and issues an unmodified opinion.\n\n1. Polar sends the report to the agency. The agency returns it, because there is no report on internal control and compliance and no statement that GAGAS was followed.\n2. Two of the auditors have no government training, so the firm cannot simply add a report. Another team has to redo part of the work.\n3. The agency holds back the next $150,000 payment until it has a proper audit.\n4. Polar's food program cuts its hours for two months.\n\nThe financial statements may have been right all along. The audit still failed, because it did not give the agency what the agency had made a condition of its money.\n\nThe firm carries most of the blame, since the client expects its auditor to know what to look for. The heaviest cost falls on the people whom the program serves.",
           "followups": [
             "Who issues the Yellow Book?",
-            "Does it cover performance audits too?",
-            "Who should check whether it applies?"
+            "What must an auditor check before giving nonaudit help?",
+            "What does the report on control and compliance contain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-governmental-auditing.when-gagas-applies.card-example.v1",
-          "preset": "card-example",
-          "text": "A CPA firm has two nonprofit clients.\n\nKoala Shelter is paid for by private donors. No law, contract, or grant mentions the Yellow Book. Its audit follows GAAS alone.\n\nPolar Foundation has a $300,000 state grant to run a food program. Clause 14 of the grant agreement says that the annual audit must be performed in accordance with *Government Auditing Standards*. That clause makes **GAGAS apply**.\n\nThe two look alike from the outside. The firm learned the difference by reading the grant agreement before it wrote the engagement letter. If Koala Shelter takes a grant with such a clause next year, its audit will change too.",
-          "followups": [
-            "What changes in Polar Foundation's audit?",
-            "Does $300,000 of state money trigger a single audit?",
-            "Should the engagement letter mention GAGAS?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-governmental-auditing.when-gagas-applies.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Miss the clause, and the audit is done to the wrong standard. The nonprofit sends its report to the state and gets it back: there is no report on internal control and compliance, and the staff may not have the training that GAGAS requires. Some of the work has to be done again, late, and the next grant payment may be held up in the meantime.\n\nThe client usually blames the CPA, who is supposed to know what to look for. The people with the most at stake are those whom the grant was meant to help, since they are waiting for the money.",
-          "followups": [
-            "What extra reports does GAGAS require?",
-            "What training must the auditors have?",
-            "Does GAGAS cover more than financial audits?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.when-gagas-applies.card-plain": 2,
-        "aud-governmental-auditing.when-gagas-applies.card-example": 1,
-        "aud-governmental-auditing.when-gagas-applies.card-matters": 1
+        "aud-governmental-auditing.when-gagas-applies.card-example": 2,
+        "aud-governmental-auditing.when-gagas-applies.card-matters": 2,
+        "aud-governmental-auditing.when-gagas-applies.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "c00bdd4a8d67",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-financial-audit-standards.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The Yellow Book does not teach auditing from scratch. For a financial audit it says, in effect, \"Do everything that the AICPA's standards ask. Then do this as well.\"\n\nSo an auditor of a county still plans, assesses risk, sends confirmations, and gives an opinion like any other. On top come extra rules about independence, training, and reporting.\n\nA building code works in a similar way. A state code applies to every house, and a coastal town adds rules about storms. A builder there who followed only the town's rules, or only the state's, would fail the inspection.",
+          "id": "aud-governmental-auditing.gagas-financial-audit-standards.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For a financial audit, GAGAS does not write a second set of auditing rules. It **incorporates** the AICPA's Statements on Auditing Standards, which means that they become part of what the auditor must follow, and then adds requirements that GAAS does not have.\n\n**From GAAS come the basics:** planning, risk assessment, materiality, evidence, and the opinion on the financial statements.\n\n**From GAGAS come the additions:**\n\n- stricter limits on nonaudit services, and its own ethical principles and independence framework;\n- CPE hours, including hours on government subjects;\n- quality management and an external peer review at least every three years; and\n- a report on internal control over financial reporting and on compliance.\n\nSo the audit report cites both. An auditor who follows only one set has not performed a GAGAS financial audit.\n\nThe answer changes with the type of engagement. Attestation engagements and reviews of financial statements use the AICPA's attestation or SSARS standards plus GAGAS. A **performance audit**, which asks whether a program is effective, efficient, and economical, follows GAGAS only, because the AICPA has no counterpart. GAGAS can also be used together with PCAOB standards.\n\nA trap to watch for is a choice that says GAGAS **replaces** GAAS because the client is a government. Another says that GAAS alone is enough, with the Yellow Book as optional guidance. For a financial audit, remember \"plus\".",
           "followups": [
-            "What does GAGAS add to the reporting?",
-            "Can GAGAS be used with PCAOB standards?",
-            "Which standards does a performance audit follow?"
+            "What is a performance audit meant to find out?",
+            "Which nonaudit services are off limits under GAGAS?",
+            "How does the opinion refer to the extra report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-financial-audit-standards.card-example.v1",
+          "id": "aud-governmental-auditing.gagas-financial-audit-standards.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP audits Bear City, and state law requires GAGAS.\n\nUnder **GAAS**, the firm sets materiality, confirms the city's bank balances, tests property tax revenue, and gives an opinion. It would have done all of that for Bear Co.\n\nUnder **GAGAS**, it also checks that its team has the required training hours, thinks through the bookkeeping help that it gave the city in May, and issues a report on internal control and compliance.\n\nIts report cites **both** sets of standards. A draft that says only \"in accordance with *Government Auditing Standards*\" drops half of what the firm did.",
+          "text": "Honeycomb & Hollow LLP audits Bear City. State law requires GAGAS.\n\n**Under GAAS,** the firm:\n\n1. sets materiality and assesses risk;\n2. confirms $6,200,000 of the city's bank balances;\n3. tests property tax revenue; and\n4. gives an opinion on the financial statements.\n\nIt would have done the same kind of work for Bear Co.\n\n**Under GAGAS,** it also:\n\n1. checks that its team has the required CPE hours;\n2. considers whether bookkeeping help it gave the city in May threatens its independence; and\n3. issues a report on internal control and compliance.\n\nThe audit report cites **both** sets of standards. A draft that says only \"in accordance with *Government Auditing Standards*\" would leave out half of what the firm did.\n\n**Change one fact.** The city hires the firm to find out whether its bus service is efficient, not to audit its statements. That is a performance audit. It follows GAGAS only, and there is no opinion on financial statements. The report describes the objectives, scope, and methodology and then presents findings and recommendations.",
           "followups": [
             "Why might the bookkeeping help be a problem?",
-            "What does the extra report contain?",
-            "Would an examination follow GAAS too?"
+            "What does the report on control and compliance say?",
+            "What if the engagement were a review of the city's statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-financial-audit-standards.card-matters.v1",
+          "id": "aud-governmental-auditing.gagas-financial-audit-standards.card-matters.v2",
           "preset": "card-matters",
-          "text": "Think that GAGAS replaces GAAS, and a team may skip steps that the Yellow Book never spells out because it assumes that they are done. Think that GAAS is enough, and the grantor never receives the report on internal control that it is counting on.\n\nEither way, the taxpayers and agencies who paid for the audit get less than they were promised, and the firm has claimed to follow standards that it did not. In a government audit the workpapers may well be read by outsiders, such as a federal agency, so the gap tends to come to light.",
+          "text": "Each half of \"GAAS plus GAGAS\" protects against a different failure, so a team that drops one leaves a real gap.\n\n**Suppose the team treats GAGAS as a replacement.** It audits Grizzly County and looks in the Yellow Book for what to do about receivables. It finds no steps on confirming them, assumes that none are needed, and moves on. The Yellow Book was silent because GAAS already covers the subject. Taxes receivable of $900,000 include $250,000 that can never be collected. Assets are overstated, and bondholders rely on them.\n\n**Suppose the team treats GAAS as enough.** The opinion is right, but there is no report on internal control or compliance. A state agency that sends the county $3,000,000 a year never learns that one clerk can both create vendors and pay them. It sends another year's money into the same weakness.\n\nIn the first case, the numbers are wrong. In the second, the numbers are right and the warning is missing. Either way, the firm has said that it followed standards that it did not, and the taxpayers who paid for the audit received less than they were promised.\n\nGovernment audit files are also open to more outside readers than most, such as federal agencies and peer reviewers. The gap tends to be found, and the firm then has to explain its own report.",
           "followups": [
-            "How does the audit report mention both standards?",
-            "Which GAGAS rules are stricter than the AICPA's?",
-            "What is a peer review for?"
+            "What does an external peer review look at?",
+            "Can GAGAS be combined with PCAOB standards?",
+            "What does a single audit add on top of GAGAS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.gagas-financial-audit-standards.card-plain": 1,
-        "aud-governmental-auditing.gagas-financial-audit-standards.card-example": 1,
-        "aud-governmental-auditing.gagas-financial-audit-standards.card-matters": 1
+        "aud-governmental-auditing.gagas-financial-audit-standards.card-example": 2,
+        "aud-governmental-auditing.gagas-financial-audit-standards.card-matters": 2,
+        "aud-governmental-auditing.gagas-financial-audit-standards.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "491df64bbaaa",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-cpe-hours.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The 80 hours every two years keep auditors learning. The 20-hour yearly minimum stops them from leaving it all to the end. The 24 government-related hours make sure they know the field they audit, such as fund accounting and grants.\n\nThese overlap: the 24 are part of the 80.",
+          "id": "aud-governmental-auditing.gagas-cpe-hours.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three numbers do different jobs, and an auditor must meet all of them.\n\n- **80 hours in two years** keeps professional skills current.\n- **20 hours in each year** stops an auditor from leaving everything to the end. Someone with 70 hours in Year 1 and 10 in Year 2 has the total but fails this rule.\n- **24 hours on government** makes sure that the auditor knows the field: how grants work, how fund accounting works, or the special setting of the audited entity.\n\nThe 24 are **part of** the 80, not added to it. The other 56 may cover any subject that directly enhances the auditor's professional expertise.\n\nThe rule applies to auditors who plan, direct, perform, or report on GAGAS engagements. Two exemptions exist:\n\n- An auditor who charges **less than 20%** of the year's time to GAGAS engagements, and only performs procedures, may be excused from the **56 hours**, but never from the 24.\n- A **nonsupervisory** auditor who charges **less than 40 hours** a year to GAGAS engagements may be excused from all of it.\n\nAn auditor who starts partway through a period may prorate the hours. For that shorter period, the 20-hour yearly minimum does not apply.\n\nAn exam question may test one failure at a time. A table shows someone with more than 80 hours in total who missed either the yearly minimum or the government hours. Check all three before you answer.",
           "followups": [
-            "Can anyone be exempt from these hours?",
-            "How are hours prorated for a new auditor?",
-            "What counts as directly related to government?"
+            "How do you prorate the hours for a new auditor?",
+            "Does a partner who reviews one county audit need the hours?",
+            "How does a peer review look at CPE?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-cpe-hours.card-example.v1",
+          "id": "aud-governmental-auditing.gagas-cpe-hours.card-example.v2",
           "preset": "card-example",
-          "text": "Three auditors at one firm, for the same two-year period:\n\n| Auditor | Year 1 | Year 2 | Government hours |\n|---|---:|---:|---:|\n| Ana | 45 | 40 | 26 |\n| Ben | 66 | 16 | 30 |\n| Cal | 42 | 41 | 18 |\n\n**Ana** meets all three rules: 85 hours, at least 20 each year, and 26 on government.\n\n**Ben** has 82 hours and plenty on government, but only 16 in Year 2, which is less than 20.\n\n**Cal** has 83 hours, well spread, but only 18 of them on government. He needs 6 more of that kind, although his total is over 80.",
+          "text": "Honeycomb & Hollow LLP checks three auditors before it staffs a county audit. The two-year period has just ended.\n\n| Auditor | Year 1 | Year 2 | Total | Government |\n|---|---:|---:|---:|---:|\n| Ana | 45 | 40 | 85 | 26 |\n| Ben | 66 | 16 | 82 | 30 |\n| Cal | 42 | 41 | 83 | 18 |\n\n1. **Ana** meets all three rules: 85 is at least 80, each year has at least 20, and 26 is at least 24.\n2. **Ben** has the total and the government hours, but Year 2 has only 16, which is 20 - 16 = 4 hours short.\n3. **Cal** has the total and an even spread, but only 18 government hours, which is 24 - 18 = 6 hours short. Extra hours in tax or audit software do not help.\n\nOnly Ana meets the requirement.\n\n**Change one fact.** Ben is a nonsupervisory staff member who charged only 30 hours to GAGAS engagements each year. That is less than 40, so the firm may exempt Ben from the CPE requirements altogether, and the shortfall in Year 2 no longer matters.",
           "followups": [
-            "Could Ben qualify for an exemption?",
-            "What if Cal does no planning or reporting?",
-            "Do hours above 80 carry over?"
+            "Could Cal qualify for either exemption?",
+            "What if an auditor joined halfway through the period?",
+            "What subjects count toward the 24 government hours?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-cpe-hours.card-matters.v1",
+          "id": "aud-governmental-auditing.gagas-cpe-hours.card-matters.v2",
           "preset": "card-matters",
-          "text": "Government money comes with rules that a commercial auditor has never seen: which costs a grant may pay for, when bids are needed, what may be moved between funds. An auditor who does not know them will look at an illegal transfer and see an ordinary journal entry.\n\nThe hours are also easy for others to check. A firm that sends an auditor with 18 government hours to a county audit has broken the standards whatever the quality of the work. A peer reviewer can find it from a spreadsheet, and the rating goes into a report that the firm has to make public.",
+          "text": "Government money comes with rules that a commercial auditor may never have met: which costs a grant may pay for, when bids are needed, what may be moved between funds. An auditor who does not know the rule cannot see it being broken.\n\nSuppose a firm sends a senior with 90 hours of CPE to audit Bear City, but only 6 of the hours concern government. The senior sees a $500,000 transfer from the restricted road fund to the general fund. It balances, it has a manager's signature, and in a private company it would be routine. The senior passes it.\n\n- State law allows that money to be spent only on roads, so the city has broken the law.\n- The road fund's resources are understated and the general fund's are overstated by $500,000.\n- The report on compliance says that nothing was found. The state discovers the transfer a year later and demands that the money go back, after the city has spent it.\n\nTaxpayers cover the repayment, and the road repairs are postponed.\n\nThe hours are also easy for others to check. A peer reviewer can find the shortfall in the firm's CPE records, whatever the quality of the audit. The deficiency may then appear in a report that the firm must make public, where the next county will read it before choosing an auditor.",
           "followups": [
-            "What happens if an auditor falls short?",
-            "How does a peer review look at training?",
-            "Do all staff on the job need the hours?"
+            "Who has to meet the CPE requirements?",
+            "What noncompliance goes in the GAGAS report?",
+            "What ratings can a peer review give?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.gagas-cpe-hours.card-plain": 2,
-        "aud-governmental-auditing.gagas-cpe-hours.card-example": 1,
-        "aud-governmental-auditing.gagas-cpe-hours.card-matters": 1
+        "aud-governmental-auditing.gagas-cpe-hours.card-example": 2,
+        "aud-governmental-auditing.gagas-cpe-hours.card-matters": 2,
+        "aud-governmental-auditing.gagas-cpe-hours.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "cd38a7fac4dd",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-peer-review-frequency.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Auditors check everyone else. Who checks the auditors? Under GAGAS, other auditors do, from outside the organization, and at least once in every three years.\n\nThey do not redo the audits. They look at whether the firm has a system that produces good ones, and whether people follow it: how it trains staff, reviews work, and decides which clients to take on. They pull some files to see for themselves.\n\nThree years is long enough for the cost to be bearable, and short enough that a firm that has let its habits slip cannot go on that way for a decade.",
+          "id": "aud-governmental-auditing.gagas-peer-review-frequency.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Peer review is a check on the auditors by other auditors from **outside** the organization. The reviewers do not redo the audits. They ask whether the firm's system for producing good audits is well designed and whether people follow it. To find out, they read policies, look at training and staffing records, and examine a selection of engagement files.\n\n**Why three years.** Doing it every year would cost more than it adds. Waiting much longer would let a firm's habits slip without anyone noticing. Three years is a **maximum** gap, so a firm may have a review sooner.\n\n**What does not count.** The firm's own inspection of its files, or an evaluation of its quality management system, is useful and may be required, but it is internal. It cannot take the place of an external review. A good rating last time does not buy extra time either.\n\n**How it fits with quality management.** The system of quality management works all the time, and the firm runs it. The peer review visits now and then and tests whether it works. GAGAS requires both.\n\n**What follows.** The review ends with a rating: pass, pass with deficiencies, or fail. A CPA firm must make its most recent report publicly available.\n\nOn the exam, keep the numbers in this chapter apart. CPE is measured over **two** years. Peer review comes at least every **three**. Choices often swap the two, or offer \"every year\" because it sounds stricter.",
           "followups": [
-            "What ratings can the review end with?",
-            "Who gets to see the report?",
-            "Is this the same as an internal inspection?"
+            "How does the review team choose a rating?",
+            "Who gets to see the peer review report?",
+            "What did the 2024 revision change about quality control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-peer-review-frequency.card-example.v1",
+          "id": "aud-governmental-auditing.gagas-peer-review-frequency.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP had its last external peer review in Year 1. It audits four towns under GAGAS and has been busy. In Year 4 the partner in charge says, \"We had a great result last time. Let's leave it until Year 6.\"\n\nThat would be five years, and the limit is **three**. The next review has to come in **Year 4**, whatever the last rating was. A good result does not buy extra time.\n\nThe firm also does its own yearly inspection of files. That is useful, but it does not count here, because the peer review has to be **external**.",
+          "text": "Honeycomb & Hollow LLP had its last external peer review in Year 1 and received a pass. It audits four towns under GAGAS and has been busy.\n\nIn Year 4 the partner in charge says, \"We had a great result last time. Let's leave it until Year 6.\"\n\n1. **Measure the gap.** Year 6 - Year 1 = 5 years.\n2. **Compare it with the limit.** The maximum is three years, so the next review is due by **Year 4**.\n3. **Test the reason.** A pass in Year 1 describes the firm as it was then. The rule makes no exception for good results.\n\nThe partner tries again: \"Our own staff inspected ten files last month.\" That helps the firm manage its quality, but the review has to be **external**, so it does not count.\n\n**Change one fact.** The firm drops three of the towns and keeps only one GAGAS audit. The requirement does not shrink with the workload. An audit organization that performs GAGAS engagements needs the review at least every three years, whether it audits one town or forty.",
           "followups": [
-            "Who can carry out the external review?",
-            "What if the firm only does one GAGAS audit?",
-            "What does the reviewer look at?"
+            "What would the reviewers look at in the firm's files?",
+            "What if the review finds a deficiency?",
+            "Must the firm give its report to the towns?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-peer-review-frequency.card-matters.v1",
+          "id": "aud-governmental-auditing.gagas-peer-review-frequency.card-matters.v2",
           "preset": "card-matters",
-          "text": "A town council choosing an auditor cannot judge audit quality on its own. It sees a price and a pleasant presentation. A recent peer review tells it what other professionals found when they opened the firm's files.\n\nIf the last one is six years old, the council knows about a firm that may no longer exist in the same form. The good partners may have retired. A firm that lets the date slip also breaks a requirement that its audits claim to follow, and a grantor who notices may ask whether those audits can be accepted.",
+          "text": "A town council choosing an auditor cannot judge audit quality by itself. It sees a price and a pleasant presentation. A recent peer review tells it what other professionals found when they opened the firm's files.\n\nSuppose Grizzly County hires a firm whose last review was eight years ago. The report was excellent, and the county's purchasing officer files it without noticing the date.\n\n- Since then, the two partners who ran the government practice have retired. Nobody now checks the work before a report is issued.\n- The firm's audit misses a department that charged $380,000 of ineligible costs to a state grant, and the compliance report says that nothing was found.\n- When the state finds the costs, it asks for the $380,000 back. The county has already spent the money.\n\nA review in the last three years would probably have found files with no sign of partner review. The rating would have said so, and the county could have chosen another firm.\n\nThe firm has a problem of its own. Its reports say that they followed GAGAS, and GAGAS requires the review. A grantor who notices the date may question whether those audits can be accepted, even the ones that were done well.",
           "followups": [
-            "Must the firm give its report to the council?",
-            "What does a rating of fail mean for clients?",
-            "How does quality management fit in?"
+            "What does a rating of fail mean?",
+            "When should a county ask for the peer review report?",
+            "Which other GAGAS requirements apply to the firm's staff?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.gagas-peer-review-frequency.card-plain": 1,
-        "aud-governmental-auditing.gagas-peer-review-frequency.card-example": 1,
-        "aud-governmental-auditing.gagas-peer-review-frequency.card-matters": 1
+        "aud-governmental-auditing.gagas-peer-review-frequency.card-example": 2,
+        "aud-governmental-auditing.gagas-peer-review-frequency.card-matters": 2,
+        "aud-governmental-auditing.gagas-peer-review-frequency.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "d44bdb5b17fa",
       "answers": [
         {
-          "id": "aud-governmental-auditing.peer-review-ratings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question behind all three ratings is the same: can you rely on this firm's way of working?\n\nPass means yes. Pass with deficiencies means yes, but watch this spot. Fail means no: the problems are serious enough, or widespread enough, that you cannot count on the system.\n\nWhat separates the last two is not the number of problems. One gap in an otherwise sound system can be named and set apart. A gap that shows that the system itself does not work cannot be, even if there are only a few examples of it.",
+          "id": "aud-governmental-auditing.peer-review-ratings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The ratings answer one question: can readers rely on this organization's way of working? The review is about the **system of quality management**, not about whether any single audit reached the right opinion.\n\n- **Pass.** Yes. The system is suitably designed and followed, and the team has no deficiencies to report.\n- **Pass with deficiencies.** Yes, except in the areas described. The problem can be named and set apart, and the rest of the system still works.\n- **Fail.** No. The deficiencies are **significant**, which means that the system as a whole does not give reasonable assurance of meeting professional standards.\n\n**How the team chooses.** It does not count problems. It weighs their **nature, causes, patterns, and pervasiveness**, one by one and together. Three unrelated slips may be less serious than one cause that shows up in every file, such as partners who never review the work.\n\n**Who sees the result.** An external audit organization, such as a CPA firm, must make its latest report publicly available, whatever the rating. A separate letter with detailed findings and recommendations need not be public. An internal audit organization gives its report to those charged with governance instead.\n\nThe wording is close to that of audit opinions, and it helps to think of it that way. The middle rating uses \"except for\", like a qualified opinion. An exam question may describe one contained deficiency and offer \"fail\" as a trap.",
           "followups": [
-            "How does the team choose between the ratings?",
-            "Does a fail stop the firm from auditing?",
-            "Which of these reports must be public?"
+            "How often must the review take place?",
+            "What makes a deficiency significant?",
+            "Does a contracting agency have to ask for the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.peer-review-ratings.card-example.v1",
+          "id": "aud-governmental-auditing.peer-review-ratings.card-example.v2",
           "preset": "card-example",
-          "text": "Peer reviewers look at three firms.\n\n**Firm A:** the files are complete and the training is up to date. Nothing to report. **Pass.**\n\n**Firm B:** the system is sound, but in two files nobody recorded how the firm had weighed the accounting help it gave to the client. The reviewers describe that. **Pass with deficiencies.**\n\n**Firm C:** in most of the files there is no sign that a partner reviewed the work, several staff have no government training, and two reports left out known weaknesses. Those are **significant deficiencies**, and together they mean that the system cannot be relied on. **Fail.**\n\nFirms A, B, and C must all make their reports public.",
+          "text": "A peer review team finishes with three firms.\n\n**Honeycomb & Hollow LLP.** In one area, tracking CPE hours, the firm's records are incomplete. Everything else works.\n\n1. Is there a deficiency? Yes.\n2. Can it be set apart from the rest of the system? Yes.\n3. Rating: **pass with deficiencies.** The report describes the CPE problem.\n\n**The second firm.** The files are complete, the training is up to date, and the team has nothing to report. Rating: **pass.**\n\n**The third firm.** In 9 of 12 files there is no sign that a partner reviewed the work, and two reports left out known weaknesses.\n\n1. Is it contained? No. It runs through most of the files and has one cause, a system that does not require review.\n2. Rating: **fail.**\n\nAll three are CPA firms, so all three must make their reports public.\n\n**Change one fact.** In the third firm, the missing review was found in 1 file of 12, because one partner was ill that week. The kind of problem is the same, but there is no pattern and the cause is unlikely to come back. The rating could now be pass with deficiencies, or even pass, depending on how serious the team judges it to be.",
           "followups": [
-            "What would Firm B do next?",
-            "Could Firm C's audits still be right?",
-            "Is an internal audit group rated the same way?"
+            "What would a county learn from the first firm's report?",
+            "Could the third firm's audits still have been right?",
+            "How does an internal audit group share its result?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.peer-review-ratings.card-matters.v1",
+          "id": "aud-governmental-auditing.peer-review-ratings.card-matters.v2",
           "preset": "card-matters",
-          "text": "A county that reads \"pass with deficiencies\" as \"failed\" may turn away a good firm over a paperwork gap. One that reads it as a plain pass may never ask whether the gap was in the very kind of work that it needs.\n\nThe distinction costs real money at the bottom end. If a firm with a failing system audits the county, weak controls over grant money may go unreported. When a federal agency later finds the misspent funds, the county has to pay them back, not the firm, though the rating had been there to read.",
+          "text": "The ratings are meant to be read by people who are not auditors, so misreading them has a price.\n\n**Reading \"pass with deficiencies\" as \"failed\".** Suppose Bear City turns away a sound firm because its report mentioned incomplete CPE records. The city hires another at a price $20,000 higher and gains nothing.\n\n**Reading it as a plain \"pass\".** Another city sees the word \"pass\" and stops there. The deficiency described on the next page was in testing grant compliance, and the city lives on grants. One question to the firm about how it had fixed the problem would have been worth asking.\n\n**Not reading \"fail\" at all.** This is the costly one. Panda County hires the cheapest bidder and never asks for the report. The firm's rating was fail, because its files showed no testing of controls over federal money. Its audit says nothing about a department that paid $275,000 of ineligible costs. When the federal agency finds them, the county may have to return the $275,000, and taxpayers cover it.\n\nThe rating had been public the whole time. That is the purpose of the rule that the report must be available: it puts the information in reach of the people who choose auditors, who cannot see inside the files themselves. It only helps if they ask, and if they know what the three words mean.",
           "followups": [
-            "When should a county ask for the report?",
-            "What is reasonable assurance in this setting?",
-            "How often are these reviews done?"
+            "What does the reviewer's separate letter contain?",
+            "Which GAGAS rules might a review find broken?",
+            "What is a system of quality management?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.peer-review-ratings.card-plain": 1,
-        "aud-governmental-auditing.peer-review-ratings.card-example": 1,
-        "aud-governmental-auditing.peer-review-ratings.card-matters": 1
+        "aud-governmental-auditing.peer-review-ratings.card-example": 2,
+        "aud-governmental-auditing.peer-review-ratings.card-matters": 2,
+        "aud-governmental-auditing.peer-review-ratings.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "4f6f8849cf81",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-extra-reporting.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Users of public money want to know whether the money is well controlled and rules were followed, not just whether the numbers are right.\n\nSo GAGAS has the auditor report findings on controls over financial reporting and on compliance. There is no opinion, because testing only went as far as the financial audit needed.",
+          "id": "aud-governmental-auditing.gagas-extra-reporting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "People who provide public money want to know more than whether the statements are right. They also ask whether the money is well controlled and whether the rules were followed. GAGAS answers with a report on both, usually a single one issued separately from the opinion.\n\n**What the report contains:**\n\n- the **scope** of the testing of internal control and compliance;\n- a statement that the testing gave **no opinion** on either;\n- **significant deficiencies** and **material weaknesses** in internal control;\n- identified or suspected **fraud** and **noncompliance** that are material to the financial statements; and\n- the **views of responsible officials** on the findings.\n\n**Why there is no opinion.** The auditor looked at controls and compliance only as far as the financial statement audit needed. That is enough to report what turned up, but not enough to conclude that everything else is in order.\n\nWhen the report is separate, the opinion on the statements refers to it and calls it an integral part of a GAGAS audit.\n\nTwo contrasts matter on the exam. First, the report is due every time, even if nothing was found. Second, an **opinion on compliance** does exist, but in a different engagement. A single audit under the Uniform Guidance gives one for each major federal program. If a question mentions only a GAGAS financial audit, a choice with the words \"opinion on compliance\" or \"opinion on internal control\" is wrong.",
           "followups": [
-            "Is the report separate from the opinion?",
-            "When would there be an opinion on compliance?",
-            "What findings must be included?"
+            "What does each reported finding have to include?",
+            "Where does immaterial noncompliance go?",
+            "What are the views of responsible officials?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-extra-reporting.card-example.v1",
+          "id": "aud-governmental-auditing.gagas-extra-reporting.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP audits Grizzly County under GAGAS. It gives an unmodified opinion on the statements. Then it issues a second report.\n\nOn **internal control over financial reporting**, it says that one person can both add a vendor and approve a payment, a material weakness. On **compliance**, it says that its tests disclosed no noncompliance that has to be reported.\n\nIt also says that it gives **no opinion on either**.\n\nA council member asks, \"So our controls are fine apart from that?\" The partner says no. The firm found one weakness while doing something else. It was not hired to look for all of them.",
+          "text": "Honeycomb & Hollow LLP audits Grizzly County under GAGAS. It gives an unmodified opinion on the statements and then issues a second report.\n\n1. **Internal control over financial reporting.** One employee can both add a vendor and approve payments. The county paid $8,000,000 to vendors this year. The firm reports a **material weakness**.\n2. **Compliance.** The tests disclosed no noncompliance that must be reported.\n3. **No opinion.** The report says that the firm expresses no opinion on either subject.\n\nA council member asks, \"So our controls are fine, apart from that one thing?\" The partner says no. The firm came across one weakness while auditing the statements. It was not engaged to look for all of them.\n\n**Change one fact.** The county fixes the vendor problem, and next year the firm finds no weakness. The second report is still issued. It now says that the firm identified no deficiencies that it considers to be material weaknesses. The council member still cannot say that the auditors approved the controls, because the report gives no opinion in a good year either.",
           "followups": [
-            "Can the opinion be clean with a material weakness?",
-            "What would the county say in response?",
-            "Who receives the second report?"
+            "How can the opinion be clean with a material weakness?",
+            "How would the county respond to the finding?",
+            "What would a single audit add for this county?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-extra-reporting.card-matters.v1",
+          "id": "aud-governmental-auditing.gagas-extra-reporting.card-matters.v2",
           "preset": "card-matters",
-          "text": "A clean opinion can sit on top of a shaky system. The numbers may be right this year only because an honest clerk happened to be careful. A grantor who sees just the opinion sends another $2 million. One who also reads that a single person can create vendors and pay them asks for a second signature first.\n\nThe \"no opinion\" part guards against the opposite mistake. A mayor who announces that \"the auditors approved our controls\" is wrong, and if money goes missing the next year, residents will want to know why the auditors said so.",
+          "text": "A clean opinion can sit on top of a shaky system. The numbers may be right this year only because an honest clerk happened to be careful. The extra report tells the people who send the money about the system as well.\n\nSuppose Bear City receives $2,000,000 a year from a state agency. Its statements are fairly presented. But the same person in the finance office can create a vendor, enter an invoice, and release the payment.\n\n- **With the opinion alone,** the agency sees \"presents fairly\" and sends the next $2,000,000. The following year the employee sets up a false vendor and takes $240,000. Nobody had warned the agency or the council.\n- **With the report on internal control,** both read about the weakness while the money is still there. The agency asks for a second approval before the next payment, and the city adds one within a month.\n\nThe \"no opinion\" part guards against the opposite mistake. A mayor who announces that \"the auditors approved our controls\" has read too much into it. If residents believe that, they stop asking questions, and when money goes missing they blame the auditor for a promise that was never made.\n\nSo the report gives readers a real warning and a clear limit in the same document. They need both to decide how much to trust the city with the next grant.",
           "followups": [
-            "What is a significant deficiency?",
-            "How does the main report refer to this one?",
-            "What does a single audit add?"
+            "Is the report needed when nothing is found?",
+            "What is a material weakness?",
+            "How does the opinion refer to this report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.gagas-extra-reporting.card-plain": 2,
-        "aud-governmental-auditing.gagas-extra-reporting.card-example": 1,
-        "aud-governmental-auditing.gagas-extra-reporting.card-matters": 1
+        "aud-governmental-auditing.gagas-extra-reporting.card-example": 2,
+        "aud-governmental-auditing.gagas-extra-reporting.card-matters": 2,
+        "aud-governmental-auditing.gagas-extra-reporting.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "80b87c9aef75",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-report-no-findings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If a report came only when something was wrong, getting none would leave you guessing. Did the auditor look and find nothing? Did it forget? Is the report lost?\n\nSo the auditor always writes. \"We tested, and we identified no material weaknesses\" is news in itself for the people who gave the money.\n\nIt is still not praise. The report also says how limited the testing was and that no opinion is given. \"None identified\" means that none turned up in this much work, not that there are none.",
+          "id": "aud-governmental-auditing.gagas-report-no-findings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report is a standard part of the audit, not a notice that something went wrong. If it came only with bad news, its absence would be hard to read. Did the auditor look and find nothing, forget to look, or drop the subject?\n\n**What a report with no findings says.**\n\n- **On internal control:** the auditor did not identify any deficiencies that it considers to be material weaknesses.\n- **On compliance:** the tests disclosed no instances of noncompliance that must be reported.\n- **As always:** what was tested, and that no opinion is given on either.\n\n**How to read it.** \"None identified\" is a statement about the work performed. It does not say that none exist. The testing was done for the financial statement audit and may not have reached every control or every grant term. That is why the scope and the \"no opinion\" wording stay in, even when the result is good.\n\n**What it is not.** The report does not say that controls are effective or that the entity complied with all laws. Those would be opinions, and the auditor has not done enough work to give them.\n\nAn exam question may test this in two ways. One choice says that the report is needed only if there are material weaknesses. Another says that, with no findings, the auditor may express **positive assurance** that controls are effective. Both are wrong. The report is always issued, and it is always limited in the same way.",
           "followups": [
-            "How does the report word a clean result?",
-            "Does it still describe the scope of testing?",
-            "What if there is only a minor problem?"
+            "Can the report be combined with the opinion?",
+            "What if there is a significant deficiency but no material weakness?",
+            "What happens to small problems that are not reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-report-no-findings.card-example.v1",
+          "id": "aud-governmental-auditing.gagas-report-no-findings.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Foundation's audit under GAGAS goes smoothly. No weaknesses, no broken grant terms. The staff accountant asks whether the firm can skip the second report this year to save $3,000.\n\n**It cannot.** The firm issues it and says that it did not identify any deficiencies in internal control that it considers to be material weaknesses, and that its tests disclosed no instances of noncompliance required to be reported.\n\nWhen the state's grant officer opens the package, she finds both reports, checks them off, and releases the next payment. With one missing, she would have had to call and ask whether something had gone wrong.",
+          "text": "Polar Foundation's audit under GAGAS goes smoothly. Honeycomb & Hollow LLP finds no weaknesses and no broken grant terms. Polar's accountant asks whether the firm can skip the second report this year and save $3,000.\n\n1. **Is the report optional?** No. A GAGAS financial audit includes it every time.\n2. **What will it say about control?** The firm did not identify any deficiencies that it considers to be material weaknesses.\n3. **What will it say about compliance?** The tests disclosed no instances of noncompliance required to be reported.\n4. **Does it give an opinion?** No.\n\nThe state's grant officer opens the package, finds the opinion and the second report, and releases the next payment. With one missing, the officer would have had to ask whether something had gone wrong.\n\n**Change one fact.** The firm finds that Polar once filed a grant form six days late, with no effect on the statements. The GAGAS report still says that no reportable noncompliance was found, because the lapse is not material. The firm considers whether it deserves the attention of those in charge and, if so, tells Polar's officials about it in writing, outside the report.",
           "followups": [
-            "Could the two reports be combined into one?",
-            "Does the audit opinion mention the second report?",
-            "Are the views of officials needed with no findings?"
+            "Does the opinion mention the second report?",
+            "Would Polar need to comment if there are no findings?",
+            "What if the firm had found one significant deficiency?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-report-no-findings.card-matters.v1",
+          "id": "aud-governmental-auditing.gagas-report-no-findings.card-matters.v2",
           "preset": "card-matters",
-          "text": "A missing report is most dangerous when something is wrong. Suppose that reports were issued only with findings, and an auditor found a serious weakness, argued with the client about it, and quietly let the report drop. The grantor would see no report and assume that all was well.\n\nBecause one is always due, its absence sets off a question. That protects the agency that is sending money, and the residents or students whom it is meant for. It protects a careful organization as well, which can show a clean report instead of just the lack of a bad one.",
+          "text": "A report that is always due turns silence into a signal. If it is missing, someone asks why.\n\nSuppose the rule were different, and reports were issued only when there were findings. The auditor of Koala Foundation finds that its director can sign checks alone, a material weakness. The director is embarrassed and argues that the wording is unfair. The audit is late, everyone is tired, and the auditor lets the matter drop.\n\n- The state agency receives an unmodified opinion and no second report. Under this rule, that means \"nothing was found\".\n- The agency sends the next $900,000.\n- Over the year, the director writes $130,000 of checks to a relative's company. The clinic that the grant was meant to pay for opens six months late.\n\nUnder the actual rule, the missing report would have been noticed on the day the package arrived. The auditor could not have stayed silent without the agency asking a question.\n\nThe rule also helps organizations that run things well. Without it, a careful foundation would have nothing to show for its clean result except the lack of a bad one. With it, the foundation can hand a grantor a document that says what was tested and that no material weakness was identified. That is a modest statement, but it comes from an outsider.",
           "followups": [
-            "What are material weaknesses?",
-            "Who reads this report?",
-            "Does the same hold for a single audit?"
+            "What does the report say about the scope of testing?",
+            "Why does the auditor give no opinion on controls?",
+            "When does the auditor have to report outside the entity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.gagas-report-no-findings.card-plain": 1,
-        "aud-governmental-auditing.gagas-report-no-findings.card-example": 1,
-        "aud-governmental-auditing.gagas-report-no-findings.card-matters": 1
+        "aud-governmental-auditing.gagas-report-no-findings.card-example": 2,
+        "aud-governmental-auditing.gagas-report-no-findings.card-matters": 2,
+        "aud-governmental-auditing.gagas-report-no-findings.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "c1520539aad8",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The published report is for matters that count for the financial statements. If every small slip went into it, the serious ones would be hard to find, and a town would be embarrassed in public over a late form.\n\nBut a small slip is still worth fixing, and the people in charge should hear about it from the auditor and not by accident. So it goes to them in writing, outside the report.\n\nThree levels, then: material, in the report; smaller but worth the attention of those in charge, in a letter; trivial, not worth writing about.",
+          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "GAGAS sorts what the auditor finds by how much it matters, and each level has its own place.\n\n1. **Material to the financial statements.** Fraud and noncompliance at this level go **in the GAGAS report**.\n2. **Less than material, but worth the attention of those charged with governance.** This goes **in writing to officials of the audited entity**, outside the report.\n3. **Too small to deserve anyone's attention.** Nothing has to be sent.\n\n**Why the middle level stays out of the report.** The report goes to grantors and often to the public. If every small slip went into it, the serious matters would be harder to find. But the people in charge should still hear about small breaches from the auditor, because they can fix them cheaply now.\n\n**Why in writing.** A conversation leaves no record. A letter shows what the officials were told and when, which matters if the same problem comes back.\n\nInternal control follows its own line. **Significant deficiencies and material weaknesses** go in the report. A significant deficiency is less severe than a material weakness, yet it is still reported there. So \"less than material\" sends noncompliance to a letter, but it does not remove a significant deficiency from the report.\n\nOn the exam, wrong choices put immaterial noncompliance in the GAGAS report, allow it to be mentioned orally, or send it straight to the grantor. The right answer has two parts: in writing, and to the entity's officials.",
           "followups": [
-            "Who decides which level a matter is on?",
-            "Is this letter made public?",
-            "Where do significant deficiencies go?"
+            "When must the auditor go to parties outside the entity?",
+            "Who decides whether noncompliance is material?",
+            "What does a finding in the report have to contain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-example.v1",
+          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-example.v2",
           "preset": "card-example",
-          "text": "Auditing Bear City under GAGAS, a firm finds two things.\n\nA department bought $1.8 million of road salt without the bidding that state law requires. That is material to the city's statements, so it goes **in the GAGAS report**.\n\nThe library kept a $900 grant four weeks longer than its terms allowed before spending it. That is nowhere near material. But the city should know, since the grantor could ask for the money back. The firm describes it **in a letter to the city's officials**.\n\nIt does not leave it out, and it does not tell the finance director over coffee. The communication has to be in writing.",
+          "text": "Honeycomb & Hollow LLP audits Bear City under GAGAS. Materiality is $700,000. The firm finds two breaches.\n\n**Road salt.** A department bought $1,800,000 of salt without the bidding that state law requires.\n\n1. Is it material to the statements? The firm judges that it is, since $1,800,000 is well above $700,000 and the contract may be open to challenge.\n2. It goes **in the GAGAS report** as a finding.\n\n**Library grant.** The library spent a $900 grant four weeks after its deadline.\n\n1. Is it material? No.\n2. Should those in charge know? Yes. The grantor could ask for the money back, and the library may have the same habit with larger grants.\n3. The firm describes it **in a letter to the city's officials**. Mentioning it to the finance director over coffee would not be enough.\n\n**Change one fact.** The library did this with 40 grants, for a total of $820,000. Added together, the breaches now exceed materiality, so they move from the letter to the report. The library's controls over grant deadlines may also be a significant deficiency, or worse, which would belong in the report too.",
           "followups": [
-            "What if the library had done this 40 times?",
-            "Would fraud of $900 be treated the same way?",
-            "What would the finding on road salt include?"
+            "How would the firm write up the road salt finding?",
+            "Is the letter to officials made public?",
+            "What if the city ignored a material grant fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters.v2",
+          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters.v3",
           "preset": "card-matters",
-          "text": "Small breaches are often early signs. One late report to a grantor costs nothing. If nobody mentions it, the habit spreads, and in two years the city is late on a grant of $4 million, and the agency stops paying.\n\nPutting it in writing leaves a trail. If the officials did nothing, a later auditor or council can see that they had been told. And keeping it out of the main report protects the reader. A bondholder should see that a $1.8 million contract skipped required bids without digging through a page of $900 breaches.",
+          "text": "Small breaches are often early signs of larger ones, and the letter is there to catch them while they are still small.\n\nSuppose the auditor of Grizzly County notices that one department filed a $2,000 grant report three weeks late. The grantor did not complain, and nothing in the statements is affected. The auditor leaves it out of the report, which is right, and tells nobody, which is not.\n\n- The department goes on as before, because no one has said that anything is wrong.\n- Two years later it files late on a grant of $4,000,000. This grantor stops paying until the county can show that its reporting works.\n- The county borrows to keep the program running, and taxpayers pay the interest.\n- When the council asks why it never heard, the auditor has no letter to point to.\n\nA short written note in the first year would have cost almost nothing.\n\nNow consider the opposite mistake. If the $2,000 lapse went into the public report beside a $1,800,000 contract awarded without bids, a bondholder would have to dig through trivia to find the item that mattered. The department would be embarrassed in public over a late form.\n\nSorting matters by weight serves both readers. The public sees what is serious, and the officials see what they can still fix.",
           "followups": [
-            "Must the auditor follow up next year?",
-            "Are small matters reported to the grantor?",
-            "How is immaterial noncompliance treated in a single audit?"
+            "What are those charged with governance responsible for?",
+            "Where are significant deficiencies reported?",
+            "What if fraud is suspected but the amount is small?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "aud-governmental-auditing.gagas-immaterial-noncompliance.card-plain": 1,
-        "aud-governmental-auditing.gagas-immaterial-noncompliance.card-example": 1,
-        "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters": 2
+        "aud-governmental-auditing.gagas-immaterial-noncompliance.card-example": 2,
+        "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters": 3,
+        "aud-governmental-auditing.gagas-immaterial-noncompliance.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "6fed8420d0cb",
       "answers": [
         {
-          "id": "aud-governmental-auditing.elements-of-a-finding.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A finding should answer the questions that a sensible person would ask when told that something is wrong. What was supposed to happen? What did happen? Why? And so what?\n\nLeave out any of them, and the listener has to ask. \"Four payments had no receipt\" sounds bad, but perhaps none was needed. \"Receipts are required\" helps, but why were they missing, and did it cost anything?\n\nA smoke alarm report shows how natural this is: alarms must be tested monthly; this one had not been tested since March; nobody had the job; so it did not go off. The advice almost writes itself.",
+          "id": "aud-governmental-auditing.elements-of-a-finding.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A finding has to persuade someone who was not there that something is wrong and worth fixing. The four elements answer the questions that such a reader would ask, in the order they would ask them.\n\n1. **Criteria: what was supposed to happen?** This is the law, grant term, policy, or good practice being used as the yardstick. Without it, the condition is only a fact.\n2. **Condition: what did happen?** It is specific: how many items were tested, how many failed, and which ones.\n3. **Cause: why?** This is the reason for the gap, such as an unassigned task or a system that does not check. It is the element that points to the cure.\n4. **Effect or potential effect: so what?** This is the harm done, or the harm that could follow. It need not be a dollar amount, and it need not have happened yet.\n\nThe recommendation comes out of the cause. Advice that ignores the cause (\"staff should be more careful\") rarely changes anything.\n\nAn exam question may give a sentence from a finding and ask which element it is. Two pairs get mixed up:\n\n- **Criteria and condition.** \"Receipts are required within 30 days\" is criteria. \"Eleven advances had no receipt\" is condition.\n- **Cause and effect.** \"The task was never reassigned\" is cause. \"$13,200 has no support\" is effect.\n\nAsk what the sentence does. Does it state a rule, describe a fact, explain a fact, or say what came of it?",
           "followups": [
-            "Who has to respond to the finding?",
-            "What if the cause cannot be found?",
-            "Does every finding need a dollar effect?"
+            "Who gets to respond to a finding before it is published?",
+            "Which findings belong in the GAGAS report?",
+            "What happens if officials show that a finding is wrong?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.elements-of-a-finding.card-example.v1",
+          "id": "aud-governmental-auditing.elements-of-a-finding.card-example.v2",
           "preset": "card-example",
-          "text": "At Grizzly County, a firm finds missing paperwork for travel advances. Its finding reads:\n\n- **Criteria:** county policy requires a receipt within 30 days of each trip.\n- **Condition:** 11 of 40 advances tested had no receipt after 90 days.\n- **Cause:** the clerk who followed up on them left in April, and the task was not given to anybody else.\n- **Effect:** $13,200 of advances has no support, and the county may have paid for trips that never took place.\n\nIt recommends that the county assign the task and collect the missing receipts. The county can act on Monday morning, because the finding tells it what broke.",
+          "text": "Honeycomb & Hollow LLP tests 40 travel advances at Grizzly County and finds paperwork missing. It builds the finding one element at a time:\n\n1. **Criteria.** County policy requires a receipt within 30 days of each trip.\n2. **Condition.** 11 of the 40 advances tested, or 27.5%, had no receipt after 90 days.\n3. **Cause.** The clerk who followed up on receipts left in April, and nobody was given the task.\n4. **Effect.** $13,200 of advances has no support, and the county may have paid for trips that never took place.\n\n**Recommendation:** assign the task to a named position, and collect or recover the missing amounts.\n\nThe county can act at once, because the finding tells it what broke and where.\n\n**Change one fact.** The clerk never left. The system was set up to ask for receipts only on advances over $1,500, and these were smaller. Criteria, condition, and effect stay the same, but the cause is new, so the recommendation has to change as well. Hiring someone would achieve nothing. Changing the $1,500 setting would solve it.",
           "followups": [
-            "What would the county's response look like?",
-            "Would this be a significant deficiency?",
-            "How would the finding change if receipts turned up?"
+            "How might the county's officials respond?",
+            "Would this finding be a significant deficiency?",
+            "What if 8 of the 11 receipts turned up later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.elements-of-a-finding.card-matters.v2",
+          "id": "aud-governmental-auditing.elements-of-a-finding.card-matters.v3",
           "preset": "card-matters",
-          "text": "The cause is the part most often skimped on, and it is the part that fixes things. If the finding only says that 11 of 40 receipts were missing, the county will tell everyone to be more careful, and the same finding will be back next year. If it says that nobody has collected them since April, someone gets the job.\n\nThe effect decides whether anyone acts at all. A council hearing \"11 of 40\" may shrug. Hearing that they cover $13,200, it asks for names. A finding without it wastes the money that was spent on discovering it.",
+          "text": "A finding is useful only if somebody acts on it. Each missing element gives the reader a reason not to.\n\nSuppose the auditor of Polar Foundation reports only this: \"15 of 60 grant payments tested were made without a supervisor's approval.\"\n\n- **No criteria.** The director replies that approval is just a habit, not a rule. In fact the grant agreement requires it, but the finding does not say so.\n- **No cause.** The board tells everyone to be more careful. The real reason is that the payment system lets staff skip the approval screen, and nobody changes it.\n- **No effect.** The council that funds Polar hears \"15 of 60\" and shrugs. It is never told that the 15 payments came to $210,000, or that the grantor may refuse to cover them.\n\nThe next year the auditor finds 19 of 60, and by then the grantor has noticed too. It asks for its money back, and Polar has to cut a program to pay.\n\nAll of the detective work had been done in the first year. What failed was the telling. With four more sentences, the board would have known which rule was broken, that the system was at fault, and that $210,000 was at risk.\n\nThat is why GAGAS asks for all the elements. The auditor's time is wasted if the problem it found is still there a year later.",
           "followups": [
-            "What are the views of responsible officials?",
-            "What is the difference between condition and cause?",
-            "What more does a single audit finding need?"
+            "What are the views of responsible officials for?",
+            "How does a recommendation follow from the cause?",
+            "Are immaterial matters written up in the same way?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "aud-governmental-auditing.elements-of-a-finding.card-plain": 1,
-        "aud-governmental-auditing.elements-of-a-finding.card-example": 1,
-        "aud-governmental-auditing.elements-of-a-finding.card-matters": 2
+        "aud-governmental-auditing.elements-of-a-finding.card-example": 2,
+        "aud-governmental-auditing.elements-of-a-finding.card-matters": 3,
+        "aud-governmental-auditing.elements-of-a-finding.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "5dfd3592f50f",
       "answers": [
         {
-          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Normally an auditor keeps what it learns inside the client. Here the client is spending somebody else's money, and that somebody would want to know that it is being stolen.\n\nSo the auditor goes up the steps one at a time. Tell management. If management sits on it, tell the people above them, the council or the board. If they do nothing either, and in good time, tell the agency that gave the money.\n\nThe auditor does not start at the top. Those in charge get a chance to act first, since most will. The last step is for the ones who will not.",
+          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An auditor normally keeps findings inside the client. GAGAS makes an exception because the entity is spending someone else's money, and that someone has a right to know when it is being stolen and nobody inside will act.\n\nThe duty arises when all of these are true:\n\n- There is identified or suspected **fraud or noncompliance** that is **likely to have a material effect**.\n- It involves **funding from a government agency**, received directly or through another body.\n- **Management fails** to take timely and appropriate steps.\n\nThe auditor then goes up in order:\n\n1. **Those charged with governance.** The auditor reports management's failure to the council or board.\n2. **The funding agency.** If the entity still does not act as soon as practicable, the auditor reports the failure directly to the agency.\n\nThe order matters. Most boards act once they know, so they get the chance first.\n\nGAGAS has a second case for outside reporting: management fails to meet a **legal or regulatory requirement** to report the matter to specified outside parties. There the auditor again goes to governance first, and then to the parties whom the law specifies, which may not be the funding agency.\n\nTwo details are often tested. The duty continues **even if the auditor resigns or is dismissed**. And if management claims that it has already reported the matter, the auditor needs evidence, such as a confirmation from the outside party, and not only management's word.",
           "followups": [
-            "What is the other case for reporting outside?",
-            "Does this apply if the auditor resigns?",
-            "How long must the auditor wait?"
+            "What if the fraud is too small to be material?",
+            "What if management shows that it reported the matter?",
+            "How do ordinary confidentiality rules differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-example.v2",
+          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-example.v3",
           "preset": "card-example",
-          "text": "A state agency funds Polar Foundation. Its auditor finds $350,000 of nurses' hours billed to the grant but never worked, a material amount. The director does nothing, so the auditor tells the board in April. By June the board still has not acted, so the auditor reports directly to the state health agency.\n\nIf the board had dismissed the manager and told the agency, the auditor would not have needed to.",
+          "text": "A state health agency funds Polar Foundation. Honeycomb & Hollow LLP finds that $350,000 of nurses' hours were billed to the grant but never worked. Materiality is $100,000.\n\n1. **Material?** Yes. $350,000 is more than three times materiality.\n2. **Government money?** Yes, from the state agency.\n3. **Did management act?** No. The director was told in March and did nothing.\n4. **Governance.** In April the firm tells the board that management has failed to respond.\n5. **Did the entity then act?** No. By June the board has taken no steps.\n6. **Outside.** The firm reports the failure directly to the state health agency.\n\n**Change one fact.** In April the board suspends the manager responsible, tells the agency, and begins to repay the $350,000. The entity has now taken timely and appropriate steps, so the firm does not have to report to the agency itself. If the board only says that it told the agency, the firm asks for evidence, such as a confirmation from the agency. If it cannot get any, it reports directly.",
           "followups": [
-            "What if the fraud involved only private donations?",
-            "What if the board says it already told the agency?",
-            "How is this shown in the audit report?"
+            "What if Polar dismissed the firm in May?",
+            "Would the rule apply to money from private donors?",
+            "What would the firm's report on compliance say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-matters.v2",
+          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-matters.v3",
           "preset": "card-matters",
-          "text": "If the auditor stayed silent, the agency would go on sending grant money to the same people, and those whom the grant was meant to help would go without.\n\nAn auditor who thinks first of confidentiality may believe that silence is the professional choice. In a company's audit it often is. Here it breaks the standards. Going too fast is a mistake as well: an auditor who calls the agency before the board has had a chance to act has broken a confidence that the rules still protect at that stage.",
+          "text": "Without this rule, the people best placed to stop a theft could be silenced by the people committing it.\n\nSuppose the housing director of Bear City bills a federal grant $900,000 a year for repairs that never take place. The auditor finds it, and the director's superior, the city manager, tells the auditor to \"leave it with us\".\n\n- **If the auditor stays silent,** the federal agency goes on paying. After three more years, $2,700,000 more is gone, and families are still living in unrepaired homes.\n- **If the auditor resigns in protest and says nothing,** the result is the same. That is why the duty continues after the auditor leaves.\n- **If the auditor tells the council and then, if nothing happens, the agency,** the payments stop within months.\n\nAn auditor who thinks first of confidentiality may believe that silence is the professional choice. In a private company's audit it often is. Here it breaks the standards.\n\nMoving too fast is a mistake as well. An auditor who calls the agency before telling the council has passed over the people who could have fixed the problem, and has broken a confidence that is still protected at that stage. The two steps give the entity a fair chance to act and keep it from burying the matter.",
           "followups": [
-            "When must a legal reporting duty be escalated?",
-            "Does the auditor need evidence that management reported?",
-            "How does this differ from an ordinary audit?"
+            "What is the other situation for reporting outside?",
+            "Where does material fraud appear in the GAGAS report?",
+            "Who counts as those charged with governance in a city?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "aud-governmental-auditing.outside-reporting-funding-agency.card-plain": 1,
-        "aud-governmental-auditing.outside-reporting-funding-agency.card-example": 2,
-        "aud-governmental-auditing.outside-reporting-funding-agency.card-matters": 2
+        "aud-governmental-auditing.outside-reporting-funding-agency.card-example": 3,
+        "aud-governmental-auditing.outside-reporting-funding-agency.card-matters": 3,
+        "aud-governmental-auditing.outside-reporting-funding-agency.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "31d1620578fb",
       "answers": [
         {
-          "id": "aud-governmental-auditing.officials-no-comment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The people being criticized get to have their say. That is fair, and it makes the report better, since they sometimes know something that the auditor does not.\n\nBut a right to speak cannot become a right to block. If refusing to comment held up the report, any office with something to hide would simply not answer.\n\nSo the auditor waits a reasonable time and then goes ahead. It adds one line: they were asked and did not comment. The reader learns that the silence was theirs, and not that the auditor forgot to ask.",
+          "id": "aud-governmental-auditing.officials-no-comment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "GAGAS asks the auditor to obtain and report the **views of responsible officials** on the findings, conclusions, and recommendations, and on any corrective action they plan. This is fair to the people being criticized. It also improves the report, since they sometimes know something that the auditor missed.\n\nBut the officials have a chance to speak, not a power to block. If silence could hold up a report, anyone with something to hide would stay silent. So when the entity refuses, or cannot comment within a reasonable time, the auditor does two things:\n\n- **Issues the report** without the comments.\n- **States that the entity did not provide them.** Readers then know that the officials were asked and chose not to answer.\n\nThe refusal does not change the findings. It is not evidence that they are right, and it is not a scope limitation on the audit of the financial statements.\n\nCompare what happens when officials do respond:\n\n- **Written comments,** which are preferred, are included as a copy or a summary.\n- **Oral comments** are acceptable. The auditor writes a summary, has the officials verify it, and includes it.\n- **Comments that conflict with a finding** are evaluated. If they are valid and supported, the report changes. If not, it explains why the auditor disagrees.\n\nOn the exam, wrong choices withhold the report, drop the finding, or issue the report without mentioning that comments were requested.",
           "followups": [
-            "What if they comment and disagree?",
-            "Are spoken comments acceptable?",
-            "How long is a reasonable time?"
+            "What if the officials promise comments but keep delaying?",
+            "What does the auditor do when officials prove a finding wrong?",
+            "What planned corrective actions should officials describe?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.officials-no-comment.card-example.v1",
+          "id": "aud-governmental-auditing.officials-no-comment.card-example.v2",
           "preset": "card-example",
-          "text": "A firm sends Grizzly County a draft with two findings on June 1 and asks for comments by June 21. The finance director replies on June 5: \"We have nothing to say, and you should not publish this.\"\n\nThe firm calls once more, gets no comment, and **issues the report on June 24**. After the findings it says that the county **did not provide comments** on them.\n\nThe findings stay as written. The refusal is not evidence for them or against them. Had the director sent a receipt showing that one finding was wrong, the firm would have looked at it and changed the report.",
+          "text": "Honeycomb & Hollow LLP sends Grizzly County a draft with two findings on June 1. One concerns $400,000 of school repairs that were billed twice. The firm asks for comments by June 21.\n\nOn June 5 the finance director replies, \"We have nothing to say, and you should not publish this.\"\n\n1. **Did the county have a fair chance?** Yes, 20 days. The firm also calls once more.\n2. **May it block the report?** No.\n3. **What does the firm do?** It issues the report on June 24 with both findings as written.\n4. **What does it add?** A statement that the county did not provide comments.\n\n**Change one fact.** On June 15 the director sends a comment instead: \"One of the two bills was refunded in May. The bank record is attached.\" The firm checks the record and finds that $150,000 came back. The comment is valid and supported, so the firm changes the finding: the repairs were billed twice, and $400,000 - $150,000 = $250,000 is still to be recovered. The report includes the director's comments. A refusal would have left the less accurate figure in print.",
           "followups": [
-            "Can the county add its comments later?",
-            "Does the refusal count as a scope limitation?",
-            "What if the county asks for more time?"
+            "Would oral comments from the director be acceptable?",
+            "What if the firm disagreed with the director's comment?",
+            "What elements must each of the two findings have?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-governmental-auditing.officials-no-comment.card-matters.v1",
+          "id": "aud-governmental-auditing.officials-no-comment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Public reports are useful only if they arrive while something can still be done. A finding that $400,000 of school repairs were billed twice helps the school board in June. If the contractor's friend in the finance office can delay it until the next budget has passed, it helps nobody.\n\nLeaving out the statement has its own cost. Readers would see findings with no reply and might think that the auditor had never asked. The county could then complain that it was treated unfairly, and the argument would be about manners and not about the $400,000.",
+          "text": "A public report helps only if it arrives while something can still be done, and only if readers can tell whether both sides were heard. The rule protects both.\n\n**The report has to arrive.** Suppose an auditor finds that Bear City paid $320,000 to a paving company for roads that were never resurfaced. An official who approved the payments is asked for comments and keeps putting it off. If the auditor waits, the council votes the next budget in September without knowing, and the same company receives another $320,000. If the auditor sets a reasonable date and then publishes, the council reads the finding in July and stops the contract.\n\n**The silence has to be explained.** Now suppose the auditor publishes but says nothing about the missing comments. Readers see a serious accusation with no reply and wonder whether the city was ever asked. The official claims to have been treated unfairly. The argument moves from the $320,000 to the auditor's manners, and the finding loses its force.\n\nOne sentence prevents that: the city was asked and did not provide comments. It places the silence where it belongs, without suggesting that silence proves guilt.\n\nThe loser in each failure is the same, the taxpayers who paid for the paving and for the audit that was supposed to tell them about it.",
           "followups": [
-            "What are the views of officials meant to cover?",
-            "How does the auditor handle a disputed finding?",
-            "What planned actions should officials describe?"
+            "What should officials' comments cover?",
+            "What must a finding contain to persuade the council?",
+            "When may the auditor report the matter to a funding agency?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.officials-no-comment.card-plain": 1,
-        "aud-governmental-auditing.officials-no-comment.card-example": 1,
-        "aud-governmental-auditing.officials-no-comment.card-matters": 1
+        "aud-governmental-auditing.officials-no-comment.card-example": 2,
+        "aud-governmental-auditing.officials-no-comment.card-matters": 2,
+        "aud-governmental-auditing.officials-no-comment.card-detail": 1
       }
     }
   ]

@@ -6,46 +6,47 @@
       "hash": "2b8bfdb88850",
       "answers": [
         {
-          "id": "far-introduction.liquidity-vs-solvency.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two people can both be in money trouble for different reasons.\n\nOne owns a paid-off house but has $40 in the bank and rent due on a shop this Friday. The wealth is there, but not in a form that pays Friday's bill. That is a liquidity problem.\n\nThe other has plenty of cash this month but owes far more than they could repay in twenty years. Friday is fine. The long run is not. That is a solvency problem.\n\nOne asks \"can you pay soon?\", and the other \"can you pay in the end?\"",
+          "id": "far-introduction.liquidity-vs-solvency.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two ideas differ in time frame. Liquidity asks whether cash will arrive before the next year's bills come due. Solvency asks whether the company can carry its debt over many years, paying the interest and repaying the principal as it matures.\n\n**What liquidity depends on.** The key is how quickly assets turn into cash. That is why readers compare current assets with current liabilities. The comparison has a limit, though. A receivable from a customer who pays slowly is still a current asset, but it does not pay this month's wages. Operating cash flows fill the gap by showing whether the business itself brings in cash.\n\n**What solvency depends on.** The key is capital structure, meaning how much of the assets is financed with debt rather than equity. Debt comes with fixed payments, while equity does not have to be repaid. A company with heavy debt needs strong cash flows every year, not only in a good one.\n\nA company can be strong on one and weak on the other. It may have plenty of current assets today and far more long-term debt than it can service. Or it may owe almost nothing long term and still run short because its wealth is tied up in land and buildings.\n\nOn the exam, look for the time frame and the person asking. A bank renewing a one-year credit line cares most about liquidity. A lender considering a ten-year loan cares most about solvency.",
           "followups": [
-            "Which ratios measure each one?",
-            "Can a profitable company run out of cash?",
-            "Which one does a short-term lender care about?"
+            "Which ratio measures liquidity, and which measures solvency?",
+            "Why might a profitable company still run out of cash?",
+            "What else do investors and lenders want to judge?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.liquidity-vs-solvency.card-example.v1",
+          "id": "far-introduction.liquidity-vs-solvency.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. owns $2,000,000 of land and buildings and has no long-term debt, so almost everything it owns belongs to its owners. Its **solvency** is strong.\n\nBut its current assets are only $200,000, most of it owed by customers who pay slowly, and $250,000 of bills come due within the year. Its **liquidity** is weak. It could miss a payroll while owning millions.\n\nA supplier deciding whether to ship on 30-day credit should worry. A bank thinking about a ten-year loan secured by the buildings may not. They have the same company in front of them and a different question.",
+          "text": "Grizzly Inc. is solvent but not liquid. It owns $2,000,000 of land and buildings and has no long-term debt. Its current assets are $200,000, mostly owed by customers who pay slowly, and $250,000 of bills come due within the year.\n\n1. **Liquidity.** Compare what is near cash with what is due soon: $250,000 due - $200,000 near cash = a shortfall of $50,000. Grizzly could miss a payroll while owning millions.\n2. **Solvency.** Total assets are $2,200,000 and total liabilities are only $250,000, so equity is $1,950,000. There is no long-term debt to service.\n\nA supplier deciding whether to ship on 30-day credit should worry. A bank considering a ten-year loan may not.\n\n**Change one fact.** Grizzly borrows $300,000 in cash on a note due in ten years. Current assets become $500,000 against $250,000 of current liabilities, so liquidity is much better. Liabilities rise to $550,000, and Grizzly now has interest and principal to pay over the long run. The loan bought liquidity with a little solvency.",
           "followups": [
-            "What could Grizzly do to improve its liquidity?",
-            "What would the opposite company look like?",
-            "Which statements show these amounts?"
+            "What would a company with strong liquidity but weak solvency look like?",
+            "Which statement shows whether operations bring in cash?",
+            "Why does slow collection from customers hurt liquidity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.liquidity-vs-solvency.card-matters.v1",
+          "id": "far-introduction.liquidity-vs-solvency.card-matters.v2",
           "preset": "card-matters",
-          "text": "Judging one by the other leads lenders astray. A bank that sees large current assets and lends for ten years may find that the borrower's heavy debt sinks it in year four. A supplier who sees little debt and ships on credit may wait months for its money.\n\nIt is also why a long-term loan about to come due must not stay among the noncurrent liabilities. If it does, near-term obligations look small, and a reader believes the company can cover the coming year when it cannot.",
+          "text": "Lenders and suppliers take different risks, and each needs the measure that fits. A supplier waiting 60 days for payment is hurt if cash runs out next month. A bank lending for ten years is hurt if debt overwhelms the company in year four. If one measure stood in for the other, both could make a bad decision from accurate numbers.\n\nThis is also why the balance sheet separates current from noncurrent items. Suppose Kodiak Co. has $600,000 of current assets and $200,000 of current liabilities. It also has a $4,000,000 loan that must be repaid in eight months, with no arrangement to refinance it, and the loan is still listed as noncurrent.\n\n- **As reported,** current assets cover current liabilities three times.\n- **Classified correctly,** current liabilities are $4,200,000, seven times the current assets.\n\nTotal liabilities are the same either way, so the error is easy to miss. But current liabilities are understated by $4,000,000, and the company looks able to pay its bills when it is not. A supplier ships goods on credit on the strength of that picture. When the loan falls due, Kodiak cannot pay it, and the supplier joins a long line of unpaid creditors.",
           "followups": [
-            "How does classification affect liquidity measures?",
+            "What decides whether a liability is current or noncurrent?",
             "What does capital structure mean?",
-            "Why look at operating cash flow too?"
+            "Why would Kodiak's long-term lender look at yearly cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-introduction.liquidity-vs-solvency.card-plain": 1,
-        "far-introduction.liquidity-vs-solvency.card-example": 1,
-        "far-introduction.liquidity-vs-solvency.card-matters": 1
+        "far-introduction.liquidity-vs-solvency.card-example": 2,
+        "far-introduction.liquidity-vs-solvency.card-matters": 2,
+        "far-introduction.liquidity-vs-solvency.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "eab69b9b6f9b",
       "answers": [
         {
-          "id": "far-introduction.complete-set-of-statements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "No single page can tell you everything about a business, so there are five, each answering one question.\n\nWhat does it have, and what does it owe? How much did it earn? Which gains and losses were left out of those earnings? Where did the cash come from and go? What changed in the owners' share?\n\nA photo of today would not tell you how the year went, and a story about the year would not tell you what is left. You need them all, plus the notes that explain them.",
+          "id": "far-introduction.complete-set-of-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Five statements are needed because no single one can answer every question an investor or lender has. Each has its own job:\n\n- **Statement of financial position.** What the company owns and owes at one date. The other four cover a period, such as a year.\n- **Income statement.** Revenues, expenses, gains, and losses, ending in net income.\n- **Statement of comprehensive income.** Net income plus other comprehensive income (OCI), the nonowner changes in equity that GAAP keeps out of net income. An unrealized gain on available-for-sale debt securities is one.\n- **Statement of cash flows.** Cash in and out, sorted into operating, investing, and financing.\n- **Statement of changes in stockholders' equity.** How each equity account moved: stock issued, dividends, treasury stock, retained earnings, and accumulated other comprehensive income.\n\nThe notes come with the set and are part of the financial statements, though they are not counted as a sixth statement. Some information appears only there.\n\nCombining the income statement with the statement of comprehensive income changes the layout, not the content. The page runs down to net income, then goes on through OCI to total comprehensive income. Nothing may be dropped along the way.\n\nAn exam question may blur these jobs. OCI for the period belongs in the statement of comprehensive income, while its running total is a line in equity on the balance sheet. Dividends declared appear with the changes in equity, not among the expenses.",
           "followups": [
-            "Which statement covers a single date?",
-            "Are the notes part of the statements?",
-            "When can two statements be combined?"
+            "How does net income reach the balance sheet?",
+            "What kind of information appears only in the notes?",
+            "Which statement tracks treasury stock purchases?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.complete-set-of-statements.card-example.v1",
+          "id": "far-introduction.complete-set-of-statements.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. applies for a loan and hands the bank a balance sheet, an income statement, and a statement of cash flows. During the year it issued stock, paid dividends, and had an unrealized gain on available-for-sale bonds.\n\nThe set is not complete. The bank cannot see:\n\n- the bond gain, which bypassed net income and belongs in the **statement of comprehensive income**\n- how the stock and dividends changed equity, which belongs in the **statement of changes in stockholders' equity**\n- the notes\n\nKoala may put the income statement and comprehensive income into one continuous statement. That leaves four separate statements, but all five are still covered.",
+          "text": "Koala Co. applies for a loan and gives the bank a balance sheet, an income statement, and a statement of cash flows. During the year it earned $90,000, had a $6,000 unrealized gain on available-for-sale bonds (net of tax), issued stock for $50,000, and declared $20,000 of dividends.\n\nCheck the package against the list:\n\n1. **Missing: statement of comprehensive income.** The bank sees net income of $90,000 but not the bond gain, which bypassed net income. Comprehensive income was $90,000 + $6,000 = $96,000.\n2. **Missing: statement of changes in stockholders' equity.** Equity rose by $96,000 + $50,000 - $20,000 = $126,000. Without this statement, the bank cannot trace what caused the rise.\n3. **Missing: the notes.** They hold details such as Koala's accounting policies.\n\nThe set is not complete.\n\n**Change one fact.** Koala adds everything that was missing, but presents net income and comprehensive income in one continuous statement. The bank now counts four separate statements, not five. The set is complete, because all five are covered and GAAP allows those two to be combined.",
           "followups": [
-            "Where would the dividends appear?",
-            "What does the bank learn from the notes?",
-            "How do these statements connect?"
+            "Why does the bond gain bypass net income?",
+            "Where does the $6,000 gain end up on the balance sheet?",
+            "Which of these events also appear in the statement of cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.complete-set-of-statements.card-matters.v1",
+          "id": "far-introduction.complete-set-of-statements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each statement can look fine while another one shows the trouble. A company can report rising profit while its cash flows show that customers are not paying. It can report steady net income while losses on its bonds pile up in comprehensive income, where a reader of the income statement alone will never see them.\n\nSomeone who gets only part of the set does not know what is missing. An investor shown a strong income statement and nothing else would not learn that the cash came from selling new shares, not from selling products.",
+          "text": "A company can look healthy in one statement while another shows the trouble. Requiring the whole set keeps management from choosing which side of the business to show.\n\nSuppose an investor is given only Panda Industries' income statement, with net income of $200,000, and is told that cash rose by $250,000. Both facts are true, and together they suggest a business that throws off cash.\n\nThe statement of cash flows tells a different story:\n\n- **Operating activities:** cash fell by $150,000, because customers were not paying.\n- **Financing activities:** Panda raised $400,000 by selling new shares.\n\nSo $400,000 - $150,000 = $250,000. The money came from new owners, not from customers. An investor who does not see this pays too much for the shares and learns the truth when Panda needs to raise money again.\n\nThe same can happen with the other statements. Unrealized losses on bonds can pile up in comprehensive income while net income stays steady, and a reader of the income statement alone would never see them. A complete set does not make the numbers good. It makes the bad ones hard to miss.",
           "followups": [
-            "Which statement shows where cash came from?",
-            "What bypasses net income?",
-            "What information appears only in the notes?"
+            "How can profit rise while operating cash flow falls?",
+            "What decides whether a cash flow is operating or financing?",
+            "How do the five statements connect to one another?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-introduction.complete-set-of-statements.card-plain": 1,
-        "far-introduction.complete-set-of-statements.card-example": 1,
-        "far-introduction.complete-set-of-statements.card-matters": 1
+        "far-introduction.complete-set-of-statements.card-example": 2,
+        "far-introduction.complete-set-of-statements.card-matters": 2,
+        "far-introduction.complete-set-of-statements.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "4b8e8b2648e3",
       "answers": [
         {
-          "id": "far-introduction.advance-receipt-across-statements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Panda has been paid for work it has not done yet. The money is real and in the bank, so anything that reports on cash or on what Panda has must change today.\n\nBut Panda has not earned it. If it quit tomorrow, it would have to give the money back. So today it shows a debt: ten months of service still owed to the customer. Each month of work turns $3,000 of that debt into sales, and only then does profit hear about it.",
+          "id": "far-introduction.advance-receipt-across-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Cash and revenue arrive at different times here, and each statement follows one or the other. Under accrual accounting, Panda recognizes revenue when it provides the service, not when the customer pays.\n\n**Balance sheet, now.** Cash rises by $30,000. So does unearned revenue, a liability, because Panda owes the customer ten months of service. An asset and a liability rise by the same amount, so equity does not change yet.\n\n**Statement of cash flows, now.** This statement reports cash when it moves, so the whole $30,000 appears in the period of receipt. It is operating because it came from a customer for the company's ordinary services.\n\n**Income statement, later.** Each month Panda earns $30,000 ÷ 10 = $3,000 and records:\n\n```journal\nDr. Unearned revenue[l] 3,000\nCr. Service revenue[r] 3,000\n```\n\nThis entry moves no cash. It reduces the liability and raises net income, which then raises retained earnings. So the balance sheet changes again each month, while the statement of cash flows shows nothing more from this contract.\n\nThe common trap is to treat every cash receipt as revenue. \"Unearned revenue\" adds to the confusion, because the name sounds like income. Look at the word \"unearned\": it is an obligation until the work is done. For any transaction, ask what the entry is, then which statements that entry changes today.",
           "followups": [
-            "What entry is made each month?",
-            "What is the liability after four months?",
-            "Is the liability current or noncurrent?"
+            "What is the unearned revenue balance after four months?",
+            "How does a prepaid expense compare with unearned revenue?",
+            "What would change if Panda did the work before being paid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.advance-receipt-across-statements.card-example.v1",
+          "id": "far-introduction.advance-receipt-across-statements.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. runs a gym. On October 1, it sells one-year memberships for $12,000 in cash. By December 31, three of the twelve months have passed.\n\n| Year 1 statement | Amount |\n|---|---:|\n| Cash flows: operating inflow | $12,000 |\n| Income statement: revenue | $3,000 |\n| Balance sheet: unearned revenue | $9,000 |\n\nNext year, Cub collects nothing from these members and still reports $9,000 of revenue. The statement of cash flows and the income statement tell the same story, at different times.",
+          "text": "Koala Co. runs a gym. On October 1, Year 1, it sells one-year memberships for $12,000 in cash. That is $12,000 ÷ 12 = $1,000 of service a month.\n\nBy December 31, three months have passed:\n\n| Year 1 statement | Amount |\n|---|---:|\n| Cash flows: operating inflow | $12,000 |\n| Income statement: revenue (3 × $1,000) | $3,000 |\n| Balance sheet: unearned revenue (9 × $1,000) | $9,000 |\n\nIn Year 2, Koala collects nothing more from these members and reports the other $9,000 as revenue. Over the two years, cash and revenue both total $12,000. Only the timing differs.\n\n**Change one fact.** The members pay the whole $12,000 when the year of membership ends, on September 30, Year 2. In Year 1, Koala still earns $3,000, because it still provided three months of service. But the Year 1 statement of cash flows shows nothing, and the balance sheet has a $3,000 asset for revenue earned and not yet collected, in place of the $9,000 liability. The payment date moved the cash and flipped the balance sheet, and left revenue alone.",
           "followups": [
             "What entry records October's revenue?",
-            "What if members paid at the end of the year instead?",
-            "How is a prepaid expense the mirror image of this?"
+            "Which statements change when Koala earns each month's revenue?",
+            "Why is unearned revenue a liability rather than income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.advance-receipt-across-statements.card-matters.v2",
+          "id": "far-introduction.advance-receipt-across-statements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Record the $30,000 as revenue at once, and net income is overstated by everything Panda has not yet earned, while the balance sheet leaves out what it owes the customer. A lender sees a big month and no obligations. The following nine months then show costs with no revenue, and the business seems to collapse.\n\nIt also teaches a reader to compare. When operating cash flow is much higher than income, customers may be paying ahead. That is good for the bank balance, but it is work still to be done, not profit already made.",
+          "text": "Profit is supposed to show what a company did in a period, and a customer's early payment is not something it did. Keeping the cash in one statement and the revenue in another lets a reader see both facts without mixing them up.\n\nSuppose Panda collects the $30,000 on October 1, Year 1, and records all of it as revenue. By December 31, it has earned only three months, or $9,000. The other $21,000 is still owed in service.\n\n- **Income statement.** Year 1 revenue and net income are overstated by $21,000.\n- **Balance sheet.** Liabilities are understated by $21,000, and retained earnings overstated by the same amount (ignoring tax).\n- **Year 2.** Panda works for seven months on this contract and reports no revenue from it, so Year 2 net income is understated by $21,000.\n\nA lender reading the Year 1 statements sees strong profit and no obligation to the customer. It lends on that basis. A year later the business seems to have collapsed, though nothing about it changed.\n\nThe correct statements give a useful signal too. Operating cash flow well above net income can mean that customers are paying ahead. That is good for the bank balance, but it is work still to be done.",
           "followups": [
-            "What if the customer had not paid in advance?",
-            "Why is cash received not always revenue?",
-            "What entry does Panda make each month?"
+            "Which other accounts come from accrual accounting?",
+            "What two questions should I ask about every transaction?",
+            "Why is this receipt an operating cash flow, not financing?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "far-introduction.advance-receipt-across-statements.card-plain": 1,
-        "far-introduction.advance-receipt-across-statements.card-example": 1,
-        "far-introduction.advance-receipt-across-statements.card-matters": 2
+        "far-introduction.advance-receipt-across-statements.card-example": 2,
+        "far-introduction.advance-receipt-across-statements.card-matters": 3,
+        "far-introduction.advance-receipt-across-statements.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "e49d105ad10b",
       "answers": [
         {
-          "id": "far-introduction.how-statements-tie.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The statements are like chapters of one book: what happens in one has to agree with the others.\n\nThe year's profit does not vanish when the year ends. It is added to the pile of profits the company has kept. Gains that were left out of profit go to a pile of their own. And the page about cash has to explain, to the dollar, how the cash at the start became the cash at the end.\n\nIf one of these does not match, something is wrong somewhere.",
+          "id": "far-introduction.how-statements-tie.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The statements share numbers, so the ending figure in one has to agree with a figure in another. Accountants say the statements articulate. Two of the links explain equity, and the third explains cash.\n\n1. **Net income to retained earnings.** Beginning retained earnings + net income - dividends declared = ending retained earnings. Net income is added because profit belongs to the owners. Dividends are subtracted when declared, whether or not they have been paid.\n2. **OCI to AOCI.** Beginning AOCI + OCI for the period = ending AOCI. OCI holds items that GAAP keeps out of net income, such as unrealized gains on available-for-sale debt securities. Because they are not in net income, they go to an equity account of their own.\n3. **Cash flows to cash.** Beginning cash + the net change from operating, investing, and financing activities = ending cash. Restricted cash is part of this total, so if the balance sheet shows it on a separate line, add the lines together before you compare.\n\nThe first two links meet in the statement of changes in stockholders' equity, which has a rollforward for each account. The ending balances then go to the balance sheet.\n\nOn the exam, the links work in both directions. A question may give both balances and ask for the missing item in the middle, or give all the pieces and ask why they do not tie. The usual trap is OCI added to retained earnings. Total equity still comes out right, so only the separate rollforwards show the error.",
           "followups": [
-            "Why does OCI stay out of retained earnings?",
-            "Where do dividends fit into these links?",
-            "What counts as cash for the third link?"
+            "What if a company's statements do not tie?",
+            "Which statement shows dividends when they are paid?",
+            "How would I find net income from two balance sheets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.how-statements-tie.card-example.v1",
+          "id": "far-introduction.how-statements-tie.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. reports net income of $60,000 and OCI of $4,000, and declares dividends of $15,000.\n\n| Balance sheet line | Beginning | Change | Ending |\n|---|---:|---:|---:|\n| Retained earnings | $200,000 | + $60,000 - $15,000 | $245,000 |\n| AOCI | $10,000 | + $4,000 | $14,000 |\n| Cash | $25,000 | + $15,000 | $40,000 |\n\nThe $15,000 change in cash must be the bottom line of the statement of cash flows. It equals the dividends here only by chance. If retained earnings had come out at $249,000, Polar would know that its OCI had landed in the wrong place.",
+          "text": "Polar Inc. reports net income of $60,000 and OCI of $4,000, and it declares and pays dividends of $15,000. Its cash flows are $70,000 from operating, $(30,000) from investing, and $(15,000) from financing, the dividends.\n\n| Balance sheet line | Beginning | Change | Ending |\n|---|---:|---:|---:|\n| Retained earnings | $200,000 | + $60,000 - $15,000 | $245,000 |\n| AOCI | $10,000 | + $4,000 | $14,000 |\n| Cash | $20,000 | + $25,000 | $45,000 |\n\nThe $25,000 is $70,000 - $30,000 - $15,000, the bottom line of the statement of cash flows. If retained earnings had come out at $249,000, Polar would know that its $4,000 of OCI had landed in the wrong account.\n\n**Change one fact.** Polar declares the $15,000 but pays only $10,000 by year-end.\n\n- Retained earnings still end at $245,000, because the declaration reduced them.\n- The $5,000 not yet paid is a liability, dividends payable.\n- Financing outflows are $10,000, so cash rises by $30,000 and ends at $50,000.\n\nEvery link still holds. Each one just follows its own event.",
           "followups": [
-            "How would I find net income if it were missing?",
-            "What if the dividends were not yet paid?",
-            "What if cash flows showed only $12,000?"
+            "What if net income were missing from this example?",
+            "Does AOCI ever reach retained earnings through the dividends?",
+            "Would comprehensive income be $64,000 here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.how-statements-tie.card-matters.v1",
+          "id": "far-introduction.how-statements-tie.card-matters.v2",
           "preset": "card-matters",
-          "text": "These links are a built-in check, and they let a reader test a company's statements without seeing its records. If retained earnings moved by an amount that income and dividends do not explain, something else happened, such as the correction of an old error, and a careful investor asks what.\n\nSending OCI to retained earnings breaks the first two links at once. Total equity still adds up, so nothing looks broken, but owners believe there is more accumulated profit than the company has earned, and may expect dividends to match.",
+          "text": "These links let someone outside the company test its statements without seeing its records. If an ending balance cannot be explained by the statement that feeds it, a figure is wrong or something has not been disclosed.\n\nSuppose Kodiak Co. earns $100,000, declares no dividends, and has a $50,000 unrealized gain on available-for-sale bonds. By mistake, it adds the gain to retained earnings.\n\n- **Retained earnings** rise by $150,000 instead of $100,000, so they are overstated by $50,000.\n- **AOCI** is understated by $50,000.\n- **Total equity** is correct, so the balance sheet still balances and nothing looks broken.\n\nThe first link catches it. Net income of $100,000 and no dividends cannot explain a $150,000 rise.\n\nIf nobody checks, the owners believe the company has $50,000 more of accumulated profit than it earned. They may press for a dividend to match, although the bonds have not been sold and the gain could disappear if prices fall.\n\nThe cash link does the same job for cash. If the statement of cash flows shows an increase of $25,000 and the balance sheets show $40,000, a lender knows that $15,000 is unexplained and can ask about it before lending.",
           "followups": [
-            "What if a statement does not tie to another?",
-            "Which statement shows both retained earnings and AOCI changing?",
-            "How do simulations use these links?"
+            "Where do both equity rollforwards appear?",
+            "What is the difference between OCI and AOCI?",
+            "Does restricted cash count in the cash link?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-introduction.how-statements-tie.card-plain": 1,
-        "far-introduction.how-statements-tie.card-example": 1,
-        "far-introduction.how-statements-tie.card-matters": 1
+        "far-introduction.how-statements-tie.card-example": 2,
+        "far-introduction.how-statements-tie.card-matters": 2,
+        "far-introduction.how-statements-tie.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "d4b06e18cdb4",
       "answers": [
         {
-          "id": "far-introduction.net-income-from-retained-earnings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The pile of kept profits grew by $50,000. But that is after the company promised $30,000 of this year's profit to its owners. To grow by $50,000 and also give away $30,000, it must have earned $80,000.\n\nWhy $30,000 and not the $20,000 that was paid? Once the board promises a dividend, that money no longer belongs in the pile, even if the checks go out later. The last $10,000 is simply a debt to the owners.",
+          "id": "far-introduction.net-income-from-retained-earnings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Retained earnings are the profits a company has kept since it began. In an ordinary year, only two things move the balance: net income adds to it, and dividends declared take away from it. If you know both balances and one of the two movements, the other is the only unknown left.\n\n**Why the dividends are added back.** The $50,000 rise is what was left after the dividends came out. Net income has to be large enough to cover both the rise and the $30,000 given up.\n\n**Why declared, not paid.** Declaring a dividend is what creates the obligation to the stockholders. On that date, retained earnings fall and a liability, dividends payable, appears. Paying it later reduces the liability and cash. Retained earnings do not move a second time. Here $20,000 was paid, and if all of it came from this year's dividend, the other $10,000 is a liability at year-end.\n\n**The condition.** The method assumes that nothing else changed retained earnings. If the company also corrected an error from an earlier year directly in retained earnings, for example, that amount would have to be removed first. Other comprehensive income needs no adjustment, because it goes to accumulated other comprehensive income instead.\n\nAn exam question may give both dividend figures to see whether you know which event affects which statement. The declaration belongs to the equity rollforward, and the payment to the statement of cash flows.",
           "followups": [
-            "Where does the unpaid $10,000 appear?",
-            "What if retained earnings had fallen?",
-            "What if last year's dividends were paid this year?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-introduction.net-income-from-retained-earnings.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Write the link.** Beginning retained earnings + net income - dividends declared = ending retained earnings.\n2. **Put in what you know.** $300,000 + net income - $30,000 = $350,000.\n3. **Solve.** $350,000 - $300,000 + $30,000 = **$80,000**.\n4. **Check forward.** $300,000 + $80,000 - $30,000 = $350,000.\n\nThe question gives two dividend figures on purpose. Using the $20,000 paid gives $70,000. Subtracting the $30,000 instead of adding it back gives $20,000. Declared dividends reduced the ending balance, so they must be added back to find what was there before them.",
-          "followups": [
-            "What if no dividends were declared this year?",
             "What if net income were given and dividends were missing?",
-            "Where does the $20,000 paid appear?"
+            "What are the three links between the statements?",
+            "Which section of the cash flow statement shows dividends paid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.net-income-from-retained-earnings.card-matters.v1",
-          "preset": "card-matters",
-          "text": "This is a quick way to test a reported number. If the company's income statement says $95,000 and the balance sheets support only $80,000, one of them is wrong, or something else changed retained earnings and has not been explained.\n\nUsing dividends paid would blame or credit management for the timing of a check. Income would look $10,000 lower this year because the last payment went out in January. An owner who sees \"$70,000\" would judge a year by when the mail left.",
+          "id": "far-introduction.net-income-from-retained-earnings.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Write the rollforward.** Beginning retained earnings + net income - dividends declared = ending retained earnings. It lists everything that moved the balance, so the unknown has one place to go.\n2. **Choose the dividend figure.** Use the $30,000 declared. The $20,000 paid reduced cash and a liability, not retained earnings.\n3. **Fill in the numbers.** $300,000 + net income - $30,000 = $350,000.\n4. **Find the change in the balance.** $350,000 - $300,000 = $50,000. This is what was left of the year's profit after the dividends.\n5. **Add the dividends back.** $50,000 + $30,000 = **$80,000**. Net income had to cover both the increase and the dividends.\n6. **Check by going forward.** $300,000 + $80,000 - $30,000 = $350,000, which matches the ending balance.\n\nThe most common wrong answer is **$70,000**, from adding back the $20,000 paid instead of the $30,000 declared. The other is $20,000, from subtracting the $30,000 rather than adding it back. The forward check catches both: $300,000 + $70,000 - $30,000 is only $340,000.",
           "followups": [
-            "Why doesn't paying a dividend change retained earnings?",
-            "Does the same method work with total equity?",
-            "What if there was also OCI this year?"
+            "What if retained earnings had fallen during the year?",
+            "What if no dividends had been declared?",
+            "How would other comprehensive income affect this calculation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-introduction.net-income-from-retained-earnings.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Working backward gives a reader an independent check on the most watched number in the statements. The income statement says what the company earned. The two balance sheets and the dividends say what it must have earned. The two figures should agree.\n\nSuppose this company's income statement reported $95,000 of net income, while retained earnings support only $80,000. The $15,000 gap has to come from somewhere. Say the company charged a $15,000 repair bill directly to retained earnings instead of to repairs expense.\n\n- **Balance sheet.** Retained earnings are right, because the $15,000 reduced them either way.\n- **Income statement.** Expenses are understated and net income is overstated by $15,000.\n\nNobody would find this by looking at the balance sheet alone. An investor who prices the shares on $95,000 of profit pays too much, and a manager whose bonus depends on net income is paid for profit that was never made.\n\nThe check only works with the right dividend figure. A reader who used the $20,000 paid would get $70,000 and go looking for a $10,000 error that does not exist. It is only the part of the dividend that had not been paid yet.",
+          "followups": [
+            "Can this check find an error in the cash balance?",
+            "What if one statement does not tie to another?",
+            "Does paying a dividend change total equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-introduction.net-income-from-retained-earnings.card-plain": 1,
-        "far-introduction.net-income-from-retained-earnings.card-steps": 1,
-        "far-introduction.net-income-from-retained-earnings.card-matters": 1
+        "far-introduction.net-income-from-retained-earnings.card-steps": 2,
+        "far-introduction.net-income-from-retained-earnings.card-matters": 2,
+        "far-introduction.net-income-from-retained-earnings.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "1c70eb80f334",
       "answers": [
         {
-          "id": "far-introduction.related-items-not-netted.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You put $5,000 in a savings account to pay off your car loan. You still owe the lender the full loan. The account is yours until you hand the money over, and you could spend it on something else.\n\nA company's sinking fund is the same. The money is set aside, perhaps with a trustee, but the bondholders have not been paid. The company has an asset with one party and a debt to others. So a reader should see both: what it has saved, and what it owes.",
+          "id": "far-introduction.related-items-not-netted.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Assets and liabilities are generally reported gross because a net figure hides both. A reader who sees only the difference cannot tell how much the company owns or how much it owes.\n\nOffsetting is allowed only when a right of setoff exists, and that takes all four conditions:\n\n1. Each of two parties owes the other determinable amounts.\n2. The reporting company has the right to set off what it owes against what the other party owes it.\n3. The company intends to set off.\n4. The right is enforceable at law.\n\nA sinking fund fails the first condition. The company owes the bondholders. The fund is the company's own cash or investments, set aside for a purpose, and the bondholders do not owe the company anything. It makes no difference that the money can be used only for the bonds, or that the two amounts are equal. Until the bondholders are paid, the debt is still there.\n\nThe same reasoning covers a building and the mortgage loan on it, and a receivable from one customer beside a payable to a different supplier.\n\nDo not confuse this with accounts that measure an asset or a liability. Accumulated depreciation reduces a building to its carrying amount, and that is not offsetting, because it is not a debt to anyone.\n\nOn the exam, wrong choices may say \"because they are related\" or \"because the cash is restricted\". Look for two parties that owe each other.",
           "followups": [
-            "What are the four conditions for a right of setoff?",
-            "What if the fund equals the bonds exactly?",
-            "Can two bank accounts be netted?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-introduction.related-items-not-netted.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. has a building carried at $500,000 and a $300,000 mortgage loan on it. The loan paid for the building, but the bank does not owe Kodiak anything. Kodiak reports $500,000 of assets and $300,000 of debt, not a $200,000 \"net building.\"\n\nKodiak and Cub Co. also buy from each other. Cub owes Kodiak $20,000, and Kodiak owes Cub $12,000. Their contract gives Kodiak an enforceable right to settle net, and it intends to. Here the **same two parties** owe each other, so Kodiak may report one receivable of $8,000.",
-          "followups": [
-            "What if Kodiak did not intend to settle net?",
-            "What if Cub's debt were owed to a third company?",
+            "What happens if the company has the right but no intent?",
+            "Are there exceptions to the general rule on offsetting?",
             "Does netting change total equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.related-items-not-netted.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Netting makes a company look smaller and safer than it is. Suppose it has $900,000 in a sinking fund and $1,000,000 of bonds. Shown net, a lender sees $100,000 of debt. But if the fund's investments lose half their value, the company still owes the full $1,000,000.\n\nEquity comes out the same either way, so the shortcut looks harmless. The harm is in the ratios: with assets and liabilities both shrunk, debt looks low beside equity, and the next lender agrees to terms it would otherwise refuse.",
+          "id": "far-introduction.related-items-not-netted.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a building carried at $500,000 and a $300,000 mortgage loan on it. The loan paid for the building, but the bank owes Kodiak nothing. Kodiak reports $500,000 of assets and $300,000 of debt, not a $200,000 \"net building.\"\n\nKodiak and Koala Co. also buy from each other. Koala owes Kodiak $20,000, and Kodiak owes Koala $12,000. Their contract gives Kodiak a legally enforceable right to settle net, and Kodiak intends to.\n\n1. **Two parties owe each other known amounts?** Yes, $20,000 and $12,000.\n2. **Right to set off?** Yes, under the contract.\n3. **Intent to set off?** Yes.\n4. **Enforceable at law?** Yes.\n\nAll four are met, so Kodiak may report one receivable of $20,000 - $12,000 = $8,000.\n\n**Change one fact.** Kodiak plans to collect the $20,000 and pay the $12,000 separately. It still has the right, but not the intent, so the third condition fails. It reports a $20,000 receivable and a $12,000 payable. Net assets are $8,000 both ways. The total assets and total liabilities are each $12,000 higher.",
           "followups": [
-            "Is a building shown net of its mortgage?",
-            "Where is a sinking fund reported?",
-            "Are there exceptions to reporting gross?"
+            "What if the $12,000 were owed to a different company?",
+            "What if the contract could not be enforced in court?",
+            "Why does GAAP prefer gross amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-introduction.related-items-not-netted.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Netting makes a company look smaller and less indebted than it is. Equity comes out the same, which makes the shortcut look harmless.\n\nSuppose Sloth Bear Co. has $900,000 in a sinking fund, $2,000,000 of other assets, $1,000,000 of bonds, and $400,000 of other liabilities.\n\n| | Gross (correct) | Fund netted against bonds |\n|---|---:|---:|\n| Total assets | $2,900,000 | $2,000,000 |\n| Total liabilities | $1,400,000 | $500,000 |\n| Equity | $1,500,000 | $1,500,000 |\n| Debt to equity | 0.93 | 0.33 |\n\nA lender who sees $500,000 of liabilities may offer a large new loan at a low rate. But the company owes the bondholders $1,000,000, whatever happens to the fund. If the fund's investments lose half their value, only $450,000 is left to pay them, and $550,000 has to come from somewhere else. The netted balance sheet showed a debt of only $100,000 and gave no hint of that risk.\n\nThe new lender is hurt because it agreed to terms it would have refused. So are the present bondholders, who now compete with more debt than anyone should have extended. Reporting both amounts puts the savings and the debt on the page and lets the reader judge.",
+          "followups": [
+            "What does the debt-to-equity ratio tell a lender?",
+            "Which four conditions would allow offsetting?",
+            "Is a building shown net of its mortgage?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "far-introduction.related-items-not-netted.card-plain": 1,
-        "far-introduction.related-items-not-netted.card-example": 1,
-        "far-introduction.related-items-not-netted.card-matters": 2
+        "far-introduction.related-items-not-netted.card-example": 2,
+        "far-introduction.related-items-not-netted.card-matters": 3,
+        "far-introduction.related-items-not-netted.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "a9565651e8a7",
       "answers": [
         {
-          "id": "far-introduction.comprehensive-income-excludes-dividends.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Comprehensive income asks: how much better off did the year make the company, leaving out anything its owners put in or took out?\n\nThe business earned $150,000. Its bonds also went up by $20,000, which counts, even though they have not been sold. Together that is $170,000.\n\nThe $35,000 dividend is not a bad result. It is the owners taking some of their own money out of the company, like moving cash from your business to your own wallet. So it is left out.",
-          "followups": [
-            "Why is the bond gain not in net income?",
-            "How does OCI differ from AOCI?",
-            "Would issuing stock count as comprehensive income?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-introduction.comprehensive-income-excludes-dividends.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Start with net income.** $150,000.\n2. **Add OCI.** The unrealized gain on available-for-sale debt securities, already net of tax: $150,000 + $20,000 = **$170,000**.\n3. **Leave out the dividend.** It is a transaction with owners.\n\nTo see where everything lands, follow the balance sheet: retained earnings rises by $150,000 - $35,000 = $115,000, and AOCI rises by $20,000. Together, equity rises by $135,000.\n\nThat $135,000 is the tempting wrong answer. It is the change in equity, which includes the dividend. Comprehensive income stops one step earlier.",
-          "followups": [
-            "What if the company had also bought treasury stock?",
-            "What if the gain were given before tax?",
-            "What if there had been an unrealized loss?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-introduction.comprehensive-income-excludes-dividends.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Subtracting the dividend would report $135,000 and punish the company for paying its owners. Two companies with identical years would show different performance only because one sent out checks and the other kept the money.\n\nLeaving out the $20,000 misleads in another way. An investor who sees only net income of $150,000 does not learn that the bonds rose in value, and in a bad year would not learn that they fell. Comprehensive income puts those changes on the page before a sale brings them into net income.",
+          "id": "far-introduction.comprehensive-income-excludes-dividends.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Comprehensive income is the change in equity during the period from everything except dealings with the owners. It has two parts, net income and other comprehensive income (OCI). So the question for each item is who is on the other side: the outside world, or the owners themselves?\n\n| Item | In comprehensive income? | Equity account |\n|---|---|---|\n| Net income | Yes | Retained earnings |\n| Unrealized AFS gain | Yes, through OCI | AOCI |\n| Dividends declared | No | Retained earnings |\n\n**Why the gain is in OCI.** The available-for-sale (AFS) debt securities rose in value, so the company is better off. But they have not been sold, and prices may move back. GAAP counts the gain in comprehensive income and keeps it out of net income for now.\n\n**Why the dividend is out.** A dividend hands part of the company's profits to its owners. It says nothing about how well the business did. It is not an expense either, so it does not reduce net income. The same reasoning leaves out cash raised by issuing stock and cash spent on treasury stock.\n\n**OCI and AOCI.** OCI is this year's amount. Accumulated other comprehensive income (AOCI) is the running total in equity on the balance sheet.\n\nThe gain here is given net of tax, which is how it goes into the total next to net income, since net income is already after tax. The trap is that all three items change equity, but only two of them count.",
           "followups": [
             "Where is comprehensive income reported?",
-            "What other items go in other comprehensive income?",
-            "How do dividends reach the balance sheet?"
+            "Would an unrealized loss on the bonds lower comprehensive income?",
+            "Can comprehensive income share a statement with net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-introduction.comprehensive-income-excludes-dividends.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Start with net income: $150,000.** It is the first part of comprehensive income and already includes the year's revenues, expenses, gains, and losses.\n2. **Find other comprehensive income: $20,000.** The unrealized gain on the available-for-sale debt securities bypassed net income, so it has not been counted yet. It is given net of tax, so no tax adjustment is needed.\n3. **Add the two.** $150,000 + $20,000 = **$170,000**.\n4. **Leave out the $35,000 dividend.** It is a transaction with owners, not a result of the business.\n5. **Check against equity.** Retained earnings rise by $150,000 - $35,000 = $115,000, and AOCI rises by $20,000, so equity rises by $135,000. Add back the dividend, the only owner transaction: $135,000 + $35,000 = $170,000.\n\nThe most common wrong answer is **$135,000**, from subtracting the dividend. That is the change in total equity, not comprehensive income. Stopping at $150,000 is the other mistake, because it leaves out the gain.",
+          "followups": [
+            "What if the company had also issued stock this year?",
+            "What if the bonds had lost value instead?",
+            "How would I find net income from comprehensive income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-introduction.comprehensive-income-excludes-dividends.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Net income alone can miss real changes in what a company is worth, and the change in equity mixes those changes with money the owners put in or took out. Comprehensive income sits between the two. It counts every nonowner change and nothing else.\n\n**When OCI is ignored.** Suppose Bear Co. earns $150,000 in Year 2, the same as in Year 1. But interest rates rise, and its available-for-sale bonds lose $90,000 of value, net of tax. Comprehensive income is $150,000 - $90,000 = $60,000. An investor who reads only the net income line sees a steady company. If Bear must sell the bonds in Year 3 to raise cash, the loss reaches net income then, and the investor is surprised by something that was visible a year earlier.\n\n**When dividends are subtracted.** Suppose two companies each have comprehensive income of $170,000, and only one declares a dividend, of $35,000. Subtracting it would show $135,000 for that company and $170,000 for the other. The one that paid its owners would look worse after an identical year, and an investor comparing them would choose for the wrong reason.\n\nBoth mistakes misstate performance, the first by hiding a loss and the second by inventing one.",
+          "followups": [
+            "Which statement shows the $90,000 loss in Year 2?",
+            "How do dividends reach the balance sheet?",
+            "Which transactions with owners are left out besides dividends?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "far-introduction.comprehensive-income-excludes-dividends.card-plain": 1,
-        "far-introduction.comprehensive-income-excludes-dividends.card-steps": 1,
-        "far-introduction.comprehensive-income-excludes-dividends.card-matters": 2
+        "far-introduction.comprehensive-income-excludes-dividends.card-steps": 2,
+        "far-introduction.comprehensive-income-excludes-dividends.card-matters": 3,
+        "far-introduction.comprehensive-income-excludes-dividends.card-detail": 1
       }
     }
   ]

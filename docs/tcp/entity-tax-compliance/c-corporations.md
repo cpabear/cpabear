@@ -187,7 +187,7 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 
 **Liabilities.** A corporation's assumption of the shareholder's debt is not boot, with two exceptions. Under **§357(c)**, if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain. Under **§357(b)**, if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is treated as boot. Either way, the liabilities reduce the shareholder's stock basis.
 
-**Services.** Services are not property. A person who receives stock for services has ordinary income equal to the stock's FMV, and stock issued for services does not count toward control. So if a person who contributes only services ends up with more than 20% of the stock, the property transferors are left without control: §351 does not apply to anyone, and they recognize their entire realized gains or losses.
+**Services.** Services are not property. A person who receives stock for services has ordinary income equal to the stock's FMV, and stock issued for services does not count toward control. So if a person who contributes only services ends up with more than 20% of the stock, the property transferors are left without control: §351 does not apply to anyone, and they recognize their realized gains in full. They recognize losses too, unless a transferor owns more than 50% of the stock: the related-party rule (§267) disallows that shareholder's loss.
 
 <MultipleChoice id="MCQ-TCP-00224">
 
@@ -613,6 +613,8 @@ The **source** of income decides which country has the first claim to tax it. A 
 | **Purchased inventory** | Where **title passes** |
 | **Inventory the seller produces** | Where the **production** takes place |
 | **Other personal property** | Generally the **residence** of the seller |
+
+One exception applies only to the foreign tax credit limitation. For tax years beginning after 2025, a U.S. company that sells goods it produces in the United States through an **office in another country** may treat the income that belongs to that office as foreign-source, up to **50%** of the income from those sales (§904(b)(6)). The goods must be sold for use outside the United States. Without a foreign office, all of the income stays U.S.-source.
 
 <MultipleChoice id="MCQ-TCP-00239">
 

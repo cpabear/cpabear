@@ -6,46 +6,47 @@
       "hash": "4d61e647d37c",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.currency-of-settlement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "What matters is not where the customer lives but what lands in your bank account. If the bill says $10,000, you will get $10,000, whatever happens to the pound or the yen. You have no exchange risk, so there is nothing special to account for. The customer has the risk, since it has to find the dollars.\n\nTurn it around: if you must repay a loan in euros, you do not know today how many dollars that will take. That is true even if the lender is the bank down the street.",
+          "id": "far-foreign-currency-issues.currency-of-settlement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Exchange risk follows the currency that will change hands. If an invoice says $10,000, the U.S. seller will collect $10,000 whatever happens to the pound or the yen. There is nothing to remeasure, so the sale is recorded like any domestic sale on account.\n\nThe formal test compares two things:\n\n- **Functional currency.** The currency of the main economic environment in which the company operates. For a U.S. company, that is usually the dollar.\n- **Currency of settlement.** The currency in which the bill must be paid. Accountants say the transaction is *denominated* in that currency.\n\nWhen the two differ, the company has a foreign currency transaction. When they match, it does not, even if the goods cross an ocean.\n\nThe risk has not disappeared from the deal. It sits with the foreign customer, who must find $10,000 and does not know today how many pounds or yen that will take.\n\nThe same test covers purchases, borrowing, and lending. A loan that must be repaid in euros exposes a U.S. borrower to the euro. The lender's address changes nothing, because the borrower still has to buy euros to repay it.\n\nOn the exam, a foreign customer, supplier, or bank may be there as a distraction. Look for the words \"invoiced in,\" \"payable in,\" or \"denominated in.\" If they lead to dollars, a U.S. company has no transaction gain or loss, however far the rate moves.",
           "followups": [
-            "What is a functional currency?",
-            "What if the invoice were in euros?",
-            "Does the customer have a foreign currency transaction?"
+            "Which items are adjusted when the invoice is in pounds?",
+            "When is a foreign currency sale first recorded?",
+            "Which currency does a foreign subsidiary treat as functional?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.currency-of-settlement.card-example.v1",
+          "id": "far-foreign-currency-issues.currency-of-settlement.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. makes two sales to stores in Paris on the same day, when the rate is $1.10/€. One is invoiced at $20,000 and the other at €20,000.\n\nBy year-end the euro has fallen to $1.05.\n\n- **The $20,000 invoice** is still worth $20,000. It is not a foreign currency transaction for Polar.\n- **The €20,000 invoice** was recorded at $22,000 and is now worth $21,000. It is one, and Polar reports a $1,000 loss.\n\nSame city, same day. Only the currency on the invoice differs, and only one of them can produce a gain or loss.",
+          "text": "Polar Inc. makes two credit sales to stores in Paris on December 1, when the rate is $1.10/€. One invoice is for $22,000 and the other is for €20,000. Both are unpaid on December 31, when the rate is $1.05/€.\n\n1. **First recorded.** The dollar invoice goes in at $22,000. The euro invoice goes in at €20,000 × $1.10 = $22,000. The two receivables look identical.\n2. **At year-end, the dollar invoice.** Polar will still collect $22,000. No adjustment.\n3. **At year-end, the euro invoice.** €20,000 × $1.05 = $21,000. Polar reports a transaction loss of $22,000 - $21,000 = **$1,000**.\n\nSame city, same day, same starting value. Only the euro invoice is a foreign currency transaction.\n\n**Change one fact.** The euro invoice is to a customer in Chicago that keeps a euro account and has agreed to pay €20,000. Polar's loss is still $1,000. The customer is domestic, but the settlement is in euros, and that is the only thing the test looks at.",
           "followups": [
-            "What would the Paris store record on the dollar invoice?",
-            "What if the euro had risen instead?",
-            "Would a €20,000 purchase from a U.S. supplier count?"
+            "What would Polar report if the euro had risen?",
+            "Does the sales revenue on the euro invoice change?",
+            "What happens when the euro invoice is collected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.currency-of-settlement.card-matters.v1",
+          "id": "far-foreign-currency-issues.currency-of-settlement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Judge by the address, and you make two kinds of mistake. You might record gains and losses on a dollar invoice whose value never changes, so receivables and net income are misstated for no reason. Or you might ignore a euro loan because the lender is a U.S. bank, and leave a debt on the books at an old rate while it grows.\n\nThe second is the dangerous one. If the euro rises 10%, a €1 million loan costs 10% more dollars to repay, and an investor reading a balance sheet that still shows the old amount sees a debt that is **understated**.",
+          "text": "A gain or loss should appear only when the company's own dollars are at stake. The settlement test makes sure of that. Judging by the other party's address goes wrong in two ways.\n\n**A loss that never happened.** A company bills a British customer $500,000 and wrongly treats it as a pound receivable. If the pound falls by 4%, the company writes the receivable down to $480,000 and reports a $20,000 loss. The customer then pays the full $500,000. Income was understated in one year and overstated in the next, all from a risk the company never had.\n\n**A loss nobody reports.** A company borrows €1,000,000 from a U.S. bank at $1.10/€ and treats it as an ordinary domestic loan of $1,100,000. By year-end the euro is at $1.21, so repaying the loan would take $1,210,000. The debt is understated by $110,000, and income before tax is overstated by the same amount.\n\nThe second mistake does more harm. A lender reading that balance sheet sees less debt than the company owes, and nothing in the statements warns that a further rise in the euro would make it worse.",
           "followups": [
             "How is interest on a euro loan measured?",
-            "How can a company avoid exchange risk?",
+            "How can a company lock in a future exchange rate?",
             "Where are transaction gains and losses reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-foreign-currency-issues.currency-of-settlement.card-plain": 1,
-        "far-foreign-currency-issues.currency-of-settlement.card-example": 1,
-        "far-foreign-currency-issues.currency-of-settlement.card-matters": 1
+        "far-foreign-currency-issues.currency-of-settlement.card-example": 2,
+        "far-foreign-currency-issues.currency-of-settlement.card-matters": 2,
+        "far-foreign-currency-issues.currency-of-settlement.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "91f17bd63d54",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.three-dates.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine a friend abroad owes you 100 pounds. The day the debt arises, you note what it is worth in dollars. If your year ends before you are paid, you look again and correct the note, because the pound has moved. When the money comes, you see what it really brings.\n\nEach look covers only the time since the one before. The year-end change belongs to the old year, and the change after that belongs to the new one. In the end the three steps add up to the whole difference between the first note and the cash.",
+          "id": "far-foreign-currency-issues.three-dates.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each date answers a different question about the same foreign currency amount.\n\n1. **Transaction date: what was the deal worth?** The spot rate is the exchange rate on that day. It fixes the dollar amount of the sale, the inventory, or the equipment for good. The date is when GAAP records the transaction, not when an order is placed. For goods, that is when title and control pass to the buyer.\n2. **Balance sheet date: what is the open balance worth now?** Only monetary items (foreign currency cash, receivables, and payables) are adjusted, because only they will turn into a set number of pounds or yen. The change goes to net income even though no cash has moved. Waiting would leave the balance sheet at an outdated rate.\n3. **Settlement date: what did it bring or cost in the end?** Cash is recorded at that day's rate. The receivable or payable is removed at its carrying amount, and the difference is a gain or loss.\n\nEach measurement starts where the last one stopped. That is why a transaction open over year-end usually has two gains or losses, one in each year. Added together, they equal the full change from the transaction date to settlement.\n\nA trap to watch for is to ask for the second year only. Measure it from the rate at the last balance sheet date, not from the original rate. If the bill is settled before year-end, there is no second date, and the whole change falls in one year.",
           "followups": [
-            "What is a spot rate?",
-            "What if the bill is paid before year-end?",
-            "Is the order date the transaction date?"
+            "Does the inventory's cost change at any of these dates?",
+            "What is recorded when the purchase contract is signed?",
+            "Why do these gains not go to other comprehensive income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.three-dates.card-example.v1",
+          "id": "far-foreign-currency-issues.three-dates.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries buys goods for €10,000.\n\n1. **November 15**, rate $1.10: it records inventory and a payable of $11,000.\n2. **December 31**, rate $1.12: the payable is now $11,200, so Panda reports a **$200 loss** this year.\n3. **January 20**, rate $1.09: it pays $10,900 to settle an $11,200 payable, a **$300 gain** next year.\n\nTogether that is a net gain of $100, which is the $11,000 first recorded less the $10,900 paid. The inventory stays at $11,000 all along, because only the debt depends on the rate.",
+          "text": "Panda Industries buys inventory for €10,000 on November 15 and pays on January 20.\n\n1. **November 15**, rate $1.10. Inventory and the payable are recorded at €10,000 × $1.10 = $11,000.\n2. **December 31**, rate $1.12. The payable is now €10,000 × $1.12 = $11,200. Panda owes $200 more, so Year 1 has a **$200 loss**. The inventory stays at $11,000.\n3. **January 20**, rate $1.09. Panda pays €10,000 × $1.09 = $10,900 to settle a payable carried at $11,200. Year 2 has a **$300 gain**.\n\nCheck the total: $300 - $200 = a $100 net gain, which matches the $11,000 first recorded less the $10,900 paid.\n\n**Change one fact.** Panda pays on December 20, when the rate is $1.12. The payable is gone by year-end, so there is nothing to adjust on December 31. Panda pays $11,200 to settle $11,000 and reports the whole $200 loss in Year 1. Year 2 has no gain or loss at all.",
           "followups": [
-            "What are the journal entries for each date?",
+            "What would change if Panda had been the seller?",
             "What if the goods were ordered in October?",
-            "What if Panda had been the seller?"
+            "What journal entry records the January 20 payment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.three-dates.card-matters.v2",
+          "id": "far-foreign-currency-issues.three-dates.card-matters.v3",
           "preset": "card-matters",
-          "text": "Skip the middle date, and the year-end balance sheet shows a debt or a receivable at a rate that no longer exists. The gain or loss from November and December then turns up in the next year, mixed with January's, and both years' net income is wrong.\n\nFor a company with large foreign balances the amounts are not small. If a currency falls sharply in December, waiting until the cash arrives would let the company publish its annual report without mentioning a loss that anybody could look up on the last day of the year.",
+          "text": "Exchange rates move in the period when they move, whether or not anyone has paid yet. The three dates put each part of the change into the year in which it happened.\n\nThe date most easily forgotten is the middle one, because nothing happens on it: no goods, no invoice, no cash. Suppose Kodiak Co. bought goods on credit for €2,000,000 when the rate was $1.05/€, and at December 31 the rate is $1.15/€. The payable should be $2,300,000. If nobody adjusts it, the books still say $2,100,000.\n\n- **Balance sheet:** liabilities are understated by $200,000.\n- **Income statement:** a $200,000 loss is missing, so income before tax is overstated.\n- **Next year:** the loss turns up when Kodiak pays, and that year's results look worse than they were.\n\nA supplier or a bank that relies on the first year's statements is misled about both the debt and the profit. The rate was public on December 31, so the loss was already a fact, not a forecast. Spreading the measurement over three dates keeps a company from choosing its loss year by choosing when to pay.",
           "followups": [
             "What counts as a monetary item?",
-            "Does sales revenue change with the rate?",
-            "Why doesn't the loss go to other comprehensive income?"
+            "Is the inventory adjusted when the payable goes up?",
+            "What if the year-end rate were lower than the purchase rate?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "far-foreign-currency-issues.three-dates.card-plain": 1,
-        "far-foreign-currency-issues.three-dates.card-example": 1,
-        "far-foreign-currency-issues.three-dates.card-matters": 2
+        "far-foreign-currency-issues.three-dates.card-example": 2,
+        "far-foreign-currency-issues.three-dates.card-matters": 3,
+        "far-foreign-currency-issues.three-dates.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "0af9871bb945",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some items are a fixed number of euros: cash in a euro account, a euro bill to collect, a euro bill to pay. When the euro moves, what they are worth in dollars moves too, so they are looked at again.\n\nA machine is not a number of euros. It is a machine. You paid what you paid on the day you bought it, and a later change in the euro does not alter that, just as a sweater bought on a trip does not get dearer when the exchange rate moves. So it keeps its original dollar cost.",
+          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The dividing line is whether the item will turn into a fixed number of foreign currency units.\n\n**Monetary items.** A €50,000 receivable will bring in exactly €50,000. A €50,000 payable will take exactly €50,000. The number of euros is set, so the only thing left to change is what each euro is worth in dollars. When the rate moves, the dollar value moves with it, and the item is adjusted to the spot rate at each balance sheet date. The change goes to net income as a transaction gain or loss. Loans in a foreign currency, and interest accrued on them, work the same way.\n\n**Nonmonetary items.** A machine is not a claim to a set number of euros. The company gave up a certain number of dollars' worth of value to get it, measured on the day it was recorded, and that is its cost. A later change in the euro does not change the price that was paid. The cost is then depreciated, or in the case of inventory moved to cost of goods sold, in those original dollars.\n\nOne purchase on credit creates one of each. On the first day the asset and the payable are equal. After that they part ways: the payable follows the rate, and the asset does not.\n\nThe common trap is an answer that adds the exchange loss on the payable to the cost of the asset. The purchase and the debt are treated as separate matters, so the loss belongs in net income.",
           "followups": [
-            "Is the machine still depreciated as usual?",
-            "Does the inventory's cost ever change with the rate?",
-            "What about a loan repayable in euros?"
+            "On what date is an imported machine first recorded?",
+            "Is a prior sale's revenue adjusted for later rate changes?",
+            "Which rate applies to interest expense on a euro loan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-example.v1",
+          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. buys a machine for €200,000 on credit when the rate is $1.10/€. It also keeps €5,000 in a euro bank account. At year-end the rate is $1.15/€.\n\n| | At purchase | At year-end |\n|---|---:|---:|\n| Payable, €200,000 | $220,000 | $230,000 |\n| Euro cash, €5,000 | $5,500 | $5,750 |\n| Machine, cost | $220,000 | $220,000 |\n\nThe payable brings a $10,000 loss and the cash a $250 gain. The machine started out equal to the payable, and it stays at $220,000, less depreciation, while the debt goes its own way.",
+          "text": "Grizzly Inc. buys a machine for €200,000 on credit when the rate is $1.10/€. It also holds €5,000 in a euro bank account. At year-end the rate is $1.15/€.\n\n| | At purchase | At year-end |\n|---|---:|---:|\n| Payable, €200,000 | $220,000 | $230,000 |\n| Euro cash, €5,000 | $5,500 | $5,750 |\n| Machine, cost | $220,000 | $220,000 |\n\n1. **Payable.** It is monetary and rose by $10,000, a loss.\n2. **Euro cash.** It is monetary and rose by $250, a gain.\n3. **Machine.** It is nonmonetary, so its cost stays at $220,000. Depreciation is based on that amount.\n\nThe net effect on income is $250 - $10,000 = a **$9,750 loss**, before depreciation.\n\n**Change one fact.** Grizzly pays the €200,000 in cash on the day it buys the machine. There is no payable left to adjust. The only year-end entry is the $250 gain on the euro account, and the machine still costs $220,000.",
           "followups": [
-            "What happens to the payable when Grizzly pays?",
-            "What if Grizzly had paid cash at purchase?",
-            "Which rate is used for the machine's depreciation?"
+            "What happens when Grizzly pays the €200,000 next year?",
+            "What if the euro had fallen to $1.05?",
+            "What entry records the $10,000 loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters.v2",
+          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose a company buys a machine on credit in euros, and by year-end the payable has risen by $10,000. Add that $10,000 to the machine, and the loss vanishes from net income and creeps back over the years as extra depreciation. Income is **overstated** now, and the asset is carried at more than it cost.\n\nLeaving the payable at the old rate is the matching mistake: the debt is **understated**, and a lender does not see that the company now needs more dollars to pay it.",
+          "text": "A company that buys abroad on credit makes two decisions: to acquire something, and to owe foreign currency for a while. Keeping the cost fixed while the debt moves shows the result of each one separately.\n\nSuppose Koala Co. buys equipment for €500,000 at $1.10/€, and by year-end the rate is $1.14/€. The payable has grown by €500,000 × $0.04 = $20,000. A bookkeeper adds that $20,000 to the equipment instead of reporting a loss.\n\n- **This year:** the loss is missing, so income before tax is overstated by $20,000.\n- **Balance sheet:** equipment is carried at $570,000, though its cost was $550,000.\n- **Later years:** the $20,000 comes back a little at a time as extra depreciation, so those years look worse than they were.\n\nReaders lose the one fact they needed, which is that owing euros was expensive this year. An investor might credit management with a good year, and the owners never see that the company is carrying an exchange risk it could have hedged. The next payable may be much larger.",
           "followups": [
-            "What makes an item monetary?",
-            "What if the inventory is sold before the bill is paid?",
-            "How is accrued interest in euros treated?"
+            "What does it mean to hedge a foreign currency payable?",
+            "What if inventory is sold before the bill is paid?",
+            "How is accrued interest in euros treated at year-end?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "far-foreign-currency-issues.monetary-vs-nonmonetary.card-plain": 1,
-        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-example": 1,
-        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters": 2
+        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-example": 2,
+        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters": 3,
+        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "7217e5ac6ad8",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.indirect-quote-payable.card-plain.v1",
-          "preset": "card-plain",
-          "text": "At first, one dollar bought 150 yen. By year-end it buys only 120. The company's debt is a fixed pile of yen, and each dollar now covers a smaller part of it, so it takes more dollars to cover it all: $50,000 where $40,000 used to do. That is a $10,000 loss.\n\nThe confusing part is that the number went down, from 150 to 120, while the yen went up. With this kind of quote, a smaller number means a stronger yen, because fewer yen are needed to match a dollar.",
+          "id": "far-foreign-currency-issues.indirect-quote-payable.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The debt is a fixed ¥6,000,000, and by year-end each dollar covers less of it. One dollar bought 150 yen when the payable was recorded and buys only 120 at year-end. The company needs $10,000 more to pay the same bill, and owing more is a loss.\n\n**How the quote works.** \"Yen per dollar\" is an indirect quote: units of foreign currency for one dollar. To turn yen into dollars, ask how many groups of 150 yen there are, which is division. A direct quote gives dollars for one unit of foreign currency, so it takes multiplication. Each is the reciprocal of the other:\n\n| | Indirect | Direct |\n|---|---:|---:|\n| When recorded | 150 yen per $1 | $1 ÷ 150 = $0.006667 per yen |\n| Year-end | 120 yen per $1 | $1 ÷ 120 = $0.008333 per yen |\n\n**Which way the yen moved.** The indirect quote fell while the direct quote rose, and both say the same thing: the yen strengthened. A falling indirect quote means that fewer yen now match a dollar, so each yen is worth more.\n\n**The trap.** A candidate sees 150 fall to 120, decides that the yen weakened, and reports a gain. Do not judge by the direction of the quote. Convert the balance to dollars at both rates and compare the two dollar amounts.\n\nThe accounting itself does not depend on the quote. The payable is a monetary item, so it is adjusted to the year-end spot rate, with the change in net income.",
           "followups": [
-            "What is the difference between a direct and indirect quote?",
-            "What if this were a receivable?",
-            "What are these rates as direct quotes?"
+            "What if this were a receivable instead of a payable?",
+            "Does the cost of the goods purchased change too?",
+            "What happens if the bill is paid at 125 yen per dollar?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.indirect-quote-payable.card-steps.v1",
+          "id": "far-foreign-currency-issues.indirect-quote-payable.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Read the quote.** \"Yen per dollar\" is indirect, so **divide** the yen by it to get dollars.\n2. **Find the amount first recorded.** ¥6,000,000 ÷ 150 = $40,000.\n3. **Find the amount at year-end.** ¥6,000,000 ÷ 120 = $50,000.\n4. **Compare.** The debt grew by $50,000 - $40,000 = $10,000. Owing more is a **$10,000 loss**.\n\nThe usual slip is to see 150 fall to 120 and conclude that the yen weakened, which would make it a gain. Converting both amounts to dollars first avoids the trap: the dollar figures tell you which way it went.",
+          "text": "1. **Read the quote.** \"150 yen per dollar\" gives foreign units for one dollar, so it is indirect. Yen are converted to dollars by dividing.\n2. **Find the amount on the books.** ¥6,000,000 ÷ 150 = $40,000. This is the carrying amount the year-end figure will be compared with.\n3. **Find the amount at year-end.** ¥6,000,000 ÷ 120 = $50,000. A payable in a foreign currency must be shown at the current spot rate.\n4. **Compare.** $50,000 - $40,000 = $10,000. The company owes more dollars than before, so this is a **$10,000 loss** in net income.\n5. **Record it.** Debit Foreign currency loss and credit Accounts payable for $10,000, which brings the payable to $50,000.\n\nThe mistake to watch for is averaging or subtracting the rates before converting. The rate changed by 30 yen, but ¥6,000,000 ÷ 30 = $200,000 means nothing. With an indirect quote, convert each balance first, then subtract the dollars. The other slip is to call the result a $10,000 gain because the quoted number went down.",
           "followups": [
-            "What is the year-end journal entry?",
-            "What if the yen went to 160 per dollar?",
-            "What if the payable is settled at 125?"
+            "What if the year-end rate were 160 yen per dollar?",
+            "What are these two rates as direct quotes?",
+            "Is this loss part of other comprehensive income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.indirect-quote-payable.card-matters.v1",
+          "id": "far-foreign-currency-issues.indirect-quote-payable.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reading the quote backward turns a $10,000 loss into a gain. Net income would be **overstated** by the loss left out and again by the gain made up, and the payable would be shown well below the $50,000 it will take to pay it.\n\nWhoever plans the company's cash would be misled too. The bill has become a quarter more expensive in dollars, and someone who believes it has become cheaper will not set aside enough. Major currencies are quoted both ways, so checking which kind you have is the first step every time.",
+          "text": "Rates for major currencies are quoted both ways, and nothing on the page warns you which one you have. Checking the units first is what keeps the arithmetic and the direction right.\n\nSuppose the company reads the fall from 150 to 120 as a weaker yen and records a $10,000 gain, cutting the payable from $40,000 to $30,000.\n\n- **Net income** is overstated by $20,000 before tax: a $10,000 loss is missing and a $10,000 gain was made up.\n- **Accounts payable** shows $30,000, but it would take $50,000 to pay the bill, so liabilities are understated by $20,000.\n\nThe harm goes past the statements. The treasurer plans to keep $30,000 ready for the supplier, and the company comes up $20,000 short on the due date. Meanwhile a purchasing manager, told that yen debts are getting cheaper, orders more from Japan on credit just as they are getting more expensive.\n\nOne check catches it. Ask how many dollars it would take to pay the whole bill today, and compare that with the books. If the answer is higher, there is a loss, whatever the quote looks like.",
           "followups": [
-            "How do I convert an indirect quote to a direct one?",
-            "Where does the loss appear on the income statement?",
-            "How could the company have locked in the rate?"
+            "How could the company have locked in its yen cost?",
+            "Where does the loss appear in the income statement?",
+            "Would a dollar-denominated invoice have avoided the loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-foreign-currency-issues.indirect-quote-payable.card-plain": 1,
-        "far-foreign-currency-issues.indirect-quote-payable.card-steps": 1,
-        "far-foreign-currency-issues.indirect-quote-payable.card-matters": 1
+        "far-foreign-currency-issues.indirect-quote-payable.card-steps": 2,
+        "far-foreign-currency-issues.indirect-quote-payable.card-matters": 2,
+        "far-foreign-currency-issues.indirect-quote-payable.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "46e9ff0cf32e",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.receivable-year-end.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The customer owes £50,000, and that has not changed. What has changed is what a pound will buy: $1.26 now, against $1.20 in November. If the customer paid today, the company would get $63,000, not $60,000. So the receivable goes up by $3,000.\n\nThe sale does not. The goods were sold in November at a price worth $60,000 that day, and that deal is done. The extra $3,000 comes from holding pounds while they rose, so it gets a line of its own.",
+          "id": "far-foreign-currency-issues.receivable-year-end.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The customer still owes £50,000, but each pound now brings more dollars. The receivable is a monetary item, so the balance sheet shows it at the December 31 rate: £50,000 × $1.26 = $63,000, up from the $60,000 recorded in November.\n\n**Why there is a gain before any cash arrives.** Under accrual accounting, a change in the value of an open foreign balance belongs to the period in which the rate moved. The pound rose in November and December, so the $3,000 is this year's income. If the pound falls before the customer pays, that is next year's loss.\n\n**Why the sale does not change.** Revenue is measured once, at the spot rate on the date of the sale. Goods worth $60,000 that day were delivered, and nothing about that exchange is reopened. The $3,000 did not come from selling. It came from holding a claim to pounds while they rose.\n\n**Where the gain goes.** It is a transaction gain in net income, typically in other income and expense. It does not go to other comprehensive income. What goes there is the translation adjustment on a foreign subsidiary's statements, which is a different topic.\n\nWatch for two wrong choices on the exam. One credits Sales revenue for the $3,000. The other says that no entry is made until the customer pays. Both have the right rates in view and miss that the receivable and the sale are measured separately.",
           "followups": [
-            "Is this gain taken into net income before cash arrives?",
-            "What if the pound had fallen to $1.15?",
-            "What happens when the customer pays?"
+            "What happens if the customer pays when the pound is $1.24?",
+            "What if the rate at December 31 had been $1.15?",
+            "Would a £50,000 payable also produce a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.receivable-year-end.card-steps.v1",
+          "id": "far-foreign-currency-issues.receivable-year-end.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the receivable on the books.** £50,000 × $1.20 = $60,000, recorded on November 1.\n2. **Find what it is worth at year-end.** £50,000 × $1.26 = $63,000.\n3. **Record the change.** $63,000 - $60,000 = **$3,000**. A receivable worth more is a gain, so debit Accounts receivable and credit Foreign currency gain.\n\nThe short way gives the same answer: £50,000 × $0.06 = $3,000.\n\nThe easy mistake is to credit Sales revenue for the $3,000. The sale was measured once, on its own date, and only the unpaid balance is measured again.",
+          "text": "1. **Find the amount on the books.** £50,000 × $1.20 = $60,000. This is the receivable, and the sales revenue, recorded on November 1.\n2. **Find the amount at year-end.** £50,000 × $1.26 = $63,000. This is what the balance sheet must show for an unpaid pound receivable.\n3. **Find the change.** $63,000 - $60,000 = **$3,000**. The shortcut gives the same result: £50,000 × ($1.26 - $1.20) = $3,000.\n4. **Decide the direction.** The company will collect more dollars than it had recorded, so it is a gain.\n5. **Record it.** Debit Accounts receivable to raise it to $63,000, and credit Foreign currency gain. Sales revenue is not touched.\n\nThe quoted rate here is dollars per pound, a direct quote, so every step multiplies.\n\nThe mistake that most often gives a wrong amount is to credit revenue with the increase, which reports sales of $63,000. The right figures are $60,000 of sales and $3,000 of gain. Net income is the same either way, so checking the bottom line will not reveal the error.",
           "followups": [
-            "What if half had been collected in December?",
-            "What will the entry be if it is collected at $1.24?",
-            "What if the company owed £50,000 instead?"
+            "What if half the balance had been collected in December?",
+            "What entry records the original sale on November 1?",
+            "Would the steps change with an indirect quote?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.receivable-year-end.card-matters.v1",
+          "id": "far-foreign-currency-issues.receivable-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without the entry, receivables and net income are both **understated** by $3,000, and the gain appears in the next year, which did nothing to earn it.\n\nPutting it in revenue is a subtler mistake. Net income is right, but sales are too high, and an investor studying growth would credit the sales team with something the currency market did. In a year when the pound falls, the same habit would make sales look weak. Keeping the two apart shows how much the company earns from selling and how much from holding a foreign currency.",
+          "text": "Readers need two facts from this sale: what the company earned by selling, and what it gained or lost by waiting for pounds. The year-end entry keeps them apart and puts both in the right year.\n\n**If the entry is left out,** receivables and income before tax are both understated by $3,000. The gain then appears next year, when the customer pays, as if something good had happened then.\n\n**If the entry goes to revenue,** the total is right but the story is wrong. Picture a larger exporter with £10,000,000 of open receivables and the same $0.06 rise. It would add £10,000,000 × $0.06 = $600,000 to sales. An investor who studies sales growth would pay for demand that does not exist.\n\nThe harm shows the next year. If the pound falls by $0.06, the same habit takes $600,000 off sales, and the sales team seems to have failed when customers bought exactly as much as before. A buyer who valued the company on the first year's growth has overpaid. With a separate line, anyone can see that the business was steady and the currency was not.",
           "followups": [
-            "Where is the gain shown on the income statement?",
-            "Why isn't this gain in other comprehensive income?",
-            "Would a dollar invoice have produced a gain?"
+            "How could the exporter reduce its exposure to the pound?",
+            "Why is this gain not in other comprehensive income?",
+            "What if the sale had been invoiced in dollars?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-foreign-currency-issues.receivable-year-end.card-plain": 1,
-        "far-foreign-currency-issues.receivable-year-end.card-steps": 1,
-        "far-foreign-currency-issues.receivable-year-end.card-matters": 1
+        "far-foreign-currency-issues.receivable-year-end.card-steps": 2,
+        "far-foreign-currency-issues.receivable-year-end.card-matters": 2,
+        "far-foreign-currency-issues.receivable-year-end.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "ed28a8c5194f",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.receivable-settlement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "At year-end the company said, \"This is worth $63,000.\" When the pounds arrived, they brought $62,000. The $1,000 difference is a loss that happened in the new year, while the pound slipped from $1.26 to $1.24.\n\nIt may seem odd to report a loss on a sale that was first recorded at $60,000. But the first $3,000 of gain has already been reported, last year. This year starts from $63,000. Over the whole deal the company is still $2,000 ahead: a gain of $3,000, then a loss of $1,000.",
+          "id": "far-foreign-currency-issues.receivable-settlement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The loss measures only what happened since the last balance sheet. At year-end the company said that this receivable was worth $63,000. The pounds arrived and were worth £50,000 × $1.24 = $62,000. The $1,000 shortfall came from the pound slipping from $1.26 to $1.24 in the new year, so it is the new year's loss.\n\nEach line of the entry has a job:\n\n- **Cash, $62,000.** Cash comes in at the spot rate on the day it is received.\n- **Accounts receivable, $63,000.** The credit removes the full carrying amount, so the account goes to zero.\n- **Foreign currency loss, $1,000.** This is the difference between the two, and it goes to net income.\n\nThe starting point is always the later of the transaction date and the last balance sheet date. For a sale made and collected in the same year, that is the date of the sale. For one that crossed a year-end, it is December 31, because everything before that has already been reported.\n\nSuppose the original sale was at $1.20. Collecting at $1.24 looks like good news, and over the whole life it is: £50,000 × $0.04 = $2,000 ahead. But last year already reported a $3,000 gain, so this year must report a $1,000 loss to bring the total to $2,000. An exam question may give the original rate as well, to tempt you to measure from it.\n\nThe loss is not a credit loss. The customer paid every pound it owed.",
           "followups": [
-            "What was last year's entry?",
-            "What if the pound had been $1.30 at collection?",
-            "What if the sale and collection fell in one year?"
+            "What if the pound had been at $1.30 on collection?",
+            "Does the original sales revenue change when cash arrives?",
+            "How does the entry differ when settling a payable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.receivable-settlement.card-steps.v1",
+          "id": "far-foreign-currency-issues.receivable-settlement.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the cash.** £50,000 × $1.24 = $62,000.\n2. **Find what the books show.** £50,000 × $1.26 = $63,000, the balance after last year-end's adjustment.\n3. **Compare.** $62,000 - $63,000 = a **$1,000 loss**.\n4. **Clear the account.** Debit Cash $62,000 and the loss $1,000, and credit Accounts receivable for the full $63,000.\n\nThe usual slip is to measure from the original rate: £50,000 × ($1.24 - $1.20) = a $2,000 gain. That is the result for the whole life of the receivable. Of that, $3,000 was reported last year, so counting from $1.20 would count it again.",
+          "text": "1. **Find the cash received.** £50,000 × $1.24 = $62,000. Cash is always recorded at the rate on the day it arrives.\n2. **Find the carrying amount.** £50,000 × $1.26 = $63,000. This is the balance after last year-end's adjustment, and it is what must be removed.\n3. **Find the difference.** $63,000 - $62,000 = $1,000. The company collected less than the amount it was carrying, so this is a **$1,000 loss**.\n4. **Write the entry.** Debit Cash $62,000, debit Foreign currency loss $1,000, and credit Accounts receivable $63,000. The debits total $63,000, so the entry balances.\n\nThe mistake that most often gives a wrong amount is measuring from the rate on the date of sale. If the sale was made at $1.20, that gives £50,000 × ($1.24 - $1.20) = a $2,000 gain. That figure is the result over the whole life of the receivable. Last year already reported £50,000 × ($1.26 - $1.20) = $3,000 of gain, so this year's part is $2,000 - $3,000 = a $1,000 loss.",
           "followups": [
-            "How do the two years add up to $2,000?",
-            "What if year-end had fallen on the sale date?",
-            "How does settling a payable differ?"
+            "What was last year's adjusting entry?",
+            "What if the sale and the collection fell in one year?",
+            "What if only half the balance were collected today?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.receivable-settlement.card-matters.v2",
+          "id": "far-foreign-currency-issues.receivable-settlement.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose the sale was made at $1.20. Measure from that rate, and this year shows a $2,000 gain when the company lost $1,000, so net income is **overstated** by $3,000. That $3,000 was already in last year's income, so it is counted twice.\n\nA credit of only $60,000 to receivables also leaves $3,000 on the books for a customer who has paid in full. Someone may chase that customer for money it does not owe, or the balance may sit there as an asset that will never be collected.",
+          "text": "Income is divided into years, so each year has to start where the last one ended. Measuring from the last balance sheet rate is what keeps the same exchange gain from being counted twice.\n\nSuppose the sale was first recorded at $1.20, and last year reported the $3,000 gain up to $1.26. This year the bookkeeper measures from $1.20 again, reports a $2,000 gain, and credits receivables for only $60,000.\n\n- **Income statement:** a $2,000 gain is reported in place of a $1,000 loss, so income before tax is overstated by $3,000. That $3,000 was in last year's income too.\n- **Balance sheet:** receivables still show $3,000 for a customer who has paid in full, so assets are overstated.\n\nThe leftover balance causes trouble of its own. The credit department may press a good customer for money it does not owe. Or the balance may age in the ledger until someone writes it off as a bad debt, which blames the customer for a bookkeeping error.\n\nAn exporter with hundreds of foreign invoices repeats this on every one that is open at year-end. The false gains add up, and owners could be paid dividends out of profit that was never earned.",
           "followups": [
-            "What if the rate at collection were $1.30?",
-            "Is the $1,000 a credit loss?",
-            "How could the company have protected itself?"
+            "Where is this loss shown in the income statement?",
+            "How could the company have protected itself from the drop?",
+            "What if the balance sheet rate had equaled the sale rate?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "far-foreign-currency-issues.receivable-settlement.card-plain": 1,
-        "far-foreign-currency-issues.receivable-settlement.card-steps": 1,
-        "far-foreign-currency-issues.receivable-settlement.card-matters": 2
+        "far-foreign-currency-issues.receivable-settlement.card-steps": 2,
+        "far-foreign-currency-issues.receivable-settlement.card-matters": 3,
+        "far-foreign-currency-issues.receivable-settlement.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "4f31e8e4ad8d",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.stronger-foreign-currency.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A stronger euro means that each euro is worth more dollars. If euros are coming to you, that is good news. If you have to go out and buy euros to pay someone, it is bad news.\n\nSo do not memorize four cases. Ask one question: is the company going to **receive** the foreign currency or **pay** it? Then a rise helps the one who receives and hurts the one who pays, and a fall does the opposite. The rate is the same for both. Only the side of the deal is different.",
+          "id": "far-foreign-currency-issues.stronger-foreign-currency.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A stronger foreign currency means that each unit is worth more dollars. Whether that helps or hurts depends on which side of the payment the company is on.\n\n- **Receivable.** The company will receive a fixed number of euros. If each one is worth more, the same euros bring more dollars. The asset grows, and the increase is a gain.\n- **Payable.** The company must hand over a fixed number of euros. If each one costs more, the same bill takes more dollars. The liability grows, and the increase is a loss. A foreign currency loan is a payable too, and so is the interest accrued on it.\n\nThere is no need to memorize four cases. Ask one question: will the company receive the foreign currency or pay it? A rise favors the one who receives and hurts the one who pays. A fall does the opposite.\n\nBefore you ask it, be sure which way the currency moved. With a direct quote (dollars per euro), a rising number means a stronger euro. With an indirect quote (euros per dollar), a rising number means a weaker one, because a dollar buys more of it.\n\nAnother way to check is to forget the words \"strong\" and \"weak.\" Convert the balance to dollars at the old rate and at the new one. A larger asset is a gain, and a larger liability is a loss.\n\nEither way, the result goes to net income, not to other comprehensive income.",
           "followups": [
-            "How does an indirect quote show a stronger currency?",
-            "Does this apply to foreign currency loans?",
-            "Where do these gains and losses go?"
+            "Does a stronger currency change the cost of imported inventory?",
+            "Which rate do you start from in the second year?",
+            "What effect does a stronger currency have on foreign cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.stronger-foreign-currency.card-example.v1",
+          "id": "far-foreign-currency-issues.stronger-foreign-currency.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. is owed €100,000 by a customer and owes €60,000 to a supplier. During December the euro rises from $1.10 to $1.15.\n\n- **Receivable:** €100,000 × $0.05 = a $5,000 gain\n- **Payable:** €60,000 × $0.05 = a $3,000 loss\n\nThe net effect is a $2,000 gain. The two partly cancel, and Kodiak is really exposed only on the €40,000 difference: €40,000 × $0.05 = $2,000. Some companies buy and sell in the same currency for exactly that reason.",
+          "text": "Kodiak Co. is owed €100,000 by a customer and owes €60,000 to a supplier. During December the euro rises from $1.10 to $1.15.\n\n1. **Receivable.** €100,000 × ($1.15 - $1.10) = a **$5,000 gain**. Kodiak will collect $115,000 instead of $110,000.\n2. **Payable.** €60,000 × ($1.15 - $1.10) = a **$3,000 loss**. Kodiak must pay $69,000 instead of $66,000.\n3. **Net effect.** $5,000 - $3,000 = a $2,000 gain in net income.\n\nThe two partly cancel. Kodiak is really exposed only on the difference between them: (€100,000 - €60,000) × $0.05 = $2,000.\n\n**Change one fact.** The euro falls from $1.10 to $1.05 instead. Now the receivable loses €100,000 × $0.05 = $5,000, and the payable gains €60,000 × $0.05 = $3,000. The net result is a $2,000 loss. Nothing about the balances changed, only the direction of the euro, and each result reversed.",
           "followups": [
-            "What if the euro had fallen to $1.05?",
-            "What are the two year-end entries?",
-            "What if Kodiak also held euros in cash?"
+            "What are the two year-end entries for Kodiak?",
+            "What if Kodiak also held euros in a bank account?",
+            "What if Kodiak's payable were €100,000 as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.stronger-foreign-currency.card-matters.v1",
+          "id": "far-foreign-currency-issues.stronger-foreign-currency.card-matters.v2",
           "preset": "card-matters",
-          "text": "Get the direction wrong, and the error is twice the size of the change. A company with a €1 million payable and a euro that rises by $0.05 has a $50,000 loss. Record a gain instead, and net income is **overstated** by $100,000, while the debt is shown as shrinking when it grew.\n\nManagers need the direction right for decisions as well. An importer that thinks a stronger euro helps it will wait to pay its bills, and while the euro keeps rising, every day of waiting makes them dearer.",
+          "text": "Getting the direction wrong costs twice the size of the change, because a loss goes missing and a gain takes its place.\n\nTake Grizzly Inc., an importer that owes €1,000,000 when the euro rises from $1.10 to $1.15. The payable grows from $1,100,000 to $1,150,000, a $50,000 loss. Someone reasons that \"stronger\" sounds like good news and records a $50,000 gain, cutting the payable to $1,050,000.\n\n- **Income before tax** is overstated by $100,000.\n- **Accounts payable** is understated by $100,000, since the bill now takes $1,150,000 to pay.\n\nA lender that tests Grizzly's debt against its equity sees two errors that push the same way: less debt and more equity than Grizzly has.\n\nManagement can be misled as well. An importer that thinks a stronger euro helps it will put off paying its suppliers, and while the euro keeps rising, every week of waiting makes the bill larger. An exporter that thinks the reverse may rush to collect and give up a gain. Knowing which side it is on tells a company whether it has something to fear from a rising currency, and so whether a hedge is worth paying for.",
           "followups": [
-            "What if the payable is settled before year-end?",
-            "How does a forward contract offset the loss?",
-            "Does a stronger currency change the inventory's cost?"
+            "How does a forward contract offset the loss on a payable?",
+            "Where in the income statement do these amounts go?",
+            "How do I spot a stronger currency in an indirect quote?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-foreign-currency-issues.stronger-foreign-currency.card-plain": 1,
-        "far-foreign-currency-issues.stronger-foreign-currency.card-example": 1,
-        "far-foreign-currency-issues.stronger-foreign-currency.card-matters": 1
+        "far-foreign-currency-issues.stronger-foreign-currency.card-example": 2,
+        "far-foreign-currency-issues.stronger-foreign-currency.card-matters": 2,
+        "far-foreign-currency-issues.stronger-foreign-currency.card-detail": 1
       }
     }
   ]

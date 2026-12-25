@@ -6,37 +6,37 @@
       "hash": "2723d10d99e8",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.walkthrough.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A walkthrough is what it sounds like: you pick one real item, say an invoice that came in last Tuesday, and walk with it from desk to desk until it is paid and in the books. At each stop you ask, \"What do you do with this?\" and then you look: at the screen, the form, and the approval.\n\nIn your other hand is the company's written description of the process. Wherever the two disagree, you write it down. Large items often take a different route from small ones, so you follow one of each.",
+          "id": "isc-reconciling-and-improving-processes.walkthrough.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A walkthrough compares two versions of the same process: the one on paper and the one that people really carry out. You follow a real item all the way through, because each person usually knows only their own step.\n\nThe work has four parts:\n\n1. **Read the documentation first.** List each step, document, system, and control it describes. Without this list, you would not notice that a step is missing.\n2. **Pick real transactions.** Take one for each significant variation. A large invoice may need an approval that a small one does not, so following only one leaves a whole path unseen.\n3. **At each step, ask and look.** Ask the person what they do, and what they do when something is wrong. Then inspect the evidence: the document, the screen, the log, or the approval.\n4. **Record every difference and its cause.** Ask for the cause and do not guess it.\n\nThe differences go into a reconciliation table, which shows the documented step, the observed step with its evidence, the difference, its cause, the risk, the classification, and a recommendation with an owner. Steps that agree are recorded too, so that a reader can see they were checked.\n\nTwo limits come up on the exam. A walkthrough is not an interview, since inquiry alone is not enough. It also does not show that a control worked all year. It shows how the process works and that a control has been put in place.",
           "followups": [
-            "What do I record when the two disagree?",
-            "How many transactions should I trace?",
-            "Does a walkthrough prove that a control works all year?"
+            "How are the differences classified?",
+            "What would show that a control worked all year?",
+            "Who performs walkthroughs besides external auditors?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.walkthrough.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.walkthrough.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor traces two sales orders: one for $300 and one for $25,000, because the manual says that orders over $10,000 need a credit check.\n\nThe $25,000 order goes as written. The credit manager's approval is in the system, dated before shipment. The $300 order is meant to be matched to a packing slip before it leaves. The auditor asks to see the slip. The packer shrugs: \"We only do that for the big ones.\"\n\nOne order would not have been enough. Had the auditor followed only the large one, the file would say that the process matches its documentation, and nobody would know that most shipments skip a step.",
+          "text": "Grizzly Inc.'s manual says that every order is matched to a packing slip and that orders over $10,000 also need a credit check. The auditor needs two transactions, because there are two paths.\n\n1. **A $25,000 order.** The credit manager's approval is in the system, dated before shipment. The packing slip is attached. Both steps agree with the manual.\n2. **A $300 order.** The auditor asks to see the slip. There is none. The packer says, \"We only do that for the big ones.\"\n3. **The record.** Documented: every order is matched. Observed: a $300 order was shipped without a match. Cause, according to the packer: small orders are skipped to save time. That is a control not being performed.\n\nIf the auditor had followed only the large order, the file would say that the process matches the manual.\n\n**Change one fact.** The manual describes a single path for all orders, with no credit check and no other limit. One order might then have seemed enough. The packer's answer shows why it helps to ask at each step whether anything is ever handled differently.",
           "followups": [
+            "What should the auditor ask the packer next?",
             "How would this difference be classified?",
-            "What should the auditor ask next?",
-            "What evidence should go in the file?"
+            "How could Grizzly learn how many orders were skipped?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.walkthrough.card-matters.v2",
+          "id": "isc-reconciling-and-improving-processes.walkthrough.card-matters.v3",
           "preset": "card-matters",
-          "text": "The written process and the real one drift apart without anyone deciding it. Somebody finds a shortcut, a system is replaced, and the manual stays as it was. Until someone follows a real transaction, management believes in the version on paper.\n\nDecisions rest on that belief. An auditor plans to rely on a match that clerks gave up last spring. A buyer of the company is assured that two people approve each payment. The owner finds out otherwise when a vendor nobody has heard of has been paid for a year.",
+          "text": "Nobody decides to let the manual and the real process drift apart. People leave, volume grows, a system is replaced, and a shortcut becomes a habit. Management goes on believing the version on paper until someone follows a real transaction.\n\nSuppose Bear Co.'s manual says that each new supplier is approved by the finance manager. A clerk took over the step \"for a while\" two years ago.\n\n1. Nobody has traced a new supplier since. The internal auditor reads the manual, sees a good control, and moves on.\n2. The clerk sets up a company of their own and sends it $4,000 a month. Over a year, that is 12 × $4,000 = $48,000.\n3. Expenses are overstated by $48,000, and the cash is gone. Bear's owners read a report that says supplier approvals are sound.\n\nFollowing one new supplier from request to first payment would have shown the clerk's name where the manager's should be.\n\nThe harm falls on whoever relied on the paper version. It may be an auditor who planned less testing, a lender, or an owner. For an hour or two of work, a walkthrough tells them which version is true.",
           "followups": [
             "What if a step leaves no evidence to inspect?",
-            "Who usually performs walkthroughs?",
-            "What happens after the differences are listed?"
+            "What should happen after the differences are listed?",
+            "Would process mining have found the clerk's approvals?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.walkthrough.card-plain": 1,
-        "isc-reconciling-and-improving-processes.walkthrough.card-example": 1,
-        "isc-reconciling-and-improving-processes.walkthrough.card-matters": 2
+        "isc-reconciling-and-improving-processes.walkthrough.card-example": 2,
+        "isc-reconciling-and-improving-processes.walkthrough.card-matters": 3,
+        "isc-reconciling-and-improving-processes.walkthrough.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "7ef016739ac4",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.inquiry-alone.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask people whether they wash their hands before cooking, and nearly all will say yes. Stand in the kitchen, and you get a different number. They aren't lying. They are describing the rule, and the rule is what comes to mind when somebody with a clipboard asks.\n\nIt is the same at work. \"I match every invoice\" may mean \"that's the procedure\" or \"I do when I have time\". So you ask, and then you look: watch the person do it, and inspect what the step should have left behind, such as a signature, a log entry, or a screen.",
+          "id": "isc-reconciling-and-improving-processes.inquiry-alone.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An answer tells you what the person knows about the rule. It does not tell you what happened. Most people are not lying when the two differ. Asked how a job is done, they describe the way they were taught, and the exceptions do not come to mind.\n\nThree things make answers unreliable:\n\n- **Memory.** People recall the normal day and forget the busy one.\n- **Position.** A manager describes what the staff should be doing and may not know what they do.\n- **Motive.** Someone who skips a control, or abuses it, has a reason to describe it perfectly.\n\nSo each answer is paired with something else. **Observation** means watching the person do the step. **Inspection** means looking at what the step left behind: the signed document, the screen, the log entry, or the approval with its date.\n\nEach has a weakness. People may take more care while they are being watched, so observation shows how the step can be done. Inspection reaches back to days when nobody was watching, but only if the step leaves a trace.\n\nAsking is still necessary. It tells you where to look, and it is the only way to learn why a step is skipped. A useful question is, \"What do you do when something is wrong?\" It draws out the exceptions that the manual leaves out.\n\nOn the exam, a file that rests on interviews is insufficient, however senior or numerous the people interviewed.",
           "followups": [
-            "Is asking still useful, then?",
-            "What if people behave differently while being watched?",
-            "What evidence does a system approval leave?"
+            "What evidence does an approval in the ERP leave?",
+            "What if the observed step differs from the answer?",
+            "Which questions help people admit to shortcuts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.inquiry-alone.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.inquiry-alone.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s warehouse lead tells the auditor, \"We count every delivery before we sign for it.\"\n\nThe auditor stays for the next truck. The driver hands over the slip, the lead signs it, and the boxes go straight onto the shelves. Asked about the count, the lead says, \"We know this supplier.\" The auditor then pulls ten signed slips from the file. None carries the count that the procedure asks to be written on it.\n\nThe first statement was sincere, and it was the official procedure. Watching one delivery and reading ten slips showed that the count isn't being done, and for how long it hasn't been.",
+          "text": "Koala Co.'s procedure says that receiving staff count each delivery and write the count on the slip. The auditor checks this in three ways.\n\n1. **Inquiry.** The warehouse lead says, \"We count every delivery before we sign.\" That agrees with the procedure.\n2. **Observation.** The next truck arrives. The lead signs the slip, and the boxes go onto the shelves with no count. \"We know this supplier,\" the lead explains.\n3. **Inspection.** The auditor pulls ten signed slips from the past two months. None has a count on it.\n\nThe first step found nothing wrong. The second showed that the count was skipped today. The third showed that today was not unusual. The auditor can now record a documented control that is not being performed, along with the reason given for it.\n\n**Change one fact.** The lead does count the delivery while the auditor watches, and the ten older slips still carry no count. The observation now agrees with the answer, and both mislead. Only the slips show what happens on ordinary days. That is why one kind of evidence is checked against another.",
           "followups": [
-            "Is this a deviation or a control gap?",
-            "Which was stronger evidence, watching or the slips?",
-            "What should the auditor ask the lead about?"
+            "How would the missing counts be classified?",
+            "What risk do uncounted deliveries create?",
+            "Why did the auditor choose slips from two months?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.inquiry-alone.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.inquiry-alone.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the file rests on interviews alone, the report repeats the procedure manual with an auditor's name on it. The people best placed to mislead are also the ones being interviewed: someone who is stealing will describe a perfect control, in detail.\n\nThe cost lands later. Management is told that deliveries are counted, so nobody looks into rising shortages. Lenders accept an inventory figure that includes goods never received. Ten minutes at the loading dock would have shown it.",
+          "text": "If the file rests on interviews, the auditor has only copied out the manual. It looks like evidence, and other people will treat it as such.\n\nSuppose Cub Co.'s accounts payable clerk tells an auditor that every invoice is compared with a receiving record. The auditor writes, \"Matching is performed,\" and asks for nothing more.\n\n1. The clerk stopped matching in the spring, when a colleague left.\n2. A supplier has been billing for 100 cases and delivering 90. Over the year, Cub pays $36,000 for goods that never came.\n3. The purchases look normal, because the invoices were real. Inventory, or cost of goods sold, is overstated.\n4. Management reads that matching is performed and looks for the shortage in the warehouse. The warehouse staff come under suspicion for something they did not do.\n\nAsking to see five matched invoices would have taken ten minutes, and the clerk could not have produced them.\n\nIt is worse when somebody has something to hide. The person who benefits from a weak control is often the one who is asked about it, and that person will give the smoothest description in the building.",
           "followups": [
-            "What are the signs that a step isn't really done?",
-            "How should I phrase questions in a walkthrough?",
-            "What if there is no evidence to inspect?"
+            "What could the auditor ask for besides matched invoices?",
+            "How should an auditor react to an uneasy answer?",
+            "Would the supplier's short deliveries show up elsewhere?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.inquiry-alone.card-plain": 1,
-        "isc-reconciling-and-improving-processes.inquiry-alone.card-example": 1,
-        "isc-reconciling-and-improving-processes.inquiry-alone.card-matters": 1
+        "isc-reconciling-and-improving-processes.inquiry-alone.card-example": 2,
+        "isc-reconciling-and-improving-processes.inquiry-alone.card-matters": 2,
+        "isc-reconciling-and-improving-processes.inquiry-alone.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "03379f10570a",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.four-classifications.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You have found a difference between the manual and reality. Now ask what it *means*.\n\nPerhaps the manual is simply old, and the new way is fine: fix the manual. Perhaps people do something extra that helps nobody: stop doing it. Perhaps something could go wrong and nothing stands in its way: build a control. Or a good control exists, and people aren't doing it: get them to do it, and find out why they stopped.\n\nEach calls for a different fix, which is why sorting comes before recommending.",
+          "id": "isc-reconciling-and-improving-processes.four-classifications.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions sort almost every difference. First, does it affect a control, meaning a step that prevents or detects an error or fraud? Second, if it does, would the control as documented deal with the risk if people performed it?\n\n**No control is weakened.** Two kinds fall here:\n\n- **Documentation update.** The process changed for an acceptable reason, and the risk is still covered. Rewrite the manual, and assess and test any new control.\n- **Inefficiency.** A step costs time and protects nothing. Eliminate, combine, or automate it.\n\n**A control is weakened.** The second question separates the other two:\n\n- **Control gap.** The answer is no. No control was designed, the documented one was never put in place, or it would fail even if performed perfectly. Add or redesign a control.\n- **Deviation.** The answer is yes. The control is good, and people do not perform it as designed. Enforce it, and find out why and how often it was skipped.\n\nSo a gap is a fault in design, and a deviation is a fault in operation.\n\nTwo points cause trouble on the exam. \"The process changed\" is not enough for a documentation update, because the risk must still be covered. And one difference can be both a deviation and a gap, such as an approval given by email in a system that would have paid the invoice without it.",
           "followups": [
-            "What two questions sort the differences?",
-            "Can one difference be two kinds at once?",
-            "Which kinds are control problems?"
+            "Why does a control never put in place count as a gap?",
+            "Could an unneeded step still turn out to be a control?",
+            "What does the reconciliation table record for each difference?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.four-classifications.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.four-classifications.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s auditor compares its expense process with the written version and finds four differences.\n\n- Receipts are now photographed instead of stapled to a form, and the photo is required: **documentation update**.\n- An assistant also copies each claim into a notebook that nobody reads: **inefficiency**.\n- Nothing, on paper or in practice, checks whether the same receipt is claimed twice: **control gap**.\n- Managers are supposed to approve every claim, but three in a sample of paid claims have no approval: **deviation**.\n\nOnly the last two let money leak out. The notebook wastes time, and the photo is an improvement that the manual hasn't caught up with.",
+          "text": "Cub Co.'s auditor compares the expense process with the manual and puts the two questions to each difference.\n\n1. **Receipts are photographed instead of stapled to a form, and the system refuses a claim without a photo.** The evidence is still required, so no control is weakened: a **documentation update**. The new check is tested.\n2. **An assistant copies each claim into a notebook that nobody reads.** It protects nothing: an **inefficiency**.\n3. **Nothing, on paper or in practice, checks whether a receipt was claimed twice.** A control is needed, and none was designed: a **control gap**.\n4. **Managers must approve every claim, but 3 of 25 paid claims have no approval.** The control is good and was skipped: a **deviation**.\n\nNumbers 3 and 4 can cost Cub money today, so they come first.\n\n**Change one fact.** In item 1, the system accepts a claim without a photo. The process still changed, but receipts are no longer required. The risk of false claims is not covered, and what looked like an old manual is now a **control gap**.",
           "followups": [
-            "What would close the duplicate receipt gap?",
-            "Should the new photo rule be tested?",
-            "What should be asked about the three claims?"
+            "What control would catch a receipt claimed twice?",
+            "What should the auditor ask about the 3 claims?",
+            "Who should own the fix for the notebook?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.four-classifications.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.four-classifications.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides who has to do what. Call a missing control \"people not following procedure\", and the company sends out a stern email about a procedure that doesn't exist. Call a skipped control \"a missing control\", and it designs a new one that will be skipped as well.\n\nTreat an outdated manual as a violation, and staff are criticized for doing the job a better way. They learn to say less to auditors next time, and the real problems get harder to find. Meanwhile the hole through which money leaves stays open.",
+          "text": "Each label sends a different person to do a different job, so a wrong label sends the wrong person.\n\nSuppose an auditor at Sloth Bear Co. finds that nobody checks whether the bank details on new suppliers are genuine. The manual never mentioned such a check. The report calls it a **deviation**.\n\n1. Management reads \"deviation\" and tells the staff to follow the procedure. There is no procedure to follow.\n2. The staff confirm that they are following the manual, which is true. The finding is closed.\n3. In June, a false supplier is set up, and $55,000 is paid to it. Expenses are overstated, and the money cannot be recovered.\n\nLabeled as a control gap, the finding would have gone to someone with the authority to design a check.\n\nThe harmless labels do damage as well when they are misused. If a sensible change is reported as a violation, the staff are blamed for improving things, and they will say less to the next auditor. If a real weakness is filed as an \"old manual\", somebody rewrites a paragraph and the way in stays open.\n\nSo settle what each difference is before writing what to do about it.",
           "followups": [
-            "Who should own each recommendation?",
-            "How is a deviation followed up?",
-            "Which kind should be fixed first?"
+            "What check would suit new suppliers' bank details?",
+            "How should several findings be ranked?",
+            "Can one difference carry two labels?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.four-classifications.card-plain": 1,
-        "isc-reconciling-and-improving-processes.four-classifications.card-example": 1,
-        "isc-reconciling-and-improving-processes.four-classifications.card-matters": 1
+        "isc-reconciling-and-improving-processes.four-classifications.card-example": 2,
+        "isc-reconciling-and-improving-processes.four-classifications.card-matters": 2,
+        "isc-reconciling-and-improving-processes.four-classifications.card-detail": 1
       }
     },
     {
@@ -147,37 +150,37 @@
       "hash": "e19c709b8169",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A house is burgled. If the door never had a lock, or had one that any key would open, that is a **gap**: the protection was missing or useless, and even the most careful owner couldn't have used it. If there was a good lock and somebody left it open, that is a **deviation**.\n\nYou wouldn't fix both in the same way. In the first case you buy a lock. In the second you ask why the door was left open and how often. One trap: a lock that appears in the building plans but was never installed counts as a gap.",
+          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Imagine that everybody followed the documented process perfectly. If the error or fraud would still get through, there is a **control gap**. If it would have been stopped, there is a **deviation**.\n\n**A control gap** comes in three forms:\n\n- No control was ever designed for the risk.\n- A control is described in the manual but was never put in place. There is nothing for anyone to perform, so nobody can be said to have failed to perform it.\n- A control exists but would not work, such as a duplicate check that looks at the supplier's name and not the invoice number.\n\n**A deviation** needs a good control that is really there. Someone skipped it, did it late, or did it in a different way from the one designed.\n\nThe second form of gap is the one to watch for on the exam. The manual says that clerks have view-only access, but the system was never set up that way. It sounds like a breach of the rules. It is a gap, because the described control does not exist.\n\nThe responses differ. A gap needs something new: a control, or a better design. A deviation needs answers first. Why was it skipped, and how often? The cause may be an absent manager with no deputy, and a reminder will not fix that.\n\nThe same pair of ideas appears in SOC reports and audits, where a gap is a deficiency in design and a deviation is a failure in operation.",
           "followups": [
-            "Why is a control that was never installed a gap?",
-            "Can one finding be both?",
-            "Which one is a design deficiency?"
+            "Can a single finding be both a gap and a deviation?",
+            "How might a compensating control affect either one?",
+            "How do I find out how often a control was skipped?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example.v3",
           "preset": "card-example",
-          "text": "At Kodiak Co., refunds over $500 need supervisor approval. Two went out unapproved while the supervisor was on leave: a **deviation**, so name a deputy. Separately, the system checks the customer's name but not the amount paid, so a $900 refund on a $90 sale passes: a **control gap**, needing a new check.",
+          "text": "At Kodiak Co., refunds over $500 need a supervisor's approval. The auditor finds three things.\n\n1. **Two refunds of $620 and $710 have no approval.** The supervisor was on leave. The control is sound and is set up, and it was not performed: a **deviation**. Kodiak names a deputy and checks the rest of the leave period.\n2. **The system compares the customer's name with the sale but not the amount.** A $900 refund on a $90 sale passes, although everyone did their job: a **control gap**. Kodiak needs a check on the amount.\n3. **The manual says that a weekly refund report goes to the controller.** The report was never built. The described control does not exist: also a **control gap**.\n\n**Change one fact.** The weekly report in item 3 was built and arrives every Monday, and the controller has not opened it since May. Now there is a sound control that is not being performed, so it becomes a **deviation**. The manual says the same thing in both cases. What changed is whether the control was there to be performed.",
           "followups": [
-            "What if the supervisor's approval was never set up at all?",
-            "How would I find out how often it was skipped?",
-            "What test shows that the new check works?"
+            "What if the supervisor's $500 limit is too high?",
+            "Who would design the check on the amount?",
+            "Why look at the rest of the leave period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters.v2",
+          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters.v3",
           "preset": "card-matters",
-          "text": "The two failures leave you in different places. With a deviation, the control probably worked for the rest of the year, and the question is how many times it didn't. With a gap, it never protected anyone, so *every* transaction in the period is exposed.\n\nAn auditor who writes \"deviation\" for a gap tests a few more items, finds that staff did as they were told, and closes the matter, while the faulty control goes on passing errors. The company believes that it has a people problem and keeps paying for a design problem.",
+          "text": "The two failures leave different amounts of damage to look for. A deviation raises the question of which transactions slipped through. A gap means that none of them were ever protected.\n\nSuppose Panda Industries' system pays an invoice twice if the second copy has a dash in its number. An auditor sees one double payment of $3,000 and calls it a **deviation** by the clerk.\n\n1. The clerk is reminded to be careful. The auditor looks at 25 more invoices, finds nothing, and closes the matter.\n2. The clerk had followed every step. The duplicate check was built to compare numbers exactly, so \"4471\" and \"44-71\" look different to it.\n3. The fault affects every invoice for the year. In all, Panda paid $64,000 twice. Expenses are overstated by that amount, and several suppliers keep quiet about it.\n4. The clerk is known as careless and leaves.\n\nCalled a gap, the finding would have led to a search of all invoices and a change to the check. Most of the money could have been claimed back.\n\nThe opposite mistake costs less but is still a waste. If a skipped control is called missing, a company may buy a new one, and that will be skipped for the same reason.",
           "followups": [
-            "How do deviations affect an auditor's testing?",
-            "Who fixes a gap, and who fixes a deviation?",
-            "Could another control make up for the gap?"
+            "How could Panda search for the other double payments?",
+            "What if a good control is skipped every single time?",
+            "Which of the two is a design deficiency in a SOC report?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -185,8 +188,9 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-plain": 1,
-        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example": 2,
-        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters": 2
+        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example": 3,
+        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters": 3,
+        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "a367468e1095",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Ask whether there was a good control to perform. Monthly bank reconciliations are sound and documented, but were skipped twice: a **deviation**. Nobody reviews credit memos, which lower what a customer owes and could hide stolen cash. No control was ever designed there, so it is a **control gap**.",
+          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The deciding fact is in the wording. The first says \"documented\", so there was a control to perform. The second says \"on paper or in practice\", so there never was one.\n\n**Bank reconciliations skipped in two months.** A monthly reconciliation compares the books with the bank's records and brings out errors and thefts of cash. It is well designed, it is in place, and it ran in ten other months. In two, nobody did it. That is a failure in operation, a **deviation**. The response is to enforce it, to find out why it was missed, and to reconcile the two months now.\n\n**No review of credit memos.** A credit memo reduces what a customer owes. Someone who pockets a customer's payment can issue one to clear the balance so that the customer never complains. The risk is real, and nothing addresses it. That is a failure in design, a **control gap**. The response is to create a control, such as approval of each credit memo by someone who does not handle cash.\n\nTwo variations would change the first answer:\n\n- If the manual described the reconciliation but nobody had ever been set up to do it, it would be a **gap**.\n- If the person doing it could also take cash and hide the theft in it, the control would fail even when performed. That would be a gap in its design.\n\nA question about frequency does not change the label. Two missed months or six, it is a deviation.",
           "followups": [
-            "What could go wrong with unreviewed credit memos?",
-            "What should be asked about the two missed months?",
-            "What if a review was documented but never set up?"
+            "What if the two months are reconciled late?",
+            "What documents should support a credit memo?",
+            "Could another control make up for the missing review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s auditor finds two more differences to sort.\n\n- The manual says that two people count the cash drawer at closing. On 4 of 20 evenings sampled, only one signature is on the sheet. The control is well designed and was not performed as designed: **deviation**.\n- Store managers can change prices in the system, and neither the manual nor practice includes a look at who changed what. Nothing addresses the risk of a friend buying at 90% off: **control gap**.\n\nThe quick test is to imagine everyone following the manual perfectly. The cash count would then be fine. The price changes would still go unseen.",
+          "text": "Bear Co.'s auditor sorts two findings about its stores by asking one question: if everyone followed the manual perfectly, would the problem be stopped?\n\n1. **Cash count.** The manual says that two people count each drawer at closing. On 4 of 20 evenings sampled, a rate of 4 ÷ 20 = 20%, only one person signed. Followed perfectly, two people would have counted. The control is good and was not performed as designed: a **deviation**. Bear asks why, and learns that one store has a single person on the late shift.\n2. **Price changes.** Store managers can change prices in the system. Neither the manual nor practice includes a review of who changed what. Followed perfectly, the manual still lets a manager sell to a friend at 90% off: a **control gap**. Bear needs a report of price changes, reviewed by someone outside the store.\n\n**Change one fact.** The manual requires that review, and head office does it every month. It was missed in March. Now there is a sound control and one lapse, so the second finding becomes a **deviation** too.",
           "followups": [
-            "How would Bear Co. close the price change gap?",
-            "Do 4 missed counts in 20 matter?",
-            "Could a sales margin report compensate for the gap?"
+            "How should Bear deal with the single-person shift?",
+            "Which past price changes should Bear look at?",
+            "What would make the price review effective?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-matters.v2",
           "preset": "card-matters",
-          "text": "Look at what each one leaves behind. Two missed reconciliations can still be done today: someone can go back, reconcile those months, and see whether anything was wrong. The unreviewed credit memos stretch back as far as the company does, and nobody knows what is in them.\n\nMix them up, and effort goes to the wrong place. The company lectures its bookkeeper about credit memos that no one ever asked anyone to review, and hires a consultant to design a bank reconciliation that it already has. The clerk who has been writing off a friend's balance carries on.",
+          "text": "The label tells the company how far back to look. Two missed reconciliations can be done today, and the question is then closed. Credit memos that nobody has ever reviewed go back to the first one the company issued.\n\nSuppose Grizzly Inc. mixes the two up.\n\n1. It calls the credit memos a deviation and sends the billing staff a reminder to \"review them as required\". Nothing was ever required, and nobody knows what to do.\n2. It calls the reconciliations a control gap and pays $15,000 for a new reconciliation procedure, almost the same as the one it has.\n3. A billing clerk has been keeping some customers' checks and clearing the balances with credit memos. Another $28,000 goes by the end of the year.\n4. Sales returns and allowances are overstated, and cash receipts are too low. No customer complains, since every statement shows a zero balance.\n\nWith the right labels, Grizzly would have spent an afternoon on two old reconciliations and put its effort into the credit memos, both those to come and those already issued.\n\nThe skipped reconciliations looked worse, because there was a rule and someone broke it. The larger loss was where there was no rule to break.",
           "followups": [
-            "How far back should credit memos be examined?",
-            "Does catching up late fix the deviation?",
-            "What would a good credit memo review look like?"
+            "How could Grizzly search its old credit memos?",
+            "Why did the bank reconciliation not reveal the theft?",
+            "Who should not be allowed to issue credit memos?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.classify-process-differences.card-plain": 2,
-        "isc-reconciling-and-improving-processes.classify-process-differences.card-example": 1,
-        "isc-reconciling-and-improving-processes.classify-process-differences.card-matters": 1
+        "isc-reconciling-and-improving-processes.classify-process-differences.card-example": 2,
+        "isc-reconciling-and-improving-processes.classify-process-differences.card-matters": 2,
+        "isc-reconciling-and-improving-processes.classify-process-differences.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "167e573d9396",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Not everything that differs from the manual is a danger. Ask whether the difference makes it easier for an error or a theft to get through.\n\nRetyping a report doesn't. It is just wasted effort: the system already prints it, and typing it again checks nothing. So it is an inefficiency, and the answer is to stop. Moving the approval from paper into the system doesn't either. The approval is still there, and it is harder to skip or forge. What is wrong is the manual, which describes a form nobody uses. So you update it.",
+          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Neither difference makes it easier for an error or a fraud to get through, so neither is a control problem. They still need different responses, because one is a fault in the process and the other is a fault in the manual.\n\n**Retyping a report.** The system already produces it. Typing it again costs time and adds a chance of typing errors, and it checks nothing. That is an **inefficiency**. The response is to eliminate the step.\n\nBefore anyone does, one thing has to be confirmed: the step is not a control in disguise. If the person who retypes the figures also compares them with another record and follows up on differences, that comparison is a control and has to be kept in some form.\n\n**Approval moved from paper to the system.** The approval is still there, and it is stronger, since the system records who approved and when and can refuse to go on without it. The process changed for an acceptable reason, and the risk is covered. That is a **documentation update**. The response is to rewrite the manual and to test the new approval, because nobody has assessed it yet.\n\nThe trap is in the second one. A change counts as an update only if the risk is **still covered**. \"We went paperless\" describes a change, but it does not show that anyone still approves.\n\nBoth are recorded in the reconciliation table, even though neither is a weakness.",
           "followups": [
-            "Could retyping ever count as a control?",
-            "Must the new system approval be tested?",
-            "What makes a process change acceptable?"
+            "How would I test the new approval in the system?",
+            "What if the system lets users skip the approval?",
+            "What are the other two classifications?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc.'s manual says to sign paper timesheets. Now staff badge in and supervisors approve hours in the system: a **documentation update**, after testing the new approval. A clerk also prints each approved timesheet for a file nobody opens: an **inefficiency**. If approvals had stopped, it would be a lost control, not an update.",
+          "text": "Polar Inc.'s manual says that employees sign paper timesheets, which supervisors approve. A walkthrough finds something else.\n\n1. **Employees badge in, and supervisors approve the hours in the payroll system.** Is the risk of paying for hours not worked still covered? The auditor tries to run pay for a test employee without an approval, and the system refuses. The control is there and is stronger: a **documentation update**.\n2. **A clerk prints each approved timesheet and files it.** Nobody opens the file, and the system keeps the same record. The auditor asks whether the clerk checks anything while printing. The answer is no. It is an **inefficiency**, and the printing can stop.\n\n**Change one fact.** In item 1, the system does not refuse. It pays the hours after three days, whether or not a supervisor has approved them. The manual is out of date in the same way as before, but the risk is no longer covered. It is a **control gap**, and rewriting the manual would only put the weakness on paper.",
           "followups": [
-            "How would that lost approval be classified?",
-            "What should be checked before the printing stops?",
-            "Who decides that a change was acceptable?"
+            "What would the updated manual say?",
+            "What if the clerk did compare the hours with a schedule?",
+            "How would Polar close the three-day gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-matters.v2",
           "preset": "card-matters",
-          "text": "Report everything as a weakness, and managers stop reading. Ten findings, eight of them about old wording in a manual, bury the two that let money out.\n\nThe opposite risk is calling something harmless too quickly. \"The process changed\" is a comfortable explanation, and a control can vanish inside it. If the paper approval went away and the system lets people skip the new one, labeling it a documentation update tells management that all is well, on the very day when payments started to go out unapproved.",
+          "text": "Harmless differences and dangerous ones look alike in a list. If they are not told apart, readers either worry about everything or stop worrying.\n\n**Too much alarm.** Suppose Koala Co.'s auditor reports ten \"control weaknesses\". Eight are old wording in the manual and needless copying. The two that matter are numbers 6 and 9. Managers skim the list, fix a few paragraphs, and tell the board that most items are closed. One of the open two lets staff approve their own refunds.\n\n**Too little.** Suppose instead that the auditor hears \"we approve in the system now\" and writes \"documentation update\" without looking.\n\n1. The new screen has a Skip button, and a buyer uses it whenever the manager is slow.\n2. The manual is rewritten to describe the system approval, so the process now looks sound on paper too.\n3. During the year, $90,000 of purchases go through with no approval, and $20,000 of them are for the buyer's own use.\n4. Expenses are overstated by $20,000, and next year's auditor sees a manual that matches the screens.\n\nThe second mistake is harder to put right, because the label itself says that nobody needs to look again. A few minutes spent trying the new control separates an improvement from a loss.",
           "followups": [
-            "How do I confirm that the risk is still covered?",
-            "What does an inefficiency cost a company?",
-            "Should harmless differences still be recorded?"
+            "How should a report separate minor points from weaknesses?",
+            "What evidence shows that a risk is still covered?",
+            "Who should approve a change in a process?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-plain": 1,
-        "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example": 2,
-        "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-matters": 1
+        "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example": 3,
+        "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-matters": 2,
+        "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "db5391e8ea50",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two separate things went wrong here, and each needs its own name.\n\nFirst, the manager was supposed to approve in the system and wrote \"OK\" in an email instead. The rule was good, and it wasn't followed the way it was designed. That is the deviation. Second, the system was supposed to refuse to pay without that approval, and it let the clerk push the invoice through anyway. That hole would exist even if the manager approved everything perfectly from now on. That is the gap. Fixing the habit leaves the hole, and closing the hole doesn't tell you why the manager avoids the system.",
+          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two separate things are wrong, and each would remain if only the other were fixed.\n\n**The deviation.** The control was designed to work inside the ERP system: the manager approves there, and the system records who and when. The manager replied by email instead. The approval may be real, but it was not performed as designed. The system shows the clerk's name on the release, so nobody can show or test the approval from system data.\n\n**The control gap.** The system was supposed to refuse to release the invoice without the approval. The clerk's role includes an override, so it does not refuse. That weakness has nothing to do with the manager's habits. Even if the manager approved everything properly from tomorrow, the clerk could still release an invoice that nobody had seen.\n\nTo see both, ask two questions. Was the control performed as designed? No, so there is a deviation. If everyone behaved perfectly, would the design stop an unapproved payment? No, so there is a gap.\n\nThe fixes come as a pair too. Find out why the manager uses email. If the reason is travel, approval on a phone removes it. Then take the override away from the clerk's role.\n\nOn the exam, a choice that names only one label is incomplete. Do not be drawn to \"documentation update\", either. Email approval is a change in practice, but the risk is not still covered.",
           "followups": [
-            "Why isn't an email approval good enough?",
-            "What would remove the clerk's override?",
-            "What if the clerk never used the override?"
+            "What if the clerk never once used the override?",
+            "Why can't an auditor rely on the saved emails?",
+            "What report would reveal releases without approval?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries requires a manager to approve discounts over 20% in its sales system. The auditor finds that managers approve by phone, and salespeople then click \"Continue\" on the screen themselves.\n\n- **Deviation:** the approval was designed to be recorded in the system, and it was given by phone.\n- **Control gap:** any salesperson can click \"Continue\" with no approval from anyone.\n\nPanda first tells managers to use the system. They do, and the deviation ends. A month later, a salesperson gives a friend 60% off without asking a soul, and the system allows it. Only taking the \"Continue\" option away from salespeople closes the gap.",
+          "text": "Panda Industries requires a manager to approve discounts over 20% in its sales system. The auditor finds that managers approve by phone and salespeople click \"Continue\" themselves.\n\n1. **Was the control performed as designed?** No. The approval was given outside the system and left no record: a **deviation**.\n2. **Would the design stop an unapproved discount?** No. Any salesperson can click \"Continue\": a **control gap**.\n3. **Panda fixes only the first.** Managers now approve in the system. A month later, a salesperson gives a friend 60% off a $5,000 order, a discount of $5,000 × 60% = $3,000, and asks nobody. The system allows it.\n4. **Panda fixes the second.** Only a manager's login can pass the screen. The next attempt stops.\n\n**Change one fact.** From the start, the system had refused to go on without a manager's login, and managers had been reading their passwords to salespeople over the phone. The design would now stop an unapproved discount if people followed it, so there is no gap in the screen itself. What is left is a **deviation**, and a serious one.",
           "followups": [
-            "How would I find past discounts with no approval?",
-            "What might lead managers to use the phone?",
-            "Is a warning that can be skipped a control?"
+            "How could Panda find past discounts nobody approved?",
+            "Why might managers prefer the phone?",
+            "Is a screen that anyone can pass a warning or a block?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters.v2",
+          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters.v3",
           "preset": "card-matters",
-          "text": "Name only the deviation, and the report says, \"Remind managers to approve in the system.\" The clerk's ability to release a large invoice alone stays in place, waiting for the day when someone decides to use it. No email would have to be sent at all.\n\nName only the gap, and the clerk loses that power while a traveling manager still can't approve in the system. Invoices get stuck, vendors go unpaid, and somebody asks IT to give the power back. The two halves have to be fixed together for either to last.",
+          "text": "A finding with half a label gets half a repair, and the half that is left can undo the other.\n\n**Only the deviation is reported.** Suppose Grizzly Inc. reminds its manager to approve invoices over $10,000 in the system. The manager does. The clerk still has the override.\n\n1. In August, the clerk enters an invoice for $18,000 from a company that a relative owns.\n2. The clerk releases it with the override. No email is needed, because nobody is asked.\n3. Expenses are overstated by $18,000. The report from the spring says that the approval problem was solved.\n\n**Only the gap is reported.** Grizzly takes the override away. The manager still travels three weeks a month and cannot approve from the road.\n\n1. Invoices wait. Suppliers are paid late, and one stops deliveries.\n2. Someone in operations asks IT to give the clerk the override back \"until things settle down\".\n3. The gap is open again, and this time by request.\n\nThe same report has to name both and explain the cause. Approval on a phone makes the right way the easy way, and removing the override makes the wrong way impossible. Each keeps the other in place.",
           "followups": [
-            "How could a traveling manager approve in the system?",
-            "Can approvals by email be tested by an auditor?",
-            "How should these be shown in the reconciliation table?"
+            "How should both parts appear in the reconciliation table?",
+            "What should happen to invoices already released this way?",
+            "Who should review the use of any remaining override?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-plain": 1,
-        "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-example": 1,
-        "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters": 2
+        "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-example": 2,
+        "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters": 3,
+        "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "8ca3eac3ba82",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Your front door won't lock tonight. Does the dog make up for it? Only if it guards against burglars (the same risk), doesn't belong to the burglar (independent), wakes at the sound of one person rather than ten (precise enough), and is really in the house (operating).\n\nA backup control has to pass all four questions. If it fails one, you don't have half a safeguard. You have none for this weakness. The third question trips people up most often: a review can be honest, regular, and independent, and still be too rough to notice the problem.",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A compensating control stands in for one that is missing or skipped, so it has to be able to do that control's job. All four conditions must hold. Failing one means that it does not compensate.\n\n1. **Same risk.** Name the risk first. If clerks can change suppliers' bank details, the risk is payments sent to the wrong account. A review of prices is a good control and has nothing to do with it.\n2. **Independent of the weakness.** The person performing it must not be able to benefit from the weakness. A clerk who reviews their own changes will not report the one they want hidden.\n3. **Precise and frequent enough.** Precise means that it can notice a problem of the size that the missing control would have stopped. Frequent means that it runs soon enough to matter. A yearly check of bank details could be months too late.\n4. **Actually operates.** A review that is written in the manual and not done protects nobody. It has to be tested like any other control that the reviewer relies on.\n\nMany questions turn on the third. The review in the question is honest, regular, and done by the right person, and it looks at totals. A small false bill does not show in a total.\n\nEven when all four hold, the original weakness is still reported and fixed. What changes is how much risk remains in the meantime.",
           "followups": [
-            "Which condition does self-review fail?",
-            "How precise is precise enough?",
-            "Must the backup control be tested as well?"
+            "What would compensate for clerks changing bank details?",
+            "Why are many compensating controls detective?",
+            "How would an auditor test that the review operates?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example.v3",
           "preset": "card-example",
-          "text": "At Bear Co., one clerk receives and records customer checks and could keep one. The clerk's own daily review is not independent. The controller's yearly look at total sales is too broad. Someone outside the department mailing monthly statements to customers and handling replies **compensates**: same risk, independent, frequent and detailed, and actually performed.",
+          "text": "At Bear Co., one clerk opens customers' checks and also records them, and could keep a check and hide it. Three controls are offered as compensation. Try each against the conditions.\n\n1. **The clerk's own daily review of receipts.** The risk is the same, but the reviewer is the person who could steal. It fails on **independence**.\n2. **The controller's yearly look at total sales.** The controller is independent. One missing $2,000 check does not show in a year's total. It fails on **precision and frequency**.\n3. **Monthly statements to customers, mailed by someone outside the department, who also handles the replies.** A customer whose payment was not recorded will object within weeks. It deals with the same risk, is independent, works customer by customer, and is really done. It **compensates**.\n\nBear still reports that one person has both duties.\n\n**Change one fact.** Customers' replies to the statements are passed to the clerk \"to look into\". Everything else is the same. The clerk can now explain away the very complaint that would reveal the theft, so the third control fails on **independence** and no longer compensates.",
           "followups": [
-            "Is the clerk's conflict still reported as a finding?",
-            "How quickly would the statements reveal a theft?",
-            "What would fix the weakness itself?"
+            "What would fix the weakness at Bear itself?",
+            "How would the auditor check that statements were mailed?",
+            "What if some customers never read their statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Don't worry, we'd catch it in the monthly review\" is among the most common replies to an audit finding. If nobody tests that claim against the four conditions, the weakness is waved through, and the company feels protected by something that couldn't have worked.\n\nIt matters to the auditor's opinion too. Rate a weakness as minor because of a backup that is too coarse, and investors are told that controls are sound. When the loss surfaces, the review turns out to have been done every month, by the right person, and to have been unable to see it.",
+          "text": "\"We would catch it in the monthly review\" is one of the most common answers to a finding. Unless somebody tests that claim, a weakness stays open with everyone's blessing.\n\nSuppose Kodiak Co.'s warehouse staff can write off damaged goods without approval. The operations director says that a monthly review of inventory covers it.\n\n1. The auditor accepts this, rates the finding as minor, and moves on.\n2. The review compares total inventory with last month's and asks about changes over 5%. On inventory of $2,000,000, that means changes over $100,000.\n3. Two employees write off $6,000 of good stock each month and sell it. No month comes near the limit. In a year, 12 × $6,000 = $72,000 is gone.\n4. The loss sits in the accounts as ordinary damage. Owners pay for it in lower profit and think that the warehouse is clumsy.\n\nThe review was done every month, by the right person, with care. It could not see what it was said to catch.\n\nFour questions, put to the director at the start, would have ended the claim at the third. The finding would have stayed serious, and somebody would have had to approve the write-offs.",
           "followups": [
-            "Does a compensating control remove the finding?",
-            "Are compensating controls usually preventive or detective?",
-            "What evidence shows that a review really took place?"
+            "What review of write-offs could compensate?",
+            "Does a compensating control change how a finding is rated?",
+            "What records would show the two employees' pattern?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.compensating-control-conditions.card-plain": 1,
-        "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example": 2,
-        "isc-reconciling-and-improving-processes.compensating-control-conditions.card-matters": 1
+        "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example": 3,
+        "isc-reconciling-and-improving-processes.compensating-control-conditions.card-matters": 2,
+        "isc-reconciling-and-improving-processes.compensating-control-conditions.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "ce5e98053ae2",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Your car's brakes are weak, but the handbrake works. You are safer than you would be with neither. You still have a car with bad brakes, and you still take it in for repair.\n\nA compensating control is the handbrake. It makes a disaster less likely while the real problem waits to be fixed. So the finding stays on the list, with a note that something else would probably catch an error in the meantime. What changes is how worried you are, not whether the weakness exists.",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The gap is a fact about how the process was designed, and another control elsewhere does not alter that fact. So it is recorded, and it is fixed. What the compensating control changes is the risk that remains until the fix is made.\n\n**Why not simply accept the substitute?** There are three reasons:\n\n- **It usually works later.** The missing control would have stopped the error before it happened. A compensating control is often detective, so it finds the error afterward. Money sent to the wrong account may be found within a month and still be gone.\n- **It becomes the only protection.** If it lapses for one month, nothing is left. Two layers have become one, and people may not know it.\n- **It has to keep working.** The lower risk is only as good as the evidence that the control operates. If the reviewer leaves, the conclusion no longer holds.\n\n**What the reviewer writes.** The finding, the compensating control and the evidence that it operates, the lower risk that remains, and the recommendation to fix the gap.\n\nThe same reasoning applies to a deviation. If a control was skipped, a compensating control lowers the risk that an error got through, and the deviation is still reported.\n\nAn exam question may offer two wrong answers, one at each extreme. \"No finding is needed\" ignores the gap. \"The compensating control has no effect\" ignores the lower risk. The right answer keeps both: reported, with less risk.",
           "followups": [
-            "How does it change the rating of a finding?",
-            "When can the finding finally be closed?",
-            "What if the compensating control stops working?"
+            "What conditions must the compensating control meet?",
+            "How quickly should a compensated gap be fixed?",
+            "Is a preventive control always better than a detective one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co.'s receiving clerks can edit posted quantities, a control gap. Each week, a warehouse manager who cannot edit checks every change against signed delivery slips. The auditor still reports the gap, notes the lower risk, and recommends removing the edit rights. If the manager leaves, the record shows Kodiak still needs protection.",
+          "text": "Kodiak Co.'s receiving clerks can change quantities after a receipt has been posted. A clerk could take ten items and lower the count to match.\n\n1. **The gap.** Nothing in the system stops the change. It is recorded.\n2. **The compensating control.** Each week, a warehouse manager who cannot edit receipts compares every change with the signed delivery slip.\n3. **Does it qualify?** It deals with the same risk, the manager is independent, every change is checked, a week is soon enough, and the signed reports show that it was done.\n4. **The report.** The gap is reported with a lower remaining risk, and the recommendation is to remove the clerks' right to edit.\n\n**Change one fact.** The manager was moved in September, and nobody took over the weekly check. From then on, the fourth condition fails, because the control does not operate. The gap was there all along, but the risk rises to what it would be with no protection. Because the finding had been reported, Kodiak knows that something has to be done now.",
           "followups": [
-            "What makes the manager's review strong enough?",
-            "How would the auditor test the weekly review?",
-            "Who should follow up on open findings?"
+            "How would the auditor test the weekly check?",
+            "What should happen to the changes made since September?",
+            "What role should clerks have after the fix?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the gap out of the report, and nobody fixes it. The compensating control then becomes the only thing standing between the company and a loss, although it was meant as a stopgap, and few people know how much depends on it.\n\nIt also usually works *after* the event. A review at month-end finds the redirected payment weeks after the money went out, and getting it back from a stranger's bank account is another matter. Reporting the gap keeps pressure on the cure, which is to stop the payment before it leaves.",
+          "text": "If the gap is left out because \"something else covers it\", the something else is soon forgotten.\n\nSuppose Panda Industries' payables clerks can change suppliers' bank details. A senior accountant phones each supplier whose details changed that month. The auditor mentions this to the manager and leaves the gap out of the report.\n\n1. Nobody outside the room knows that the phone calls are the only protection.\n2. In May, a new controller looks for savings and ends the calls. They look like a courtesy.\n3. In July, a clerk replaces a supplier's bank account with their own. $83,000 is paid to it before the supplier asks where its money is.\n4. The cash is gone, and Panda still owes the supplier $83,000.\n\nA written finding would have said two things: this access should be removed, and until then the calls must continue. The controller would have read it before cutting them.\n\nEven while the calls were being made, they came after the change. A payment run in the same week could have gone to the wrong account first. The substitute limits the harm, and only the fix prevents it.",
           "followups": [
-            "Why are most compensating controls detective?",
-            "How should the finding be worded?",
-            "What if fixing the gap costs too much?"
+            "What would the permanent fix look like at Panda?",
+            "How should a report describe a compensated gap?",
+            "What if removing the access is too costly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.compensating-control-effect.card-plain": 1,
-        "isc-reconciling-and-improving-processes.compensating-control-effect.card-example": 2,
-        "isc-reconciling-and-improving-processes.compensating-control-effect.card-matters": 1
+        "isc-reconciling-and-improving-processes.compensating-control-effect.card-example": 3,
+        "isc-reconciling-and-improving-processes.compensating-control-effect.card-matters": 2,
+        "isc-reconciling-and-improving-processes.compensating-control-effect.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "4807d865a0d8",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.three-way-match.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Before paying a restaurant bill, you check three things without thinking: what you ordered, what came to the table, and what the bill says. If the bill lists a dessert that you never had, you don't pay for it.\n\nA company does the same with paper. The purchase order says what it asked for and at what price. The receiving record says what arrived. The invoice says what the vendor wants. When all three agree, it pays. If any one is missing or different, someone finds out why first.",
+          "id": "isc-reconciling-and-improving-processes.three-way-match.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each document comes from a different party and answers a different question. Only together do they show that a bill is owed.\n\n- **Purchase order (Purchasing).** Did we order this, and at what price?\n- **Receiving record (Receiving).** Did it arrive, and how many?\n- **Invoice (the vendor).** What are we being asked to pay?\n\n**What each comparison catches.** The invoice against the order brings out a wrong price or goods that nobody ordered. The invoice against the receipt brings out goods billed and not delivered. Leave out either one, and a type of error gets through.\n\n**Why it also resists fraud.** The records are kept by different departments. A payables clerk who invents an invoice would also need an order from Purchasing and a receipt from Receiving. That works only if the duties are really separate. If the clerk can enter receipts too, the match can be made to agree.\n\n**Timing and tolerance.** The match takes place before payment, so it is preventive. Companies usually allow small differences, such as 2%, and send larger ones back to the buyer to be resolved.\n\n**What it does not do.** It does not show that the goods were needed, that the agreed price was a good one, or that the same invoice has not been paid before. Those need other controls, such as approval of the order and a check for duplicates.\n\nAn ERP system can run the match on every invoice, which leaves people to work only the exceptions.",
           "followups": [
-            "Why isn't matching two documents enough?",
-            "What tolerance do companies usually allow?",
-            "Who resolves a mismatch?"
+            "What if small invoices are left unmatched?",
+            "How is a match in the ERP tested?",
+            "Who resolves an invoice that does not match?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.three-way-match.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.three-way-match.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. ordered 200 lamps at $30. Receiving recorded 180. The vendor's invoice is for 200 at $32, or $6,400.\n\nThe match finds two problems:\n\n- **Quantity:** 200 billed, 180 received.\n- **Price:** $32 billed, $30 agreed.\n\nWhat Grizzly owes for the goods it has is 180 × $30 = $5,400, so paying the invoice as it stands would cost it $6,400 - $5,400 = **$1,000** too much. Compare the invoice with the order alone, and the missing 20 lamps go unnoticed. Compare it with the receipt alone, and the wrong price does.",
+          "text": "Grizzly Inc. ordered 200 lamps at $30. Receiving recorded 180. The vendor's invoice is for 200 at $32, a total of 200 × $32 = $6,400.\n\n1. **Invoice against receipt.** 200 billed, 180 received. Grizzly is being charged for 20 lamps it does not have: 20 × $32 = $640.\n2. **Invoice against order.** $32 billed, $30 agreed. On the 180 lamps it does have, the overcharge is 180 × $2 = $360.\n3. **What is owed now.** 180 × $30 = $5,400.\n4. **The difference.** $6,400 - $5,400 = $1,000, which agrees with $640 + $360.\n\nThe clerk holds the invoice and sends both differences to the buyer.\n\n**Change one fact.** The clerk compares the invoice only with the purchase order. The quantities agree, 200 and 200, so the missing lamps are not noticed. The clerk corrects the price and pays 200 × $30 = $6,000. Grizzly has still paid $600 for 20 lamps that never came, and nothing in the file suggests a problem.",
           "followups": [
-            "What happens to the 20 missing lamps?",
-            "Would an ERP system flag both differences?",
-            "What if there were no purchase order at all?"
+            "What if the other 20 lamps arrive next week?",
+            "Would a 2% tolerance have let the price through?",
+            "How would an ERP system handle this invoice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.three-way-match.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.three-way-match.card-matters.v2",
           "preset": "card-matters",
-          "text": "A vendor's invoice is only a claim. Anyone can print one, and companies receive plenty for goods never ordered, sent in the hope that a busy clerk will pay. The match makes the claim prove itself against records kept by two other departments.\n\nSkip it, and nobody outside the company will point out the error, because the only party who knows is the one being overpaid. It also protects against a dishonest insider: a clerk who invents a vendor's invoice would also need a purchase order and a receipt, which other people control.",
+          "text": "An invoice proves only that somebody wants to be paid. The match makes the company check that claim against its own records before the money leaves, when saying no is still easy.\n\nSuppose Cub Co. pays invoices on sight to keep its suppliers happy.\n\n1. A supplier starts billing for full loads and delivering nine tenths. Receiving records the true quantities each time, but nobody compares them with the invoices.\n2. Cub is billed $500,000 over the year and receives goods worth $450,000. It has paid $50,000 for nothing.\n3. Purchases are overstated by $50,000. The shortage appears at the year-end count, and management blames theft in the warehouse.\n4. The supplier will not point out the error, since it is the one that gains.\n\nThe evidence was in Cub's own system all year. The receiving record said 90 and the invoice said 100, in two files that nobody put side by side.\n\nHonest mistakes work the same way. A vendor's typing error that favors the customer usually gets a phone call. One that favors the vendor stays quiet until someone at the customer looks.",
           "followups": [
-            "What does the match not catch?",
-            "Can the match be automated?",
-            "What happens to invoices for services?"
+            "Can Cub recover the money it overpaid?",
+            "How would you find such cases in last year's data?",
+            "What controls cover services, which have no receipt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.three-way-match.card-plain": 1,
-        "isc-reconciling-and-improving-processes.three-way-match.card-example": 1,
-        "isc-reconciling-and-improving-processes.three-way-match.card-matters": 1
+        "isc-reconciling-and-improving-processes.three-way-match.card-example": 2,
+        "isc-reconciling-and-improving-processes.three-way-match.card-matters": 2,
+        "isc-reconciling-and-improving-processes.three-way-match.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "610f874eed6d",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The budget review looks at a department's spending from a great height. Suppose a department spends $400,000 in a quarter against a budget of $405,000. All seems well. A false bill for $900 is in there somewhere, but it changes the total by almost nothing, and nobody up there can see it.\n\nThe match looks at each bill up close. To stand in for it, a backup would have to be able to notice *one bad bill*. A review of quarterly totals can't, however carefully it is done.",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The match looks at one invoice at a time. The budget review looks at a department's spending for three months. A substitute has to be able to see what the missing control would have seen, and here it cannot.\n\nGo through the four conditions:\n\n1. **Same risk?** Only loosely. Both concern spending, but a budget review asks whether the total is reasonable. It does not ask whether goods arrived.\n2. **Independent?** Possibly, if the reviewer is outside payables. In that case, this condition is met.\n3. **Precise and frequent enough?** No. A department may spend hundreds of thousands of dollars in a quarter, and $900 is far smaller than the ordinary ups and downs. The review also comes up to three months later, when the money is long gone.\n4. **Does it operate?** Perhaps it does, every quarter, with care. That does not help, because a careful look at the wrong level of detail still sees nothing.\n\nOne failure is enough. The review does not compensate, however well it is performed.\n\n**What could.** A check that works on single invoices, such as a weekly comparison of paid invoices with receiving records by someone outside payables.\n\nA budget review is still useful. It can bring out a large overspend or spending in the wrong department. The exam's trap is to treat a control that is good at one thing as good for another. Ask how large the problem would have to be before this review noticed it.",
           "followups": [
-            "Which other conditions does the budget review meet?",
-            "What kind of review could compensate?",
-            "What would a budget review catch?"
+            "Would a monthly review by invoice compensate?",
+            "Is the missing match still reported if something compensates?",
+            "What size of problem can a budget review catch?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example.v3",
           "preset": "card-example",
-          "text": "Cub Co. stopped matching invoices. A quarterly budget review asks about differences over 5%. On Maintenance's $300,000 budget, anything under $15,000 passes, so twelve false $900 bills ($10,800) slip through. A weekly, independent check of every paid invoice against receiving records works on single bills, so it **could compensate**.",
+          "text": "Cub Co. stopped matching invoices to receipts. Two reviews are offered as compensation.\n\n1. **Quarterly budget review.** The controller asks about differences of more than 5%. Maintenance has a budget of $300,000, so the line is $300,000 × 5% = $15,000.\n2. **Try a bad case.** Twelve invoices of $900 for parts that never came add 12 × $900 = $10,800 in the quarter. That is under $15,000, so nobody asks. The review **does not compensate**.\n3. **Weekly check of paid invoices.** Someone outside payables compares each paid invoice with its receiving record. The first $900 bill has no receipt and is questioned within a week. This one **could compensate**, if it is really done.\n\n**Change one fact.** The controller lowers the line to 1%, or $3,000. All twelve bills together would now be noticed. A thief who sends three a quarter, $2,700 in all, would not be. A finer threshold helps a little, but the review still looks at totals, and it still cannot tell whether any one delivery took place.",
           "followups": [
-            "Is review 2 better than restoring the match?",
-            "Would a lower threshold rescue review 1?",
-            "Is the missing match still a finding?"
+            "Why might a real price rise hide the false bills?",
+            "Should Cub just bring back the match?",
+            "Who at Cub should do the weekly check?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-matters.v2",
           "preset": "card-matters",
-          "text": "Fraud is usually kept small on purpose. Someone who bills for goods that never arrive picks amounts that no summary will show, and repeats them. A company that relies on the budget review learns only that spending was \"in line\", which is exactly what the thief arranged.\n\nThere is a slower harm too. If false bills run all year, next year's budget is built on them. The theft becomes part of the normal figure, and the review then confirms every quarter that all is as expected.",
+          "text": "People who steal through invoices keep the amounts small because they know what is reviewed. A control that sees only totals tells them how much they can take.\n\nSuppose Koala Co. drops its match to save time and tells its auditor that the budget review covers the risk. The auditor agrees.\n\n1. A maintenance buyer has a friend send bills for work that was never done, at $900 or less, about three a week.\n2. Over a year, 150 bills of $900 come to 150 × $900 = $135,000. Repairs expense is overstated by that amount.\n3. Spread over four quarters and several departments, the bills stay inside every threshold. Each review ends with \"in line with budget\".\n4. Next year's budget is based on this year's spending, so the false bills are now expected. A quarter without them would look like good management.\n\nThe board has been told that four reviews a year were done and found nothing. That is true, and it is the reason nobody looked any further.\n\nIf the auditor had said that the review was not precise enough, Koala would have had to match its invoices or check them one by one. The first $900 bill would have had no receipt behind it.",
           "followups": [
-            "How small a problem must a review detect?",
-            "What data test could find bills without receipts?",
-            "Who should perform a compensating review?"
+            "What data test would find bills with no receipt?",
+            "How would the auditor explain \"not precise enough\"?",
+            "How can work done, rather than goods, be confirmed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.compensating-control-scenario.card-plain": 1,
-        "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example": 2,
-        "isc-reconciling-and-improving-processes.compensating-control-scenario.card-matters": 1
+        "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example": 3,
+        "isc-reconciling-and-improving-processes.compensating-control-scenario.card-matters": 2,
+        "isc-reconciling-and-improving-processes.compensating-control-scenario.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "a72dd0c9cbe8",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.walkthrough-limits.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You visit a shop once and find it open. You now know that it exists, that it has a door and a clerk, and that it *can* be open. You don't know whether it opened every day last year.\n\nOne approved invoice tells you the same kind of thing about a control. It was designed sensibly, and it is really in place. Whether it worked in March, when the manager was away, is another question, and you answer it by looking at many items from across the year. If a computer performs the control, you check the program and whether anyone could have changed it.",
+          "id": "isc-reconciling-and-improving-processes.walkthrough-limits.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One example can show that a thing exists. It cannot show that the thing happened every time. The approval you saw supports two conclusions:\n\n- **Design.** If this control works, it would stop an unapproved payment.\n- **Implementation.** It is really in use, not only described in the manual.\n\nThe third conclusion, **operating effectiveness throughout the period**, needs evidence from the period. How to get it depends on who performs the control.\n\n**A person.** People have busy days, holidays, and replacements. So you test a sample spread over the whole period. Polar Inc. handles 18,000 invoices a year, and one correct match in November says nothing about the other 17,999.\n\n**A computer.** A program treats every item the same way until somebody changes it. So you test the control itself, including its settings, and then the IT general controls that keep it from changing, such as change management and access. If those worked all year, the program you tested is the program that ran all year.\n\nThe rule is not the same in both directions. A walkthrough that finds a **good** example does not prove that the control always worked. One that finds a **failure** does prove that it failed at least once. The next question is how often.\n\nOn the exam, watch the verbs. \"Was designed and implemented\" is supported by a walkthrough. \"Operated effectively\" is not.",
           "followups": [
-            "What if the one item I trace fails?",
-            "How is an automated control tested over a period?",
-            "What does \"implemented\" mean here?"
+            "What makes a sample cover the whole period?",
+            "Which IT general controls matter most here?",
+            "How does process mining extend a walkthrough?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.walkthrough-limits.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.walkthrough-limits.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. requires a second person to approve every bank transfer. In October, the auditor follows one transfer of $18,000 and sees both approvals.\n\nWhat the auditor can write: the control is **well designed and in place**.\n\nWhat the auditor can't write yet: the control **worked throughout the year**. So the auditor takes 40 transfers spread over all twelve months. Thirty-seven have two approvals. Three, all in July, have only one, because the second approver was on vacation and the second step had been switched off.\n\nThe walkthrough was not wrong. It answered a question about one transfer in October, and July was never in it.",
+          "text": "Koala Co. requires a second person to approve every bank transfer. In October, the auditor follows one transfer of $18,000 and sees both approvals.\n\n1. **What this supports.** The control is suitably designed, and it has been implemented.\n2. **What it does not.** That it worked all year. The auditor has seen one transfer in one month.\n3. **More evidence.** The auditor takes 40 transfers from all twelve months. 37 have two approvals. 3 have one, a rate of 3 ÷ 40 = 7.5%, and all are from July.\n4. **The cause.** The second approver was on vacation, and someone had switched the second step off.\n\nThe walkthrough was right about October. It could not have told anyone about July.\n\n**Change one fact.** The single transfer the auditor follows happens to be one from July, with only one approval. The walkthrough now proves something at once: the control failed at least once. It still does not say how often, so the auditor still needs the sample. The purpose has changed from confirming that the control worked to finding out how badly it failed.",
           "followups": [
-            "How would the three July items be classified?",
-            "Would process mining have found them?",
-            "Why spread the sample over all months?"
+            "Who had the access to switch the step off?",
+            "Do 3 failures in 40 mean that the control is ineffective?",
+            "What should Koala do when an approver is away?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.walkthrough-limits.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.walkthrough-limits.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who relies on a control does less checking elsewhere. If that reliance rests on a single good example, a control that failed for months goes unnoticed, and so do the wrong payments that slipped through.\n\nThe people who read the report carry the loss. A customer trusts a provider's statement that access is reviewed \"throughout the period\", when in truth one review was looked at. \"It worked when we saw it\" and \"it worked all year\" sound alike to a reader. The second takes far more evidence, and nobody should be told it on the strength of the first.",
+          "text": "\"It worked when we saw it\" and \"it worked all year\" sound almost the same to someone reading a report. The second is the one that people rely on.\n\nSuppose Bear Co.'s auditor traces one purchase, finds a proper approval, and writes that approvals \"operated effectively during the year\".\n\n1. Based on that sentence, the auditor cuts back its testing of payments.\n2. From February to April, the approval step had been off after a system update. During that time, a buyer ordered $47,000 of equipment for a private business.\n3. Equipment is overstated by $47,000. The payments were never looked at, because the control was said to have worked.\n4. The bank lends against those assets. When Bear cannot repay, the equipment is not there.\n\nThe walkthrough was done well. The harm came from asking it a question that it could not answer.\n\nThere is a cost in the other direction too. A team that treats a walkthrough as worthless, because it proves so little, may go straight to a large sample. It can then spend weeks testing a control that would not stop the problem even when performed. Seeing one item first shows whether the control is worth testing at all.",
           "followups": [
-            "How many items does a sample need?",
-            "What does finding one failure already prove?",
-            "Can a walkthrough support an automated control on its own?"
+            "What should the auditor have written about approvals?",
+            "How would a system update switch off a control?",
+            "When is a walkthrough enough by itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.walkthrough-limits.card-plain": 1,
-        "isc-reconciling-and-improving-processes.walkthrough-limits.card-example": 1,
-        "isc-reconciling-and-improving-processes.walkthrough-limits.card-matters": 1
+        "isc-reconciling-and-improving-processes.walkthrough-limits.card-example": 2,
+        "isc-reconciling-and-improving-processes.walkthrough-limits.card-matters": 2,
+        "isc-reconciling-and-improving-processes.walkthrough-limits.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "9ab8b1fdb7b7",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Software wants to retell the story of each invoice from the traces it left in the system. For any story you need to know *who it is about*, *what happened*, and *when*.\n\nThe case ID says which invoice this line belongs to, so that its events can be gathered together. The activity says what was done. The timestamp puts the events in order. Take one away, and the story falls apart: without the ID you have a pile of events that could belong to anyone, and without the time you can't tell whether the approval came before the payment or after it.",
+          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Process mining rebuilds each transaction's history from single lines in a log. To do that, the software has to know which history a line belongs to, what happened, and in what order.\n\n- **Case ID.** It ties the event to one transaction. An ERP system records thousands of approvals in a month, and the invoice number says which invoice each one was for. Without it, there are only loose events.\n- **Activity.** It names the step: recorded, matched, approved, paid. Without it, you know that something happened to the invoice but not what.\n- **Timestamp.** It puts the steps in order and shows the waits between them. Without it, you cannot tell whether approval came before payment, or where time is lost.\n\n**The user ID** is not one of the three, but most logs carry it, and auditors want it. The first three show that an invoice was approved after it was entered. Only the user ID shows that the same person did both.\n\nThe exam may offer other fields, such as the dollar amount, the vendor's name, or the department. They are useful for sorting the results, but the software does not need them to rebuild the process.\n\nQuality matters as well as presence. If the system records only the date, two steps on the same day cannot be put in order. If five people share a login, the user ID does not name anyone. And no field can help with a step that the system never recorded.",
           "followups": [
-            "What does the user ID add?",
-            "Where do event logs come from?",
-            "What if two events carry the same time?"
+            "What does the software do with these fields?",
+            "Which steps never reach an event log?",
+            "How would a missing case ID distort the map?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-example.v3",
           "preset": "card-example",
-          "text": "| Invoice | Activity | Time |\n|---|---|---|\n| 801 | Recorded | May 3, 9:10 |\n| 801 | Paid | May 4, 14:00 |\n| 801 | Approved | May 6, 10:05 |\n\nGrouping by the case ID (invoice 801) and sorting by timestamp shows the activities in order: it was **paid before it was approved**: approval came two days after the money left.",
+          "text": "Three lines come from Grizzly Inc.'s event log, mixed in with thousands of others.\n\n| Invoice | Activity | Time | User |\n|---|---|---|---|\n| 801 | Approved | May 6, 10:05 | Dana |\n| 801 | Recorded | May 3, 9:10 | Lee |\n| 801 | Paid | May 4, 14:00 | Lee |\n\n1. **Case ID.** The number 801 pulls these three lines out of the pile.\n2. **Timestamp.** Sorted by time, they read: recorded, paid, approved.\n3. **Activity.** The names show what is wrong with that order. Payment came first, and the approval came about two days later.\n4. **User ID.** Lee recorded the invoice and also paid it, which is a second matter to look into.\n\n**Change one fact.** The payment and the approval both happened on May 4, and the system records only the date. The payment may have gone out at 14:00 and the approval may have been added at 16:30, but the log shows \"May 4\" twice. The software cannot tell which came first, and invoice 801 may be listed as normal.",
           "followups": [
             "Which check would list invoice 801 automatically?",
-            "What would the log miss about invoice 801?",
-            "What could the user column reveal?"
+            "How should the auditor follow up with Lee?",
+            "What if the approval had been given by email?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-matters.v2",
+          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-matters.v3",
           "preset": "card-matters",
-          "text": "Missing or sloppy fields don't stop the software. It draws a map anyway, and the map is wrong. If the system records only the *date*, an approval and a payment on the same day can't be put in order, so a payment that went out first may look proper.\n\nA shared login does similar harm: the log names one user for the work of five people, and a clerk who approved their own entry can't be picked out. Companies often discover this when they need the log to investigate a loss, which is too late to start recording properly.",
+          "text": "Poor fields do not stop the software. It draws a map anyway, and the map looks just as convincing as a true one.\n\nSuppose Panda Industries mines a year of invoices to see whether any were paid without approval. Two weaknesses in its log go unnoticed.\n\n1. **Dates without times.** 340 invoices were approved and paid on the same day. The software lists approval first in each case. In 60 of them, the payment had really gone first.\n2. **A shared login.** Four clerks sign in as \"AP1\". Several approved invoices that they had entered themselves. The log shows one user doing the work of four, so nobody can be identified.\n3. The report says that approval always came before payment. Management relies on it and stops the monthly spot checks.\n4. In the fall, a clerk enters and approves $41,000 of false invoices as \"AP1\". When it comes out, the log cannot show which of the four it was.\n\nThe time to look at the fields is before the mining starts. Pick a few invoices, trace them in the system, and see whether the log tells the same story in the same order. It is also a reason to give each person a login long before anyone needs to investigate.",
           "followups": [
-            "How can I tell whether a log is complete?",
-            "What does process mining miss?",
-            "What is conformance checking?"
+            "How can times be added to a log like Panda's?",
+            "What tells you that a log is missing events?",
+            "Why do shared logins weaken other controls too?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.event-log-fields.card-plain": 1,
-        "isc-reconciling-and-improving-processes.event-log-fields.card-example": 2,
-        "isc-reconciling-and-improving-processes.event-log-fields.card-matters": 2
+        "isc-reconciling-and-improving-processes.event-log-fields.card-example": 3,
+        "isc-reconciling-and-improving-processes.event-log-fields.card-matters": 3,
+        "isc-reconciling-and-improving-processes.event-log-fields.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "453798687fb1",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine tracking where people walk in a park. **Discovery** means looking at the worn grass: here are the paths that people really take, this many on each, and here is where they stop and wait. You need no map of the official paths for that.\n\n**Conformance checking** starts with the official map and lists everyone who left the path. So one asks, \"What do people do?\" and the other asks, \"Who didn't do what they were supposed to?\" The first gives you a picture, and the second gives you a list of cases to look into.",
+          "id": "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both read the same event log. They differ in what they compare it with.\n\n**Discovery compares it with nothing.** The software takes the case ID, the activity, and the timestamp of every event and draws the process as it really ran. You get a map: every path, how many cases took each, and how long they waited between steps. No manual is needed. It is the tool for learning how work flows, finding bottlenecks, and bringing old documentation up to date.\n\n**Conformance checking compares it with the documented process.** The software goes through the cases one by one and lists each one that departed from the rules. Examples are an invoice paid without a match, a payment released before approval, or an invoice approved by the person who entered it. You get names and numbers to follow up. It is the tool for asking whether a control was bypassed, and how often.\n\nTo choose on the exam, ask what the person wants. \"Where does the time go?\" calls for discovery. \"Which payments broke the rule?\" calls for conformance checking.\n\nTwo cautions apply to the list of departures. Not each one is a violation, since the documentation may be out of date. And a process with no departures is not necessarily a safe one, because the documentation itself may lack a control. Conformance shows agreement with the document, and somebody still has to judge the document.",
           "followups": [
-            "Which one do I need the documented process for?",
-            "Which one helps find bottlenecks?",
-            "Is every departure on the list a problem?"
+            "What data does process mining need?",
+            "How would departures from the manual be classified?",
+            "What kinds of work do both methods miss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries runs both on a year of 10,000 purchase invoices.\n\n**Discovery** draws the map: 8,700 went from recording to matching to approval to payment, 1,100 went through matching twice, and 200 skipped it. It also shows that invoices wait six days, on average, for approval.\n\n**Conformance checking** compares each one with the documented process, in which every invoice is matched once before approval. It names the 200 that skipped the match, with the invoice number and the user for each.\n\nThe process owner takes the map and works on the six-day wait. The auditor takes the list and starts asking about the 200.",
+          "text": "Panda Industries runs both on a year of 10,000 purchase invoices. The documented process is recorded, matched once, approved, and paid.\n\n1. **Discovery** draws the map. 8,700 invoices followed that path, 1,100 were matched twice, and 200 were never matched. Together, 8,700 + 1,100 + 200 = 10,000. Invoices waited six days, on average, for approval.\n2. **Conformance checking** lists the departures: 1,100 + 200 = 1,300 invoices, each with its number and its users.\n3. **Two people, two uses.** The process owner takes the map and works on the six-day wait. The auditor takes the list and starts with the 200, where a control was skipped.\n\nThe 1,100 may be harmless. A second match is what happens when a first one fails and is then corrected.\n\n**Change one fact.** The manual was never updated after Panda exempted utility bills from matching, and 190 of the 200 are utility bills. The list is the same, but most of it now points to an old manual. The auditor still has 10 invoices to explain, and has to ask whether the exemption leaves a risk uncovered.",
           "followups": [
-            "What might explain the 1,100 matched twice?",
-            "How should the auditor follow up on the 200?",
-            "Would a walkthrough have found the skipped matches?"
+            "Who should have approved the exemption for utility bills?",
+            "How could Panda shorten the six-day wait?",
+            "What might explain the last 10 invoices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Confuse the two, and you come back with the wrong thing. A manager who wants a faster process gets a list of rule-breakers, and still doesn't know where the time goes. An auditor who wants the invoices paid without approval gets a handsome map and no names.\n\nThere is a trap in conformance checking as well: it measures against the *documented* process. If the manual is out of date, honest work is reported as thousands of violations, and if the manual itself lacks a control, a dangerous process passes with a perfect score.",
+          "text": "Asking for the wrong one brings an answer to a question that nobody had.\n\nSuppose Sloth Bear Co. wants to know whether anyone releases payments before approval. The analyst runs discovery and presents a handsome map.\n\n1. The map shows eleven paths. The thickest runs through approval, and everyone is satisfied.\n2. A thin line at the edge stands for 45 cases out of 30,000. Nobody asks what it is. It is payments released first and approved later.\n3. Those 45 were worth $310,000. In 9 of them, the approver had been asked to sign after the money was gone and did so to avoid trouble.\n4. The practice goes on, and the 9 suppliers are never checked.\n\nConformance checking would have printed the 45 invoice numbers with the user who released each one.\n\nThe reverse mistake wastes money in a different way. A manager who wants a faster process gets a list of rule-breakers. The staff are told off for steps that were never the cause of the delay, and invoices go on waiting six days on one desk. A map would have shown that at a glance.",
           "followups": [
-            "What should be fixed before running conformance checking?",
-            "Can discovery help update the documentation?",
-            "What data do both depend on?"
+            "What should be done first with the 45 cases?",
+            "Can both be run from the same log?",
+            "What if the documentation is out of date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-plain": 1,
-        "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-example": 1,
-        "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-matters": 1
+        "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-example": 2,
+        "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-matters": 2,
+        "isc-reconciling-and-improving-processes.discovery-vs-conformance.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "eff546d9ef2a",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Process mining is like reading the entry log of a building: it covers everyone who used a badge, all year, to the minute. A walkthrough is like spending a morning in the lobby. You see only a few people, but you notice the side door that is propped open with a brick, which no badge log will ever show.\n\nSo mining tells you *how often* things happen in the system, for every transaction. The walkthrough tells you what goes on outside it, and *why* people do it that way.",
+          "id": "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Process mining is wide and shallow. A walkthrough is narrow and deep. Each is strong where the other is weak.\n\n| | Process mining | Walkthrough |\n|---|---|---|\n| Covers | Every transaction in the log | One for each path |\n| Shows | How often each path occurs, and the waits | How people do the work, and why |\n| Misses | Whatever the system does not record | How often anything happens |\n\n**Why mining misses things.** It reads the event log. An approval by email, a spreadsheet on somebody's desk, or a check done on paper leaves no event. The log shows a payment with no approval. It cannot show whether there was no approval at all or one in somebody's mailbox.\n\n**Why a walkthrough misses things.** It follows one item. It can show that a clerk sometimes releases an invoice alone, and it cannot say whether that happened twice or 500 times.\n\n**Used together.** They can go in either order. A walkthrough can suggest what to look for in the whole population. Mining can point out strange paths, and a walkthrough then finds out what people were doing.\n\nOn the exam, be wary of absolute claims. \"Process mining replaces the walkthrough\" is wrong, however large the population. So is \"process mining proves that there are no control failures\", because it speaks only of what was recorded. Look for the answer that has them complement each other.",
           "followups": [
-            "Which should I do first?",
-            "What kinds of work leave no event behind?",
-            "Can mining replace testing a sample?"
+            "What are the three fields that mining needs?",
+            "Does mining make sampling unnecessary?",
+            "Which method would find a shadow spreadsheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. looks at supplier payments in both ways.\n\nProcess mining covers all 9,000 payments and finds that 140 were released with no approval on record. It can't say why.\n\nIn the walkthrough, a clerk explains: the director travels a lot and approves by email, and the clerk then releases the payment. The emails exist for the cases that the clerk can remember.\n\nEach half needed the other. The walkthrough alone would have found the habit, but not that it had happened 140 times. The mining alone would have reported 140 unapproved payments, although some *were* approved, only outside the system. Now Bear Co. can check the 140 against the emails.",
+          "text": "Bear Co. looks at payments to suppliers in both ways.\n\n1. **Process mining** covers all 9,000 payments. It finds 140 released with no approval in the system, 140 ÷ 9,000, or about 1.6%. It cannot say why.\n2. **A walkthrough** follows one of the 140. The clerk explains that the director travels, approves by email, and leaves the clerk to release the payment. The clerk shows the email.\n3. **Together.** Bear searches the director's mailbox for all 140. It finds emails for 128. The other 140 - 128 = 12 have no approval of any kind.\n\nMining gave the number, and the walkthrough gave the reason. The 12 payments came to light only because both were done.\n\n**Change one fact.** Bear does only the walkthrough and happens to follow a payment that the director approved in the system. Everything agrees with the manual. Neither the email habit nor the 12 payments appear anywhere in the file, and nothing suggests that the auditor should look again.",
           "followups": [
-            "What about payments with no email either?",
-            "How would this habit be classified?",
-            "What fix would let the director approve on the road?"
+            "How should the 128 email approvals be classified?",
+            "What should be asked about the other 12?",
+            "What change would let the director approve while traveling?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-matters.v2",
           "preset": "card-matters",
-          "text": "Rely on mining alone, and you believe that the log is the whole truth. A clerk's private spreadsheet of \"special\" vendors never shows up, and a map with clean paths gives comfort that hasn't been earned.\n\nRely on the walkthrough alone, and you know that something happens without knowing whether it is once a year or every day. That changes the response entirely: one unapproved payment is a conversation, and hundreds are a control that doesn't work. Whoever sets the budget for fixing it needs to know which.",
+          "text": "Each method leaves a blind spot, and trouble tends to settle there.\n\n**Mining alone.** Suppose Koala Co. mines a year of purchases and finds that 99.8% followed the approved path. Management is delighted.\n\n1. The log does not show that buyers agree on orders with one supplier by phone and enter them later, after the goods have arrived.\n2. On the screen, those orders look perfect: entered, approved, received, and paid, in that order.\n3. The supplier charges 15% more than its competitors. On $400,000 of real value, that is $60,000 a year. Nobody compares prices, because the process \"works\".\n\nA morning beside a buyer would have revealed the phone calls.\n\n**A walkthrough alone.** Suppose instead that the auditor hears about the phone orders and cannot say how common they are. Management calls it \"the odd case\" and does nothing. It could be five orders a year or five hundred, and the right response is very different.\n\nPeople who put money into fixing a process need both facts: what is happening, and how much of it there is. One without the other leads to false comfort or to a finding that nobody acts on.",
           "followups": [
-            "What does mining need from the system?",
-            "How do I look for work done outside the system?",
-            "Which method shows waiting times?"
+            "What clue in the log might hint at phone orders?",
+            "How do you look for work done outside the system?",
+            "Which method shows where invoices wait?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-plain": 1,
-        "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-example": 1,
-        "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-matters": 1
+        "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-example": 2,
+        "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-matters": 2,
+        "isc-reconciling-and-improving-processes.mining-vs-walkthrough.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "c5aa119f2d67",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.testing-an-automated-match.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A computer does the same thing every time, so you don't need to watch it a thousand times. You need to know three other things.\n\nIs it **set up right**? A match that accepts any difference up to 50% runs perfectly and protects no one. Could anyone have **changed it**? If a programmer can loosen the rule in May and tighten it in June, one good invoice in November says nothing about May. And does **somebody read the rejects**? The computer can only put a bad invoice in a queue. A person has to open it.",
+          "id": "isc-reconciling-and-improving-processes.testing-an-automated-match.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The invoice showed that the match can work. To say that it protects every payment, you need to know that it is set up properly, that nobody changed it, and that people act on what it finds.\n\n1. **Configuration.** The program does exactly what its settings say. Look at three:\n   - The tolerance. A match that allows a 2% difference is useful, and one that allows 50% is not.\n   - The coverage. Are there vendors, amounts, or types of invoice that skip the match?\n   - The overrides. Who can push a failed invoice through?\n2. **IT general controls.** You tested the program on one day. Change management shows that nobody altered it without approval and testing during the period. Access controls show who could have. If these worked all year, the result of that one test holds for the year.\n3. **The exception queue.** The program only sets aside an invoice that does not match. A person has to find out why and decide what to do. If nobody works the queue, good suppliers go unpaid. Or someone clears it in bulk to get rid of it, and the bad invoices are paid too.\n\nWhy no large sample of matched invoices? A program does not get tired. If it handles one invoice properly and has not changed, it will handle the next one in the same way. That reasoning depends entirely on the second test.\n\nThe third test is the one that candidates forget, since it concerns a person, and the question says \"automated\".",
           "followups": [
-            "What is a sensible tolerance?",
-            "Which general controls matter most here?",
-            "Who should be allowed to override the match?"
+            "How does this differ from testing a manual match?",
+            "What if IT general controls were weak?",
+            "Who should review the overrides?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.testing-an-automated-match.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.testing-an-automated-match.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s auditor watches the system reject an invoice for 110 units when 100 were received. So far, so good. Then come the other three tests.\n\n- **Configuration:** the tolerance is 2%, as approved. But invoices marked \"urgent\" skip the match altogether, which nobody had mentioned.\n- **General controls:** one change was made to the match program this year. It has a request, a test, and an approval.\n- **Exception queue:** 312 rejected invoices are waiting, some for five months, because the clerk who handled them left.\n\nThe match itself works. The process around it doesn't: urgent invoices get around it, and the rejected ones go nowhere.",
+          "text": "Polar Inc.'s auditor watches the system reject an invoice for 110 units when 100 were received. The match works on this one. Then come the other tests.\n\n1. **Configuration.** The tolerance is 2%, as approved. But invoices marked \"urgent\" skip the match altogether. Anyone in payables can use that mark, and 95 invoices carried it this year.\n2. **IT general controls.** The program was changed once during the year. The change has a request, a test, and an approval, and programmers cannot move code into live use themselves.\n3. **Exception queue.** 312 rejected invoices are waiting, some for five months. The clerk who worked the queue left, and nobody took over.\n\nThe program is sound. The control as a whole is not, because urgent invoices go around it and rejected ones go nowhere.\n\n**Change one fact.** The one change to the program has no approval, and nobody kept a copy of the earlier version. The auditor now knows how the match works today and not how it worked before the change. The test of one invoice supports only the time since then.",
           "followups": [
-            "How would the \"urgent\" bypass be classified?",
-            "What should be done about the 312 invoices?",
-            "What if the program change had no approval?"
+            "How would the \"urgent\" mark be classified?",
+            "What should Polar do about the 312 invoices?",
+            "How could the auditor test the months before the change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.testing-an-automated-match.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.testing-an-automated-match.card-matters.v2",
           "preset": "card-matters",
-          "text": "Automation makes a control look finished. People stop watching it, so a wrong setting repeats itself in every transaction, not just on a bad day. A tolerance typed as 20% instead of 2% lets overbilling through on thousands of invoices, and each one shows a neat \"matched\".\n\nIf the auditor accepts one good example, that false comfort goes straight into the audit: less testing of payments, on the strength of a control that was never really checked. The vendors who bill a little too much are the only ones who gain.",
+          "text": "A person who makes a mistake usually makes it once. A wrong setting makes it on every invoice, and each result says \"matched\".\n\nSuppose Kodiak Co.'s tolerance was meant to be 2% and was typed as 20%. The auditor sees one invoice agree exactly and records the match as effective.\n\n1. A supplier learns that small overcharges are never questioned and starts to bill about 10% too much.\n2. On $900,000 of goods, that is $900,000 × 10% = $90,000 a year. Every invoice passes.\n3. Inventory and cost of goods sold are overstated. Purchasing thinks that prices have gone up.\n4. The auditor has cut back its testing of payments because the match is \"automated and effective\".\n\nReading one number on a settings screen would have caught it.\n\nThe queue can do harm in silence as well. If nobody works it, honest suppliers wait for months and begin to refuse orders. Somebody then finds a way to push invoices through without the match, and the control is gone while still switched on.\n\nAn automated control saves the most work, so it is worth an hour to make sure that it is doing the work people think it does.",
           "followups": [
-            "How is this different from testing a manual match?",
-            "What evidence shows that a setting didn't change?",
+            "What evidence shows when the tolerance was set?",
+            "How could Kodiak find the overcharges now?",
             "What should a report on overrides contain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.testing-an-automated-match.card-plain": 1,
-        "isc-reconciling-and-improving-processes.testing-an-automated-match.card-example": 1,
-        "isc-reconciling-and-improving-processes.testing-an-automated-match.card-matters": 1
+        "isc-reconciling-and-improving-processes.testing-an-automated-match.card-example": 2,
+        "isc-reconciling-and-improving-processes.testing-an-automated-match.card-matters": 2,
+        "isc-reconciling-and-improving-processes.testing-an-automated-match.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "94e0d383c344",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Before you buy a bigger closet, throw out the clothes you never wear. Then use the shelves you already have. Only after that go shopping.\n\nThe list follows the same good sense, roughly from the cheapest and simplest to the largest. Can the step just go? Can the software you own already do it? If not, could a bot do the typing? Could another organization do it better? And last, is it time for a new system? One caution comes with the first item: be sure that what you are throwing out isn't a safeguard.",
+          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The list runs roughly from the smallest change to the largest. Each option is considered only if the ones before it do not solve the problem, because each brings more cost and more new risk.\n\n1. **Eliminate.** A step that is gone costs nothing to run, maintain, or control. The first question is whether the step is a control. If it prevents or detects an error, it stays, or something replaces it.\n2. **Configure the system you have.** Many ERP systems can already match invoices, route approvals, and block payment. The control then sits in the main system, with its records. The change itself needs testing and approval.\n3. **RPA.** A bot works screens and files the way a person does. It suits stable, high-volume work between systems that cannot be connected directly. It breaks when a screen changes, and it repeats a flawed process faithfully.\n4. **Outsource, or use a shared-service center.** Scale can cut cost. The company stays responsible for the process and has to monitor the provider, for example through its SOC 1® Type 2 report.\n5. **Change the system.** This can remove whole categories of manual work, at the price of project and conversion risk.\n\n\"Roughly\" matters. A company whose old system is no longer supported may have to go straight to the last option.\n\nThe trap on the exam is an answer that automates a useless step. A bot that builds a report nobody reads is quick, cheap, and still a waste.",
           "followups": [
-            "How do I tell whether a step is a control?",
-            "When does a bot beat configuring the system?",
-            "What new risks does outsourcing bring?"
+            "What controls does each option need?",
+            "How do you confirm that a step is not a control?",
+            "When is a bot better than configuring the ERP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. spends 30 hours a week building a sales report for 12 managers, and someone proposes a bot.\n\n1. **Eliminate:** nine managers never open it, and it checks nothing, so it is not a control. Drop their copies.\n2. **Configure:** the ERP system can email the other three a table every Monday.\n\nNo bot is needed.",
+          "text": "Koala Co.'s staff spend 30 hours a week building a sales report for 12 managers. Someone proposes a bot to build it.\n\n1. **Eliminate.** Does anyone need it? Nine managers never open it. Is it a control? Nobody compares it with anything or follows up on differences, so it is not. Those nine copies stop.\n2. **Configure.** The other three use one table from it. The ERP system can produce that table and email it every Monday. Koala tests the new report against the old one and has the change approved.\n3. **Stop there.** The 30 hours are gone. There is no work left for a bot, a provider, or a new system.\n\nThe bot would also have saved the 30 hours. Koala would then have had to maintain it so that nine people could go on ignoring the report.\n\n**Change one fact.** While building the report, the clerk compares sales with shipments and chases orders that were shipped and not billed. That comparison is a control. The report can still go, but first the comparison has to be moved somewhere, such as an exception report in the ERP that someone reviews each week.",
           "followups": [
-            "What if the spreadsheet had caught errors?",
-            "What controls does the ERP change need?",
-            "When would a new system be the answer?"
+            "Who should agree that the report can stop?",
+            "What must Koala update after the change?",
+            "What if the ERP could not produce the table?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies like to start at the exciting end. A bot or a new system has a sponsor and a launch date, and deleting a step has neither. So money goes into speeding up work that nobody needed, and because it now runs by itself, nobody questions it again.\n\nThe opposite haste is worse. A team eager to simplify drops a \"duplicate\" check that turns out to have been the only one comparing payments with receipts. The savings show up at once, and the losses take a year to appear, by which time no one remembers that the check existed.",
+          "text": "Projects have sponsors and launch dates. Deleting a step has neither, so companies tend to start in the middle of the list.\n\n**Automating too soon.** Suppose Panda Industries pays $20,000 for a bot that copies invoices into a spreadsheet, plus $12,000 a year to run it.\n\n1. The spreadsheet repeats what the ERP already shows, and nobody uses it.\n2. The clerks save time, so the project is called a success. The question of why the spreadsheet exists is never asked again.\n3. Over three years, Panda spends $20,000 + 3 × $12,000 = $56,000. Stopping the spreadsheet would have saved the same hours for nothing.\n\n**Eliminating too fast.** Suppose Panda, now eager to simplify, drops a \"second look\" at large payments because it seems to repeat the approval.\n\n1. It was the only step that compared the bank details with the supplier's file.\n2. The time saved shows up in the first month.\n3. In the ninth month, $75,000 goes to a false account. By then, nobody remembers what the second look was for.\n\nThe order prevents the first mistake, and the check on whether a step is a control prevents the second. A company needs both.",
           "followups": [
-            "Who should confirm that a step isn't a control?",
-            "What must be updated after a step is removed?",
-            "How do I compare the costs of these options?"
+            "What documentation should change when a step is dropped?",
+            "What makes a step look useless when it is not?",
+            "How would Panda compare the cost of two options?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.order-of-improvements.card-plain": 1,
-        "isc-reconciling-and-improving-processes.order-of-improvements.card-example": 2,
-        "isc-reconciling-and-improving-processes.order-of-improvements.card-matters": 1
+        "isc-reconciling-and-improving-processes.order-of-improvements.card-example": 3,
+        "isc-reconciling-and-improving-processes.order-of-improvements.card-matters": 2,
+        "isc-reconciling-and-improving-processes.order-of-improvements.card-detail": 1
       }
     },
     {
@@ -805,37 +822,37 @@
       "hash": "527a16a3492a",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Three questions, in the order a sensible buyer asks them. How much better off am I *each year*? Take what you spend now, and subtract what you would still spend with the bot. How long until it has *paid for itself*? See how quickly those yearly savings cover the price of building it. And how far *ahead* am I after three years? Add up three years of savings, and take off that price once.\n\nThe building cost is paid a single time, so it never belongs in the yearly figure. The running cost and the fee come back every year, so they do.",
+          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each figure answers its own question, and the difference between them is how they treat the $12,500 cost of building the bot.\n\n**Annual saving: how much better off are we each year?** Count only what comes back every year: today's cost, the cost that remains, and the yearly fee. The building cost is paid once, so it stays out. The fee is easy to overlook because it is not clerk time, but it is just as real.\n\n**Payback: how long until the bot has paid for itself?** Divide the one-time cost by the annual saving. This says how long the money is at risk. It says nothing about what happens afterward, so a short payback does not mean a large gain.\n\n**Three-year net benefit: how far ahead are we in the end?** Add three years of savings and take off the one-time cost once. This is the better figure for comparing options, because it includes both the size of the saving and the price of getting it.\n\nThree cautions apply to all of them:\n\n- The saving is cash only if the work, or the cost of the staff, really goes away.\n- The figures assume that the bot works from the first day and that nothing has to be rebuilt.\n- They leave out other benefits and risks, such as discounts earned, or a control that ends up outside the main system.\n\nExam questions may give options that all pay back quickly. Payback then does not decide between them, and the net benefit and the root cause do.",
           "followups": [
-            "Why use three years?",
-            "What if the bot must be rebuilt in Year 2?",
-            "Which of the three figures matters most?"
+            "What would happen if the yearly fee doubled?",
+            "How do early-payment discounts enter the comparison?",
+            "What new controls does a bot need?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps.v1",
+          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Annual cost with the bot.** Both yearly amounts count: $8,000 + $7,000 = $15,000.\n2. **Annual saving.** Compare with today's cost: $40,000 - $15,000 = **$25,000**.\n3. **Payback.** The one-time cost is recovered out of the savings: $12,500 ÷ $25,000 = 0.5 years, and 0.5 × 12 = **6 months**.\n4. **Three-year net benefit.** Three years of savings are 3 × $25,000 = $75,000. Take off the one-time cost: $75,000 - $12,500 = **$62,500**.\n\nThe usual slip is to subtract the $12,500 from the annual saving, which gives $12,500 a year and charges the building cost three times. The other is to forget the $7,000 fee because the bot \"costs $8,000 a year\".",
+          "text": "1. **Add up the yearly cost with the bot.** Both amounts recur, so both count: $8,000 + $7,000 = $15,000.\n2. **Find the annual saving.** Compare with what matching costs today: $40,000 - $15,000 = **$25,000**.\n3. **Find the payback.** The savings have to recover the $12,500 spent at the start: $12,500 ÷ $25,000 = 0.5 years. In months, that is 0.5 × 12 = **6 months**.\n4. **Find the three-year net benefit.** Three years of savings are 3 × $25,000 = $75,000. The building cost comes off once: $75,000 - $12,500 = **$62,500**.\n\nAs a check, the bot has paid for itself halfway through the first year. The remaining 2.5 years earn 2.5 × $25,000 = $62,500, which agrees.\n\nThe most common mistake is to leave out the $7,000 fee. The saving then looks like $32,000, and the net benefit becomes 3 × $32,000 - $12,500 = $83,500. That is $21,000 too high, which is three years of fees.",
           "followups": [
-            "How would a $5,000 yearly upkeep change this?",
-            "What if savings started only after six months?",
-            "Which costs do people tend to leave out?"
+            "What if the savings started only after six months?",
+            "What if building the bot cost $25,000?",
+            "Why is the building cost left out of the annual saving?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters.v2",
+          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each figure can mislead on its own. A quick payback makes a small project look brilliant: something that repays itself in two months may still save far less over three years than one that takes six. Choose on payback alone, and the company passes up the larger saving.\n\nLeave out the yearly fee, and the annual saving looks like $32,000 ($40,000 - $8,000), not $25,000. Management approves the bot, the clerk's job goes, and the invoice for the fee arrives every January. The promised saving was never there in full.",
+          "text": "Managers use these figures to spend money and to change people's jobs. If one is wrong or is read alone, the decision goes wrong too.\n\n**Payback read alone.** Suppose Bear Co. can afford one project. The bot on the card repays in 6 months. A small change to a form costs $2,000 and saves $12,000 a year, so it repays in 2 months.\n\n1. Bear picks the form because it is faster.\n2. Over three years, the form brings 3 × $12,000 - $2,000 = $34,000. The bot would have brought $62,500.\n3. Bear gives up $62,500 - $34,000 = $28,500 for the sake of four months.\n\n**A cost left out.** Suppose Bear picks the bot instead, and the proposal does not mention the $7,000 fee.\n\n1. The budget is cut by $32,000.\n2. The real saving is $25,000, so the department is $7,000 short every year.\n3. The manager makes it up by dropping a review that nobody seems to need. A saving that was never there has now cost a control.\n\nThe arithmetic takes a minute. The care goes into asking what is missing from the list of costs, and into looking at more than one figure before choosing.",
           "followups": [
-            "Are saved hours always saved cash?",
-            "What should be weighed besides the money?",
-            "How do I compare two options with similar paybacks?"
+            "What costs are most often left out of a proposal?",
+            "When do saved hours not turn into cash?",
+            "What besides money should decide between projects?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -843,8 +860,9 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-plain": 1,
-        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps": 1,
-        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters": 2
+        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps": 2,
+        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters": 3,
+        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "16f5eea848e9",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If a pipe leaks, you can buy a robot that empties the bucket, or you can mend the pipe. The robot may well pay for itself quickly. You will still have a leak, and now you have a robot to look after too.\n\nWhen several fixes are all cheap and quick, the speed of payback stops being a guide. Ask instead which one makes the *cause* go away, and which one leaves the safeguard and its evidence inside the main system, where everyone's records are, rather than in a tool on the side.",
+          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When all of the options pay for themselves within months, payback no longer separates them. Two other questions do.\n\n**Does it remove the root cause?** A symptom is what you see, such as clerks who spend hours retyping. The cause is why it happens: the data arrives in a form that the system does not read. A bot that types faster treats the symptom. Capturing the data once treats the cause, and the retyping does not come back.\n\n**Does the control stay in the system of record?** That is the main system in which transactions are recorded, usually the ERP. A match or an approval performed there leaves its evidence beside the transaction, under the same rules on access and changes. When a tool outside does the work, the evidence sits in the tool, and somebody has to control that tool as well.\n\n**\"With the new controls the change requires\"** is the third part and is easily missed. Every option creates new risks. A configured match needs tests and control over changes. An outside provider has to be monitored. A plan without these is incomplete, however good its figures.\n\nThis does not make bots a wrong answer every time. Where two systems cannot be connected, and the work is stable and high in volume, a bot may be the best choice available. The card's point is about a bot that repeats what the ERP can already do.\n\nAn exam question may give the largest saving to one option and the shortest payback to another. Check what each does to the cause.",
           "followups": [
-            "What is a system of record?",
-            "When is a bot the right choice after all?",
-            "What new controls might the change require?"
+            "In what order should improvements be considered?",
+            "What can go wrong with a bot when a screen changes?",
+            "How would outsourcing affect who controls the process?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-example.v2",
+          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-example.v3",
           "preset": "card-example",
-          "text": "Cub Co. retypes web orders into its ERP system.\n\n- **Bot:** $6,000, saves $24,000 a year. Payback $6,000 ÷ $24,000 × 12 = 3 months.\n- **Direct link:** $12,000, saves $30,000 a year. Payback $12,000 ÷ $30,000 × 12 = 4.8 months.\n\nThe link wins: over three years it nets 3 × $30,000 - $12,000 = $78,000, against the bot's $66,000, and it ends the retyping.",
+          "text": "Cub Co.'s staff retype web orders into its ERP system. Two fixes are proposed.\n\n1. **A bot retypes the orders.** It costs $6,000 and saves $24,000 a year. Payback: $6,000 ÷ $24,000 × 12 = 3 months. Three-year net benefit: 3 × $24,000 - $6,000 = $66,000.\n2. **A direct link sends the orders into the ERP.** It costs $12,000 and saves $30,000 a year. Payback: $12,000 ÷ $30,000 × 12 = 4.8 months. Three-year net benefit: 3 × $30,000 - $12,000 = $78,000.\n3. **Payback** favors the bot by less than two months, which is not much of a reason.\n4. **The cause** is that two systems do not talk to each other. The link ends that. The bot leaves it and has to be repaired each time the web page changes.\n\nCub chooses the link and adds a daily check that the number of orders sent equals the number received.\n\n**Change one fact.** The web shop belongs to a marketplace that allows no direct link. The cause is now beyond Cub's reach. The work is stable and high in volume, so the **bot** becomes the sensible choice, with its own login and a review of its exceptions.",
           "followups": [
-            "What controls would the direct link need?",
-            "What if the ERP system couldn't be linked?",
-            "Who would have to maintain the bot?"
+            "Why does the link need a daily count?",
+            "What if both options had the same net benefit?",
+            "Who should own the bot if Cub builds one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-matters.v2",
           "preset": "card-matters",
-          "text": "A bot built around a weak process hides the weakness. The work gets done, so nobody asks why it was needed, until the day when a screen changes and orders stop, or go in wrong by the hundred before anyone looks.\n\nThere is also the question of evidence. When a control runs inside the main system, its records sit with everything else, protected by the same access rules. When it runs in a tool on somebody's desk, an auditor may find that nobody can show who approved what. The company saved a few thousand dollars and lost the ability to prove that its payments were checked.",
+          "text": "A quick fix around a weak process hides the weakness. The work gets done, so nobody asks why it was needed.\n\nSuppose Grizzly Inc. has clerks matching invoices by hand in a spreadsheet, although its ERP can do the match. A bot costs $9,000 and pays back in three months, so Grizzly buys it.\n\n1. The bot reads both systems' screens and marks each invoice as matched in the spreadsheet. The ERP itself still pays anything that is entered.\n2. In June, an update moves a column on the receiving screen. The bot reads the order quantity where it used to read the quantity received, and everything matches.\n3. For seven weeks, invoices are paid for goods that did not all arrive. Grizzly overpays $58,000, and purchases are overstated.\n4. The auditor asks for evidence of the matches. It is in a spreadsheet that anyone in the department can edit.\n\nTurning on the ERP's own match would have cost more at the start. It would have had no screens to misread, and it would have refused to pay.\n\nA payback of three months told Grizzly how fast it would get its $9,000 back. It did not say what could go wrong with the control, and that turned out to be the larger number.",
           "followups": [
-            "How do I find the root cause of a problem?",
-            "Why does payback alone mislead?",
-            "How should a bot be monitored?"
+            "What monitoring would have caught the bot's error?",
+            "How do you find the root cause of manual work?",
+            "What does the ERP's own match need in order to be relied on?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.choosing-among-options.card-plain": 1,
-        "isc-reconciling-and-improving-processes.choosing-among-options.card-example": 2,
-        "isc-reconciling-and-improving-processes.choosing-among-options.card-matters": 1
+        "isc-reconciling-and-improving-processes.choosing-among-options.card-example": 3,
+        "isc-reconciling-and-improving-processes.choosing-among-options.card-matters": 2,
+        "isc-reconciling-and-improving-processes.choosing-among-options.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "38f3aee289cb",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The vendor is offering a small reward for quick payment: pay within 10 days and keep 2% of the bill. The company never gets the reward, because its approvals take too long. It isn't short of money. It is just slow.\n\nSpeed up the approvals, and three quarters of the bills will be paid in time. Two percent sounds like nothing, but it is two percent of a lot of bills, every month, for ordinary purchases that the company was going to make anyway. That is why the change can be worth more than the clerks' time it saves.",
+          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Terms of 2/10, net 30 give the buyer a choice. It can pay the full amount within 30 days of the invoice date, or pay within 10 days and keep 2%. A company whose approvals take two weeks never really has that choice, so slow paperwork costs it 2% of its purchases.\n\nEach number in the calculation has a job:\n\n- **$200,000 × 12** turns monthly purchases into a year, since the question asks for an annual benefit.\n- **75%** is the share that would be paid in time. Some invoices will still be late because of disputes or missing receipts.\n- **2%** is the discount. It applies to the invoice amount, not to the saving in time.\n\n**When may a benefit be counted?** Two tests apply. It must follow from the change, so discounts already being taken do not count. And it must be possible to estimate it reasonably, so the 75% needs some support, such as a trial.\n\n**Count it for every option that produces it.** If a bot and a workflow change would both bring approvals under 10 days, both get the $36,000. It then does not help to choose between them, although it may show that either is worth doing.\n\nThis benefit often exceeds the saving in clerk time, which is why an exam question may include it. Unlike saved hours, it is cash without any further action: the company simply pays less for what it buys.",
           "followups": [
-            "What does 2/10, net 30 mean exactly?",
-            "Why only 75% of the invoices?",
-            "Is it always worth paying early?"
+            "Which other benefits go beyond clerk time?",
+            "What if the company already earns some discounts?",
+            "What usually makes invoice approval slow?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps.v1",
+          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Purchases for a year.** The amount given is monthly: $200,000 × 12 = $2,400,000.\n2. **The part paid in time.** Only 75% would make the 10-day deadline: $2,400,000 × 75% = $1,800,000.\n3. **The discount on that part.** At 2%: $1,800,000 × 2% = **$36,000** a year.\n\nAll of it is new, because no discounts are taken today. Had the company already been earning some, only the *increase* would count.\n\nTwo slips are common. One is stopping at a single month, $200,000 × 75% × 2% = $3,000. The other is skipping the 75% and claiming $48,000, as if every invoice would be paid in time.",
+          "text": "1. **Find a year of purchases.** The card gives a monthly amount and asks for an annual benefit: $200,000 × 12 = $2,400,000.\n2. **Take the part that will be paid in time.** Only invoices paid within 10 days earn the discount: $2,400,000 × 75% = $1,800,000.\n3. **Apply the discount.** At 2%: $1,800,000 × 2% = **$36,000** a year.\n4. **Check that all of it is new.** No discounts are taken today, so the whole amount follows from the change. If some were, only the increase would count.\n\nA quick check by the month gives the same answer. $200,000 × 75% × 2% = $3,000 a month, and 12 × $3,000 = $36,000.\n\nThe most common mistake is to skip the 75%. That gives $2,400,000 × 2% = $48,000, as if every invoice would be paid in time, and overstates the benefit by $12,000. The other is to stop at one month and answer $3,000.",
           "followups": [
-            "What if it already took discounts on 20%?",
-            "Does this benefit count for a bot as well?",
-            "How does it combine with the saving in clerk time?"
+            "What if discounts were already taken on 20% of invoices?",
+            "How would terms of 1/10, net 30 change the answer?",
+            "How does this combine with a saving in clerk time?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-matters.v2",
           "preset": "card-matters",
-          "text": "A proposal that counts only clerk hours can look too small to bother with. If the change saves $15,000 of time and costs $20,000 a year, management turns it down, and goes on losing $36,000 in discounts that never appeared on the page.\n\nStretching the other way does harm too. If the discounts are credited to the favorite option alone, although any faster approval would earn them, the comparison is rigged and the wrong option wins. And if the 75% was a guess that nobody tested, the money won't arrive, whatever the slide said.",
+          "text": "A lost discount never appears on an invoice or in a report. The company pays the full price on time, everything looks proper, and the money is gone all the same.\n\n**Leaving it out.** Suppose Kodiak Co. looks at an approval tool that costs $20,000 a year and saves $15,000 of clerk time. Its purchases are those on the card.\n\n1. On clerk time alone, the tool loses $5,000 a year, so management says no.\n2. With the discounts, the yearly result is $15,000 + $36,000 - $20,000 = $31,000 in Kodiak's favor.\n3. Kodiak goes on paying $36,000 a year more than it has to, and the reason is not written down anywhere.\n\n**Counting it unfairly.** Suppose instead that two tools would both speed up approvals. The manager who prefers the first adds $36,000 to that one alone.\n\n1. The first tool now looks $36,000 a year better than the second. In fact, the second costs less and does the same.\n2. Kodiak signs a three-year contract for the wrong one.\n\nThere is a third way to go wrong. If 75% was only a hope, the discounts will not arrive, and the budget will already have been reduced by them. A month's trial on one group of suppliers costs little and turns the hope into an estimate.",
           "followups": [
-            "What makes an estimate reasonable?",
-            "Which other benefits can be measured?",
-            "When do saved hours not turn into cash?"
+            "How could Kodiak estimate the 75% before buying?",
+            "Do late-payment fees belong in the comparison?",
+            "How would discounts affect the payback period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-plain": 1,
-        "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps": 1,
-        "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-matters": 1
+        "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps": 2,
+        "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-matters": 2,
+        "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "cbabea2a5c8d",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.blocking-vs-warning.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A locked gate and a \"Wet floor\" sign both tell you not to walk through. You can't get past the gate. You can step around the sign, and sometimes you should, because you work there and know what you are doing.\n\nA blocking control is the gate: no approval, no payment. A warning control is the sign: \"This looks like a duplicate. Continue?\" The first is stronger, but it also stops good transactions that merely look odd. The second lets them through, and the bad ones too, if people click \"yes\" out of habit.",
+          "id": "isc-reconciling-and-improving-processes.blocking-vs-warning.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is who makes the final decision. With a block, the system does. With a warning, the user does.\n\n**When to block.** Use a hard stop where there is no good reason to go on without the condition, such as releasing an invoice over $10,000 with no approval. It prevents the problem and needs less follow-up.\n\n**When to warn.** Use a soft stop where legitimate exceptions are common. A vendor may really send two invoices for the same amount on the same day. A block would hold up a good transaction, while a warning asks the user to look twice.\n\n**What a warning needs behind it.** Because the user can carry on, a warning is only as strong as the review of what people passed. It needs a log of who passed each one and when, and a regular review by someone independent. Without these, it is a message and not a control.\n\n**The disguised case.** A block that a user's own role can override is, in effect, a warning without a review. It may even be worse than an honest warning, because everyone believes that the system stops the transaction. On the exam, watch for this one. A question describes a system that \"requires\" approval and then mentions that clerks can release the invoice anyway.\n\nSo to classify a control, do not go by its message or its name. Ask what happens next. Can the person who sees the message continue alone? If so, it is a warning, whatever the manual calls it.",
           "followups": [
-            "When is a warning the better choice?",
-            "What if some users can override a block?",
-            "What makes a warning worth having?"
+            "Who should be allowed to release a blocked transaction?",
+            "What should a review of passed warnings look for?",
+            "How can too many warnings weaken a control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.blocking-vs-warning.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.blocking-vs-warning.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. sets up its purchasing screen.\n\n- **No approval recorded on an order over $10,000:** the system refuses to send it. There is no good reason to go ahead, so this is a **block**.\n- **Same vendor and amount as an order placed yesterday:** the system asks, \"Possible duplicate. Continue?\" Sometimes a branch really does need the same thing again, so this is a **warning**.\n\nWhat if both were blocks? A branch with a genuine second order would be stuck until somebody in head office released it. And if both were warnings? A buyer could send a $50,000 order with no approval, just by clicking \"Continue\".",
+          "text": "Bear Co. sets up two checks on its purchasing screen and has to choose the type for each.\n\n1. **An order over $10,000 has no approval.** Is there ever a good reason to send it anyway? Bear cannot think of one. The system refuses until the approval is recorded: a **block**.\n2. **An order has the same vendor and amount as one placed yesterday.** Is there ever a good reason? Yes, because two branches may need the same thing. The system asks, \"Possible duplicate. Continue?\" It is a **warning**, and each \"Continue\" goes into a log that the controller reads every week.\n3. **What if they were swapped?** A buyer could send a $50,000 order with no approval by clicking \"Continue\". And a branch with a real second order would wait for head office.\n\n**Change one fact.** Buyers are given an override on the first check, to use \"in emergencies\". The screen still says \"Approval required\". Now a buyer can go on alone, so the block has become a **warning**. Nobody reviews the overrides, because everyone still thinks of it as a block.",
           "followups": [
-            "What should happen after someone clicks \"Continue\"?",
-            "How could the duplicate warning be made more precise?",
-            "Who should be able to release a block?"
+            "How could Bear handle real emergencies?",
+            "What would the controller look for in the log?",
+            "How would an auditor test the first check?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.blocking-vs-warning.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.blocking-vs-warning.card-matters.v2",
           "preset": "card-matters",
-          "text": "On a screenshot in the audit file, the two look alike: a red message about a missing approval. If the reviewer doesn't ask what happens next, a message that anybody can click away gets recorded as a control that prevents unapproved payments. Then the approval is optional, and the company thinks that it is mandatory.\n\nThe error in the other direction costs customers. Block everything that looks unusual, and staff spend the day asking for releases, orders ship late, and before long someone is given an override to \"keep things moving\". The gate then stands open, and it still looks like a gate.",
+          "text": "Two screens can show the same red message, while one stops the transaction and the other does not. Whoever mistakes one for the other relies on something that is not there.\n\n**A warning taken for a block.** Suppose Sloth Bear Co.'s auditor keeps a screenshot that reads \"Manager approval missing\" and records that unapproved invoices cannot be paid.\n\n1. Below the message is a button marked \"Proceed\", which the screenshot cuts off.\n2. During the year, clerks press it 210 times, mostly because the manager is slow.\n3. One clerk uses it to pay $34,000 to a relative's company. Expenses are overstated by $34,000.\n4. Nobody was watching, because the file said that the system would not allow it.\n\n**A block where a warning belonged.** Suppose Sloth Bear then blocks everything that looks unusual, including repeat orders.\n\n1. Hundreds of good orders stop, and customers wait.\n2. To get things moving, the sales manager is given an override that also covers the approval check.\n3. The company ends up with less protection than it had before.\n\nSo the choice of type is part of designing the control. A block that gets in the way of honest work does not last long.",
           "followups": [
-            "How would an auditor test which kind it is?",
-            "Why is an overridable block risky?",
-            "How often should a warning appear?"
+            "What should the auditor have done besides keep a screenshot?",
+            "How would you review the 210 passed messages?",
+            "Why are overrides on a block risky?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.blocking-vs-warning.card-plain": 1,
-        "isc-reconciling-and-improving-processes.blocking-vs-warning.card-example": 1,
-        "isc-reconciling-and-improving-processes.blocking-vs-warning.card-matters": 1
+        "isc-reconciling-and-improving-processes.blocking-vs-warning.card-example": 2,
+        "isc-reconciling-and-improving-processes.blocking-vs-warning.card-matters": 2,
+        "isc-reconciling-and-improving-processes.blocking-vs-warning.card-detail": 1
       }
     },
     {
@@ -993,37 +1014,37 @@
       "hash": "96cd0d86674b",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A warning asks the user to be their own judge. Most people judge honestly, some click without reading, and a few click because they are up to something. The warning can't tell which.\n\nSo two things have to happen behind it. The system writes down each time somebody clicks past, with the name and the time. And someone else, who gains nothing from those clicks, reads that list regularly and asks about the odd ones. Without the list nobody *can* check. Without the reader nobody *does*. With both, people think before they click, because they know that someone will ask.",
+          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A warning leaves the decision to the very person it is meant to check. The two requirements put a second person behind that decision.\n\n**The log.** It records who passed each warning and when. A useful one also shows which transaction it was and, where the system can ask for it, the reason. Without a log, nobody can tell whether a warning was passed twice a year or twice a day. And users must not be able to edit it, or it will show only what they want it to show.\n\n**The regular review.** Someone reads the log and follows up on what looks odd: one user with far more than the others, the same vendor again and again, or warnings passed late at night. \"Regular\" means often enough that a problem can still be put right. For duplicate payments, a yearly review would be of little use.\n\n**Independent.** The reviewer must not be one of the users who passed the warnings, and should not report to them. People do not question their own clicks.\n\nThe two depend on each other. A log that nobody reads catches nothing, and a reviewer with no log has nothing to read. An exam question may describe a company that has one and ask why the control is ineffective.\n\nA block needs less of this, as long as nobody can get around it. If some users can override it, those overrides need the same log and the same review.",
           "followups": [
-            "Why must the reviewer be independent?",
-            "How often is \"regular\"?",
-            "What should the reviewer look for?"
+            "Which patterns in a log deserve a question?",
+            "When would a block be a better choice?",
+            "How does the reviewer show that the review was done?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s system warns when an invoice looks like a duplicate. In October's log, 40 warnings were passed, and 26 of them by one clerk, all for the same vendor.\n\nThe controller, who doesn't enter invoices, pulls the 26. The vendor had been paid twice for each delivery. Perhaps the clerk was careless, and perhaps not, but either way the money can now be reclaimed.\n\nTwo changes would have hidden it. If the system had kept no log, there would be nothing to read. And if the log went to the *clerk's own team* to \"confirm\", the reply would have been that all 26 were fine.",
+          "text": "Grizzly Inc.'s system warns when an invoice looks like a duplicate, and the user can continue. In October, 40 warnings were passed.\n\n1. **The log** shows each one with the user, the time, and the invoice. One clerk passed 26 of the 40, a share of 26 ÷ 40 = 65%, and all 26 were for the same vendor.\n2. **The reviewer** is the controller, who does not enter invoices. The controller pulls the 26 and compares them with the receiving records.\n3. **The finding.** Each delivery had been billed and paid twice. The clerk may have been careless, or something worse. Either way, Grizzly can claim the money back while the records are fresh.\n4. **The follow-up.** The other 14 were real second orders. The controller notes that and signs the review.\n\n**Change one fact.** The log goes to the clerk's own team, which is asked to confirm that the warnings were passed properly. The reply says that all 40 were checked and found correct. The log was complete and the review was on time. It was not independent, and the 26 double payments remain.",
           "followups": [
             "What should Grizzly do next about the clerk?",
-            "Should the warning now become a block?",
-            "How would the auditor test this review?"
+            "Should this warning now be made a block?",
+            "How would an auditor test the controller's review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters.v2",
+          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters.v3",
           "preset": "card-matters",
-          "text": "A duplicate-invoice warning that nobody follows up teaches staff that it means nothing. After a month they click \"Continue\" before the message has finished appearing, and the real duplicate gets the same half-second as the false ones.\n\nManagement, meanwhile, believes the system is catching duplicates. It is only mentioning them. Some invoices are paid twice, the evidence sits in a log that no one has opened, and when the auditor asks how the warnings are reviewed, the honest answer is that they never were. The company paid for the control and got a pop-up.",
+          "text": "A warning that nobody follows up trains people to ignore it. After a few weeks, they click \"Continue\" before they have read the message, and a real duplicate gets the same half second as a false one.\n\nSuppose Panda Industries turns on a duplicate-invoice warning and tells its board that the problem is solved.\n\n1. The system logs each warning that is passed. Nobody is assigned to read the log.\n2. Over the year, 600 warnings are passed. Most are harmless. 38 are real duplicates, worth $72,000.\n3. Panda pays them. Expenses are overstated by $72,000. Two suppliers return the extra money, and the others say nothing.\n4. In February, the auditor asks who reviews the passed warnings. There is no answer, and the board learns that the control it had paid for only displayed a message.\n\nAll the evidence was there from the start. In January of that year, the log had already shown three duplicates from one supplier.\n\nA short review each week would have cost perhaps an hour. It would have recovered most of the money. It would also have changed the clicking itself, because people read a message more carefully when they know that someone will ask why they passed it.",
           "followups": [
-            "What if the volume of overrides is too large to review?",
-            "How long should the log be kept?",
-            "Would a block be better for duplicate invoices?"
+            "What if there are too many warnings to review them all?",
+            "How could Panda reduce false warnings?",
+            "Can Panda recover duplicates paid a year ago?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1031,8 +1052,9 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-plain": 1,
-        "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-example": 1,
-        "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters": 2
+        "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-example": 2,
+        "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters": 3,
+        "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "fe5745945420",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose that the manager lends a new assistant their own key card. Three things go wrong. The door log says that the manager came in at midnight, and nobody can tell which of the two it was. The assistant needed only the supply room but can now open the safe. And the card is lying around where others can pick it up.\n\nA bot with the supervisor's login is that assistant. The cure is the same as for a person: its own identity, with access to exactly what its job needs.",
+          "id": "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The bot has been given a person's identity, and each problem follows from that. The three are separate, and each has its own cure.\n\n1. **The logs cannot tell the two apart.** Every action by either one appears under the supervisor's name. If a wrong payment goes out, nobody can show who caused it. Even the supervisor's genuine approvals lose their value as evidence. **Cure:** a user ID that belongs to the bot alone.\n2. **The bot can do far more than it needs.** It only posts invoices that are already approved. With the supervisor's access, it could also approve them and change vendors' bank details. That puts duties in one account that ought to be kept apart, and an error in the bot's rules could reach all of them. **Cure:** least privilege, which means the right to post and nothing else.\n3. **The password sits in the script.** Anyone who can read the script can sign in as the supervisor. **Cure:** keep the bot's credentials in a secured vault.\n\nTwo more controls belong to any bot. Changes to its rules go through change management, because a changed rule repeats itself on every invoice. And a person monitors its output and the exceptions it cannot handle.\n\nA tempting wrong answer is that the login is acceptable because the supervisor is responsible for the bot. Being responsible for something does not mean sharing an identity with it.",
           "followups": [
-            "What should the bot's own account be able to do?",
-            "Where should the bot's password be stored?",
-            "Who is responsible for what the bot does?"
+            "Who should be named as the bot's owner?",
+            "What other tasks suit a bot like this?",
+            "How would an auditor test the bot's access?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' bot posts approved invoices at night, using the payables supervisor's login. One morning a vendor complains that it wasn't paid. The log says: \"Vendor bank account changed, 2:14 a.m., user: supervisor.\"\n\nWas it the bot misreading a screen? The supervisor? Or a programmer who had seen the password in the bot's script? The log can't say, because all three look the same.\n\nWith its own account, limited to posting, the bot *couldn't* have changed a bank account. The log would name the person who did, and the password would sit in a secured vault instead of in a file. Panda would have one suspect instead of three.",
+          "text": "Panda Industries' bot posts approved invoices each night, using the payables supervisor's login. One morning, a vendor complains that it was not paid. The log reads: \"Vendor bank account changed, 2:14 a.m., user: supervisor.\"\n\n1. **Who did it?** It could be the bot, after misreading a screen. It could be the supervisor. It could be a programmer who saw the password in the script. The log shows the same name for all three.\n2. **Why was it possible?** The bot only posts invoices, but its login can change vendors.\n3. **What Panda does.** It calls the vendor on a number already on file, reverses the change, and replaces the supervisor's password. Then it gives the bot its own ID, limited to posting, with the password kept in a vault.\n\n**Change one fact.** The bot had its own limited ID from the start. A bank change at 2:14 a.m. could not have come from the bot, since its account has no right to make one, and no script would have contained the supervisor's password. The name in the log would point to the supervisor's own account, and Panda would know where to begin.",
           "followups": [
-            "What should Panda check first?",
-            "What other controls should a bot have?",
-            "How often should the bot's access be reviewed?"
+            "Why call the vendor on a number already on file?",
+            "How might the bot misread a screen?",
+            "What should Panda check in earlier logs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-matters.v2",
           "preset": "card-matters",
-          "text": "Logs are worth something only if a name in them means one person. Once a bot shares the supervisor's name, every approval under that name is in doubt, including the genuine ones, and the auditor can't rely on any of them.\n\nIt also undoes a separation the company thought it had. Someone who only posts invoices shouldn't be able to approve them or change where the money goes. The bot can do all three, thousands of times an hour, so one mistake in its rules, or one person who finds the password, can send a night's payments to the wrong place.",
+          "text": "Control over payments depends on being able to say who did what. A shared login takes that away for every transaction that the account ever touched.\n\nSuppose Kodiak Co.'s posting bot runs under the supervisor's login for a year.\n\n1. A contractor who maintains the bot opens the script and finds the password.\n2. In October, the contractor signs in as the supervisor, adds a vendor, and approves three invoices to it for a total of $95,000. The bot posts them that night with all the others.\n3. Expenses are overstated by $95,000. The records look perfect: entered, approved, posted.\n4. When the theft is found, the supervisor is the first suspect, because the log carries the supervisor's name.\n5. The auditor cannot rely on any approval under that login for the whole year. Several hundred have to be checked again against other evidence.\n\nThe bot itself did nothing wrong. It was the open door.\n\nA separate account for the bot costs next to nothing to set up. It would have kept the password out of the script, kept the bot away from approvals, and kept the supervisor's name for the supervisor's own work.",
           "followups": [
-            "How does least privilege apply to bots?",
-            "Who should approve changes to a bot's rules?",
-            "What happens when the supervisor changes the password?"
+            "Which detective control might have caught the new vendor?",
+            "What access should the contractor have had?",
+            "How often should a bot's access be reviewed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-plain": 1,
-        "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-example": 1,
-        "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-matters": 1
+        "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-example": 2,
+        "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-matters": 2,
+        "isc-reconciling-and-improving-processes.bot-with-borrowed-login.card-detail": 1
       }
     },
     {
@@ -1087,46 +1110,47 @@
       "hash": "dc827c760b7c",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Somebody decided that small bills aren't worth checking. Measured in money, that looks sensible: only a fifth of the spending goes unchecked. Measured in bills, it means that three out of every four are paid on trust.\n\nBoth numbers are true, and they answer different questions. The money figure says how much could be lost at worst. The count says how wide open the door is. And everyone in the office knows where the line is, so anyone who wants to slip in a false bill simply keeps it under $2,000.",
+          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two percentages measure different dangers, and a report needs both.\n\n**By value, 20%.** This is how much of the spending goes through without the control. It is the figure that a manager uses to defend the shortcut: \"We still check 80% of the money.\"\n\n**By count, 75%.** This is how many chances there are for something to go wrong unseen. Three invoices out of four are paid on trust.\n\n**Why small invoices are not safe.** Fraud and careless errors do not need large bills. A limit that everyone in the office knows tells a dishonest person how to stay below it. A fictitious invoice for $1,900 is never compared with a receiving record, so nobody discovers that nothing arrived. An error in a small bill also tends to be repeated, since nothing stops the next one.\n\n**How to classify it.** The documented control is a match of every invoice. It is a good control, and it is not performed as designed for most of them, so this is a **deviation**. It would be different if management had weighed the risk, approved a limit, and put another control over the small invoices.\n\n**What to do.** The usual reason for skipping is time, so telling the clerks to match everything by hand will not last. The better answer is to have the ERP match every invoice within a tolerance. People then work only the exceptions.\n\nOn the exam, do not accept \"immaterial because only 20%\". The value share does not remove the risk.",
           "followups": [
-            "Would a lower limit solve the problem?",
-            "How could all invoices be matched cheaply?",
-            "Is skipping the small ones ever acceptable?"
+            "What tolerance might the ERP use for its match?",
+            "Which compensating control could cover the small invoices?",
+            "How would management properly approve a limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps.v2",
+          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Share by count:** 900 ÷ 1,200 = **75%** of invoices are unmatched.\n2. **Share by value:** $500,000 ÷ $2,500,000 = **20%** of dollars are unmatched.\n3. **Read both:** matching still covers 80% of the money, but no unmatched bill is compared with a receipt. A made-up $1,900 bill would be paid.\n\nDo not quote only one of the two shares.",
+          "text": "1. **Find the share by count.** Divide the unmatched invoices by all invoices: 900 ÷ 1,200 = **75%**. This shows how often the control is skipped.\n2. **Find the share by value.** Divide the unmatched dollars by all dollars: $500,000 ÷ $2,500,000 = **20%**. This shows how much money goes through unchecked.\n3. **Look at the typical unmatched invoice.** $500,000 ÷ 900 is about $556. These are ordinary small bills, the kind that nobody remembers.\n4. **State the risk.** No unmatched invoice is compared with a receipt. The company may pay for goods that never came, and a false invoice for $1,900 would be paid like any other.\n\nThe most common mistake is to use the matched share by accident. 300 invoices are matched, 300 ÷ 1,200 = 25%, and they hold $2,000,000 ÷ $2,500,000 = 80% of the value. Reporting \"25% and 80%\" as unmatched turns the finding around. The other is to give only the 20%, which makes a control that is skipped three times out of four look like a minor lapse.",
           "followups": [
-            "Is this a deviation or a control gap?",
-            "What if management had approved the $2,000 limit?",
-            "What test would find bills kept just under $2,000?"
+            "How would a limit of $1,000 change the picture?",
+            "What data test finds invoices just under $2,000?",
+            "What should be asked about why the match was skipped?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "The manual still says that every invoice is matched. Management, the auditor, and perhaps a lender rely on that sentence, while three quarters of the invoices go through unchecked because somebody was busy.\n\nThe money lost this way tends to go in small steady amounts. One false bill of $1,900 a week comes to 52 × $1,900 = $98,800 in a year, and no single payment looks worth a question. Had the company *chosen* to accept that risk, somebody with authority would have weighed it and put it in writing. A shortcut that grows up at the clerks' desks never faces that question.",
+          "text": "The manual still says that every invoice is matched. The board, the auditor, and perhaps a bank rely on that sentence, while three invoices in four go through unchecked.\n\nSuppose this happens at Sloth Bear Co.\n\n1. A supervisor in the warehouse office knows about the $2,000 line, as everyone does, and has a friend send a bill for $1,900 every week.\n2. No receipt exists, and nobody looks for one. Over a year, 52 × $1,900 = $98,800 is paid for nothing.\n3. Expenses are overstated by $98,800. No single payment is large enough to raise a question, and the supplier's name becomes familiar.\n4. The auditor's plan assumed that the match covered every invoice, so it did little testing of payments below $2,000.\n\nNobody ever decided to accept this risk. If managers had been asked to approve a $2,000 limit, somebody would have wondered who else knew about it, and would have wanted another check on small bills. A shortcut that grows up at the clerks' desks is never put to that question.\n\nLetting the ERP match every invoice removes the line altogether. There is then no safe amount for a false bill.",
           "followups": [
-            "Which control could make up for the skipped matches?",
-            "Who should approve a change like this?",
-            "How does an automatic match with a tolerance help?"
+            "How could the $1,900 pattern be found in the data?",
+            "What should the auditor do on learning of the limit?",
+            "Would a rising count of small invoices be a warning sign?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-plain": 1,
-        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps": 2,
-        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-matters": 1
+        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps": 3,
+        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-matters": 2,
+        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-detail": 1
       }
     }
   ]

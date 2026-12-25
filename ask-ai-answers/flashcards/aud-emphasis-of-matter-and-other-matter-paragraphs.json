@@ -6,46 +6,47 @@
       "hash": "4c26944a9d0d",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An emphasis-of-matter paragraph is a highlighter, not a pen. The auditor runs it over something management has already written in the notes, because a reader who skipped that note would misunderstand the company.\n\nThat explains both tests. There has to be something on the page to highlight, and it has to be written properly. And it has to be big enough that the statements cannot be understood without it; mark every note and the marking means nothing.\n\nIf the note is wrong or missing, a highlighter is the wrong tool. That is a problem with the statements, and it belongs in the opinion.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An emphasis-of-matter paragraph points readers to something management has already said. Both tests follow from that purpose.\n\n**Properly presented or disclosed.** The paragraph refers to a note, so the note has to exist and be right. If the disclosure is missing or wrong, the statements depart from GAAP. The auditor then asks for a correction and, if management refuses and the matter is material, modifies the opinion.\n\n**Fundamental to users' understanding.** This is a matter of judgment. Would a reader who missed the note misunderstand the statements as a whole? A lawsuit that could close the company would qualify. An ordinary lease would not. Paragraphs about minor matters would teach readers to skip them all.\n\n**No modified opinion for the same matter.** An auditor cannot say that a note is appropriate and also report that the statements are misstated because of it. A report may still be qualified for one reason and emphasize a **different**, properly disclosed matter.\n\nOne more limit applies when the auditor is reporting key audit matters. If the matter is one of them, it is described in that section and not in an emphasis-of-matter paragraph.\n\nSome matters must be emphasized under other standards, such as a material change in accounting principle. For the rest, the auditor applies these tests and decides. In every case, the paragraph leaves the opinion as it is.",
           "followups": [
-            "When is this paragraph required rather than optional?",
-            "Can the opinion be qualified and still emphasize something?",
-            "What if the matter is also a key audit matter?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-example.v1",
-          "preset": "card-example",
-          "text": "Koala Co., a private company, sells 70% of its output to one buyer, and that buyer is owned by Koala's president. Note 9 describes the relationship, the terms, and the amounts, and the auditor agrees with every word.\n\nTest one: properly disclosed. Yes. Test two: fundamental to understanding the statements. The auditor thinks so, since most of Koala's revenue depends on the president's other company. An emphasis-of-matter paragraph pointing to Note 9 fits.\n\nKoala also discloses in Note 12 that it repainted its offices for $15,000. That passes the first test and fails the second, so it gets no paragraph.",
-          "followups": [
-            "What would the paragraph about Note 9 say?",
-            "What if Note 9 left out the terms?",
-            "Is a related party paragraph ever mandatory?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Both tests guard against misuse. Skip the first, and an auditor could mention an undisclosed lawsuit in a mild paragraph, tell readers the opinion is fine, and let management off without ever writing the note. A lender would be holding statements that violate GAAP under a report that looks clean.\n\nSkip the second, and reports fill up with paragraphs about ordinary matters. The one that says a fire destroyed the only factory would sit beside four that say nothing much, and a hurried investor would pass over all five.",
-          "followups": [
-            "What should happen to an undisclosed lawsuit?",
-            "Who decides what is fundamental to users?",
+            "Which matters must always be emphasized?",
+            "What three features must the paragraph have?",
             "How does an other-matter paragraph differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co., a private company, sells 70% of its output to one buyer, which is owned by Koala's president. Note 9 describes the relationship, the terms, and the amounts, and the auditor agrees with all of it.\n\n1. **Is it properly disclosed?** Yes, in Note 9.\n2. **Is it fundamental to understanding the statements?** The auditor thinks so, since most of Koala's revenue depends on the president's other company.\n3. **Does it call for a modified opinion?** No. Nothing is misstated.\n\nAn emphasis-of-matter paragraph pointing to Note 9 fits. Koala's Note 12 says that it repainted its offices for $15,000. That passes the first test and fails the second, so it gets no paragraph.\n\n**Change one fact.** Note 9 mentions the buyer and leaves out that the president owns it. The disclosure of a related party is incomplete, so the first test fails. The auditor asks Koala to correct the note. If Koala refuses, the paragraph is not available, and the auditor considers a modified opinion instead.",
+          "followups": [
+            "Is a paragraph about related party transactions ever required?",
+            "What would the paragraph on Note 9 have to say?",
+            "Must the auditor tell Koala's board before adding it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Each test prevents a different misuse, and in both cases the reader of the report is the one protected.\n\nWithout the **first test**, the paragraph could cover for a missing note. Suppose Panda Industries refuses to disclose a $4,000,000 lawsuit. The auditor mentions the suit in an emphasis-of-matter paragraph and gives an unmodified opinion. A bank that receives only the statements learns nothing about the suit. A bank that reads the report is told that statements with a missing disclosure are fairly presented. It lends $2,000,000 on terms meant for a borrower with no such threat, and the loss of the case in the next year leaves Panda unable to repay.\n\nThe right outcome was a disclosure by management or, failing that, a modified opinion that the bank could not overlook.\n\nWithout the **second test**, paragraphs would multiply. A report that emphasizes a new copier lease, an office move, and a change of bank buries the paragraph about the fire that destroyed the only factory. An investor in a hurry passes over all four.\n\nThe paragraph has value because it is rare and because it is reliable. Readers can assume that the note is there, and that it is worth reading first.",
+          "followups": [
+            "What should an auditor do about an undisclosed lawsuit?",
+            "Can a qualified report also emphasize something?",
+            "Which four kinds of matters are commonly emphasized by choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "888ebced760c",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each feature answers a question a reader would have.\n\n\"What is this?\" The heading says so and sets the paragraph apart, so that nobody takes it for part of the opinion or for a complaint.\n\n\"Where can I read more?\" The paragraph names the matter and the note. It does not retell the story, because management has told it already.\n\n\"Is something wrong?\" This is what most readers wonder when an auditor singles something out. The last sentence settles it: the opinion is not modified. In other words, look at this, but we agree with how it is reported.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each feature answers a question that a reader would have on seeing the paragraph.\n\n**\"What is this?\"** The separate section and its heading show that the paragraph is neither part of the opinion nor a criticism. The heading has to **include** the words \"Emphasis of Matter,\" so a longer one, such as \"Emphasis of Matter: Change in Accounting Principle,\" also works.\n\n**\"Where are the facts?\"** The paragraph names the matter and the note. It does not add new facts or repeat the whole disclosure, because management is responsible for telling the story. The auditor only sends readers to it.\n\n**\"Is something wrong?\"** People tend to worry when an auditor singles something out. The statement that the opinion is **not modified** with respect to the matter tells them that the auditor agrees with how it is reported.\n\nThe words \"with respect to the matter\" carry weight. In a report that is qualified for another reason, the opinion as a whole is modified, but not because of the emphasized matter, so the sentence is still true.\n\nOn the exam, wrong choices may drop or change one feature. Phrases such as \"except for the matter discussed in Note 5\" belong to a qualified opinion. A paragraph with no note reference, or one placed inside the Basis for Opinion section, does not meet the requirements either.",
           "followups": [
-            "Where in the report does this section go?",
-            "Can the heading be more specific than \"Emphasis of Matter\"?",
-            "Do issuers' reports use this heading?"
+            "What kind of matter qualifies for this paragraph?",
+            "What heading does an other-matter paragraph need?",
+            "Do reports on public companies use this heading?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example.v2",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, changed from LIFO to FIFO in Year 2, with a material effect. Its auditor adds a separate section:\n\n**Emphasis of Matter**\n\n\"As discussed in Note 3 to the financial statements, in Year 2 the Company changed its method of valuing inventory from LIFO to FIFO. Our opinion is not modified with respect to this matter.\"\n\nIt has the heading, the matter and note, and the opinion statement.",
+          "text": "Kodiak Co., a private company, changed from LIFO to FIFO in Year 2, and the effect is material. Its auditor adds a separate section:\n\n**Emphasis of Matter**\n\n\"As discussed in Note 3 to the financial statements, in Year 2 the Company changed its method of valuing inventory from LIFO to FIFO. Our opinion is not modified with respect to this matter.\"\n\nCheck the features:\n\n1. **Heading and separate section.** Yes.\n2. **Reference to the matter and the note.** The change is named, and Note 3 has the details, including the dollar effect.\n3. **Opinion statement.** The last sentence gives it.\n\n**Change one fact.** The auditor writes, \"In our opinion, except for the change discussed in Note 3, the financial statements present fairly...\" Those words qualify the opinion. A reader would conclude that the auditor disagrees with the change, although Kodiak accounted for it properly. The same facts, in the wrong form, turn a helpful pointer into a false warning.",
           "followups": [
-            "Must the paragraph give the dollar effect?",
             "Why is this paragraph required for Kodiak?",
-            "What would an issuer's auditor write instead?"
+            "What would a public company's auditor call this paragraph?",
+            "What must happen before the report with this paragraph is released?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-matters.v2",
           "preset": "card-matters",
-          "text": "A loan officer sees the auditor mention a $4,000,000 lawsuit. Without the closing sentence, the officer may take the paragraph for a qualification, and a loan agreement that demands an unmodified opinion could be treated as breached when nothing is wrong with the statements.\n\nLeave out the note reference and the reader has a warning with no facts behind it. Tuck the paragraph into another section without its own heading, and the reader may miss it. Each piece keeps a true statement from being misread, and the borrower would be the one to pay for the misreading.",
+          "text": "Readers act on the form of a paragraph as much as on its content, so each missing feature can lead to a wrong decision.\n\nSuppose Bear Co. has a loan agreement that requires an unmodified audit opinion. Its auditor adds a paragraph about a $4,000,000 lawsuit that Note 8 describes well. The auditor forgets the sentence that the opinion is not modified. The loan officer sees the auditor mention a large lawsuit, takes the paragraph for a qualification, and treats the agreement as breached.\n\nBear now faces a demand to repay a loan early or accept a higher rate, although its statements are correct and the opinion was unmodified all along. Clearing this up takes a corrected report and weeks of explanation.\n\nThe other two features prevent quieter harm. Without the note reference, the officer has a warning and no facts to judge it by. Without a separate heading, the paragraph may be read as part of the basis for the opinion, or missed altogether.\n\nThe form protects the client, who has done nothing wrong, and the reader, who needs to know both that the matter is important and that the auditor accepts how it was reported.",
           "followups": [
-            "How does a qualified opinion look different?",
-            "Does \"not modified\" mean the matter is unimportant?",
-            "What does an other-matter paragraph's heading say?"
+            "How does a qualified opinion look different in the report?",
+            "Can litigation be emphasized at the auditor's choice?",
+            "Who decides on the wording of the paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example": 2,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example": 3,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "69f1c60f537e",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Telling readers what happened is management's job, done in the notes. The auditor's paragraph only says, \"Look at Note 15.\" With no Note 15, there is nothing to look at.\n\nIf the auditor wrote the news in the report instead, it would be patching a hole in someone else's statements while telling everyone the statements are fine. Both cannot be true. A required disclosure that is missing is a departure from GAAP.\n\nSo the auditor first asks management to add the note. If management does, an emphasis paragraph becomes possible. If it refuses and the omission is material, the opinion itself changes.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The paragraph works by reference. It says, in effect, \"read Note 15.\" If there is no note, it has nothing to refer to, and the auditor would be giving readers information that management left out.\n\nTwo principles stand behind the answer:\n\n- **Management is responsible for the financial statements, including the notes.** The auditor reports on them and does not complete them.\n- **A required disclosure that is missing is a departure from GAAP.** Statements with such a gap are not fairly presented in that respect, so a paragraph that says the opinion is \"not modified\" would contradict the facts.\n\nThe auditor's steps follow from this:\n\n1. Ask management to add the disclosure.\n2. If management does, the statements are complete. The auditor may then emphasize the matter if it is fundamental to users' understanding.\n3. If management refuses and the omission is material, modify the opinion: qualified if the effect is material but not pervasive, adverse if it is both. The basis section describes the omission.\n\nThe question often appears in disguise. A choice may offer an **other-matter** paragraph instead, since that kind covers matters not in the statements. It is wrong as well. Other-matter paragraphs concern the audit, the auditor's responsibilities, or the report. A fire or a lawsuit concerns the business, and it belongs in the notes.",
           "followups": [
-            "Would the opinion be qualified or adverse?",
-            "What if the event is disclosed but described wrongly?",
-            "Must the auditor discuss the paragraph with the client first?"
+            "Does the same limit apply to a public company's emphasis paragraph?",
+            "What subjects belong in an other-matter paragraph?",
+            "Can a report be qualified and still emphasize another matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-example.v2",
           "preset": "card-example",
-          "text": "In January, a flood ruins Cub Co.'s only warehouse and $3,000,000 of inventory. Cub's December 31 statements say nothing about it, and management asks the auditor to \"just mention it\" in an emphasis-of-matter paragraph.\n\nThe auditor declines. Losing the only warehouse is something users need to know, and it belongs in the notes. Two paths remain:\n\n- Cub adds a note about the flood. The auditor may then emphasize it, pointing to that note, with an unmodified opinion.\n- Cub refuses. The statements lack a required disclosure, and the auditor modifies the opinion, with the omission described in the basis section.",
+          "text": "In January, a flood ruins Cub Co.'s only warehouse and $3,000,000 of inventory. Cub's December 31 statements say nothing about it. Management asks the auditor to \"just mention it\" in an emphasis-of-matter paragraph.\n\n1. **Is there a disclosure to point to?** No. The paragraph is not available.\n2. **Does the matter belong in the notes?** Yes. Users would need to know that Cub lost its only warehouse, even though the flood came after year-end.\n3. **What does the auditor do?** The auditor asks Cub to disclose the flood and its expected effects.\n\nIf Cub refuses, the auditor modifies the opinion and describes the omission in the basis section.\n\n**Change one fact.** Cub adds Note 14, with the date of the flood and an estimate of the loss, and the auditor is satisfied with it. The statements are now complete, and the opinion can be unmodified. The auditor may then choose to emphasize the flood, with a paragraph that refers to Note 14. The same event moved from a modified opinion to an optional paragraph because management did its part.",
           "followups": [
-            "Is the emphasis paragraph required once Cub discloses?",
-            "Can a report be qualified and also emphasize another matter?",
-            "Would a PCAOB emphasis paragraph have the same limit?"
+            "What if Note 14 understated the loss?",
+            "Is the paragraph required once Cub discloses the flood?",
+            "Must the auditor discuss the paragraph with Cub's board?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-matters.v2",
           "preset": "card-matters",
-          "text": "The shortcut is tempting because everyone seems to win: readers get the news, management avoids an awkward note, and the opinion stays clean. The loser is whoever reads the statements without the report. Banks and buyers often work from copied figures and notes, and theirs would say nothing about a destroyed plant.\n\nIt also hides a real failure. A clean opinion says the notes meet GAAP when they do not. If a lender extends credit on that basis, the auditor's own paragraph shows that the auditor knew what was missing and called the statements fair anyway.",
+          "text": "The shortcut is tempting because everyone in the room seems to gain. Readers get the news, management avoids an awkward note, and the opinion stays clean. The person who loses is not in the room.\n\nSuppose Polar Inc. learns in February that its largest customer, with 45% of sales, has ended its contract. Management will not add a note. The auditor writes an emphasis-of-matter paragraph about it and gives an unmodified opinion.\n\nA buyer negotiating for Polar receives the balance sheet, the income statement, and the notes from Polar's broker. The audit report is described in one line as \"unmodified.\" The buyer sees revenue of $10,000,000 and no hint that $4,500,000 of it has gone. The price is set on figures that cannot be repeated.\n\nWhen the buyer sues, the auditor's own paragraph becomes the worst evidence. It shows that the auditor knew about the omission and still said that the statements were fairly presented.\n\nA modified opinion would have been unpopular. It would also have traveled with the statements as a warning that no broker could call \"unmodified,\" and it would probably have led management to write the note after all.",
           "followups": [
-            "Why can't a paragraph substitute for a modified opinion?",
-            "Whose responsibility are the notes?",
-            "What makes a disclosure \"appropriate\"?"
+            "When would an omission lead to an adverse opinion?",
+            "What makes a subsequent event worth emphasizing?",
+            "Why can't an other-matter paragraph solve this problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.undisclosed-event-emphasis.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "2e9854099040",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In each of these, a reader who assumes the usual would be wrong, so the standards leave the auditor no choice.\n\n- The company changed its method, so this year and last year may not compare the way you expect.\n- The numbers you saw last time were wrong and have been fixed, so throw out the old copy.\n- These statements were never meant to follow GAAP, so do not read them as if they were.\n\nIn all three the statements are properly presented and the notes explain it. The auditor's paragraph just makes sure that nobody turns the page without knowing.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In each case, a reader who makes a normal assumption about the statements would be wrong, so the standards take the choice away from the auditor.\n\n1. **Change in accounting principle.** Readers assume that two years were measured in the same way. After a change from LIFO to FIFO, for example, they were not. The requirement applies when the effect is **material**.\n2. **Correction of a material misstatement.** Readers assume that last year's figures are still the ones they saw. After a restatement, the earlier statements should no longer be used.\n3. **Special-purpose framework.** Readers assume GAAP. Cash-basis or tax-basis statements follow different rules, and the paragraph says so and points to the note that explains the basis.\n\nIn all three, the statements are properly presented and the matter is disclosed. The opinion is not modified. If the change were unjustified or the disclosure inadequate, the auditor would need a modified opinion instead.\n\n**Going concern** is the favorite wrong answer. It used to be on this list. Under current AICPA standards, substantial doubt is reported in its **own section** with its own heading.\n\nLarge lawsuits, disasters, and related party transactions are the other traps. They may be emphasized, at the auditor's choice, however large they are.\n\nThe list applies to nonissuers. For issuers, PCAOB standards require explanatory paragraphs in their own list of situations.",
           "followups": [
-            "Why isn't going concern on this list?",
-            "What if the accounting change is not material?",
-            "How do issuers report these situations?"
+            "Which situations require explanatory language for issuers?",
+            "What does the paragraph about a restatement refer to?",
+            "What makes a change in principle and a correction different?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-example.v2",
           "preset": "card-example",
-          "text": "Three private clients in one busy season:\n\n- **Grizzly Inc.** corrects last year's statements, which overstated revenue by $800,000. The restatement is in Note 2. **Required.**\n- **Koala Co.** presents its statements on the income tax basis, as described in Note 1. **Required.**\n- **Panda Industries** is defending a $5,000,000 patent suit, described in Note 10. **The auditor's choice**, however large the suit is.\n\nGrizzly's and Koala's auditors would break the standards by leaving the paragraph out. Panda's auditor may add one if it judges the lawsuit fundamental to users' understanding.",
+          "text": "An audit firm has three private clients in one busy season.\n\n1. **Grizzly Inc.** corrects last year's statements, which overstated revenue by $800,000, a material amount. Note 2 explains the restatement. **Required:** a material misstatement in previously issued statements was corrected.\n2. **Koala Co.** presents its statements on the income tax basis, as Note 1 explains. **Required:** a special-purpose framework.\n3. **Panda Industries** is defending a $5,000,000 patent suit, described in Note 10. **The auditor's choice:** litigation is not on the required list, however large the suit is.\n\nLeaving out the paragraph for Grizzly or Koala would break the standards. For Panda, the auditor asks whether the suit is fundamental to users' understanding.\n\n**Change one fact.** Grizzly's error had been $8,000, far below materiality, and Grizzly simply corrected it in the current year. No material misstatement of earlier statements is being corrected, so no paragraph is required. The kind of event is the same. The size decides whether readers need to be told that the old figures were wrong.",
           "followups": [
             "What would Grizzly's paragraph say?",
-            "Which matters commonly get an optional paragraph?",
-            "What if Koala's use of the tax basis were undisclosed?"
+            "What if Koala had not disclosed its use of the tax basis?",
+            "Could Panda's auditor be required to report the suit differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-matters.v2",
           "preset": "card-matters",
-          "text": "Consider a buyer comparing two years of profit. If the company switched inventory methods and only a note says so, a jump in income looks like growth, and the buyer overpays. If last year's figures were corrected and nobody flags it, a bank may still be testing its loan against the old, wrong set. If tax-basis statements look like GAAP ones, depreciation taken all at once passes for a bad year.\n\nThese are easy to miss and expensive when missed, so the decision is not left to the auditor, who might be under pressure from a client that would rather stay quiet.",
+          "text": "These three matters are easy for a reader to miss and expensive when missed, and a client may prefer that nobody mention them. That is why the auditor has no choice.\n\nSuppose Polar Inc. changes from LIFO to FIFO in Year 2, while costs are rising. Under the old method, income would have been $1,000,000, the same as last year. Under the new one, it is $1,400,000. Note 4 explains the change in small type on the ninth page, and the prior year has not been adjusted in the summary that Polar's owner hands out.\n\nA buyer compares $1,000,000 with $1,400,000, sees growth of 40%, and offers a price to match. None of the growth is real. At 5 times earnings, the buyer pays 5 × $400,000 = $2,000,000 too much.\n\nA paragraph in the audit report, under its own heading, would have named the change and pointed to Note 4. The buyer might still have made an offer, but on the right comparison.\n\nThe auditor is protected too. Under pressure from a client that would rather stay quiet, \"the standards require it\" ends the discussion.",
           "followups": [
-            "Does a restatement change the opinion?",
-            "Where is a special-purpose framework explained?",
-            "What is the difference between a change and a correction?"
+            "Does this paragraph mean the auditor disagrees with the change?",
+            "What must the statements disclose before the paragraph is possible?",
+            "How is substantial doubt about going concern reported instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "79b0783e4307",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some companies have one fact that hangs over everything else: a lawsuit that could sink them, a hurricane that wrecked half the plant, a biggest customer who is the owner's brother, a merger signed the week after year-end.\n\nIf the notes already explain it well, the statements are complete, and nothing obliges the auditor to say more. But the auditor may decide that a reader ought to be steered to that note first. These four are common examples of such facts, not a closed list. Two careful auditors could look at the same lawsuit and decide differently, and both be within the standards.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These four are the usual examples of matters that an auditor may emphasize when no standard requires it. They are examples and not a closed list, so another matter can qualify if it passes the same tests.\n\n- **Litigation or regulatory action.** The outcome is uncertain, and the case is unusually important. A routine claim covered by insurance would not qualify.\n- **A major catastrophe.** A fire, flood, or storm that has had, or continues to have, a significant effect on the entity's financial position.\n- **Related party transactions.** Significant dealings with owners, directors, or their businesses, where the terms may differ from those between strangers.\n- **A subsequent event.** Something after year-end that changes how the statements should be read, such as an agreement to sell a main division.\n\nTwo conditions come first. The matter must be appropriately disclosed, and the auditor must judge it fundamental to users' understanding.\n\nBecause this is judgment, two careful auditors can look at the same lawsuit and decide differently. Neither is wrong. It follows that the **absence** of a paragraph tells a reader nothing. The lawsuit may be there, well described in a note.\n\nOn the exam, separate \"may\" from \"must.\" A change in accounting principle with a material effect, a restatement, and a special-purpose framework are the \"must\" cases. The four here are always \"may.\"",
           "followups": [
-            "What must be true before a matter can be emphasized?",
-            "Which matters must be emphasized?",
-            "Can management veto an optional paragraph?"
+            "What if the matter is also a key audit matter?",
+            "Does the client have to agree to the paragraph?",
+            "Can issuers' auditors emphasize matters by choice as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Boats, a private company, signs an agreement on January 25 to sell the division that earns 60% of its revenue. Its year-end is December 31, and Note 14 describes the sale and its expected effects.\n\nThe auditor asks whether a reader could understand Polar without knowing this. Next year's company will be less than half the size, so the auditor adds an Emphasis of Matter section that refers to Note 14 and says the opinion is not modified.\n\nOn the same date Polar also renewed a small copier lease. That is a subsequent event too, but nothing \"unusually important,\" so the auditor leaves it alone.",
+          "text": "Polar Inc., a private company, has a December 31 year-end. On January 25, it signs an agreement to sell the division that earns 60% of its revenue. Note 14 describes the sale and its expected effects.\n\n1. **Is it properly disclosed?** Yes, in Note 14.\n2. **Is it unusually important?** Next year's company will be less than half the size. A reader who misses the note would misunderstand what the statements say about the future.\n3. **Does any standard require a paragraph?** No, so the auditor decides. The auditor adds an Emphasis of Matter section that refers to Note 14 and says that the opinion is not modified.\n\nOn the same day, Polar also renewed a small copier lease. That is an event after year-end too, but nothing about it is important, so it gets no paragraph.\n\n**Change one fact.** The division earns 4% of revenue. The sale is still disclosed, and the auditor may well decide that readers do not need to be steered to it. Leaving the paragraph out would be just as acceptable as adding it.",
           "followups": [
-            "What if Polar had not disclosed the sale?",
+            "What if Polar had left the sale out of its notes?",
             "Would the auditor tell Polar's board about the paragraph first?",
-            "What if the sale had been a key audit matter?"
+            "How would the auditor of a public company label this paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters.v2",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters.v3",
           "preset": "card-matters",
-          "text": "Leaving it to judgment has a cost and a benefit. The cost is that silence tells you nothing. A lender who thinks \"no paragraph, so no big lawsuit\" is wrong: the auditor may have been satisfied with the note on it, which the lender still has to read.\n\nThe benefit is that the paragraph keeps its weight. If every catastrophe, suit, and related party deal required one, they would become routine and readers would skim past. An auditor who chooses to add one is telling an investor, \"If you read a single note, read this.\"",
+          "text": "Leaving these matters to judgment keeps the paragraph meaningful, and it also places a burden on readers that many do not know about.\n\nThe benefit comes first. If every lawsuit, storm, and related party deal needed a paragraph, reports would fill with them, and readers would learn to skip the section. An auditor who chooses to add one is telling an investor which note to read first.\n\nThe burden shows when readers misjudge silence. Suppose a lender to Grizzly Inc. looks for an emphasis-of-matter paragraph, finds none, and concludes that there is no major litigation. Note 11 describes a $6,000,000 claim against Grizzly, which has equity of $5,000,000. The auditor was satisfied with the note and decided not to emphasize it. That was within the standards.\n\nThe lender renews a $1,500,000 loan without asking about the claim. If Grizzly loses, the claim is larger than its entire equity, and the lender's security is in doubt. The statements and the report were both correct. The mistake was to read \"no paragraph\" as \"nothing to see.\"\n\nAn auditor cannot rule out that mistake. Weighing how readers would use the statements, before deciding against a paragraph, makes it less likely.",
           "followups": [
-            "Do public company auditors have the same choice?",
-            "How is this different from a key audit matter?",
-            "Can the paragraph warn about something not disclosed?"
+            "Which situations leave the auditor no choice?",
+            "What makes a matter fundamental to users' understanding?",
+            "Would going concern doubt be reported in this paragraph?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,55 +236,56 @@
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters": 2
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters": 3,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-detail": 1
       }
     },
     {
-      "question": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-required",
-      "hash": "ea44f8da4b9f",
+      "question": "aud-emphasis-of-matter-and-other-matter-paragraphs.information-with-its-own-section",
+      "hash": "8c57abd71065",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-required.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Here the auditor has something to explain about its own work, not about the company.\n\nExtra schedules are bound in with the statements, and readers will wonder whether those were checked too. So the auditor says what it did: either it judged the extra schedule fair in relation to the whole set of statements, or, for information a standard setter requires, it only applied limited procedures and gives no opinion.\n\nAnd sometimes a report is written for certain people only. The auditor says so, because a stranger picking it up could not know that it was built for someone else's purpose.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.information-with-its-own-section.card-detail.v1",
+          "preset": "card-detail",
+          "text": "None of the three is part of the financial statements, so an emphasis-of-matter paragraph can never cover them. Each also has an AICPA standard of its own that says what the auditor does with it. The report gives each its own heading, so that readers can tell how much work stands behind it.\n\n1. **Required supplementary information (AU-C 730).** A standard setter requires it, as the GASB does a government's MD&A. The auditor applies **limited procedures** and says that it gives no opinion or assurance. In a nonissuer's report, the section appears every time RSI is required.\n2. **Supplementary information (AU-C 725).** Extra schedules, such as spending by department, that the auditor was engaged to report on. The auditor says whether they are fairly stated **in relation to the financial statements as a whole**. This may go in a separate report instead.\n3. **Other information (AU-C 720).** The rest of an annual report. The auditor **reads** it, looks for material inconsistencies, and gives no opinion.\n\n\"Required\" describes the information, not the assurance. Required supplementary information gets **less** from the auditor than supplementary information does.\n\nOlder study materials put the first two in other-matter paragraphs. SAS 140 gave them their own sections. Other-matter paragraphs are still used for matters about the audit or the report itself, such as a prior year that another firm audited or that was only reviewed, or a restriction on the report's use.",
           "followups": [
-            "Why is a shareholder letter not on this list?",
-            "Which other-matter paragraphs are about prior periods?",
-            "Does an other-matter paragraph change the opinion?"
+            "What does an other-matter paragraph say about a predecessor?",
+            "Do any of these sections modify the opinion?",
+            "What procedures support an \"in relation to\" opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-required.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.information-with-its-own-section.card-example.v1",
           "preset": "card-example",
-          "text": "The City of Bruin's audited statements come with a management's discussion and analysis, which governmental accounting standards require, and a schedule of spending by department, which the city asked its auditor to report on.\n\nThe auditor's report has two things to explain:\n\n- **MD&A (required supplementary information):** the auditor applied limited procedures and expresses no opinion on it.\n- **Department schedule (supplementary information):** it is fairly stated, in all material respects, in relation to the financial statements as a whole.\n\nNeither is a note to the statements, so neither could be an emphasis of matter. The opinion on the statements themselves does not change.",
+          "text": "The City of Bruin's audited statements come in an annual report with three extra pieces.\n\n1. **Management's discussion and analysis (MD&A).** The GASB requires it, so it is RSI. Under \"Required Supplementary Information,\" the auditor says that it applied limited procedures and gives no opinion or assurance.\n2. **A schedule of spending by department.** No standard requires it, but the city engaged its auditor to report on it. Under \"Supplementary Information,\" the auditor says that it is fairly stated, in all material respects, in relation to the financial statements as a whole.\n3. **A letter from the mayor about new parks.** No standard requires it, and nobody asked the auditor to report on it. Under \"Other Information,\" the auditor says that it read the letter, considered whether it was materially inconsistent with the statements, and gives no opinion on it.\n\n**Change one fact.** The city does not engage its auditor to report on the department schedule. The schedule is still in the annual report, so it becomes other information, like the mayor's letter. The auditor reads it and gives no opinion on it.\n\nThe opinion on the statements is the same in every version.",
           "followups": [
-            "Which heading do these two paragraphs go under?",
-            "What other matters need this kind of paragraph?",
-            "When would the city's report be restricted?"
+            "When would the city's report need an other-matter paragraph?",
+            "What if the city had left out the MD&A?",
+            "What if the mayor's letter contradicted the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-required.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.information-with-its-own-section.card-matters.v1",
           "preset": "card-matters",
-          "text": "Everything in one binder tends to look equally audited. A bondholder reads in the MD&A that the city's finances are improving, sees a clean opinion two pages earlier, and assumes that it covers both. If that account proves too rosy, the bondholder feels misled, and the auditor is asked about something it never gave an opinion on.\n\nRestricted reports go wrong the other way. Statements built to satisfy one lender's contract reach a second lender, who does not know the special rules and misjudges the company. A short paragraph keeps each reader's trust the size of the work actually done.",
+          "text": "Everything in one binder tends to look equally audited. Separate headings keep a reader's trust in line with the work that was done.\n\nSuppose an investor buys $500,000 of the City of Bruin's bonds. The MD&A says that the city's finances are \"improving steadily.\" Two pages earlier is a clean audit opinion, and the investor takes it to cover both. In fact, the auditor only compared the MD&A with the statements and asked a few questions about it. The optimism was management's. When the city cuts its services and the bonds fall in value, the investor feels misled and asks why the auditor approved the story.\n\nThe report's section on RSI would have said, in plain words, that no opinion was expressed on the MD&A.\n\nTrust can also be too low. A state agency receives the city's schedule of spending by department and assumes that nobody checked it. It pays another firm $15,000 to go through the same records. The \"Supplementary Information\" section already held an opinion on that schedule.\n\nOne heading for all three would leave both readers guessing. With three, each can see in a moment what the auditor did with the page in front of them, and what it did not do.",
           "followups": [
-            "How is required supplementary information different from supplementary information?",
-            "Which special-purpose reports are restricted?",
-            "How does the auditor report on other information?"
+            "Which of the three gets the most assurance?",
+            "How is a letter to shareholders reported on?",
+            "Does an issuer's report have the same sections?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-required.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-required.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-required.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.information-with-its-own-section.card-detail": 1,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.information-with-its-own-section.card-example": 1,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.information-with-its-own-section.card-matters": 1
       }
     },
     {
@@ -288,46 +293,47 @@
       "hash": "67a2472c4572",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two years sit side by side, and a reader naturally assumes that this auditor stands behind both. In these three cases that is not so, or the auditor's view has changed.\n\n- Another firm audited last year, and its report is not in the package.\n- Last year got a lighter service, or none at all.\n- This auditor said one thing about last year at the time and says something different now.\n\nThe company's notes would not mention any of this, because it concerns who did what, not the business. So the auditor explains it in the report.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When two years appear side by side, a reader assumes that the auditor stands behind both in the same way. In these cases that is not true, or the auditor's view has changed. The notes would not say so, because the subject is the audit and not the business.\n\n1. **A predecessor audited it, and its report is not reissued.** The paragraph says that other auditors audited the prior period. It gives the date and type of their opinion, the reasons if it was modified, and the nature of any emphasis-of-matter or other-matter paragraph they used.\n2. **It got less than an audit.** The wording depends on the service:\n\n| Prior year was | The paragraph says |\n|---|---|\n| Reviewed | A review is substantially less in scope than an audit and gives no basis for an opinion |\n| Compiled | The accountant provided no assurance |\n| Neither, and not audited | The auditor did no work on it and assumes no responsibility |\n\nFor a review or a compilation, it also gives the date of that report and any material modifications noted in it.\n\n3. **The auditor's updated opinion differs.** The paragraph gives the date and type of the earlier opinion, the reasons for it, and the fact that the new opinion differs.\n\nIf the predecessor's report **is** reissued, the first paragraph is not needed, since readers have that report in front of them.",
           "followups": [
-            "What must the paragraph say about a predecessor?",
-            "What is said about a prior year that was compiled?",
-            "What if the predecessor does reissue its report?"
+            "How do issuers usually handle a predecessor's report?",
+            "How should prior-year statements that nobody examined be marked?",
+            "Does this paragraph change the current year's opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. is private. Last year another CPA firm **reviewed** its statements in a report dated April 2. This year Kodiak's bank wants an audit, and the statements show both years.\n\nThe new auditor's opinion covers Year 2 only. An other-matter paragraph handles Year 1. It says that the statements were reviewed, gives the April 2 date and any material modifications the report noted, and states that a review is substantially less in scope than an audit and provides no basis for expressing an opinion.\n\nIf no CPA had touched Year 1, those statements would be marked \"unaudited,\" and the paragraph would say that the auditor takes no responsibility for them.",
+          "text": "Kodiak Co. is private. Last year, another CPA firm **reviewed** its statements and dated the report April 2. This year, Kodiak's bank wants an audit, and the statements show both years.\n\n1. **Year 2.** The new auditor audited it, and the opinion covers it.\n2. **Year 1.** An other-matter paragraph says that the statements were reviewed, gives the April 2 date, and mentions any material modifications that the review report noted.\n3. **The warning.** The paragraph adds that a review is substantially less in scope than an audit and provides no basis for expressing an opinion.\n\n**Change one fact.** No CPA did anything with Year 1, and Kodiak prepared those statements itself. There is no report to date and no service to describe. Kodiak marks the Year 1 statements \"unaudited,\" and the paragraph says that the auditor has not audited, reviewed, or compiled them and assumes no responsibility for them. The Year 2 opinion is the same in both versions.",
           "followups": [
-            "How would the wording change for a compilation?",
-            "What if the prior year had been audited by a predecessor?",
-            "When does an updated opinion differ from the original?"
+            "How would the wording change if Year 1 had been compiled?",
+            "What if a predecessor had audited Year 1?",
+            "When might an auditor's opinion on a prior year change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "A bank studying two years of income puts equal weight on both columns unless someone stops it. If Year 1 was only compiled, no one gave any assurance on it, and a rising trend may rest on numbers nobody checked. The bank lends on growth that may not have happened.\n\nA changed opinion matters just as much. An investor who kept last year's qualified report needs to be told that the company has since fixed the problem, or the old warning keeps holding down the price. The auditor, for its part, avoids answering for another firm's work.",
+          "text": "A bank that studies two years of income gives equal weight to both columns unless someone stops it.\n\nSuppose Sloth Bear Co. shows income of $150,000 in Year 1 and $400,000 in Year 2. The auditor audited Year 2. Year 1 was only compiled, so the accountant arranged the owner's figures and gave no assurance. In fact, Year 1 income was about $380,000, because the owner had left out several large sales. The bank sees income more than double in a year and approves a $2,000,000 expansion loan on the strength of that growth. The real increase was $20,000.\n\nThe audited year was right. The growth was not, because half of the comparison rested on numbers nobody had checked. One paragraph would have told the bank which half.\n\nA changed opinion matters in the same way. Suppose last year's report was qualified, and the company has since corrected the problem and restated that year. A reader with the old report still sees a warning. Unless the new report explains that the opinion on that year has changed and why, the company goes on paying for an error it has fixed.",
           "followups": [
-            "Why might an updated opinion differ?",
-            "Does the current-year opinion change?",
-            "How do issuers handle a predecessor's report?"
+            "What assurance does a compilation provide?",
+            "What must the paragraph say about an updated opinion?",
+            "Would the notes ever mention who audited the prior year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-detail": 1
       }
     },
     {
@@ -335,46 +341,47 @@
       "hash": "afc7465597d6",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask where the information lives. If you could find it by reading the company's statements and notes, the auditor is pointing at it: emphasis of matter. If you could read every page of the statements and never learn it, the auditor is telling you something new: other matter.\n\nA lawsuit in Note 8 is on the company's pages. \"Another firm audited last year\" is not, because that is about the audit rather than the business.\n\nThe names help once you see it. Emphasis stresses something already said, and other covers whatever is left. Under neither does the opinion change.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask where a reader could find the information. If it is in the statements or the notes, the auditor is pointing to it, and that is an **emphasis of matter**. If a reader could study every page and never learn it, the auditor is telling readers something about the audit or the report, and that is an **other matter**.\n\nThe difference shows in what each paragraph says. An emphasis-of-matter paragraph names the note and states that the opinion is not modified with respect to the matter. An other-matter paragraph has no note to cite, so it states the facts itself, such as who audited last year and what they concluded.\n\n| Emphasis of matter | Other matter |\n|---|---|\n| Change in accounting principle | Prior year audited by a predecessor |\n| Restatement | Prior year reviewed or compiled |\n| Special-purpose framework | Updated opinion on a prior year that differs |\n| Major lawsuit or catastrophe | Restriction on use |\n\nA third possibility catches many candidates. The matter concerns the **business** and is **not disclosed**. The question gets a \"no,\" yet it is not an other matter. A missing disclosure is a problem with the statements, and the remedy is a new note or a modified opinion.\n\nFor nonissuers, going concern has a section of its own. For issuers, neither term is used. PCAOB standards speak of explanatory and emphasis paragraphs.",
           "followups": [
-            "Can one report contain both kinds?",
-            "What do the headings of each include?",
-            "What do issuers' reports use instead?"
+            "Can one report contain both kinds of paragraph?",
+            "What does each paragraph's heading have to include?",
+            "Which emphasis-of-matter paragraphs are required?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Grizzly Inc., a private company, wants to mention two things:\n\n1. In February, a cyberattack shut down Grizzly's online store for three weeks. Note 16 describes it.\n2. A different firm audited last year and is not reissuing its report.\n\nFor the first, the deciding question gets a yes, so it goes under **Emphasis of Matter**, refers to Note 16, and says the opinion is not modified. For the second it gets a no. Nothing in the notes says who audited what, so it goes under **Other Matter**, with the date and type of the earlier opinion.\n\nOne report, two headings, and an opinion that is still unmodified.",
+          "text": "The auditor of Grizzly Inc., a private company, wants to mention two things.\n\n1. **A cyberattack.** In February, it shut down Grizzly's online store for three weeks. Note 16 describes it. The information is in the statements, so it goes under **Emphasis of Matter**. The paragraph refers to Note 16 and says that the opinion is not modified.\n2. **A different auditor last year.** That firm is not reissuing its report, and nothing in the notes says who audited what. It goes under **Other Matter**, with the date and type of the earlier opinion.\n\nOne report has two headings, and the opinion is still unmodified.\n\n**Change one fact.** Grizzly has no Note 16, and management refuses to add one. The cyberattack is not in the statements, but it does not become an other matter, because it concerns Grizzly's business and not the audit. If the omission is material, the auditor modifies the opinion. The paragraph about the predecessor is unaffected.",
           "followups": [
-            "What if Note 16 had been left out?",
-            "Is the paragraph on the cyberattack required?",
-            "What else must the predecessor paragraph say?"
+            "Is the paragraph on the cyberattack required or optional?",
+            "What if last year's firm had reissued its report?",
+            "Must Grizzly's audit committee see the wording first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-matters.v2",
           "preset": "card-matters",
-          "text": "The heading tells the reader where to go next. \"Emphasis of Matter\" sends an investor to a note for the full story. Put that heading on something the notes do not contain, and the investor hunts for a disclosure that isn't there, or worse, decides the company has disclosed something it has not.\n\nThe question also catches a more serious mistake. If the matter ought to be in the notes and is not, neither heading will do. An auditor who files a missing disclosure under \"Other Matter\" has let a GAAP departure through with a clean opinion.",
+          "text": "The heading tells the reader where to go next, so the wrong one sends people in the wrong direction.\n\nSuppose Cub Co.'s prior-year statements were compiled, and the auditor puts that fact under \"Emphasis of Matter.\" A loan officer reads the heading, knows that it refers to a disclosure, and searches the notes for one. There is none. The officer decides that it must be a minor point and compares the two years as if both had been audited. Year 1 profit of $90,000, on which nobody gave any assurance, becomes half of the case for a $600,000 loan.\n\nThe deciding question also catches a more serious error. Suppose an auditor learns of a $1,000,000 guarantee that Cub never disclosed, and writes about it under \"Other Matter,\" because it is \"not in the statements.\" The opinion stays unmodified. Users are told that statements with a missing disclosure are fairly presented, and the auditor has put in writing that it knew.\n\nSo the question should be asked in two steps. Is it in the statements? If not, **should** it be? Only when the second answer is no does an other-matter paragraph fit.",
           "followups": [
-            "What is the right response to a missing disclosure?",
-            "Where does going concern fit?",
-            "Which category does a restatement belong to?"
+            "What does the auditor do about the undisclosed guarantee?",
+            "What should the paragraph on a compiled year say?",
+            "How would a public company's report treat these matters?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-vs-other-matter.card-detail": 1
       }
     },
     {
@@ -382,46 +389,47 @@
       "hash": "d72881b0ed04",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Run each one through a single test: would the company itself have written this in its notes?\n\nA restatement: yes, the notes explain what was wrong and how it was fixed. The tax basis: yes, the notes say which rules the statements follow. Both are the company's story, so the auditor emphasizes them.\n\nA compiled prior year: no, that describes what an accountant did, not what the company did. A limit on who may use the report: no again, since the report is the auditor's own document. Those two only the auditor can explain, so they are other matters.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Take each matter and ask whether the company would describe it in its own notes.\n\n- **Restatement: emphasis of matter.** The company's note explains what was wrong and how it was corrected. The auditor points to that note. The paragraph is required when the correction is material.\n- **Tax basis: emphasis of matter.** A note says which framework the statements follow. The auditor makes sure that nobody mistakes them for GAAP statements. This one is required too.\n- **Compiled prior year: other matter.** What an accountant did last year is not part of the company's financial story. The paragraph gives the service, the date of the report, and the fact that no assurance was provided.\n- **Restriction on use: other matter.** The report is the auditor's own document, so only the auditor can say who may use it.\n\nAll four are **required** when they apply, so the sorting has nothing to do with whether the auditor has a choice. It depends on the subject: the statements in the first two, and the audit or the report in the others.\n\nThe tax basis and restricted use sometimes seem to belong together, because both involve special-purpose statements. They are separate questions. Cash-basis or tax-basis statements need an emphasis-of-matter paragraph. A restriction arises with some contractual or regulatory bases, where the statements suit only certain parties.",
           "followups": [
+            "Which matters may be emphasized at the auditor's choice?",
             "Where would a change in accounting principle go?",
-            "Can tax-basis statements also need a restriction?",
-            "Which of the four are required?"
+            "How does going concern doubt fit into this sorting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-example.v2",
           "preset": "card-example",
-          "text": "Sort four more, all for private companies:\n\n| Matter | Paragraph |\n|---|---|\n| Change from LIFO to FIFO, in Note 3 | Emphasis of matter |\n| Last year audited by a firm that is not reissuing its report | Other matter |\n| Major customer owned by the CEO, in Note 7 | Emphasis of matter |\n| Auditor's updated opinion on last year differs from the original | Other matter |\n\nThe first and third have a note number, so the auditor is pointing at something the company disclosed. The second and fourth are about audit reports, which the notes do not discuss.",
+          "text": "Sort four more matters, all for private companies:\n\n1. **Change from LIFO to FIFO, in Note 3.** The company disclosed it: **emphasis of matter**.\n2. **Last year audited by a firm that is not reissuing its report.** Nothing in the notes covers it: **other matter**.\n3. **A major customer owned by the CEO, in Note 7.** The company disclosed it: **emphasis of matter**, if the auditor chooses to add one.\n4. **The auditor's updated opinion on last year differs from the original.** This is about the auditor's own reports: **other matter**.\n\nThe first and third have a note number, and the second and fourth cannot have one.\n\n**Change one fact.** Suppose the company in item 3 has not disclosed that the CEO owns the customer. There is no note to point to. The matter does not move to the other column, because it concerns the business. The auditor asks for the disclosure and, without it, considers modifying the opinion. An empty note number is a warning and not a sorting rule.",
           "followups": [
-            "Which of these are required and which optional?",
-            "What would the updated-opinion paragraph say?",
-            "Where would supplementary information go?"
+            "What must the paragraph about an updated opinion say?",
+            "Which of these four paragraphs are required?",
+            "Where would supplementary schedules go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sorting them wrongly sends a reader to the wrong place for answers. Label a compiled prior year as an emphasis of matter, and a lender looks for a note about it, finds none, and may assume last year's figures were audited like this year's. That is the very misunderstanding the paragraph was meant to prevent.\n\nLabel a tax-basis paragraph as an other matter, and it sounds like a side remark about the audit, when it describes how every number on the page was measured. A buyer who takes tax-basis income for GAAP income could price the business on the wrong figure.",
+          "text": "A label in the wrong place leads a reader to misread the numbers, even when every number is right.\n\nSuppose Bear Co. prepares its statements on the income tax basis, which let it deduct $700,000 of new equipment at once. Its income is $100,000. Under GAAP, with the equipment depreciated over 7 years, the deduction would have been $100,000, so income before tax would have been $600,000 higher: $700,000.\n\nThe auditor mentions the tax basis under \"Other Matter,\" where it looks like a side remark about the audit. A buyer skims past it, takes $100,000 for GAAP income, and offers a price based on that. The owner, who does not see why the offer is so low, accepts. The mistake cost the owner most of the value of the business.\n\n\"Emphasis of Matter,\" with a reference to Note 1, would have told the buyer that every amount on the page was measured under different rules, and where to read about them.\n\nThe reverse error is just as misleading. Under \"Emphasis of Matter,\" a compiled prior year sends a lender looking for a note that does not exist, and the lender may then assume that both years were audited.",
           "followups": [
-            "What does the compiled-year paragraph have to say?",
-            "Which reports must be restricted?",
-            "How would an issuer report the restatement?"
+            "Why must a special-purpose framework always be emphasized?",
+            "What does a compiled year's paragraph warn readers about?",
+            "When must the use of a report be restricted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.sorting-paragraphs.card-detail": 1
       }
     },
     {
@@ -429,46 +437,47 @@
       "hash": "0d0126b8124e",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The auditor tells those overseeing the company, \"We plan to include this paragraph, and here is the wording.\"\n\nThey can ask questions, correct facts, or improve the related note. But they cannot veto or control the paragraph. The report is the auditor's own statement, so outsiders can trust that the client did not edit it.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor owes those charged with governance two pieces of information before the report is released: that a paragraph is expected, and the wording proposed for it. The duty covers both kinds of paragraph, emphasis-of-matter and other-matter, whether a standard requires them or the auditor chose them.\n\n**What the client gains.** The board or audit committee is not surprised by its own audit report. It learns why the auditor thinks readers should notice the matter, and it can prepare for questions from a bank or an owner.\n\n**What the auditor gains.** The discussion can bring out a mistake. The note that the paragraph cites might be about to change, a date might be wrong, or the committee might know something that affects the auditor's judgment.\n\n**What does not change.** The report belongs to the auditor. The committee may comment, object, or point out errors of fact. It cannot remove the paragraph or rewrite it. If a client could veto such paragraphs, readers would see only the ones that the client did not mind.\n\nOn the exam, wrong choices use words such as \"obtain approval,\" \"obtain written consent,\" or \"agree on the wording.\" Another wrong choice sends the communication only to management. The requirement is to communicate with **those charged with governance**, such as the audit committee.",
           "followups": [
-            "Who counts as \"those charged with governance\"?",
-            "Does this apply to optional paragraphs too?",
-            "What if the note changes after the discussion?"
+            "What must be in the statements before the paragraph is used?",
+            "Can a discussion with the board improve a disclosure?",
+            "What are the features of an emphasis-of-matter paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Koala Co., a private company, plans an emphasis-of-matter paragraph on a regulator's investigation described in Note 13. Before releasing the report, the partner shows Koala's board the draft wording.\n\nThe chair says it will upset the bank and asks to have it removed. One director points out that Note 13 gives the wrong month for the regulator's letter.\n\nThe partner has management fix the month, since that is a fact. The paragraph stays, with its reference to Note 13, because the auditor still judges the investigation fundamental to users' understanding. The board's objection is heard and changes nothing in the report.",
+          "text": "The auditor of Koala Co., a private company, plans an emphasis-of-matter paragraph on a regulator's investigation described in Note 13.\n\n1. **Communicate first.** Before releasing the report, the partner shows Koala's board the draft wording and explains why the matter is important to readers.\n2. **Listen.** The chair says that it will upset the bank and asks to have it removed. A director points out that Note 13 gives the wrong month for the regulator's letter.\n3. **Decide.** Management corrects the month, because that is a fact. The paragraph stays, because the auditor still judges the investigation fundamental to users' understanding.\n\nThe objection was heard, and it changed nothing in the report.\n\n**Change one fact.** A director shows the partner a letter, received that morning, in which the regulator closes the investigation with no action. That is new evidence, not a preference. Note 13 has to be updated, and the auditor may decide that the matter is no longer fundamental. The paragraph can go, because the auditor's own judgment changed.",
           "followups": [
-            "Could the auditor change its mind after listening?",
-            "What if Koala deleted Note 13 instead?",
-            "What else does the auditor tell the board about the report?"
+            "What if Koala deleted Note 13 instead of keeping it?",
+            "Is a paragraph about an investigation ever required?",
+            "Who counts as those charged with governance at Koala?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skip the conversation and the board first reads the paragraph after the report has gone to lenders. If the note it cites was renumbered the week before, or a figure in it is wrong, the report has to be corrected in public, and both sides look careless.\n\nGo too far the other way, and treat the board's approval as needed, and the paragraph disappears whenever it is unwelcome. A bank would then see it only for matters the client did not mind mentioning, which are the ones it least needs to hear about.",
+          "text": "Two mistakes are possible here: saying nothing, and asking permission.\n\n**Saying nothing.** Suppose the auditor of Panda Industries releases the report with a paragraph that cites Note 15. The week before, management had added a new note, and the fire is now in Note 16. Note 15 describes a pension plan. The bank reads the paragraph, turns to Note 15, and finds nothing about a fire. The report has to be corrected and sent again, and the bank wonders what else was missed. A short talk with the audit committee would have caught the number.\n\n**Asking permission.** Suppose the board objects, and the auditor takes the paragraph out to keep the peace. The bank renews a $3,000,000 loan without noticing that the main plant is gone. The fire was in the notes, so the statements were complete, but the auditor had judged that readers needed to be steered there, and then let the client overrule that judgment.\n\nThe first mistake harms accuracy. The second harms independence, and it is the more serious one, because nobody outside would ever know that a paragraph had been removed.",
           "followups": [
-            "What does the auditor gain from the conversation?",
-            "Does the same duty cover other-matter paragraphs?",
-            "What protects the auditor's right to decide?"
+            "Does the duty also apply to other-matter paragraphs?",
+            "Which catastrophe-related matters may the auditor emphasize?",
+            "What if management changes the note after the discussion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-plain": 2,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-detail": 1
       }
     },
     {
@@ -476,46 +485,47 @@
       "hash": "1a70583c76d4",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In a public company's report, the difference is \"must\" versus \"may.\"\n\nSome facts are too important to leave to choice, such as doubt about whether the company will survive the year. The PCAOB orders the auditor to say something, and that is an explanatory paragraph. Other facts are simply worth pointing out, such as a large deal with a director. The auditor decides, and that is an emphasis paragraph.\n\n\"Emphasis of matter\" and \"other matter\" are the AICPA's names, used for private companies. They split paragraphs by where the information is found, not by whether the paragraph is required.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In an issuer's report, the names divide the paragraphs by whether the auditor had a choice.\n\n**Explanatory paragraph: must.** PCAOB standards require this language in specific situations, such as substantial doubt about going concern, a material change in accounting principle, the correction of a material misstatement, and a division of responsibility with another auditor.\n\n**Emphasis paragraph: may.** The auditor decides that a matter deserves attention, such as a large transaction with a director, an important subsequent event, or an uncertainty. The matter must be **disclosed in the financial statements**. As with a private company, the auditor cannot use the paragraph to supply a missing note.\n\nThe AICPA divides paragraphs differently, by **where the information is found**. Emphasis of matter covers what the statements disclose, whether the paragraph is required or optional. Other matter covers what they do not contain. So the words do not translate one for one. An accounting change is an explanatory paragraph for an issuer and an emphasis-of-matter paragraph for a nonissuer, and it is required in both.\n\nNeither PCAOB paragraph changes the opinion.\n\nOn the exam, first find out who the client is. \"Issuer,\" \"public company,\" or \"files with the SEC\" means PCAOB vocabulary. A choice that puts an \"emphasis-of-matter paragraph\" in an issuer's report is wrong for the name alone, even when the facts seem to fit.",
           "followups": [
-            "Which situations require explanatory language?",
-            "Must an emphasized matter be disclosed in the notes?",
-            "Does either paragraph change the opinion?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc. is a public company. This year:\n\n- It changed the way it recognizes revenue under a new standard, with a material effect on comparability, as Note 2 explains. The auditor **must** add an **explanatory** paragraph.\n- It bought a warehouse from its chair for $6,000,000, as Note 11 explains. The auditor **may** add an **emphasis** paragraph, and decides to.\n\nIf Polar were private, both would come under the heading \"Emphasis of Matter\": the first because AICPA standards require it, the second by choice. The facts and the notes are the same, and only the vocabulary changes.",
-          "followups": [
-            "How would going concern doubt be reported for each?",
-            "Could the warehouse purchase be a critical audit matter?",
-            "What if Note 11 left out the price?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-matters.v1",
-          "preset": "card-matters",
-          "text": "An investor in a public company can count on one kind of paragraph and not on the other. If there were substantial doubt about survival, the report would have to say so, and its silence means something. If there were a big related party deal, silence means only that the auditor chose not to mention it, and the investor has to read the notes.\n\nFor the firm, taking a required paragraph for an optional one is a violation of PCAOB standards. A shareholder who bought in without being warned of the doubt would have a strong complaint.",
-          "followups": [
+            "Which three situations require explanatory language?",
             "How is a predecessor's report handled for issuers?",
-            "Which PCAOB standard covers going concern?",
-            "Where do critical audit matters fit in?"
+            "Where does a nonissuer's report show going concern doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. Two things happened this year.\n\n1. **A new accounting method.** Polar changed how it recognizes revenue under a new standard, with a material effect on comparability, as Note 2 explains. The auditor **must** add an **explanatory** paragraph.\n2. **A related party purchase.** Polar bought a warehouse from its chair for $6,000,000, as Note 11 explains. No standard requires a paragraph. The auditor **may** add an **emphasis** paragraph, and decides to.\n\nBoth paragraphs refer to a note, and the opinion is unqualified with either one.\n\n**Change one fact.** Polar is a private company. Both paragraphs now come under a heading that includes \"Emphasis of Matter.\" The first is required by AICPA standards, and the second is still the auditor's choice. The facts, the notes, and the opinion are the same. Only the vocabulary has changed, and with it the way that a reader can tell a required paragraph from an optional one.",
+          "followups": [
+            "What if Note 11 left out the chair's ownership?",
+            "How would a private Polar's predecessor auditor be mentioned?",
+            "What is the third situation that requires explanatory language?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A reader of an issuer's report can draw a conclusion from one kind of silence and not from the other.\n\nIf there were substantial doubt that the company could continue, the report would have to say so. Its absence means that the auditor did not conclude that such doubt existed. If there were a large deal with a director, the report might not mention it, and the reader has to look in the notes.\n\nSuppose an investor in Grizzly Inc., a public company, sees no paragraph about related parties and assumes that there are none. Note 18 discloses that Grizzly pays its chair's firm $8,000,000 a year for shipping, well above what others charge. The auditor was satisfied with the note and chose not to emphasize it. The investor pays for shares on the assumption that Grizzly's costs are ordinary.\n\nFor the audit firm, the mistake runs the other way. Treating a required paragraph as optional violates PCAOB standards. If the firm leaves out the going concern paragraph because management asks it to, shareholders who buy without the warning may lose everything, and the firm has no judgment to point to in its defense.",
+          "followups": [
+            "What must be true before a matter can be emphasized?",
+            "Which PCAOB standard covers going concern?",
+            "Does an explanatory paragraph make an opinion qualified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-vs-emphasis.card-detail": 1
       }
     },
     {
@@ -523,46 +533,47 @@
       "hash": "14ea7b3f83e2",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Each case changes how to read an otherwise clean report.\n\nGoing concern doubt means the company may not survive. A change in principle or a material correction means years may not be comparable. Dividing responsibility means another firm audited part, and this auditor does not take responsibility for it.\n\nThe opinion itself can stay unqualified.",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In each case, the opinion can be unqualified, and the reader still needs a fact to use the report properly.\n\n1. **Substantial doubt about going concern (AS 2415).** The statements may be fair, and the company may still fail within the year. Assets carried as if they will be used for years could be worth much less in a liquidation.\n2. **A change in principle or a correction (AS 2820).** Two years in the same table were measured differently, or an earlier figure was wrong. The requirement applies when the effect on **comparability** is material.\n3. **Dividing responsibility (AS 1206).** Another firm audited part of the company, such as a foreign subsidiary, and the lead auditor refers to that firm's work instead of taking responsibility for it. The paragraph shows how much of the company the other firm covered.\n\nThese are examples of required explanatory language. Large lawsuits, related party transactions, and subsequent events are not among them. For those, an **emphasis paragraph** is available at the auditor's discretion.\n\nCompare a nonissuer. An accounting change or a restatement gets an emphasis-of-matter paragraph, and going concern doubt gets its own section. The substance is similar and the form is not.\n\nIf the going concern disclosure is **inadequate**, an explanatory paragraph is not enough. The statements then depart from GAAP, and the opinion itself has to change.",
           "followups": [
-            "What does \"divides responsibility\" mean for investors?",
-            "How would a nonissuer's report show going concern doubt?",
-            "What if the accounting change is immaterial?"
+            "How does an emphasis paragraph differ from an explanatory one?",
+            "What happens when a predecessor audited an issuer's prior year?",
+            "Can an auditor add paragraphs that no standard requires?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a public company, reports this year that:\n\n- it restated Year 1 to correct a $9,000,000 overstatement of inventory;\n- a customer has sued it for $20,000,000, as disclosed in Note 12;\n- a Canadian firm audited its Canadian subsidiary, and Grizzly's auditor names that firm's part of the work rather than taking responsibility for it.\n\nThe report must have explanatory language for the restatement and for the divided responsibility. The lawsuit is not one of the required cases. The auditor may add an emphasis paragraph about it, since Note 12 discloses it, or may leave it out.",
+          "text": "Grizzly Inc., a public company, has three matters this year.\n\n1. **A restatement.** It corrected a $9,000,000 overstatement of Year 1 inventory, a material amount. **Explanatory language is required.**\n2. **A lawsuit.** A customer has sued for $20,000,000, as Note 12 discloses. This is **not** one of the required cases. The auditor may add an emphasis paragraph or leave it out.\n3. **Another auditor.** A Canadian firm audited the Canadian subsidiary, and Grizzly's auditor refers to that firm's work instead of taking responsibility for it. **Explanatory language is required.**\n\nThe opinion can still be unqualified, provided that the statements are fairly presented.\n\n**Change one fact.** Grizzly has only $5,000,000 of cash and no way to borrow, and it is likely to lose the lawsuit. The suit may now raise substantial doubt about whether Grizzly can continue. If the auditor concludes that it does, an explanatory paragraph is required. The reason is the doubt about going concern, and not the size of the lawsuit.",
           "followups": [
-            "What if the lawsuit raised doubt about survival?",
-            "Is the opinion on Grizzly still unqualified?",
-            "How would a private company's report show the restatement?"
+            "What if Grizzly did not disclose the lawsuit?",
+            "How would a private company report the restatement?",
+            "What if the lead auditor took responsibility for the Canadian work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-matters.v2",
           "preset": "card-matters",
-          "text": "Say a retailer is almost out of cash. Its statements still carry stores at cost less depreciation, as if it will go on using them for years. A shareholder who sees only \"present fairly\" may buy, and lose everything in a bankruptcy the auditor saw coming.\n\nThe other two are quieter. An unflagged change makes a new method look like growth. An unmentioned second auditor lets investors think that one firm checked everything, and when the foreign subsidiary turns out to be a fraud, they find that the firm they trusted never looked at it.",
+          "text": "A clean opinion answers one question: are the statements fairly presented? Each of the three cases leaves a second question open that could cost an investor a great deal.\n\nGoing concern is the starkest. Suppose Panda Industries, a public retailer, has $2,000,000 of cash and $30,000,000 of debt due in six months. Its stores are carried at $60,000,000, on the assumption that it will go on using them. In a forced sale, they might bring $25,000,000. An investor who sees only \"present fairly\" buys $100,000 of shares. If Panda fails, creditors are paid first, and the shares are worth nothing. The auditor had seen the danger. An explanatory paragraph is what passes that knowledge on.\n\nThe other two do their damage quietly. Without a paragraph on an accounting change, a new method can look like growth. Without one on divided responsibility, investors think that a single firm examined everything. If the foreign subsidiary's figures turn out to be false, they discover too late that the firm they trusted had never examined them, and had not said so.\n\nThese are required because an investor cannot ask about something they do not know to look for.",
           "followups": [
-            "Which standard covers the accounting change?",
-            "Can the auditor add other paragraphs by choice?",
-            "Does going concern doubt change the opinion?"
+            "What if Panda's notes said nothing about the debt?",
+            "How does a private company's report present going concern doubt?",
+            "Why is a material lawsuit left to the auditor's choice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-plain": 2,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-example": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-detail": 1
       }
     }
   ]

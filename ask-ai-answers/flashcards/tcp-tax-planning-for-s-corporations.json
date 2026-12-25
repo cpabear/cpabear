@@ -6,46 +6,47 @@
       "hash": "c2eb360c54c0",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "On the day a company becomes an S corporation, the tax law takes a snapshot. For each thing the company owns, it asks how much more it is worth than its tax cost, and it adds up the answers. Some things are worth less, and those count against the total.\n\nThe snapshot measures the growth that happened while the company was a C corporation, and that growth is all this tax may still reach. Whatever the company sells over the next five years, it can never pay this tax on more than the total in the picture.",
+          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net unrealized built-in gain (NUBIG) is what the corporation would have gained by selling everything it owned on the first day of its first S year. It is the fair market value of all its assets less their total basis on that day.\n\n**Why it exists.** Growth from C corporation years should not escape the corporate tax just because the company elected S status. Growth after the election should. NUBIG draws the line between the two, in dollars.\n\n**Why losses count.** A sale of everything that day would have produced a net gain, with the losers offsetting the winners. The corporate tax would have reached only that net figure, so the built-in gains tax stops there too.\n\n**What goes in.** Every asset held on that day, and for a cash-method corporation, its uncollected receivables and unpaid expenses as well. Assets bought later never enter the figure, and later changes in value do not move it.\n\n**What it caps.** The running total of built-in gain taxed over the whole 5-year recognition period. It is not a yearly limit, and it is separate from the limit on each asset. One asset's own built-in gain can be larger than NUBIG when other assets had fallen in value.\n\nAn exam question may list several gains and one loss, then ask for the most that could ever be taxed. If the net figure is zero or negative, there is no built-in gains tax at all.",
           "followups": [
-            "Do cash-method receivables count in the total?",
-            "What happens to growth after the conversion date?",
-            "When does the recognition period start and end?"
+            "When does the recognition period start and end?",
+            "How is built-in gain on a single asset figured?",
+            "Which carryforwards from C years reduce the tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **List each difference on the conversion date.** Land +$100,000, equipment +$50,000, inventory -$20,000.\n2. **Net them all.** $100,000 + $50,000 - $20,000 = **$130,000**.\n3. **Use it as a ceiling.** If the corporation sells the land one year and the equipment the next, it recognizes $100,000 + $50,000 = $150,000 of built-in gain. Only $130,000 can be taxed over the whole period, so the most it can pay is 21% × $130,000 = $27,300.\n\nThe slip is to add only the gains and stop at $150,000. The inventory lowers the ceiling even if it is never sold at a loss during the period.",
+          "text": "1. **List each difference on the conversion date.** Land +$100,000, equipment +$50,000, inventory -$20,000. Use values and bases on that day only, because the figure is fixed then.\n2. **Net them all.** $100,000 + $50,000 - $20,000 = **$130,000**. This is NUBIG.\n3. **Find the built-in gain that sales could bring out.** If the corporation sells the land in one year and the equipment in the next, it recognizes $100,000 + $50,000 = $150,000 of built-in gain.\n4. **Apply the ceiling.** Only $130,000 of that $150,000 can be taxed over the recognition period. The first sale uses $100,000 of it, so $130,000 - $100,000 = $30,000 is left for the second.\n5. **Find the most tax possible.** 21% × $130,000 = $27,300, before any C year carryforwards.\n\nThe usual mistake is to add only the gains and stop at $150,000, which gives a maximum tax of 21% × $150,000 = $31,500. The inventory lowers the ceiling even if it is never sold during the period.",
           "followups": [
-            "What if inventory and land are sold in one year?",
-            "How much could be taxed in the second year here?",
-            "What if the total came out negative?"
+            "What if inventory and land were sold in one year?",
+            "How would a C year NOL change the maximum tax?",
+            "What happens to land growth after the conversion date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leaving the inventory out of the count sets the ceiling $20,000 too high, which could cost the company 21% × $20,000 = $4,200 of tax it does not owe. The shareholders pay for it, since the money comes out of what they could have taken home.\n\nThe figure has to be right on one particular day, and it may be needed five years later. An appraisal made at conversion settles what everything was worth, including the assets that had lost value. Without one, the company is left arguing about old prices with an IRS that has no reason to accept the lower number.",
+          "text": "A company switching to S status rarely sells everything at once. It sells a building in one year and some equipment in another, and each sale looks like its own taxable event. NUBIG is what keeps those separate sales from adding up to more tax than one big sale on the conversion date would have caused.\n\nSuppose the preparer builds the figure from the appraised land and equipment and leaves out the inventory, since it \"had no gain.\" The file now shows a ceiling of $150,000 instead of $130,000. When the equipment is sold, the corporation pays tax on $20,000 too much, which is 21% × $20,000 = $4,200. The tax expense on the corporation's return is overstated, and the shareholders bear it, because the money comes out of what they could have taken home.\n\nNothing on the return would point to the error. The figure was set on one day and may be used five years later by a different preparer. That is why the appraisal at conversion should cover the assets that had lost value, not only the ones that had grown.",
           "followups": [
-            "How do built-in losses reduce the tax on a sale?",
-            "What records should be kept from the conversion date?",
-            "Which carryforwards reduce the gain that is taxed?"
+            "How do recognized built-in losses offset gains in the same year?",
+            "Why should a company keep records from the conversion date?",
+            "Which assets should be sold first during the period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "2fd7c0d9bd5a",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The land grew by $130,000 in all, but in two stretches. The first $80,000 came while the company was a C corporation, when any sale would have been taxed to the company. The other $50,000 came after it switched.\n\nSwitching to S status is not meant to erase the company-level tax on the first stretch. So if the land is sold within five years, the company pays the 21% it would have owed on that part. The later growth is treated like any S corporation gain and is taxed only to the owners.",
+          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The tax reaches only the growth that happened while the company was a C corporation. The land's gain comes in two layers: $80,000 that was already there on the conversion date, and $50,000 that came later.\n\n**Why the first layer is taxed to the corporation.** Had the land been sold the day before the election, the C corporation would have paid tax on that gain. The built-in gains tax keeps an election from erasing it. The later layer grew under S status, so it is taxed only to the shareholders.\n\n**The conditions.** The corporation must once have been a C corporation, it must have held the asset on the first day of its first S year, and it must recognize the gain within 5 years of that day.\n\n**The amount.** Tax the smaller of the actual gain or the built-in gain at conversion. If the land had sold for $280,000, the gain would be $60,000, and only $60,000 would be taxed, since built-in gain that disappeared was never recognized. The corporation's taxable income and its NUBIG can lower the amount further.\n\n**The shareholders.** They still report the whole gain, because it passes through like any other. The tax the corporation paid also passes through, as a loss, so they are not taxed on money that went to the IRS.\n\nAn exam question may give the sale price, the basis, and the conversion-date value. The conversion-date value is the one candidates skip.",
           "followups": [
-            "What if the land were sold in the sixth year?",
-            "What if the land had sold for only $280,000?",
-            "Which other limits can lower the tax?"
+            "Does an installment sale avoid this tax?",
+            "What if the corporation had a C year NOL?",
+            "Would distributing the land to a shareholder trigger the tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Total gain.** $350,000 - $220,000 = $130,000.\n2. **Built-in part.** At conversion, the land was worth $300,000 against a basis of $220,000, so $80,000 was already there.\n3. **Check the period.** The third S year is inside the five.\n4. **Tax the smaller amount.** $80,000 is less than $130,000: 21% × $80,000 = **$16,800**, assuming the taxable income and NUBIG limits are higher.\n5. **Pass it through.** The shareholders report the $130,000 gain and a $16,800 loss, a net of $113,200.\n\nThe slip is 21% × $130,000 = $27,300, which taxes growth that came after conversion.",
+          "text": "1. **Find the total gain.** $350,000 - $220,000 = $130,000. This is what the corporation recognizes and what passes through.\n2. **Find the built-in part.** $300,000 value at conversion - $220,000 basis = $80,000. This growth belongs to the C years.\n3. **Check the recognition period.** The third S year is inside the 5 years, so the tax applies.\n4. **Take the smaller amount.** $80,000 is less than $130,000, so $80,000 is recognized built-in gain, assuming taxable income and NUBIG are at least that high.\n5. **Apply the rate.** 21% × $80,000 = **$16,800**, paid by the corporation.\n6. **Pass the results through.** The shareholders report the $130,000 gain and a $16,800 loss, a net of $113,200.\n\nThe most common wrong answer is 21% × $130,000 = $27,300, which taxes the $50,000 of growth that came after conversion. Another is 21% × $50,000 = $10,500, which taxes the later growth and lets the built-in gain go.",
           "followups": [
-            "Why do the shareholders deduct the corporation's tax?",
-            "What if a C year NOL were available?",
-            "What if taxable income that year were $50,000?"
+            "What if taxable income that year were only $50,000?",
+            "What if the land were sold in the sixth S year?",
+            "How does the sale use up the NUBIG ceiling?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that knows about this tax can choose. Holding the land until the five years are up saves the whole $16,800, as long as the price holds and the buyer will wait. A company that finds out at the closing has no choice left.\n\nThe value on the day of conversion is what protects the owners. If nobody can show that the land was worth $300,000 that day, the later $50,000 of growth may be treated as built-in too, for another 21% × $50,000 = $10,500. An appraisal costs far less than that.",
+          "text": "Without this tax, a C corporation about to sell appreciated property could elect S status one year, sell the next, and skip a whole level of tax. The 5-year window makes that plan expensive and leaves patient owners alone.\n\nFor the people who own the land, the date of the sale is worth real money. Suppose the board accepts an offer in the third S year and learns about the tax at the closing. The corporation owes $16,800 that nobody put in the price. The cash available for the owners is short by that amount, and it is too late to wait or to use a carryforward.\n\nThe value at conversion matters just as much. If the company has no appraisal, it may be unable to show that the land was worth only $300,000 that day. The IRS could then treat the later $50,000 as built-in gain too, for another 21% × $50,000 = $10,500. The return would have been right, and the owners would still pay, because the evidence was never kept.",
           "followups": [
-            "Do installment payments after five years escape the tax?",
-            "Does distributing the land trigger the same tax?",
-            "What does NUBIG do for later sales?"
+            "What are the main ways to reduce this tax?",
+            "How can a built-in loss asset lower the bill?",
+            "What stops the total tax from exceeding the original growth?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "06a0a6127d4c",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The tax is meant to collect what the company would have paid had it sold everything on its last day as a C corporation, and no more. Three guards keep it there.\n\nThe first looks at one asset: growth after the switch is not taxed. The second looks at one year: a company that had a bad year is not taxed on more than it earned, though the rest may be picked up later. The third looks at the whole five years: the running total cannot pass the net growth that existed on the day of the switch.",
+          "id": "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The built-in gains tax is meant to collect what the C corporation would have paid on its growth, and no more. Each limit protects that idea from a different side.\n\n1. **Asset by asset.** For each asset, only the excess of value over basis on the conversion date can be taxed, however much the asset is worth when it is sold. Growth under S status belongs to the shareholders alone. An asset bought after conversion has no built-in gain.\n2. **Year by year.** The corporation is not taxed on more than it would have reported that year as a C corporation. An operating loss therefore shrinks this year's tax. The part cut off is not forgiven. It is treated as built-in gain of the next year, and it can be taxed whenever income allows during the recognition period.\n3. **Over the whole period.** The running total stops at NUBIG, the net growth of all assets on the conversion date. Once it is reached, no more tax applies, even if gain assets are still being sold.\n\nThe second limit works differently from the other two. The first and third remove gain from the tax for good. The second usually only delays it.\n\nOn the exam, check all three in this order, and use the smallest figure that applies. Then subtract C year NOL and capital loss carryforwards, which reduce the gain taxed but are not limits themselves.",
           "followups": [
-            "What happens to the excess when the period ends?",
-            "How is the net growth on the switch day measured?",
-            "Do C year losses reduce the taxed amount too?"
+            "How do built-in losses fit into these limits?",
+            "What does a C year business credit reduce?",
+            "Do installment payments after the period still count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, an S corporation, has NUBIG of $170,000. In its second S year, it sells a building with $200,000 of built-in gain at conversion and has an operating loss of $80,000.\n\n- **The building:** up to $200,000 could be taxed.\n- **This year's income:** $200,000 - $80,000 = $120,000, so the tax now is 21% × $120,000 = **$25,200**. The other $80,000 carries to next year.\n- **The total:** $170,000 - $120,000 = $50,000 of NUBIG is left, so at most $50,000 of that $80,000 can still be taxed.\n\nEach limit cut the figure at a different point.",
+          "text": "Panda Industries, an S corporation, has NUBIG of $170,000. In its second S year, it sells a building that had $200,000 of built-in gain at conversion. The business also has an operating loss of $80,000.\n\n1. **The asset:** up to $200,000 is built-in gain.\n2. **The year:** taxable income as a C corporation is $200,000 - $80,000 = $120,000.\n3. **The period:** NUBIG allows $170,000.\n\nThe smallest is $120,000, so the tax is 21% × $120,000 = **$25,200**. The other $80,000 carries to the next year. But only $170,000 - $120,000 = $50,000 of NUBIG is left, so at most $50,000 of it can ever be taxed.\n\n**Change one fact.** The business earns a profit of $80,000 instead. Taxable income is $280,000 and no longer matters. NUBIG is now the smallest figure, so the tax is 21% × $170,000 = $35,700. Nothing carries over that could be taxed, because the ceiling has been used up.",
           "followups": [
-            "What would next year's tax be with enough income?",
-            "How is taxable income figured for this limit?",
-            "What if the building had grown after conversion?"
+            "What if Panda sold it in the sixth S year?",
+            "Why can NUBIG be smaller than one building's gain?",
+            "How would a $30,000 C year NOL change the tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "Forgetting a limit means paying tax that is not owed, at 21 cents on the dollar. A company that taxes the full price growth on one asset, or keeps paying after its total has reached NUBIG, is giving money away, and no IRS letter will arrive to say so.\n\nThe yearly limit works differently from the others. It delays the tax rather than canceling it, so a company that sells in a poor year should not spend the saving. The part held back returns in a later year of the recognition period once there is income, and it must be tracked until then.",
+          "text": "Each limit answers a fair complaint from the company: \"that growth came later,\" \"we did not earn that much,\" or \"we have already paid on all of it.\" A preparer who forgets one overpays, and no IRS letter is likely to say so.\n\nTake Kodiak Co., with NUBIG of $300,000. It has paid tax on $260,000 of built-in gain over three years, then sells a warehouse with $100,000 of built-in gain. Only $300,000 - $260,000 = $40,000 is left under the ceiling, so the tax is $8,400. A preparer who looks at the warehouse alone computes 21% × $100,000 = $21,000. The corporation overpays by $12,600, and the shareholders have that much less to take out.\n\nThe yearly limit causes the opposite problem. A company that sells in a poor year sees a small tax and spends the difference. The rest comes back in a later year of the period, once there is income to absorb it. If nobody tracked it, that year's return understates the tax, and the company pays it later with interest.",
           "followups": [
-            "Which assets should be sold first during the period?",
-            "How is the running total against NUBIG tracked?",
-            "What happens to built-in losses in the same year?"
+            "Which sales would not use up any NUBIG?",
+            "How does the timing of sales reduce the tax?",
+            "How do cash-method receivables affect the ceiling?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.limits-on-built-in-gains-tax.card-detail": 1
       }
     },
     {
@@ -147,37 +150,37 @@
       "hash": "66dbd8cbc977",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Before it switched, the company lost $50,000 that it never got to deduct. Those losses belong to its old life as a C corporation. The owners cannot take them on their own returns.\n\nThe built-in gains tax is also a piece of that old life: the company itself is taxed on growth from its C years. So the law lets the two meet. The old loss wipes out $50,000 of the old gain, and only the other $150,000 is taxed. If the company never has such a gain, the loss may just sit there until it is no use to anyone.",
+          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Losses from C corporation years belong to the corporation, not to its owners. After an S election, the corporation usually pays no income tax, so it has nothing to use those losses against. The built-in gains tax is the main exception, because it is a corporate tax on growth from the same C years. The law lets the old loss meet the old gain.\n\n**Why the shareholders cannot have it.** An S corporation passes through only the items of its S years. A C year loss arose when the corporation and its owners were separate taxpayers, so it stays behind.\n\n**What reduces what.**\n\n- **NOL carryforwards** and **capital loss carryforwards** from C years reduce the gain that is taxed. Each dollar saves 21 cents.\n- **Business credit carryforwards** from C years reduce the tax itself. Each dollar saves a full dollar.\n\n**What the loss does not do.** It does not shrink the gain the shareholders report. They still pick up the full $200,000, less the $31,500 of tax that passes through as a loss. Nor does it give back room under NUBIG, which counts the gain recognized before the NOL.\n\nWatch the source of the loss on the exam. A loss from an S year already passed through to the shareholders, so it is not a carryforward the corporation can use here.",
           "followups": [
-            "Do old capital losses work the same way?",
-            "What do C year tax credits reduce?",
-            "Can the loss be used if S status ends?"
+            "Which other steps can reduce the built-in gains tax?",
+            "What limits the gain taxed in a low-income year?",
+            "When does the recognition period end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the gain.** Recognized built-in gain is $200,000.\n2. **Take off the C year loss.** $200,000 - $50,000 = $150,000.\n3. **Apply the rate.** 21% × $150,000 = **$31,500**.\n\nWithout the loss, the tax would be 21% × $200,000 = $42,000, so the old loss saves $10,500, which is 21% of $50,000.\n\nOne slip is to subtract the $50,000 from the tax itself. A loss reduces the gain that is taxed; only C year business credits come off the tax. The other is to hand the loss to the shareholders on their K-1s, where it cannot go.",
+          "text": "1. **Start with the recognized built-in gain.** $200,000, assuming the taxable income and NUBIG limits are at least that high. The NOL comes off this amount, so it has to be found first.\n2. **Take off the C year loss.** $200,000 - $50,000 = $150,000. The NOL works against the gain that is taxed, not against the tax.\n3. **Apply the corporate rate.** 21% × $150,000 = **$31,500**.\n4. **Check the saving.** Without the loss, the tax would be 21% × $200,000 = $42,000. The difference is $42,000 - $31,500 = $10,500, which equals 21% × $50,000.\n\nThe most common slip is to ignore the NOL, on the thought that C year losses die with the election, and answer $42,000. The other is to subtract the loss from the tax: $42,000 is less than $50,000, so the tax would seem to vanish. Only business credits from C years come off the tax itself.",
           "followups": [
-            "What if the gain had been only $100,000?",
-            "Does the loss reduce the gain shareholders report?",
-            "How much NUBIG is left after this sale?"
+            "What if the $50,000 were a business credit instead?",
+            "How much would shareholders report from this sale?",
+            "What if the corporation's taxable income were only $120,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters.v3",
           "preset": "card-matters",
-          "text": "Companies often switch to S status after some bad years, so an unused loss is common. It is easy to forget, because it does nothing in the years when there is no built-in gain. Missing it here costs 21% × $50,000 = $10,500.\n\nIt can also change the plan. The usual advice is to wait five years before selling anything with built-in gain. But a company with a $50,000 loss from its C years can sell something with $100,000 of built-in gain now and pay tax on only half of it. Waiting out the full period for every asset would leave the loss with nothing to offset.",
+          "text": "Many companies elect S status after some bad years, so an unused loss is common. It shows nowhere on the shareholders' returns and does nothing in the years without a built-in gain. By the time the corporation sells something, the person preparing the return may never have seen the old C returns.\n\nIf the loss is missed here, the corporation's tax is overstated by 21% × $50,000 = $10,500. The shareholders get $10,500 less, and the loss may never find another use.\n\nIt should also shape the plan, not only the return. The usual advice is to hold every asset with built-in gain until the 5 years are over. Suppose Bear Co. has a $50,000 NOL and two parcels, one with $50,000 of built-in gain and one with $400,000. Following the usual advice for both leaves the NOL with nothing to offset. Selling the small parcel now costs little or no built-in gains tax, and the large one can still wait. Owners who never hear about the loss turn down buyers they could have accepted.",
           "followups": [
-            "Which assets should be held until the period ends?",
-            "Does the taxable income limit still apply here?",
-            "How do built-in losses differ from old NOLs?"
+            "How does NUBIG cap the gain on the large parcel?",
+            "Why does waiting out the period avoid the tax?",
+            "Can built-in losses offset gains in the same way?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -185,8 +188,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters": 2
+        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "c430effd9e5d",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company three years into S status might think it can beat the five-year clock: sell now, but have the buyer pay later, after the clock runs out.\n\nThe law looks at when the deal was made, not when each check arrives. The growth was built in, and the sale happened inside the window, so every payment carries a piece of taxable built-in gain, even one that comes in year eight. Spreading out the payments spreads out the tax. It does not remove it.",
+          "id": "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What counts is when the corporation sells, not when the buyer pays. An installment sale spreads the gain over the years the payments arrive, so it looks like a way to push gain past the end of the 5 years. The law closes that route by treating each later payment's gain as if it still fell inside the recognition period.\n\n**Why the rule works that way.** The purpose of the tax is to catch C year growth that is sold too soon after the election. A sale in the third S year is just as soon whether the buyer pays at the closing or over ten years. If payment dates controlled, every company could avoid the tax by financing the buyer.\n\n**What the installment method still does.** It spreads the tax, because each payment brings its share of the built-in gain. That helps with cash flow, since the corporation pays as it collects. It does not reduce the total.\n\n**What does work.** Hold the asset until the 5 years are over and sell it then. The recognition period runs 5 years from the first day of the first S year, so a corporation that converted on January 1, Year 1, is free from January 1, Year 6. C year NOLs and same-year built-in losses can also reduce the gain.\n\nThe trap answer on the exam may give the date of the payment and stay quiet about the date of the sale. Look for the sale date first.",
           "followups": [
-            "When does the five-year period begin?",
-            "How is each payment's built-in gain figured?",
-            "Is a gift or distribution inside the period taxed too?"
+            "How is recognized built-in gain on an asset measured?",
+            "Does a property distribution inside the period also trigger the tax?",
+            "Which assets can be sold early with little tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. became an S corporation on January 1, Year 1, with land that had a basis of $100,000 and a value of $400,000. In Year 4 it sells the land for $400,000, payable $100,000 a year in Years 4 through 7.\n\nThe gain is $300,000, or 75% of the price, so each payment brings $75,000 of built-in gain. The tax is 21% × $75,000 = $15,750 a year, assuming enough taxable income. It is owed in Years 6 and 7 as well, although the recognition period ended with Year 5. The total is **$63,000**.\n\nA sale made in Year 6 would have owed none of it.",
+          "text": "Cub Co. became an S corporation on January 1, Year 1. It held land with a basis of $100,000 and a value of $400,000. In Year 4, it sells the land for $400,000, payable $100,000 a year in Years 4 through 7.\n\n1. **Gain:** $400,000 - $100,000 = $300,000, all of it built in at conversion.\n2. **Share of each payment:** $300,000 ÷ $400,000 = 75%, so each payment brings $75,000 of built-in gain.\n3. **Tax on each payment:** 21% × $75,000 = $15,750, assuming enough taxable income.\n4. **Years 6 and 7:** the recognition period ended with Year 5, but the sale was inside it, so the tax is still owed.\n\nThe total is 4 × $15,750 = **$63,000**.\n\n**Change one fact.** Cub leases the land to the buyer first and does not sell it until January of Year 6. The sale is now outside the period, and none of the $300,000 is subject to the tax. The shareholders still report the gain either way.",
           "followups": [
-            "What if part of the growth came after conversion?",
-            "How do the shareholders report each payment?",
-            "Could a C year NOL offset these payments?"
+            "What if $50,000 of the gain came after conversion?",
+            "How would a C year NOL change the first payment's tax?",
+            "What if Cub's income in Year 5 were very low?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-matters.v2",
           "preset": "card-matters",
-          "text": "The seller who takes payments over time to dodge this tax ends up worse off on both counts. The company still owes the 21%, and it has also taken on the risk that the buyer stops paying.\n\nThe calendar needs just one check: is the sale before or after the end of the fifth S year? On $300,000 of built-in gain, that date is worth $63,000 to the owners. If the buyer can wait, moving the sale itself by a few months can save the whole amount. If the buyer cannot wait, the price should reflect the tax.",
+          "text": "The rule keeps the 5-year window from being meaningless. It also catches owners who plan with half the picture, since the installment method really does delay most other taxes on a sale.\n\nSuppose Grizzly Inc. sells a building near the end of its fifth S year, with $300,000 of built-in gain. The buyer will pay everything two years later, and Grizzly's owners believe that the date saves them from the tax. They agree to a slightly lower price in return for the wait. When the payment arrives, the corporation owes 21% × $300,000 = $63,000. If the return leaves it out, the corporate tax is understated by that amount, and the IRS adds interest.\n\nThe owners are worse off three times over. They took a lower price, they carried the risk that the buyer would not pay, and they still owe the tax. Moving the sale itself by a few months would have saved all $63,000. That is why the date on the sale contract deserves more attention than the payment schedule.",
           "followups": [
-            "What are other ways to reduce the tax?",
-            "Why are payments after the period still taxed?",
-            "What if only low-gain assets are sold now?"
+            "When exactly does the fifth S year end?",
+            "Do shareholders get any deduction for the tax?",
+            "What records support the built-in gain amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.installment-sale-and-built-in-gains.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "e2d96a310da3",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The tax reaches back to growth from the company's C years, so it is only fair that drops in value from those years count too. If one asset had gained and another had lost by the day of the switch, the company is taxed on the difference.\n\nThis truck was already down $20,000 on that day, and that part counts. It lost another $10,000 afterward, under the new system. Later growth is not taxed here, and later losses do not help here.",
-          "followups": [
-            "Does the other $10,000 go to the shareholders?",
-            "What proof does the corporation need?",
-            "Can a truck bought after conversion offset anything?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Actual loss.** $80,000 - $50,000 = $30,000, taking the basis as unchanged since conversion.\n2. **Loss built in at conversion.** $80,000 - $60,000 = $20,000.\n3. **Take the smaller.** **$20,000** offsets built-in gains.\n4. **The rest.** $30,000 - $20,000 = $10,000 arose later and offsets no built-in gain.\n\nIf land with $100,000 of built-in gain is sold in the same year, the tax falls from 21% × $100,000 = $21,000 to 21% × $80,000 = $16,800, a saving of $4,200.\n\nThe slip is to use the full $30,000 because that is what the sale lost.",
-          "followups": [
-            "What if the truck had sold for $65,000?",
-            "What if the land is sold the next year instead?",
-            "What do the shareholders report from the truck?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The offset works only in the same year. A company that sells its land in December and its worn-out truck in January pays tax on the whole land gain, and the truck's $20,000 helps nothing. Moving one small sale by a few weeks is worth 21% × $20,000 = $4,200.\n\nThe company also has to prove two things: that it owned the truck on the day of the switch, and what it was worth then. People have the land appraised, because that is where the gain is. The assets that had fallen in value save tax too, and they are the ones nobody writes down.",
+          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The tax falls on net built-in gain, so value lost during the C years counts just as value gained does. The truck was already worth $20,000 less than its basis on the conversion date. That part of the loss belongs to the C years, and it can offset built-in gain.\n\n**Why only $20,000.** The limit mirrors the one on gains. Growth after conversion is not taxed here, so decline after conversion does not help here. The later $10,000 is an ordinary S corporation loss. It passes through to the shareholders with the rest, but it does nothing for the built-in gains tax.\n\n**The conditions.**\n\n- The corporation held the asset on the first day of its first S year.\n- The asset's basis was more than its value on that day.\n- The loss is recognized during the recognition period.\n- The built-in gain it offsets is recognized in the same year.\n\nThe corporation has to prove the first two, which is hard without an appraisal that covered the losers as well as the winners.\n\n**What it is confused with.** A built-in loss offsets gain in the year the loss asset is sold. A C year NOL is a carryforward that waits until there is a gain to use it on. The exam may offer a loss on an asset bought after conversion as a distractor. It offsets no built-in gain at all.",
           "followups": [
             "How do built-in losses affect NUBIG?",
             "Can unpaid C year expenses count as built-in losses?",
-            "What other ways are there to lower the tax?"
+            "What if there is no built-in gain that year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Find the actual loss.** $80,000 basis - $50,000 price = $30,000, taking the basis as unchanged since conversion. This is the loss the corporation recognizes.\n2. **Find the loss built in at conversion.** $80,000 basis - $60,000 value = $20,000. Only this part belongs to the C years.\n3. **Take the smaller.** **$20,000** is recognized built-in loss.\n4. **Set aside the rest.** $30,000 - $20,000 = $10,000 arose after conversion and offsets no built-in gain.\n5. **See what the offset saves.** Suppose land with $100,000 of built-in gain is sold in the same year. The tax falls from 21% × $100,000 = $21,000 to 21% × ($100,000 - $20,000) = $16,800, a saving of $4,200.\n\nThe usual mistake is to offset the full $30,000 because that is what the sale lost. It would give a tax of 21% × $70,000 = $14,700, which is $2,100 too low.",
+          "followups": [
+            "What if the truck had been sold for $65,000?",
+            "What if the land were sold a year later instead?",
+            "What proof of the $60,000 value would the corporation need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A company taxed on its C year gains but denied its C year losses would pay on more than it ever earned. Counting both keeps the tax to the net growth of those years.\n\nThe benefit is easy to waste, because it depends on timing. Suppose Koala Co. sells its land in December, with $100,000 of built-in gain, and gets around to selling the worn-out truck in January. The truck's $20,000 falls in a year with no built-in gain, so it saves nothing. December's tax is 21% × $100,000 = $21,000 instead of $16,800. The shareholders lose $4,200 because two sales were a few weeks apart.\n\nIt is also easy to be unable to prove. People have the land appraised at conversion, since that is where the gain is. Nobody writes down what the old trucks and slow inventory were worth. If the IRS asks years later, the company cannot show the $20,000 decline, and the offset is lost even though the sales were timed well. The return then has to be corrected, with interest.",
+          "followups": [
+            "What other strategies lower the built-in gains tax?",
+            "Does a loss on equipment bought last year help?",
+            "How does the shareholders' share of the loss work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "b616fc0a745c",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A business on the cash method records income only when the money comes in. On the day it switches to S status, it may have done a lot of work it has not been paid for. That work belongs to its C years, but it has not been taxed yet.\n\nIf nothing were done, switching at the right moment would let that income skip the corporate tax. So when the money arrives, it is treated like growth that was already there. Bills left over from the old years get the matching treatment and bring the amount down.",
+          "id": "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A cash-method business reports income when it collects and expenses when it pays. On the day it becomes an S corporation, it may have earned fees that nobody has taxed yet and owe bills that nobody has deducted yet. Both belong to the C years, so the built-in gains tax takes them in.\n\n**Receivables.** Because the income was never reported, the receivables have a zero basis. Their whole value is therefore built-in gain, and collecting them during the recognition period has the same effect as selling an asset that had appreciated.\n\n**Unpaid expenses.** Paying them produces a deduction that would have reduced C corporation income had it been paid a little earlier. It is treated as built-in loss, which offsets the gain of the same year.\n\n**The same items in NUBIG.** The receivables raise the overall ceiling on conversion day, and the unpaid expenses lower it. Leaving them out misstates the ceiling for all five years.\n\n**Who is affected.** Service businesses, mostly: consultants, designers, and other firms that own little property and so expect no built-in gain. An accrual-method corporation has already reported its receivables as income, so collecting them brings no built-in gain.\n\nThe line is when the work was done, not when the cash moved. Fees for work done after conversion are S corporation income, even if they are collected in the same week as the old ones.",
           "followups": [
-            "Why do the receivables have a zero basis?",
-            "Does an accrual-method corporation have this problem?",
-            "Are fees earned after conversion included?"
+            "What if taxable income limits this year's tax?",
+            "Can a loss on conversion-date land offset the collections?",
+            "How long does the recognition period last?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a cash-method design firm, becomes an S corporation on January 1, Year 1. Clients owe it $60,000 for earlier work, and it owes $15,000 of expenses from the year before. It collects and pays everything in Year 1.\n\n- Collecting: $60,000 of recognized built-in gain.\n- Paying: $15,000 of recognized built-in loss.\n\nThe net is $60,000 - $15,000 = $45,000, and the tax is 21% × $45,000 = **$9,450**, if taxable income and NUBIG are at least that high. The $60,000 also passes through to the owners as income.",
+          "text": "Koala Co., a cash-method design firm, becomes an S corporation on January 1, Year 1. Clients owe it $60,000 for work done before that date, and it owes $15,000 of expenses it incurred the year before. During Year 1, it collects and pays everything.\n\n1. **Collect the receivables:** basis is zero, so $60,000 is recognized built-in gain.\n2. **Pay the old expenses:** $15,000 is recognized built-in loss.\n3. **Net the two:** $60,000 - $15,000 = $45,000.\n4. **Apply the rate:** 21% × $45,000 = **$9,450**, if taxable income and NUBIG are at least $45,000.\n\nThe shareholders also report the income and the deduction, along with a $9,450 loss for the tax.\n\n**Change one fact.** Koala used the accrual method. It would have reported the $60,000 as income and deducted the $15,000 in its last C year. Collecting and paying in Year 1 would bring no built-in gain or loss, and no built-in gains tax.",
           "followups": [
-            "What if a client pays in Year 7?",
-            "What about work done in January of Year 1?",
-            "How do these items change NUBIG?"
+            "How would these items change Koala's NUBIG?",
+            "What about design work done in January of Year 1?",
+            "What if Koala had a $20,000 C year NOL?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-matters.v2",
           "preset": "card-matters",
-          "text": "A firm of consultants or designers owns no land and little equipment, so its owners assume that the built-in gains tax is someone else's problem. Then the first year's collections bring a bill. With $60,000 of old receivables, that is up to $12,600 nobody set aside.\n\nThe other half gets missed as well. Old bills paid after the switch reduce the tax, and each $10,000 of them left out of the computation costs $2,100. The list of what was owed to and by the company on the switch date takes an afternoon to make that week, and much longer three years later.",
+          "text": "A firm that sells its time could otherwise pick a conversion date just before its clients pay. The fees earned as a C corporation would then skip the corporate tax completely. Treating old receivables as built-in gain stops that.\n\nThe surprise lands on owners who thought the tax was about land and buildings. Suppose a consulting firm converts with $200,000 of receivables, collects them in the spring, and pays the cash out to its two owners. At year-end, the preparer finds up to 21% × $200,000 = $42,000 of corporate tax, and the corporation has no cash left to pay it. The owners have to put money back, and they already owe tax on the income that passed through.\n\nThe other half of the rule gets missed too. If the firm also paid $50,000 of old bills and the preparer leaves them out, the tax is overstated by 21% × $50,000 = $10,500. Both errors come from the same gap: nobody made a list of what the firm was owed and what it owed on the conversion date.",
           "followups": [
-            "What limits the tax in a low-income year?",
-            "Would an old NOL reduce this gain?",
-            "What other assets should be valued at conversion?"
+            "What records should be made at conversion?",
+            "What happens if the firm has a loss that year?",
+            "Does the overall ceiling include unpaid expenses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.cash-method-items-at-conversion.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "891ef6c39e1b",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Owners who no longer want S status can simply give it up. It takes a majority of the shares, not everyone.\n\nThe timing works like changing a plan with a grace period. Decide within the first two and a half months, and the change counts from the start of this year, as if it had been made in January. Decide later, and it waits for next January. Either way the company gets one full year under one set of rules, unless the owners pick a different future date themselves.",
+          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Owners who no longer want S status can give it up by filing a revocation. Two questions decide the result: who agreed, and when it was made.\n\n**Who.** Shareholders owning more than half of the shares must consent. Exactly 50% is not enough, and the count is by shares, not by people. This is looser than making the election, which every shareholder has to join. A minority owner can therefore be outvoted on the way out.\n\n**When.** The law gives a short grace period at the start of the year:\n\n- **By the 15th day of the 3rd month,** the revocation reaches back to the first day of that same year. For a calendar-year corporation, that means by March 15.\n- **After that day,** it waits for the first day of the next year.\n- **A later date named in the revocation** is honored instead. It has to be on or after the day of the revocation, never an earlier one.\n\n**Why the default dates fall on January 1.** A change at the start of a year leaves each year whole. Naming a date in the middle of a year splits it into an S short year and a C short year, with two returns.\n\nAn exam question may test the date with a revocation made a few days after March 15, and the consent with owners who hold exactly 50%.",
           "followups": [
-            "What if a midyear date is chosen?",
-            "How soon can the company become an S corporation again?",
-            "Can the owners reach back to last year?"
+            "How is income divided when a year is split?",
+            "How soon can the corporation elect S status again?",
+            "What other events end an S election?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a calendar-year S corporation, has 100 shares: Ava owns 45, Ben 40, and Kai 15. Ava and Kai want to become a C corporation. Ben does not.\n\nAva and Kai hold 60 shares, more than half, so they can revoke without Ben. Ava alone, with 45, could not.\n\n- **Filed March 1, Year 3:** Bear is a C corporation from January 1, Year 3.\n- **Filed May 20, Year 3:** it changes on January 1, Year 4.\n- **Filed May 20, naming July 1, Year 3:** it changes on July 1, and Year 3 is split into an S part and a C part.",
+          "text": "Bear Co., a calendar-year S corporation, has 100 shares. Ava owns 45, Ben owns 40, and Kai owns 15. Ava and Kai want Bear to become a C corporation. Ben does not.\n\n1. **Consent:** Ava and Kai own 45 + 15 = 60 shares, more than half. They can revoke without Ben. Ava alone, with 45, could not.\n2. **Filed March 1, Year 3:** this is before March 15, so Bear is a C corporation from January 1, Year 3.\n3. **Filed May 20, Year 3, with no date named:** the change waits until January 1, Year 4. All of Year 3 stays an S year.\n\n**Change one fact.** The May 20 revocation names July 1, Year 3. The change takes effect on July 1. Year 3 now has an S short year from January 1 to June 30 and a C short year from July 1 to December 31. Bear files Form 1120-S for the first and Form 1120 for the second.",
           "followups": [
-            "What if Ava and Ben disagreed and Kai abstained?",
-            "How is Year 3's income divided if it splits?",
-            "Which returns does Bear file for a split year?"
+            "Could Ben and Kai have revoked together?",
+            "What method divides Year 3's income between the two periods?",
+            "What can the shareholders still do after S status ends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Missing March 15 by a day leaves the owners with another year of S status they did not want. If they revoked to have $1,000,000 of profit taxed at 21% and kept in the business, that income is instead taxed on their own returns, at rates up to 37%.\n\nThe step is also hard to undo. A company that revokes generally has to wait 5 years to elect again without IRS permission. A minority owner should notice that this can happen over their objection, and that a shareholder agreement can ask for more than the law does.",
+          "text": "A company's best tax status can change. Owners who plan to keep profits in the business may prefer a 21% corporate rate to being taxed personally on income they never take out. The revocation rules let them switch, but not after seeing how the whole year turned out.\n\nSuppose Polar Inc. expects $1,000,000 of profit to stay in the business. Its owners decide in February to revoke, and the form goes out on March 20. The revocation takes effect next January, so this year's income is still taxed on the owners' returns. At a 37% rate, that is $370,000, before any QBI deduction, against 21% × $1,000,000 = $210,000 in the corporation. The cash was meant for new equipment, and now the owners need some of it for their taxes.\n\nThe step is also slow to undo, since a new election generally has to wait 5 years. And because a majority is enough, a minority owner may find the change made over their objection, unless a shareholder agreement asks for more than the law does.",
           "followups": [
-            "Why does revoking on January 1 avoid extra returns?",
-            "What else can end an S election?",
-            "What happens to AAA after a revocation?"
+            "Why does a January 1 change avoid a short-year return?",
+            "What does a shareholder agreement usually restrict?",
+            "When can the IRS allow an earlier re-election?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "75c6aba17d93",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-plain.v1",
-          "preset": "card-plain",
-          "text": "S status depends on who owns the company, and it is checked every day, not once a year. The day a share lands with an owner who is not allowed, the status is gone. Nobody files anything, and nobody has to notice.\n\nFrom that morning on, the company is an ordinary corporation that pays its own tax. If it was an honest accident and the owners put it right quickly, the IRS can agree to act as if nothing happened. If not, they normally wait five years to try again.",
+          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An S corporation has to meet the ownership rules every day, not just on the day it elects. A partnership cannot be a shareholder, so the election ends the moment the shares reach one. No form is filed, no vote is taken, and nobody has to notice.\n\n**Events that do this.** An ineligible shareholder, a 101st shareholder, or a second class of stock. The size of the change does not matter. One share is enough.\n\n**What the date does.** August 20 becomes the first day of the C short year, and August 19 is the last day of the S short year. The corporation files Form 1120-S for the first part and Form 1120 for the second. Income is spread between them by days, unless the corporation elects to close its books or 50% or more of the stock is sold during the year.\n\n**The way back.** The IRS can treat the election as if it had never ended when three things are true: the termination was inadvertent, the problem was fixed promptly once discovered, and the corporation and shareholders accept the adjustments the IRS asks for. An owner who sold on purpose to an ineligible buyer has a weak case.\n\nThe date is the usual trap. A revocation can reach back to January 1, and excess passive income ends the election on the first day of the fourth year. A disqualifying event does neither. It works on the day it happens.",
           "followups": [
-            "Who counts as an ineligible shareholder?",
-            "How is income split between the two short years?",
-            "Does the disqualifying day belong to the S or C year?"
+            "Whose consent is needed to close the books?",
+            "What agreement can prevent a sale like this?",
+            "What happens to AAA after the election ends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is a calendar-year S corporation with three shareholders. On May 10, Year 2, one of them sells 5% of the stock to an investor who is a nonresident alien.\n\nThe election ends that day. The S short year runs January 1 to May 9, and the C short year runs May 10 to December 31.\n\nIn November, the accountant spots the sale while updating the shareholder list. The investor sells the shares to an eligible buyer within weeks, and Grizzly asks the IRS to treat the termination as inadvertent. If the IRS agrees, Grizzly stays an S corporation throughout.",
+          "text": "Grizzly Inc., a calendar-year S corporation, has three shareholders. On May 10, Year 2, one of them sells 5% of the stock to a nonresident alien, who is not an eligible shareholder.\n\n1. **When the election ends:** May 10, the day of the sale. The small percentage makes no difference.\n2. **The two short years:** S from January 1 to May 9, and C from May 10 to December 31.\n3. **The split of income:** only 5% of the stock changed hands, so income is allocated by days, unless the corporation elects to close its books and the required shareholders consent.\n4. **The repair:** in November, the accountant finds the sale. The buyer promptly resells to an eligible person, and Grizzly asks the IRS for relief. If the IRS agrees that the termination was inadvertent, Grizzly stays an S corporation throughout.\n\n**Change one fact.** The buyer is a U.S. citizen who lives in Ohio. The buyer is eligible, and three shareholders become four, far below the 100 limit. The election continues without a break.",
           "followups": [
-            "What if the sellers knew the buyer was ineligible?",
-            "Could a buy-sell agreement have prevented this?",
-            "What if the 5% had gone to a U.S. citizen?"
+            "What if 60% of the stock had been sold?",
+            "What if Grizzly never fixed the problem?",
+            "Which returns would Grizzly file without relief?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters.v2",
           "preset": "card-matters",
-          "text": "One shareholder's sale changes everyone's taxes. On $600,000 earned after the election ends, the corporation owes 21%, or $126,000, and the owners are taxed again when the rest is paid out. The person who sold the shares may be gone by then.\n\nIt often goes unnoticed. The company keeps filing as an S corporation, the owners keep reporting its income, and years of returns turn out to be wrong. Prompt correction is what the IRS asks for, so a yearly look at the list of shareholders is worth doing, and so is an agreement that forbids such transfers.",
+          "text": "The special treatment of an S corporation is given on the condition that only certain people own it. Checking that condition every day keeps partnerships and other ineligible owners from using it for part of a year.\n\nThe cost falls on owners who did nothing. Suppose a shareholder of Panda Industries sells a few shares to a friend's partnership on August 20, and Panda earns $600,000 between then and December 31. The corporation now owes 21% × $600,000 = $126,000, and the owners are taxed again when the rest is paid out as dividends.\n\nIt is worse when nobody notices. Panda keeps filing Form 1120-S, and the owners keep reporting its income on their own returns. Every return from that day on is wrong: the corporation's tax is missing, and the owners' income is overstated. Three years later, the IRS assesses the corporate tax with interest and penalties, and the seller may be long gone. A yearly look at the shareholder list would have caught it while a prompt repair was still possible, and an agreement that blocks such sales would have prevented it.",
           "followups": [
-            "What should a shareholder agreement say about transfers?",
-            "What does a second class of stock do?",
-            "What can former shareholders still do after termination?"
+            "What does the IRS require for inadvertent termination relief?",
+            "What should buy-sell provisions say about eligible buyers?",
+            "How long is the wait for a new election?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "76d465b1ab7b",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.passive-income-termination.card-plain.v1",
-          "preset": "card-plain",
-          "text": "S status is meant for companies that run a business. Congress worried about a C corporation that had piled up profits never taxed to its owners, then stopped working, turned into a pot of investments, and used S status to hold them.\n\nSo two things must be true together: old C year profits still inside the company, and mostly idle income three years running. Either one alone does no harm. A company that never was a C corporation, or has paid out its old profits, may live on interest and rent for as long as it likes.",
+          "id": "tcp-tax-planning-for-s-corporations.passive-income-termination.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Three things have to line up before passive income can end an election, and each one has its own test.\n\n1. **Too much passive income.** Passive investment income, such as interest, dividends, royalties, annuities, and most rents, is above 25% of gross receipts. Exactly 25% passes.\n2. **Three years in a row.** One year at or below the limit breaks the run, and the count starts over.\n3. **Accumulated E&P at the end of each of those years.** This is profit from C years that was never paid out as dividends. The amount does not matter, only that some is left on the last day.\n\n**Why both parts are needed.** The worry was a C corporation that stopped doing business, kept its undistributed profits inside, and used S status to hold investments. A corporation without old profits raises no such worry, so it can live on interest and rent forever.\n\n**When it takes effect.** On the first day of the year after the third bad year. The three years themselves remain S years, with no split. In each of them, though, the corporation pays the 21% tax on excess net passive income.\n\nCandidates often apply the test to a corporation that has always been an S corporation. With no C years, it normally has no accumulated E&P, and the answer is that nothing happens. Look for the C history first.",
           "followups": [
-            "What counts as passive investment income?",
-            "Is there a tax before the third year?",
-            "How can a company clear out its old profits?"
+            "How is the 21% passive income tax figured?",
+            "When do rents not count as passive income?",
+            "Which elections clear out accumulated E&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.passive-income-termination.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.passive-income-termination.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a calendar-year S corporation, sold its business and now earns mostly interest. It still has $5,000 of E&P from its C years. Passive income is 60% of gross receipts in Years 1, 2, and 3.\n\nAt the end of each year the $5,000 is still there, so the election ends on **January 1, Year 4**.\n\nSuppose Kodiak had instead paid out the $5,000 before the end of Year 3, using the election to distribute E&P first. With none left on December 31, Year 3 does not count, and the S status is safe. A $5,000 dividend would have saved it.",
+          "text": "Kodiak Co., a calendar-year S corporation, sold its operating business and now lives mostly on interest. It still has $5,000 of E&P from its C years. Passive investment income is 60% of gross receipts in Years 1, 2, and 3.\n\n1. **Over 25%?** Yes, in each of the three years.\n2. **E&P at each year-end?** Yes, the $5,000 is there every December 31.\n3. **Result:** the election ends on **January 1, Year 4**. Years 1 through 3 remain S years, though Kodiak owes the passive income tax for each.\n\n**Change one fact.** In December of Year 3, Kodiak elects to distribute accumulated E&P first and pays out the $5,000 as a dividend. Nothing is left on December 31, so Year 3 does not count, and the run stops at two. Kodiak keeps its S status, and with no accumulated E&P, its passive income can never threaten the election again. A $5,000 dividend saved it.",
           "followups": [
             "What if passive income fell to 24% in Year 2?",
-            "Did Kodiak owe a tax in Years 1 and 2?",
-            "Why does paying out E&P first need an election?"
+            "What if Kodiak had no cash to distribute?",
+            "How soon could Kodiak elect S status again?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.passive-income-termination.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.passive-income-termination.card-matters.v2",
           "preset": "card-matters",
-          "text": "The amount of old profits does not matter, only that there are any. A few thousand dollars left from decades ago can end the S status of a company worth millions. From the fourth year, its income is taxed at 21% inside the company and again when it comes out.\n\nIt tends to strike owners who have just sold their business and are living on the investments, when nobody is watching the company closely. Paying a small dividend in time is the cure. After January 1 of the fourth year, it is too late, and a new election generally has to wait five years.",
+          "text": "The rule tends to strike companies that nobody is watching closely. The owners have sold the business, the money sits in bonds, and the annual return looks simple.\n\nSuppose Bear Co. is worth $8,000,000, all in investments, and still has $3,000 of E&P from C years long ago. Interest is nearly all of its receipts. After three such years, the election ends. In the fourth year, $400,000 of interest is taxed at 21% inside the corporation, which costs $84,000. The remaining $316,000 is taxed again to the owners when it is paid out. All of that follows from $3,000 that could have been distributed as a dividend for a few hundred dollars of tax.\n\nThe error on the return is just as costly. If the preparer files another Form 1120-S for the fourth year, the corporate tax is missing entirely, and it is assessed later with interest. By then the easy cure is gone, because paying out the old profits has to happen before the third year closes. A new election generally has to wait 5 years.",
           "followups": [
-            "Which election pays out old profits without cash?",
-            "Do active rents count as passive income?",
-            "What is the yearly tax on excess passive income?"
+            "How does distributing AE&P first actually work?",
+            "Why might a deemed dividend suit this company?",
+            "What counts in gross receipts when assets are sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.passive-income-termination.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.passive-income-termination.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.passive-income-termination.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.passive-income-termination.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.passive-income-termination.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.passive-income-termination.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "217cd680af55",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company with old C year profits is allowed some investment income, up to a quarter of everything it takes in. Go past a quarter, and it pays a toll on the part that is over.\n\nHalf of this company's investment income is over the line. It would be unfair to tax gross amounts, so the costs of earning that income come off first, and then half of what is left is taxed at the corporate rate. The toll is due in the first year the line is crossed, long before the company is in danger of losing its S status.",
+          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An S corporation with accumulated E&P may earn passive investment income up to 25% of its gross receipts at no cost. Above that, it pays the 21% corporate rate on the part of its net passive income that matches the excess.\n\n**Why the tax uses a fraction.** The 25% test compares gross amounts, but a tax should fall on net income. So the rule asks what share of the passive receipts is over the line, then taxes that same share of the net. Here half the receipts are excess, so half the net is taxed.\n\n**Which expenses count.** Only those directly connected with producing the passive income. They reduce the amount taxed. They do not help pass the 25% test.\n\n**When it applies.** Two conditions, tested every year: accumulated E&P at year-end and passive income above 25%. One bad year is enough for the tax. Three in a row also end the election.\n\n**The ceiling.** Excess net passive income cannot be more than the corporation's taxable income figured as if it were a C corporation. A company with a large business loss may owe little or nothing.\n\n**The shareholders.** The tax reduces the passive income that passes through to them.\n\nKeep it apart from the built-in gains tax. Both are 21% corporate taxes on an S corporation with a C past, but this one depends on old profits and the mix of receipts, not on appreciated assets, and it has no 5-year end.",
           "followups": [
-            "What if the company had no old C year profits?",
-            "Which kinds of income are passive here?",
-            "Does the tax reduce what shareholders report?"
+            "Which rents stay out of passive investment income?",
+            "How can a corporation remove its accumulated E&P?",
+            "What happens after three years over the limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the allowance.** 25% × $400,000 = $100,000.\n2. **Find the excess share.** $200,000 - $100,000 = $100,000, and $100,000 ÷ $200,000 = 50%.\n3. **Find net passive income.** $200,000 - $20,000 = $180,000.\n4. **Take the excess part of it.** 50% × $180,000 = $90,000.\n5. **Apply the rate.** 21% × $90,000 = **$18,900**, as long as the corporation's taxable income, figured as a C corporation, is at least $90,000.\n\nExpenses play no part in steps 1 and 2, which use gross amounts. The usual slip is to tax the $100,000 excess directly, for $21,000, or the whole $180,000, for $37,800.",
+          "text": "1. **Find the allowance.** 25% × $400,000 = $100,000. Passive income up to this amount is free of the tax.\n2. **Find the excess share.** $200,000 - $100,000 = $100,000, and $100,000 ÷ $200,000 = 50%. This is the part of passive income over the line.\n3. **Find net passive income.** $200,000 - $20,000 = $180,000. The tax falls on net income, so directly connected expenses come off here.\n4. **Take the excess share of it.** 50% × $180,000 = $90,000 of excess net passive income.\n5. **Apply the rate.** 21% × $90,000 = **$18,900**, as long as the corporation's taxable income, figured as a C corporation, is at least $90,000.\n\nThe usual mistake is to tax the $100,000 excess directly, which gives $21,000 and ignores the expenses. Taxing all $180,000 of net passive income gives $37,800, which ignores the allowance. Expenses have no place in steps 1 and 2, which use gross amounts only.",
           "followups": [
-            "What if passive income were $90,000?",
             "What if gross receipts were $600,000?",
-            "What if the expenses were $100,000?"
+            "What if passive income were exactly $100,000?",
+            "What if the corporation had no accumulated E&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "This toll is paid every year and buys nothing. Compare it with getting rid of the old profits that cause it. If the company has $40,000 of C year E&P, paying that out as a dividend costs its owners about $8,000 at a 20% rate, once. Leaving it there costs $18,900 this year and something like it next year.\n\nAfter three such years in a row, the S election itself ends. An owner who sees the tax on the return for the first time should treat it as a warning with two years left on it, not just a bill to pay.",
+          "text": "The tax puts a yearly price on holding investments inside a corporation that still carries undistributed C year profits. It is meant to push the company to pay those profits out, and the arithmetic usually agrees.\n\nSuppose the corporation on the card has $40,000 of accumulated E&P. Distributing it costs the owners about 20% × $40,000 = $8,000 of dividend tax, once. Leaving it in place costs $18,900 this year, and about the same next year if the mix of income stays as it is. After two years, the corporation has paid $37,800 so that its owners could avoid an $8,000 bill, and a third year ends the election.\n\nThe tax is also easy to leave off. Preparers think of an S corporation as paying no income tax, so Form 1120-S goes in without it. The corporation's tax is then understated by $18,900, and the shareholders' passive income is overstated, because the tax should have reduced what passed through. When the IRS finds it, the corporation pays with interest, and the shareholders have to amend their returns.",
           "followups": [
-            "How does the election to pay out E&P first work?",
-            "Can more active income bring the share down?",
-            "Would selling land raise gross receipts enough?"
+            "Who must consent to distributing AE&P first?",
+            "Can the corporation shift toward active rental income?",
+            "Would selling investment land bring the percentage down?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "e628ce22d0ab",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Rent can be earned in two very different ways. One owner signs a lease, hands over the keys, and waits for the checks. Another delivers the equipment, repairs it, and answers the phone when it breaks. The first is an investment. The second is a business that happens to be paid in rent.\n\nThe passive income test is after investments, so the second kind is left alone. It even helps, because the test compares passive income with everything the company takes in, and working rents make that total bigger.",
+          "id": "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Rent is passive by default. It escapes only when the corporation is really running a rental business, and the regulations look at two things: the services it provides and the costs it bears.\n\n**Significant services.** Delivering, maintaining, repairing, and staffing what is rented. The more the corporation's own people do for tenants, the stronger the case.\n\n**Substantial costs.** Spending a lot of its own money to operate the rental business.\n\n**A net lease is the opposite.** The tenant runs the property and pays for its upkeep, and the corporation collects a check. That is an investment, so the rent is passive.\n\n**Why active rents help twice.** The test is a fraction: passive investment income over gross receipts. Active rents are left out of the top and still counted in the bottom. A dollar of interest does the opposite, since it adds to both.\n\n**When it matters.** Only when the corporation has accumulated E&P from C years. Without it, neither the 21% tax nor the loss of the election can follow from passive income, whatever kind of rent it is.\n\nDo not borrow the passive activity loss rules here. Those ask how much a person takes part in an activity and decide whether losses can be deducted. This test asks what the corporation does for its rent. The same building can come out differently under the two, and an exam question may rely on the shared word.",
           "followups": [
-            "How are significant services judged?",
-            "What limit does passive income have to stay under?",
-            "Does the test matter without accumulated E&P?"
+            "What percentage triggers the passive income test?",
+            "Which other kinds of income are passive investment income?",
+            "How are sales of land counted in gross receipts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., an S corporation with old C year E&P, takes in $380,000: $300,000 from renting forklifts that its own crew delivers and repairs, $60,000 from a building net-leased to one tenant, and $20,000 of interest.\n\nThe limit is 25% × $380,000 = $95,000. The forklift rents are active, so passive income is $60,000 + $20,000 = $80,000, and Polar is under it.\n\nIf Polar stopped servicing the forklifts and leased them all to one customer who did that work, all $380,000 would be passive.",
+          "text": "Polar Inc., an S corporation with accumulated E&P, takes in $380,000. Of that, $300,000 is rent from forklifts that its own crew delivers and repairs, $60,000 is rent from a building net-leased to one tenant, and $20,000 is interest.\n\n1. **Forklift rents:** Polar provides significant services, so they are active.\n2. **Building rent:** the tenant runs the building, so it is passive.\n3. **Passive investment income:** $60,000 + $20,000 = $80,000.\n4. **Limit:** 25% × $380,000 = $95,000. The forklift rents count here.\n\n$80,000 is under $95,000, so Polar passes.\n\n**Change one fact.** Polar lays off the crew and leases every forklift to one customer, who maintains them. The rent is still $300,000, but it is now passive. Passive investment income becomes all $380,000, far over the same $95,000 limit. Polar owes the passive income tax for the year, and three such years in a row would end its election.",
           "followups": [
             "What if Polar's interest rose to $50,000?",
-            "What would the passive income tax be in the second case?",
-            "Would hiring outside repair crews still count?"
+            "How would the tax be figured in the second case?",
+            "What if Polar had no accumulated E&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-matters.v2",
           "preset": "card-matters",
-          "text": "The way a lease is written can decide whether a company keeps its S status. An owner ready to retire may stop running the rental business and sign a net lease with one tenant. The rent is the same and the work is gone, but now all of it counts as passive. With any old C year profits in the company, a 21% tax starts that year, and three such years end the election.\n\nCalling the rent active is not enough. The company has to show what it did for tenants and what it spent, so contracts, payroll, and repair bills are the proof.",
+          "text": "The way a corporation earns its rent, not how much it earns, can decide whether it keeps its S status. That matters most when owners slow down.\n\nSuppose the owners of Kodiak Co. are ready to retire. For years, their staff ran an equipment rental business that brought in $500,000. They now sign one net lease with a large customer for the same $500,000. Cash is unchanged, and the work is gone. But Kodiak still has E&P from its C years, and all of its receipts have become passive.\n\nIf nobody rethinks the test, the return shows no corporate tax when one is due. With $400,000 of net passive income, 75% is excess, because everything above the 25% allowance is over the line. The tax is 21% × $300,000 = $63,000, every year, and after three years the election ends.\n\nThe proof matters too. Calling the rent active is not enough. Contracts, payroll records, and repair bills show what the corporation did and spent. Owners who plan a net lease should clear out the old E&P before they sign it.",
           "followups": [
-            "How can the company remove its old C year profits?",
-            "Which other income is passive investment income?",
-            "When exactly would the election end?"
+            "How could Kodiak clear its E&P without using cash?",
+            "On what date would Kodiak's election end?",
+            "Does the tax reduce what the shareholders report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.active-vs-passive-rents.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "1e5490587c99",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company with too much investment income needs its other receipts to look bigger. The quick trick would be to sell a piece of land for a large price, so the investment income becomes a small part of a huge total.\n\nThe law saw that coming. Getting $600,000 for land that cost $550,000 is mostly getting your own money back. Only the $50,000 of gain is new, so only that is added. The total hardly moves, and neither does the test.",
+          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only the gain is new income to the corporation. The other $550,000 is its own investment in the land coming back, so counting it would make the business look far more active than it is.\n\n**Why the rule exists.** The passive income test divides passive investment income by gross receipts. A company over the limit can pass by shrinking the top or by growing the bottom. If the full price counted, one sale of investment land could swell the bottom and hide years of interest and rent. Counting only the gain takes away the trick.\n\n**Two versions of the rule.**\n\n- **Capital assets other than stock and securities.** Counted up to capital gain net income, which means capital gains less capital losses. With other sales at a loss, the $50,000 would shrink.\n- **Stock and securities.** Counted only to the extent of the gains. Losses do not reduce them.\n\n**What is not affected.** Sales in the ordinary course of business are not sales of capital assets. A corporation that sells inventory for $600,000 counts the full $600,000.\n\n**Which side it lands on.** The land gain goes only in gross receipts. It is not itself passive investment income, which is limited to royalties, most rents, dividends, interest, and annuities.\n\nAn exam question may state a large selling price and expect some candidates to add it. Look for the gain, which is usually smaller and mentioned second.",
           "followups": [
-            "How are stock sales counted?",
-            "What if there were capital losses that year?",
-            "What does help a company pass the test?"
+            "What percentage of gross receipts is the limit?",
+            "How do active rents affect the same test?",
+            "What tax follows from failing the test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, an S corporation with old C year E&P, has $300,000 of service fees and $120,000 of interest. Its limit is 25% × $420,000 = $105,000, so $120,000 of passive income is too much.\n\nIn December it sells investment land for $500,000, with a $20,000 gain.\n\n- **What Panda hoped:** receipts of $920,000 and a limit of $230,000.\n- **What counts:** $420,000 + $20,000 = $440,000, and 25% of that is $110,000.\n\nThe interest is still over the limit. The sale brought in half a million dollars and raised the limit by $5,000.",
+          "text": "Panda Industries, an S corporation with accumulated E&P, has $300,000 of service fees and $120,000 of interest. Gross receipts are $420,000, and the limit is 25% × $420,000 = $105,000. The interest is over it by $15,000. In December, Panda sells investment land for $500,000, at a gain of $20,000.\n\n1. **What Panda hopes for:** receipts of $420,000 + $500,000 = $920,000 and a limit of $230,000.\n2. **What counts:** only the $20,000 gain. Receipts are $440,000, and the limit is 25% × $440,000 = **$110,000**.\n3. **Result:** $120,000 of interest is still too much. The sale raised the limit by only $5,000.\n\n**Change one fact.** The $500,000 comes from selling inventory to customers. Those are ordinary receipts, so all of it counts. Gross receipts are $920,000, the limit is $230,000, and Panda passes easily.",
           "followups": [
-            "How much more in service fees would Panda need?",
-            "What tax does Panda owe for the year?",
-            "What if Panda had sold inventory for $500,000?"
+            "What tax would Panda owe after the land sale?",
+            "What if Panda's service fees were $400,000 instead?",
+            "What would removing the accumulated E&P do for Panda?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company that counts the full price thinks it has gained $150,000 of room, a quarter of $600,000. It has really gained $12,500, a quarter of the $50,000 gain. It then files without the passive income tax, and the IRS adds the tax and interest later. If it was the third year in a row, the S election is gone as well.\n\nThe sale may also have been made only for this purpose, so the company gave up land it wanted and got nothing for it. Paying out the old C year profits is what fixes the problem.",
+          "text": "A company close to the limit has a strong reason to look for quick receipts in December, and selling land seems like the fastest way to find them. The rule makes sure that only real income helps.\n\nTake the card's sale and a corporation that adds the full $600,000 to gross receipts. It believes that its limit has gone up by 25% × $600,000 = $150,000. It has really gone up by 25% × $50,000 = $12,500. With passive income $80,000 over the old limit, the corporation reports that it passed, when it is still over by $80,000 - $12,500 = $67,500.\n\nThe return then leaves out the 21% passive income tax, and the corporation's tax is understated. If this was the third year in a row, the election has ended as well, and the next year's Form 1120-S is the wrong return. The owners find out when the IRS bills the corporation, with interest.\n\nThere is a second cost. The land may have been sold only for this purpose. The owners gave it up, paid tax on the gain, and fixed nothing. Paying out the old C year profits would have worked.",
           "followups": [
-            "How is the 21% passive income tax computed?",
-            "How do active rents affect the test?",
-            "Does this test matter without accumulated E&P?"
+            "How is excess net passive income computed?",
+            "When exactly does the election end after three bad years?",
+            "How are gains on stock sales counted?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters": 2
+        "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "185c62fe5c77",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Kim's land had already gained $60,000 before Kim gave it to the company. It seems natural that Kim should pay the tax on that growth, and in a partnership that is what happens.\n\nAn S corporation keeps simpler books. Once something goes in, it belongs to the company, and nobody remembers who brought it or what it had already gained. Every dollar of profit is split by shares. So Pat, who owned none of that growth, is taxed on half of it.",
+          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Once property goes into an S corporation, it belongs to the corporation, and its gain is the corporation's gain. The tax law then splits that gain by shares, day by day, with no memory of who brought the property in. Pat reports half of growth that happened while Kim alone owned the land.\n\n**Why partnerships differ.** Partners can agree to share income in almost any way, so the law needs a rule to stop them from shifting old gain to one another. Section 704(c) does that by sending built-in gain back to the contributor. An S corporation has one class of stock, and every share must carry the same rights. That rigid split leaves no room for a special allocation, even a fair one.\n\n**What is the same in both.** The contribution itself is usually tax-free, and the entity takes the contributor's basis. That carryover basis is why the old $60,000 is still waiting when the land is sold.\n\n**How owners deal with it.** They cannot fix it on the tax return, so they fix the price. They can set the number of shares issued to Kim with the built-in tax in mind, or the corporation can buy the land from Kim, so that Kim reports the gain personally.\n\nAn exam question may include a partnership-style answer among the choices, giving the contributor all of the gain. Check the kind of entity before choosing.",
           "followups": [
-            "Does Pat get the extra tax back later?",
-            "How could Kim and Pat have avoided this?",
-            "Was Kim taxed when contributing the land?"
+            "When is a contribution to an S corporation tax-free?",
+            "What if the contributed land were worth less than its basis?",
+            "What if the contributed land carried a mortgage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the gain.** The sale realizes only the built-in gain, so it is $60,000.\n2. **Split it by stock.** Each owns 50%: 50% × $60,000 = **$30,000 each**.\n3. **Compare a partnership.** Section 704(c) would send all $60,000 to Kim and $0 to Pat.\n\nThe difference is $30,000 of gain on Pat's return. At a 20% rate, that is $6,000 of tax on growth that happened before Pat had any interest in the land. Pat's stock basis also rises by $30,000, so part of it comes back when the stock is sold.\n\nThe slip is to bring the partnership rule along and tax Kim on all of it.",
+          "text": "1. **Find the gain to report.** The sale realizes only the built-in gain, so the corporation recognizes $60,000. There is no later growth to add.\n2. **Find each owner's percentage.** Kim and Pat each own 50% of the stock. Shares are the only thing that decides the split.\n3. **Split the gain.** 50% × $60,000 = **$30,000 each**.\n4. **Adjust stock basis.** Each shareholder's stock basis rises by the $30,000 reported, so that the same gain is not taxed again when the stock is sold.\n5. **Compare a partnership.** Section 704(c) would give Kim all $60,000 and Pat $0. The choice of entity moves $30,000 of gain onto Pat's return.\n\nThe usual mistake is to carry the partnership rule over and answer $60,000 for Kim and nothing for Pat. A second is to give Kim the first $60,000 only because Kim contributed the land, then share later growth. In an S corporation, both layers are split by stock.",
           "followups": [
-            "What if the land kept growing after the contribution?",
             "What if Kim owned 80% of the stock?",
-            "Would selling the land to the company change this?"
+            "What if the land had grown another $40,000 before the sale?",
+            "How could the share count make up for this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters.v3",
           "preset": "card-matters",
-          "text": "Pat takes on tax on $30,000 of Kim's gain, $6,000 at 20%, usually without knowing until the land is sold. Fix it up front: issue Kim fewer shares, or have the company buy the land from Kim. Partnership-minded advisers often miss this.",
+          "text": "The simple split by shares keeps S corporations easy to run, but it can quietly move tax from one owner to another. The owners have to protect themselves before the property goes in, because nothing can be done afterward.\n\nSuppose Pat put in $200,000 of cash and Kim put in land worth $200,000 with a $140,000 basis. They took equal shares, and it looked even. When the corporation sells the land, Pat owes tax on $30,000 of Kim's old growth, or $6,000 at a 20% rate. Kim's tax falls by the same amount. Pat's higher stock basis may give some of it back, but only when Pat sells the stock, perhaps decades later.\n\nAn adviser used to partnerships might tell Pat not to worry, since the gain \"goes back to Kim.\" If Pat's return is prepared that way, it leaves out $30,000 of gain that the corporation's Schedule K-1 reported to the IRS. Pat then gets a notice, with interest, for tax on land Pat never owned.",
           "followups": [
-            "How does the partnership rule work?",
-            "What basis does the S corporation take in the land?",
-            "Is a contribution always tax-free to the contributor?"
+            "Would selling the land to the corporation solve the problem?",
+            "What basis does the corporation take in contributed land?",
+            "Does Section 351 apply to later contributions too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters": 2
+        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "9fcce9a38102",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Putting property into a corporation is tax-free when the people doing it still control it afterward. They have only changed the wrapper around something they own.\n\nSam does not control anything. With 45 of 125 shares, Sam has handed land to a company that is mostly someone else's and been paid in its stock. That is a sale with shares as the price. Sam received $50,000 of stock for land that cost $30,000, so the $20,000 is taxed now, and the company is treated as having bought the land for $50,000.",
+          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Section 351 lets owners move property into a corporation tax-free when they still control it afterward, because little has changed except the form of ownership. Sam does not control this corporation. Sam has handed land to a business that others mostly own and been paid in stock, which is much closer to a sale.\n\n**How control is tested.**\n\n- Count only the people who transfer property in this exchange. Here that is Sam alone.\n- Count all of their shares, old and new, right after the exchange.\n- They need at least 80% of the voting stock and 80% of each other class.\n\n**What a taxable exchange does.** Sam's gain is the value of the stock received less the land's basis. Both sides then start fresh at fair market value: $50,000 in the new shares and $50,000 in the land. Because the corporation's basis is stepped up, the $20,000 is not taxed again when the land is sold.\n\n**If the land had lost value,** Sam could deduct the loss, unless Sam owned more than 50% of the stock. In that case, Section 267 disallows it.\n\n**Bringing others in.** Other shareholders can contribute at the same time so that the group reaches 80%. A token contribution made mainly to qualify the exchange does not count.\n\nCandidates often assume that Section 351 covers only the formation of a company, or that it covers every contribution by an existing shareholder. Both are wrong. The 80% test decides.",
           "followups": [
-            "Whose shares count toward the 80%?",
-            "What is the basis of Sam's new shares?",
-            "What if Sam's land had lost value instead?"
+            "Who is taxed on built-in gain after a tax-free contribution?",
+            "When does a mortgage on the land cause gain?",
+            "Does the same rule apply to C corporations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Count the contributor's shares.** 20 + 25 = 45. Only those who transfer property count, and Sam is alone.\n2. **Count all shares afterward.** 100 + 25 = 125.\n3. **Test control.** 45 ÷ 125 = 36%, below 80%, so Section 351 does not apply.\n4. **Find Sam's gain.** The stock received is worth $50,000: $50,000 - $30,000 = **$20,000**.\n5. **Set the bases.** A taxable exchange gives FMV on both sides: **$50,000** in the land for the corporation and $50,000 in the new shares for Sam.\n\nThe slip is to carry over the $30,000 basis because the corporation already exists and Sam already owns stock. Neither fact replaces the 80% test.",
+          "text": "1. **Count the transferor's shares.** 20 + 25 = 45. Only people who transfer property in the exchange count, and Sam is alone.\n2. **Count all shares afterward.** 100 + 25 = 125. The new shares raise the total as well as Sam's holding.\n3. **Test control.** 45 ÷ 125 = 36%, below 80%, so Section 351 does not apply.\n4. **Find Sam's gain.** The stock received is worth what the land is worth: $50,000 - $30,000 = **$20,000**.\n5. **Set the corporation's basis.** A taxable exchange works like a purchase, so the land takes a **$50,000** basis.\n6. **Set Sam's basis.** The 25 new shares also take $50,000. The 20 old shares keep the basis they had.\n\nThe usual mistake is to treat the exchange as tax-free because Sam is already a shareholder. That gives $0 of gain and a $30,000 carryover basis for the corporation, and both are wrong. Dividing by the old 100 shares is another slip, though 45% would fail the test too.",
           "followups": [
-            "What if the other shareholders contributed too?",
-            "What if Sam had started with 80 shares?",
-            "Does a token contribution by the others help?"
+            "What if Sam had started with 80 of the 100 shares?",
+            "What if another shareholder contributed equipment at the same time?",
+            "What if the land's basis were $65,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sam owes tax on $20,000, or $4,000 at a 20% rate, and has received no cash to pay it with. Sam probably took the exchange to be as tax-free as the one when the company was formed.\n\nIt can be planned around. If the other shareholders put in property of real value at the same time, the group as a whole can hold 80%, and nobody is taxed. That is not always the better result. The taxable exchange leaves the $20,000 with Sam, who had the growth. In a tax-free one, the gain waits in the company and is later split among all the shareholders.",
+          "text": "The 80% test separates owners who are only changing how they hold their property from people who are really selling it for stock. The trouble is that a sale for stock brings no cash.\n\nSuppose Sam assumes that the contribution is tax-free, as it was when the company was formed, and reports nothing. Sam's income is understated by $20,000, or $4,000 of tax at a 20% rate. The corporation records the land at $30,000 instead of $50,000, so when it later sells the land, it reports $20,000 too much gain. That gain passes through to every shareholder. The others pay tax on growth that Sam should already have reported, and Sam owes back tax and interest without having received a dollar.\n\nIt could have been settled in advance. If the other shareholders had real property to put in at the same time, the group might have reached 80%. Or everyone might have preferred the taxable exchange, because it leaves the $20,000 with the person who had the growth. Either way, the choice belongs before the shares are issued.",
           "followups": [
-            "How are built-in gains shared in an S corporation?",
-            "How large must the others' contributions be?",
-            "When is a loss on such an exchange disallowed?"
+            "How are gains on contributed property shared among shareholders?",
+            "How large must the others' contributions be to count?",
+            "What happens if the contributed property has lost value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "1ebfa111ec71",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Something that has lost value carries a hidden deduction, the gap between what it cost and what it is worth. That deduction appears only when the property is really sold.\n\nHanding the land to the owners is not a sale. The law gives no deduction, and it also resets the land's tax cost to its lower value, so the owners cannot claim the loss later either. The deduction is simply erased. Selling to an outsider first captures it, and the owners get the cash instead of the land.",
+          "id": "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A distribution of property is taxed as if the corporation had sold it, but only when that hurts. If the land had gained value, the corporation would recognize the gain and pass it through. When the land has lost value, the loss is simply ignored.\n\n**Why the loss is gone for good.** Two rules work together. The corporation cannot deduct it, and the shareholders take the land at today's lower value rather than the corporation's higher basis. With the old basis gone, no later sale can bring the loss out.\n\n**Why Congress wrote it this way.** Owners choose when to distribute property. If a distribution produced a deduction, they could claim losses while keeping the land in the family.\n\n**Why a sale to an outsider works.** The value is tested by a real buyer, the corporation parts with the land, and the loss is recognized. It passes through and reduces each shareholder's taxable income, up to the shareholder's basis. The cash can then be distributed.\n\n**Why the buyer has to be unrelated.** A sale at a loss to a shareholder who owns more than 50% of the stock is disallowed under Section 267, so selling to the main owner does not save the deduction.\n\nAn exam question may pair this with gain property. Remember the pattern: gain is recognized, loss is not, and the shareholder's basis is fair market value either way.",
           "followups": [
-            "What if the land had gone up in value?",
-            "Can the corporation sell the land to its owner?",
-            "Does a C corporation face the same rule?"
+            "How does a property distribution affect stock basis?",
+            "Can a distribution trigger the built-in gains tax?",
+            "What if a shareholder contributes loss property instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-example.v2",
           "preset": "card-example",
-          "text": "Mira owns all of Koala Co., an S corporation, and has plenty of stock basis. Koala owns land with a basis of $80,000 and a value of $50,000, and Mira wants the value out.\n\n- **Distribute the land:** no loss is recognized, and Mira's basis in it is $50,000. If Mira sells it the next day for $50,000, there is no loss then either.\n- **Sell it to an outsider and distribute $50,000:** Koala's $30,000 loss passes through to Mira.\n\nMira ends up with $50,000 of value both ways. Only the second leaves a $30,000 loss to deduct.",
+          "text": "Mira owns all of Koala Co., an S corporation, and has plenty of stock basis. Koala holds land with a basis of $80,000 and a value of $50,000. Mira wants the value out of the company.\n\n**Distribute the land.** Koala recognizes no loss. Mira's basis in the land is $50,000. If Mira sells it the next day for $50,000, there is no loss then either.\n\n**Sell it to an unrelated buyer and distribute the cash.** Koala recognizes $80,000 basis - $50,000 price = a $30,000 loss, which passes through to Mira. Mira then receives the $50,000.\n\nMira ends up with $50,000 of value both ways, but only the sale leaves a **$30,000 loss** to report.\n\n**Change one fact.** The land is worth $110,000. Now a distribution is taxed like a sale: Koala recognizes $110,000 - $80,000 = $30,000 of gain, which passes through to Mira, and Mira takes the land at $110,000. Distributing it no longer wastes anything, but it does not avoid the tax either.",
           "followups": [
-            "What limits Mira's use of the $30,000 loss?",
-            "What if Mira wants to keep that land?",
-            "How would a gain on distributed land be taxed?"
+            "What if Koala sold the land to Mira instead?",
+            "What limits how much of the loss Mira can use?",
+            "What if Koala were in its recognition period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-matters.v2",
           "preset": "card-matters",
-          "text": "A $30,000 loss at a 20% rate is worth $6,000, and one deed can destroy it. It is not deferred or moved to someone else. No later sale brings it back.\n\nThe mistake is natural when the company no longer needs the land and an owner would like to have it. The rule is also lopsided: if the land had risen in value, handing it over would have been taxed as a sale. So before any property leaves the company, somebody should compare its value with its basis. The things worth less than their cost should be sold, and the cash handed out.",
+          "text": "Handing over unwanted land feels like the simple choice. The company does not need it, an owner would like it, and no cash has to move. The cost never appears on a bill, because it is a deduction that quietly stops existing.\n\nSuppose Panda Industries distributes land with a basis of $80,000 and a value of $50,000 to its two shareholders. A sale to an outsider would have passed through a $30,000 loss, worth $6,000 at a 20% rate if they had gains to offset. Now the loss is worth nothing to anyone, ever.\n\nThe return can go wrong as well. If the preparer reports the $30,000 loss anyway, the shareholders' income is understated, and the IRS disallows it with interest. If the shareholders keep using the old $80,000 basis when they sell, they claim the same loss a second way, and that fails too.\n\nSo before any property leaves the company, someone should compare its value with its basis. What is worth less than its basis should be sold, and the cash paid out.",
           "followups": [
-            "Can distributing property trigger the built-in gains tax?",
-            "How does a property distribution change stock basis?",
-            "What if the buyer is related to the shareholder?"
+            "How is distributed property that has gained value taxed?",
+            "Who counts as a related buyer here?",
+            "How does a passed-through loss change stock basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.distributing-loss-property.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "abde381abbe7",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company has two jars. One holds profits its owners have already been taxed on, so taking from it is free. The other holds old C corporation profits, and taking from that one is a taxable dividend.\n\nNormally the free jar is emptied first, which sounds ideal. But as long as anything is left in the old jar, the company can owe a yearly tax on its investment income and can even lose its S status. The election empties the old jar first. The owners pay a little more tax now to be rid of the problem.",
+          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The election changes only the order in which a distribution uses two accounts.\n\n- **AAA** (the accumulated adjustments account) tracks S year income that the shareholders have already been taxed on. Distributions from it are tax-free, up to stock basis.\n- **AE&P** (accumulated earnings and profits) holds C year profits that the shareholders have never been taxed on. Distributions from it are dividends.\n\nBy default, AAA goes out first, which delays the dividend. The election puts AE&P first, so more of the payment is a dividend now.\n\n**Why anyone would choose that.** AE&P causes trouble as long as any is left. It exposes the corporation to the 21% tax on excess net passive income, and after three bad years in a row, to the loss of its S election. Empty the account, and neither can happen because of passive income again.\n\n**What it takes.** Every shareholder who receives a distribution that year must consent. The election applies to that year's distributions, and it moves AE&P only as far as cash is paid out. A corporation short of cash can use the deemed dividend election instead.\n\n**What it does not do.** It does not turn the whole distribution into a dividend. The dividend can never be more than AE&P. AAA that is not used stays available for later tax-free distributions.\n\nThe election is worth little to a corporation with no passive income to speak of.",
           "followups": [
-            "What comes out after both jars are empty?",
-            "Can the jar be emptied without paying cash?",
-            "Who has to agree to the election?"
+            "What comes after AAA and AE&P are both used up?",
+            "How does a deemed dividend work without cash?",
+            "How is the tax on excess passive income figured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps.v2",
           "preset": "card-steps",
-          "text": "**By default**, AAA comes first:\n\n1. $100,000 of the $120,000 is from AAA, tax-free with enough stock basis.\n2. $120,000 - $100,000 = **$20,000** is from AE&P, a dividend. $20,000 of AE&P is left.\n\n**With the election**, AE&P comes first:\n\n1. All $40,000 of AE&P goes out as a **$40,000 dividend**, leaving none.\n2. $120,000 - $40,000 = $80,000 is from AAA, tax-free. $100,000 - $80,000 = $20,000 of AAA is left.\n\nThe election adds $20,000 of dividend, or $4,000 of tax at 20%.\n\nThe slip is to treat the whole $120,000 as a dividend under the election. Only the order changes, so the dividend can never be more than AE&P.",
+          "text": "**By default**, AAA comes first:\n\n1. **From AAA:** $100,000 of the $120,000, tax-free with enough stock basis.\n2. **From AE&P:** $120,000 - $100,000 = **$20,000**, a dividend. That leaves $40,000 - $20,000 = $20,000 of AE&P, so the passive income risk remains.\n\n**With the election**, AE&P comes first:\n\n1. **From AE&P:** the full **$40,000**, a dividend. AE&P is now $0, which is the purpose of the election.\n2. **From AAA:** $120,000 - $40,000 = $80,000, tax-free. That leaves $100,000 - $80,000 = $20,000 of AAA for later years.\n\n**Compare.** The election adds $40,000 - $20,000 = $20,000 of dividend income, or $4,000 of tax at a 20% rate. The $20,000 of AAA it leaves behind can come out tax-free later.\n\nThe usual mistake is to treat the whole $120,000 as a dividend once the election is made. The election changes the order, not the size of the accounts, so the dividend stops at $40,000.",
           "followups": [
             "What if the distribution were only $30,000?",
-            "What if stock basis were lower than AAA?",
-            "What happens to the $20,000 of AAA left?"
+            "What if stock basis were only $50,000?",
+            "What if the corporation had no cash to pay out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters.v3",
           "preset": "card-matters",
-          "text": "The extra $20,000 dividend, $4,000 of tax at 20%, can be worth it. Old AE&P can trigger 21% tax when investment income exceeds a quarter of receipts, and after three such years, loss of S status. Active-business companies gain little. All affected shareholders must consent.",
+          "text": "The election asks the owners to pay tax sooner than they have to, so it makes sense only if they can see what it buys.\n\nSuppose Cub Co. leaves the default order in place every year. Its $20,000 of remaining AE&P seems harmless. But Cub has begun to earn most of its receipts from interest. In the first year over the 25% limit, it owes the passive income tax: with excess net passive income of $60,000, that is 21% × $60,000 = $12,600. The same happens in the second and third years, for $37,800 in all, and then the S election ends. From the fourth year, its income is taxed in the corporation and again when it is paid out.\n\nThe owners gave all that up to avoid $4,000 of tax on the extra $20,000 of dividends.\n\nThere is a mistake in the other direction too. A corporation whose receipts come almost entirely from an active business gains little from the election, and its owners pay the dividend tax early for nothing. The question is always how close passive income is to 25% of gross receipts.",
           "followups": [
-            "What is the tax on excess passive income?",
-            "How does the deemed dividend election differ?",
-            "Is the election made every year?"
+            "Who has to consent to the election?",
+            "What counts as passive investment income?",
+            "When does losing the S election take effect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.aep-first-election.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters": 2
+        "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.aep-first-election.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "fcc330e4c72f",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "AAA keeps track of profits the owners have already paid tax on, so they can take that money out free. This company started the year with $30,000 of it and paid out $30,000.\n\nThen the year turned out badly. If the loss came off first, there would be nothing left to cover the payment, and money the owners took out in good faith in June would become a dividend because of what happened by December. So the law looks at the payment first, as if there had been no loss. The loss is taken off afterward, even if that pushes the account below zero.",
+          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "AAA tracks income that the shareholders have already been taxed on. This corporation began the year with $30,000 of it, and it paid out exactly that much. The shareholders were taxed on that money in earlier years, so a bad year now should not make it taxable again.\n\n**The rule.** For a year whose reductions to AAA are larger than its increases, the difference is called the net negative adjustment. It is set aside while the year's distributions are measured, and taken off afterward.\n\n**Two kinds of reductions.** Distributions can take AAA down only to zero. Losses can take it below zero. That is why the account can end at -$45,000 even though the distribution used all of its $30,000.\n\n**If the year had some income.** The whole net amount is set aside, so income in a loss year does not raise AAA for the distributions either. With $10,000 of interest and a $55,000 loss, the net is still $45,000, and AAA for the distribution is still $30,000.\n\n**Stock basis.** It is a separate figure, tracked by each shareholder. The order there is similar, since distributions come off before losses, but the year's income is added first. Tax-free treatment from AAA still needs enough stock basis to cover the distribution.\n\nThe rule only matters when there is AE&P. Without it, there is no dividend to worry about.",
           "followups": [
-            "Does stock basis follow the same order?",
-            "How does a negative AAA get back to zero?",
-            "What if the year also had some income?"
+            "How does AAA recover from a negative balance?",
+            "What if the distribution were larger than beginning AAA?",
+            "What account do distributions use after AAA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Set the loss aside.** The year's net negative adjustment is $45,000. For the distribution, AAA stays at $30,000.\n2. **Take the distribution.** $30,000 - $30,000 = $0. All of it comes from AAA, so there is **no dividend**, and it is tax-free if stock basis is at least $30,000.\n3. **Now take the loss.** $0 - $45,000 = **-$45,000**.\n\nThe slip is to subtract the loss first. $30,000 - $45,000 = -$15,000 would leave nothing in AAA, and the $30,000 would come from AE&P as a dividend. Another is to stop AAA at zero. Distributions cannot take it below zero, but losses can.",
+          "text": "1. **Find the year's net negative adjustment.** The only item is the $45,000 loss, so it is $45,000. Set it aside for now.\n2. **Set AAA for the distribution.** It stays at the beginning balance of $30,000, because the loss waits.\n3. **Take the distribution.** $30,000 - $30,000 = $0. All of it comes from AAA, so there is **no dividend**. It is tax-free if stock basis is at least $30,000.\n4. **Now take the loss.** $0 - $45,000 = **-$45,000**. Losses can push AAA below zero.\n5. **Check AE&P.** Nothing came out of it, so it is unchanged.\n\nThe usual mistake is to subtract the loss first. $30,000 - $45,000 = -$15,000 leaves nothing in AAA for the distribution, so all $30,000 would seem to be a dividend from AE&P. A second slip is to stop AAA at zero, which makes next year's distributions look tax-free too soon.",
           "followups": [
             "What if the distribution had been $50,000?",
-            "What if the year had $10,000 of interest income?",
+            "What if the year also had $10,000 of interest income?",
             "What if stock basis were only $20,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Getting the order wrong invents a $30,000 dividend, which at a 20% rate is $6,000 of tax the owners do not owe, in a year when the business lost money.\n\nThe rule protects only this year. AAA now stands at -$45,000, and the company must earn that much before distributions are free again. If it breaks even next year and pays out another $30,000, the money comes from its old C year profits as a dividend. Owners who depend on regular payments need to hear that now, not after next year's checks have gone out.",
+          "text": "Owners often take money out during the year, long before anyone knows how the year will end. Measuring distributions against AAA before the loss means that a bad December cannot turn a June payment into a dividend.\n\nSuppose a preparer takes the loss first. The shareholders' returns then show a $30,000 dividend that does not exist. Their income is overstated, and they pay $6,000 at a 20% rate in a year when the business lost money. AE&P is also reduced by $30,000 that never came out of it, so every later distribution is measured from wrong balances.\n\nThe rule protects only the year of the loss, and that is the second half of the lesson. AAA now stands at -$45,000. Suppose the corporation breaks even next year and pays out another $30,000. AAA has nothing in it, so the payment comes from AE&P and is a real dividend. The corporation has to earn back the $45,000 before distributions come from AAA again. Owners who count on regular payments should hear that now, while they can still plan around it.",
           "followups": [
-            "Can a distribution alone make AAA negative?",
-            "Would paying out AE&P first change the result?",
-            "How does the loss affect stock basis?"
+            "Would electing AE&P first help in the following year?",
+            "How do the same events change stock basis?",
+            "Does the rule matter for a corporation without AE&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-detail": 1
       }
     },
     {
@@ -852,37 +870,37 @@
       "hash": "c9574f0f8af8",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company wants to be rid of its old C corporation profits, but it has no cash to pay them out. So the law allows a pretend round trip: the company is treated as paying the money to its owners and the owners as putting it right back.\n\nNo check is written, but the tax is real. The owners report the dividend and pay tax on it. Because they are treated as having put new money in, their investment for tax purposes goes up by the same amount. The old profits are gone from the books, and with them the trouble they cause.",
+          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The election treats two things as having happened on the last day of the tax year: the corporation paid its AE&P to the shareholders in cash, and they put the same cash straight back. Each half has its own tax effect.\n\n**The deemed distribution.** It comes out of AE&P, so it is dividend income, split by stock ownership. A dividend does not reduce stock basis, because the shareholders pay tax on it.\n\n**The deemed contribution.** Money put into a corporation raises stock basis. So basis goes up by the amount of the dividend, as if each shareholder had really written a check.\n\n**Why AAA stays put.** AAA tracks S year income and losses, along with distributions that come out of it. This distribution came out of AE&P, and contributions of capital never go into AAA.\n\n**The limits and conditions.**\n\n- It may cover all or part of AE&P. The most is year-end AE&P less any AE&P actually distributed during the year.\n- Every shareholder treated as receiving the dividend must consent.\n- It also counts as electing AE&P first for the year's actual distributions.\n\n**When to use it.** When the corporation wants to be rid of AE&P but needs its cash. If it has cash to spare, the ordinary AE&P-first election does the job and puts money in the owners' hands.\n\nA common wrong answer leaves basis unchanged, on the thought that the two halves cancel.",
+          "followups": [
+            "Why would a corporation want to clear out AE&P?",
+            "Which 25% test does this election help with?",
+            "How does an actual AE&P distribution differ for the shareholder?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Split the dividend by stock.** $60,000 ÷ 2 = **$30,000** of dividend income for each shareholder.\n2. **Reduce AE&P.** $60,000 - $60,000 = $0. The deemed distribution comes out of this account.\n3. **Check AAA.** No change, because nothing was taken from it and contributions are not added to it.\n4. **Adjust stock basis for the dividend.** $0. A taxed dividend does not reduce basis.\n5. **Adjust stock basis for the contribution.** Each shareholder is treated as putting $30,000 back, so basis **rises by $30,000**.\n6. **Find the cost.** At a 20% rate, each owes 20% × $30,000 = $6,000, or $12,000 in all. No cash has left the corporation to pay it.\n\nThe usual mistake is to subtract the $30,000 dividend from basis and then add the $30,000 contribution, for a net change of $0. That treats the dividend like a tax-free distribution. Reducing AAA by $60,000 is the same error in another account.",
+          "followups": [
+            "What if one shareholder owned 75% of the stock?",
+            "What if $10,000 of AE&P was already distributed this year?",
+            "How does the added basis help the shareholders later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A growing company may have plenty of old profits on its books and very little cash. Without this election, it could remove AE&P only as fast as it could afford to pay money out, and the passive income tax would keep running in the meantime.\n\nThe owners need to understand the price before they consent. Suppose Polar Inc. makes the election and nobody explains it. In March, each shareholder learns of $30,000 of dividend income and a $6,000 tax bill, with no payment to match. A company with a little cash should plan to distribute enough to cover the tax.\n\nThe records matter for years afterward. If a shareholder forgets the $30,000 increase in stock basis, a later sale of the stock shows $30,000 too much gain, and the shareholder pays tax on the same profits twice. The added basis also supports loss deductions and tax-free distributions in the meantime.\n\nWhat the company gets is lasting. With no AE&P left, interest and rent can never again bring the 21% tax or end its S election.",
           "followups": [
             "On what day is the dividend treated as paid?",
-            "Can the company do this for part of AE&P?",
-            "Why does the dividend itself not reduce basis?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Split the dividend by stock.** $60,000 ÷ 2 = $30,000 of dividend income each.\n2. **Take the deemed distribution out of AE&P.** $60,000 - $60,000 = $0. It is not from AAA, so AAA does not move.\n3. **Adjust stock basis for the dividend.** No change: a taxed dividend does not reduce basis.\n4. **Adjust stock basis for the contribution.** Each is treated as putting $30,000 back, so basis **rises by $30,000**. Contributions do not go into AAA either.\n\nAt a 20% rate, each owes $30,000 × 20% = $6,000, and no cash has left the company.\n\nThe slip is to cut basis by the dividend first and show no change at all.",
-          "followups": [
-            "What if one owner held 75% of the stock?",
-            "What if $10,000 of AE&P was already distributed?",
-            "Is the extra basis useful later?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters.v2",
-          "preset": "card-matters",
-          "text": "The owners get a tax bill without a payment to cover it: $6,000 each at a 20% rate. If nobody warned them in advance, the election feels like a trick, so a company that can spare a little cash may pay out enough to cover the tax.\n\nWhat they buy is lasting. With no old C year profits, the company can never again owe the passive income tax or lose its S status over rent and interest. The $30,000 of added basis is worth something too: it lets later distributions come out tax-free, supports loss deductions, or cuts the gain when the stock is sold.",
-          "followups": [
-            "When is this better than a cash distribution?",
-            "How does electing to pay E&P first differ?",
-            "What if the company has no passive income?"
+            "When is a real cash distribution the better choice?",
+            "What if one shareholder refuses to consent?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -890,8 +908,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters": 2
+        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "443ae56d5198",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An owner can deduct a company's loss only up to what the owner has at risk of losing in it, as the tax law keeps score. This owner has $40,000 in stock, so $50,000 of the loss has nothing to stand on.\n\nMoney lent to the company counts as well as money invested in it, so a $50,000 loan from the owner's own pocket fills the gap. The loan has to run from the owner to the company. Promising a bank that you will pay if the company cannot is different: so far, you have not put in anything.",
+          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A shareholder can deduct S corporation losses only up to what the shareholder has invested, as the tax law counts it. Two things count: stock basis, and debt basis from money lent directly to the corporation. This owner has $40,000 of the first and none of the second, so $50,000 of the loss has nothing to rest on.\n\n**What makes a loan count.** The corporation must owe the shareholder. The money may come from savings or from a bank, but if it comes from a bank, the shareholder has to be the borrower. This is called a back-to-back loan: bank to shareholder, then shareholder to corporation.\n\n**Why a guarantee does not count.** A guarantor has promised to pay if something goes wrong and has not yet put in anything. Debt basis appears only when the shareholder actually pays the bank, and only for the amount paid.\n\n**Timing.** The loan has to be real and in place by the end of the corporation's tax year, because that is when the loss is measured against basis. A loan made in January helps the next year.\n\n**What comes next.** Basis is only the first test. The at-risk and passive activity rules can still limit the deduction.\n\nThe trap is partnership thinking. A partner's basis includes a share of partnership debt. A shareholder gets nothing from the corporation's own borrowing, guaranteed or not.",
           "followups": [
-            "What is a back-to-back loan?",
-            "By when must the loan be made?",
-            "What if the owner later pays on a guarantee?"
+            "What happens to the part of a loss that is suspended?",
+            "What happens when the corporation repays the loan?",
+            "Would a capital contribution also free the loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Loss covered by stock basis.** $40,000.\n2. **Loss left over.** $90,000 - $40,000 = $50,000.\n3. **Debt basis needed.** The owner lends **$50,000** directly before year-end, which creates $50,000 of debt basis.\n4. **Use the loss.** $40,000 against stock basis plus $50,000 against debt basis is $90,000. Both bases end at zero.\n\nAt a 24% rate, the loan moves 24% × $50,000 = $12,000 of tax savings into this year.\n\nThe slip is to count a guarantee. If the bank lends to the corporation and the owner only guarantees it, the owner deducts $40,000 and suspends the other $50,000.",
+          "text": "1. **Use stock basis first.** $40,000 of the loss is deductible against it, which takes stock basis to $0.\n2. **Find what is left.** $90,000 - $40,000 = $50,000. Without more basis, this part is suspended.\n3. **Find the debt basis needed.** The owner lends **$50,000** directly to the corporation before year-end, which creates $50,000 of debt basis.\n4. **Apply the rest of the loss.** $50,000 - $50,000 = $0, so debt basis is also used up. The deduction is $40,000 + $50,000 = $90,000.\n5. **See what the loan is worth.** At a 24% rate, it brings 24% × $50,000 = $12,000 of tax savings into this year.\n\nThe most common mistake is to count a guarantee. If the bank lends the $50,000 to the corporation and the owner only guarantees it, the deduction is $40,000, not $90,000. Lending the full $90,000 is a smaller slip. It would work, but $40,000 of that debt basis would go unused this year.",
           "followups": [
-            "What if the owner lends only $30,000?",
-            "What happens when the loan is repaid?",
-            "What if there were two equal shareholders?"
+            "What if the owner lent only $30,000?",
+            "What if there were two equal shareholders?",
+            "What if the loan were made the following January?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two owners can carry the same risk and get different results. One borrows $50,000 from a bank personally and lends it on. The other has the company borrow and signs a guarantee. If the business fails, both owe the bank, but only the first deducts the loss this year. At 24%, that is $12,000 now instead of someday.\n\nThe papers have to be right before December 31, because basis is measured at year-end. There is a price later, too: losses use up the loan's basis, so a repayment made before profits restore it is taxed as gain.",
+          "text": "The basis limit keeps owners from deducting losses that somebody else is bearing. It also means that the form of a loan, not only its amount, decides who gets the deduction.\n\nSuppose Dana's S corporation needs $50,000. The bank offers to lend it to the corporation with Dana's guarantee, or to lend it to Dana. Dana signs the guarantee, because the paperwork is shorter. The corporation then has a $90,000 loss, and Dana, with $40,000 of stock basis, deducts all of it. The return is wrong by $50,000. At a 24% rate, tax is understated by $12,000, and the IRS collects it with interest. If Dana had borrowed the money personally and lent it on, the full deduction would have stood.\n\nThe deadline makes it worse, because the fix has to be in place before December 31. Nothing done while preparing the return in March can change last year's basis.\n\nThere is a price later. The loss uses up the loan's basis, so a repayment made before new income restores it is taxed as gain.",
           "followups": [
-            "How does income restore debt basis?",
-            "What happens to the suspended loss without the loan?",
-            "Would a capital contribution work just as well?"
+            "What gives a back-to-back loan real substance?",
+            "How does later income restore debt basis?",
+            "When does paying on a guarantee create debt basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "9fa1eb08b072",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The owner lent the company $30,000 and later deducted $18,000 of the company's losses against that loan. For tax, only $12,000 of the loan has not been written off yet.\n\nIf the company now pays back the full $30,000, the owner gets back $18,000 that was already deducted. That has to be taxed. But if the company earns $18,000 first, the owner pays tax on that income, and it repairs the loan's value for tax. The repayment then brings back exactly what the owner has in it, and nothing more is taxed.",
+          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The owner lent $30,000 and has already deducted $18,000 of losses against that loan, so its tax basis is only $12,000. Getting back more than basis is gain, because those dollars were deducted once and are now being returned.\n\n**Why income changes the answer.** Pass-through income rebuilds what losses used up. It goes to debt basis first, until the loan is back to its full amount, and only then to stock basis. The $18,000 of income brings the loan back to $30,000, and a repayment of $30,000 then returns exactly the basis.\n\n**Why the date within the year does not matter.** Income for the year of the repayment is counted before the repayment is measured. The corporation can repay in March and earn the income by December.\n\n**The income is still taxed.** The owner reports the $18,000 either way. What the timing avoids is $18,000 of gain on top of it.\n\n**What kind of gain.** Capital if the loan is evidenced by a note, ordinary if it is an open account with no note.\n\n**Partial repayments.** The gain is proportionate. Paying back half of the loan while basis is $12,000 gives gain on half of the $18,000, or $9,000. The owner cannot treat the first $12,000 repaid as tax-free basis.\n\nIncome goes to debt basis before stock basis, while losses use up stock basis first. Candidates often reverse one of the two.",
           "followups": [
-            "Is the gain capital or ordinary?",
-            "What if only half the loan is repaid?",
-            "What if losses had also reduced stock basis?"
+            "How did losses come to reduce the loan's basis?",
+            "What happens once debt basis is fully restored?",
+            "Does lending more money create new debt basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps.v2",
           "preset": "card-steps",
-          "text": "**No income this year:**\n\n1. Debt basis is $12,000.\n2. Full repayment brings $30,000 - $12,000 = **$18,000 of gain**.\n\n**With $18,000 of income:**\n\n1. Net income goes to debt basis before stock basis: $12,000 + $18,000 = $30,000. The loan is whole again.\n2. The year's income counts before the repayment, so $30,000 - $30,000 = **$0 of gain**. The owner still reports the $18,000 of income, as they would have anyway.\n\nThe slip is to add the income to stock basis first, or to measure the repayment on the day it is made and ignore income earned by year-end.",
+          "text": "**No income this year:**\n\n1. **Debt basis:** $12,000, as losses left it. Nothing restores it.\n2. **Gain on repayment:** $30,000 - $12,000 = **$18,000**.\n\n**With $18,000 of income:**\n\n1. **Restore debt basis first.** $12,000 + $18,000 = $30,000. The loan is whole again, and nothing is left over for stock basis.\n2. **Measure the repayment after that.** $30,000 - $30,000 = **$0** of gain. The order matters, because the year's income counts even if the repayment came first on the calendar.\n3. **Report the income.** The owner is taxed on the $18,000 of pass-through income, as they would be with or without the repayment.\n\nThe usual mistake is to add the income to stock basis. Debt basis would then stay at $12,000, and the repayment would seem to produce $18,000 of gain in both cases. The other is to report the full $30,000 as gain, which ignores the basis that is left.",
           "followups": [
             "What if the year's income were only $10,000?",
-            "Why must debt basis be restored before stock basis?",
-            "What if distributions were also made that year?"
+            "What if only $15,000 of the loan were repaid?",
+            "What if the loan had no written note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Repaying the loan in a flat year costs the owner tax on $18,000, which at a 20% rate is $3,600. Waiting for a year with enough profit makes the same repayment free. The company pays back the same $30,000 either way.\n\nOwners usually ask for the money when they need it, and nobody mentions that part of the loan has already been deducted. The bank balance and the note both still say $30,000. Only the owner's basis record shows $12,000, which is why it has to be read before the check is written.",
+          "text": "A repayment of a loan does not feel like income, so owners rarely ask about it first. The tax law, though, remembers the losses that the owner already deducted against the loan.\n\nSuppose Jordan's S corporation has a flat year and repays the $30,000 in October, because Jordan wants the cash. Jordan has $18,000 of gain, which costs $3,600 at a 20% rate. If the corporation had waited until the next year, when it earned $40,000, the same repayment would have been free of tax. Nothing about the business would have been different.\n\nThe mistake often does not even show on the return. The corporation's books still list the loan at $30,000, the note says $30,000, and the check is for $30,000, so Jordan reports nothing. Income is understated by $18,000. The IRS can see the losses that passed through in earlier years, and it asks for the tax with interest.\n\nOnly the shareholder's own basis record shows the $12,000. It should be read before the check is written, while the date can still be changed.",
           "followups": [
-            "Does a written note change the kind of gain?",
-            "What restores stock basis after the loan is whole?",
-            "How did losses reduce the loan's basis?"
+            "Why does a written note matter for the gain?",
+            "What order do losses follow through stock and debt basis?",
+            "How would a partial repayment be taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "ee5e19bdb5e5",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The owner of an S corporation can get a deduction equal to a fifth of the business's profit. Salary is not profit. Each dollar the owner takes as pay is a dollar that no longer counts, so a bigger salary makes the deduction smaller.\n\nFor owners with high incomes, a second rule pulls the other way. The deduction cannot be more than a limit based on the wages the business pays. A company with no payroll at all may have a limit of nothing. The owner's own salary counts as payroll, so paying some can open the door that paying none keeps shut.",
+          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The qualified business income (QBI) deduction is up to 20% of the profit a business passes through to its owner. The owner's salary touches that figure in two places.\n\n**It lowers QBI.** Salary is pay for work, not business profit, so the owner's own wages are not QBI. The corporation also deducts them, which reduces the profit that is. Each extra $1,000 of salary takes about $1,000 out of QBI, and up to $200 off the deduction.\n\n**It can raise the wage limit.** Above an income threshold, the deduction is also limited by an amount based on the W-2 wages the business pays. The purpose is to favor businesses that employ people. The owner's salary counts as wages for this limit, along with those of every other employee. A company with no payroll and little property may have a limit near zero.\n\n**Which effect wins depends on the owner.**\n\n- **Below the threshold,** the wage limit does not apply, so more salary only shrinks the deduction.\n- **Above it, with few other wages,** raising a low salary can increase the deduction, up to the point where the two limits meet.\n- **Above it, with a large staff,** the wage limit is already met, so more salary only shrinks the deduction.\n\nNone of this overrides the first rule: the salary must be reasonable for the work done. The tax effects only help choose within that range.",
           "followups": [
-            "Does the wage limit apply below the threshold?",
-            "Do employees' wages count toward the limit too?",
-            "Must the salary still be reasonable?"
+            "How does salary affect payroll taxes?",
+            "What happens if the salary is unreasonably low?",
+            "Did recent tax law make the QBI deduction permanent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan's S corporation earns $300,000 before paying Jordan, its only employee, and owns no property that counts toward the limit. Jordan's income is far enough above the threshold that the deduction is the smaller of 20% of QBI or 50% of W-2 wages. Payroll tax is ignored here.\n\n| Salary | 20% of QBI | 50% of wages | Deduction |\n|---:|---:|---:|---:|\n| $60,000 | $48,000 | $30,000 | $30,000 |\n| $90,000 | $42,000 | $45,000 | $42,000 |\n| $150,000 | $30,000 | $75,000 | $30,000 |\n\nToo low, and the wages hold the deduction back. Too high, and the profit does.",
+          "text": "Jordan's S corporation earns $300,000 before paying Jordan, its only employee, and it owns no property that counts toward the limit. Jordan's income is far above the threshold, so the deduction is the smaller of 20% of QBI or 50% of W-2 wages. Ignore payroll tax.\n\n| Salary | QBI | 20% of QBI | 50% of wages | Deduction |\n|---:|---:|---:|---:|---:|\n| $60,000 | $240,000 | $48,000 | $30,000 | **$30,000** |\n| $90,000 | $210,000 | $42,000 | $45,000 | **$42,000** |\n| $150,000 | $150,000 | $30,000 | $75,000 | **$30,000** |\n\nAt $60,000, the wage limit holds the deduction down. At $150,000, the smaller profit does. The middle salary does best because the two limits are close together.\n\n**Change one fact.** Jordan's income is below the threshold. The wage limit no longer applies, and the deduction is simply 20% of QBI: $48,000 at the $60,000 salary and $30,000 at the $150,000 salary. Now every extra dollar of salary only costs deduction, though the salary still has to be reasonable.",
           "followups": [
-            "What if Jordan's income were below the threshold?",
-            "What would the deduction be with no salary?",
-            "What if the company had other employees?"
+            "What if the company had other employees with large wages?",
+            "What payroll tax comes with the higher salary?",
+            "What would the deduction be with no salary at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters.v3",
           "preset": "card-matters",
-          "text": "Cutting salary to save payroll tax can shrink the QBI deduction. $30,000 more salary might raise the deduction from $30,000 to $42,000, saving $4,200 at 35%. But it may cost $4,590 of payroll tax. Weigh both, starting with a reasonable salary.",
+          "text": "Owners usually hear one piece of advice about S corporation salary: keep it as low as you reasonably can, to save payroll tax. For a high-income owner, that advice can cost more than it saves on another line of the return, so both have to be computed.\n\nSuppose Ava owns a profitable S corporation with no other employees. Ava's income is far above the threshold, and Ava's work would reasonably earn between $60,000 and $90,000. At a $60,000 salary, the wage limit holds the QBI deduction to 50% × $60,000 = $30,000. At $90,000, the deduction can rise to $42,000.\n\n- **Income tax:** at a 35% rate, the extra $12,000 of deduction saves $4,200.\n- **Payroll tax:** the extra $30,000 of salary costs up to 15.3% × $30,000 = $4,590, though the corporation deducts its half.\n\nThe two nearly cancel here. With a slightly different wage base or tax rate, one would clearly win. An adviser who looks only at payroll tax would never have checked, and one who looks only at the deduction would recommend a raise that gains almost nothing.",
           "followups": [
-            "What happens if the IRS finds the salary too low?",
-            "Did the 2025 tax act keep the QBI deduction?",
-            "Why is a shareholder's salary not QBI?"
+            "Why are the owner's wages not QBI?",
+            "What supports a salary as reasonable?",
+            "How does the wage limit treat other employees' pay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters": 2
+        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "025108c45505",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An owner who works in the company takes money out under two labels. Money called salary is pay for work, and it carries the taxes that fund Social Security and Medicare. Money called a distribution is a share of the profit, and it does not.\n\nSo every dollar moved from the first label to the second saves payroll tax. Since the owner controls the labels, the law sets a floor: the salary has to be what the job is worth. Only what the business earns beyond that can leave under the cheaper label.",
+          "id": "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An owner who works in the business gets money in two roles. As an employee, the owner earns a salary for the work. As a shareholder, the owner receives a share of the profit. Payroll tax follows the first role only.\n\n**What salary bears.** FICA, which is Social Security and Medicare tax. It is 15.3% in total below the Social Security wage base, half paid by the corporation and half withheld from the owner. The corporation deducts the salary and its half of the tax.\n\n**What the rest bears.** Income tax, but no FICA and no self-employment tax. This holds for all pass-through income, whether or not it is distributed.\n\n**Why reasonable pay is required.** The owner controls both labels, so a rule has to stop the owner from calling everything a distribution. The IRS can treat distributions as wages, up to what the work was worth. The usual test is what a comparable business would pay someone for the same job.\n\n**How other forms compare.** A sole proprietor owes self-employment tax on the business's net earnings, and an active general partner usually does on a share of the partnership's. That gap is the S corporation's main payroll tax advantage.\n\nDo not confuse this with a C corporation. There, the temptation runs the other way: a high salary is deductible, and a dividend is not, so the IRS worries about pay that is too large.",
           "followups": [
-            "How is reasonable salary worked out?",
-            "Who pays the payroll tax, company or owner?",
-            "How is a partner's share of profit treated?"
+            "How does salary affect the QBI deduction?",
+            "What happens if an owner takes no salary?",
+            "Does the corporation deduct the owner's salary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-example.v2",
           "preset": "card-example",
-          "text": "Ava owns and runs Cub Co., an S corporation that earns $150,000 before paying Ava. Someone hired to do Ava's work would earn about $70,000. Assume that is all below the Social Security wage base.\n\n- **All salary:** 15.3% × $150,000 = $22,950 of payroll tax.\n- **$70,000 salary, the rest distributed:** 15.3% × $70,000 = $10,710. That saves $12,240.\n- **No salary:** no payroll tax is paid, but the IRS can treat $70,000 of the distributions as wages. Cub then owes the same $10,710, plus penalties and interest.\n\nThe middle choice is as low as Ava can safely go.",
+          "text": "Ava owns and runs Cub Co., an S corporation that earns $150,000 before paying Ava. Comparable businesses would pay about $70,000 for Ava's work. Assume that all of it falls below the Social Security wage base.\n\n1. **All salary:** 15.3% × $150,000 = $22,950 of payroll tax.\n2. **$70,000 salary, the rest distributed:** 15.3% × $70,000 = $10,710. This saves $22,950 - $10,710 = **$12,240**, and it stands up, because the salary matches the work.\n3. **No salary:** no payroll tax is paid at first. The IRS can treat $70,000 of the distributions as wages and assess the same $10,710, plus penalties and interest.\n\nThe second choice is about as low as Ava can safely go.\n\n**Change one fact.** Ava has rare skills, and comparable businesses would pay $110,000. The floor moves up with the value of the work: 15.3% × $110,000 = $16,830. The saving compared with all salary falls to $22,950 - $16,830 = $6,120. A $70,000 salary would now invite the IRS to reclassify $40,000.",
           "followups": [
-            "What would Ava owe as a sole proprietor?",
-            "How does the salary affect Ava's QBI deduction?",
-            "What evidence supports the $70,000?"
+            "How would Ava be taxed as a sole proprietor?",
+            "Who pays each half of the payroll tax?",
+            "Could a higher salary raise Ava's QBI deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "For many small companies, this gap is the main reason to be an S corporation at all. With a fair salary of $70,000 on $150,000 of earnings, it saves about $12,000 a year.\n\nThat saving tempts owners to take nothing as pay, and an owner who works full time for free is easy for the IRS to spot. The payroll tax comes back with penalties and interest, and the company answers for the employer's side and for what it failed to withhold. A preparer who sees large distributions and no wages on the return should ask before signing it.",
+          "text": "Social Security and Medicare are funded by a tax on earnings from work. If an owner could rename those earnings, the tax would become optional for anyone with a corporation. The reasonable salary rule keeps it from being so.\n\nSuppose Mira works full time in an S corporation, takes $120,000 of distributions, and reports no wages. Comparable pay would be $80,000. The payroll tax returns are understated by 15.3% × $80,000 = $12,240 for the year. The IRS can find this without much effort, because the corporation's own return shows large distributions, one shareholder, and nothing on the line for officer pay.\n\nWhen it does, the corporation owes both halves of the tax, since it failed to withhold Mira's share, along with penalties and interest, and usually for several years at once. An honest salary would have cost only the $12,240 a year and still left $40,000 of distributions free of it.\n\nA preparer who sees that pattern should raise it before signing. It is one of the few errors on an S corporation return that is visible from the first page.",
           "followups": [
             "Why do distributions escape self-employment tax?",
-            "What is the C corporation version of this problem?",
-            "When could a higher salary actually help?"
+            "How is a reasonable salary measured?",
+            "What is the total FICA rate below the wage base?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.salary-and-payroll-tax.card-detail": 1
       }
     },
     {
@@ -1087,46 +1110,47 @@
       "hash": "b0a8cd1efd24",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Calling something a loan does not make it one. A loan means you owe the money back, and there are signs of that: a paper, an interest rate, dates, payments. This owner has none of them. They took $50,000 out of the company and wrote a word next to it.\n\nSo it is taxed as what it was, an owner taking money home. The first $20,000 is profit already taxed, which comes out free. The next $30,000 comes from the company's old C corporation profits, and that is a dividend.",
+          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A loan is not income because the borrower has to give the money back. Here nothing shows that this owner ever has to, so the word \"loan\" in the books changes nothing. The withdrawal is a distribution on the day it was taken.\n\n**What a real loan looks like.** The IRS and the courts look for:\n\n- a written note with a due date or repayment schedule;\n- stated interest, and perhaps security;\n- actual payments, made on time;\n- treatment as a loan in the corporation's records.\n\nNo single item settles it. The question is whether both sides truly intended repayment.\n\n**How the distribution is taxed.** The usual order applies: AAA first, tax-free up to stock basis, then AE&P as a dividend, then any remaining basis, then capital gain.\n\n**Why AE&P makes the difference.** For a corporation that has never been a C corporation, relabeling usually changes only basis and timing. With C year profits in the company, it can turn tax-free cash into a dividend, as it does here.\n\n**The other possibility.** If the owner works in the business for little pay, the money may be wages instead, which brings payroll tax.\n\nA related trap is a real loan with interest below the applicable federal rate. It remains a loan, but Section 7872 treats the missing interest as if the corporation had distributed it and the shareholder had paid it back.",
           "followups": [
-            "What if the owner starts repaying after an audit?",
-            "When would it be treated as wages instead?",
-            "What if the note charged very low interest?"
+            "Who is taxed on interest the shareholder really pays?",
+            "What if stock basis were smaller than AAA?",
+            "How could the corporation have cleared its AE&P earlier?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps.v1",
+          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Decide what it is.** With no note, interest, or repayment, the $50,000 is a distribution when it is taken.\n2. **Take AAA first.** $20,000 is tax-free, because stock basis covers it.\n3. **Take AE&P next.** $50,000 - $20,000 = $30,000. AE&P is $45,000, so all $30,000 is a **dividend**.\n4. **See what is left.** AAA is $0, and AE&P is $45,000 - $30,000 = $15,000.\n\nAt a 20% rate, the dividend costs $6,000. Stock basis falls by only the $20,000 from AAA.\n\nThe slip is to look at the owner's ample basis and call all $50,000 tax-free. Basis protects only what comes from AAA, or what is left after AE&P is used up.",
+          "text": "1. **Decide what the payment is.** There is no note, interest, or repayment, so the $50,000 is a distribution when taken.\n2. **Take AAA first.** $20,000 is tax-free, because the owner's stock basis covers it. AAA is now $0.\n3. **Take AE&P next.** $50,000 - $20,000 = $30,000. AE&P is $45,000, more than enough, so the whole **$30,000** is a dividend.\n4. **Update AE&P.** $45,000 - $30,000 = $15,000 is left.\n5. **Update stock basis.** It falls by only $20,000, the part from AAA. A dividend does not reduce basis.\n6. **Find the tax.** At a 20% rate, the dividend costs 20% × $30,000 = $6,000.\n\nThe usual mistake is to see \"ample basis\" and call all $50,000 tax-free. Basis protects what comes from AAA, or what is left once AE&P is used up, never the AE&P layer itself. The opposite slip is to tax the full $50,000 as a dividend and forget AAA.",
           "followups": [
-            "What if the withdrawal were $80,000?",
-            "What if the company never had C years?",
-            "What if it had elected to distribute AE&P first?"
+            "What if the withdrawal had been $80,000?",
+            "What if the corporation had never been a C corporation?",
+            "What if the corporation had elected AE&P first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-matters.v2",
           "preset": "card-matters",
-          "text": "The owner thought no tax was due, because borrowing is not income. Now there is a $30,000 dividend, $6,000 of tax at a 20% rate, and interest from the year the money came out. If the owner works there for little or no pay, the IRS may call it wages instead and add payroll tax.\n\nA real loan would have cost almost nothing to set up: a signed note, a market interest rate, and payments that are actually made. It cannot be put right by writing a note after the audit starts. The balance labeled \"due from shareholder\" that grows every year is what examiners look for.",
+          "text": "Calling a withdrawal a loan is tempting because it seems to cost nothing. No payroll tax, no dividend, and no line on anyone's return. The rule looks past the label so that owners cannot take profits out of a corporation free of tax by choosing a word.\n\nSuppose the owner of Grizzly Inc. does this and the IRS examines the return two years later. The owner's income was understated by a $30,000 dividend, which means $6,000 of tax at a 20% rate, plus interest from the year the cash came out and possibly a penalty. Writing a note at that point does not help, because it shows what the owner wanted after being asked, not what was intended at the time.\n\nIt also misleads other readers. Grizzly's balance sheet lists a $50,000 receivable from its owner that nobody plans to collect, so a bank reading it sees an asset that is not there.\n\nThe real thing would have been cheap: a signed note, a market interest rate, and payments that actually arrive. A balance due from a shareholder that only grows is what examiners look for.",
           "followups": [
-            "What makes a loan bona fide?",
-            "How does old C year E&P make this worse?",
-            "Who is taxed on interest the shareholder pays?"
+            "What interest rate should a shareholder loan charge?",
+            "When might the payment be treated as wages?",
+            "Which account do distributions use first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-detail": 1
       }
     },
     {
@@ -1134,46 +1158,47 @@
       "hash": "1e5b301482e0",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a company stops being an S corporation, its owners may still have unfinished business. They may have paid tax on profits they never took home, or be holding losses they could not deduct yet.\n\nRather than cut them off overnight, the law gives them about a year to settle up. During that time they can take out the already-taxed money free, but only in cash. On the last day, they can use old losses if they have put in enough to support them. After that the door closes, and the company's payments are treated like any C corporation's.",
+          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When S status ends, the shareholders may have two pieces of unfinished business: income they were taxed on but never took out, and losses they could not deduct for lack of basis. The transition period gives them a limited time to settle both.\n\n**How long it lasts.** At least one year from the last day of the last S year. It runs longer if the last S return, with extensions, is due after that. Whichever date is later is the end.\n\n**Distributions.** They come from AAA first and are tax-free up to stock basis, as they were under S status. Only cash qualifies. A distribution of land in the same period follows C corporation rules.\n\n**Suspended losses.** They are treated as arising on the last day of the period, and they can be deducted up to stock basis on that day. Loans do not help here, because only stock basis counts. A shareholder without enough basis can contribute capital before the period ends.\n\n**Afterward.** Distributions are dividends to the extent of the corporation's E&P, including profits earned since it became a C corporation. What was left in AAA no longer comes out first, and losses still unused are lost.\n\nA frequent slip is to stop at one year without checking the return's due date, or to give the shareholder debt basis for the losses.",
           "followups": [
-            "What happens to AAA after the period ends?",
-            "Can property be distributed under this rule?",
-            "How can a shareholder add basis in time?"
+            "What events can end an S election?",
+            "How is income split when the election ends midyear?",
+            "How long before the corporation can elect S status again?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-example.v1",
+          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Retail's last S year ends December 31, Year 1. With an extension, its last S return is due September 15, Year 2. One year after the S year ends is December 31, Year 2, which is later, so the window closes then.\n\nKai, the sole owner, has $50,000 of stock basis, and AAA is $40,000. Kai takes $40,000 in cash in November of Year 2, tax-free. In January of Year 3, it would be a dividend to the extent of E&P.\n\nHad Kai instead had no basis and a $10,000 suspended loss, contributing $10,000 before the window closed would have freed it.",
+          "text": "Panda Retail's last S year ends December 31, Year 1. With an extension, its last S return is due September 15, Year 2.\n\n1. **Find the end of the period.** One year after the S year ends is December 31, Year 2. That is later than September 15, so the period ends on December 31, Year 2.\n2. **Use AAA in time.** Kai, the sole owner, has $50,000 of stock basis, and AAA is $40,000. Kai takes $40,000 of cash in November of Year 2. All of it is tax-free, and Kai's basis falls to $10,000.\n3. **Compare a later date.** The same payment in January of Year 3 would be a dividend to the extent of Panda's E&P.\n\n**Change one fact.** Kai instead has no stock basis and a $10,000 suspended loss. Contributing $10,000 of cash before the end of December raises stock basis to $10,000, and the loss is deductible on December 31. Lending the $10,000 would not have worked, because only stock basis counts.",
           "followups": [
-            "What if Kai took $60,000 in November?",
+            "What if Kai took $60,000 of cash in November?",
             "What if Kai received land instead of cash?",
-            "What is Kai's basis after the $40,000?"
+            "What if Panda had E&P from earlier C years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "Both benefits have an end date, and nobody sends a reminder. Taking out $40,000 of already-taxed profit in December is free. Taking it in January, as a dividend, can cost $8,000 at a 20% rate, so the owner is taxed twice on the same money. A suspended loss still unused on the last day is gone for good.\n\nThe end of an S election is usually a busy time, with a sale, a new investor, or a dispute, and this is not at the top of anyone's list. The company also needs actual cash, so it may have to arrange the money months ahead.",
+          "text": "AAA is money the owners have already paid tax on. Without a transition period, the day the election ended would turn it into a future dividend, taxed a second time through no plan of theirs. The period gives them a fair chance to collect it, but only a chance.\n\nSuppose Bear Co.'s owners sell a stake to a corporation in March, and that sale ends the election. Everyone is busy with the new investor. AAA of $40,000 sits untouched for two years, until Bear finally pays it out. The owners' returns should now show a $40,000 dividend, to the extent of Bear's E&P, which costs $8,000 at a 20% rate. Paid within the period, the same cash would have been free. If a preparer still reports it as a tax-free distribution, income is understated, and the IRS adds interest.\n\nSuspended losses have the same deadline. An owner with $25,000 of unused losses and no stock basis on the last day never deducts them. Both need money to move, so the planning should begin the week the election ends, not in the last month.",
           "followups": [
-            "When would the return's due date be the later one?",
-            "How do distributions work once the period is over?",
-            "What if S status ended in the middle of a year?"
+            "Why does the period cover only cash distributions?",
+            "How could the owners have avoided this termination?",
+            "What order do distributions follow before the election ends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-example": 2,
+        "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-detail": 1
       }
     }
   ]

@@ -6,46 +6,47 @@
       "hash": "b56c154da775",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Checking your own controls and having someone else check them are two separate jobs, and the law hands them out differently.\n\nEvery public company has to do the first: management studies its controls once a year and tells investors whether they work. Only the bigger ones must also do the second, and pay their auditor to test the controls and give an opinion.\n\nWhy the split? An outside audit of controls is expensive, and Congress and the SEC decided that small and newly public companies should be spared the cost. Their investors get management's word without a second opinion behind it.",
+          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Checking your own controls and having someone else check them are two separate duties, and SOX gives them to different groups of companies.\n\n**Management's duty, Section 404(a).** Every public company's management must assess internal control over financial reporting (ICFR) each year and report whether it is effective. It uses a suitable framework, almost always COSO. Size does not matter, and neither does the lack of an auditor's opinion.\n\n**The auditor's duty, Section 404(b).** The auditor must also give an opinion on ICFR, but only for accelerated filers and large accelerated filers. An audit of controls is costly, so smaller public companies (non-accelerated filers) and emerging growth companies are spared it. Their investors get management's word without a second opinion.\n\n**Nonissuers.** SOX requires neither from them. A private company can still engage its auditor for an integrated audit, which follows AU-C 940. For issuers, the standard is PCAOB AS 2201. Banks subject to FDICIA are the usual nonissuer example.\n\nExempt from attestation does not mean exempt from everything. The auditor of a non-accelerated filer still considers internal control to plan the financial statement audit. It just does not give an opinion on it.\n\nWatch for two wrong answers on the exam: that a small public company may skip the assessment altogether, and that all public companies need an auditor's opinion on ICFR. Find the filer status in the question first, then decide who has to do what.",
           "followups": [
-            "What framework does management use for its assessment?",
-            "Which standard does the auditor follow?",
-            "Why would a private company want an integrated audit?"
+            "What must management's report on ICFR include?",
+            "Does the auditor give an opinion on management's assessment?",
+            "What date does the ICFR opinion cover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example.v1",
+          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example.v2",
           "preset": "card-example",
-          "text": "Three companies, three answers:\n\n- **Polar Inc.**, a large accelerated filer: management assesses its controls, and the auditor gives its own opinion on them.\n- **Cub Co.**, a non-accelerated filer: management assesses and reports. The auditor audits only the financial statements, and its report says that it was not engaged to audit internal control.\n- **Bear Savings Bank**, privately owned: SOX requires neither. If the bank wants an integrated audit, or another law calls for one, its auditor follows the AICPA's standard, AU-C 940, rather than the PCAOB's.\n\nCub's management cannot skip its report on the ground that nobody audits it.",
+          "text": "Three companies ask the same auditor what SOX requires of them.\n\n1. **Polar Inc.**, a large accelerated filer. Management assesses ICFR and reports on it. The auditor also gives its own opinion on ICFR. Both duties apply.\n2. **Koala Co.**, a non-accelerated filer. Management assesses and reports. The auditor audits the financial statements only, and its report says that it was not engaged to audit ICFR.\n3. **Bear Savings Bank**, privately owned. SOX requires neither. If the bank wants an integrated audit, or another law calls for one, the auditor follows AU-C 940.\n\nKoala's chief executive suggests skipping management's assessment, since no auditor will check it. That is not allowed. Section 404(a) applies to every public company.\n\n**Change one fact.** Koala grows and becomes an accelerated filer. Management's duty stays the same. The auditor must now also give an opinion on ICFR, so the engagement becomes an integrated audit under AS 2201, with much more testing of controls.",
           "followups": [
-            "What must Cub's management report include?",
-            "What does Polar's auditor give its opinion on?",
-            "Are emerging growth companies treated like Cub?"
+            "What would the auditor do first in an integrated audit?",
+            "Which framework would Koala's management use?",
+            "Can the two opinions be put in one report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters.v2",
           "preset": "card-matters",
-          "text": "An investor in a small public company who reads \"our internal control is effective\" may assume that an auditor agreed. Often no auditor looked. If a controller has been covering up losses, the only people who tested the controls are the ones who work for that controller's boss.\n\nFor the company, confusing the two jobs costs money either way: a large filer that omits the auditor's opinion has filed an incomplete annual report, and a small one that thinks it is exempt from everything has broken the law by leaving out management's assessment.",
+          "text": "Investors need to know whose word they are relying on. \"Our internal control is effective\" can mean that management says so, or that an auditor tested the controls and agrees.\n\nSuppose an investor reads that sentence in the annual report of Grizzly Inc., a non-accelerated filer, and assumes that the auditor stands behind it.\n\n- Grizzly's controller has been delaying the write-off of $800,000 of bad receivables.\n- The people who tested the controls report to the controller's boss, and they noted no problems.\n- The auditor's report covers the financial statements. It gives no opinion on ICFR.\n\nThe investor pays a price based on a second check that never took place. When the write-off comes, the shares fall, and nobody had promised what the investor thought was promised.\n\nGetting the split wrong costs companies as well. An accelerated filer that leaves out the auditor's opinion has filed an incomplete annual report. A small filer that thinks it is exempt from everything breaks the law by leaving out management's own assessment. In both cases, the missing piece is one that investors were entitled to read.",
           "followups": [
-            "How does an investor tell whether controls were audited?",
-            "What if management finds a material weakness itself?",
-            "Does an ordinary audit look at controls at all?"
+            "How can a reader tell that ICFR was not audited?",
+            "What if Grizzly's management had found a material weakness?",
+            "Could Grizzly choose to have its ICFR audited anyway?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.who-must-assess-and-attest.card-plain": 1,
-        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example": 1,
-        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters": 1
+        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example": 2,
+        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters": 2,
+        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "4c673200e81b",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.as-of-date-vs-period.card-plain.v1",
-          "preset": "card-plain",
-          "text": "One opinion is a photograph, and the other is a film.\n\nIncome and cash flows build up over twelve months, so the opinion on the statements has to cover all twelve. Controls are judged on one day, the last of the fiscal year: are they working now? A control that was broken in spring and repaired in summer does not spoil a photograph taken in December.\n\nThe auditor still cannot test on December 31 alone. To say that a control works on that day, it has to watch it operate for long enough beforehand to be convinced.",
+          "id": "aud-reporting-on-internal-control.as-of-date-vs-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each opinion covers the time that its subject covers. Income and cash flows build up over twelve months, so the opinion on the statements has to stand behind all twelve. The question about controls is different: is the system working now? \"Now\" is the last day of the fiscal year.\n\nThis has three consequences.\n\n- **A weakness fixed in time drops out of the ICFR opinion.** If a control was missing in spring and its replacement works at year-end, the ICFR opinion can be unqualified.\n- **The same weakness still counts in the other audit.** The auditor cannot rely on a control during the months when it did not work, so it does more substantive testing of those months.\n- **Testing cannot happen on one day.** To say that a control works at December 31, the auditor must see it operate over a long enough period. Tests nearer to year-end give stronger evidence than earlier ones. If a control is tested at an interim date, the auditor obtains additional evidence for the remaining period.\n\nThe two opinions also use different wording. One says that the company maintained effective ICFR **as of** a date. The other covers results **for the year** then ended.\n\nAn exam question may describe a control that was repaired in the third quarter and ask about both opinions. Take them one at a time. For ICFR, look only at year-end. For the statements, ask what the auditor did about the months before the repair.",
           "followups": [
-            "How long must a new control run before testing?",
-            "What is roll-forward testing?",
-            "What if a control fails on December 30?"
+            "What if the repair came after year-end?",
+            "What decides how much roll-forward evidence is needed?",
+            "Must the auditor test a control that was replaced?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.as-of-date-vs-period.card-example.v1",
+          "id": "aud-reporting-on-internal-control.as-of-date-vs-period.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is a large accelerated filer with a December 31 year-end. From January to June, nobody reviewed changes to customer prices. A new review began in July, and the auditor tested it in the fall and found it effective.\n\n- **ICFR opinion:** as of December 31, the review works. The gap from January to June does not count against it.\n- **Financial statement opinion:** sales for the whole year, January to June included, have to be right. The auditor cannot rely on a price review that did not exist, so it tests more of those months' invoices directly.\n\nOne gap, two effects, because the opinions cover different time.",
+          "text": "Koala Co. is a large accelerated filer with a December 31 year-end. From January through June, nobody reviewed changes to customer prices. A new review began in July, and the auditor tested it in the fall and found it effective.\n\n1. **ICFR opinion.** At December 31, the review works. The gap in the first half does not count against it, so with no other material weakness the opinion is **unqualified**.\n2. **Financial statement opinion.** Sales for all twelve months must be right. The auditor cannot rely on a review that did not exist before July, so it compares more January to June invoices with approved prices.\n\nOne gap has two different effects, because the opinions cover different time.\n\n**Change one fact.** The review works all year but stops in November, when the reviewer leaves and is not replaced. At December 31, the control is not operating. If that is a material weakness, the ICFR opinion is **adverse**, even though the control worked for ten months.",
           "followups": [
-            "Must the auditor test the control that was replaced?",
+            "How would the auditor test the first half's prices?",
             "Would the audit committee hear about the early gap?",
             "What if the new review had started in mid-December?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.as-of-date-vs-period.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.as-of-date-vs-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "A shareholder reads that controls were \"effective as of December 31\" and takes it to mean that nothing broke all year. It may have been broken until October. The opinion never claimed otherwise, but someone who relies on it for more can be surprised by a restatement of the first two quarters.\n\nAuditors get hurt from the other side. A team that sees a control fixed by December and relaxes may leave the early months under-tested. The ICFR opinion would be right, and the income statement could still contain six months of errors.",
+          "text": "A reader who mixes up the two time frames takes more comfort from the ICFR opinion than it gives.\n\nSuppose Panda Industries had no working control over inventory counts until October. The new control passes the auditor's tests, and the ICFR opinion says that controls were effective as of December 31.\n\n- A shareholder reads this as \"nothing broke all year\".\n- The company's first three quarterly reports were prepared without the control, and inventory in them was overstated by $2,000,000.\n- When Panda corrects those quarters, the shareholder feels misled, though the opinion never spoke about them.\n\nThe confusion can also hurt the audit. A team that sees the control fixed in October may relax about the whole year. If it leaves January through September under-tested, cost of goods sold for those months can be wrong. The ICFR opinion would be right, and the opinion on the income statement could be wrong, because that one covers every month.\n\nKnowing the time frame tells the auditor where the extra work belongs, and it tells the reader what \"effective\" does and does not promise.",
           "followups": [
-            "How close to year-end should controls be tested?",
-            "How do quarterly statements fit in?",
-            "How does the auditor test the months before a fix?"
+            "Why does the ICFR opinion use a single date?",
+            "How is interim testing updated to year-end?",
+            "What substantive work covers the months without a control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.as-of-date-vs-period.card-plain": 1,
-        "aud-reporting-on-internal-control.as-of-date-vs-period.card-example": 1,
-        "aud-reporting-on-internal-control.as-of-date-vs-period.card-matters": 1
+        "aud-reporting-on-internal-control.as-of-date-vs-period.card-example": 2,
+        "aud-reporting-on-internal-control.as-of-date-vs-period.card-matters": 2,
+        "aud-reporting-on-internal-control.as-of-date-vs-period.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "269289c316f3",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "There are two ways to check a student's homework: grade the student's work, or solve the problem yourself. Here the auditor solves the problem.\n\nManagement says, \"Our controls are effective.\" The auditor does not report on whether that sentence, or the process behind it, was reasonable. It tests the controls itself and says whether they work.\n\nThe auditor does look at management's report, to see that the required parts are there and properly presented. But the opinion that investors read is about the controls, and the two could disagree.",
+          "id": "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor's opinion goes straight to the controls: did the company maintain, in all material respects, effective ICFR as of year-end? It is not an opinion on whether management's own conclusion, or the process behind it, was reasonable.\n\nThe difference shows when controls are weak. If management openly reports a material weakness, its assessment is correct. An opinion on the **assessment** would be favorable. An opinion on the **controls** is adverse. Investors need the second one, because they care whether the controls work, not whether management described them well.\n\nManagement's report still matters to the auditor in two ways.\n\n- **Elements and presentation.** The auditor evaluates whether the report has the required elements and is properly presented. If not, the auditor modifies its own report.\n- **Omitted weaknesses.** If management leaves out a material weakness that the auditor found, the auditor's report says so and describes it.\n\nThe auditor uses the same criteria as management, usually the COSO framework, so the two conclusions can be compared. But the auditor needs its own evidence. It may use the work of others, such as internal auditors, for lower-risk areas, and it cannot rest its opinion on management's testing.\n\nOn the exam, watch for a choice that says the auditor \"attests to management's assertion that ICFR is effective\" or finds the assessment \"fairly stated\". Section 404(b) is often called an attestation, which makes that wording tempting.",
           "followups": [
-            "What if management and the auditor disagree?",
-            "What does the opinion sentence say?",
-            "Can the auditor use internal audit's testing?"
+            "What evidence does the auditor use to form the opinion?",
+            "What must management's report on ICFR contain?",
+            "Can the ICFR opinion ever be qualified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-example.v1",
+          "id": "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a large accelerated filer, reports that its controls were effective at year-end. Its management did a careful job: it used the COSO framework, tested widely, and documented everything.\n\nThe auditor's own tests find that nobody checks the foreign exchange rates used to translate a big subsidiary, which amounts to a material weakness.\n\nThe opinion does not say \"management's assessment is fairly stated, except for one point.\" It says that Grizzly **did not maintain effective ICFR** as of December 31. If management still leaves the weakness out of its report, the auditor's report says so and describes it.",
+          "text": "Grizzly Inc., a large accelerated filer, reports that its ICFR was effective at December 31. Management did a careful job: it used COSO, tested widely, and kept good records.\n\n1. **The auditor tests for itself.** It finds that nobody checks the exchange rates used to translate a large foreign subsidiary. A material misstatement is reasonably possible, so this is a material weakness.\n2. **The opinion.** It says that Grizzly **did not maintain** effective ICFR as of December 31. It does not say that management's assessment is fair except for one point.\n3. **Management's report.** Management should change its conclusion and describe the weakness. If it does not, the auditor's report says that the weakness was left out and describes it.\n\n**Change one fact.** Management found the weakness first and reported that ICFR was not effective. Its assessment is now right, and the two parties agree. The auditor's opinion is still **adverse**, because the opinion is about the controls and they still do not work.",
           "followups": [
-            "What must management change in its report?",
-            "Does this affect the financial statement opinion?",
-            "What does an adverse ICFR report contain?"
+            "Must the opinion on Grizzly's statements also change?",
+            "What would the adverse report say about the weakness?",
+            "Could the auditor have used internal audit's tests here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "An opinion on management's assessment could be true and useless. Suppose management openly reports that its controls are a mess. An auditor who only checked the assessment could say \"fairly stated,\" and a hurried investor would see good news from an auditor attached to a company with broken controls.\n\nAn opinion on the controls themselves cannot be misread that way: effective or not. It also takes away a hiding place, since the auditor cannot blame a missed weakness on management's work and has to do enough testing of its own to stand behind the answer.",
+          "text": "An opinion on management's assessment could be true and still mislead. An opinion on the controls themselves gives investors the answer they are looking for.\n\nSuppose Kodiak Co. reports honestly that its controls over revenue do not work. Imagine that the auditor only had to judge that report.\n\n- It would conclude that the assessment is \"fairly stated\", since Kodiak described the problem accurately.\n- A busy investor sees a favorable opinion attached to the name of an audit firm and buys $100,000 of shares.\n- The next quarter's revenue is misstated, as the broken controls allowed, and the shares fall.\n\nThe investor had a favorable opinion in hand about a company whose controls had failed. With the opinion on the controls, the same facts produce the word \"adverse\", which is hard to misread.\n\nThe direct opinion also removes a hiding place for the auditor. If it had to judge only the process, a missed weakness could be blamed on management's testing. Since the auditor states its own conclusion, it needs enough evidence of its own to support it, and that means testing the controls that matter most.",
           "followups": [
-            "What evidence does the auditor use for its opinion?",
-            "What if management's report is incomplete?",
-            "Whose criteria does the auditor's opinion use?"
+            "What if management and the auditor reach different conclusions?",
+            "Which criteria does the auditor measure the controls against?",
+            "When can the auditor use the work of others?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-plain": 1,
-        "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-example": 1,
-        "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-matters": 1
+        "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-example": 2,
+        "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-matters": 2,
+        "aud-reporting-on-internal-control.subject-of-icfr-opinion.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "cdaa168216f5",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.top-down-steps.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A big company has thousands of controls, and testing them all would take forever. So the auditor starts from the top and lets each step cut down the next.\n\nWhat could go wrong with the statements as a whole? How strong are the company-wide safeguards, such as an active audit committee? Which accounts are big or risky enough to matter? Where exactly, along the path of a transaction, could an error get in? And only then: which few controls stand at those spots?\n\nStarting with a list of controls would be backward. You would test many that guard nothing important.",
+          "id": "aud-reporting-on-internal-control.top-down-steps.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each step narrows the next one, so the auditor ends with the few controls that stand between the company and a material misstatement.\n\n1. **Financial statement level.** What are the overall risks? Fast growth, complex deals, or pressure to meet targets shape everything below.\n2. **Entity-level controls.** These work across the company: the control environment, controls over management override, the audit committee, and the period-end reporting process. A strong one may reduce the testing needed further down. Some are precise enough to catch misstatements themselves. Others matter because they affect how well every other control works.\n3. **Significant accounts and relevant assertions.** An account is significant if it has a reasonable possibility of containing a material misstatement. An assertion is relevant for the same reason. This cuts out accounts that could never matter.\n4. **Likely sources of misstatement.** Where along the path of a transaction could an error get in? The auditor usually answers this with a walkthrough that follows one transaction from initiation through recording.\n5. **Controls to test.** Only now does the auditor pick controls, choosing those that address the risk for each relevant assertion. It tests both their design and their operating effectiveness.\n\nRisk also decides **how much** testing each selected control gets. Higher risk needs more evidence, and the work of others is used mainly where risk is low.\n\nAn exam question may ask for the first step or the order. The tempting wrong answer begins with individual controls or with walkthroughs of every process. Both come later, after the auditor knows which accounts matter.",
           "followups": [
-            "What are some entity-level controls?",
-            "What happens in a walkthrough?",
-            "How does risk affect the testing of each control?"
+            "Which entity-level controls does the auditor evaluate?",
+            "When should the selected controls be tested?",
+            "How do the test results lead to an opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.top-down-steps.card-example.v1",
+          "id": "aud-reporting-on-internal-control.top-down-steps.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., a public company, sells camping gear online. Its auditor works down:\n\n1. **Statement level:** fast growth and pressure to hit sales targets.\n2. **Entity level:** the audit committee is strong, but the period-end closing process is rushed.\n3. **Accounts:** revenue is significant, and cutoff and occurrence are relevant assertions. Prepaid postage is not significant.\n4. **Sources of misstatement:** a walkthrough of one order shows that revenue could be recorded before shipment.\n5. **Controls to test:** the system match of each invoice to a shipping record, and the review of late December sales.\n\nDozens of controls over postage and office supplies are never tested.",
+          "text": "Polar Inc., a public company, sells camping gear online. Its auditor works from the top down.\n\n1. **Statement level.** Sales are growing fast, and bonuses depend on sales targets.\n2. **Entity level.** The audit committee is active, but the period-end close is rushed and has few reviews.\n3. **Accounts and assertions.** Revenue is significant, and occurrence and cutoff are relevant. Prepaid postage of $15,000 is not significant.\n4. **Likely sources.** A walkthrough of one order shows that the system can record revenue before the goods ship.\n5. **Controls to test.** The auditor picks two: the automatic match of each invoice to a shipping record, and the review of late December sales.\n\nDozens of controls over postage and office supplies are never tested, because no material misstatement could come from there.\n\n**Change one fact.** Polar's period-end close includes a detailed review that is precise enough to catch a material cutoff error. The auditor tests that entity-level control, and if it works, may need less testing of controls over individual orders. The top of the list has reduced the work at the bottom.",
           "followups": [
-            "Why test the period-end closing process?",
-            "How much evidence does each selected control need?",
-            "When can the auditor use internal auditors' work?"
+            "Why are occurrence and cutoff relevant to Polar's revenue?",
+            "What does the auditor do in a walkthrough?",
+            "How would the auditor test the invoice match?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.top-down-steps.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.top-down-steps.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who works from a checklist of controls gives petty cash the same hours as revenue. Meanwhile the control that matters, such as who can post a journal entry after the books close, gets one small sample like everything else.\n\nThat is how a team can finish on budget and still miss the hole that a fraud goes through. Working from the top puts the hours where a misstatement could be material. Shareholders pay for the audit either way, and this way they are more likely to hear about the weakness that could hurt them.",
+          "text": "A company may have thousands of controls, and the auditor's hours are limited. Starting from the top puts those hours where a misstatement could be material.\n\nSuppose the auditor of Bear Co. starts at the bottom instead, with a list of 400 controls and 2 hours for each, or 400 × 2 = 800 hours.\n\n- Petty cash approvals get 2 hours. So does the control over journal entries posted after the books close.\n- The petty cash fund is $5,000. Late journal entries last year came to $60,000,000.\n- The auditor sees two late entries, both proper, and moves on to the next control.\n\nA $7,000,000 entry with no approval sits among the ones that were not looked at. The team finishes on budget and reports that ICFR is effective. Revenue is overstated, and the shareholders who paid for 800 hours of testing hear nothing about the one gap that mattered.\n\nWorking down from the statements would have flagged the period-end process at the second step, long before anyone opened the petty cash box. The hours might have been the same, but far more of them would have gone to late entries.",
           "followups": [
-            "Can entity-level controls reduce other testing?",
+            "Why is the period-end process an entity-level control?",
             "What makes an account significant?",
-            "Which entity-level controls are precise enough on their own?"
+            "How would the missing approval be classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.top-down-steps.card-plain": 1,
-        "aud-reporting-on-internal-control.top-down-steps.card-example": 1,
-        "aud-reporting-on-internal-control.top-down-steps.card-matters": 1
+        "aud-reporting-on-internal-control.top-down-steps.card-example": 2,
+        "aud-reporting-on-internal-control.top-down-steps.card-matters": 2,
+        "aud-reporting-on-internal-control.top-down-steps.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "ea9c10d6d053",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question the opinion answers is, \"Do the controls work on December 31?\" In May the answer would have been no. By December the hole has been closed, and the auditor has watched the repair hold for several weeks. So the answer is yes.\n\nTwo things make it work. The fix came before year-end, and early enough for the auditor to test it. A control installed on December 28 might be excellent, but nobody could yet show that it operates reliably.\n\nThe spring is not forgotten. It matters to the other opinion, the one on the full year's numbers.",
+          "id": "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The ICFR opinion answers one question: were the controls effective on December 31? In May the answer would have been no. By December the gap is closed, and the auditor has evidence that the repair works.\n\nTwo conditions make this result possible:\n\n- **The new control achieves the control objective and is in place before year-end.** A fix in January is too late, because on December 31 the weakness still existed.\n- **It has operated long enough to be tested.** The auditor must be able to test both its design and its operating effectiveness. A control installed on December 28 may be excellent, but there has been almost nothing to observe.\n\nWhen both hold, the auditor does not have to test the old, **superseded** control for the ICFR opinion. That control no longer affects the year-end answer.\n\nThe old control can still matter to the **financial statement** audit, which covers the whole year. For January to the date of the fix, the auditor either has evidence that a control worked or relies on substantive testing instead. The usual choice is more substantive work, since the control was known to have failed.\n\nThe weakness was also a finding in its own right when it was discovered, and it was a matter to report to management and the audit committee.\n\nThe exam's trap is an adverse opinion \"because a material weakness existed during the year\". That applies the period of the financial statements to an opinion that speaks as of one date.",
           "followups": [
-            "What if the fix came in January?",
-            "Must the auditor test the old control?",
-            "How are the months before the fix audited?"
+            "What if the new control was tested only once?",
+            "How would management describe a fix made after year-end?",
+            "Does a corrected weakness change the statement opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-example.v1",
+          "id": "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-example.v2",
           "preset": "card-example",
-          "text": "Two public companies find in June that no one reviews new vendors, a material weakness.\n\n**Panda Industries** starts a review in August. The auditor tests it in October, November, and December, and it works each time. The ICFR opinion as of December 31 is **unqualified**.\n\n**Kodiak Co.** debates the matter and starts its review on January 10. On December 31 the weakness was still there, so the opinion is **adverse**. Kodiak may describe the January fix in its own report, but the auditor disclaims an opinion on that part.\n\nThe same weakness and the same remedy lead to opposite opinions, and the date decides.",
+          "text": "Two public companies learn in June that nobody reviews new vendors before they are paid, a material weakness at each.\n\n1. **Panda Industries** starts a review in August. The auditor tests it in October, November, and December, and it works each time. With no other material weakness, the ICFR opinion as of December 31 is **unqualified**.\n2. **Kodiak Co.** debates the matter all fall and starts its review on January 10. On December 31 the weakness was still there, so the opinion is **adverse**. Kodiak may describe the January fix in its own report, but the auditor disclaims an opinion on that information.\n\nFor both, the auditor examines payments to new vendors made before the fix more closely, because the year's expenses include them.\n\n**Change one fact.** Panda starts its review on December 20, and only three new vendors are added before year-end. The control exists on December 31, but the auditor cannot see enough of it to conclude that it operates effectively. The weakness cannot be treated as fixed at year-end, so an unqualified opinion is not supported.",
           "followups": [
-            "What if Panda's review had started on December 20?",
-            "Does Panda's report mention the June weakness?",
-            "How would Kodiak's management word its conclusion?"
+            "What would Kodiak's management conclude about its ICFR?",
+            "How would the auditor examine payments to new vendors?",
+            "Why test the review in three separate months?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "Judging at year-end rewards companies for repairing things. If one bad month in spring meant an adverse opinion no matter what, management would have little reason to hurry, and investors would lose the benefit of a quick fix.\n\nIt also sets a trap. Take a repair on faith, without enough operation to test, and the auditor tells shareholders that a control works when nobody knows. If it fails in January and a false vendor is paid $2,000,000, the firm's file has to show why it thought a few days were enough.",
+          "text": "Judging controls at year-end gives companies a reason to repair them quickly. If one bad month in spring meant an adverse opinion no matter what, management would gain nothing by acting before December, and investors would go without the repair for longer.\n\nThe rule works only if the auditor insists on evidence. Suppose Grizzly Inc. installs a new approval for vendor payments on December 22, and the auditor accepts it after looking at two payments.\n\n- The ICFR opinion is unqualified, and shareholders read that the weakness is gone.\n- The approver has been signing without opening the invoices. Two payments were too few to show it.\n- In February, a false vendor is paid $2,000,000.\n\nShareholders lose the money, and they were told that the control over it was effective. The firm has to explain why it thought that ten days and two payments were enough.\n\nAn adverse opinion would have hurt Grizzly's image for a year. But it would have told readers what was known at December 31: a serious weakness had been found, and nobody could yet show that the repair worked.",
           "followups": [
-            "What makes testing close to year-end stronger evidence?",
-            "Who was told about the weakness in May?",
-            "Could the statements still be misstated for the spring?"
+            "What evidence would have been enough for the new approval?",
+            "Who should have been told about the original weakness?",
+            "Can the auditor comment on repairs made after year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-plain": 1,
-        "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-example": 1,
-        "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-matters": 1
+        "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-example": 2,
+        "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-matters": 2,
+        "aud-reporting-on-internal-control.weakness-fixed-before-year-end.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "53e8879f7516",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.reasonable-possibility.card-plain.v1",
-          "preset": "card-plain",
-          "text": "How likely must trouble be before a control problem counts as serious? Not very. It does not have to be probable, or even a coin toss. It only has to be more than a remote chance.\n\nPicture a smoke detector with a dead battery. A fire tonight is unlikely, but you would not call the house well protected.\n\nThe accounting rules for lawsuits already sort chances into remote, reasonably possible, and probable. The auditing standard borrows those words: the top two count, and only remote does not. The other half of the test is size, because the misstatement that could slip through must be material.",
-          "followups": [
-            "Must a misstatement have actually occurred?",
-            "What factors raise the likelihood?",
-            "How is the size of a possible misstatement judged?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-reporting-on-internal-control.reasonable-possibility.card-example.v1",
-          "preset": "card-example",
-          "text": "At Koala Co., a public company, one person sets up new customers and also issues credit memos, with no review. Credit memos total $30,000,000 a year, and materiality is $2,000,000.\n\nThe auditor finds no false credits. The chief financial officer argues that this makes a material error \"unlikely.\" Perhaps so, but unlikely is not remote. Nothing would stop a run of improper credits, the exposed total is far above materiality, and no other control would catch it.\n\nThe chance is more than remote, so this is a **material weakness**. If a supervisor matched every credit memo to a returned item, the chance could fall to remote.",
-          "followups": [
-            "Why doesn't a clean sample settle the question?",
-            "What makes a compensating control good enough?",
-            "What ICFR opinion follows from this weakness?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-reporting-on-internal-control.reasonable-possibility.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Management nearly always argues for a higher bar: \"It has never happened\" or \"It's not probable.\" If the auditor accepts that, a gap that could let through a material error gets called a significant deficiency. That word goes to the audit committee and not into the public report, so shareholders read that ICFR is effective.\n\nA low bar brings the warning before the loss. Companies whose auditors waited for a likely misstatement would be learning about their weak controls from the restatement, when the share price had already paid for it.",
+          "id": "aud-reporting-on-internal-control.reasonable-possibility.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The bar for likelihood is low on purpose. The accounting rules for loss contingencies sort chances into three levels: remote, reasonably possible, and probable. The auditing standard borrows those words, and the top two both count. Only a remote chance falls short.\n\nSo a misstatement does not have to be probable, or even as likely as not. \"More than remote\" is enough.\n\n**Severity depends on what could happen, not on what did.** An auditor who finds no error has not shown that the control works. It may have been lucky. The question is what the gap would let through.\n\n**Likelihood is only half of the test.** The misstatement that could slip through must also be **material**. A 90% chance of a $500 error is not a material weakness. A modest chance of a huge one may be.\n\nFactors that raise the likelihood include:\n\n- an account that is easy to steal from or manipulate\n- amounts that need judgment or complex calculation\n- several deficiencies that affect the same account or assertion\n- no other control that covers the same risk\n\nThe auditor does not have to state a percentage, and deficiencies that are minor alone can together reach this level.\n\nTempting wrong choices are \"probable\" as the required level, and \"no misstatement was found, so there is no material weakness\". Also check for a compensating control, since one that is precise enough can bring the chance down to remote.",
           "followups": [
             "What separates a significant deficiency from a material weakness?",
             "Which findings are indicators of a material weakness?",
-            "Does the auditor have to state a percentage?"
+            "How is the size of a possible misstatement judged?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-reporting-on-internal-control.reasonable-possibility.card-example.v2",
+          "preset": "card-example",
+          "text": "At Koala Co., a public company, one person sets up new customers and also issues credit memos, and nobody reviews them. Credit memos total $30,000,000 a year, and materiality is $2,000,000.\n\n1. **Is a misstatement possible?** Nothing would stop a run of improper credits, and no other control would notice.\n2. **Could it be material?** The exposed total is $30,000,000 ÷ $2,000,000 = 15 times materiality.\n3. **Does the clean sample settle it?** The auditor tested 60 credits and found no false ones. The chief financial officer says that an error is therefore \"unlikely\". Unlikely is not the same as remote.\n\nThe chance is more than remote and the amount could be material, so this is a **material weakness**.\n\n**Change one fact.** A supervisor compares every credit memo with the receiving record for the returned goods, and the auditor finds that the check works all year. Improper credits would now be caught before they grew large. The chance of a material misstatement may fall to remote, and the overlap in duties would no longer be a material weakness.",
+          "followups": [
+            "What ICFR opinion follows from Koala's weakness?",
+            "How precise must the supervisor's check be?",
+            "Who must be told about this weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-reporting-on-internal-control.reasonable-possibility.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A low bar gives investors a warning before the loss, not after it. That is the purpose of reporting on controls at all.\n\nManagement nearly always argues for a higher bar: \"It has never happened\", or \"It isn't probable\". Suppose the auditor of Panda Industries accepts that about its revenue contracts, which nobody reviews.\n\n- Materiality is $3,000,000, and the unreviewed contracts bring in $90,000,000.\n- The auditor calls the gap a significant deficiency, because an error does not seem probable.\n- That word goes to the audit committee and not into the public report. Shareholders read an unqualified opinion on ICFR.\n\nThe next year, a salesperson's side agreement leads Panda to record $8,000,000 too early. Revenue is restated, and the share price drops. Investors learn that the controls were weak from the restatement, when they could have learned it from the adverse opinion a year before.\n\nThe right test would have asked only whether the chance was more than remote. With $90,000,000 of contracts and no review, it plainly was. The label may seem like a detail of wording, but it decides whether the public hears about the problem.",
+          "followups": [
+            "Who receives the auditor's letter about significant deficiencies?",
+            "What would an adverse ICFR report have told shareholders?",
+            "Does a restatement itself point to a material weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.reasonable-possibility.card-plain": 1,
-        "aud-reporting-on-internal-control.reasonable-possibility.card-example": 1,
-        "aud-reporting-on-internal-control.reasonable-possibility.card-matters": 1
+        "aud-reporting-on-internal-control.reasonable-possibility.card-example": 2,
+        "aud-reporting-on-internal-control.reasonable-possibility.card-matters": 2,
+        "aud-reporting-on-internal-control.reasonable-possibility.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "cff4e93ffb14",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A backup only helps if it can catch what the first control lets through. Think of a net under a broken net: if the holes in the second one are the size of a car, it won't stop a football.\n\nHere an error becomes a problem at $300,000. The CFO starts asking questions at $1,000,000. Anything between the two passes the broken control, slides under the CFO's limit, and lands in the statements with nobody having looked.\n\nThe CFO may be careful and may do the review every month. That does not help. It is the threshold that is wrong, not the person.",
+          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A backup control helps only if it would catch what the failed control lets through. Here a misstatement matters from $300,000 up. The CFO does not ask questions until a variance passes $1,000,000. Everything in between slips past both controls.\n\n| Size of error | Caught by the review? | Material? |\n|---|---|---|\n| Below $300,000 | No | Not on its own |\n| $300,000 to $1,000,000 | **No** | **Yes** |\n| Above $1,000,000 | Likely | Yes |\n\nThe middle row is the problem. The review could be done every month by a careful person and still miss it, so doing the same review more often does not help. The threshold has to come down.\n\n**Precision** means the size of misstatement that a control would reliably detect. It depends on the threshold, and also on how detailed the comparison is and what it is compared with. A review of total expenses by quarter is coarse. A review of purchases by supplier and month is finer, because an error stands out more against a smaller figure.\n\nSmall errors matter too. Several of $200,000 each can add up to a material amount, and none of them would show.\n\nA compensating control must also **work**. The auditor tests it before giving it credit.\n\nFailing to compensate does not by itself name the severity. It leaves the deficiency where it was. If a material misstatement is reasonably possible with nothing to stop it, the deficiency is a material weakness.",
           "followups": [
-            "What threshold would have been precise enough?",
-            "Is this deficiency now a material weakness?",
-            "Do small errors that add up matter here?"
+            "What factors determine the magnitude of a possible misstatement?",
+            "Can an understatement exceed the recorded balance?",
+            "What ICFR opinion would a material weakness lead to?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-example.v2",
+          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-example.v3",
           "preset": "card-example",
-          "text": "At public company Polar Inc., invoice matching has failed, and materiality is $500,000.\n\nThe president's quarterly review flags only swings above $3,000,000, so a $900,000 error passes. It does not compensate. A purchasing manager matching every invoice over $20,000 leaves only $150,000 a year unchecked. Once tested and found effective, that review can compensate.",
+          "text": "At Polar Inc., a public company, the matching of invoices to purchase orders has failed. Materiality is $500,000, and two people say that their reviews make up for it.\n\n1. **The president** reviews total costs each quarter and asks about swings above $3,000,000. A $900,000 error would pass without a question. This review does **not** compensate.\n2. **The purchasing manager** compares every invoice above $20,000 with the order. The smaller invoices add up to only $150,000 a year. Even if all of them were wrong, the error would be below $500,000. This review is precise enough.\n\nThe auditor tests the manager's review and finds that it was done for every invoice all year. It compensates, so the failed match is not a material weakness.\n\n**Change one fact.** The smaller invoices total $2,000,000 a year, not $150,000. Now up to $2,000,000 of purchases gets no check at all, four times materiality. The manager's review is just as careful as before, but it no longer covers enough to compensate.",
           "followups": [
-            "Must the auditor test a compensating control?",
-            "What if the manager could change the invoices too?",
-            "How severe is the deficiency with the manager's review?"
+            "Must the auditor test a compensating control's design too?",
+            "What if the purchasing manager could also change invoices?",
+            "How severe is the failed match with the manager's review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Don't worry, the CFO reviews it\" is the sentence that lets many weaknesses go unreported. It sounds reassuring, and the review is real. If the auditor does not ask how big a variance the CFO chases, the deficiency is downgraded, ICFR is called effective, and investors hear nothing.\n\nThen $700,000 of purchases goes unrecorded. Expenses are too low and income too high by more than twice materiality, and the CFO's report shows no exceptions. The number that would have revealed the problem, the review's threshold, was available to the auditor for the asking.",
+          "text": "\"The CFO reviews it\" has let many weaknesses go unreported. It sounds reassuring, and the review is usually real. The auditor has to ask what the review would catch.\n\nSuppose Bear Co.'s control over recording purchases fails, materiality is $300,000, and the auditor accepts the CFO's review of variances above $1,000,000 without asking about the threshold.\n\n- The deficiency is called a significant deficiency, and ICFR is reported as effective.\n- During the year, $700,000 of purchases on account goes unrecorded. The variance is below $1,000,000, so the CFO never asks.\n- The goods were sold, so cost of goods sold and accounts payable are both understated by $700,000. Income before tax is overstated by the same amount, more than twice materiality.\n\nInvestors have been told that the controls work, and the income they are relying on is wrong. Bear's managers may even be paid bonuses on it.\n\nThe figure that would have shown the problem was the review's threshold. One question to the CFO, and one comparison of $1,000,000 with $300,000, would have changed the classification and the opinion.",
           "followups": [
-            "What else can make a review ineffective?",
-            "How is the magnitude of a misstatement estimated?",
-            "Can an understatement be larger than the recorded balance?"
+            "What else can make a management review ineffective?",
+            "Which substantive tests could find the unrecorded purchases?",
+            "Who should have been told about the failed control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.compensating-control-precision.card-plain": 1,
-        "aud-reporting-on-internal-control.compensating-control-precision.card-example": 2,
-        "aud-reporting-on-internal-control.compensating-control-precision.card-matters": 1
+        "aud-reporting-on-internal-control.compensating-control-precision.card-example": 3,
+        "aud-reporting-on-internal-control.compensating-control-precision.card-matters": 2,
+        "aud-reporting-on-internal-control.compensating-control-precision.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "731977b98bee",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Bad news goes up as far as it deserves.\n\nManagement runs the controls, so it gets the whole list, down to the small stuff, because it is the one that has to fix it. The audit committee watches over management. It does not need to hear about every missing initial, but it must hear about anything serious, in writing. It is also told that management got the full list, so it can ask for it.\n\nMaterial weaknesses go to both, and before the report comes out, because no one on the committee should learn of one from the newspaper.",
+          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule follows from who can act on each problem. Management runs the controls and has to repair them, so it gets everything. The audit committee oversees management, so it gets whatever is serious enough to need oversight.\n\n- **Material weaknesses** go to both, in writing, **before the ICFR report is issued**. The committee should not first learn of one from the public report.\n- **Significant deficiencies** go to the audit committee in writing. By definition, these are important enough to merit attention from those who oversee financial reporting.\n- **All deficiencies**, down to the smallest the auditor identified, go to management in writing. The audit committee is told that this was done, so it can ask for the list.\n\nTwo related rules are worth knowing.\n\nFirst, if the auditor concludes that the **audit committee's own oversight** is ineffective, writing to the committee is not enough. The auditor communicates that conclusion in writing to the board of directors.\n\nSecond, this goes further than a **nonissuer's** financial statement audit under AU-C 265. There, only significant deficiencies and material weaknesses must be in writing. Other deficiencies that merit management's attention may be communicated orally.\n\nThe public sees even less. Only a material weakness changes the opinion on ICFR. Significant deficiencies stay between the auditor, management, and the committee.\n\nOn the exam, check three things in each choice: who receives it, whether it is in writing, and whether the timing is right.",
           "followups": [
-            "What if the audit committee itself is the problem?",
-            "How does this differ for a private company?",
-            "Do investors ever see significant deficiencies?"
+            "What makes a deficiency a significant deficiency?",
+            "Can the auditor report that no lesser deficiencies exist?",
+            "What does an adverse ICFR report tell the public?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example.v2",
+          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries' auditor finds one material weakness, one significant deficiency, and four minor ones.\n\nManagement gets all six in writing. The audit committee gets the first two in writing and is told management has the full list. The public learns only of the material weakness, through an adverse ICFR opinion. Material weaknesses are communicated before the ICFR report is issued.",
+          "text": "Panda Industries, a public company, has an integrated audit. The auditor finds one material weakness (no review of revenue contracts), one significant deficiency (late bank reconciliations), and four lesser deficiencies.\n\n1. **Management** receives all six in writing.\n2. **The audit committee** receives the material weakness and the significant deficiency in writing. It is also told that management has the full list.\n3. **Timing.** The letter about the material weakness goes out before the ICFR report is issued.\n4. **The public** learns only of the material weakness, through the adverse opinion.\n\n**Change one fact.** Panda is private and has only a financial statement audit, under AU-C 265. The material weakness and the significant deficiency must still be communicated in writing. The four lesser ones do not all have to be. The auditor communicates those that merit management's attention, and may do it orally. There is no opinion on ICFR, so nothing about the weakness reaches the public from the auditor.",
           "followups": [
-            "What if management had already reported the weakness itself?",
-            "Must the auditor go looking for the minor ones?",
-            "What if Panda were private with no integrated audit?"
+            "What if the audit committee's oversight is the weakness?",
+            "Could the four lesser deficiencies combine into something worse?",
+            "Why would late reconciliations be a significant deficiency?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters.v2",
+          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose the CFO overrides controls to polish the results. If the auditor reports the weakness only to management, it goes to the very person causing it, and nothing happens. The audit committee can press for action, but only if it knows.\n\nLeaving management out of the small items hurts too. Ten minor gaps that nobody lists stay open, and two of them may combine into something serious next year. \"In writing\" matters for a plain reason: after a restatement, everyone's memory of a hallway conversation is different, and shareholders ask who knew.",
+          "text": "A weakness gets fixed only when someone with the power to fix it knows about it. Sending the news to the wrong people can be the same as not sending it.\n\nSuppose the CFO of Kodiak Co. posts late journal entries with no approval, and the auditor judges this a material weakness. It tells only the CFO, in a meeting.\n\n- The person causing the problem is the only one who has heard about it, and nothing changes.\n- The audit committee, which could require an approval, learns of the weakness when the adverse report comes out.\n- By then the CFO has posted another $4,000,000 of entries that move expenses to next year. Income is overstated, and shareholders are deciding whether to sell on wrong figures.\n\nLeaving management out of the small items does harm as well. Ten minor gaps that nobody lists stay open, and two of them may combine into something serious next year.\n\nThe words \"in writing\" have a plain purpose. After a restatement, people remember a hallway conversation differently, and shareholders ask who knew and when. A dated letter answers that for the auditor, for management, and for the committee.",
           "followups": [
-            "What makes a deficiency significant?",
-            "What if the committee's oversight is ineffective?",
-            "Can the auditor report that nothing minor was found?"
+            "Who oversees the audit committee if it fails to act?",
+            "Why must the letter come before the ICFR report?",
+            "How does fraud by senior management affect the classification?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-plain": 1,
-        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example": 2,
-        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters": 2
+        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example": 3,
+        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters": 3,
+        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "6235442eee93",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You can only say \"there were none\" if you looked for them. The auditor planned its work to find the big problems, the material weaknesses. Smaller ones turn up along the way, and the auditor passes on those it sees, but it did not search for them all.\n\nSo \"we noted no lesser deficiencies\" may be literally true and still mislead. Readers would hear \"there aren't any.\" It is like a lifeguard who watched for drowning swimmers signing a statement that nobody stubbed a toe.",
+          "id": "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Saying \"we noted none\" is useful only if someone looked. An audit of ICFR is planned to find material weaknesses. The top-down approach deliberately skips controls over areas that could not produce a material misstatement. Lesser deficiencies in those areas would never come to the auditor's attention.\n\nSo the statement could be literally true and still mislead. The auditor noted no small deficiencies, but the reader hears that there are none.\n\nIt helps to separate three things:\n\n- **Lesser deficiencies the auditor does find** must be reported. All of them go to management in writing, and significant deficiencies also go to the audit committee.\n- **Lesser deficiencies it does not find** are a known limit of the work, and the auditor may not suggest otherwise.\n- **Material weaknesses** are what the audit was designed to find. The opinion speaks to them. An unqualified opinion says that the company maintained effective ICFR in all material respects, which means that there was no material weakness.\n\n\"Less severe than a material weakness\" covers both significant deficiencies and ordinary deficiencies. The ban therefore includes a letter saying that no **significant** deficiencies were noted.\n\nThe rule holds even when the auditor came across nothing at all and the client asks politely.\n\nOn the exam, the request may come from management or a lender who wants a clean letter. The right response is to decline. The tempting wrong choice allows it if the letter is restricted to the audit committee.",
           "followups": [
-            "What is a deficiency less severe than a material weakness?",
-            "What may the auditor say about material weaknesses?",
-            "Must the auditor report lesser deficiencies it does find?"
+            "Which controls does the top-down approach leave out?",
+            "What separates significant deficiencies from other deficiencies?",
+            "What warnings does the ICFR report give about limits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-example.v1",
+          "id": "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a public company, gets an unqualified ICFR opinion. The auditor happened to come across no smaller deficiencies either. Kodiak's chief executive asks for a letter to show a new lender: \"During our audit we noted no deficiencies in internal control less severe than a material weakness.\"\n\nThe auditor declines. It never tested the approval of expense reports, for one, because no material misstatement could come from there. If those approvals are being skipped, the letter would be giving a comfort that no work supports.\n\nWhat Kodiak can show the lender is the ICFR opinion itself, which says that controls were effective in all material respects.",
+          "text": "Kodiak Co., a public company, receives an unqualified opinion on ICFR. The auditor also happened to come across no lesser deficiencies. Kodiak's chief executive asks for a letter to show a new lender: \"During our audit we noted no deficiencies in internal control less severe than a material weakness.\"\n\n1. **What the auditor tested.** Its work covered revenue, inventory, and the period-end close.\n2. **What it did not test.** Expense reports total $200,000 a year against materiality of $3,000,000, so their approval was never in scope.\n3. **What the letter would claim.** A lender would take it to cover expense reports too. No work supports that.\n\nThe auditor declines. Kodiak can show the lender the ICFR opinion itself.\n\n**Change one fact.** During the audit, the auditor learns that expense reports are being paid without approval. Now it has found a lesser deficiency, so it must tell Kodiak's management in writing and tell the audit committee that it has done so. It still cannot say that the one it found is the only one.",
           "followups": [
-            "Is there a similar rule for a nonissuer's audit?",
-            "What does \"in all material respects\" cover?",
-            "Why weren't expense reports in scope?"
+            "Why does the missing approval not change the ICFR opinion?",
+            "What does \"in all material respects\" mean here?",
+            "Could the lender hire a CPA for other procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "A letter like that would be used exactly where it does harm. A lender or a buyer would file it as \"controls: no problems\" and skip its own checks. Six months later it finds that petty theft through expense reports has been going on for years, and it holds a signed statement from an audit firm that seemed to say otherwise.\n\nThe firm would have promised, for free, far more than it was paid to find out. By refusing, the auditor keeps its opinion on ICFR meaning one thing: no material weakness was there at year-end, and nothing about the small gaps.",
+          "text": "A letter like this would do its harm exactly where it is most wanted: with someone deciding whether to trust the company.\n\nSuppose the auditor of Grizzly Inc. gives one to a buyer who is about to pay $20,000,000 for the company.\n\n- The buyer files it under \"controls: no problems\" and cancels its own review, saving a week.\n- After the sale, it finds that staff have been stealing small amounts through refunds for years, about $150,000 a year.\n- The refunds were far below materiality for the audit, so the auditor had never tested them.\n\nOver five years, the buyer has overpaid for a business that leaks 5 × $150,000 = $750,000. It holds a signed statement from an audit firm that seemed to rule this out. The ICFR opinion was right, because no material weakness existed. The extra letter is what misled.\n\nThe firm is hurt too. It gave a wide promise about areas it had never looked at, and it was not paid to look at them. Refusing keeps the ICFR opinion meaning one thing: no material weakness at year-end. Anyone who needs to know about small gaps can see that they still have to ask.",
           "followups": [
-            "Who receives the list of lesser deficiencies?",
-            "What was the ICFR audit designed to find?",
-            "Can small deficiencies combine into a material weakness?"
+            "Who would have been told if the auditor had found this?",
+            "Could several small thefts add up to a material weakness?",
+            "What may the auditor say publicly about significant deficiencies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-plain": 1,
-        "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-example": 1,
-        "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-matters": 1
+        "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-example": 2,
+        "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-matters": 2,
+        "aud-reporting-on-internal-control.no-lesser-deficiencies-report.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "bc95832a0426",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor does not rely only on its control tests. It gathers clues from everywhere.\n\nThe tests show whether controls worked when someone was watching. The financial statement audit gives a second view: if the auditor finds a big error in inventory, then whatever control was supposed to stop it did not. And the full list of deficiencies has to be weighed together, since three small gaps in one account can add up to a large one.\n\nManagement's report gets a look as well. If it leaves something out, investors need to be told, whatever the auditor concludes about the controls.",
+          "id": "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "No single source shows the whole picture, so the auditor weighs all of them before deciding.\n\n**Tests of controls.** These show whether the selected controls were well designed and operated as intended. They are the main evidence, but they cover only the controls that the auditor chose. A risk that nobody thought of has no control on the list.\n\n**Misstatements found in the financial statement audit.** An error in the numbers is a clue about the controls. If the auditor finds a material misstatement that the company's controls would not have caught, that is an **indicator of a material weakness**. The reverse does not hold. Finding no misstatement does not prove that controls work, because severity depends on what could go wrong.\n\n**Every deficiency identified.** These are judged together as well as one at a time. Several deficiencies that affect the same account or assertion can amount to a material weakness, even if each looks modest alone.\n\nThe auditor then looks at **management's annual report on ICFR**. This is a separate question. An incomplete report does not make the controls ineffective, but it does require the auditor to modify its own report.\n\nThis is one reason why the two audits are performed together. Each one feeds the other.\n\nOn the exam, a case may say that all control tests passed and then mention a large audit adjustment. Do not stop at the tests. Ask whether the company's own controls would have caught the error.",
           "followups": [
-            "How can a misstatement point to a material weakness?",
-            "How do small deficiencies combine?",
-            "What must management's report include?"
+            "What are the other indicators of a material weakness?",
+            "What opinion follows if evidence cannot be obtained?",
+            "Which elements must management's report contain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-example.v1",
+          "id": "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is a large accelerated filer. Its auditor tests 45 key controls, and all of them pass. An unqualified ICFR opinion looks certain.\n\nThen the financial statement team counts inventory in an outside warehouse and finds a $6,000,000 overstatement, well above materiality. Nobody at Grizzly had noticed. The 45 controls covered Grizzly's own warehouses, and none covered this one.\n\nThe control tests alone said \"effective.\" The misstatement says that a control was missing. A material misstatement that the company's controls would not have caught is an indicator of a material weakness, and here the auditor concludes there is one, so the ICFR opinion is **adverse**.",
+          "text": "Grizzly Inc., a large accelerated filer, has materiality of $2,000,000. Its auditor brings the evidence together.\n\n1. **Tests of controls.** The auditor tested 45 key controls, and all passed. An unqualified opinion looks likely.\n2. **Misstatements.** The team that counted inventory at an outside warehouse found a $6,000,000 overstatement, three times materiality. Grizzly had not noticed it.\n3. **Deficiencies.** The auditor asks why. The 45 controls cover Grizzly's own warehouses, and no control covers this one.\n\nA material misstatement that the company's controls would not have caught is an indicator of a material weakness. The auditor concludes that one exists, so the ICFR opinion is **adverse**, in spite of 45 passing tests.\n\n**Change one fact.** Grizzly's own year-end count had already found the $6,000,000 difference and corrected it before the auditor arrived. Now the company's controls detected the misstatement on time. That is evidence that they worked, and the finding no longer points to a weakness.",
           "followups": [
-            "If Grizzly corrects the inventory, is the statement opinion clean?",
-            "What other findings are indicators of a material weakness?",
-            "What if the error had been $50,000?"
+            "If Grizzly corrects inventory, what is the statement opinion?",
+            "Would an auditor-found error of $50,000 change the ICFR opinion?",
+            "Who must be told about the warehouse weakness?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "Audit teams are often split, one group on controls and one on balances. If they don't talk, a firm can tell investors that controls are effective in the same week that its own staff found a material error the controls missed. Inspectors look for that contradiction, and it is hard to explain.\n\nShareholders pay for it as well. The corrected error makes this year's statements right, but the hole that let it in stays open and unreported. Next year it lets in another, perhaps one the auditor does not find.",
+          "text": "Audit teams are often split, with one group on controls and another on balances. The three sources force them to compare notes before the firm speaks to investors.\n\nSuppose they do not at Polar Inc. The balances group finds that revenue is overstated by $5,000,000, and Polar corrects it. The controls group is not told, and it reports that all of its tests passed.\n\n- The financial statements are right, because the error was fixed.\n- The ICFR opinion says that controls were effective. The firm's own files show that a material error went straight through them.\n- Investors are not warned. The gap in the revenue process stays open.\n\nThe next year, the same gap lets in a $7,000,000 error, and this time the auditor's sample misses it. Income is overstated, and shareholders who bought on it lose money when it is found. An adverse opinion the year before would have pushed Polar to repair the process and told buyers to be careful.\n\nRegulators who inspect audit firms look for exactly this contradiction: a material correction in one file and \"effective\" in the other, with nothing to explain it.",
           "followups": [
-            "Why are the two audits performed together?",
-            "Can internal auditors' work count as evidence?",
-            "What if management's report is not properly presented?"
+            "Why does a corrected error still count against ICFR?",
+            "How do small deficiencies combine into a larger one?",
+            "Can both opinions be unqualified after a large adjustment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-plain": 1,
-        "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-example": 1,
-        "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-matters": 1
+        "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-example": 2,
+        "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-matters": 2,
+        "aud-reporting-on-internal-control.forming-the-icfr-opinion.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "13a465d7bddf",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The controls either keep out material errors or they don't. That leaves no room for \"effective, except for this part,\" just as a boat with one hole in it is not \"watertight, except for the hole.\"\n\nSo one material weakness is enough for an adverse opinion. Significant deficiencies are leaks worth telling the owners about, but the boat still floats, and the opinion stays clean. If the auditor is kept from looking, it cannot say either way: it disclaims or leaves.\n\nFinancial statements are different. There one wrong account can be fenced off, which is why they can get a qualified opinion.",
+          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Controls either give reasonable protection against a material misstatement or they do not, so the opinion has no middle setting.\n\n- **Significant deficiencies only: unqualified.** By definition, these are less severe than a material weakness. The company still maintained effective ICFR in all material respects. The deficiencies go to the audit committee in writing, and the public report does not mention them.\n- **Any material weakness: adverse.** One is enough. Nine strong areas do not offset it, because a material misstatement could still get through the tenth.\n- **A scope limitation: disclaimer or withdrawal.** If the auditor is kept from testing, it does not know whether ICFR is effective, and it cannot say either way.\n\n**Why no qualified opinion?** \"Except for\" works when the bad part can be fenced off. In financial statements, a reader can set aside one misstated account and rely on the rest. ICFR is judged as a whole: does the system prevent or detect material misstatements? With a known hole, the answer is no.\n\nThe significant deficiencies need one more look before the opinion is settled. Two or more that affect the same account or assertion may **combine** into a material weakness, which would change the opinion from unqualified to adverse.\n\nA tempting wrong choice is a qualified opinion, for either a material weakness or a scope limitation. In a question about both audits, keep the two sets of rules apart. A qualified opinion is possible on the statements and never on ICFR.",
           "followups": [
-            "How does the report describe the material weakness?",
-            "Does an adverse ICFR opinion affect the other opinion?",
-            "Can several significant deficiencies become a material weakness?"
+            "How does an adverse ICFR opinion affect the statement opinion?",
+            "What does an adverse report say about the weakness?",
+            "What other matters lead to a modified ICFR report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-example.v1",
+          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-example.v2",
           "preset": "card-example",
-          "text": "Three large accelerated filers at December 31:\n\n- **Bear Co.** has two significant deficiencies, in payroll and in travel, unrelated and not serious together. **Unqualified.** The audit committee gets a letter, and the public report does not mention them.\n- **Polar Inc.** has strong controls everywhere except over lease accounting, where there is a material weakness. **Adverse.** Nine good areas do not make up for one bad one.\n- **Panda Industries** will not let the auditor test controls at its largest subsidiary. **Disclaimer**, or the auditor withdraws.\n\nIf Polar's chief executive asks for \"qualified as to leases,\" the answer is that no such opinion exists.",
+          "text": "Three large accelerated filers reach December 31, and the auditor decides on each ICFR opinion.\n\n1. **Bear Co.** has two significant deficiencies, one in payroll and one in travel costs. They affect different accounts and do not combine into anything worse. The opinion is **unqualified**, and the audit committee gets a letter.\n2. **Polar Inc.** has strong controls everywhere except over leases, where there is a material weakness. The opinion is **adverse**. The chief executive asks for \"qualified as to leases\", and the auditor explains that no such opinion exists.\n3. **Panda Industries** will not let the auditor test controls at its largest subsidiary. The auditor **disclaims** an opinion or withdraws.\n\n**Change one fact.** Bear's two significant deficiencies both affect revenue: nobody reviews price changes, and nobody follows up on unmatched shipments. Together they create a reasonable possibility of a material misstatement of revenue. The combination is a material weakness, so Bear's opinion becomes adverse, although neither deficiency would have caused that alone.",
           "followups": [
-            "What would Polar's management have to conclude?",
-            "Could Polar still get a clean opinion on its statements?",
-            "What if Panda's refusal came late in the audit?"
+            "What must Polar's management conclude about its own ICFR?",
+            "Would Bear's letter to the committee change too?",
+            "Could Panda still get an opinion on its statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters.v2",
+          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters.v3",
           "preset": "card-matters",
-          "text": "If a qualified opinion existed, it would become the standard request. \"Effective, except for revenue\" sounds mild, and a shareholder might read past it, though revenue is where most frauds begin. An all-or-nothing answer cannot be softened.\n\nPutting a significant deficiency into the public report would do harm the other way, frightening investors over a problem less severe than a material weakness. Disclaiming when the auditor has in fact found a material weakness hides a known answer behind \"we couldn't say.\" Each wrong choice gives investors a wrong picture of how far to trust next quarter's numbers.",
+          "text": "The all-or-nothing answer keeps a serious problem from being made to sound small. If a qualified opinion existed, every company with a weakness would ask for it.\n\nSuppose Koala Co. has a material weakness over revenue, and the auditor could write \"effective, except for revenue\".\n\n- A fund that screens companies for the word \"effective\" keeps its $3,000,000 of Koala's shares.\n- Revenue feeds receivables, tax, and net income, so the exception reaches most of the statements.\n- Two quarters later, Koala corrects its revenue, and the shares lose 30% of their value: $3,000,000 × 30% = $900,000.\n\nWith \"adverse\", the screen would have flagged the company.\n\nThe other wrong choices mislead too. Putting a significant deficiency into the public report would alarm investors over a problem that is not a material weakness, and could raise Koala's borrowing costs for no good reason. Disclaiming when the auditor has already found a material weakness hides a known answer behind \"we could not say\".\n\nEach opinion sends a different message about how far to trust next quarter's unaudited figures, so the wrong one leads to the wrong degree of trust.",
           "followups": [
-            "Why can a financial statement opinion be qualified?",
+            "Why can the opinion on the statements be qualified?",
             "What separates a significant deficiency from a material weakness?",
-            "What if there is a weakness and a scope limitation?"
+            "What does the auditor do about revenue in the other audit?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.icfr-opinion-choices.card-plain": 1,
-        "aud-reporting-on-internal-control.icfr-opinion-choices.card-example": 1,
-        "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters": 2
+        "aud-reporting-on-internal-control.icfr-opinion-choices.card-example": 2,
+        "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters": 3,
+        "aud-reporting-on-internal-control.icfr-opinion-choices.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "e241121e49a4",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.adverse-icfr-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Tell people that a company's controls failed, and they will ask three things. What do you mean by \"failed\"? Did it really happen here? Where?\n\nThe report answers in that order. It explains the term, says that this company has at least one, and names each one the way management's own report described it. Investors can then compare the two documents.\n\nIf management's report skips a weakness, the comparison breaks down. Then the auditor stops pointing to management's words, says that something was left out, and describes it.",
+          "id": "aud-reporting-on-internal-control.adverse-icfr-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A reader who learns that a company's controls failed will ask three things: what does \"failed\" mean, did it happen here, and where? The three statements answer them in that order.\n\n1. **The definition.** A material weakness is a deficiency, or a combination of them, that leaves a reasonable possibility that a material misstatement will not be prevented or detected on a timely basis. Without it, a reader might think that an error was actually found.\n2. **The fact.** One or more material weaknesses have been identified. This is the reason for the adverse opinion.\n3. **The identification.** The report names each weakness as described in **management's assessment**. The two documents sit side by side in the annual report, so using the same description lets readers match them.\n\nThe third statement works only if management told the whole story. If its assessment leaves out a weakness that the auditor found, the auditor's report says that the weakness is **not included** and describes it. The auditor cannot let an incomplete list stand.\n\nSeparate reports need one more point. An adverse ICFR report that stands alone also states whether the weakness affected the opinion on the financial statements. Usually it says that the weakness was considered in planning the audit tests and does not affect that report.\n\nSignificant deficiencies do not appear at all, even in an adverse report. The exam may offer a choice that lists them, or one that recommends how to fix the weakness. Neither is among the required statements.",
           "followups": [
-            "What is the definition of a material weakness?",
-            "Does the report say what caused the weakness?",
-            "What does the report say about the financial statements?"
+            "How likely must a misstatement be to meet the definition?",
+            "What must management's own report say about the weakness?",
+            "When does an ICFR report refer to the statement audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.adverse-icfr-report.card-example.v1",
+          "id": "aud-reporting-on-internal-control.adverse-icfr-report.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a public company subject to an integrated audit, has two material weaknesses at year-end: no review of revenue contracts, and no reconciliation of its tax accounts. Management's assessment describes the first and never mentions the second.\n\nThe auditor's adverse report:\n\n1. defines a material weakness;\n2. says that material weaknesses have been identified;\n3. identifies the revenue contract weakness as described in management's assessment;\n4. adds that the tax weakness was identified but **is not included in management's assessment**, and describes it.\n\nIf management had described both, the fourth part would not be needed.",
+          "text": "Koala Co., an accelerated filer, has two material weaknesses at December 31: nobody reviews revenue contracts, and nobody reconciles its tax accounts. Management's assessment describes the first and never mentions the second.\n\nThe auditor's adverse report has to:\n\n1. define a material weakness\n2. say that material weaknesses have been identified\n3. identify the revenue contract weakness as described in management's assessment\n4. say that the tax weakness is **not included** in management's assessment, and describe it\n\nThe fourth item exists only because management left something out.\n\n**Change one fact.** Before filing, management adds the tax weakness and describes it fully. The auditor now identifies both weaknesses as described in management's assessment, and the extra statement is no longer needed. The opinion is still **adverse**, because better disclosure does not repair the controls. What changes is how much the auditor has to explain, not its conclusion.",
           "followups": [
-            "Would the auditor ask Cub to correct its assessment?",
-            "What must Cub's management say about effectiveness?",
-            "What if a weakness was fixed in January?"
+            "What must Koala's management conclude about effectiveness?",
+            "What if the tax reconciliation was restored in January?",
+            "Would significant deficiencies be listed in this report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.adverse-icfr-report.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.adverse-icfr-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Adverse\" alone frightens without informing. A shareholder needs to know whether the hole is in revenue, which touches everything, or in one small leasing unit. An identified weakness lets an analyst decide which figures to doubt, and lets next year's reader see whether it was repaired.\n\nManagement may prefer a shorter list. If the auditor quietly pointed to an incomplete assessment, investors would think there was one problem when there are two, and the auditor would have known. The extra sentence about the omission costs management some embarrassment and spares investors a surprise.",
+          "text": "The word \"adverse\" tells investors to worry but not what to worry about. The three statements turn the alarm into something they can use.\n\nSuppose Bear Co. has two material weaknesses, over revenue and over a small leasing unit. Management's report mentions only leasing, and the auditor's report simply refers readers to it.\n\n- An analyst sees a problem limited to a unit with $4,000,000 of leases and leaves the company's rating alone.\n- The larger hole is in revenue of $200,000,000. The auditor knows this and has not said so.\n- A pension fund buys Bear's shares on the strength of the rating.\n\nIf revenue is later corrected, the fund loses money over a risk that two parties knew about. The auditor would have a hard time explaining its silence.\n\nSaying that a weakness was left out embarrasses management. That is a small cost, and the prospect of it encourages management to give the full list in the first place.\n\nA clear description helps later readers too. Next year, they can look for the same weakness and see whether it was repaired. \"Controls were not effective\", with nothing more, would leave them guessing.",
           "followups": [
-            "Can management's report say \"effective, except for\"?",
-            "Are significant deficiencies listed as well?",
-            "Does the report say if the statements' opinion was affected?"
+            "What if management refuses to add the revenue weakness?",
+            "Could Bear's financial statement opinion still be unqualified?",
+            "Who hears about these weaknesses before the report is issued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.adverse-icfr-report.card-plain": 1,
-        "aud-reporting-on-internal-control.adverse-icfr-report.card-example": 1,
-        "aud-reporting-on-internal-control.adverse-icfr-report.card-matters": 1
+        "aud-reporting-on-internal-control.adverse-icfr-report.card-example": 2,
+        "aud-reporting-on-internal-control.adverse-icfr-report.card-matters": 2,
+        "aud-reporting-on-internal-control.adverse-icfr-report.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "5e39e1ff5c3e",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Even good controls are run by people, who get tired, misread things, or agree to cheat together, and a senior person can sometimes push past them. So the first warning says, \"Effective is not foolproof.\"\n\nThe second says, \"And it has a date on it.\" The opinion describes one day. Next year the company may buy a rival, change its software, or lose its best controller, and yesterday's fine control no longer fits.\n\nA lock that passes inspection today can still be picked, and it will do nothing for a door you add next month.",
+          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two warnings answer two different misunderstandings of the word \"effective\". One is about how much protection controls give, and the other is about how long the conclusion lasts.\n\n**\"May not prevent or detect.\"** Controls are run by people. They get tired, misread instructions, and make poor judgments. Two people can agree to cheat, which defeats a control that depends on one checking the other. A senior manager may override a control. Even good design gives **reasonable** assurance, never a guarantee.\n\n**\"May become inadequate.\"** The opinion speaks as of one date. After that, the company may buy a business, change its software, or lose a key employee, and people may stop following a procedure. A control that fit the old conditions may not fit the new ones. That is why projecting the conclusion into future periods is risky.\n\nThe warnings appear in a section titled **Definition and Limitations of Internal Control over Financial Reporting**, which also defines ICFR. They are in every ICFR report, whether the opinion is unqualified or adverse. They are standard language and not a sign of a problem.\n\nThey also have limits. An inherent limitation is something no reasonable system could remove. A control that was missing or badly designed is a **deficiency**, and this section does not excuse it.\n\nThe exam may ask which section carries these warnings, or offer the Basis for Opinion section as the answer. That section covers responsibilities and what the audit involved.",
           "followups": [
-            "What else does this section of the report cover?",
-            "How does the report define ICFR?",
-            "As of what date is the opinion given?"
+            "What does the Basis for Opinion section contain?",
+            "Which framework does the opinion section refer to?",
+            "When is a failed control classified as a material weakness?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-example.v1",
+          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a large accelerated filer, gets an unqualified ICFR opinion as of December 31. Then two things happen.\n\nIn March, it emerges that a warehouse manager and a buyer had worked together since November to approve false receipts. The control, two signatures by two people, was well designed and usually worked. **Warning one:** controls may not prevent or detect misstatements.\n\nIn April, Koala moves to new billing software, and the old check of invoices against price lists stops running. **Warning two:** controls judged effective may become inadequate as conditions change.\n\nNeither event, by itself, shows that the December opinion was wrong.",
+          "text": "Koala Co., a large accelerated filer, receives an unqualified opinion on ICFR as of December 31, Year 1. Two things happen the next spring.\n\n1. **March.** A warehouse manager and a buyer are caught approving false receipts together. The control required signatures from two people and was well designed, but they agreed to cheat. This is the **first warning**: effective controls may not prevent or detect misstatements.\n2. **April.** Koala moves to new billing software, and the old check of invoices against price lists no longer runs. This is the **second warning**: controls judged effective may become inadequate as conditions change.\n\nNeither event alone shows that the opinion was wrong.\n\n**Change one fact.** The investigation finds that receipts never needed a second signature at all. One person could approve them alone all through Year 1. That is not an inherent limitation. It is a gap in design that existed at December 31, and if it was a material weakness, the opinion should have been adverse. The standard warnings do not cover it.",
           "followups": [
-            "Would the false receipts change the year-end conclusion?",
-            "Who has to adapt the controls to new software?",
-            "Does next year's audit test the new billing system?"
+            "Would next year's audit test the new billing software?",
+            "How would the missing second signature be classified?",
+            "What is meant by effective \"in all material respects\"?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-matters.v2",
+          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-matters.v3",
           "preset": "card-matters",
-          "text": "An investor who sees \"effective internal control\" may hear \"no fraud possible,\" and may keep holding the shares through a merger that doubles the company's size and strains every system it has. The two warnings are there to correct both ideas in the same document that raises them.\n\nThey protect the auditor only so far. They cover collusion that slipped past good controls. They do not excuse a firm that failed to test a control it should have, so a loss caused by an obvious hole is still the firm's to explain.",
+          "text": "Investors tend to read more into \"effective\" than it can carry. The warnings put the limits in the same document that uses the word.\n\nSuppose Panda Industries has an unqualified ICFR opinion as of December 31. In February it buys a competitor and doubles in size. A shareholder thinks, \"The controls were audited, so the numbers will be right\", and doubles a $50,000 holding without looking further.\n\n- The two companies use different systems, and a clerk combines their results by hand each month.\n- Nobody has tested that process. It did not exist on December 31.\n- First-quarter revenue counts $3,000,000 of sales between the two companies that should have been removed.\n\nWhen Panda corrects the quarter, the shares fall, and the shareholder loses twice as much as they would have before. The second warning said that conditions change and controls may not keep up.\n\nThe warnings help readers who heed them, and they protect the auditor only so far. A loss from two people cheating a sound control falls within them. A loss from an obvious hole that the auditor failed to test does not, and the firm would still have to answer for it.",
           "followups": [
-            "On what date does the ICFR opinion speak?",
-            "What does the Basis for Opinion section say?",
-            "Does management's report carry the same warnings?"
+            "How would the next audit cover the combined company?",
+            "Does management's report speak as of the same date?",
+            "What if the double counting had happened before year-end?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.inherent-limitations-section.card-plain": 1,
-        "aud-reporting-on-internal-control.inherent-limitations-section.card-example": 1,
-        "aud-reporting-on-internal-control.inherent-limitations-section.card-matters": 2
+        "aud-reporting-on-internal-control.inherent-limitations-section.card-example": 2,
+        "aud-reporting-on-internal-control.inherent-limitations-section.card-matters": 3,
+        "aud-reporting-on-internal-control.inherent-limitations-section.card-detail": 1
       }
     },
     {
@@ -617,37 +630,37 @@
       "hash": "c8b063b227ce",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.management-report-elements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management has to sign for its own controls, and four sentences do it.\n\nThis is our job. Here is the yardstick we measured with. Here is the result on the last day of the year, bad news included. And our auditors have checked it too.\n\nThe yardstick matters more than it looks. \"Our controls are effective\" means nothing until you know: effective by whose standard? Naming a published framework, nearly always COSO, lets the auditor and investors judge by the same one. The fourth sentence applies only where the auditor must give an opinion on ICFR, so a small filer leaves it out.",
+          "id": "aud-reporting-on-internal-control.management-report-elements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management has to own its controls in public, and each element closes off a way of being vague.\n\n1. **Responsibility.** Management, not the auditor, is responsible for establishing and maintaining adequate ICFR. If the controls fail, nobody can say that they were someone else's job.\n2. **Framework.** \"Effective\" means nothing without a yardstick. Naming one, usually COSO 2013, tells readers what the controls were measured against, and the auditor measures against the same one.\n3. **Conclusion at year-end.** Management must state whether ICFR is or is not effective as of the end of the fiscal year, and must disclose any material weakness that it identified. It may not conclude \"effective\" if one exists, and there is no \"effective, except for\".\n4. **Attestation.** Management states that the accounting firm that audited the financial statements has also issued a report on ICFR.\n\nThe fourth element applies only when the auditor must attest under **Section 404(b)**, that is, for accelerated and large accelerated filers. A smaller public company leaves it out and still needs the other three.\n\nThese elements come from SEC rules, so they bind management. The auditor's part is to evaluate whether they are there and properly presented. If something is missing or badly presented, the auditor **modifies its own report**. That does not make the controls ineffective, so it does not by itself lead to an adverse opinion.\n\nOn the exam, look for a report that names no framework, or that speaks for the \"year\" rather than as of year-end.",
           "followups": [
-            "Which rule requires management's report?",
-            "What if a material weakness existed at year-end?",
-            "What does the auditor do if an element is missing?"
+            "Which companies need the auditor's attestation?",
+            "What if a weakness was fixed after year-end?",
+            "What does the auditor's own opinion say about ICFR?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.management-report-elements.card-example.v2",
+          "id": "aud-reporting-on-internal-control.management-report-elements.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries, a large accelerated filer, writes that management is responsible for ICFR, controls \"served us well,\" and auditors issued an attestation report.\n\nIt omits the framework and the year-end conclusion. It should say that, using COSO 2013, management concluded ICFR was effective as of December 31. Left unfixed, the auditor must modify its own report.",
+          "text": "Panda Industries, a large accelerated filer, drafts its report: \"Management is responsible for adequate internal control over financial reporting. Our controls served us well this year. Our auditors have issued an attestation report on internal control.\"\n\nCompare it with the four elements.\n\n1. **Responsibility:** included.\n2. **Framework:** missing.\n3. **Conclusion at year-end:** missing. \"Served us well this year\" is not a statement of whether ICFR was effective, and it speaks of the year, not of December 31.\n4. **Attestation:** included.\n\nPanda should add that, using the COSO 2013 framework, management concluded that ICFR was effective as of December 31. If it refuses, the auditor modifies its own report because required elements are incomplete.\n\n**Change one fact.** Panda is a non-accelerated filer whose auditor audits only the financial statements. The last sentence must come out, because no attestation report exists. The two missing elements are still required.",
           "followups": [
-            "What if Panda had found a material weakness?",
-            "Would a non-accelerated filer need all four?",
-            "Can management mention fixes made after year-end?"
+            "What if Panda had identified a material weakness?",
+            "Would an incomplete report make the ICFR opinion adverse?",
+            "Can the report mention improvements made in January?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.management-report-elements.card-matters.v2",
+          "id": "aud-reporting-on-internal-control.management-report-elements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Vague comfort is what this list prevents. A chief executive who writes \"we take controls seriously\" has promised nothing, and shareholders who lose money on a restatement have no statement to hold anyone to. A dated conclusion under a named framework can be tested, and can be wrong.\n\nFor smaller public companies it matters even more, because no auditor opines on their ICFR. The fourth element drops out, and management's other three are all that investors get. If one is missing, nobody outside the company is likely to notice, unless the SEC does.",
+          "text": "The list exists to replace comfort with a statement that can be checked. \"We take controls seriously\" cannot be wrong, so it tells investors nothing. \"Effective as of December 31, under COSO 2013\" can be tested, and someone can be held to it.\n\nSuppose Grizzly Inc., a non-accelerated filer, writes only that it is \"committed to strong controls\".\n\n- Its management knows that nobody reconciles the bank accounts, and does not say so.\n- No auditor gives an opinion on ICFR, because Grizzly is exempt from that.\n- An investor puts $200,000 into the shares, thinking that the paragraph means all is well.\n\nWhen $900,000 of cash turns out to be missing, the investor looks for the statement that misled them and finds only a kind phrase. A proper report would have made management choose between \"effective\", which it knew was untrue, and \"not effective\", with the weakness described.\n\nThis is why the elements matter most at small companies. For a large one, the auditor's opinion stands beside management's. For Grizzly, management's three elements are all that investors get, and a gap in them is one that few outsiders would notice.",
           "followups": [
-            "Does the auditor's opinion use the same framework?",
-            "What does the auditor say about management's report?",
-            "Can management call ICFR effective with a weakness?"
+            "Would missing bank reconciliations be a material weakness?",
+            "Why is COSO the usual framework?",
+            "What does the auditor do when an element is missing?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -655,8 +668,9 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.management-report-elements.card-plain": 1,
-        "aud-reporting-on-internal-control.management-report-elements.card-example": 2,
-        "aud-reporting-on-internal-control.management-report-elements.card-matters": 2
+        "aud-reporting-on-internal-control.management-report-elements.card-example": 3,
+        "aud-reporting-on-internal-control.management-report-elements.card-matters": 3,
+        "aud-reporting-on-internal-control.management-report-elements.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "d8493537472d",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.management-except-for-conclusion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"All our doors are locked, except the front one\" is not a report of a locked house.\n\nA material weakness means that a big misstatement could get through. If one exists, the controls as a whole are not doing their job, however good the rest may be. So the rules leave management two words to choose from: effective, or not effective.\n\nA repair made in January helps next year. It cannot change what was true on December 31, any more than a new lock undoes an open door the night before. Management may mention the repair, but the conclusion stands.",
+          "id": "aud-reporting-on-internal-control.management-except-for-conclusion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management's conclusion has only two settings, effective or not effective. A material weakness means that a material misstatement could reasonably get through, so with even one, ICFR as a whole is not doing its job. The strength of the other controls does not change that.\n\n**Timing.** The conclusion is as of the last day of the fiscal year. A repair in January helps next year and leaves this year's answer alone. Management may describe the repair in its report. The auditor then **disclaims an opinion** on that added information, because its own work speaks as of year-end.\n\n**What management must say.** It states that ICFR was not effective and discloses the material weakness. Silence is not a choice. If management leaves out a weakness that the auditor found, the auditor's report says so and describes it.\n\n**What does not force this conclusion.** A significant deficiency, or several that do not combine into a material weakness, still allows \"effective\". So does a material weakness that was fixed **before** year-end, once the new control has run long enough to show that it works.\n\nThe rule matches the auditor's side, where there is no qualified opinion on ICFR. If the auditor attests, the same weakness produces an adverse opinion.\n\nOn the exam, \"effective, except for the matter described below\" is always wrong, whether it is offered as management's conclusion or as the auditor's opinion. \"Not effective, but since corrected\" can be right, as long as the first two words stay.",
           "followups": [
-            "What must management disclose about the weakness?",
-            "What does the auditor say about the repair?",
-            "Do significant deficiencies prevent an \"effective\" conclusion?"
+            "What are the four elements of management's report?",
+            "What does the auditor's adverse report contain?",
+            "How long must a repair operate before year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.management-except-for-conclusion.card-example.v1",
+          "id": "aud-reporting-on-internal-control.management-except-for-conclusion.card-example.v2",
           "preset": "card-example",
-          "text": "At December 31, Kodiak Co., a public company, has no control over access to its payroll system, a material weakness. New access rules start on February 2, before the annual report is filed.\n\nThree drafts of management's conclusion:\n\n- \"Effective, except for payroll access.\" **Not allowed.**\n- \"Effective, since the matter has been resolved.\" **Not allowed.** It was open at year-end.\n- \"**Not effective** as of December 31 because of a material weakness in payroll access. New access rules took effect in February.\" **Allowed.**\n\nIf Kodiak's auditor reports on ICFR, its opinion is adverse, and it disclaims an opinion on the sentence about February.",
+          "text": "At December 31, Kodiak Co., an accelerated filer, has no control over who can change its payroll system, a material weakness. New access rules start on February 2, before the annual report is filed. Management tries three drafts.\n\n1. \"ICFR was effective, except for payroll access.\" **Not allowed.** There is no partial conclusion.\n2. \"ICFR is effective, since the matter has been resolved.\" **Not allowed.** The weakness was open on December 31.\n3. \"ICFR was **not effective** as of December 31 because of a material weakness in payroll access. New access rules took effect on February 2.\" **Allowed.**\n\nThe auditor's opinion is adverse, and it disclaims an opinion on the sentence about February.\n\n**Change one fact.** The access rules started on September 15, and tests through December show that they work. The weakness no longer exists at year-end. If there is no other, management may conclude that ICFR **was effective**, and no \"except for\" is needed.",
           "followups": [
-            "What if the rules had started in October?",
-            "Does Kodiak have to correct its financial statements?",
-            "What if management disagrees that it is material?"
+            "Must Kodiak change its financial statements because of this?",
+            "What if management thinks the weakness is not material?",
+            "Would the auditor test the old payroll access rules?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.management-except-for-conclusion.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.management-except-for-conclusion.card-matters.v2",
           "preset": "card-matters",
-          "text": "The first word is the one that gets quoted. Investors screening hundreds of companies pick up \"effective\" and move on, and the \"except for\" behind it is never read. A company with a serious hole in revenue would then pass as sound.\n\nThe rule also protects the honest. If some companies could write \"effective, except,\" a competitor that plainly said \"not effective\" about the same problem would look worse and might pay more to borrow. And managers would have less reason to finish repairs by year-end if a January fix could rescue the conclusion.",
+          "text": "The first word is the one people act on. \"Effective, except for revenue\" would be quoted, screened, and remembered as \"effective\".\n\nSuppose Polar Inc. could use that sentence. Its rival, Bear Co., has the same weakness over revenue and writes \"not effective\".\n\n- A bank's screening tool marks Polar as passed and Bear as failed.\n- Bear pays 1% more on a $10,000,000 loan, or $100,000 a year, for being plain about it.\n- Polar's lenders have taken on the same risk without knowing it. When its revenue is corrected by $6,000,000, they find that the ratio they relied on was wrong.\n\nThe honest company is punished, and the lenders to the other one are misled. Forcing both to use the same two words lets outsiders compare them.\n\nThe year-end cutoff matters for a similar reason. If a repair in January could rescue the conclusion, managers would have little reason to finish by December 31. Investors would also be reading a claim that nobody had tested, since the auditor's work stops at year-end. Management can still tell its good news about the repair, but beside the conclusion, not in place of it.",
           "followups": [
-            "Why can't the auditor give a qualified ICFR opinion?",
-            "What if management leaves the weakness out?",
-            "How long must a fix run before year-end?"
+            "Why does the auditor disclaim an opinion on later repairs?",
+            "Can several significant deficiencies force \"not effective\"?",
+            "Where does management's report appear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.management-except-for-conclusion.card-plain": 1,
-        "aud-reporting-on-internal-control.management-except-for-conclusion.card-example": 1,
-        "aud-reporting-on-internal-control.management-except-for-conclusion.card-matters": 1
+        "aud-reporting-on-internal-control.management-except-for-conclusion.card-example": 2,
+        "aud-reporting-on-internal-control.management-except-for-conclusion.card-matters": 2,
+        "aud-reporting-on-internal-control.management-except-for-conclusion.card-detail": 1
       }
     },
     {
@@ -711,37 +726,37 @@
       "hash": "f28b1fd96773",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Weak locks do not mean that you were robbed. They mean that you had better count the silver.\n\nAn adverse opinion on controls says that the company's own safeguards could let a big error through. So the auditor stops counting on those safeguards and checks more of the numbers itself. If the numbers turn out right, or the company corrects what was wrong, the statements are fair and the opinion says so.\n\nThe two opinions answer different questions: could this go wrong, and did it? \"Yes\" to the first and \"no\" to the second is a common pair.",
+          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two opinions answer different questions. The ICFR opinion asks whether the controls **could** let a material misstatement through. The opinion on the statements asks whether they **are** materially misstated. \"Yes, it could\" and \"no, it did not\" fit together, and the pair is common.\n\nWhat links them is the auditor's response. With a material weakness, the auditor cannot count on the control, so it gets its assurance from **substantive procedures**. It revisits their nature, timing, and extent:\n\n- **Nature:** more direct evidence, such as confirmations in place of analytics\n- **Timing:** more work at year-end and less at an interim date\n- **Extent:** larger samples\n\nIf this work shows that the statements are fairly presented, or the company corrects what was wrong, the opinion on them is unqualified.\n\nThe statement opinion is modified only for its own reasons. If a material misstatement stays **uncorrected**, it is qualified or adverse. If the weakness is so bad that the auditor cannot get enough evidence at all, that is a scope problem, with a qualified opinion or a disclaimer.\n\nCorrecting an error found by the auditor does **not** rescue the ICFR opinion. The company's controls failed to catch it, which is itself an indicator of a material weakness.\n\nThe exam's trap is to carry the word \"adverse\" across from one opinion to the other. Judge each on its own evidence.",
           "followups": [
-            "What if the extra testing finds an uncorrected error?",
-            "What extra testing does the auditor do?",
-            "Does the ICFR report mention the statements' opinion?"
+            "How do separate reports refer to each other?",
+            "What does an adverse ICFR report say about the weakness?",
+            "What if the weakness was fixed before year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-example.v1",
+          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a large accelerated filer, has no one checking the reserves it books for product returns, a material weakness. The ICFR opinion will be **adverse**.\n\nFor the statements, the auditor does more than planned. It recomputes the reserve, tests returns received in January and February, and compares three years of estimates with what customers actually sent back. It finds the $4,000,000 reserve too low by $1,500,000, and Bear records the difference.\n\nWith that entry made, the statements are fairly presented: **unqualified**. Had Bear refused a material adjustment, the opinion on the statements would have been modified as well, because of the error and not because of the weakness.",
+          "text": "Bear Co., a large accelerated filer, has materiality of $1,000,000. Nobody checks the liability it books for product returns, and the auditor judges this a material weakness.\n\n1. **ICFR.** The weakness exists at December 31, so the opinion is **adverse**.\n2. **Extra work on the statements.** The auditor recomputes the liability, examines goods returned in January and February, and compares three years of estimates with actual returns.\n3. **What it finds.** The $4,000,000 liability should be $5,500,000, so it is short by $5,500,000 - $4,000,000 = $1,500,000. Bear records the difference.\n4. **The statements.** With the entry made, they are fairly presented, and the opinion is **unqualified**.\n\n**Change one fact.** Bear refuses to record the $1,500,000. The statements now contain a material misstatement, so the opinion on them is modified as well, qualified or adverse depending on how pervasive it is. The cause is the uncorrected error, not the weakness. The ICFR opinion is adverse either way.",
           "followups": [
-            "Can both opinions appear in one report?",
-            "What if the auditor couldn't get enough evidence?",
-            "Does the correction remove the material weakness?"
+            "Can both of Bear's opinions go in one report?",
+            "Does recording the $1,500,000 fix the material weakness?",
+            "Why does the auditor look at January and February returns?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters.v2",
+          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Mixing the two up misleads investors in either direction. If every control weakness led to a qualified opinion on the statements, a company with sound numbers would be treated as if its income were in doubt, and its lenders might call loans over an error that doesn't exist.\n\nThe opposite costs more. A clean opinion on the statements can lull a reader into skipping the adverse opinion beside it. That opinion is a warning about next quarter's figures, which may come, unaudited, from the same weak process. An investor should trust this year's audited numbers and be careful with the next ones.",
+          "text": "Readers make different decisions with each opinion, so mixing them up misleads in both directions.\n\n**Treating a weakness as an error.** Suppose Koala Co. has an adverse ICFR opinion, and its auditor qualifies the opinion on the statements for that reason alone. The extra testing had found the numbers to be right. Koala's $15,000,000 loan requires statements with an unqualified opinion, and the bank may now demand repayment over an error that does not exist. Koala is hurt by a doubt that the auditor's own evidence had settled.\n\n**Treating clean statements as clean controls.** A second reader sees the unqualified opinion on the statements and skips the adverse one next to it. That opinion is a warning about the figures to come. The next quarter's report comes out of the same weak process, and no year-end audit stands behind it. The reader buys shares on first-quarter income that is later cut by $2,000,000.\n\nKept apart, the two opinions give a useful message: this year's audited numbers can be relied on, and the process that produced them needs repair. An investor can trust the first and be careful with the next set, which is what the facts support.",
           "followups": [
-            "How common is this pair of opinions?",
             "When could both opinions be adverse?",
-            "What does the auditor change in its procedures?"
+            "What kinds of substantive work replace reliance on controls?",
+            "What would make the statement opinion a disclaimer?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -749,8 +764,9 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-plain": 1,
-        "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-example": 1,
-        "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters": 2
+        "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-example": 2,
+        "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters": 3,
+        "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "f5e4d03bdb0d",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.combined-vs-separate-reports.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An integrated audit is one piece of work that ends with two answers. The auditor can print them on one page or on two.\n\nWith two pages, a reader might come across only one. So each has to say that the other exists, like two halves of a ticket. Someone who holds the clean opinion on the statements is told that there is also a report on the controls, and that it may not be so clean.\n\nThe dates match because the work does. The auditor learned about controls and balances side by side and finished both on the same day.",
+          "id": "aud-reporting-on-internal-control.combined-vs-separate-reports.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An integrated audit is one piece of work that ends in two opinions. The auditor chooses whether to print them in one combined report or in two. Two reports create a risk that one does not: a reader may see only half.\n\n**Each refers to the other.** The report on the financial statements includes a paragraph that refers to the ICFR report, and the ICFR report refers to the report on the statements. Whoever holds one learns that the other exists.\n\n**The same date.** The evidence in each audit affects the other. A material weakness changes the substantive testing, and a misstatement found in testing says something about controls. Neither audit is finished until both are, so one date covers both. A combined report has one date by its nature, so the question comes up only when the reports are split.\n\n**An extra statement with an adverse opinion.** When the reports are separate and ICFR is not effective, the ICFR report also says whether the weakness affected the opinion on the statements. Usually it says that the weakness was considered in deciding on the audit tests and does not affect that report.\n\nThe choice of format changes nothing about the opinions. An adverse ICFR opinion may sit in a combined report beside an unqualified opinion on the statements.\n\nExam choices may go wrong by requiring separate reports when the opinions differ, or by dating the ICFR report at year-end. Year-end is the date the ICFR opinion **speaks as of**, not the date of the report.",
           "followups": [
-            "What does an adverse ICFR report say about the statements?",
-            "What does a combined report look like?",
-            "Where does each report mention the other?"
+            "What sections does an ICFR report have?",
+            "How does a material weakness change substantive testing?",
+            "Which opinion covers the whole year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.combined-vs-separate-reports.card-example.v1",
+          "id": "aud-reporting-on-internal-control.combined-vs-separate-reports.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor issues separate reports. It drafts the report on the statements with the date February 24 and the ICFR report with February 28, and only the ICFR report mentions the other.\n\nTwo corrections are needed:\n\n- **One date.** If the work on controls ran to February 28, the integrated audit was not finished on the 24th. Both reports are dated February 28.\n- **A reference in each.** The report on the statements gets a paragraph saying that the auditor also audited ICFR as of December 31, with the date of that report and the opinion it expressed.\n\nIn a combined report, neither problem could have come up.",
+          "text": "Grizzly Inc.'s auditor issues separate reports on the December 31 audit. In draft, the report on the statements is dated February 24 and the ICFR report February 28. Only the ICFR report mentions the other.\n\nTwo corrections are needed.\n\n1. **One date.** The work on controls ran to February 28, so the integrated audit was not finished on the 24th. Both reports are dated **February 28**.\n2. **A reference in each.** The report on the statements gets a paragraph saying that the auditor also audited ICFR as of December 31. It gives the date of that report and the opinion expressed.\n\n**Change one fact.** The auditor issues one combined report. It carries one date, and both opinions are in front of every reader, so neither correction is needed. This would hold even if ICFR were adverse and the statements unqualified. Opinions that differ do not have to be split into two reports.",
           "followups": [
-            "What if the ICFR opinion were adverse?",
-            "Why couldn't both be dated February 24?",
-            "Can the auditor choose which format to use?"
+            "What would an adverse ICFR report add about the statements?",
+            "Why is ICFR described as of December 31?",
+            "What could change between February 24 and February 28?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.combined-vs-separate-reports.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.combined-vs-separate-reports.card-matters.v2",
           "preset": "card-matters",
-          "text": "Picture a clean report on the statements circulating alone while the adverse report on controls sits in another part of the filing. A lender with only the first would never think to ask for the second. The cross-reference makes hiding it that much harder.\n\nDifferent dates would suggest that one audit was finished without what the other found. If the controls team discovered a material weakness on February 27, an opinion on the statements dated the 24th could not have taken it into account, and an investor would be right to ask whether the extra testing was ever done.",
+          "text": "The two requirements keep a favorable opinion from traveling without the unfavorable one that belongs with it.\n\nSuppose Panda Industries has an unqualified opinion on its statements and an adverse opinion on ICFR, in separate reports with no cross-reference. Panda sends a lender the first one.\n\n- The lender sees a clean opinion and has no reason to ask about controls.\n- It lends $8,000,000 and agrees to rely on Panda's unaudited quarterly reports to check the covenants.\n- Those reports come from the process that the other opinion calls ineffective. Receivables in the next one are overstated by $1,200,000, and a broken covenant goes unnoticed.\n\nThe lender would have asked for tighter terms, or for more frequent checks, had one paragraph told it that a second report existed.\n\nThe date guards against a different problem. If the report on the statements were dated February 24 and the material weakness was found on February 27, the first opinion could not have taken it into account. Readers would be right to ask whether the extra testing was ever done. One date tells them that both conclusions rest on everything the auditor learned.",
           "followups": [
-            "How does each audit inform the other?",
-            "Does an adverse ICFR opinion change the statement opinion?",
-            "What date do the reports carry, exactly?"
+            "Would a combined report have prevented this?",
+            "What extra testing follows from a material weakness?",
+            "Does each opinion have to be stated in the other report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.combined-vs-separate-reports.card-plain": 1,
-        "aud-reporting-on-internal-control.combined-vs-separate-reports.card-example": 1,
-        "aud-reporting-on-internal-control.combined-vs-separate-reports.card-matters": 1
+        "aud-reporting-on-internal-control.combined-vs-separate-reports.card-example": 2,
+        "aud-reporting-on-internal-control.combined-vs-separate-reports.card-matters": 2,
+        "aud-reporting-on-internal-control.combined-vs-separate-reports.card-detail": 1
       }
     }
   ]

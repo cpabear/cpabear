@@ -6,46 +6,47 @@
       "hash": "304fe9071401",
       "answers": [
         {
-          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The best person to ask how much money is in a bank account is the bank. For a public company (an issuer), the PCAOB makes that step mandatory: the auditor asks the bank directly, or looks into the bank's own records through access that the auditor controls.\n\nFor a private company (a nonissuer), the AICPA's current standards never say in so many words that cash must be confirmed. The auditor still needs enough good evidence about cash, and a bank confirmation is the easiest way to get it, so most auditors send one anyway. The difference is between a rule and a habit.",
+          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The difference is between a stated requirement and a common practice. In both kinds of audit the auditor needs good evidence that the cash exists, and the bank is the best source of it.\n\n**Issuers.** Under AS 2310, the auditor must get evidence about cash and cash equivalents held by third parties in one of two ways:\n\n- **Confirmation:** the bank answers the auditor's request in writing.\n- **Direct access:** the auditor, not the company, retrieves the bank's own records through an arrangement that the auditor controls.\n\nBoth keep management out of the middle. A bank statement that the client hands over is neither, even if it is genuine.\n\n**Nonissuers.** Current AICPA standards contain no explicit requirement to confirm cash. The explicit presumption covers accounts receivable. The auditor still has to obtain sufficient appropriate evidence about cash, and a bank's reply also covers loans, credit lines, and collateral that may be missing from the records. That is why most auditors send one.\n\nThis will change. SAS 150 adds a cash confirmation requirement for nonissuers, but only for periods ending on or after December 15, 2028. An exam question may test the current rules until then.\n\nThe trap on the exam is to assume that the two sets of standards match, or that cash and receivables are treated alike. For a nonissuer, receivables are presumed to be confirmed and cash is not. For an issuer, both call for confirmation or direct access.",
           "followups": [
-            "What counts as directly accessing the bank's records?",
-            "What else does a bank confirmation ask about?",
-            "Is the nonissuer rule going to change?"
+            "What does a bank confirmation ask about besides the balance?",
+            "What else will SAS 150 change?",
+            "How does the auditor keep control of a bank confirmation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-example.v1",
+          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company with $8,000,000 at one bank. Its auditor may send the bank a confirmation request, or use an arrangement in which the auditor, not Polar, retrieves the December 31 balance from the bank's records. A bank statement that Polar's controller forwards by email satisfies neither option.\n\nBear Co. is private and holds $600,000. No current AICPA requirement tells its auditor to confirm that cash. The auditor confirms it all the same, because the bank's reply will also list loans and collateral that Bear might have left out of its records.",
+          "text": "Honeycomb & Hollow LLP audits two clients with money in the bank.\n\n**Polar Inc. is an issuer** with $8,000,000 at one bank.\n\n1. AS 2310 requires confirmation or direct access.\n2. The firm may send the bank a request, or use an arrangement in which the firm itself retrieves the December 31 balance from the bank's records.\n3. Polar's controller emails a PDF of the bank statement. That satisfies neither option, because the statement passed through the client's hands.\n\n**Bear Co. is a nonissuer** with $600,000.\n\n1. No current AICPA requirement tells the firm to confirm this cash.\n2. The firm confirms it anyway. The reply agrees with the $600,000 and also lists a $150,000 loan that Bear had not recorded.\n\n**Change one fact.** Suppose that Bear registers its shares and becomes an issuer. The confirmation that was good practice last year is now required, unless the firm directly accesses the bank's information. The evidence looks the same in the file. What changed is that the firm no longer has a choice about obtaining it.",
           "followups": [
-            "Why isn't a bank statement from the client enough?",
-            "Does the rule cover money market funds?",
-            "What if the bank never replies?"
+            "What if Polar's bank never replies?",
+            "Would the same rule apply to Polar's receivables?",
+            "How does the firm know the bank's reply is genuine?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-matters.v1",
+          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-matters.v2",
           "preset": "card-matters",
-          "text": "Forged bank statements are cheap to make, and some of the largest frauds have rested on cash that did not exist, supported by paper that passed through management's hands. A question put straight to the bank cuts management out of the chain.\n\nIf a public company's auditor skips it, investors may be told that millions are in the bank when they are not, and the firm has broken a PCAOB requirement besides. A private company's lender faces the same danger. The auditor there has no explicit rule to point to, but still answers for whether the evidence behind the cash balance was good enough.",
+          "text": "Forged bank statements are cheap to make, and some of the largest frauds have rested on cash that did not exist. The paper that supported it passed through management's hands. A question put straight to the bank takes management out of the chain.\n\nSuppose Panda Industries, an issuer, reports $20,000,000 of cash. The real balance is $4,000,000. The auditor agrees the balance to a statement that the chief financial officer supplied and moves on.\n\n- **On the balance sheet,** cash is overstated by $16,000,000, and so are total assets and equity.\n- **In the market,** investors see a company with plenty of money and buy its shares. A lender lets it borrow more.\n- **For the auditor,** the opinion is wrong, and the firm has also broken a PCAOB requirement. It cannot say that it used judgment, because the standard left no choice between asking and not asking.\n\nA lender to a private company faces the same danger. There the auditor has no explicit rule to point to, but still answers for whether the evidence behind the cash balance was good enough. Agreeing a large balance to a document that management supplied is hard to defend under either set of standards.",
           "followups": [
-            "Which frauds do bank confirmations tend to catch?",
-            "How does the auditor know the bank's reply is genuine?",
-            "What evidence supports cash besides a confirmation?"
+            "What makes a direct reply more persuasive than a client document?",
+            "When are receivables confirmations required for a nonissuer?",
+            "What signs suggest that a reply was altered?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-plain": 1,
-        "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-example": 1,
-        "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-matters": 1
+        "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-example": 2,
+        "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-matters": 2,
+        "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "cd59c6941047",
       "answers": [
         {
-          "id": "aud-external-confirmations.nonissuer-receivables-exceptions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The starting point is that a private company's auditor writes to customers and asks what they owe. The standards presume it. The auditor may skip it only when writing would be pointless or unnecessary: the whole balance is too small to matter, the customers will not answer anyway, or the risk of error is low and other tests already cover it.\n\nIt is a bit like a restaurant that takes reservations by default. You can walk in without one, but only for a reason, and someone writes the reason down. \"We were short of time\" is not on the list.",
+          "id": "aud-external-confirmations.nonissuer-receivables-exceptions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The starting point for a private company is that the auditor confirms receivables. AU-C 330 presumes it, so the auditor does not need a reason to confirm. The auditor needs a reason not to, and it has to be one of these three.\n\n1. **Immaterial.** The test is the overall receivables balance, not each customer's. If the whole balance could not matter to readers, letters to customers would add nothing.\n2. **Ineffective.** The auditor has grounds to think that confirmation would not produce usable evidence. Past audits may show that these customers do not answer, or that their answers were unreliable. A feeling that response rates will be low is not enough.\n3. **Low risk plus other procedures.** This one has two halves, and both are needed. The assessed risk of material misstatement is low, **and** other planned substantive procedures address it. Low risk alone does not qualify.\n\nWhichever one applies, the auditor documents the reason. That lets a reviewer see that there were real grounds.\n\nExam questions may offer reasons that sound practical but are not on the list: customers find the letters annoying, management would rather not send them, the audit is behind schedule, or controls over billing are strong. Strong controls may help to support a low risk assessment, but they still leave the second half of that exception to be met.\n\nThe exceptions belong to AICPA standards. For an issuer, AS 2310 asks for confirmation or direct access and has its own rule for when neither is feasible.",
           "followups": [
-            "Does low risk alone let the auditor skip confirmations?",
-            "How does the auditor know confirmations would be ineffective?",
-            "Do these exceptions apply to public companies?"
+            "What if management asks the auditor not to confirm a balance?",
+            "What are the rules for an issuer's receivables?",
+            "Could the auditor use negative confirmations instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.nonissuer-receivables-exceptions.card-example.v1",
+          "id": "aud-external-confirmations.nonissuer-receivables-exceptions.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, has $3,000,000 of receivables, a material amount, all from large retail chains. In each of the last three audits, the chains ignored every request.\n\nThe auditor concludes that confirmation would be **ineffective**, writes the response history into the documentation as the reason, and relies on other procedures, such as matching the year-end balances to cash received in January and February.\n\nNow suppose Kodiak's controller had simply said that customers \"find the letters annoying\". That fits none of the three exceptions, so the auditor would send the requests.",
+          "text": "Kodiak Co., a private company, has $3,000,000 of receivables, all from large retail chains. The amount is material. In each of the last three audits, the chains ignored every confirmation request.\n\nHoneycomb & Hollow LLP checks the exceptions:\n\n1. **Immaterial?** No. $3,000,000 matters to Kodiak's readers.\n2. **Ineffective?** Yes. Three years with no replies are good evidence that a fourth attempt would fail.\n3. **Low risk with other procedures?** Not needed, because one exception is enough.\n\nThe firm records the response history as its reason and relies on other work, such as matching the year-end balances to cash received in January and February.\n\n**Change one fact.** The chains have always replied, but Kodiak's controller says that they \"find the letters annoying\". Annoyance is not on the list, and the replies show that confirmation works. The firm sends the requests. If the controller insists that it must not, the question is no longer about exceptions. It becomes a management refusal, which has to be evaluated for its reason and for what it suggests about risk.",
           "followups": [
-            "What does the auditor do in place of confirmations?",
-            "How much must the auditor document about the exception?",
-            "What if management asks the auditor not to confirm?"
+            "Which other procedures give the strongest evidence for receivables?",
+            "What if only some of the chains had ignored past requests?",
+            "What steps follow a management refusal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.nonissuer-receivables-exceptions.card-matters.v1",
+          "id": "aud-external-confirmations.nonissuer-receivables-exceptions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Receivables are where invented sales end up, because a fake sale needs a customer who \"owes\" the money. Asking the customer is the most direct way to expose one.\n\nAn auditor who drops confirmations out of convenience loses that test exactly where it is needed, and a bank that lends against the receivables may be counting on customers who do not exist. The exceptions keep the presumption practical, so nobody mails letters that will go unanswered. The documented reason keeps it honest: a reviewer can see whether the auditor had real grounds or was cutting a corner.",
+          "text": "Receivables are where invented sales end up, because a fake sale needs a customer who \"owes\" the money. Asking that customer is the most direct way to expose one. The presumption makes sure that the question gets asked, and the exceptions keep it practical.\n\nSuppose that Grizzly Inc., a private company, has $4,000,000 of receivables, and $700,000 of them come from sales that a manager made up in December. The auditor is short of time and skips confirmations. The file says, \"Low risk, not considered necessary,\" and names no other procedures.\n\n- Nobody outside Grizzly is asked about the $700,000.\n- The auditor looks at invoices, which the same manager printed.\n- Receivables and revenue are overstated by $700,000, and a bank lends against customers who do not exist.\n\nThe exception was used without its second half. If other substantive procedures had really been planned, such as tracing January cash receipts, the missing payments would have pointed to the fake customers.\n\nThe rule about documenting the reason works in the same way. A partner who reads \"low risk\" with no procedures named can see that the exception does not hold, and can send the letters while the audit is still open.",
           "followups": [
-            "How do confirmations expose a fictitious customer?",
-            "Which assertions does a receivable confirmation test?",
-            "Who reviews the documented reason?"
+            "How does a confirmation expose a fictitious customer?",
+            "What happens when a customer does not reply?",
+            "Which exceptions to a balance point to fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.nonissuer-receivables-exceptions.card-plain": 1,
-        "aud-external-confirmations.nonissuer-receivables-exceptions.card-example": 1,
-        "aud-external-confirmations.nonissuer-receivables-exceptions.card-matters": 1
+        "aud-external-confirmations.nonissuer-receivables-exceptions.card-example": 2,
+        "aud-external-confirmations.nonissuer-receivables-exceptions.card-matters": 2,
+        "aud-external-confirmations.nonissuer-receivables-exceptions.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "44ab67c09f8b",
       "answers": [
         {
-          "id": "aud-external-confirmations.issuer-receivables-not-feasible.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A public company's auditor should hear about receivables from outside the company, either by asking customers or by reading a knowledgeable outside party's records directly. Sometimes neither can be done.\n\nThe auditor then has to find outside evidence by a side door. If a customer will not say \"I owe $20,000\", its actions can say it instead: a payment of $20,000 arrives in January, with a remittance advice naming the invoice, and a carrier's document shows the goods went out in December. Nobody asked the customer anything, yet the customer's own money and paperwork confirm the debt.",
+          "id": "aud-external-confirmations.issuer-receivables-not-feasible.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For an issuer, AS 2310 sets out an order. The auditor first tries to hear about receivables from outside, by confirming them or by directly accessing information held by a knowledgeable external source. Only when **neither is feasible** does the auditor turn to other substantive procedures.\n\nThose procedures must include tests of details that obtain outside evidence **indirectly**. Instead of the customer saying \"I owe this\", the customer's actions show it. Each document has a role:\n\n- **Subsequent cash receipt.** Money arriving after year-end shows that someone was willing to pay the bill.\n- **Remittance advice.** This is the customer's note that comes with the payment. It says which invoices are being paid, so the money can be tied to the year-end balance and not to a January sale.\n- **Shipping documents.** They show that the goods left before year-end, so the sale belongs in the year.\n\nComparing the three is what makes the test work. A receipt alone does not say what it paid for, and an invoice alone is only the company's own claim.\n\nThere is one more duty. If the matter is a significant risk, and the auditor responds to it without confirming or using direct access, the auditor must communicate that to the audit committee.\n\nOn the exam, a tempting wrong answer relies on internal documents only, such as invoices and the receivables ledger. Another applies the AICPA's low-risk exception to an issuer. AS 2310 has no such exception. The question is whether confirmation or direct access is feasible.",
           "followups": [
-            "What is a remittance advice?",
-            "Why compare the receipt with shipping documents?",
-            "Does the auditor have to tell the audit committee?"
+            "What does direct access look like in practice?",
+            "What are the exceptions for a nonissuer?",
+            "What if a customer replies to only part of a request?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.issuer-receivables-not-feasible.card-example.v1",
+          "id": "aud-external-confirmations.issuer-receivables-not-feasible.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., a public company, is owed $900,000 by a foreign distributor. The distributor answers no confirmation requests and offers no access to its records, so the auditor concludes that neither route is feasible.\n\nThe auditor traces a $900,000 receipt on January 28 to Polar's bank statement, finds that the distributor's remittance advice lists three December invoices, and matches those invoices to the carrier's shipping documents dated before year-end.\n\nEach document ties to the next, and only the invoices are Polar's own. Relying on those alone would not have met the requirement.",
+          "text": "Polar Inc., an issuer, is owed $900,000 by a foreign distributor. The distributor answers no requests and gives no access to its records, so Honeycomb & Hollow LLP concludes that neither route is feasible.\n\nThe firm builds the evidence another way:\n\n1. **Cash receipt.** $900,000 arrives on January 28. The firm traces it to Polar's bank statement.\n2. **Remittance advice.** The distributor's note lists three invoices, all from December, totaling $900,000.\n3. **Shipping documents.** The carrier's records show that all three shipments left before December 31.\n\nThe money came from outside, the note ties it to the right invoices, and the carrier shows that the sales belong in the year. The balance is supported.\n\n**Change one fact.** The remittance advice lists only two of the December invoices, for $600,000, and one January invoice for $300,000. The receipt is still $900,000, but it supports just $600,000 of the year-end balance. The third December invoice, for $300,000, is still open, and the firm needs other evidence for it. Without the remittance advice, that gap would have been missed.",
           "followups": [
-            "What if the customer had not paid by February?",
-            "Could the payment relate to a January sale?",
-            "How does this differ from the nonissuer rules?"
+            "What if the distributor had paid nothing by February?",
+            "When must the audit committee be told?",
+            "How would the rules differ for a private company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.issuer-receivables-not-feasible.card-matters.v1",
+          "id": "aud-external-confirmations.issuer-receivables-not-feasible.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company's own invoices can all agree with each other and all be false. If customers cannot be reached and the auditor falls back on inside documents, a fictitious sale can pass every test, because the same person may have written every page.\n\nRequiring evidence that came from outside, even indirectly, keeps that from happening. Money actually received is hard to fake for long. Investors who buy a public company's shares on its reported revenue are relying on someone outside the company having shown, in words or in cash, that the sale was real.",
+          "text": "A company's own invoices can all agree with one another and all be false, because the same person may have written every page. The rule makes sure that at least some of the evidence comes from outside, even when nobody outside will answer a letter.\n\nSuppose Panda Industries, an issuer, books $2,000,000 of sales in December to a \"distributor\" that a sales manager invented. No one replies to the confirmation request. The auditor falls back on what is easy to get: the order, the invoice, and the packing slip. All three agree.\n\n- Every document came from inside Panda, so the auditor has tested the manager's paperwork against itself.\n- Receivables and revenue are overstated by $2,000,000.\n- Investors buy shares on growth that did not happen.\n\nNow follow the required route. The auditor looks for cash received after year-end and finds none. The auditor asks for the carrier's record and finds that nothing was shipped. Two missing outside items expose what three matching inside documents had hidden.\n\nThe duty to tell the audit committee about certain cases adds a second safeguard. Directors learn that a risky balance was tested without a direct reply from the customer, and they can ask management why.",
           "followups": [
             "Can a company fake a customer's payment?",
-            "Which receivables frauds do subsequent receipts reveal?",
-            "What is direct access for receivables?"
+            "What does an undelivered request suggest?",
+            "Why is a customer's direct reply the first choice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.issuer-receivables-not-feasible.card-plain": 1,
-        "aud-external-confirmations.issuer-receivables-not-feasible.card-example": 1,
-        "aud-external-confirmations.issuer-receivables-not-feasible.card-matters": 1
+        "aud-external-confirmations.issuer-receivables-not-feasible.card-example": 2,
+        "aud-external-confirmations.issuer-receivables-not-feasible.card-matters": 2,
+        "aud-external-confirmations.issuer-receivables-not-feasible.card-detail": 1
       }
     },
     {
@@ -147,37 +150,37 @@
       "hash": "63d5cb3ff83d",
       "answers": [
         {
-          "id": "aud-external-confirmations.positive-vs-negative.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Compare two messages to a group of friends. \"Reply yes or no\" gets you an answer you can count, and you know who has not replied. \"Let me know if you can't make it\" gets you silence, and you cannot tell who is coming from who never saw the message.\n\nA positive confirmation is the first kind and a negative confirmation is the second. With a negative request, the auditor treats silence as agreement, but silence may only mean that the envelope went in the trash. The evidence is thinner, even when every single customer agrees.",
+          "id": "aud-external-confirmations.positive-vs-negative.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two forms differ in what silence means, and that decides how much each is worth.\n\n**Positive.** Every recipient is asked to answer. If nobody replies, the auditor knows that evidence is missing and follows up with a second request and then alternative procedures. A reply, once it arrives, is direct written evidence from outside. The request may show the balance and ask for agreement, or leave it blank for the customer to fill in. Both are positive.\n\n**Negative.** Only those who disagree are asked to answer. The auditor treats silence as agreement, but silence has several explanations. The customer may have checked and agreed. The letter may have been thrown away. The customer may have noticed an error in its own favor and kept quiet. The auditor cannot tell which.\n\nThat is why negative requests suit large numbers of small, similar balances with low risk, where a few unnoticed errors would not matter much. Positive requests suit large balances and higher risk.\n\nThe rules follow the same logic. In a nonissuer audit, negative requests may be the only substantive procedure for an assertion if four conditions are met. In an issuer audit, they never may.\n\nOne audit can use both. A common pattern is positive requests to the largest customers and negative ones to the many small accounts.\n\nOn the exam, watch for a stem that treats unreturned negative requests as strong evidence, or that calls for a second request when a negative one goes unanswered. No follow-up is expected there, since silence was the expected response.",
           "followups": [
-            "When may an auditor use the negative form?",
-            "What happens when a positive request gets no reply?",
-            "Can both forms be used in the same audit?"
+            "What are the four conditions for using negatives alone?",
+            "Which positive form is the most reliable?",
+            "What does the auditor do with a reply that disagrees?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.positive-vs-negative.card-example.v1",
+          "id": "aud-external-confirmations.positive-vs-negative.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is owed $400,000 by one wholesaler and small amounts by 2,000 households.\n\nThe auditor sends the wholesaler a **positive** request: \"Please tell us whether you owed Koala $400,000 on December 31.\" No reply comes, so the auditor knows there is work left and follows up.\n\nThe households get **negative** requests: \"Please write to us only if this balance is wrong.\" Twelve write back. The other 1,988 are silent, and the auditor cannot tell whether they checked the amount or threw the letter away. For the wholesaler's large balance, that uncertainty would not be acceptable.",
+          "text": "Koala Co. is owed $400,000 by one wholesaler and small amounts by 2,000 households. Honeycomb & Hollow LLP uses both forms.\n\n**The wholesaler gets a positive request:** \"Please tell us whether you owed Koala $400,000 on December 31.\"\n\n1. No reply comes by the due date.\n2. The firm knows that it has no evidence yet, so it sends a second request.\n3. The reply arrives: the wholesaler agrees with $390,000 and disputes $10,000. The firm investigates the difference.\n\n**The households get negative requests:** \"Please write to us only if this balance is wrong.\"\n\n1. Twelve write back, and the firm looks into each one.\n2. The other 1,988 are silent. The firm treats this as agreement but gives it little weight, because it cannot know who read the letter.\n\n**Change one fact.** The wholesaler had been sent a negative request. Its first silence would have counted as agreement, nobody would have sent a second letter, and the $10,000 dispute would have stayed hidden. For a balance of that size, the firm cannot afford a form in which \"yes\" and \"never opened\" look the same.",
           "followups": [
-            "What does the auditor do with the twelve replies?",
-            "Does silence from the households need follow-up?",
-            "Could a private company's audit rely on negatives alone?"
+            "What should the firm do about the disputed $10,000?",
+            "Could the firm rely on the household letters alone?",
+            "When is an unanswered positive request a bigger problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.positive-vs-negative.card-matters.v2",
+          "id": "aud-external-confirmations.positive-vs-negative.card-matters.v3",
           "preset": "card-matters",
-          "text": "Sending 2,000 letters and getting 12 complaints looks impressive, and that is the danger. If the auditor counts the other 1,988 as confirmed balances, overstated receivables can sit in plain sight, because customers rarely write in, even when the amount is wrong, and least of all when the error is in their favor.\n\nThe report then assures a lender that the receivables are good on evidence that nobody may have read. Knowing which form produced the evidence tells the auditor how much weight it can bear, and when to spend the time to chase actual answers.",
+          "text": "Sending 2,000 letters and getting 12 complaints looks impressive, and that is the danger. An auditor who counts the other 1,988 as confirmed has mistaken silence for evidence.\n\nSuppose Bear Co. overcharged many of its small customers through a billing error, and also failed to credit payments from some of them. The auditor sends negative requests to all of them and does little else.\n\n- A few careful customers write in. The auditor corrects those accounts and moves on.\n- Most customers never open the letter, or see it and mean to call later.\n- Some accounts have errors in the customer's favor. Those customers say nothing at all, because the mistake helps them.\n\nReceivables are overstated by $200,000, but the file seems to say that 99% of customers agreed. A lender that advances money against the receivables is counting on amounts that no customer has actually accepted.\n\nKnowing which form produced the evidence tells the auditor how much weight it can bear. A stack of positive replies can carry a conclusion. A stack of unanswered negative requests can only support one that rests on something else, such as strong controls and tests of cash received after year-end.",
           "followups": [
-            "Why would customers ignore an error in their favor?",
-            "How does risk affect the choice of form?",
-            "Which positive form is the most reliable?"
+            "What would make customers likely to ignore the requests?",
+            "What are the rules on negative requests for an issuer?",
+            "What evidence comes from cash received after year-end?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -185,8 +188,9 @@
       ],
       "versions": {
         "aud-external-confirmations.positive-vs-negative.card-plain": 1,
-        "aud-external-confirmations.positive-vs-negative.card-example": 1,
-        "aud-external-confirmations.positive-vs-negative.card-matters": 2
+        "aud-external-confirmations.positive-vs-negative.card-example": 2,
+        "aud-external-confirmations.positive-vs-negative.card-matters": 3,
+        "aud-external-confirmations.positive-vs-negative.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "6a0e1de87448",
       "answers": [
         {
-          "id": "aud-external-confirmations.blank-vs-formatted.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both forms ask for a reply. The difference is who supplies the number.\n\nA formatted request says, \"Our records show you owe $12,000. Do you agree?\" Signing takes ten seconds, and a busy clerk may do it without opening a file. A blank request says, \"How much do you owe?\" The clerk has to look it up, so the answer that comes back is really the customer's own. Because it takes work, some people never bother.\n\nSo the auditor trades quality for quantity: better answers from fewer customers, or more answers that may have been given on autopilot.",
+          "id": "aud-external-confirmations.blank-vs-formatted.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both are positive confirmations: the recipient is asked to reply either way. The difference is who supplies the number.\n\n**Formatted (closed).** The request shows the recorded balance and asks the customer to agree or explain any difference. Signing takes seconds, so more people do it. But a signature may show only that a busy clerk saw a figure and had a pen. If the figure is wrong, the clerk may confirm it all the same.\n\n**Blank (open).** The request leaves the amount out. The customer has to open its own records and write the balance down. A figure that matches is therefore strong evidence, because the customer could not simply have copied it. The cost is effort, and more people never get around to it. Each missing reply then needs a second request and perhaps alternative procedures.\n\nSo the auditor trades quality for quantity. Blank forms make sense where risk is high or a balance is material. Formatted ones are good enough for most other balances.\n\nBlank forms are also common for accounts payable. There the main worry is completeness, meaning that a debt was left out. Showing the supplier a number invites agreement with it, while asking \"how much are you owed?\" can bring out an invoice that the client never recorded.\n\nOn the exam, keep two comparisons apart. Blank against formatted is a choice between two positive forms. Positive against negative is about whether every recipient must reply. A blank form is not a negative confirmation.",
           "followups": [
-            "Is a blank form still a positive confirmation?",
-            "Why are blank forms common for accounts payable?",
-            "What happens to the customers who never reply?"
+            "What can the auditor do when a customer tracks only invoices?",
+            "What happens to the customers who never reply?",
+            "Why does accounts payable testing focus on completeness?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.blank-vs-formatted.card-example.v1",
+          "id": "aud-external-confirmations.blank-vs-formatted.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. bills a customer $58,000, but the customer's records show $53,000, because it never accepted a $5,000 charge.\n\nWith a **formatted** request, the clerk sees $58,000, assumes it is right, and signs. The auditor files an agreement that means nothing.\n\nWith a **blank** request, the clerk has to open the account and writes $53,000. The $5,000 difference surfaces, and the auditor investigates the disputed charge.\n\nThe price of the blank form shows up elsewhere: of 40 blank requests, perhaps only half come back, and the auditor has to follow up on the rest.",
+          "text": "Cub Co. bills a customer $58,000. The customer's own records show $53,000, because it never accepted a $5,000 delivery charge.\n\n**With a formatted request:** \"Our records show that you owed $58,000 on December 31. Do you agree?\"\n\n1. The clerk assumes that the figure is right and signs.\n2. Honeycomb & Hollow LLP files a written agreement for $58,000.\n3. The $5,000 dispute stays hidden.\n\n**With a blank request:** \"Please state the amount you owed Cub on December 31.\"\n\n1. The clerk has to open the account and writes $53,000.\n2. The firm compares: $58,000 - $53,000 = $5,000.\n3. It investigates the delivery charge and learns whether Cub was entitled to bill it.\n\nThe blank form has a price. Suppose only 24 of 40 blank requests come back, where a formatted version might have brought 34. The firm has 16 customers to chase instead of 6.\n\n**Change one fact.** The clerk is careful and checks every request against the account. Now the formatted form also brings back $53,000. It works well when people check. The blank form does not depend on it.",
           "followups": [
             "How would the auditor resolve the $5,000 difference?",
             "When is a formatted request good enough?",
-            "Can the auditor list invoices instead of a balance?"
+            "What should be done about the 16 customers who did not reply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.blank-vs-formatted.card-matters.v1",
+          "id": "aud-external-confirmations.blank-vs-formatted.card-matters.v2",
           "preset": "card-matters",
-          "text": "A signature next to a printed number can feel like strong evidence while showing only that someone had a pen. If a sales manager has inflated a balance and the customer's clerk signs the formatted request unread, the auditor has a document \"confirming\" the overstatement, and the lender relying on those receivables is worse off than if no one had asked.\n\nBlank forms close that gap where risk is high. They cost more follow-up time, though, and unanswered requests are not evidence either. Matching the form to the risk is what keeps the audit both sound and affordable.",
+          "text": "A signature next to a printed number can feel like strong evidence while showing very little. The form of the request decides whether a \"yes\" means that someone looked.\n\nSuppose a sales manager at Grizzly Inc. inflates a real customer's balance from $200,000 to $320,000 to meet a target. The auditor sends a formatted request showing $320,000. The customer's clerk is behind on filing, sees a familiar supplier, and signs.\n\n- **In the file,** there is now written agreement from outside the company for a false amount. Nobody will look at that account again.\n- **In the statements,** receivables and revenue are overstated by $120,000.\n- **For the bank,** which lends 80% of receivables, the error supports $120,000 × 80% = $96,000 of extra credit with nothing behind it.\n\nA blank request would have forced the clerk to look up the account and write $200,000, and the $120,000 difference would have been on the auditor's desk within the week.\n\nUsing blank forms everywhere is not the answer either. Fewer come back, and an unanswered request is not evidence. The auditor who saves them for the risky balances gets strong answers where they matter and spends less time chasing replies elsewhere.",
           "followups": [
-            "Which balances deserve a blank form?",
-            "What are alternative procedures for nonresponses?",
-            "How do negative confirmations compare with these two?"
+            "What are the alternative procedures for a nonresponse?",
+            "What kinds of differences can a reply bring out?",
+            "How do negative requests compare in reliability?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.blank-vs-formatted.card-plain": 1,
-        "aud-external-confirmations.blank-vs-formatted.card-example": 1,
-        "aud-external-confirmations.blank-vs-formatted.card-matters": 1
+        "aud-external-confirmations.blank-vs-formatted.card-example": 2,
+        "aud-external-confirmations.blank-vs-formatted.card-matters": 2,
+        "aud-external-confirmations.blank-vs-formatted.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "1a7585a97722",
       "answers": [
         {
-          "id": "aud-external-confirmations.negative-only-conditions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A negative request reads silence as \"yes\". That is a shaky thing to rest an audit on, so an auditor of a private company may rely on it alone only when almost nothing is likely to be wrong and any mistake would be tiny.\n\nThe four conditions say exactly that. The controls work and risk is low, there are lots of small, similar balances so no single one can do much harm, few errors are expected, and there is no reason to think people will throw the letters away. Miss **any one** and silence no longer means enough. All four must hold together.",
+          "id": "aud-external-confirmations.negative-only-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Relying on negative requests alone means resting a conclusion on silence. Under AICPA standards, that is acceptable only when an error is unlikely, would be small, and would probably be reported. The four conditions cover those points, and **all four must hold**.\n\n1. **Low risk, with controls tested.** This has two halves. The auditor assesses the risk of material misstatement as low, and has evidence that the relevant controls operate effectively. An untested belief that controls are good does not count.\n2. **Many small, homogeneous items.** When every balance is small, one missed error does little harm. Homogeneous means that the balances are alike, so what is true of most is likely true of the rest. One very large customer in the group breaks this condition.\n3. **A very low exception rate is expected.** If the auditor already expects errors, silence is not believable.\n4. **No reason to expect that recipients will disregard the requests.** If people are likely to throw the letter away, their silence says nothing.\n\nThe conditions matter only when negative requests are the **sole** substantive procedure for an assertion. If the auditor also performs other substantive work, they may be used as an extra source of evidence without meeting all four.\n\nAn exam question may change one condition: a recent system failure, a few large balances, controls that were not tested, or customers known to ignore mail. One failure is enough. The rule is also only for nonissuers. No set of conditions lets an issuer's auditor rely on negative requests alone.",
           "followups": [
-            "What if only three of the four conditions hold?",
-            "Does assessing risk as low require testing controls?",
-            "What does the auditor do with replies that disagree?"
+            "What does the auditor do with replies that disagree?",
+            "What should the auditor send if a condition fails?",
+            "Why is the rule stricter for issuers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.negative-only-conditions.card-example.v1",
+          "id": "aud-external-confirmations.negative-only-conditions.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private internet provider, bills 9,000 households about $60 a month. The auditor tested the billing controls and found them effective, assessed risk as low, and expects hardly any errors. Negative requests can stand alone.\n\nThen the auditor learns that Bear changed billing systems in October and that 700 customers complained about wrong invoices. A **very low exception rate** is no longer a fair expectation, and the low risk assessment is in doubt too. The balances are still small and similar, but that is not enough. The auditor sends positive requests or adds other substantive procedures.",
+          "text": "Bear Co., a private internet provider, bills 9,000 households about $60 a month. Honeycomb & Hollow LLP wants to use negative requests as its only substantive procedure for these balances.\n\n1. **Low risk, controls tested?** Yes. The firm tested billing controls, found them effective, and assessed risk as low.\n2. **Many small, similar balances?** Yes. There are 9,000 accounts of about $60, roughly $540,000 in total.\n3. **Very low exception rate expected?** Yes. Past audits found almost none.\n4. **No reason for people to disregard the letters?** Yes, nothing suggests it.\n\nAll four hold, so negative requests can stand alone.\n\n**Change one fact.** Bear switched billing systems in October, and 700 customers complained about wrong invoices. Condition 3 fails, since errors are now expected. Condition 1 is in doubt too, because the tested controls belonged partly to the old system. The balances are still small and similar, but that no longer helps. The firm must send positive requests or add other substantive procedures, such as recomputing a sample of bills and tracing January payments to the bank.",
           "followups": [
-            "Would the answer change if Bear were public?",
-            "How would the auditor expand testing after the system change?",
-            "Why must the balances be homogeneous?"
+            "Would the answer change if Bear were an issuer?",
+            "What if ten business customers owed $40,000 each?",
+            "How should the firm treat the replies it receives?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.negative-only-conditions.card-matters.v1",
+          "id": "aud-external-confirmations.negative-only-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Negative requests are cheap, which makes them tempting in places where they do not belong. Send them to 50 large customers of a company with weak billing controls and the quiet that follows says nothing, yet the auditor may sign off on receivables that are badly overstated. The bank that lent against them finds out at default.\n\nThe four conditions limit the shortcut to situations where being wrong would be both unlikely and small. If the audit is later questioned, the file has to show that each condition was met, not just that the letters went out.",
+          "text": "Negative requests are cheap, which makes them tempting in places where they do not belong. The four conditions limit them to cases where being wrong would be both unlikely and small.\n\nSuppose Koala Co., a private wholesaler, has 50 customers who owe between $20,000 and $200,000 each. Its billing controls are weak. To save time, the auditor sends negative requests to all 50 and does nothing else. Two customers write back.\n\n- The auditor takes the other 48 as agreement, although no condition supports that. The balances are neither many nor small, risk is not low, and errors are likely.\n- Eight customers had returned goods that Koala never credited. They saw the letter, assumed that the credit was on its way, and did not reply.\n- Receivables and net sales are overstated by $310,000. Koala's bank had set its loan limit on the receivables balance, and it learns the truth when customers refuse to pay.\n\nIf the audit is questioned later, the file has to show that each condition was met, not just that letters went out. Here it cannot. Eight phone calls after positive requests would have brought the returns to light, at a small cost next to the bank's loss.",
           "followups": [
-            "What evidence shows that relevant controls operate effectively?",
-            "What might make recipients disregard the requests?",
-            "Can negative requests be combined with other procedures?"
+            "How do unrecorded returns show up in positive replies?",
+            "What evidence shows that controls operate effectively?",
+            "When may negative and positive requests be combined?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.negative-only-conditions.card-plain": 1,
-        "aud-external-confirmations.negative-only-conditions.card-example": 1,
-        "aud-external-confirmations.negative-only-conditions.card-matters": 1
+        "aud-external-confirmations.negative-only-conditions.card-example": 2,
+        "aud-external-confirmations.negative-only-conditions.card-matters": 2,
+        "aud-external-confirmations.negative-only-conditions.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "7e3b3ecc8e75",
       "answers": [
         {
-          "id": "aud-external-confirmations.negative-confirmations-issuer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a letter says \"write back only if this is wrong\", silence tells the auditor very little. For public companies, the PCAOB has decided that silence can never carry the whole load, however low the risk and however small the balances.\n\nThe auditor may still send such letters. They just count as a supporting piece, alongside something that gives real answers, such as tests of cash received after year-end or positive requests to some customers. Private companies get a narrow exception when four conditions are met. Public companies get none.",
+          "id": "aud-external-confirmations.negative-confirmations-issuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For an issuer, silence can never carry the whole load, however low the risk and however small the balances. AS 2310 lets the auditor use negative confirmations only **together with other substantive procedures**.\n\n**Why the rule is flat.** A negative request gets a reply only when someone disagrees. The auditor cannot tell a customer who checked and agreed from one who never opened the letter. AICPA standards accept that weakness in a narrow set of cases, when four conditions hold. The PCAOB does not, whatever the conditions.\n\n**What \"together with\" means.** The other procedures must themselves give substantive evidence about the balance. Positive confirmations to some customers, tests of cash received after year-end, and an expectation of the balance built from independent data can all do this. Tests of controls are useful, but they are not substantive procedures, so negative requests plus tests of controls would still fall short.\n\n**What this does not mean.** Negative requests are not banned. Replies that disagree can point to real errors, and they may reveal a pattern. The requests are supporting evidence, not the foundation.\n\nA trap to watch for describes an issuer that meets all four of the AICPA conditions: low risk, tested controls, thousands of small balances, and few expected errors. The facts are there to invite \"yes\". First check whether the client is an issuer. If it is, the four conditions are beside the point, and the answer is no.",
           "followups": [
-            "What are the four conditions for private companies?",
-            "Which procedures could go with the negative requests?",
-            "Why would an issuer's auditor send negatives at all?"
+            "What are the four AICPA conditions?",
+            "What does AS 2310 require for receivables overall?",
+            "When must the audit committee be told about the approach?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.negative-confirmations-issuer.card-example.v1",
+          "id": "aud-external-confirmations.negative-confirmations-issuer.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a public company, runs a streaming service with 50,000 subscribers who owe about $15 each. Controls are strong, risk is low, and errors are rare.\n\nA private company's auditor could stop at negative requests here. Grizzly's cannot. The auditor sends the negative requests and also tests the year-end balance another way: selecting subscriber accounts, tracing their January payments to the bank, and comparing the total recorded with a figure built from subscriber counts and prices.\n\nThe negative replies add something. The other tests are what the conclusion on receivables rests on.",
+          "text": "Grizzly Inc., an issuer, runs a streaming service. It has 50,000 subscribers who owe about $15 each, or $750,000 in all. Controls are strong, risk is low, and errors are rare.\n\nHoneycomb & Hollow LLP plans its work:\n\n1. **Could it use negative requests alone?** No. Grizzly is an issuer, so they cannot be the only substantive procedure.\n2. **What can go with them?** The firm selects subscriber accounts and traces their January payments to the bank. It also builds its own estimate, 50,000 × $15 = $750,000, from subscriber counts and published prices, and compares it with the recorded balance.\n3. **What do the negative requests add?** Nineteen subscribers write back. The firm looks into each reply and checks whether the errors have a common cause.\n\nThe conclusion rests on step 2, and step 3 supports it.\n\n**Change one fact.** Grizzly is a private company. With low risk, tested controls, small and similar balances, few expected errors, and no reason to think that subscribers ignore their mail, the negative requests could now stand alone. The balances and the letters are the same. Only the set of standards changed.",
           "followups": [
-            "Would testing January receipts alone be enough?",
-            "Does Grizzly's auditor have to confirm these receivables?",
-            "How are the few replies that disagree handled?"
+            "What if one business subscriber owed $100,000?",
+            "What should the firm do if the nineteen replies share a cause?",
+            "Would tests of controls be enough alongside the requests?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.negative-confirmations-issuer.card-matters.v1",
+          "id": "aud-external-confirmations.negative-confirmations-issuer.card-matters.v2",
           "preset": "card-matters",
-          "text": "Thousands of strangers own a public company's shares, and none of them can ask its customers anything. An auditor who took silence as proof could pass along a receivables balance that not one customer had actually looked at.\n\nThe flat rule also removes an argument. Without it, a firm under fee pressure could always claim that its client met the \"low risk\" conditions. An issuer's auditor who carries over the private-company habit and stops at negative requests has fallen short of PCAOB standards, even if the balance happens to be right, and would have to defend that in an inspection.",
+          "text": "Thousands of strangers own a public company's shares, and none of them can ask its customers anything. An auditor who took silence as proof could pass along a balance that not one customer had looked at.\n\nSuppose Polar Inc., an issuer, sells home water filters on monthly plans. It reports $6,000,000 of small receivables, but $1,500,000 belongs to customers who canceled months ago and were never removed from billing. The auditor's previous clients were private companies. The auditor sends negative requests to all accounts and stops there.\n\n- Former customers throw the letters away, since they no longer deal with Polar.\n- The few who complain are treated as isolated errors.\n- Receivables and revenue are overstated by up to $1,500,000, and investors price the shares on subscriber growth that has already reversed.\n\nA test of cash received after year-end would have shown it at once, because canceled customers do not pay.\n\nThe flat rule also removes an argument. Without it, a firm under fee pressure could always claim that its client was \"low risk\". With it, an issuer's auditor who stops at negative requests has fallen short of the standard, even in a year when the balance happens to be right.",
           "followups": [
-            "What does AS 2310 require for receivables?",
-            "How do PCAOB and AICPA confirmation rules differ overall?",
-            "What makes silence such weak evidence?"
+            "Why is cash received after year-end such strong evidence?",
+            "How do PCAOB and AICPA rules on confirmations differ overall?",
+            "Which form of request is the most reliable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.negative-confirmations-issuer.card-plain": 1,
-        "aud-external-confirmations.negative-confirmations-issuer.card-example": 1,
-        "aud-external-confirmations.negative-confirmations-issuer.card-matters": 1
+        "aud-external-confirmations.negative-confirmations-issuer.card-example": 2,
+        "aud-external-confirmations.negative-confirmations-issuer.card-matters": 2,
+        "aud-external-confirmations.negative-confirmations-issuer.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "b99bd74efc06",
       "answers": [
         {
-          "id": "aud-external-confirmations.side-agreement-confirmation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose a salesperson tells a customer, off the record, \"Take these goods now, and send back whatever you don't sell.\" The invoice looks normal. The customer's bookkeeper will truthfully say, \"Yes, we were billed $500,000.\" Nothing in that reply reveals the promise.\n\nTo find it, the auditor has to ask a different question (\"Is there any other agreement about returns or payment?\") and ask the person who would know, which is whoever made the deal. The clerk sees invoices. The purchasing director knows what was promised over lunch.",
+          "id": "aud-external-confirmations.side-agreement-confirmation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A side agreement is an understanding outside the written contract that changes the deal. The customer may be allowed to return unsold goods, or to wait and pay only after reselling them. The ordinary paperwork shows none of this.\n\n**Why the balance is the wrong question.** The customer was billed $500,000 and will truthfully say so. The amount is right. What is wrong is the revenue, because a customer who can send everything back, or need not pay until it resells the goods, may not yet have made a real purchase for accounting purposes. A confirmation tests only what it asks about.\n\n**What to ask.** The request sets out the terms the auditor knows of (delivery, returns, payment, any bill-and-hold arrangement) and asks the customer to confirm them. It also asks whether any other agreement exists. An express statement that there is none is evidence that silence cannot give.\n\n**Whom to ask.** A reply is only as good as the knowledge behind it. An accounts payable clerk works from invoices. The person who negotiated or approved the sale knows what was promised.\n\nThis fits the way auditors treat revenue: fraud risk in revenue recognition is presumed, and unusual sales near year-end are a common sign.\n\nOn the exam, the tempting wrong answers send a better request to the wrong person, or the wrong request to the right person. A blank balance form is more reliable about the amount, but it still says nothing about the terms.",
           "followups": [
-            "Why does a side agreement make revenue premature?",
-            "What warning signs suggest a side agreement?",
-            "Is this a positive or a negative confirmation?"
+            "What if the purchasing director never replies?",
+            "Which other terms can an auditor confirm?",
+            "Can alternative procedures replace a confirmation of terms?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.side-agreement-confirmation.card-example.v1",
+          "id": "aud-external-confirmations.side-agreement-confirmation.card-example.v2",
           "preset": "card-example",
-          "text": "On December 29, Polar Inc. records a $1,200,000 sale to a distributor that usually orders $300,000 at a time. A clerk at the distributor confirms the $1,200,000 balance.\n\nThe auditor writes separately to the distributor's vice president of purchasing, who negotiated the order, sets out the contract terms, and asks whether any other arrangement exists. The answer: Polar agreed by email that unsold units could go back until June.\n\nThe balance was \"right\" and the revenue was not. The auditor now challenges how much of the $1,200,000 Polar could record in Year 1.",
+          "text": "On December 29, Polar Inc. records a $1,200,000 sale to a distributor that usually orders $300,000 at a time. Honeycomb & Hollow LLP suspects a side agreement.\n\n1. **Balance request.** A clerk at the distributor confirms $1,200,000. This supports the amount and says nothing about returns.\n2. **Terms request.** The firm writes to the distributor's vice president of purchasing, who negotiated the order. It sets out the contract terms and asks whether any other arrangement exists.\n3. **Reply.** Polar's sales director had agreed by email that unsold units could go back until June.\n4. **Result.** The balance was \"right\" and the revenue was not. The firm questions how much of the $1,200,000 belongs in Year 1. It also asks who else at Polar knew, because hiding the email points to fraud.\n\n**Change one fact.** The firm sends the terms request to the same clerk. The clerk has never seen the email and answers, \"Not aware of any other agreement.\" The statement is honest and worth almost nothing. The question was right, but it went to someone who could not know the answer.",
           "followups": [
-            "How would the right of return change the accounting?",
-            "What does this finding mean for fraud risk?",
-            "What if the vice president never replies?"
+            "What warning signs suggest a side agreement?",
+            "Should Polar's other December sales be tested too?",
+            "How does the finding change the assessed fraud risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.side-agreement-confirmation.card-matters.v1",
+          "id": "aud-external-confirmations.side-agreement-confirmation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Side agreements are a favorite way to make a quarter's sales target, because every ordinary document checks out. The invoice, the shipment, and even the customer's confirmation of the balance all agree, while the goods may be coming back in spring.\n\nInvestors see growth that is really next year's sales or no sales at all, and pay too much for the shares. When the returns arrive, revenue drops and prior statements may need restating. An auditor who asked only an accounts payable clerk about the balance gathered evidence on the wrong question, in an area where fraud risk is presumed.",
+          "text": "Side agreements are a favorite way to meet a sales target, because every ordinary document checks out. The invoice, the shipment, and the customer's own confirmation of the balance all agree, while the goods may be coming back in spring.\n\nSuppose Panda Industries, whose shares are publicly traded, needs $10,000,000 of fourth-quarter sales to meet its forecast and has $8,000,000. A sales director ships $2,000,000 of extra goods to two friendly distributors and promises in private to take back whatever they do not sell.\n\n- **Year 1:** revenue is overstated by most of the $2,000,000, and profit is overstated by the margin on it. The forecast is met and the share price rises.\n- **The audit:** both distributors confirm their balances. The auditor files the replies as strong evidence for receivables, which they are, and as evidence for revenue, which they are not.\n- **Year 2:** the goods come back. Sales fall, and Year 1 may have to be restated.\n\nInvestors who bought on the Year 1 numbers paid for growth that never took place. One paragraph asking the distributors' purchasing directors about any other arrangement could have brought the promise out before the report was signed.",
           "followups": [
-            "Which other contract terms might the auditor confirm?",
             "Why is fraud risk presumed in revenue recognition?",
-            "What is a bill-and-hold arrangement?"
+            "What is a bill-and-hold arrangement?",
+            "How much does a matching balance confirmation prove?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.side-agreement-confirmation.card-plain": 1,
-        "aud-external-confirmations.side-agreement-confirmation.card-example": 1,
-        "aud-external-confirmations.side-agreement-confirmation.card-matters": 1
+        "aud-external-confirmations.side-agreement-confirmation.card-example": 2,
+        "aud-external-confirmations.side-agreement-confirmation.card-matters": 2,
+        "aud-external-confirmations.side-agreement-confirmation.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "fc0f8212b63b",
       "answers": [
         {
-          "id": "aud-external-confirmations.control-of-the-process.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A teacher who wants an honest answer from a parent does not hand the note to the student to deliver, and does not let the student bring back the reply. The same logic applies here. The client is the one being checked, so the client cannot be the messenger.\n\nThe client does have one job. Banks and customers will often not release information without its permission, so it signs an authorization. Everything else belongs to the auditor: whom to ask, where to write, sending the request, and receiving the answer.",
+          "id": "aud-external-confirmations.control-of-the-process.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A confirmation is persuasive for two reasons. It comes from outside the client, and it travels directly to the auditor. If the client handles it at any point, the second reason is gone, and perhaps the first as well.\n\n**What the client may do.** It may authorize the request. Banks and many customers will not release information without the account holder's permission, so the client signs. The signature allows the bank to answer. It does not give the client any part in what is asked or how the answer travels. The client may also supply a customer list, but the auditor treats the list as something to test.\n\n**What the auditor does.**\n\n- **Selects the items,** so management cannot steer attention away from a risky balance.\n- **Prepares the requests,** so the wording asks what the auditor needs to know.\n- **Verifies addresses independently,** for example against the customer's website, so a false address does not lead back to the client.\n- **Sends the requests directly.** Handing them to the client's mailroom breaks control.\n- **Receives the replies directly.** A reply that arrives at the client's office could have been read or changed.\n\nThe rule is the same for paper and electronic requests, and AICPA and PCAOB standards agree on it.\n\nExam choices may present help from the client as harmless: the controller mails the letters, or a clerk collects the replies and passes them on unopened. Both undermine the evidence, even if nobody did anything wrong.",
           "followups": [
-            "Why verify addresses that the client already provided?",
-            "What if a reply arrives at the client's office?",
-            "Can the client's staff help prepare the requests?"
+            "What should the auditor do with a reply routed through the client?",
+            "What must the auditor check about an electronic platform?",
+            "What if management will not authorize a request?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.control-of-the-process.card-example.v1",
+          "id": "aud-external-confirmations.control-of-the-process.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' controller offers to help: \"Leave the 30 letters with us and we'll drop them in today's mail.\"\n\nThe auditor declines. The controller may sign the letters to authorize the replies, but the auditor checks the addresses against the customers' websites, mails the letters from the firm's office, and encloses envelopes addressed to the firm.\n\nThe address check pays off. One \"customer\" on Panda's list turns out to share an address with the sales manager's home. Had Panda mailed that letter, a cheerful agreement would have come back and nobody would have asked questions.",
+          "text": "Panda Industries' controller offers to help: \"Leave the 30 letters with us, and we'll drop them in today's mail.\"\n\nHoneycomb & Hollow LLP divides the work this way:\n\n1. **Authorize.** The controller may sign the letters, so that customers feel free to answer.\n2. **Select.** The firm has already chosen the 30 customers itself.\n3. **Verify.** A staff auditor checks each address against an independent source. One \"customer\" with a $90,000 balance turns out to share an address with the sales manager's home.\n4. **Send.** The firm mails the letters from its own office, with return envelopes addressed to the firm.\n5. **Receive.** Replies come to the firm.\n\nStep 3 paid off. The $90,000 balance now gets a much closer look.\n\n**Change one fact.** The controller mailed the letters. The sales manager would have opened the one sent to the home address and returned a cheerful agreement for $90,000. The firm would have held a signed reply, and nobody would have asked questions. The other 29 replies would be in doubt as well, because the firm could not show that they were not touched.",
           "followups": [
-            "What would the auditor do about that customer?",
-            "Do electronic platforms solve the control problem?",
-            "What if management insists on mailing the requests?"
+            "What would the firm do next about the $90,000 customer?",
+            "Can the client supply the list of customers?",
+            "What does \"independent\" mean when checking an address?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.control-of-the-process.card-matters.v1",
+          "id": "aud-external-confirmations.control-of-the-process.card-matters.v2",
           "preset": "card-matters",
-          "text": "The value of a confirmation lies in management never touching it. Let the client mail the letters and a dishonest manager can hold back the risky ones, change an address, or write the replies. The auditor ends up with a neat file of signed agreements supporting receivables or cash that do not exist.\n\nThat is worse than having no evidence, because it creates confidence. The audit report then vouches to lenders and investors for a made-up balance, and when the fraud comes out, the first thing anyone examines is who sent the requests and where the replies went.",
+          "text": "The value of a confirmation lies in management never touching it. Once that breaks down, the evidence may be worse than none, because it creates confidence.\n\nSuppose a manager at Kodiak Co. has invented $1,100,000 of receivables from six customers. The auditor is busy and lets the client's office send the requests and collect the replies.\n\n- The manager removes the six letters from the outgoing mail and writes agreeing replies.\n- The auditor receives a neat set of signed forms, every one matching the ledger. There are no exceptions to follow up.\n- Because the results are so clean, the auditor cuts back other work on receivables.\n\nThe report then vouches for a balance that is $1,100,000 too high, and revenue is overstated with it. A bank lends on the receivables, and its loan is short of security from the first day.\n\nNow suppose instead that the auditor had mailed the letters to independently checked addresses. Six would have come back undelivered or gone unanswered, and each would have needed an explanation that the manager could not give.\n\nWhen a fraud like this comes out, one of the first things examined is who sent the requests and where the replies went. An auditor who gave up control has no good answer.",
           "followups": [
             "What signs suggest that a reply was fabricated?",
-            "How are paper confirmations kept under control?",
-            "Does the client's authorization weaken the evidence?"
+            "How should the auditor treat a letter returned undelivered?",
+            "Do electronic platforms solve the control problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.control-of-the-process.card-plain": 1,
-        "aud-external-confirmations.control-of-the-process.card-example": 1,
-        "aud-external-confirmations.control-of-the-process.card-matters": 1
+        "aud-external-confirmations.control-of-the-process.card-example": 2,
+        "aud-external-confirmations.control-of-the-process.card-matters": 2,
+        "aud-external-confirmations.control-of-the-process.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "cdb57b061264",
       "answers": [
         {
-          "id": "aud-external-confirmations.electronic-intermediary.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Many confirmations now pass through a website run by a third company, which carries the auditor's question to the bank and the bank's answer back. It is quick, but the auditor is now trusting a go-between.\n\nBefore relying on it, the auditor asks what you would ask about any courier carrying something valuable. Can someone tamper with the package on the way (controls)? Does it check who is at the door (authentication)? And is it a friend of the person being checked (a relationship with the client)? A weak answer to any of the three weakens every reply that came through.",
+          "id": "aud-external-confirmations.electronic-intermediary.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An intermediary carries the auditor's question to the bank or customer and brings the answer back. It is fast, leaves an audit trail, and lowers the risk that a letter is intercepted. But the auditor is now relying on a go-between, and the evidence is only as good as the channel it came through.\n\n1. **Controls over the process.** Could someone read, change, or insert a response along the way? The auditor often answers this with the intermediary's SOC report, which describes its controls and the results of testing them. The report should cover the controls that matter here and the period in which the confirmations were sent.\n2. **Authentication of respondents.** How does the platform know that the person answering for First Bank works there? If anyone can register under any name, an electronic reply is no better than a letter from a stranger.\n3. **Relationships with the entity.** If the client, or someone in its management, owns or influences the intermediary, the reply may not be free of the client's reach.\n\nA weakness in any one can undermine the replies, so the three are not averaged. Good controls do not make up for a compromising relationship.\n\nThe auditor's responsibility does not move to the platform. On the exam, the wrong choices say that a well-known platform needs no evaluation, or that an electronic response is automatically reliable. The right one has the auditor evaluating the intermediary before relying on what comes through it.",
           "followups": [
-            "What does a SOC report say about the platform?",
-            "What happens if the platform's controls look weak?",
-            "Are electronic replies more reliable than paper ones?"
+            "What does a SOC report tell the auditor?",
+            "When does an auditor still use paper confirmations?",
+            "What if an electronic reply comes from an unexpected address?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.electronic-intermediary.card-example.v1",
+          "id": "aud-external-confirmations.electronic-intermediary.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Koala Co. confirms four bank balances through an online platform. First, the auditor reads the platform's SOC report, which covers the period the confirmations were sent and describes tests of controls over access and data transmission. Next, the auditor looks at how the platform verifies that a person replying for a bank really works there.\n\nThen something turns up: Koala's chief financial officer owns 30% of the platform. The controls and the authentication look fine, but this **relationship** could compromise the replies. The auditor contacts the four banks directly instead.",
+          "text": "Honeycomb & Hollow LLP plans to confirm four of Koala Co.'s bank balances, $5,000,000 in total, through an online platform. It checks three things first:\n\n1. **Controls.** The platform's SOC report covers the period in which the requests are sent, and the tests of access and data transmission found no significant problems. Fine.\n2. **Authentication.** The platform verifies each bank with documents and calls back to a known number before it lets anyone answer. Fine.\n3. **Relationship.** Koala's chief financial officer owns 30% of the platform. **Not fine.** An officer whose balances are being confirmed has influence over the company that carries the replies.\n\nThe firm contacts the four banks directly instead. Two good answers do not cancel one bad one.\n\n**Change one fact.** The chief financial officer has no stake, and the platform is independent of Koala. All three points are now satisfied, so the firm can use the platform and rely on the replies in the ordinary way. It still reads each reply, since a genuine response may contain an exception or a disclaimer that needs follow-up.",
           "followups": [
-            "Could the auditor still use the platform for other clients?",
-            "Who else could have a compromising relationship?",
-            "What should the auditor document about the platform?"
+            "What if the SOC report covered a different period?",
+            "What kind of disclaimer in a bank's reply is a problem?",
+            "Must the firm confirm cash if Koala is a private company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.electronic-intermediary.card-matters.v1",
+          "id": "aud-external-confirmations.electronic-intermediary.card-matters.v2",
           "preset": "card-matters",
-          "text": "A polished website can make a reply look more certain than it is. If the platform lets anyone register as \"First Bank, confirmations desk\", a fraudster can confirm a cash balance that does not exist, and the auditor will receive it with an official time stamp.\n\nThe weakness also spreads. One bad paper letter affects one balance, but a compromised platform affects every confirmation sent through it, perhaps all the cash and most of the receivables. Using an intermediary moves the work of delivery. The responsibility for whether the evidence can be trusted stays with the auditor who signs the report.",
+          "text": "A polished website can make a reply look more certain than it is. The screen shows a bank's name, a time stamp, and a green \"completed\" status. None of that proves that the bank answered.\n\nSuppose a platform lets anyone register as \"First Bank, confirmations desk\" with a free email account. The treasurer of Grizzly Inc. does just that, and confirms a $7,000,000 deposit that is really $900,000.\n\n- The auditor receives the reply through a professional system and files it as strong outside evidence.\n- Cash is overstated by $7,000,000 - $900,000 = $6,100,000.\n- Lenders and investors believe that Grizzly can pay its bills for years. It runs out of money in months.\n\nOne question about authentication, asked before the platform was used, would have shown that the reply could have come from anyone.\n\nThe weakness also spreads. A single forged letter affects one balance, but a weak platform affects everything sent through it, perhaps all of the cash and most of the receivables of every client that the firm audits. Outsourcing the delivery saves time. It leaves the auditor who signs the report just as responsible for whether the evidence can be trusted.",
           "followups": [
-            "How do platforms authenticate the people who respond?",
-            "What reduces the risk of interception on a platform?",
-            "Is a customer's email reply treated the same way?"
+            "How can the auditor verify a doubtful reply?",
+            "What advantages do electronic platforms have over paper?",
+            "What is direct access to a bank's records?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.electronic-intermediary.card-plain": 1,
-        "aud-external-confirmations.electronic-intermediary.card-example": 1,
-        "aud-external-confirmations.electronic-intermediary.card-matters": 1
+        "aud-external-confirmations.electronic-intermediary.card-example": 2,
+        "aud-external-confirmations.electronic-intermediary.card-matters": 2,
+        "aud-external-confirmations.electronic-intermediary.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "ce5ae7697da7",
       "answers": [
         {
-          "id": "aud-external-confirmations.management-refusal-steps.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You ask to phone a job applicant's last employer, and the applicant says, \"Please don't.\" There may be a good reason, or there may be something to hide. You would ask why, think about what the refusal suggests, and check the job history some other way.\n\nThe auditor does the same when management blocks a confirmation. The reason has to be tested, not just heard. The refusal itself becomes a clue about risk, including fraud. And the balance still needs evidence, so the auditor gets it from another source.",
+          "id": "aud-external-confirmations.management-refusal-steps.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A refusal does not end the auditor's work on the balance. It adds work, because the auditor now has a question about the balance and another about management.\n\n1. **Ask why, and test the answer.** Hearing a reason is not enough. The auditor looks for evidence that it is valid and reasonable. A real lawsuit with the customer leaves court papers and lawyers' letters. \"They are a sensitive customer\" leaves nothing to check.\n2. **Evaluate the implications.** The refusal is itself information. Management may be protecting a business relationship, or it may be hiding something. The auditor reconsiders the assessed risk of material misstatement, including the risk of fraud, and asks whether other planned procedures need to change.\n3. **Perform alternative procedures.** The balance still needs evidence. For receivables this usually means cash received after year-end, shipping documents, contracts, and correspondence. Evidence from outside the client matters most, since management's own papers are what the refusal has put in question.\n\nAll three apply **even when the reason turns out to be good**. A reasonable refusal explains why there is no confirmation, but it does not supply the missing evidence.\n\nIf the refusal is unreasonable, or the alternatives do not give enough evidence, the auditor communicates with those charged with governance and considers the effect on the opinion.\n\nOn the exam, wrong choices jump straight to one end: withdraw at once, issue a disclaimer, or accept the explanation and move on. The three steps come first.",
           "followups": [
-            "What would count as a reasonable refusal?",
-            "Which alternative procedures work for receivables?",
-            "When does a refusal affect the audit opinion?"
+            "What happens if the alternative procedures succeed?",
+            "Which alternative procedure gives the strongest evidence?",
+            "When does a refusal become a scope limitation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.management-refusal-steps.card-example.v1",
+          "id": "aud-external-confirmations.management-refusal-steps.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. asks its auditor not to contact one customer about a $350,000 balance, because the two are in a lawsuit over the goods.\n\n- **Why:** the auditor reads the court filing and the lawyers' letters. The dispute is real, so the reason is reasonable.\n- **Implications:** a disputed balance may not be collectible in full, so the auditor raises the assessed risk for its valuation.\n- **Alternatives:** the auditor examines the signed contract, the delivery documents, and the correspondence with the customer, and evaluates the allowance.\n\nHad there been no lawsuit on file, the same request would have pointed toward a possible fictitious sale.",
+          "text": "Cub Co. asks Honeycomb & Hollow LLP not to contact one customer about a $350,000 balance, because the two are in a lawsuit over the goods.\n\n1. **Why?** The firm reads the court filing and the lawyers' letters. The dispute is real, and a letter from the auditor could affect it. The reason is valid and reasonable.\n2. **Implications?** A customer that is contesting the bill may not pay it in full. The firm raises the assessed risk for the balance's valuation. It sees no sign of fraud, because the customer clearly exists.\n3. **Alternatives?** The firm examines the signed contract, the carrier's delivery record, and the correspondence, and asks Cub's lawyer about the likely outcome. It then evaluates whether the allowance is large enough.\n\nThe balance is supported except for its collectibility, which the firm tests further.\n\n**Change one fact.** There is no lawsuit on file, and the customer's name appears in no public record. The same three steps now lead somewhere else. The reason is false, the risk of a fictitious sale rises sharply, and the alternative procedures must focus on whether the customer and the $350,000 exist at all.",
           "followups": [
-            "What if the alternative procedures give too little evidence?",
-            "Must those charged with governance hear about this refusal?",
-            "How does a lawsuit affect the receivable's valuation?"
+            "Would the audit committee need to hear about the lawsuit case?",
+            "What would make an address search independent of Cub?",
+            "What if the alternative evidence is too weak?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.management-refusal-steps.card-matters.v1",
+          "id": "aud-external-confirmations.management-refusal-steps.card-matters.v2",
           "preset": "card-matters",
-          "text": "The balance that management does not want confirmed may be the one that is wrong. An auditor who accepts \"they're a sensitive customer\" and moves on has let the client choose which parts of the audit to do.\n\nConsider a fake $350,000 receivable. The refusal is the only moment when the fraud shows itself, and shrugging it off leaves investors relying on a sale that never happened. The three duties keep the door open for honest reasons, since real disputes exist, while making sure that every refusal costs management an explanation and brings the balance extra attention rather than less.",
+          "text": "The balance that management does not want confirmed may be the one that is wrong. An auditor who accepts the first explanation has let the client choose which parts of the audit to do.\n\nSuppose Grizzly Inc. has recorded a $600,000 sale to a company that its sales vice president invented. When the auditor selects the balance, the vice president says, \"Please leave them out. They're about to sign a big contract, and I don't want to bother them.\"\n\n- **If the auditor skips the first duty,** nobody asks to see the contract, which does not exist.\n- **If the second is skipped,** the refusal is not treated as a sign of fraud, and the vice president's other sales get no extra attention.\n- **If the third is skipped,** nobody notices that no cash arrived in January and nothing was shipped.\n\nReceivables and revenue stay overstated by $600,000, and investors rely on a sale that never happened. The refusal was the one moment when the fraud showed itself.\n\nThe duties are not a presumption of guilt. Real disputes and real sensitivities exist, and a manager with an honest reason can support it in an afternoon. What the steps ensure is that a refusal brings the balance more attention, not less.",
           "followups": [
-            "How does the auditor test management's stated reason?",
-            "Does every refusal mean that fraud is likely?",
-            "Can a refusal lead to a disclaimer of opinion?"
+            "How is an unreasonable refusal reported?",
+            "Do issuer audits follow the same steps?",
+            "What does a scope limitation do to the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.management-refusal-steps.card-plain": 1,
-        "aud-external-confirmations.management-refusal-steps.card-example": 1,
-        "aud-external-confirmations.management-refusal-steps.card-matters": 1
+        "aud-external-confirmations.management-refusal-steps.card-example": 2,
+        "aud-external-confirmations.management-refusal-steps.card-matters": 2,
+        "aud-external-confirmations.management-refusal-steps.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "6534a67642a0",
       "answers": [
         {
-          "id": "aud-external-confirmations.unreasonable-refusal.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two separate questions are easy to blend together here. Did management behave reasonably? And did the auditor get enough evidence in the end?\n\nA bad answer to the first goes to the people who oversee management, such as the audit committee, because they should know that the auditor was blocked without a good reason. The audit report depends on the second. If other procedures filled the gap, the auditor knows what was needed, and the opinion can be clean. If they did not, something the auditor needed is missing, and the report has to say so.",
+          "id": "aud-external-confirmations.unreasonable-refusal.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two separate questions are easy to blend here, and each has its own audience.\n\n**Did management behave reasonably?** If not, the auditor tells those charged with governance, such as the audit committee. They oversee management, and they should know that the auditor was kept from an ordinary procedure without a good reason. This holds even when the auditor finds the evidence another way.\n\n**Did the auditor get sufficient appropriate evidence?** The opinion depends on this, not on management's manners. If other procedures supplied the evidence, nothing the auditor needed is missing. There is no scope limitation, and the refusal alone does not change the report.\n\nPut the two together:\n\n| | Alternatives work | Alternatives fail |\n|---|---|---|\n| **Refusal reasonable** | No effect on the opinion | Tell governance; usually a scope limitation |\n| **Refusal unreasonable** | Tell governance; no effect on the opinion by itself | Tell governance; usually a scope limitation |\n\nWhen there is a scope limitation, the result depends on how far it could reach. A possible effect that is material but not pervasive leads to a qualified opinion (\"except for\"). If it could be both material and pervasive, the auditor disclaims.\n\nAn adverse opinion is not on this list. It is for statements the auditor knows to be materially and pervasively wrong. Here the auditor does not know, which is why the choice is between a qualification and a disclaimer.",
           "followups": [
             "What makes a refusal unreasonable?",
-            "When is it a disclaimer rather than a qualified opinion?",
-            "Does a reasonable refusal go to governance too?"
+            "Which alternative procedures might fill the gap?",
+            "Does the refusal change the assessed risk of fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.unreasonable-refusal.card-example.v1",
+          "id": "aud-external-confirmations.unreasonable-refusal.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. will not let its auditor confirm a $700,000 receivable, saying only that the customer \"is very private\". The auditor finds that unreasonable and tells the audit committee.\n\n**Alternatives work.** The customer paid the full $700,000 on January 20, and the carrier's records show delivery in November. The balance is supported, so the refusal alone does not change the opinion.\n\n**Alternatives fail.** Nothing has been paid by March and the shipping file is empty. The auditor lacks evidence for a material balance. That is a scope limitation, leading to a qualified opinion or, if the possible effects are also pervasive, a disclaimer.",
+          "text": "Bear Co. will not let Honeycomb & Hollow LLP confirm a $700,000 receivable, saying only that the customer \"is very private\". Nothing supports the claim, so the firm finds the refusal unreasonable.\n\n**Alternatives work.**\n\n1. The customer paid the full $700,000 on January 20, traced to the bank statement.\n2. The carrier's records show delivery in November.\n3. The balance is supported, so there is no scope limitation. The refusal does not change the opinion.\n4. The firm still tells the audit committee that it was blocked without a good reason.\n\n**Alternatives fail.** Nothing has been paid by March, and the shipping file is empty. The firm tells the audit committee and has no adequate evidence for a material balance. That is a scope limitation. The result is a qualified opinion or, if the possible effects are also pervasive, a disclaimer.\n\n**Change one fact.** In the first case, the customer had paid only $300,000 by the report date. That supports $300,000 and leaves $400,000 open. The firm needs delivery records and other evidence for the remainder. Whether the opinion is affected now depends on how strong that evidence is.",
           "followups": [
-            "What if management later agrees to the confirmation?",
-            "What if the customer had paid only half?",
-            "Why does the January payment settle the question?"
+            "What if Bear later agrees to the confirmation?",
+            "Who are those charged with governance at a small company?",
+            "Why does a January payment support a December balance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.unreasonable-refusal.card-matters.v1",
+          "id": "aud-external-confirmations.unreasonable-refusal.card-matters.v2",
           "preset": "card-matters",
-          "text": "Getting this wrong hurts in both directions. An auditor who qualifies the opinion over a refusal, even though the balance is well supported, tells the company's bank that something is missing when nothing is, and a covenant that calls for a clean opinion could be broken for no reason.\n\nAn auditor who finds other evidence and then stays quiet leaves the audit committee in the dark. Management blocked an ordinary procedure without good cause, and the committee may want to know why before the same managers do it again somewhere the auditor cannot find a way around.",
+          "text": "Mixing up the two questions hurts people in both directions.\n\n**The opinion changed for no reason.** Suppose Polar Inc. refuses to let the auditor confirm a $500,000 balance, but the customer pays it in full in January and the carrier confirms delivery. The auditor, annoyed, issues a qualified opinion anyway. Readers are told that evidence is missing when it is not. Polar's loan agreement requires an unqualified opinion, so the bank may call the loan. The company pays for a problem that its statements do not have.\n\n**The refusal kept quiet.** Now suppose the auditor finds the January payment, issues an unmodified opinion, and says nothing to the audit committee. The opinion is right. But the directors do not know that the finance chief blocked an ordinary procedure without a good reason. Next year the same executive refuses again over a $2,000,000 balance that has no payment behind it, and now there is no way around the refusal.\n\nThe committee is the group that can ask the finance chief for an explanation, or simply order the confirmation to be allowed. It can do that only if it knows.\n\nKeeping the questions separate gets each message to the right people. Lenders and shareholders learn whether the evidence was sufficient, and the directors learn how management behaved.",
           "followups": [
-            "Who are those charged with governance?",
-            "How does a refusal affect the fraud risk assessment?",
-            "What does a scope limitation look like in the report?"
+            "What are the auditor's three duties after a refusal?",
+            "When would a refusal lead to a disclaimer?",
+            "Can a refusal ever be reasonable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.unreasonable-refusal.card-plain": 1,
-        "aud-external-confirmations.unreasonable-refusal.card-example": 1,
-        "aud-external-confirmations.unreasonable-refusal.card-matters": 1
+        "aud-external-confirmations.unreasonable-refusal.card-example": 2,
+        "aud-external-confirmations.unreasonable-refusal.card-matters": 2,
+        "aud-external-confirmations.unreasonable-refusal.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "8b9b449ebca1",
       "answers": [
         {
-          "id": "aud-external-confirmations.oral-response.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A phone call leaves nothing behind. Nobody can show later who was speaking, what exactly was said, or whether the voice belonged to the customer at all. A written reply can be kept, reread, and checked by a reviewer.\n\nSo a caller who says \"yes, we owe that\" has been helpful, but has not sent a confirmation. \"Written\" is broader than ink on paper, though: an email or a reply through a secure platform counts. The auditor who gets a call asks the customer to put the same answer in writing.",
+          "id": "aud-external-confirmations.oral-response.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The definition has three parts, and a phone call fails one of them. An external confirmation is a **direct** response, **written**, from a **third party**. The call may be direct and may come from a third party, but it leaves nothing in writing.\n\n**Why writing matters.** A written reply can be kept, read again, and examined for signs of alteration. A reviewer can see exactly what the customer said. After a call, all that exists is the auditor's own note of what someone said, and nobody can later check who was speaking.\n\n**What counts as written.** More than ink on paper. An email or a response through a secure platform qualifies, as long as the auditor is satisfied that it really came from the confirming party.\n\n**What to do with the call.** It is not ignored. The auditor asks the customer to put the same answer in writing. If that comes, it is the confirmation. If it does not, the request is treated as a nonresponse, and the auditor goes on to alternative procedures. The call may still offer useful leads, such as a payment date to look for.\n\nThe rule cuts both ways. A caller who agrees has not confirmed the balance, and a caller who disputes it has given the auditor something that must be followed up.\n\nOn the exam, wrong choices dress up the call: the auditor knew the caller, wrote a detailed memo, or had a second staff member listen. None of these turns an oral response into a written one.",
           "followups": [
-            "Can an oral reply be used as evidence at all?",
+            "What else makes a response unreliable?",
             "What if the customer refuses to write back?",
-            "Does an email reply count as written?"
+            "Can the auditor also accept a reply passed on by the client?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.oral-response.card-example.v1",
+          "id": "aud-external-confirmations.oral-response.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor sends a positive request for a $64,000 balance. The customer's bookkeeper phones: \"It's correct, we owe $64,000.\"\n\nThe auditor notes the call and asks for a reply in writing. If an email comes back from the customer's verified address stating the $64,000, that is an external confirmation. If nothing comes, the request is a **nonresponse**, even though the caller sounded sure, and the auditor turns to alternative procedures, such as looking for the $64,000 in January's cash receipts.",
+          "text": "Honeycomb & Hollow LLP sends a positive request for a $64,000 balance that a customer owes Grizzly Inc. The customer's bookkeeper phones: \"It's correct, we owe $64,000.\"\n\n1. **Is this a confirmation?** No. It is oral.\n2. **What does the auditor do?** The auditor notes the call and asks the bookkeeper to reply in writing.\n3. **An email arrives** from the customer's own domain, which the auditor has checked against the customer's website, and it states $64,000. This is a direct written response from a third party. The balance is now confirmed.\n\nIf no email had come, the balance would have been a **nonresponse**. The auditor would have sent a second request and then looked for the $64,000 in January's cash receipts.\n\n**Change one fact.** The bookkeeper says on the phone, \"We owe $50,000, not $64,000.\" That is still not a confirmation, but the auditor cannot set it aside. It points to a possible $14,000 difference. The auditor asks for the figure in writing and begins to look into the $14,000, starting with recent payments, returns, and disputed invoices.",
           "followups": [
-            "How would the auditor verify the email address?",
-            "What should the auditor write down about the call?",
-            "Is a second request needed after the phone call?"
+            "How would the auditor resolve the $14,000 difference?",
+            "What if the email came from a free webmail account?",
+            "What if no written reply ever comes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.oral-response.card-matters.v2",
+          "id": "aud-external-confirmations.oral-response.card-matters.v3",
           "preset": "card-matters",
-          "text": "Anyone can pick up a phone. A fraudulent sales manager can have a friend call the auditor as \"accounts payable at the customer\", and there will be no address, signature, or message to examine afterward.\n\nIf the auditor ticks the balance off as confirmed, the file claims stronger evidence than it holds. A reviewer or an inspector cannot retrace it, and if the balance turns out to be fictitious, the auditor cannot show who said otherwise. Treating the call as a prompt to get something in writing costs a day or two and leaves evidence that can be checked.",
+          "text": "Anyone can pick up a phone. The rule keeps a voice from being filed as if it were a document.\n\nSuppose the sales manager of Koala Co. has invented a customer with a $260,000 balance. The auditor's letter goes to an address that the manager controls. The manager worries that a written reply could be traced, so a friend calls instead: \"Accounts payable here. Yes, we owe Koala $260,000.\"\n\n- **If the auditor accepts the call,** the file says \"confirmed by phone\". Receivables and revenue stay overstated by $260,000, and a lender counts the balance as security for its loan.\n- **If the auditor asks for it in writing,** the friend has to produce an email address, a letterhead, or a login. Each can be checked against an independent source, and each is a chance for the story to fall apart. If nothing arrives, the auditor looks for a January payment and finds none.\n\nAn honest customer loses only a few minutes by writing the answer down.\n\nThe distinction also protects the auditor. If the balance is questioned two years later, \"someone called\" leaves nothing to examine. A written reply shows who answered, what they said, and why it was reasonable to rely on it.",
           "followups": [
-            "What makes a written response reliable?",
-            "Could the caller be someone inside the client?",
-            "Which alternative procedures come after a nonresponse?"
+            "What are the alternative procedures for a nonresponse?",
+            "How does the auditor verify who sent a reply?",
+            "Why is a direct reply better than one sent through the client?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-external-confirmations.oral-response.card-plain": 1,
-        "aud-external-confirmations.oral-response.card-example": 1,
-        "aud-external-confirmations.oral-response.card-matters": 2
+        "aud-external-confirmations.oral-response.card-example": 2,
+        "aud-external-confirmations.oral-response.card-matters": 3,
+        "aud-external-confirmations.oral-response.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "f124ecc43b2d",
       "answers": [
         {
-          "id": "aud-external-confirmations.disclaimers-in-responses.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Banks attach legal wording to nearly everything. The useful question is what the wording is about.\n\n\"We accept no liability for this information\" is about lawsuits. The bank is protecting itself, not hinting that the number is wrong, much as a museum's \"enter at your own risk\" sign does not mean the floor is broken.\n\n\"This may not include all accounts\" is about the answer itself. The bank is saying there could be another account or loan it did not look for. That leaves a hole in the evidence, and the auditor has to fill it.",
+          "id": "aud-external-confirmations.disclaimers-in-responses.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What matters is what the wording is about: the bank's legal position, or the information itself.\n\n**Wording about liability.** \"Provided as a courtesy, without warranty or liability\" and \"provided solely for use in your audit\" protect the bank if someone sues. They do not say that the number may be wrong. Most bank replies carry language like this, and the auditor can ordinarily rely on them.\n\n**Wording about the information.** \"May not include all accounts\", \"not guaranteed to be accurate or current\", and \"the recipient may not rely on this information\" are different. The first two say that the answer may be incomplete, out of date, or wrong. The third tells the auditor not to use it. Each weakens the evidence, whatever figure appears above it.\n\nWhen the wording raises doubt, the auditor can:\n\n- ask the bank to clarify the statement or remove it; or\n- perform other procedures to get the evidence that the reply was meant to give.\n\nIf the auditor concludes that the reply is not reliable, that affects more than the one balance. The auditor also evaluates the effect on the assessed risks, including fraud, and on other procedures.\n\nNotice which assertion is at stake. A bank that \"may not include all accounts\" has not cast doubt on the balance it listed. The doubt is about **completeness**: a second account, or a loan, may be missing.\n\nOn the exam, do not reject a reply just because it has a disclaimer. Read what it says.",
           "followups": [
-            "What other wording casts doubt on a response?",
-            "What if the bank refuses to remove the wording?",
-            "Is \"provided solely for your audit\" a problem?"
+            "How can the auditor look for a missing loan?",
+            "What if the bank refuses to change the wording?",
+            "What else makes a reply unreliable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.disclaimers-in-responses.card-example.v1",
+          "id": "aud-external-confirmations.disclaimers-in-responses.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has two banks. The first confirms a $1,500,000 loan and adds, \"Furnished as a courtesy; the bank assumes no responsibility.\" The auditor relies on the reply.\n\nThe second confirms a $240,000 deposit and adds, \"Our search covered one branch only and other accounts may exist.\" The $240,000 may be right, but the reply cannot show that Kodiak has no other loans there. The auditor asks the bank for a full search. Meanwhile, the auditor reads Kodiak's board minutes for approved borrowings and checks interest payments against the known loans.",
+          "text": "Kodiak Co. has two banks, and both reply to Honeycomb & Hollow LLP.\n\n**First bank:** confirms a $1,500,000 loan and adds, \"Furnished as a courtesy; the bank assumes no responsibility.\"\n\n1. What is the wording about? The bank's liability.\n2. Does it question the $1,500,000? No.\n3. The firm relies on the reply.\n\n**Second bank:** confirms a $240,000 deposit and adds, \"Our search covered one branch only, and other accounts may exist.\"\n\n1. What is the wording about? The search itself.\n2. What does it question? Not the $240,000, but whether that is everything.\n3. The firm asks the bank for a full search. It also reads Kodiak's board minutes for approved borrowings and compares interest paid with the known loans.\n\n**Change one fact.** The second bank replies again: \"All branches searched. One further item: a $400,000 term loan dated September.\" The disclaimer was a real warning. Kodiak's records do not show the loan, so liabilities are understated by $400,000, and the firm now asks why nobody mentioned it.",
           "followups": [
-            "Which assertion is at risk in the second reply?",
-            "Why look at interest payments?",
-            "What if an unrecorded loan turns up?"
+            "Which assertion was at risk in the second reply?",
+            "What does the unrecorded loan suggest about fraud risk?",
+            "Would \"provided solely for your audit\" be a problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.disclaimers-in-responses.card-matters.v1",
+          "id": "aud-external-confirmations.disclaimers-in-responses.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reading both kinds of wording the same way causes trouble either way. An auditor who rejects every reply with a liability disclaimer throws away good evidence and bills the client for needless extra work, since most bank replies carry one.\n\nAn auditor who waves through \"may not include all accounts\" can miss an unrecorded loan. The balance sheet then understates debt, and the next lender extends credit to a company that already owes more than anyone can see. The bank warned the auditor in writing, so the auditor would have a hard time explaining why nobody followed up.",
+          "text": "Reading both kinds of wording the same way causes trouble in both directions.\n\n**Rejecting everything.** An auditor who refuses any reply with a liability disclaimer throws away good evidence. Since most banks use such language, the auditor would end up doing extra work on nearly every balance, and the client would pay for it, with nothing learned.\n\n**Accepting everything.** This is the more dangerous mistake. Suppose Panda Industries' bank confirms a $900,000 deposit and adds that its response \"may not include all accounts or obligations\". The auditor sees that $900,000 matches the ledger, ticks it off, and does not follow up. In fact Panda also has a $3,000,000 loan at another branch, and management has kept it off the books.\n\n- Liabilities are understated by $3,000,000.\n- Panda's debt ratio looks healthy, so a second lender advances $2,000,000 without knowing about the first loan.\n- When Panda cannot pay, the second lender finds itself competing with a creditor that nobody had disclosed.\n\nThe bank had warned the auditor in writing. A matching balance answered one question, whether the deposit exists. The disclaimer raised another, whether anything was missing, and no one asked it.",
           "followups": [
-            "How can an auditor find unrecorded loans?",
-            "Does restrictive language ever suggest fraud?",
-            "What happens if a response is judged unreliable?"
+            "What other phrases cast doubt on a reply?",
+            "What procedures help to find unrecorded debt?",
+            "What does a bank confirmation usually cover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.disclaimers-in-responses.card-plain": 1,
-        "aud-external-confirmations.disclaimers-in-responses.card-example": 1,
-        "aud-external-confirmations.disclaimers-in-responses.card-matters": 1
+        "aud-external-confirmations.disclaimers-in-responses.card-example": 2,
+        "aud-external-confirmations.disclaimers-in-responses.card-matters": 2,
+        "aud-external-confirmations.disclaimers-in-responses.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "bcc166b40745",
       "answers": [
         {
-          "id": "aud-external-confirmations.suspicious-response.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You text a friend about a debt and get \"all settled, thanks\" from a number you do not recognize. You would call your friend on the number you already have before believing it.\n\nAn auditor does just that with a reply from a strange email address. The words may be fine, but the auditor does not yet know who wrote them. So the auditor finds the customer's contact details independently, calls or writes, and asks, \"Did you send this?\" The number on the suspicious message itself is no help, since whoever sent it also chose that number.",
+          "id": "aud-external-confirmations.suspicious-response.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Before weighing what a reply says, the auditor asks whether it is genuine. Did it really come from the confirming party, and did it reach the auditor without passing through the client? An unexpected address leaves the first question open.\n\n**Why direct contact is the right step.** Only the real customer can say whether it sent the reply. The auditor uses contact details from an independent source, such as the customer's website. The phone number or address on the suspicious message is no help, because whoever wrote the message chose those too. So is a number supplied by the client.\n\n**Signs that call for the same step:**\n\n- **An unexpected source,** such as a personal email account or a different company's domain.\n- **A reply routed through the client,** which gave someone there a chance to read or change it.\n- **Signs of alteration,** such as a changed figure or mismatched type.\n\n**What follows.** If the customer verifies the reply, the auditor can use it. If it cannot be verified, the auditor treats it as unreliable, turns to other evidence, and reconsiders the risk of fraud.\n\nThe oddity is a warning, not proof. Staff do use personal accounts, and systems do fail. So the answer is neither to reject the reply at once nor to accept it because the amount agrees.\n\nA tempting wrong choice is to ask the client whether the reply looks right. The client is the party that the confirmation was meant to go around.",
           "followups": [
             "What if the customer says it never replied?",
-            "What signs suggest that a reply was altered?",
-            "Why is a reply routed through the client suspect?"
+            "What counts as an independent source for contact details?",
+            "Is a phoned verification itself a confirmation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.suspicious-response.card-example.v1",
+          "id": "aud-external-confirmations.suspicious-response.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' auditor sends a request to a customer whose staff use addresses at the company's own domain. The agreement for $275,000 comes back from a free webmail account.\n\nThe auditor finds the customer's main number on its website, calls, and asks for the controller. If the controller says, \"Yes, our system was down, so I used my own account,\" and resends the reply from the company's address, the evidence is good.\n\nIf the controller has never heard of the request, the reply is a forgery. The auditor treats the $275,000 as a likely fictitious balance and expands the fraud procedures.",
+          "text": "Honeycomb & Hollow LLP sends a request to a Panda Industries customer for a $275,000 balance. The customer's staff use addresses at the company's own domain, but the agreement comes back from a free webmail account.\n\n1. **Notice.** The amount matches, but the source does not. The auditor does not count it yet.\n2. **Find independent contact details.** The auditor takes the main number from the customer's website, not from the email or from Panda.\n3. **Ask.** The auditor speaks to the customer's controller: \"Did you send this?\"\n4. **Resolve.** The controller says, \"Yes, our system was down that day,\" and resends the reply from the company's address. The $275,000 is now supported by a written reply from a verified source.\n\n**Change one fact.** The controller says, \"We never received a request, and we owe Panda nothing.\" The reply is a forgery. The $275,000 is probably fictitious, and someone knew enough about the audit to answer the letter. The auditor expands the fraud procedures and looks again at the other replies, starting with those from similar accounts.",
           "followups": [
-            "Who could have sent the forged reply?",
-            "What other balances should the auditor then recheck?",
-            "Should the auditor tell management about the forgery?"
+            "Who could have known about the request?",
+            "How should the auditor treat Panda's other receivables now?",
+            "Would an electronic platform have prevented this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.suspicious-response.card-matters.v1",
+          "id": "aud-external-confirmations.suspicious-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who has invented a customer also has to invent the customer's reply, and a free email account takes two minutes to set up. An odd address is often the only trace that leaves.\n\nThe auditor who files the reply because the amount agrees hands the fraud its best cover: a \"confirmed\" balance in the audit file. Lenders and investors then rely on receivables that no one will ever pay. One phone call to a number the auditor looked up independently would have exposed it, which is why skipping that call is so hard to defend later.",
+          "text": "Someone who invents a customer also has to invent the customer's reply. A free email account takes two minutes to set up, and the odd address may be the only trace that it leaves.\n\nSuppose a regional manager at Polar Inc. has booked $850,000 of sales to a business that does not exist. The confirmation request goes to a rented mailbox, and an agreement arrives from a webmail address with the company's name in it.\n\n- **The auditor files the reply** because the $850,000 agrees with the ledger. The fraud now has a \"confirmed\" balance to hide behind, and the auditor has no reason to look for shipping records or cash receipts.\n- **Receivables and revenue are overstated by $850,000.** The manager collects a bonus on the sales.\n- **A lender** advances money against the receivables. When it later tries to collect them, there is nobody to collect from.\n\nA search for the customer would have found no website and no listing. That failure to find anyone to call is itself the answer.\n\nThe step costs a few minutes and depends only on noticing that something is off. That makes it hard to defend skipping it. The auditor cannot say that there was no warning, because the warning is printed at the top of the reply.",
           "followups": [
-            "How does the auditor find independent contact details?",
-            "Do electronic platforms prevent forged replies?",
-            "What else makes a confirmation response unreliable?"
+            "What does a request returned undelivered suggest?",
+            "Why must replies come directly to the auditor?",
+            "What alternative evidence could test the $850,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.suspicious-response.card-plain": 1,
-        "aud-external-confirmations.suspicious-response.card-example": 1,
-        "aud-external-confirmations.suspicious-response.card-matters": 1
+        "aud-external-confirmations.suspicious-response.card-example": 2,
+        "aud-external-confirmations.suspicious-response.card-matters": 2,
+        "aud-external-confirmations.suspicious-response.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "1285440479a2",
       "answers": [
         {
-          "id": "aud-external-confirmations.payment-in-transit-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both sides can be right on the same day. On December 31, the customer had already mailed its $30,000 check and lowered what it owes to $50,000. Bear's mailroom had not seen the check, so Bear still showed $80,000. The money was simply in the mail.\n\nThat is a story, though, until someone checks it. If the check really was on its way, $30,000 should show up in the first days of January. The auditor looks for it there. Finding it, on time and for the right amount, explains the whole difference, and nothing in the records needs correcting.",
+          "id": "aud-external-confirmations.payment-in-transit-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both sides can be right on the same day. On December 31 the customer had already mailed its $30,000 check and lowered its own balance to $50,000. Bear Co. had not received the check, so its records still showed $80,000. The difference, $80,000 - $50,000 = $30,000, was in the mail.\n\nIf that is what happened, **$80,000 is the correct year-end balance**. Bear could not record cash that it did not have. No adjustment is needed.\n\nBut the customer's explanation is a claim, so the auditor checks two things.\n\n- **Did the $30,000 arrive in early January?** The cash receipts records and the bank statement should show it, from that customer and in that amount. A check mailed December 30 should not take weeks.\n- **Is the cutoff correct?** The receipt must really belong to January. If Bear had the check in hand by December 31 and recorded it late, receivables are overstated and cash is understated.\n\nThe other kinds of exceptions are resolved differently. A dispute needs a look at who is right. A misstatement needs an adjustment and a question about its cause. An error by the customer is cleared up with the customer.\n\nAn exam question may offer \"propose a $30,000 adjustment\" as a wrong answer, because it treats any difference as an error. \"Accept the explanation, since the customer confirmed it\" is just as wrong. The timing has to be verified first.",
           "followups": [
-            "What if the check arrived in late January?",
-            "Is an adjustment ever needed for a timing difference?",
-            "What other timing differences are common?"
+            "What if the check never shows up?",
+            "What other timing differences are common?",
+            "How would a disputed invoice be handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.payment-in-transit-exception.card-example.v2",
+          "id": "aud-external-confirmations.payment-in-transit-exception.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. shows $46,000 due, but the customer confirms $37,000 and says it mailed a $9,000 check on December 28.\n\nA receipt on January 3 makes this a timing difference, and $46,000 is correct at year-end. A receipt dated December 30 means Grizzly recorded it late, so receivables drop by $9,000. No receipt at all means the auditor keeps investigating, including possible theft.",
+          "text": "Grizzly Inc.'s records show $46,000 due from a customer. The customer confirms $37,000 and says that it mailed a check for the $9,000 difference on December 28.\n\nHoneycomb & Hollow LLP looks for the $9,000:\n\n1. **Check the arithmetic.** $46,000 - $37,000 = $9,000, which matches the claim.\n2. **Trace the receipt.** The cash receipts records and the bank statement show $9,000 from this customer on January 3.\n3. **Check the cutoff.** Grizzly's mail log also shows that the check arrived on January 3.\n4. **Conclude.** This is a timing difference. The $46,000 is correct at year-end, and nothing needs adjusting.\n\n**Change one fact.** The mail log shows that the check arrived on December 30, but Grizzly recorded it on January 3. Now it is a cutoff error. At year-end, receivables are overstated by $9,000 and cash is understated by $9,000, so an adjustment is needed. If one check was held over, others may have been too, and the firm tests more receipts from the last days of December.",
           "followups": [
-            "What if the check arrived for a smaller amount?",
-            "Where does cash stand in the cutoff error?",
-            "Why does the auditor look at cutoff as well?"
+            "What if no $9,000 receipt appears at all?",
+            "Does the cutoff error affect total assets?",
+            "What if the check arrived for a smaller amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.payment-in-transit-exception.card-matters.v1",
+          "id": "aud-external-confirmations.payment-in-transit-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"The check is in the mail\" is also what a thief would want the auditor to believe. An employee who pockets one customer's payment and covers it with the next customer's leaves the same pattern: the customer says it paid, and the books say it has not.\n\nIf the auditor accepts the explanation without finding the $30,000 in January, that theft goes on. If the auditor instead treats every difference as an error, the client is asked to write down receivables that are perfectly good. Tracing the receipt takes minutes and separates the two cases.",
+          "text": "\"The check is in the mail\" is true most of the time. It is also what a thief would want the auditor to believe, so the short test that tells the two apart matters.\n\n**If nobody checks.** Suppose a clerk at Kodiak Co. stole the $30,000 check when it arrived on December 20. The customer confirms $50,000, and the books show $80,000. The auditor writes \"payment in transit\" and moves on. The theft stays hidden, and receivables are overstated by $30,000 that the customer has already paid. The clerk can cover the gap with the next customer's payment and carry on. Kodiak's owners bear the loss.\n\n**If every difference is treated as an error.** Suppose the check really did arrive on January 3, and the auditor insists on a $30,000 write-down. Receivables were correct at $80,000 and are now understated. If the entry goes against revenue, income is wrong as well, all because of the post office.\n\nTracing the receipt takes minutes and separates the two cases. A $30,000 deposit from this customer in the first days of January supports the timing story. A missing deposit, or one that came from someone else's check, does not.",
           "followups": [
             "What is lapping of receivables?",
-            "How do dates reveal a stolen payment?",
-            "What other kinds of exceptions are there?"
+            "What makes subsequent cash receipts strong evidence?",
+            "When does an exception point to a fictitious sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.payment-in-transit-exception.card-plain": 1,
-        "aud-external-confirmations.payment-in-transit-exception.card-example": 2,
-        "aud-external-confirmations.payment-in-transit-exception.card-matters": 1
+        "aud-external-confirmations.payment-in-transit-exception.card-example": 3,
+        "aud-external-confirmations.payment-in-transit-exception.card-matters": 2,
+        "aud-external-confirmations.payment-in-transit-exception.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "de2c0981013d",
       "answers": [
         {
-          "id": "aud-external-confirmations.unrecorded-return-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The customer says, \"We sent some of it back.\" Bear's sales records say it did not happen. Someone has to break the tie, and Bear's own loading dock does: its receiving log shows the goods came in during November.\n\nSo the customer was right, and Bear forgot to do the paperwork. It has been asking for money for goods it already has back in its warehouse. The amount customers owe is too high by the value of the returned goods, and the books have to come down to match.",
+          "id": "aud-external-confirmations.unrecorded-return-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The exception began as a disagreement. The customer says that it returned $15,000 of goods, and Bear's receivables records show no return. The difference, $40,000 - $25,000 = $15,000, matches the claim, but a matching amount does not show who is right.\n\n**What settles it.** Bear's own receiving records show that the goods arrived in November. The evidence supports the customer, so the recorded balance is wrong and the exception is a **misstatement**. Receivables come down by $15,000 to $25,000.\n\n**What else is affected.** The other side of the entry reduces net sales, usually through sales returns. If the goods can be resold, inventory goes up and cost of goods sold comes down by their cost. If they came back damaged, they may be worth little.\n\n**What the auditor asks next.** Why was it not recorded? A receiving report should have led to a credit memo. If that link failed once, it may have failed for other returns, so the auditor considers the cause and whether to test more.\n\nCompare this with a payment in transit. There, both sets of records were right for their dates, and nothing was adjusted. Here, the return had reached Bear before year-end, so Bear's records were wrong on December 31.\n\nThe exam's wrong choices may act too early. One adjusts because the customer said so. Another rejects the claim because the ledger disagrees. The receiving records come first, and the adjustment follows the evidence.",
           "followups": [
-            "What entry corrects the receivable?",
-            "Does inventory need adjusting too?",
-            "What if the receiving log had shown nothing?"
+            "What if the receiving records had shown nothing?",
+            "What entry would correct the receivable?",
+            "What other kinds of exceptions are there?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.unrecorded-return-exception.card-example.v1",
+          "id": "aud-external-confirmations.unrecorded-return-exception.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s records show $62,000 due from a retailer. The retailer confirms $54,000 and says it sent back $8,000 of damaged heaters on December 10.\n\nThe $62,000 - $54,000 = $8,000 gap matches the claim, but a claim is not evidence yet. The auditor pulls Polar's receiving log and finds the heaters checked in on December 13, with no credit memo ever issued. The records settle it in the retailer's favor, and the auditor proposes reducing receivables by **$8,000**.\n\nHad the log shown nothing, the auditor would not have written off the $8,000 or dismissed the retailer. The next step would be the carrier's tracking and the correspondence between the two companies.",
+          "text": "Polar Inc.'s records show $62,000 due from a retailer. The retailer confirms $54,000 and says that it sent back $8,000 of damaged heaters on December 10.\n\n1. **Compare.** $62,000 - $54,000 = $8,000, which matches the claim.\n2. **Look for evidence.** Honeycomb & Hollow LLP pulls Polar's receiving log. The heaters were checked in on December 13.\n3. **Look for the accounting.** No credit memo was ever issued.\n4. **Conclude.** The return reached Polar before year-end and was not recorded, so the firm proposes this adjustment:\n\n```journal\nDr. Sales returns and allowances[cr] 8,000\nCr. Accounts receivable[a] 8,000\n```\n\nBecause the heaters are damaged, the firm also asks what they are now worth in inventory.\n\n**Change one fact.** The receiving log shows nothing. The firm does not write off the $8,000, and does not dismiss the retailer either. It asks for the carrier's tracking record and reads the correspondence between the two companies. If the goods were lost on the way back, the answer may turn on who bore the risk during the return.",
           "followups": [
-            "What does a credit memo do?",
-            "Should the auditor test other December returns?",
-            "What if the heaters had arrived in January?"
+            "Should the firm test other December returns?",
+            "What if the heaters had arrived on January 4?",
+            "What does a credit memo do?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.unrecorded-return-exception.card-matters.v1",
+          "id": "aud-external-confirmations.unrecorded-return-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "An unrecorded return inflates two numbers at once: Bear's balance sheet shows $15,000 that no customer will pay, and its income statement keeps a sale that was undone. A lender who advances money against receivables is lending on nothing for that part.\n\nThe bigger worry is what the one return says about the rest. If goods can come back to the dock without anyone telling accounting, other returns may be missing too, and the total could be far more than $15,000. An auditor who books the adjustment and never asks how it happened may fix one customer and miss the pattern.",
+          "text": "An unrecorded return inflates two numbers at once. The balance sheet shows money that no customer will pay, and the income statement keeps a sale that was undone.\n\nFor Bear, the one return overstates receivables and net sales by $15,000. That may be too small to matter by itself. The real worry is what it says about the rest. Suppose the auditor books the $15,000 and never asks why it happened. In fact, the warehouse stopped sending return slips to accounting in September, when a clerk left.\n\n- Forty other returns are missing, for a total of $380,000.\n- Receivables and net sales are overstated by that amount as well.\n- Bear's bank lends against receivables, so it is advancing money on goods that are already back in Bear's own warehouse.\n\nA single question, \"How did this one get missed?\", would have led to the broken step and to the other forty.\n\nThere is also a less innocent possibility. Holding back credit memos until after year-end is an easy way to keep sales high, since the slips look merely late. A customer's reply is one of the few places where it shows. That is why the auditor follows each exception to its cause, not only to its amount.",
           "followups": [
-            "Which control should have caught the return?",
-            "How would the auditor look for other unrecorded returns?",
-            "Could leaving out returns be deliberate?"
+            "How could the auditor search for other unrecorded returns?",
+            "When would the same pattern suggest fraud?",
+            "How does a timing difference differ from this case?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.unrecorded-return-exception.card-plain": 1,
-        "aud-external-confirmations.unrecorded-return-exception.card-example": 1,
-        "aud-external-confirmations.unrecorded-return-exception.card-matters": 1
+        "aud-external-confirmations.unrecorded-return-exception.card-example": 2,
+        "aud-external-confirmations.unrecorded-return-exception.card-matters": 2,
+        "aud-external-confirmations.unrecorded-return-exception.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "c7323731ae4f",
       "answers": [
         {
-          "id": "aud-external-confirmations.incomplete-response.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The customer answered part of the question. Ask someone whether they borrowed your ladder, drill, and saw, and they reply, \"Yes, I have the drill.\" You have learned about the drill. You have learned nothing about the ladder or the saw, and the silence might mean something.\n\nThe auditor treats the reply the same way: the invoices the customer confirmed are supported, and the ones it skipped are still open. The auditor asks again about those and also looks for other evidence, such as whether the customer has since paid them.",
+          "id": "aud-external-confirmations.incomplete-response.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partial reply is good evidence for what it covers and no evidence for the rest. The auditor splits the balance and treats each part on its own terms.\n\n**The confirmed invoices.** These have a direct written response from the customer. If it is genuine, that part is done.\n\n**The skipped invoices.** The customer has said nothing about them, and silence on a positive request is not agreement. The reason may be harmless: the customer could not find them, or a different department handles them. It may also be the point. The customer may not have received the goods, may dispute the price, or may never have placed the order.\n\nSo the auditor does two things:\n\n1. **Goes back to the customer** and asks about the open items by number.\n2. **Performs alternative procedures** on the unconfirmed part: cash received after year-end that names those invoices, shipping documents, and customer orders.\n\nThis matters most when a request lists individual invoices, as it may for customers that use voucher systems. Such a reply is easy to check line by line, and just as easy to file without noticing what it left out.\n\nOn the exam, two shortcuts are wrong. One counts the whole balance as confirmed because a signed reply came back. The other throws out the reply altogether and treats all of the invoices as a nonresponse. The confirmed part keeps its value, and only the gap needs more work.",
           "followups": [
-            "Why might a customer skip some invoices?",
-            "Is a partial reply treated as a nonresponse?",
-            "What if the customer disputes the skipped invoices?"
+            "Why might an auditor list invoices instead of a balance?",
+            "What if the customer never answers about the skipped items?",
+            "Which alternative procedure is the strongest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.incomplete-response.card-example.v1",
+          "id": "aud-external-confirmations.incomplete-response.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s auditor asks a customer to confirm five invoices totaling $90,000. The reply confirms three, totaling $65,000, and says nothing about the other two, which add up to $25,000.\n\nThe auditor counts the $65,000 as confirmed and asks the customer about the $25,000. At the same time, the auditor checks January receipts and finds $10,000 paid on one of the two invoices. The last, for $15,000, is unpaid, so the auditor examines its order and shipping documents.\n\nThere the reason appears: the goods left Polar's dock on January 4. The $15,000 sale belonged in the next year.",
+          "text": "Honeycomb & Hollow LLP asks a Polar Inc. customer to confirm five invoices totaling $90,000. The reply confirms three, totaling $65,000, and says nothing about the other two.\n\n1. **Split the balance.** $65,000 is confirmed. $90,000 - $65,000 = $25,000 is still open.\n2. **Follow up.** The auditor writes to the customer again and names the two missing invoices.\n3. **Test the first open invoice, $10,000.** A January receipt from the customer names it, and the goods were shipped in November. It is supported.\n4. **Test the second, $15,000.** It is unpaid. The shipping documents show that the goods left Polar on January 4.\n\nThe customer left out the last invoice because it had not received the goods by year-end. The $15,000 sale belongs to the next year, so receivables and revenue are overstated by $15,000.\n\n**Change one fact.** The shipping documents show that the goods left on December 12, shipped under terms that passed title at Polar's dock. The $15,000 is then a valid year-end receivable, and the customer's silence was only an oversight. The gap still had to be checked before anyone could know.",
           "followups": [
-            "What adjustment would Polar need?",
-            "Does this mean other late sales need testing?",
-            "How long should the auditor wait for a reply?"
+            "Should the auditor test other late December sales?",
+            "What correction would the January 4 shipment need?",
+            "What if the customer had disputed the $15,000 invoice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.incomplete-response.card-matters.v1",
+          "id": "aud-external-confirmations.incomplete-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "A signed reply in the file is easy to count as done, and what the customer left out is the very part worth reading. People confirm what they recognize. An invoice for goods that never arrived, or a sale booked too early, is just what they would pass over without a comment.\n\nAn auditor who marks the whole balance as confirmed loses that hint, and the overstated sale stays in revenue for investors to read. Keeping score invoice by invoice makes the gap visible and shows which few items still need work.",
+          "text": "A signed reply looks finished, so it is easy to file without reading what is missing. Yet people confirm what they recognize. An invoice for goods that never came, or a sale booked too early, is just what a customer would pass over without comment.\n\nSuppose Grizzly Inc. asks for confirmation of eight invoices from one customer, $480,000 in all. The reply lists six and agrees with them, for $310,000. A staff auditor sees the signature and marks the full $480,000 as confirmed.\n\n- The two missing invoices, $170,000 together, were entered on December 31 by a sales manager who was short of a target. The customer never ordered the goods.\n- Receivables and revenue are overstated by $170,000, and the audit file says that the customer agreed.\n- A lender that relies on the report treats the $170,000 as money on its way.\n\nThe customer had in effect told the auditor which two invoices were wrong, by leaving them out.\n\nKeeping score invoice by invoice makes such gaps visible. It also saves effort, because the auditor can point the follow-up work at $170,000 instead of testing all $480,000 again. The habit costs almost nothing, and it turns an unfinished answer into a lead.",
           "followups": [
-            "Which alternative procedures give the strongest evidence?",
-            "How should the auditor document a partial reply?",
-            "When is it better to confirm invoices than balances?"
+            "What evidence would expose the two false invoices?",
+            "Is a partial reply ever good enough by itself?",
+            "How does an exception differ from an incomplete response?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.incomplete-response.card-plain": 1,
-        "aud-external-confirmations.incomplete-response.card-example": 1,
-        "aud-external-confirmations.incomplete-response.card-matters": 1
+        "aud-external-confirmations.incomplete-response.card-example": 2,
+        "aud-external-confirmations.incomplete-response.card-matters": 2,
+        "aud-external-confirmations.incomplete-response.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "ff3347003116",
       "answers": [
         {
-          "id": "aud-external-confirmations.nonresponse-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "No answer is not a \"yes\" when the request asked for a reply. The auditor tries again first, since the letter may have been lost or buried on a desk.\n\nIf the customer stays quiet, the auditor looks at what the customer did instead of what it says. The most telling thing is a payment. People do not usually pay bills they do not owe, so money that arrives in January for a December invoice shows that the debt was real. If no payment has come yet, papers showing that goods were ordered and shipped are the next best evidence.",
+          "id": "aud-external-confirmations.nonresponse-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A positive request asks for an answer in every case, so silence means that the evidence is missing. It does not mean yes, and it does not mean that the balance is wrong. The auditor works through two stages.\n\n**First, try again.** Letters get lost and busy people forget. A second request, and perhaps a call to prompt a written reply, often brings an answer.\n\n**Then, alternative procedures.** The auditor looks for other evidence that the customer owed the money at year-end.\n\n- **Subsequent cash receipts** are the strongest, because they come from outside. People seldom pay bills that they do not owe. The auditor matches the payment to the year-end invoices, since a January payment could be for a January sale.\n- **Shipping documents, invoices, and orders** show that a sale took place. A carrier's receipt or a customer's signed order is worth more than an invoice that the client printed itself.\n- **Correspondence** with the customer may show that it accepted the goods or complained about them.\n\n**One exception matters.** Sometimes the auditor has decided that a response to the request is **necessary** to obtain sufficient evidence, for instance to confirm the terms of a large and unusual sale. Then alternative procedures will not do, and the auditor has to consider the effect on the audit and the opinion.\n\nOn the exam, \"treat the balance as confirmed\" and \"propose writing it off\" are both wrong. Neither one gathers any evidence.",
           "followups": [
-            "Why are subsequent receipts stronger than shipping documents?",
-            "When are alternative procedures not good enough?",
-            "Is a nonresponse ever counted as a misstatement?"
+            "Why might the auditor decide that a response is necessary?",
+            "What if the request comes back undelivered?",
+            "How does silence on a negative request differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.nonresponse-procedures.card-example.v1",
+          "id": "aud-external-confirmations.nonresponse-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s auditor sends 40 positive requests. Thirty-three customers reply, and a second request brings in four more, which leaves three.\n\n- **Customer A, $52,000:** paid in full on January 15. The auditor traces the payment to the bank statement and to the December invoices.\n- **Customer B, $18,000:** unpaid, but there is a signed purchase order and a carrier's delivery receipt dated December 9.\n- **Customer C, $31,000:** unpaid, with only an invoice that Koala printed itself.\n\nA and B are supported. C is not, so the auditor keeps digging, because an invoice alone shows only that Koala says a sale took place.",
+          "text": "Honeycomb & Hollow LLP sends 40 positive requests to Koala Co.'s customers. Thirty-three reply. A second request brings in four more, which leaves 40 - 33 - 4 = 3.\n\n1. **Customer A, $52,000.** It paid in full on January 15. The auditor traces the payment to the bank statement and to three December invoices. Supported.\n2. **Customer B, $18,000.** Unpaid, but there is a signed purchase order and a carrier's delivery receipt dated December 9. Supported as a real sale, though the auditor still considers whether it will be collected.\n3. **Customer C, $31,000.** Unpaid, with only an invoice that Koala printed itself. **Not supported.** That invoice shows only that Koala says a sale took place, so the auditor keeps looking for something from outside.\n\n**Change one fact.** Customer A's payment advice names January invoices, not December ones. The $52,000 receipt no longer says anything about the year-end balance. A joins C as unsupported until the auditor finds shipping records or a later payment for the December invoices. The money was real, but it answered a different question.",
           "followups": [
             "What would the auditor do next about Customer C?",
-            "Could a payment in January be for a January sale?",
-            "How does this change if the request goes undelivered?"
+            "How does the auditor test whether B's balance is collectible?",
+            "What if the customers' letters had been returned undelivered?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.nonresponse-procedures.card-matters.v1",
+          "id": "aud-external-confirmations.nonresponse-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Nonresponses are not random. A customer who disputes a bill, has gone out of business, or never existed is less likely to write back than a happy one, so the silent group may hold more than its share of the problems.\n\nAn auditor who counts the replies, sees 90% agreement, and ignores the rest is leaving out the riskiest slice. If those receivables are uncollectible or fake, income is overstated, and shareholders find out when the write-off comes. Follow-up work turns silence into evidence, one way or the other, before the report is signed.",
+          "text": "Nonresponses are not random. A customer that disputes a bill, has gone out of business, or never existed is less likely to write back than a satisfied one. The silent group may hold far more than its share of the problems.\n\nSuppose Panda Industries has $5,000,000 of receivables. The auditor sends requests covering $4,000,000 and hears back on $3,600,000, all in agreement. \"Ninety percent, very good,\" says the senior, and closes the work.\n\n- The missing $400,000 belongs to five customers. Two closed their doors in the fall and owe $250,000. Another has refused to pay $90,000 for faulty goods.\n- Receivables should have been reduced by most of that $340,000, so assets and income are overstated.\n- A supplier that ships to Panda on credit, on the strength of its audited profit, does not learn of the bad debts until Panda pays late.\n\nNothing in the 90% was wrong. The mistake was to let the good answers speak for the ones that never came.\n\nFollow-up work turns each silence into evidence, one way or the other. A January payment clears the balance. The absence of any payment by March, together with a returned letter, points to a write-down before the report is signed instead of after.",
           "followups": [
-            "What if the response itself was necessary evidence?",
-            "Do nonresponses affect other customers' balances?",
-            "How many follow-up requests are reasonable?"
+            "What makes subsequent cash receipts the strongest alternative?",
+            "When are alternative procedures not good enough?",
+            "What does a partial reply require?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.nonresponse-procedures.card-plain": 1,
-        "aud-external-confirmations.nonresponse-procedures.card-example": 1,
-        "aud-external-confirmations.nonresponse-procedures.card-matters": 1
+        "aud-external-confirmations.nonresponse-procedures.card-example": 2,
+        "aud-external-confirmations.nonresponse-procedures.card-matters": 2,
+        "aud-external-confirmations.nonresponse-procedures.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "4837038f4c75",
       "answers": [
         {
-          "id": "aud-external-confirmations.undelivered-requests.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A letter that nobody answers and a letter that comes back are different kinds of quiet. In the first case, someone probably received it. In the second, there may be nobody there.\n\nPerhaps the customer moved. Perhaps the address was typed wrong. Or perhaps someone made the customer up and needed an address to put on the invoice. The auditor cannot tell from the envelope, so asking the client for \"the right address\" is not enough. The auditor looks it up somewhere the client does not control, tries again, and looks for proof from outside, above all a real payment.",
+          "id": "aud-external-confirmations.undelivered-requests.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A request that comes back undelivered gives the auditor no evidence about the balance, so in form it is a **nonresponse**. In substance it is a stronger warning. When a letter goes unanswered, someone probably received it. When it comes back, there may be nobody there.\n\nThe innocent explanations are common: the customer moved, or a digit was mistyped. The other explanation is that someone made up the customer and needed an address for the invoice. The envelope cannot tell the auditor which it is, so the steps are designed to find out.\n\n1. **Learn why it failed.**\n2. **Find a correct address independently,** from the customer's website or a business directory. Asking the client is not enough, because a dishonest manager could supply a mailbox that he or she controls.\n3. **Send the request again.**\n4. **Consider fraud risk,** and perform alternative procedures that lean on evidence from **outside the client**. Cash received from the customer after year-end is the best. Internal invoices carry little weight here, since whoever invented the customer could have printed them.\n\nA bounced email is treated in the same way as a returned letter. Several failed requests for customers recorded near year-end form a pattern that is a warning in itself.\n\nOn the exam, the tempting wrong choice gets the new address from the client's sales department. Another drops the customer and picks a different one, which throws away the warning.",
           "followups": [
-            "What if no address can be found anywhere?",
-            "Do bounced emails count as undelivered?",
-            "What if several requests come back undelivered?"
+            "What if no independent address can be found?",
+            "Which other signs point to a fictitious customer?",
+            "How does this differ from an ordinary nonresponse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.undelivered-requests.card-example.v1",
+          "id": "aud-external-confirmations.undelivered-requests.card-example.v2",
           "preset": "card-example",
-          "text": "Two requests for Cub Co.'s customers come back undelivered.\n\nFor the first, a $28,000 balance, a business directory shows that the customer moved in the fall. The auditor writes to the new address, and the customer agrees with the amount.\n\nFor the second, $73,000 from a sale on December 30, there is no website, no directory listing, and no business registration. Nothing has been received by February. Cub's sales manager offers a new address, but the auditor does not rely on it, because the manager may be the source of the problem. The $73,000 is treated as possibly fictitious, and the auditor widens the work on late December sales.",
+          "text": "Two of Honeycomb & Hollow LLP's requests to Cub Co.'s customers come back undelivered.\n\n**First customer, $28,000.**\n\n1. A business directory shows that it moved in the fall.\n2. The auditor writes to the new address.\n3. The customer replies and agrees with the amount. The balance is confirmed.\n\n**Second customer, $73,000, from a sale on December 30.**\n\n1. There is no website, no directory listing, and no business registration.\n2. Cub's sales manager offers a new address. The auditor does not rely on it, because the manager may be the source of the problem.\n3. No cash has been received by February, and no carrier has a record of the delivery.\n4. The auditor treats the $73,000 as possibly fictitious and widens the work on late December sales.\n\n**Change one fact.** The second customer pays $73,000 on January 25, and the auditor traces the money to a bank account in the customer's own name. Money from outside is strong evidence that the customer is real. The auditor still finds out why the address was wrong, but the suspicion of a fictitious sale largely falls away.",
           "followups": [
             "Which procedures would test the late December sales?",
-            "What would an adjustment for the $73,000 look like?",
-            "Must the auditor report the suspected fraud?"
+            "What if the manager's address had brought an agreeing reply?",
+            "How would the auditor treat a bounced email?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-external-confirmations.undelivered-requests.card-matters.v1",
+          "id": "aud-external-confirmations.undelivered-requests.card-matters.v2",
           "preset": "card-matters",
-          "text": "The easiest thing to do with a returned envelope is to ask the client for a better address and mail it again. If the customer was invented, that gives the inventor a second chance to supply a mailbox he or she controls, and an agreeing reply will come back within the week.\n\nFictitious customers inflate revenue and assets together, and those who bought shares or lent on the numbers lose when the balances are never collected. A returned envelope is an early and cheap warning. Whether it is worth anything depends on the auditor checking with a source the client cannot influence.",
+          "text": "The easiest thing to do with a returned envelope is to ask the client for a better address and mail it again. If the customer was invented, that gives the inventor a second chance.\n\nSuppose a sales director at Bear Co. creates two customers in December with balances of $210,000 and $190,000. Both requests come back \"addressee unknown\". The auditor forwards the names to the director, who apologizes for \"old records\" and supplies two mailbox addresses. Within a week, two signed agreements arrive.\n\n- The auditor now has written replies for $210,000 + $190,000 = $400,000 of receivables that do not exist.\n- Revenue and assets are overstated by $400,000, and the file looks better than if the letters had never been returned.\n- Investors who buy on the strength of December's sales lose when the balances are written off the next year.\n\nThe returned envelopes were an early and cheap warning, and one phone search would have shown that neither business could be found.\n\nThe pattern also carried information. Two failures, both for new customers and both from the last weeks of the year, are much more telling than one letter to an old customer who moved. An auditor who treats each as a clerical nuisance never sees them side by side.",
           "followups": [
-            "What are independent sources for a customer's address?",
-            "Why are sales near year-end riskier?",
-            "How is this different from an ordinary nonresponse?"
+            "What are independent sources for an address?",
+            "Why are sales recorded near year-end riskier?",
+            "Why must the auditor control the mailing of requests?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.undelivered-requests.card-plain": 1,
-        "aud-external-confirmations.undelivered-requests.card-example": 1,
-        "aud-external-confirmations.undelivered-requests.card-matters": 1
+        "aud-external-confirmations.undelivered-requests.card-example": 2,
+        "aud-external-confirmations.undelivered-requests.card-matters": 2,
+        "aud-external-confirmations.undelivered-requests.card-detail": 1
       }
     }
   ]

@@ -97,7 +97,7 @@ export function savedAnswersIn(
 /** The question and preset an answer is for:
  *  MCQ-FAR-00012.mcq-explain-choices, for a simulation
  *  TBS-FAR-00012.tbs-steps, or for a flashcard
- *  far-inventory.lifo-liquidation.card-plain. */
+ *  far-inventory.lifo-liquidation.card-detail. */
 export function savedKey(questionId: string, presetId: string): string {
   return `${questionId}.${presetId}`;
 }

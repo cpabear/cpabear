@@ -6,46 +6,47 @@
       "hash": "cdcf084fe8b9",
       "answers": [
         {
-          "id": "aud-audit-evidence.entity-produced-information.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The client's own computer printed the list, and the auditor is about to test the client's numbers with it. If the list is missing customers or adds up wrong, every test built on it inherits the flaw, however careful the test.\n\nSo the auditor checks the tool before using it. Does the list hold everything it should, with the right figures? And does it show enough detail for the job? A report can be perfectly correct and still too coarse, such as one that gives sales by year when the auditor needs them by month.",
+          "id": "aud-audit-evidence.entity-produced-information.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A report from the client's own system is a tool that the auditor is about to rely on, so the tool gets tested first. Any flaw in it passes into every test built on it.\n\n**1. Accurate and complete.** These are two different faults.\n\n- *Not complete* means that something is missing, such as a branch or a month. The auditor's sample can never include what the list leaves out.\n- *Not accurate* means that what is there is wrong, such as an aging that counts days from the wrong date.\n\nAgreeing the total to the general ledger helps mostly with completeness. It does not show whether each amount sits in the right column. For that, the auditor tests the report's logic or compares some items with the invoices behind them.\n\n**2. Precise and detailed enough.** A report can be perfectly correct and still be too coarse. Sales by year are no help to an auditor who needs sales by month. This part depends on the *purpose*, so the same report may be good enough for one test and not for another.\n\nThe rule applies to both nonissuer and issuer audits, since AS 1105 has the same requirement.\n\nA trap to watch for is an auditor who uses the client's report straight away because the system is \"computerized\", or who agrees the total and stops. Software can add a wrong list perfectly.",
           "followups": [
             "How does the auditor test a report's logic?",
             "Does effective IT control reduce this work?",
             "What if the report's total differs from the ledger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.entity-produced-information.card-example.v1",
+          "id": "aud-audit-evidence.entity-produced-information.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries gives the auditor an aged receivables listing totaling $5,200,000, for use in testing the allowance.\n\n**Accurate and complete?** The total agrees to the general ledger. The auditor then compares 30 invoices with the listing and finds that the aging runs from the date of the last payment, not the due date. Old balances look new. Panda has to fix the report's logic.\n\n**Detailed enough?** The oldest column says \"over 60 days\". The auditor's loss estimate needs 61 to 90, 91 to 120, and beyond, so it asks for finer columns.\n\nAgreeing the total alone would have caught neither problem.",
+          "text": "Panda Industries gives the auditor an aged receivables listing totaling $5,200,000, for use in testing the allowance.\n\n1. **Complete?** The total agrees to the general ledger. No customer balance seems to be missing.\n2. **Accurate?** The auditor compares 30 invoices with the listing. The aging runs from the date of the last *payment*, not from the due date. A customer who paid $100 last week on a year-old balance shows up as current. Panda has to fix the report's logic.\n3. **Detailed enough?** The oldest column says \"over 60 days\". The auditor's loss estimate needs 61 to 90, 91 to 120, and beyond, so it asks for finer columns.\n\nAgreeing the total would have caught neither the second problem nor the third. A total does not change when balances sit in the wrong columns.\n\n**Change one fact.** The listing totals $4,900,000, and the ledger says $5,200,000. Now $300,000 of balances is missing from the list or wrong in the ledger. The auditor finds out which before drawing any sample from it.",
           "followups": [
-            "Why did the total agree despite the aging error?",
-            "How would the error affect the allowance?",
-            "Which assertion does the aging support?"
+            "How would the aging error affect the allowance?",
+            "Which assertion does the aging support?",
+            "What does the auditor do after Panda fixes the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.entity-produced-information.card-matters.v1",
+          "id": "aud-audit-evidence.entity-produced-information.card-matters.v2",
           "preset": "card-matters",
-          "text": "A large share of audit work starts from something the client printed: agings, price lists, inventory reports. If the report leaves out a branch, the auditor's sample can never include that branch, and a missing $2 million stays missing while every item tested comes back clean.\n\nThe auditor then tells lenders that receivables are fairly stated on the basis of a list that was wrong from the start. Checking the report takes a small part of the time that the tests take, and without it the tests describe only the report, not the company.",
+          "text": "A large share of audit work starts from something the client printed: agings, price lists, inventory reports. The tests can only be as good as the page they start from.\n\nSuppose that Grizzly Inc.'s inventory report leaves out the markdown of old stock, because the report was written before the markdown field existed. The auditor uses its unit costs to test 80 items. All 80 agree with the report, and the file says that valuation is fine.\n\nInventory is overstated by $1,500,000, and so is income. The auditor compared the report with the counts, but never the report with the current cost records. A bank lends against the full amount, and when Grizzly fails, the old stock sells for a fraction of it.\n\nEvery one of the 80 tests was done with care. What they proved is that the report agreed with itself.\n\nChecking the report first takes a small part of the time that the tests take: recompute the total, compare a few items with their source, ask who can change the report. Without it, the auditor's conclusion describes the report, not the company.",
           "followups": [
             "What sources of evidence are there besides the entity?",
-            "Is a spreadsheet riskier than a system report?",
-            "Does this apply to AI-generated schedules?"
+            "Does this apply to AI-generated schedules?",
+            "What does the auditor evaluate in a specialist's report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.entity-produced-information.card-plain": 1,
-        "aud-audit-evidence.entity-produced-information.card-example": 1,
-        "aud-audit-evidence.entity-produced-information.card-matters": 1
+        "aud-audit-evidence.entity-produced-information.card-example": 2,
+        "aud-audit-evidence.entity-produced-information.card-matters": 2,
+        "aud-audit-evidence.entity-produced-information.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "e0f1b30ab1dd",
       "answers": [
         {
-          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You are deciding whether a restaurant is good. **Sufficiency** asks how many people you talked to. **Appropriateness** asks whether they were worth asking: did they eat there, and are they honest?\n\nTwenty people who only walked past the door tell you nothing about the food (not relevant). The owner's cousin ate there, but may flatter it (not reliable). One honest regular helps, though you might want a few more before driving across town.\n\nThe auditor needs both: enough evidence, and of the right kind. \"Sufficient appropriate\" is just those two demands in one phrase.",
+          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two words answer two questions: *how much* evidence is there, and *how good* is it?\n\n**Sufficiency is about quantity.** Twenty items or sixty? One location or five? The right amount depends on the assessed risk and on the quality of each piece.\n\n**Appropriateness is about quality,** and it has two parts that must both hold:\n\n- **Relevance:** does it bear on the assertion being tested? A confirmation says that a receivable exists. It says nothing about receivables that were never recorded.\n- **Reliability:** can it be trusted? That depends on where it came from and how the auditor got it.\n\n**How the two connect.** Better evidence means that less of it is needed. One reply sent straight from a bank can do the work of many internal cash reports. But it runs in only one direction. Going from 50 weak documents to 500 does not make them trustworthy, and evidence about the wrong question stays off the point at any volume.\n\n**Why the terms matter.** The auditor needs evidence that is *both* sufficient *and* appropriate. If either is missing, it cannot conclude on that area.\n\nExam questions may swap the terms. \"Sufficiency is the measure of the quality of evidence\" is wrong. So is a choice that puts relevance under sufficiency. Remember it by the word \"enough\": sufficient means enough, and enough is a quantity.",
           "followups": [
-            "Can better quality reduce the quantity needed?",
-            "Who decides when the evidence is enough?",
-            "What if quality is high but there is too little?"
+            "What makes evidence more reliable?",
+            "What two things raise the amount needed?",
+            "Can evidence be reliable but not relevant?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-example.v1",
+          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s receivables are $6 million. Compare two auditors testing whether they exist.\n\nOne collects 200 internal invoice copies from Koala's sales clerk. That is plenty of paper, but it all comes from the people who recorded the sales, and nobody outside confirmed a thing. **Quantity high, quality low.**\n\nThe other sends one confirmation, to a customer owing $90,000, and gets a clean reply. That is strong evidence about 1.5% of the balance. **Quality high, quantity low.**\n\nNeither can conclude yet. Confirming, say, the largest balances and a sample of the rest would give enough evidence of a good kind.",
+          "text": "Koala Co.'s receivables are $6 million. Two auditors test whether they exist.\n\n1. **The first** collects 200 internal invoice copies from Koala's sales clerk. That is plenty of paper, but it all comes from the people who recorded the sales. **Quantity high, quality low.**\n2. **The second** sends one confirmation, to a customer owing $90,000, and gets a clean reply. That is strong evidence about $90,000 ÷ $6,000,000 = 1.5% of the balance. **Quality high, quantity low.**\n\nNeither can conclude yet, and each needs something different. The first needs a better *kind* of evidence. The second needs *more* of the kind it has. Confirming the largest balances and a sample of the rest would give enough evidence of a good kind.\n\n**Change one fact.** The question is now whether *all* receivables were recorded. Sixty confirmations of recorded balances would be plenty, and reliable, but they are not relevant: a customer who was left off the list never gets a letter. The auditor would trace shipping documents to the records instead.",
           "followups": [
-            "Would inspecting cash receipts add quality?",
-            "What would confirmations say about completeness?",
-            "How is the number of confirmations decided?"
+            "How is the number of confirmations decided?",
+            "What would cash received after year-end add?",
+            "When is recorded evidence relevant to existence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters.v2",
+          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters.v3",
           "preset": "card-matters",
-          "text": "An audit file can be thick and still be empty. If the auditor judges its work by volume, it can fill binders with the client's own printouts and feel safe signing. The weakness shows only when a fictitious customer turns up, and every one of those pages traces back to the employee who made it up.\n\nAsking the two questions separately shows what is missing. \"Not enough\" means test more items. \"Not good enough\" means get a different kind of evidence, since more of the same would only cost the client money.",
+          "text": "An audit file can be thick and still be empty. Asking about amount and quality separately is how the auditor notices.\n\nSuppose that Kodiak Co. has three customers that do not exist, with $750,000 of receivables between them. The auditor worries about receivables and responds by asking for more: 300 sales invoices instead of 100. The client's sales manager prints them all. Every invoice agrees with the ledger, and the auditor signs.\n\nThe sales manager invented the customers and typed the invoices. Receivables, revenue, and income are overstated by $750,000, and 300 pages from that person are worth no more than the first one. Investors who bought shares on those earnings lose when the balances are written off.\n\nThe auditor had noticed the risk and worked harder. The extra work went into quantity, when the problem was the source.\n\n- **\"Not enough\"** means test more items.\n- **\"Not good enough\"** means get evidence from somewhere else, such as the customers themselves or the bank.\n\nMixing up the two wastes the client's money in one case and misses the misstatement in the other.",
           "followups": [
-            "Can evidence be reliable but not relevant?",
-            "When does higher risk call for more evidence?",
-            "What happens if neither can be achieved?"
+            "Which sources are independent of the client?",
+            "What happens if neither can be achieved?",
+            "Who corrects receivables that turn out to be fictitious?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "aud-audit-evidence.sufficiency-vs-appropriateness.card-plain": 1,
-        "aud-audit-evidence.sufficiency-vs-appropriateness.card-example": 1,
-        "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters": 2
+        "aud-audit-evidence.sufficiency-vs-appropriateness.card-example": 2,
+        "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters": 3,
+        "aud-audit-evidence.sufficiency-vs-appropriateness.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "e46e2c3059a1",
       "answers": [
         {
-          "id": "aud-audit-evidence.quantity-of-evidence-needed.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You check more when more could go wrong. You also check more when each thing you look at tells you less. If a friend with a sharp memory says that the shop closes at six, one answer will do. If the friend is often vague, you ask two or three others.\n\nBut asking ten people who have never been to the shop does not help at all. That is the limit: piling up weak evidence works only while each piece tells you something true about the question. Evidence that is off the point or cannot be trusted adds up to nothing, however much there is.",
+          "id": "aud-audit-evidence.quantity-of-evidence-needed.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor needs more evidence when more could go wrong and when each piece of evidence says less.\n\n**Higher risk, more evidence.** If the assessed risk of material misstatement is high, the auditor starts out with more doubt to remove. A new and complicated revenue contract calls for more work than prepaid rent that has not changed in years. The two move in the *same* direction.\n\n**Lower quality, more evidence.** A bank's direct reply settles a cash balance almost by itself. A client's own cash report settles much less, so the auditor needs other evidence beside it. These two move in *opposite* directions: as quality goes up, the amount needed goes down.\n\n**The limit.** Adding quantity works only while each piece is at least somewhat relevant and reliable. If invoices come from the person who may have invented the sales, 300 look as clean as 30. The answer then is a different procedure, not a longer list.\n\n**What does not decide the amount.** Convenience does not. Nor does the size of last year's sample. Cost may help the auditor choose between two procedures of similar quality, but it is not a reason to stop short.\n\nOn the exam, watch the direction words. \"As the quality of evidence increases, the quantity needed increases\" is wrong. So is any choice that says enough documents can make up for weak ones.",
           "followups": [
-            "What raises the risk of material misstatement?",
             "What makes one piece of evidence better than another?",
-            "Does low risk ever mean no testing?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-evidence.quantity-of-evidence-needed.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. has two warehouses. At the first, controls are strong and past counts were accurate. At the second, a manager was replaced in May after stock went missing.\n\nThe assessed risk is higher at the second, so the auditor counts 120 items there and 40 at the first.\n\nNow suppose that the only support for the second warehouse's receipts is a list typed up by its staff. That is weaker than suppliers' delivery documents, so the auditor wants more. But collecting 500 lines of that same list would not help. It asks the suppliers directly instead.",
-          "followups": [
-            "How does the auditor measure higher risk?",
-            "Would better controls have changed the sample?",
-            "When is it time to switch procedures?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-evidence.quantity-of-evidence-needed.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Audit hours are limited, and they do the most good where a large error is likely. An auditor who tests every account equally spends days on prepaid rent and too little time on a new, complicated revenue contract. The misstatement that hurts shareholders is far more likely to sit in the second.\n\nThe limit guards against a comfortable habit. When evidence feels thin, it is natural to pull more of what is easy to get. If those documents came from the person hiding the error, 300 of them look as clean as 30, and the auditor is no nearer to the truth.",
-          "followups": [
-            "Can cost justify collecting less evidence?",
-            "How does detection risk fit with this?",
+            "When is it time to switch procedures?",
             "What is persuasive but not conclusive evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-evidence.quantity-of-evidence-needed.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. has two warehouses. At the first, controls are strong and past counts were accurate. At the second, a manager was replaced in May after stock went missing.\n\n1. **Risk.** The assessed risk is higher at the second warehouse. The auditor counts 120 items there and 40 at the first.\n2. **Quality.** The support for goods received at the first warehouse is suppliers' delivery documents. At the second, it is a list typed up by the staff. That is weaker, so the auditor wants more evidence about receipts there.\n3. **The limit.** Collecting 500 lines of that same list would not help. If somebody typed in goods that never came, every line looks equally good. The auditor asks the suppliers directly instead.\n\n**Change one fact.** The second warehouse kept the suppliers' signed delivery documents after all. The risk is still higher there, so the 120 counts stay. But better evidence is available, and the auditor can test receipts from those documents without writing to every supplier.",
+          "followups": [
+            "What raised the assessed risk at the second warehouse?",
+            "Would effective controls have made the list more reliable?",
+            "Which assertion do the counts support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-evidence.quantity-of-evidence-needed.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Audit hours are limited, and this rule sends them to the places where a large error is likely.\n\nSuppose that Polar Inc.'s auditor gives every account the same attention: 25 items each. Prepaid rent gets 25 items, although nothing about it has changed in years. A new line of business, with contracts that nobody at Polar has handled before, also gets 25.\n\nThe contracts let customers cancel within 90 days. Two were cancelled in January, and Polar had already recorded $2,200,000 of revenue on them. Neither was among the 25. Revenue, receivables, and income are overstated, and shareholders vote a bonus for a result that Polar did not earn. The hours that could have found it went into prepaid rent, where the most that could go wrong was a few thousand dollars.\n\nThe limit on quantity guards against the other habit. When evidence feels thin, it is natural to pull more of whatever is easy to get. If those documents come from the person hiding the error, the auditor ends up with a thicker file, a higher bill, and no better idea of the truth.",
+          "followups": [
+            "Can cost justify collecting less evidence?",
+            "Which items might the auditor have picked on purpose?",
+            "What if the needed evidence can't be obtained?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.quantity-of-evidence-needed.card-plain": 1,
-        "aud-audit-evidence.quantity-of-evidence-needed.card-example": 1,
-        "aud-audit-evidence.quantity-of-evidence-needed.card-matters": 1
+        "aud-audit-evidence.quantity-of-evidence-needed.card-example": 2,
+        "aud-audit-evidence.quantity-of-evidence-needed.card-matters": 2,
+        "aud-audit-evidence.quantity-of-evidence-needed.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "037c200e0072",
       "answers": [
         {
-          "id": "aud-audit-evidence.relevance-vs-reliability.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose that you want to know whether it rained in Denver last night. An honest friend in Miami tells you that it was dry there. You trust the friend completely. It is no use, because it answers a different question. That is **reliable but not relevant**.\n\nNow a stranger online with a habit of joking says that Denver got soaked. That is about the right question, but you cannot lean on it: **relevant but not reliable**.\n\nAudit evidence has to pass both checks. Is it about the claim being tested? And is there reason to believe it?",
+          "id": "aud-audit-evidence.relevance-vs-reliability.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Relevance asks whether the evidence is about the right question. Reliability asks whether you can believe the answer. Evidence needs both to be *appropriate*.\n\n**Relevance belongs to an assertion.** Evidence is never relevant in general, only to something. A customer's confirmation is relevant to whether a receivable *exists*. It is not relevant to whether all receivables were recorded, because nobody sends a letter to a customer who was left off the list.\n\n**Reliability belongs to the source and the path.** Who created it? Did it come straight to the auditor? Were the controls around it effective? Is it written down?\n\n**Four combinations.**\n\n| | Reliable | Not reliable |\n|---|---|---|\n| **Relevant** | Use it | Get better support |\n| **Not relevant** | Useful for another assertion | No use |\n\nThe dangerous box is the lower left: strong evidence about a different question. It feels convincing, so people let it count.\n\n**In which order to ask.** Relevance first. If the evidence is not about the assertion, how trustworthy it is does not matter for this test.\n\nOn the exam, a question may describe an excellent procedure and ask whether it tests completeness, or valuation. The answer turns on relevance. If the starting point of the test is the ledger, for example, the procedure cannot show what the ledger leaves out.",
           "followups": [
-            "Which check should the auditor make first?",
             "What evidence is relevant to completeness?",
-            "Can one procedure be relevant to two assertions?"
+            "Can one procedure be relevant to two assertions?",
+            "Which factors make evidence more reliable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.relevance-vs-reliability.card-example.v1",
+          "id": "aud-audit-evidence.relevance-vs-reliability.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor is testing whether all accounts payable are recorded at December 31.\n\n- Supplier statements for the balances **already in the ledger**, mailed straight to the auditor: highly reliable, but they start from what is recorded, so they say little about what was left out. **Weak on relevance.**\n- The controller's remark that \"nothing was missed\": exactly on point, but oral and from the person responsible. **Weak on reliability.**\n- Payments made in January, traced to bank records and supplier invoices dated December: on point and well supported. **Both.**\n\nThe third is where the auditor spends its time.",
+          "text": "Grizzly Inc.'s auditor wants to know whether all accounts payable are recorded at December 31. That is **completeness**. It weighs three kinds of evidence.\n\n1. **Supplier replies about the balances already in the ledger,** mailed straight to the auditor. They are highly reliable. But they start from what is recorded, so they say little about bills that were left out. **Weak on relevance.**\n2. **The controller's remark that \"nothing was missed\".** It is exactly on point. It is also oral and comes from the person responsible. **Weak on reliability.**\n3. **Payments made in January,** traced to bank records and to supplier invoices dated December. A January payment for December goods is a debt that existed at year-end. If it is not in the ledger, it was missed. **Strong on both.**\n\nThe auditor spends its time on the third.\n\n**Change one fact.** The question is whether the *recorded* payables are real debts. The supplier replies are now relevant as well as reliable, and they become the best evidence of the three. The replies did not change. The assertion did.",
           "followups": [
             "Would statements from suppliers with zero balances help?",
-            "Why are January payments relevant to December?",
-            "Which assertion do recorded balances support?"
+            "Who would you ask besides the controller?",
+            "What raises the reliability of supplier invoices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.relevance-vs-reliability.card-matters.v1",
+          "id": "aud-audit-evidence.relevance-vs-reliability.card-matters.v2",
           "preset": "card-matters",
-          "text": "Impressive evidence is the easiest to misuse. A stack of signed bank or customer replies feels strong, and an auditor may let it stand for the whole account. If the real danger is unrecorded debts, those replies never touch it. The company's liabilities are understated, and a lender extends credit to a business that owes more than its balance sheet shows.\n\nAsking about relevance first saves that mistake. Reliability only tells you how much to trust an answer. It cannot tell you that the answer was to another question.",
+          "text": "Strong evidence about the wrong question is easier to miss than weak evidence, because it looks so convincing in the file.\n\nSuppose that Sloth Bear Co. is short of cash and keeps $1,100,000 of unpaid supplier bills out of its ledger. The auditor asks 30 suppliers to confirm the balances that Sloth Bear *has* recorded. All 30 reply directly and agree. The file shows a perfect result from independent outsiders.\n\nThe missing bills come from other suppliers, who were never on the list. Payables and expenses are understated by $1,100,000, and income is overstated. A bank extends credit to a business that owes far more than its balance sheet shows, and the unpaid suppliers find out how things stand when the checks stop.\n\nEverything about those replies was reliable. An auditor who had asked first, \"What is this evidence *about*?\", would have seen that they could only speak for recorded debts. A look at the bills paid in January, or at suppliers with small or zero balances, was the test that the worry called for.",
           "followups": [
-            "What makes evidence reliable?",
-            "How does direction of testing affect relevance?",
-            "Which account risks concern completeness most?"
+            "How does the direction of testing affect relevance?",
+            "Which accounts raise completeness worries most often?",
+            "Can strong evidence on one assertion offset another's gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.relevance-vs-reliability.card-plain": 1,
-        "aud-audit-evidence.relevance-vs-reliability.card-example": 1,
-        "aud-audit-evidence.relevance-vs-reliability.card-matters": 1
+        "aud-audit-evidence.relevance-vs-reliability.card-example": 2,
+        "aud-audit-evidence.relevance-vs-reliability.card-matters": 2,
+        "aud-audit-evidence.relevance-vs-reliability.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "98f5c46eb8ce",
       "answers": [
         {
-          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Each factor asks how likely the evidence was to be wrong or changed before reaching you. Outsiders, good controls, direct access, writing, and originals all lower that risk. They are guidelines, not certainties.",
-          "followups": [
-            "What is an exception to the outside source rule?",
-            "Is an electronic document less reliable than paper?",
-            "Do the factors rank against each other?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc. says that it owns a $700,000 packaging machine. The auditor could have:\n\n- the plant manager's word: internal and oral;\n- a scanned invoice from Polar's files: from a supplier, but a copy that Polar kept;\n- the original invoice and the bank record of the payment;\n- the machine itself, seen on the floor by the auditor.\n\nReliability rises down the list. Yet even the last has a limit: seeing the machine shows that it is there, not that Polar owns it rather than leases it. For ownership, the original invoice and payment do more. The best source depends on the question too.",
-          "followups": [
-            "Which assertion does each item support?",
-            "What would show that the machine is leased?",
-            "How do Polar's controls affect the scanned invoice?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Whoever misstates the books usually controls the paperwork as well. A scan can be altered in minutes, and a story costs nothing. The more the auditor depends on what the client hands over, the easier it is to be led along, and the investors reading the opinion have no idea that it rests on a photocopy.\n\nKnowing the factors also stops waste. If a bank will answer directly, there is little sense in testing dozens of internal cash reports to learn the same thing. One strong source often costs less than a pile of weak ones.",
+          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each factor asks how likely it is that the evidence was wrong, or was changed, before it reached the auditor.\n\n- **Source.** Someone outside the entity usually has no reason to help it look better. The client's own staff may.\n- **Controls.** Much evidence has to come from inside. When the controls over it work, errors are caught as the record is made. When they do not, the same report deserves less trust.\n- **How obtained.** What the auditor sees or gets directly has passed through nobody's hands. Watching a control beats asking about it.\n- **Form.** A document can be checked again next week. A remark can be forgotten, misheard, or denied. Electronic documents count as documentary.\n- **Original or copy.** A scan can be altered without leaving a mark. An original is harder to change.\n\n**Several factors can pull in different directions.** A supplier's invoice comes from outside, but if it was kept in the client's files, it is less reliable than one sent to the auditor. Look at all five together.\n\n**\"Subject to exceptions\"** is part of the rule. An outsider may be careless or may be a friend of the owner. A choice that says external evidence is *always* reliable is wrong for that reason.\n\nAn exam question may ask for the *most* reliable item in a list. Look for the one that is external *and* sent directly to the auditor.",
           "followups": [
             "When must the auditor doubt a document?",
             "What four attributes does SAS 142 name?",
-            "Does weak evidence have any use at all?"
+            "How does reliability affect the quantity needed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc. says that it bought a $700,000 packaging machine. The auditor lines up what it could use.\n\n1. **The plant manager's word.** Internal and oral. Weakest.\n2. **A scanned invoice from Polar's files.** It began with a supplier, but this is a copy, and Polar kept it. Better.\n3. **The original invoice, with the payment shown on a statement that the bank sent to the auditor.** External, documentary, original, and in part obtained directly. Stronger still.\n4. **The machine itself, seen on the floor by the auditor.** Direct personal knowledge. Nothing is more reliable for showing that the machine *exists*.\n\nBut seeing it does not show that Polar *owns* it. A leased machine looks the same. For ownership, the third item says more than the fourth.\n\n**Change one fact.** The invoice was issued by a company that belongs to the plant manager's spouse. It is still an outside document, but the source is no longer independent. The auditor looks for other support, such as the manufacturer's record of the sale.",
+          "followups": [
+            "What would show that the machine is leased?",
+            "How do Polar's controls affect the scanned invoice?",
+            "Which assertion does the $700,000 amount belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Whoever misstates the books usually controls the paperwork as well, so the auditor has to know which evidence that person could have touched.\n\nSuppose that a finance director at Panda Industries records a $900,000 building repair as a new building. To support it, the director supplies a scanned \"construction contract\", made by editing an old one. The auditor compares the scan with the ledger. Amount, date, and name agree, and the test is closed.\n\nBuildings are overstated by $900,000. Repair expense is too low by the same amount, and income is too high, apart from any depreciation. Investors see a year of growth that was really a year of repairs, and the opinion they relied on rests on a file that anyone could have edited in ten minutes.\n\nOne stronger source would have ended it. The contractor, asked directly, would have described a roof repair.\n\nKnowing the factors also saves money. If a bank will answer directly, there is little sense in testing dozens of internal cash reports to learn the same thing. One strong source often costs less than a pile of weak ones.",
+          "followups": [
+            "Must the auditor authenticate documents?",
+            "Does weak evidence have any use at all?",
+            "Can outside evidence be unreliable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.what-makes-evidence-reliable.card-plain": 2,
-        "aud-audit-evidence.what-makes-evidence-reliable.card-example": 1,
-        "aud-audit-evidence.what-makes-evidence-reliable.card-matters": 1
+        "aud-audit-evidence.what-makes-evidence-reliable.card-example": 2,
+        "aud-audit-evidence.what-makes-evidence-reliable.card-matters": 2,
+        "aud-audit-evidence.what-makes-evidence-reliable.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "0b6b568e132b",
       "answers": [
         {
-          "id": "aud-audit-evidence.rank-cash-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Follow the information from the bank to the auditor and count the hands it goes through.\n\nThe confirmation goes from bank to auditor with no stop. The bank statement starts at the same bank, but spends time in the client's office, where a page could be swapped or a number changed. The spoken answer never came from the bank at all. It is what someone at the client says, with nothing written down to check later.\n\nNone of the three is worthless, and most of the time all agree. But when they do not, this order tells the auditor which one to believe first.",
+          "id": "aud-audit-evidence.rank-cash-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Follow the information from the bank to the auditor, and count the hands it passes through.\n\n1. **Bank confirmation.** The bank answers the auditor directly. There is an independent source and no stop on the way.\n2. **Bank statement from the client.** It began at the same independent source, but it spent time in the client's office. A page could be swapped or a figure changed before the auditor saw it.\n3. **Oral statement.** It never came from the bank at all. It is what someone at the client says, with nothing written down to check later.\n\n**Two factors do the work here.** *Source* separates the first two from the third. *How the auditor obtained it* separates the first from the second. That second step is where exam questions put the trap. A bank statement is an external document, but in the client's hands it is not the best evidence.\n\n**What would change the order.** If the auditor received the statement straight from the bank, it would have the same clean path as a confirmation.\n\n**What the ranking does not say.** The weaker items are not worthless. An oral answer can point to an account that nobody listed. It just cannot support the balance on its own.\n\nThe same reasoning ranks other evidence: a customer's reply sent to the auditor, then a customer's letter from the client's files, then the sales manager's word.",
           "followups": [
-            "Can the auditor get a statement straight from the bank?",
             "Why must the bank reply directly to the auditor?",
-            "Does a confirmation test the reconciling items?"
+            "What are the five factors of reliability?",
+            "What should the auditor do if the three disagree?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.rank-cash-evidence.card-example.v1",
+          "id": "aud-audit-evidence.rank-cash-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s treasurer says that its savings account holds \"about $1.4 million\". The December statement in Kodiak's files shows $1,400,000. The bank's confirmation, sent directly to the auditor, says **$400,000**.\n\nThe auditor does not average them or go with two against one. The confirmation is the strongest, so the other two are now in doubt, and the statement may have been altered. It asks the bank for the account's activity, and it looks again at every other document that the treasurer supplied.\n\nIf only the first two had been collected, they would have agreed perfectly.",
+          "text": "Kodiak Co.'s treasurer says that its savings account holds \"about $1.4 million\". The December statement in Kodiak's files shows $1,400,000. The bank's confirmation, sent directly to the auditor, says **$400,000**.\n\n1. **Rank them.** The confirmation is strongest, then the statement, then the treasurer's word.\n2. **Do not average, and do not vote.** Two against one means nothing when both of the two came through the same person.\n3. **Doubt the weaker two.** The statement may have been altered. The gap is $1,400,000 - $400,000 = $1,000,000.\n4. **Respond.** The auditor asks the bank for the account's activity and looks again at every other document that the treasurer supplied.\n\nWithout the confirmation, the first two would have agreed perfectly.\n\n**Change one fact.** The confirmation says $1,400,000 as well. All three agree, and the auditor relies on the confirmation. The treasurer's estimate and the statement are consistent with it, but they add little that the bank has not already said.",
           "followups": [
             "What does this suggest about fraud risk?",
-            "Who should the auditor tell about the difference?",
-            "Could the bank's confirmation be wrong?"
+            "Could the bank's confirmation be wrong?",
+            "What other work does the $1,000,000 gap put in doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.rank-cash-evidence.card-matters.v2",
+          "id": "aud-audit-evidence.rank-cash-evidence.card-matters.v3",
           "preset": "card-matters",
-          "text": "Cash looks like the easiest balance to audit, and invented cash has been behind some very large frauds. The method is simple: the company shows the auditor a bank statement that it made itself. Anyone who accepts the statement because \"it came from the bank\" has checked the forger's work against the forger's work.\n\nLenders and shareholders pay for that. They believe in money that is not there, and the company runs out of real cash soon after. Getting the answer straight from the bank costs a form and a short wait.",
+          "text": "Cash looks like the easiest balance to audit, and invented cash has been behind some very large frauds. The method is simple: the company shows the auditor a bank statement that it made itself.\n\nSuppose that Grizzly Inc. really has $300,000 in the bank and reports $5,300,000. Its finance director produces a neat statement showing the higher figure, with the bank's name at the top. The auditor compares it with the ledger. They agree, which is no surprise, since one person prepared both. \"Agreed to bank statement\" goes into the file.\n\nCash is overstated by $5,000,000. The false entries on the other side sit in revenue, so income is overstated too. Lenders think that Grizzly could repay them tomorrow. A few months later, it cannot meet its payroll, and shareholders and employees find out together that the money was never there.\n\nThe auditor thought it had checked with the bank. In fact, it had checked the client's word in a printed form. A request sent directly to the bank would have cost one short form and a wait of a few days, and the answer would have been $300,000.",
           "followups": [
-            "Must the auditor always confirm cash?",
             "How does the auditor keep control of a confirmation?",
-            "How would the ranking change with strong controls?"
+            "What signs suggest that a statement is not authentic?",
+            "Which assertion does false cash violate?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "aud-audit-evidence.rank-cash-evidence.card-plain": 1,
-        "aud-audit-evidence.rank-cash-evidence.card-example": 1,
-        "aud-audit-evidence.rank-cash-evidence.card-matters": 2
+        "aud-audit-evidence.rank-cash-evidence.card-example": 2,
+        "aud-audit-evidence.rank-cash-evidence.card-matters": 3,
+        "aud-audit-evidence.rank-cash-evidence.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "9926f3baf65c",
       "answers": [
         {
-          "id": "aud-audit-evidence.authenticating-documents.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An auditor is not a handwriting expert or a forensic lab. When an invoice looks like an invoice, the auditor may take it as one. Otherwise no audit would ever end.\n\nThat trust lasts until something looks wrong: a font that changes halfway down the page, a date before the supplier existed, a contract term that a customer says was dropped. From then on, \"I am not an expert in forgery\" is no excuse. The auditor has to dig, by asking the supplier directly, looking at the original, or bringing in someone who does know how to tell.",
+          "id": "aud-audit-evidence.authenticating-documents.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor may take a document as genuine until something gives a reason not to. After that, it has to find out.\n\n**Why no general duty.** Telling a skilled forgery from the real thing is an expert's job. If every invoice had to be proved genuine, no audit would ever end. So the standards do not ask for it.\n\n**What switches the duty on.** *Conditions* that suggest one of two things:\n\n- **The document may not be authentic.** A font changes halfway down the page, or the date is earlier than the supplier's founding.\n- **The terms were changed without disclosure.** A customer mentions that a return clause was dropped or added.\n\n**What \"investigate further\" can mean.** Ask the third party directly, look at the original, or bring in someone who knows how to assess it. The duty is to resolve the doubt, not to note it and move on.\n\n**What it does not mean.** One odd invoice does not require the auditor to authenticate everything else. It does call for thought about what else came from the same person.\n\nExam choices may sit at the two extremes. \"The auditor must authenticate all documents\" is wrong. So is \"the auditor has no responsibility, since authentication is outside its expertise\". The second stops being true as soon as there is a warning sign.",
           "followups": [
-            "What signs suggest that a document is not authentic?",
-            "Can the auditor use a forensic specialist?",
-            "Does a copy need more care than an original?"
+            "Are copies less reliable than originals?",
+            "How does professional skepticism apply here?",
+            "What if the doubt can't be resolved?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.authenticating-documents.card-example.v1",
+          "id": "aud-audit-evidence.authenticating-documents.card-example.v2",
           "preset": "card-example",
-          "text": "Testing Grizzly Inc.'s purchases, the auditor looks at 50 supplier invoices. It does not call 50 suppliers to ask whether each is real.\n\nThree of them, for $48,000, $47,500, and $49,000, come from the same consulting firm. The invoice numbers run 101, 102, 103 over five months, as if the firm had no other customers, and its address is a mailbox shop.\n\nNow the auditor **must** look further. It searches for the firm's registration, asks who ordered the work and what was delivered, and checks who owns the bank account that was paid. The other 47 invoices need no such treatment.",
+          "text": "Testing Grizzly Inc.'s purchases, the auditor looks at 50 supplier invoices. It does not call 50 suppliers to ask whether each is real.\n\n1. **Notice the conditions.** Three invoices, for $48,000, $47,500, and $49,000, come from one consulting firm. Their numbers run 101, 102, 103 over five months, as if the firm had no other customers. Its address is a mailbox shop.\n2. **The duty begins.** The auditor searches for the firm's registration, asks who ordered the work and what was delivered, and checks who owns the bank account that was paid.\n3. **Measure.** The three add up to $48,000 + $47,500 + $49,000 = $144,500.\n4. **Leave the rest.** Nothing is odd about the other 47 invoices, so they need no such treatment.\n\n**Change one fact.** The invoices are numbered 101, 187, and 260, and the firm has an office and a public list of clients. Nothing suggests a problem. The auditor may accept them as genuine, like the other 47, and test them in the ordinary way.",
           "followups": [
             "What if the firm belongs to an employee?",
-            "Why might each invoice be under $50,000?",
-            "Should the auditor widen the search to other suppliers?"
+            "Why might each invoice be just under $50,000?",
+            "Which other suppliers might deserve a look?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.authenticating-documents.card-matters.v1",
+          "id": "aud-audit-evidence.authenticating-documents.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rule draws a line between bad luck and neglect. A skilled forgery with nothing odd about it can fool a careful auditor, and the profession does not claim otherwise. A forgery with a misspelled bank name on it, passed over because \"authenticating is not our job\", is a different matter in court.\n\nFor the company, the difference is time. False invoices usually keep coming until someone asks about one. An auditor who stops at the first strange detail may save it years of payments to a supplier that does not exist.",
+          "text": "The rule draws a line between bad luck and neglect. A skilled forgery with nothing odd about it can fool a careful auditor. A clumsy one, passed over because \"authenticating is not our job\", is a different matter.\n\nSuppose that Bear Co. shows its auditor a signed contract for a $2,000,000 sale. The customer's name is spelled one way on the first page and another way on the signature page. A staff member sees it, assumes a typing error, and marks the contract as inspected.\n\nSomeone at Bear had built the contract from two others. There was no sale. Revenue, receivables, and income are overstated by the invented $2,000,000, less any cost recorded with it, and a new investor buys in at a price based on that contract.\n\nThe staff member did not need to be an expert. A call to the customer would have settled it in minutes.\n\nThe other half of the rule protects everyone from the opposite waste. If each of a thousand ordinary invoices had to be proved genuine, clients would pay several times the fee, and the odd contract would wait in line behind them.",
           "followups": [
-            "How does professional skepticism apply here?",
             "What must the auditor do if fraud is found?",
-            "Are electronic documents harder to trust?"
+            "Who could help assess a doubtful document?",
+            "What makes a contract sent by the customer more reliable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.authenticating-documents.card-plain": 1,
-        "aud-audit-evidence.authenticating-documents.card-example": 1,
-        "aud-audit-evidence.authenticating-documents.card-matters": 1
+        "aud-audit-evidence.authenticating-documents.card-example": 2,
+        "aud-audit-evidence.authenticating-documents.card-matters": 2,
+        "aud-audit-evidence.authenticating-documents.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "3ca082bc05bd",
       "answers": [
         {
-          "id": "aud-audit-evidence.one-assertion-for-another.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Counting tells you how many. It does not tell you how much they are worth, or whose they are. A thousand phones on a shelf are a thousand phones whether they are this year's model or five years old, and whether the store bought them or is holding them for someone else.\n\nSo a perfect count earns full marks on one question and no credit on the others. The auditor cannot say, \"We are so sure that the goods are there that we need less evidence of their value.\" Each claim about the inventory needs evidence of its own.",
+          "id": "aud-audit-evidence.one-assertion-for-another.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each assertion is a separate claim, and the evidence for one does not carry over to the next. A count shows that the goods are there. It does not show their value or their owner.\n\n**Why strength does not help.** A perfect count raises confidence in *existence* to nearly 100%. Confidence in *valuation* stays where it was, because the count asked nothing about price. More counting does not change that.\n\n**What each other assertion needs.**\n\n- **Valuation:** the cost on supplier invoices, and selling prices after year-end, to see whether the goods are worth what the books say.\n- **Rights:** purchase documents and consignment agreements, to see whether some goods belong to others.\n- **Completeness:** a test from the floor to the records, or goods in transit at year-end.\n\n**What is allowed.** One procedure may give evidence about *several* assertions. An auditor who sees dusty, broken goods during a count has learned something about valuation too. That counts, as far as it goes. What it cannot do is let the strong part of the evidence stand in for the missing part.\n\n**How auditors avoid the gap.** They plan by assertion. For each one that matters, they name the procedure that addresses it.\n\nAn exam question may repeat this with receivables. A customer can confirm a balance and still have no money to pay it, so confirmations support existence, not collectibility.",
           "followups": [
-            "What evidence supports inventory valuation?",
             "How does the auditor test who owns the goods?",
-            "Does a count tell anything about valuation at all?"
+            "What evidence supports the value of receivables?",
+            "Which procedures give evidence on several assertions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.one-assertion-for-another.card-example.v1",
+          "id": "aud-audit-evidence.one-assertion-for-another.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s staff count 10,000 winter jackets, and the auditor's test counts match exactly. The jackets are on the books at $60 each, or $600,000.\n\nThe auditor then looks at sales after year-end: the style is out of fashion and sells for $45, with $5 of selling costs. Net realizable value is $45 - $5 = $40, so each jacket is overstated by $60 - $40 = **$20**.\n\nA shipping paper also shows that 500 of them belong to another company and are at Cub on consignment, so they should not be on its books at all. The count was flawless and said nothing about either problem.",
+          "text": "Cub Co.'s staff count 10,000 winter jackets, and the auditor's test counts match exactly. The jackets are on the books at $60 each, or $600,000.\n\n1. **Existence: settled.** The count was clean.\n2. **Rights: test separately.** A shipping paper shows that 500 of the jackets belong to another company and are at Cub on consignment. They come off the books: 500 × $60 = $30,000. Cub owns 9,500.\n3. **Valuation: test separately.** The style is out of fashion. After year-end it sells for $45, with $5 of selling costs, so net realizable value is $45 - $5 = $40. Each jacket is overstated by $60 - $40 = $20, or 9,500 × $20 = $190,000 in all.\n\nTotal overstatement: $30,000 + $190,000 = **$220,000**, on a flawless count.\n\n**Change one fact.** The jackets sell for $90, with the same $5 of selling costs. Net realizable value is $85, above cost, so no write-down is needed. The auditor learned that from the sales records, not from the count, and still had to look.",
           "followups": [
-            "Would the write-down cover the consigned jackets?",
-            "How would the auditor find consigned goods?",
-            "What are the relevant assertions for inventory?"
+            "How would the auditor find other consigned goods?",
+            "What entry corrects the consigned jackets?",
+            "Which procedure is the auditor's test count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.one-assertion-for-another.card-matters.v1",
+          "id": "aud-audit-evidence.one-assertion-for-another.card-matters.v2",
           "preset": "card-matters",
-          "text": "Clean results are persuasive to the person who gathered them. After two days of counting with no differences, the team feels that inventory is done, and valuation gets an afternoon. That is just where the money is lost: old stock exists beyond any doubt, and it is carried at prices nobody will pay.\n\nA bank lending against that inventory relies on the dollar figure, not the number of boxes. If the business fails, it finds everything on the shelf as promised and collects a third of what it lent.",
+          "text": "Clean results are most persuasive to the people who gathered them. After two days of counting with no differences, inventory feels finished, and valuation gets what is left of the afternoon.\n\nSuppose that Koala Co. carries $3,000,000 of phone cases for models that nobody uses anymore. The auditor's counts match to the last box. The team notes the excellent result, cuts the pricing tests from 60 items to 10, and happens to choose ten that sell well.\n\nThe old cases could be sold for perhaps $400,000. Inventory is overstated by $3,000,000 - $400,000 = $2,600,000, the write-down is missing from cost of goods sold, and income is overstated by the same amount. A bank that lends on inventory looks at the dollar figure, not at the number of boxes. When Koala defaults, the bank finds everything on the shelf as promised, and collects a seventh or so of what it expected.\n\nThe count was not wasted. It answered its own question. The harm came from letting that answer pay for a test that nobody then did properly.",
           "followups": [
+            "What would a full pricing test look at?",
             "Does the same idea apply to receivables?",
-            "Which procedures give evidence on several assertions?",
             "How does the auditor plan evidence by assertion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.one-assertion-for-another.card-plain": 1,
-        "aud-audit-evidence.one-assertion-for-another.card-example": 1,
-        "aud-audit-evidence.one-assertion-for-another.card-matters": 1
+        "aud-audit-evidence.one-assertion-for-another.card-example": 2,
+        "aud-audit-evidence.one-assertion-for-another.card-matters": 2,
+        "aud-audit-evidence.one-assertion-for-another.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "b6d848d1f9d6",
       "answers": [
         {
-          "id": "aud-audit-evidence.inconsistent-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two witnesses tell different stories. A fair investigator does not pick the one they like. They go and find out.\n\nAuditors face a pull toward the easy version, since most evidence supports the client and one odd document looks like a nuisance. The duty is to treat it as a question that needs an answer: do something more until it is clear which is right. And if one answer from the client proved wrong, the auditor has to wonder what else is. Other work that relied on the same person or the same records may need another look.",
+          "id": "aud-audit-evidence.inconsistent-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When two pieces of evidence disagree, the auditor has to do something more until it is clear which one is right. It may not pick the version it prefers.\n\n**What sets off the duty.** Two situations: evidence from one source is inconsistent with evidence from another, or the auditor doubts that some information is reliable.\n\n**The first step: resolve it.** *Additional* procedures are new work, such as getting the carrier's delivery record. *Modified* procedures are planned work done differently, such as confirming the terms of a sale and not only the amount.\n\n**The second step: look around.** If one answer from the client proved wrong, what else rests on the same person, record, or control? That may mean testing more items or raising the assessed risk.\n\n**Why both directions are mentioned.** Most evidence supports management, simply because most amounts are right. So there is a pull to treat the odd item as noise. The standards say to evaluate evidence whether it *corroborates or contradicts*.\n\n**What does not count as resolving it.**\n\n- Asking the client and writing down the answer, with no support.\n- Going with the majority of the documents.\n- Leaving the odd item in the file without comment.\n\nAn inconsistency is not proof of fraud, or even of error. On the exam, choices such as \"issue a qualified opinion\" or \"withdraw\" come too early. The first answer is further procedures.",
           "followups": [
-            "Can the auditor accept the client's explanation?",
             "What if the conflict cannot be resolved?",
-            "Is contradictory evidence always a sign of fraud?"
+            "Can the auditor accept the client's explanation?",
+            "Which evidence is most reliable when sources disagree?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.inconsistent-evidence.card-example.v1",
+          "id": "aud-audit-evidence.inconsistent-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. says that a $450,000 sale to Polar Inc. took place on December 29. The invoice agrees. Polar's confirmation agrees with the amount, but adds, \"Goods received January 9, FOB destination.\"\n\nThe two do not fit: under those terms the sale belongs to January. The auditor gets the carrier's delivery record, which shows January 9, and the signed contract, which says FOB destination. December revenue is overstated by $450,000.\n\nIt does not stop there. The same clerk recorded all late December sales, so the auditor extends its cutoff test to the rest of them.",
+          "text": "Bear Co. says that a $450,000 sale to Polar Inc. took place on December 29, and the invoice agrees. Polar's confirmation agrees with the amount, but adds, \"Goods received January 9, FOB destination.\"\n\n1. **See the conflict.** Under those terms, the sale belongs to January, when the goods arrived.\n2. **Get more evidence.** The carrier's record shows delivery on January 9. The signed contract says FOB destination.\n3. **Conclude.** December revenue and receivables are overstated by $450,000. The goods were still Bear's at year-end, so inventory is understated by their cost.\n4. **Consider the rest.** The same clerk recorded all the late December sales, so the auditor extends its cutoff test to those.\n\n**Change one fact.** The contract says FOB *shipping point*, and the carrier picked up the goods on December 29. Polar's note about the terms was mistaken, and the December sale stands. The auditor still had to get the contract and the carrier's record. The conflict disappeared because of them, not because Bear's version looked more likely.",
           "followups": [
-            "What if the contract had said FOB shipping point?",
+            "Does cost of goods sold need correcting too?",
             "How does this affect the assessed risk of revenue?",
-            "Does cost of goods sold need correcting too?"
+            "Why did the confirmed amount agree despite the error?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.inconsistent-evidence.card-matters.v1",
+          "id": "aud-audit-evidence.inconsistent-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "Large misstatements often leave a trace that somebody saw: a customer's note, a number that did not match, a manager's odd remark. The file shows that it was noticed and explained away. After the company collapses, that page is the first thing investors' lawyers put in front of the auditor.\n\nThe conflict is also the cheapest lead an audit ever gets. It points to a place, a person, and a transaction. An auditor who follows it may find an error of $450,000 in one afternoon that no random sample would have picked.",
+          "text": "Large misstatements often leave a trace that somebody saw: a customer's note, a number that did not match, a manager's odd remark. What the auditor does next decides whether the audit works.\n\nSuppose that Panda Industries reports $4,000,000 of inventory at an outside warehouse. The warehouse's own reply says $2,500,000. The auditor asks Panda's controller, who says, \"Their system is always behind.\" It sounds sensible. The explanation goes into the file, and the work moves on.\n\nThe warehouse was right. Goods worth $1,500,000 had been sold months before and never taken off the books. Inventory is overstated by $1,500,000, cost of goods sold is too low, and income is too high. When Panda later runs out of money, that page of the file is the first one that the investors' lawyers show the auditor.\n\nA conflict like this is also the cheapest lead an audit ever gets. It names a place, an amount, and a person to ask. An afternoon with the warehouse's release records would have found an error that a random sample could easily have missed.",
           "followups": [
-            "How should resolved inconsistencies be documented?",
-            "What role does skepticism play here?",
-            "When does a contradiction change the audit plan?"
+            "What evidence would have tested the controller's explanation?",
+            "When does a contradiction change the audit plan?",
+            "Why is the warehouse's reply more reliable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.inconsistent-evidence.card-plain": 1,
-        "aud-audit-evidence.inconsistent-evidence.card-example": 1,
-        "aud-audit-evidence.inconsistent-evidence.card-matters": 1
+        "aud-audit-evidence.inconsistent-evidence.card-example": 2,
+        "aud-audit-evidence.inconsistent-evidence.card-matters": 2,
+        "aud-audit-evidence.inconsistent-evidence.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "dcfb773e815f",
       "answers": [
         {
-          "id": "aud-audit-evidence.evidence-cannot-be-obtained.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor's opinion says, \"We looked, and this is fair.\" In an area where it could not look, it cannot say that. It does not know that anything is wrong. It simply does not know.\n\nSo the report has to tell the reader. If the unknown part could be material but is confined, the auditor gives an opinion with an exception for that part, which is a qualified opinion. If it could reach through most of the statements, an exception would leave little standing, and the auditor gives no opinion at all. That is a disclaimer.",
+          "id": "aud-audit-evidence.evidence-cannot-be-obtained.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor cannot say that something is fair when it was unable to look, so the report has to say that a part is unverified.\n\n**What a scope limitation is.** Evidence that the auditor needs *cannot be obtained*. The records burned, a client refuses access, or the auditor was hired after the count and nothing else can fill the gap. The auditor tries other procedures first. If they give enough evidence, there is no limitation.\n\n**Cost is not a limitation.** Evidence that is expensive or awkward to get can still be got. The auditor has to get it.\n\n**Which report follows.**\n\n- **Qualified,** when the possible effect is material but confined. The auditor stands behind everything except that part.\n- **Disclaimer,** when the possible effect is material *and* pervasive, meaning that it could run through much of the statements. The auditor gives no opinion.\n\n**Why never adverse.** An adverse opinion says that the statements *are* misstated. Here the auditor does not know that. The missing evidence might have shown that all was well. This is a tempting wrong choice on the exam.\n\nSo ask two things. What kind of problem is it: a known misstatement, or missing evidence? Missing evidence leads to the qualified and disclaimer pair. Then ask how far it could reach. That picks one of the two.",
           "followups": [
+            "When is a scope limitation pervasive?",
             "Does it matter who caused the limitation?",
-            "Is expensive evidence the same as unobtainable evidence?",
+            "What alternative procedures might fill the gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-evidence.evidence-cannot-be-obtained.card-example.v2",
+          "preset": "card-example",
+          "text": "A fire in October destroyed Koala Co.'s records for one of its nine stores. That store's inventory and sales are material.\n\n1. **Try other routes.** The auditor uses supplier statements, bank deposits, and the store's tax filings. They cover some of the year, not enough.\n2. **Name the problem.** Sufficient appropriate evidence cannot be obtained. That is a scope limitation.\n3. **How far could it reach?** The other eight stores are fully supported. The possible effect is material but contained.\n4. **Report.** A **qualified opinion**, \"except for the possible effects\" of the matter.\n\nIf the fire had been at the head office and had taken the records of all nine stores, it could affect most of the statements, and the answer would be a **disclaimer**.\n\n**Change one fact.** The store's sales and stock records turn out to be backed up at an outside service. Restoring them costs $15,000, and Koala would prefer not to pay. The evidence *can* be obtained, so cost does not excuse the gap. The auditor asks Koala to restore the records and tests them.",
+          "followups": [
+            "Would supplier statements ever be enough?",
+            "What if Koala refuses to restore the backup?",
+            "Which paragraph of the report explains the fire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-evidence.evidence-cannot-be-obtained.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A reader takes silence as approval, so an auditor who could not check something has to say so.\n\nSuppose that Kodiak Co. owns a foreign business carried at $8,000,000, a large part of its assets. Its auditor is not allowed to visit and gets no records. The partner decides that the client has always been honest and signs a normal report. The file mentions \"limited access\" on one page.\n\nThe foreign business had lost its main contract and was worth almost nothing. Investments and income are overstated by several million dollars. A bank lends on the strength of a clean report, believing that a professional had looked at the $8,000,000. Nobody had, and nobody told the bank.\n\nA qualified opinion or a disclaimer would not have needed to say that the figure was wrong. It would have said that the figure was *not checked*. A lender can act on that.\n\nThe consequence also helps the auditor to get the evidence. \"We can't show you those records\" has a price, and many obstacles disappear once management understands what the report will otherwise say.",
+          "followups": [
+            "May the auditor withdraw instead?",
+            "Should governance be told about the limitation?",
             "How is this different from an adverse opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-evidence.evidence-cannot-be-obtained.card-example.v1",
-          "preset": "card-example",
-          "text": "A fire in October destroyed Koala Co.'s records for one of its nine stores. That store's inventory and sales are material. The auditor tries other routes first: supplier statements, bank deposits, the store's tax filings. They cover some of the year, not enough.\n\nThe other eight stores are fine, so the possible effect is material but contained. The auditor issues a **qualified opinion**, \"except for the possible effects\" of the matter.\n\nIf the fire had been at the head office and taken the records of all nine stores, the answer would be a **disclaimer**.",
-          "followups": [
-            "What alternative procedures should come first?",
-            "Would cost be a reason to stop looking?",
-            "Which paragraph of the report explains this?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-evidence.evidence-cannot-be-obtained.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A reader takes silence as approval. If the auditor could not check the inventory of a major store and signs a normal report, the bank believes that someone did. It then lends on a number that nobody outside the company has seen tested.\n\nThe consequence also gives the auditor a firm answer to a client who refuses access. \"We cannot show you that contract\" has a price: a report that lenders and investors will question. Many limitations disappear once management understands that the alternative is a qualified opinion.",
-          "followups": [
-            "When is a scope limitation pervasive?",
-            "May the auditor withdraw instead?",
-            "Should governance be told about the limitation?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.evidence-cannot-be-obtained.card-plain": 1,
-        "aud-audit-evidence.evidence-cannot-be-obtained.card-example": 1,
-        "aud-audit-evidence.evidence-cannot-be-obtained.card-matters": 1
+        "aud-audit-evidence.evidence-cannot-be-obtained.card-example": 2,
+        "aud-audit-evidence.evidence-cannot-be-obtained.card-matters": 2,
+        "aud-audit-evidence.evidence-cannot-be-obtained.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "5a24618be133",
       "answers": [
         {
-          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Recalculation checks the math. Someone multiplied and added, so you multiply and add again and see whether you get the same number.\n\nReperformance does the whole task over. Someone matched an order, a receipt, and an invoice, or worked through a bank reconciliation, so you start from the same documents and carry out the steps yourself to see where you end up. There may be adding in it, but the task is bigger than the adding.\n\nA test: if a calculator alone could do it, it is recalculation. If you need the employee's instructions and documents, it is reperformance.",
+          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Recalculation checks the *math*. Reperformance does the whole *task* over.\n\n**Recalculation** starts from the client's own figures. Someone multiplied and added, so the auditor multiplies and adds again. It may be done by hand or with software for every line. It gives strong evidence that the arithmetic is right, and it accepts the inputs as they are.\n\n**Reperformance** starts from the original documents. Someone matched an order, a receipt, and an invoice, or prepared a bank reconciliation. The auditor carries out the same steps independently and sees where it ends up. That tests the choices and the matching, not only the sum. It is mostly used to test **controls**, because it shows whether the control would have caught an error.\n\n**A quick test.** If a calculator alone could do it, it is recalculation. If you need the employee's instructions and the documents, it is reperformance.\n\n**They can sit in one task.** Redoing a bank reconciliation includes some adding. The procedure is still reperformance, because the adding is only one step of it.\n\nExamples are usually clear once you ask what was repeated. \"Footed the sales journal\" and \"recomputed depreciation\" are recalculation. \"Independently performed the three-way match\" is reperformance. Checking a signature on someone else's match is neither. It is inspection.",
           "followups": [
-            "Which one can test a control?",
-            "Is redoing an aging recalculation or reperformance?",
-            "Can software do either of them?"
+            "Which procedure is strongest for testing a control?",
+            "Can software do either of them?",
+            "What are the seven types of audit procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-example.v1",
+          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-example.v2",
           "preset": "card-example",
-          "text": "Honey Entertainment's accountant prepares the December bank reconciliation.\n\nThe auditor adds up the list of outstanding checks and gets the same $84,200. That is **recalculation**: the arithmetic is right.\n\nThen the auditor takes the bank statement and the cash ledger and prepares the reconciliation from the start, deciding for itself which checks have cleared. It finds that a $6,000 check on the outstanding list had cleared on December 28. That is **reperformance**.\n\nThe sum was right, and the list was wrong. Only redoing the work showed it.",
+          "text": "Honey Entertainment's accountant prepares the December bank reconciliation.\n\n1. **Recalculation.** The auditor adds up the list of outstanding checks and gets the same $84,200. The arithmetic is right.\n2. **Reperformance.** The auditor takes the bank statement and the cash ledger and prepares the reconciliation from the start, deciding for itself which checks have cleared. It finds that a $6,000 check on the outstanding list had cleared on December 28.\n3. **What that means.** Outstanding checks should be $84,200 - $6,000 = $78,200. The sum was right, and the list was wrong. Only redoing the work showed it.\n4. **Follow up.** The reconciliation seemed to balance with a check that should not have been there, so something else for $6,000 must be hidden in it. The auditor looks for it.\n\n**Change one fact.** The accountant's list is right, but adds up to $84,200 when the true total is $82,400. Two digits were switched. Recalculation alone would find that error.",
           "followups": [
-            "What would the $6,000 error do to cash?",
-            "Does this test a control or a balance?",
-            "How reliable is reperformance as evidence?"
+            "Does redoing the reconciliation test a control or a balance?",
+            "What might be hiding the other $6,000?",
+            "How reliable is evidence from reperformance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-matters.v2",
+          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-matters.v3",
           "preset": "card-matters",
-          "text": "Perfect arithmetic on wrong inputs still gives a wrong number. An auditor who re-adds a column and writes \"reperformed\" in the file claims far more than was done. The matching, the judgment, and the approvals behind the column were never tested.\n\nIf the team then relies on the client's controls over that column and reduces its other tests, the gap spreads. Duplicate payments can go on for months, and a reviewer reading the file has no way to see it, because the word used was the wrong one.",
+          "text": "Perfect arithmetic on wrong inputs still gives a wrong number, so the auditor has to know which of the two it has checked.\n\nSuppose that Bear Co.'s clerk is supposed to match every invoice with an order and a receiving report before payment. The auditor picks 40 invoices, multiplies quantity by price, and gets the invoice totals every time. The file says \"reperformed the matching control, no exceptions\". On that basis, the team relies on the control and cuts its tests of purchases.\n\nThe clerk had stopped matching in April. Since then, Bear paid $280,000 for goods that never arrived. Those invoices multiply correctly too. Inventory or expenses are overstated by $280,000, and the owners have paid for nothing.\n\nHad the auditor truly redone the match, it would have looked for 40 receiving reports and found some missing in the first hour.\n\nThe wrong word did damage of its own. A partner who reads \"recalculated\" knows that the matching is still untested and asks about it. A partner who reads \"reperformed\" assumes that it was done, and nobody asks again.",
           "followups": [
-            "Which gives stronger evidence about a control?",
             "What can recalculation be used for on its own?",
-            "How should the auditor document each procedure?"
+            "What would inspecting the clerk's initials have shown?",
+            "When may the auditor rely on a control?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "aud-audit-evidence.recalculation-vs-reperformance.card-plain": 1,
-        "aud-audit-evidence.recalculation-vs-reperformance.card-example": 1,
-        "aud-audit-evidence.recalculation-vs-reperformance.card-matters": 2
+        "aud-audit-evidence.recalculation-vs-reperformance.card-example": 2,
+        "aud-audit-evidence.recalculation-vs-reperformance.card-matters": 3,
+        "aud-audit-evidence.recalculation-vs-reperformance.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "5636e4ba8739",
       "answers": [
         {
-          "id": "aud-audit-evidence.inspection-vs-observation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Are you looking at people or at things? If someone else is doing a job and you stand and watch, that is observation. If you pick up a document, or walk up to a machine and look it over, that is inspection.\n\nThe difference decides how long the evidence lasts. A paper stays the same whether you read it in June or in January. A person may work with great care while you are standing there and cut corners the next day. So what you saw is good for the moment you saw it, and not much beyond.",
+          "id": "aud-audit-evidence.inspection-vs-observation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Are you looking at people or at things? Watching someone else do a job is observation. Examining a paper, a file, or a machine yourself is inspection.\n\n**What inspection gives.** A document stays the same whether you read it in June or in January, so it can speak for any date in the year. Inspecting an *asset* shows that it exists. It does not by itself show who owns it or what it is worth.\n\n**What observation gives.** Direct knowledge of how a job is done, which no document can give. It has two limits:\n\n- It covers only the moment when the auditor was there.\n- People may work with more care while they are being watched.\n\nSo an observation usually needs support from other evidence for the rest of the year.\n\n**When observation is the natural choice.** For work that leaves no paper trail, such as whether two different people open the mail and record the cash.\n\n**The inventory count is the classic mix.** Watching the client's staff count is observation. The auditor's own test counts, and opening a carton, are inspection of tangible assets. Questions that describe both ask you to tell them apart.\n\nLook for the verb and its object. \"Watched the clerk\" is observation. \"Examined the approvals on 40 purchase orders\" is inspection, even though it is about a control.",
           "followups": [
-            "Can one visit include both procedures?",
             "How does the auditor extend an observation over the year?",
-            "Which works for controls that leave no paper trail?"
+            "Can inspection test whether a control worked?",
+            "What does inspecting an asset say about ownership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.inspection-vs-observation.card-example.v1",
+          "id": "aud-audit-evidence.inspection-vs-observation.card-example.v2",
           "preset": "card-example",
-          "text": "On December 31 the auditor visits Panda Industries' warehouse.\n\n- It stands by while two workers count aisle 4 and sees that they tag each pallet: **observation**.\n- It opens six cartons and checks that they hold the goods on the label: **inspection** of tangible assets.\n- It reads the last ten shipping documents of the day: **inspection** of documents.\n\nIf the workers skip pallets on the top shelf, only the first would show it. If a carton is full of packing paper, only the second would. One visit, two procedures, and different things learned from each.",
+          "text": "On December 31, the auditor visits Panda Industries' warehouse.\n\n1. **It stands by while two workers count aisle 4** and sees that they tag each pallet. That is **observation** of a process.\n2. **It opens six cartons** and checks that they hold the goods on the label. That is **inspection** of tangible assets.\n3. **It reads the last ten shipping documents of the day.** That is **inspection** of documents.\n\nEach one can find something that the others cannot. If the workers skip pallets on the top shelf, only the first would show it. If a carton is full of packing paper, only the second would. If a truck left on December 31 and its goods were counted anyway, the third helps to find out.\n\n**Change one fact.** The auditor arrives on January 2, when the count is over, and reads the signed count sheets. Nobody is counting, so there is no observation. Reading the sheets is **inspection**, and it says what the workers wrote, not how they worked.",
           "followups": [
-            "What are the test counts at an inventory count called?",
-            "What does inspecting the cartons say about ownership?",
-            "Why does the auditor note the last shipping documents?"
+            "What could the auditor do on January 2 instead?",
+            "Which assertion does opening cartons support?",
+            "Why note the last shipping documents of the day?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.inspection-vs-observation.card-matters.v1",
+          "id": "aud-audit-evidence.inspection-vs-observation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A file that says \"inspected the approval process\" when someone watched it once misleads the next reader. They will think that signed documents were examined for the year. In truth, the only evidence is one afternoon when the staff knew they were being watched.\n\nIf approvals stopped in the spring, no one would find out, and payments without approval would run through expenses. Naming the procedure properly shows what is still missing, usually an inspection of documents from the other months.",
+          "text": "The name of the procedure tells the next reader how much of the year has been covered.\n\nSuppose that Polar Inc. requires a manager to approve every payment over $20,000. The auditor watches the manager approve a batch one afternoon in October. The file says \"inspected payment approvals, no exceptions\".\n\nThe partner reads this and assumes that signed documents from the whole year were examined. The team relies on the control and does less testing of expenses.\n\nIn fact, the manager had been away from March to June, and nobody approved anything. In those months, a clerk paid $210,000 to a company of their own, recorded as consulting expense. A theft sits in the statements as an ordinary cost, and the owners learn that their money is gone only when the clerk leaves.\n\nThe October afternoon was good evidence about October. The word \"inspected\" stretched it over twelve months. Had the file said \"observed on one afternoon\", the partner would have asked about the other eleven months, and inspecting a sample of payments from March to June would have shown empty signature lines at once.",
           "followups": [
-            "What are the seven types of audit procedures?",
-            "Which procedure gives the weakest evidence?",
-            "Can inspection test whether a control worked?"
+            "Which procedure suits controls that leave no paper?",
+            "Is observation stronger than inquiry?",
+            "What makes documentary evidence more reliable than oral?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.inspection-vs-observation.card-plain": 1,
-        "aud-audit-evidence.inspection-vs-observation.card-example": 1,
-        "aud-audit-evidence.inspection-vs-observation.card-matters": 1
+        "aud-audit-evidence.inspection-vs-observation.card-example": 2,
+        "aud-audit-evidence.inspection-vs-observation.card-matters": 2,
+        "aud-audit-evidence.inspection-vs-observation.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "79628db9960c",
       "answers": [
         {
-          "id": "aud-audit-evidence.inquiry-alone.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Asking is free, and so is answering. The controller may be mistaken, may not know what the sales team promised, or may have a reason to give the comfortable answer. None of that shows in the words \"all sales are final.\"\n\nSo the auditor treats the answer as a claim to check. If it is true, there will be signs: contracts with no return clause, few goods coming back in January. If it is not, those same places show it. Asking a salesperson helps too, since that is the one who was in the room when the deal was made.",
+          "id": "aud-audit-evidence.inquiry-alone.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An answer is a claim, and the auditor's job is to check claims. The controller may be right. Nothing in the words \"all sales are final\" shows it.\n\n**Why an honest answer can be wrong.** The controller sees invoices, not the conversations in which sales are made. A salesperson may have promised something that never reached accounting.\n\n**Why a dishonest one is possible.** The controller may be under pressure to report the revenue, and saying the comfortable thing costs nothing.\n\n**What corroboration looks like.** If all sales really are final, there will be signs of it.\n\n- **Contracts** have no return clause.\n- **January and February** bring back few goods.\n- **Sales staff** tell the same story without being led to it.\n\nIf sales are not final, the same places show that too. That is what makes them useful: they could prove the answer wrong.\n\n**What is not corroboration.** Asking the same person again does not help. Nor does a written representation from management on its own. It is the same claim in writing.\n\n**What the rule does not say.** Inquiry is not useless. It is used all through the audit, and it tells the auditor where to look. The exam's point is the word \"alone\". A choice that says the inquiry is sufficient because the controller is experienced, or honest, is wrong.",
           "followups": [
-            "Is inquiry ever enough on its own?",
             "What makes a good open question?",
-            "What if contracts and answers disagree?"
+            "What if contracts and answers disagree?",
+            "Is inquiry ever enough on its own?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.inquiry-alone.card-example.v1",
+          "id": "aud-audit-evidence.inquiry-alone.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s controller tells the auditor that no customer has special payment terms.\n\nThe auditor asks a warehouse supervisor what the end of the year was like. \"Crazy. We shipped a truckload to one customer who hadn't even ordered it. They said to hold it and pay when they sell it.\"\n\nThe auditor then reads that customer's file and finds an email agreeing to those terms, on $320,000 of recorded sales. January's cash receipts show no payment.\n\nNothing here shows that the controller lied. Perhaps nobody told them. But the first answer, on its own, was wrong.",
+          "text": "Koala Co.'s controller tells the auditor that no customer has special payment terms.\n\n1. **Ask someone outside accounting.** A warehouse supervisor describes the end of the year: \"Crazy. We shipped a truckload to a customer who hadn't even ordered it. They said to hold it and pay when they sell it.\"\n2. **Inspect.** The auditor reads that customer's file and finds an email agreeing to those terms, on $320,000 of recorded sales.\n3. **Look after year-end.** January's cash receipts show no payment from the customer.\n4. **Conclude.** The $320,000 looks like goods on consignment, not a finished sale. December revenue and receivables appear overstated.\n\nNothing shows that the controller lied. Perhaps nobody told them. But the first answer, on its own, was wrong.\n\n**Change one fact.** The contracts show ordinary terms, the warehouse remembers nothing odd, and the December invoices were paid in January. The controller's answer is now supported. The words are the same as before, and the auditor can rely on them because of the other three things.",
           "followups": [
-            "How should revenue be recorded on this shipment?",
-            "What should the auditor do next about other customers?",
-            "Would a confirmation have found this?"
+            "What should the auditor do about other customers?",
+            "Would a confirmation have found these terms?",
+            "Which cost entry goes with the $320,000 correction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.inquiry-alone.card-matters.v2",
+          "id": "aud-audit-evidence.inquiry-alone.card-matters.v3",
           "preset": "card-matters",
-          "text": "Side agreements are made to be kept from the accountants and the auditors. If the auditor writes down \"per controller, all sales are final\" and moves on, sales that customers can undo go in as earned revenue. Profit looks strong in December, and the returns arrive in February, after investors have bought shares at the higher price.\n\nAfterward the file would show a single line of conversation behind the largest number in the statements. Reading a few contracts takes an hour or two and leaves something that can be shown to anyone.",
+          "text": "Side agreements are made to be kept from the accountants and the auditors, so asking an accountant is a poor way to find them.\n\nSuppose that Sloth Bear Co. sells $1,800,000 of heaters to three chains in December, with a private promise that unsold heaters can come back until March. The auditor asks the controller about returns. \"All sales are final.\" That goes into the file, and the next area begins.\n\nIn February, $1,300,000 of heaters come back. December's revenue, receivables, and income were overstated, and no liability for expected refunds was recorded. Investors who bought in January, when the profit was announced, paid for sales that had only gone out for a walk.\n\nAfterward, the file shows one line of conversation behind the largest sales of the year. No reader could tell whether the auditor had believed it, doubted it, or thought about it.\n\nReading three contracts and the February returns would have taken an hour or two. It leaves something that can be shown to anyone, and it gives the controller a chance to learn what the sales team had promised.",
           "followups": [
-            "What procedures usually corroborate an inquiry?",
-            "How should an auditor phrase questions in an interview?",
-            "Does a representation letter fix weak inquiry evidence?"
+            "Does a representation letter fix weak inquiry evidence?",
+            "Who else outside accounting is worth asking?",
+            "How do returns after year-end show the real terms?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-audit-evidence.inquiry-alone.card-plain": 1,
-        "aud-audit-evidence.inquiry-alone.card-example": 1,
-        "aud-audit-evidence.inquiry-alone.card-matters": 2
+        "aud-audit-evidence.inquiry-alone.card-example": 2,
+        "aud-audit-evidence.inquiry-alone.card-matters": 3,
+        "aud-audit-evidence.inquiry-alone.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "0fb8d59e32ce",
       "answers": [
         {
-          "id": "aud-audit-evidence.interview-follow-up.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Someone has just let slip that the big customers can give the goods back. If that is so, those sales were not finished when they were booked, and part of the income may belong to a later time or to nobody.\n\nOne remark is not proof, but it is a lead. First learn its size while the person is still talking: who, how much, who agreed to it. Then stop talking and look. The contracts say what was promised, and the goods that came back in January show what really happened. A casual comment becomes evidence only once something on paper supports it.",
+          "id": "aud-audit-evidence.interview-follow-up.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A casual remark is a lead, not evidence yet. The two steps first make it specific and then find out whether it is true.\n\n**Step 1: ask while the person is still talking.** Each question gives the auditor something to use.\n\n- *Which customers?* Now there are names, and the sales to them can be added up.\n- *How often do goods come back?* One return in three years is different from a third of every shipment.\n- *Who approved it?* An approved policy that accounting never heard of is a control problem. A quiet promise may be something worse.\n\nOpen questions work best: \"Tell me how that works.\" A question such as \"But that's rare, right?\" invites a yes.\n\n**Step 2: look at things that do not depend on the person.** Contracts and emails say what was promised. Returns after year-end say what happened.\n\n**Why \"too early\" is the issue.** If a customer can send back whatever does not sell, the company does not know in December how much of the sale it will keep. Recording the full amount then puts revenue in the wrong period, or records some that will never be earned.\n\n**The contradiction counts too.** If the controller has said that all sales are final, one of the two is wrong, and the auditor has to resolve it.\n\nExam choices may go wrong by stopping after step 1, or by going straight to a conclusion about fraud.",
           "followups": [
             "Should the auditor go back to the controller?",
-            "How do return rights change the revenue recorded?",
-            "What if the contracts show no return clause?"
+            "What if the contracts show no return clause?",
+            "How do return rights change the revenue recorded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.interview-follow-up.card-example.v1",
+          "id": "aud-audit-evidence.interview-follow-up.card-example.v2",
           "preset": "card-example",
-          "text": "At Polar Inc., a sales rep says over coffee, \"The outdoor chains always get a few extra months to pay if the season is slow.\"\n\n**Follow-up:** which chains? Two, together $1,600,000 of year-end receivables. How often? Every year since they signed. Who approved it? The sales director, by email.\n\n**Corroborate:** the auditor reads the two contracts, which say 30 days, then the emails, which say \"pay when sold\". Cash received through February is only $150,000.\n\nNow it has grounds to ask whether those sales should have been recorded in December at all, or whether the goods are really on consignment.",
+          "text": "At Polar Inc., a sales rep says over coffee, \"The outdoor chains always get a few extra months to pay if the season is slow.\"\n\n1. **Follow up.** Which chains? Two, which together owe $1,600,000 at year-end. How often? Every year since they signed. Who approved it? The sales director, by email.\n2. **Corroborate with documents.** The two contracts say 30 days. The emails say \"pay when sold\".\n3. **Corroborate with events.** Cash received from the two chains through February is only $150,000, less than a tenth of the balance.\n4. **Name the question.** Should these sales have been recorded in December, or are the goods really on consignment?\n\n**Change one fact.** The two chains paid the full $1,600,000 in January, and the emails only thank them for prompt payment. The remark may have been about a season long ago. The auditor writes down what was said, what it checked, and why no adjustment is needed. The follow-up was still right, because nobody could know the answer before looking.",
           "followups": [
             "Why did the contracts not show the real terms?",
-            "What does the low cash collection suggest?",
-            "Does this affect the allowance for credit losses?"
+            "Does this affect the allowance for credit losses?",
+            "Which other customers should the auditor ask about?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.interview-follow-up.card-matters.v1",
+          "id": "aud-audit-evidence.interview-follow-up.card-matters.v2",
           "preset": "card-matters",
-          "text": "Remarks like this come up once. The manager is relaxed, the auditor is there, and a week later somebody may have told the manager to be careful. An auditor who nods and changes the subject loses the best chance of the whole audit to find sales booked too early.\n\nThe amounts tend to be large, since only big customers can demand such terms. Revenue and receivables are both overstated, the bonus pool is paid out on them, and the correction comes the next year, at the expense of people who bought the shares in between.",
+          "text": "Remarks like this come up once. The manager is relaxed, the auditor is there, and a week later someone may have told the manager to be careful.\n\nSuppose that a Kodiak Co. sales manager says, \"Our two biggest customers know they can ship it back.\" The auditor nods, finishes the coffee, and moves on to the next meeting. Nothing is written down.\n\nThose two customers took $3,000,000 of goods in December. In February, $1,900,000 of them come back. Revenue, receivables, and income for the year were overstated, and the related inventory was understated. The bonuses for the year have already been paid on that income. People who bought shares in January sell in March at a loss.\n\nThe remark held everything that the auditor needed: who and what kind of promise. Two more questions would have added how much. An afternoon with the contracts and the receiving records for January would have turned it into evidence.\n\nOnly large customers can demand terms like these. That is why one overheard sentence can matter more than fifty invoices picked at random.",
           "followups": [
             "What if the manager later denies saying it?",
             "Does this raise the assessed fraud risk?",
-            "Which assertion is most affected?"
+            "How should the auditor document the conversation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.interview-follow-up.card-plain": 1,
-        "aud-audit-evidence.interview-follow-up.card-example": 1,
-        "aud-audit-evidence.interview-follow-up.card-matters": 1
+        "aud-audit-evidence.interview-follow-up.card-example": 2,
+        "aud-audit-evidence.interview-follow-up.card-matters": 2,
+        "aud-audit-evidence.interview-follow-up.card-detail": 1
       }
     },
     {
@@ -664,36 +678,36 @@
       "hash": "8490b1e73af3",
       "answers": [
         {
-          "id": "aud-audit-evidence.means-of-selecting-items.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You have a jar of coins and want to know whether any are fake. You can check **every coin**. You can check **only the gold ones**, since those are worth faking. Or you can **stir the jar, take fifty**, and judge the rest by them.\n\nEach tells you something different. Checking all leaves no doubt about the jar. Checking the gold ones tells you about the gold ones. A fair handful tells you about the whole jar, with some chance that you drew an unusual lot.\n\nThe mistake to avoid is checking the gold coins and then talking about the jar.",
+          "id": "aud-audit-evidence.means-of-selecting-items.card-detail.v1",
+          "preset": "card-detail",
+          "text": "How the items are chosen decides what the results are allowed to say.\n\n- **All items.** Nothing is left out, so there is no sampling risk. It fits a small number of large items, a significant risk that other means would not address well enough, or a calculation that a system repeats and a program can recheck for every record.\n- **Specific items.** The auditor uses judgment: high amounts, odd entries, or risky customers. This is efficient, and often the best way to find errors. But the results describe *those items only*. They were chosen because they are different, so they cannot speak for the rest.\n- **Audit sampling.** Every item has a chance of being chosen, so the results can be *projected* to the population. The price is sampling risk, the chance that the sample is not like the rest.\n\n**How they work together.** Test all the largest balances, then sample the remainder. Each part gets its own conclusion.\n\n**What is left over.** After testing specific items, ask what the untested part could hide. If it could hold a material misstatement, the auditor needs separate evidence about it, such as a sample or an analytical procedure.\n\nA trap to watch for is an auditor who confirms every balance over a certain amount and projects the error rate to the whole account. That was not sampling, so there is nothing to project.",
           "followups": [
+            "What is sampling risk?",
             "When does testing every item make sense?",
-            "Why does picking large items not count as sampling?",
-            "What is sampling risk?"
+            "What makes an item worth selecting specifically?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.means-of-selecting-items.card-example.v1",
+          "id": "aud-audit-evidence.means-of-selecting-items.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. has 3,000 receivables totaling $10 million. The auditor confirms all 25 balances over $100,000, which add up to $4 million, and finds no errors.\n\nThat settles those 25. It says **nothing** about the other $6 million. The auditor cannot write, \"25 tested, no errors, receivables are fine.\"\n\nSo it draws a random sample of 60 from the remaining 2,975 and projects what it finds onto that $6 million. And because Bear's system computes late fees the same way each month, a program rechecks the fee on **every** account. One area, all three ways of choosing.",
+          "text": "Bear Co. has 3,000 receivables totaling $10 million.\n\n1. **Specific items.** The auditor confirms all 25 balances over $100,000, which add up to $4 million, and finds no errors. That settles those 25. It says nothing about the other $10,000,000 - $4,000,000 = $6,000,000.\n2. **Sampling.** From the remaining 3,000 - 25 = 2,975 balances, it draws a random sample of 60 and projects what it finds onto the $6 million.\n3. **All items.** Bear's system computes late fees the same way every month, so a program rechecks the fee on every account. No projection is needed.\n\nOne area used all three, and each supports a different sentence in the file.\n\n**Change one fact.** Bear has 12 receivables, not 3,000, still totaling $10 million. The auditor confirms all 12. With so few items, all of them large, a sample would save little time and leave a risk that testing everything removes.",
           "followups": [
-            "What if the sample shows a $500 error?",
+            "What if the sample of 60 shows a $500 error?",
             "Could analytical procedures cover the other $6 million?",
-            "Why is sampling risk zero for the late fees?"
+            "Why might the auditor also pick some unusual small balances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.means-of-selecting-items.card-matters.v2",
+          "id": "aud-audit-evidence.means-of-selecting-items.card-matters.v3",
           "preset": "card-matters",
-          "text": "Testing the biggest items is efficient, and it gives a dangerous sense of being finished. If the 25 largest balances, $4 million of $10 million, are clean, the other $6 million may still hold invented customers, and whoever invents customers keeps them small.\n\nAn auditor who treats the clean 25 as a sample of the whole reports on accounts it never touched. Naming the method keeps the conclusion honest: these balances were checked, those were estimated, and the rest still needs evidence. The reader of the opinion is relying on all $10 million.",
+          "text": "Testing the biggest items is efficient, and it gives a dangerous feeling of being finished.\n\nSuppose that Grizzly Inc. has $20 million of receivables. The auditor confirms the 30 largest, $9 million, and all agree. The file says, \"Confirmed 30 balances, no exceptions. Error rate of 0% projected to the account.\"\n\nNothing can be projected from those 30. The other $11 million includes 140 invented customers owing about $15,000 each, $2,100,000 in all. Whoever makes up customers keeps them small, because they know that auditors look at large balances. Receivables, revenue, and income are overstated by $2,100,000, and a bank that lends on receivables is owed money by a company whose customers partly do not exist.\n\nThe 30 confirmations were good work, and their result was true. It was true of $9 million.\n\nCalling the method by its right name would have raised the next question at once. If the 30 were *specific items*, what covers the other $11 million? A sample of that part, or a look at whether the small customers paid after year-end, is the usual answer.",
           "followups": [
             "How does the auditor project a sample's errors?",
-            "What makes an item worth selecting specifically?",
+            "What if the remaining balances can't be material?",
             "Does analytics software change these choices?"
           ],
           "model": "claude-code",
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "aud-audit-evidence.means-of-selecting-items.card-plain": 1,
-        "aud-audit-evidence.means-of-selecting-items.card-example": 1,
-        "aud-audit-evidence.means-of-selecting-items.card-matters": 2
+        "aud-audit-evidence.means-of-selecting-items.card-example": 2,
+        "aud-audit-evidence.means-of-selecting-items.card-matters": 3,
+        "aud-audit-evidence.means-of-selecting-items.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "7a27ca1e0eac",
       "answers": [
         {
-          "id": "aud-audit-evidence.vouching-vs-tracing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "There are two ways for a list to be wrong. It can include something that never happened, or leave out something that did.\n\nTo catch the first, start with the list and ask of each line, \"Show me that this is real.\" That is **vouching**. To catch the second, start with what really happened and ask, \"Is this on the list?\" That is **tracing**.\n\nYou cannot find a missing guest by reading the guest list. You have to stand in the room and check each face against it. Where you start decides what you are able to find.",
+          "id": "aud-audit-evidence.vouching-vs-tracing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Where the test starts decides what it is able to find.\n\n**Vouching starts in the books.** Pick a recorded sale and look for the shipping document and the order. If there is no support, the sale may not have happened. The books hold something that they should not, an *overstatement*. That is **existence** (for balances) or **occurrence** (for transactions).\n\n**Tracing starts in the real world.** Pick a shipping document and look for it in the sales journal. If it is not there, a real sale was missed. The books lack something that they should have, an *understatement*. That is **completeness**.\n\n**Why the direction cannot be switched.** An item that was never recorded cannot be picked from the ledger, however large the sample. And a fictitious sale has no shipping document, so starting from shipping documents will never lead to it.\n\n**Which one for which account.** Companies more often overstate assets and revenue, so vouching gets a lot of use there. They more often understate debts, so payables call for a search that starts outside the ledger, such as receiving reports or bills paid after year-end.\n\nIn exam questions, ignore the verb at first, since some questions use \"trace\" loosely. Find the *population the sample was drawn from*. From the records means existence or occurrence. From source documents means completeness.",
           "followups": [
-            "Which direction matters more for revenue?",
-            "What source documents are used for completeness of payables?",
-            "Can the same documents serve both tests?"
+            "What source documents test completeness of payables?",
+            "Can the same documents serve both tests?",
+            "Does the direction matter with 100% testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.vouching-vs-tracing.card-example.v1",
+          "id": "aud-audit-evidence.vouching-vs-tracing.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s auditor tests purchases of equipment both ways.\n\n**Vouching:** it picks 20 additions from the fixed asset ledger and looks for invoices and receiving reports. One $75,000 addition has neither. It may never have been bought: a problem of **existence**.\n\n**Tracing:** it picks 20 receiving reports from the factory gate and looks for each in the ledger. A $40,000 compressor received in October is not there, because it was charged to repairs: a problem of **completeness**.\n\nNeither test could have found the other's error. The compressor was not in the ledger to be picked, and the phantom addition had no receiving report.",
+          "text": "Kodiak Co.'s auditor tests purchases of equipment both ways.\n\n1. **Vouching.** It picks 20 additions from the fixed asset ledger and looks for invoices and receiving reports. One $75,000 addition has neither. It may never have been bought, so this is a problem of **existence**. Equipment may be overstated.\n2. **Tracing.** It picks 20 receiving reports from the factory gate and looks for each in the ledger. A $40,000 compressor received in October is not there, because it was charged to repairs. This is a problem of **completeness**. Equipment is understated.\n3. **Compare.** Neither test could have found the other's error. The compressor was not in the ledger to be picked, and the phantom addition had no receiving report.\n\n**Change one fact.** The auditor picks 40 items from the ledger and none from the gate. The sample is just as large as before, 20 + 20 = 40. It may find another phantom addition, but it has no chance at all of finding the compressor.",
           "followups": [
             "How would each error affect net income?",
             "What if receiving reports are not numbered?",
             "Which direction would find a duplicate entry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.vouching-vs-tracing.card-matters.v1",
+          "id": "aud-audit-evidence.vouching-vs-tracing.card-matters.v2",
           "preset": "card-matters",
-          "text": "A test run in the wrong direction gives clean results and false comfort. Say that the worry is unrecorded debts, and the auditor picks 50 payables from the ledger and finds an invoice for each. All 50 pass. The $900,000 of bills sitting in a drawer were never in the ledger, so none of them could have been picked.\n\nThe balance sheet then shows a company that owes less than it does, and a bank lends against that picture. The fix costs nothing but thought: begin from where the missing item would be, not from the records it is missing from.",
+          "text": "A test run in the wrong direction gives clean results and false comfort, and the auditor feels better for having done it.\n\nSuppose that Panda Industries' accountant puts $900,000 of December supplier bills in a drawer until the books are closed. The auditor is worried about unrecorded debts and picks 50 payables from the ledger. It finds an invoice for each one. All 50 pass, and the worry is marked as resolved.\n\nThe bills in the drawer were never in the ledger, so none of them could have been picked. Payables are understated by $900,000. The expense or the inventory is missing too, and to the extent that it is expense, income is overstated. A bank lends to a company that seems to owe far less than it does, and in January the suppliers want to be paid from the bank's money.\n\nTesting 500 payables would have changed nothing. Starting from the receiving reports for December, or from the payments made in January, would have led to the drawer within a day. The better test takes the same time. It only begins at the other end.",
           "followups": [
             "What is the usual risk for payables and for sales?",
-            "Where does the auditor start to find unrecorded payables?",
-            "Does the direction matter with 100% testing?"
+            "Which records show goods received before year-end?",
+            "What makes a source document reliable for this test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.vouching-vs-tracing.card-plain": 1,
-        "aud-audit-evidence.vouching-vs-tracing.card-example": 1,
-        "aud-audit-evidence.vouching-vs-tracing.card-matters": 1
+        "aud-audit-evidence.vouching-vs-tracing.card-example": 2,
+        "aud-audit-evidence.vouching-vs-tracing.card-matters": 2,
+        "aud-audit-evidence.vouching-vs-tracing.card-detail": 1
       }
     }
   ]

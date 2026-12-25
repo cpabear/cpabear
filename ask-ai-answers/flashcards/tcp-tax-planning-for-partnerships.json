@@ -6,46 +6,47 @@
       "hash": "361c813e1456",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Jordan's land had already grown by $60,000 before Dana ever had a share in it. Jordan was let off paying tax when putting it into the partnership, but the tax was only put off, and Jordan's name stayed on it.\n\nWhen the land is finally sold, that old growth is Jordan's to report. Dana came in at the $180,000 value and shares only what happened after that. The land went up another $20,000 while they owned it together, so each reports half of that part.",
+          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Jordan's land had already gained $60,000 before Dana had any share in it, so that part of the gain stays with Jordan. The two share only what happened afterward.\n\n**Why no tax was due at the start.** Putting property into a partnership is tax-free. The partnership takes over Jordan's $120,000 basis, and the $60,000 of growth waits inside the land. The tax is put off, not forgiven.\n\n**Why the waiting gain is Jordan's.** Dana paid cash equal to the land's full value. If the gain were split evenly, Dana would be taxed on growth that Dana had already paid for. Section 704(c) prevents that. The gain at the time of contribution goes back to the person who brought the property in.\n\n**What the partners share.** The land rose from $180,000 to $200,000 while the partnership owned it. That $20,000 follows the partnership agreement, which here is half and half.\n\n**If the land had sold for less than $180,000,** say $160,000, the whole tax gain of $40,000 would go to Jordan. Dana would have lost value, but under the simplest method the partnership has no tax loss to give Dana.\n\n**Compared with an S corporation.** There, the full $80,000 would be divided by share ownership. An exam question may use that difference, so note which kind of entity the question describes.",
           "followups": [
-            "What if the land sold for less than $180,000?",
-            "Why wasn't Jordan taxed at the contribution?",
-            "What happens if Dana receives the land instead?"
+            "What if the property were equipment that is depreciated?",
+            "What if the partnership gave the land to Dana instead?",
+            "What if Jordan's land had lost value before the contribution?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Total gain.** The partnership took over Jordan's $120,000 basis: $200,000 - $120,000 = $80,000.\n2. **Built-in part.** $180,000 - $120,000 = $60,000, all to Jordan.\n3. **Later growth.** $200,000 - $180,000 = $20,000, or $10,000 to each partner.\n4. **Add up each partner.** Jordan has $60,000 + $10,000 = **$70,000**. Dana has **$10,000**. Together that is $80,000.\n\nThe usual slip is to split the whole $80,000 equally, $40,000 each. That works in an S corporation, which has no such rule, but not in a partnership.",
+          "text": "1. **Find the total tax gain.** The partnership took over Jordan's basis: $200,000 - $120,000 = $80,000.\n2. **Find the built-in gain.** FMV less basis on the day of the contribution: $180,000 - $120,000 = $60,000. It all goes to Jordan.\n3. **Find the later growth.** $200,000 - $180,000 = $20,000. Split equally, that is $10,000 to each partner.\n4. **Add up each partner.** Jordan: $60,000 + $10,000 = **$70,000**. Dana: **$10,000**.\n\nCheck: $70,000 + $10,000 = $80,000, the total from step 1.\n\nThe most common mistake is to split the total equally, for $40,000 each. That taxes Dana on $30,000 of Jordan's gain. Another is to give Jordan the entire $80,000, because Jordan contributed the land. Jordan's special share stops at the value on the day it went in.",
           "followups": [
-            "What if Dana owned 75% of the partnership?",
-            "How does the gain change each partner's outside basis?",
-            "What if the land had been depreciable equipment?"
+            "What if Dana owned 60% of the partnership?",
+            "What if the land sold for exactly $180,000?",
+            "How does the gain change each partner's outside basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-matters.v2",
           "preset": "card-matters",
-          "text": "An equal split would put $30,000 of Jordan's gain on Dana's return, which at a 20% rate is $6,000 of tax on growth Dana paid full price for. The rule keeps one partner from handing an old tax bill to another.\n\nIt also warns the contributor. Someone who puts $300,000 of growth into a partnership has not escaped it, and the partnership may sell in any year, whether or not the contributor is ready for the tax. That is worth settling in the agreement, along with who decides when the property is sold.",
+          "text": "The rule keeps one partner from handing an old tax bill to another. When it is missed, the partner who put in cash pays for something that partner never gained.\n\nSuppose Ava contributes a lot worth $500,000 with a basis of $200,000 to Kodiak Partners, and Ben contributes $500,000 of cash. A year later, Kodiak sells the lot for $500,000, and the preparer splits the $300,000 gain equally.\n\n- **Ben's return** shows $150,000 of gain. At 20%, that is $30,000 of tax for Ben, whose investment has not grown by a dollar.\n- **Ava's return** is short by the same $150,000, so Ava owes $30,000 plus interest once it is corrected.\n- **Waiting does not solve it.** The extra gain would raise Ben's outside basis, but Ben would recover it only on leaving the partnership, perhaps many years later.\n\nThe rule also sends a message to Ava. The $300,000 gain can become taxable whenever the partnership decides to sell, even in a year that suits Ava badly. A contributor with a large gain should ask for a say in the timing before the deed is signed.",
           "followups": [
-            "How does an S corporation handle the same facts?",
-            "Does the built-in gain affect depreciation too?",
-            "Can the contributor avoid the gain by waiting?"
+            "Can a partner avoid the built-in gain by waiting 7 years?",
+            "Which planning steps help a contributor with mortgaged property?",
+            "How would the gain be treated if Kodiak were a land dealer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-matters": 1
+        "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "c561000069c7",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.section-704c-methods.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A partner who pays cash for half of a partnership expects half of the write-offs on what it owns. But if another partner brought in equipment that was already mostly written off, there may not be enough deductions left to give.\n\nThere are three ways to deal with the gap. Leave it, and the cash partner goes without. Borrow from other real deductions the partnership has. Or write it in: give the cash partner a deduction that exists only on paper and charge the other partner the same amount of income, so the government comes out even.",
+          "id": "tcp-tax-planning-for-partnerships.section-704c-methods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three methods answer one question in different ways: what happens when there is not enough tax depreciation to give the cash partner a full share.\n\n**Where the shortfall comes from.** A partnership keeps two sets of figures for contributed property. Book depreciation is based on its value at contribution, and tax depreciation on the contributor's old basis. The cash partner paid for a share of the value, so that partner should get tax depreciation equal to the share of book. If the basis is very low, there is not that much to give.\n\n**Traditional.** The cash partner gets all the tax depreciation there is, and the rest is simply missing. The ceiling rule says that a partnership cannot allocate tax items it does not have.\n\n**Traditional with curative allocations.** The partnership makes up the difference from other real tax items of the same character, such as depreciation on equipment it bought. This works only if it has enough of them.\n\n**Remedial.** The partnership creates the missing deduction on paper and gives the contributor an equal amount of income. The two cancel, so total taxable income is unchanged. This always works.\n\n**Who prefers which.** The contributor usually likes the traditional method, and the cash partner the remedial one.\n\nTo tell the last two apart on the exam, ask whether the item is real. Curative moves actual items, and remedial creates notional ones.",
           "followups": [
-            "What are book and tax depreciation here?",
-            "Which partner does the traditional method favor?",
-            "Do these methods matter when the property is sold?"
+            "How is the shortfall computed?",
+            "Does the ceiling rule also apply when the property is sold?",
+            "What happens when the contributed property has lost value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.section-704c-methods.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.section-704c-methods.card-example.v2",
           "preset": "card-example",
-          "text": "Equal partners: Ava contributes a machine worth $80,000 with a basis of $24,000, and Ben contributes $80,000 cash. With 4 years left, book depreciation is $20,000 a year, or $10,000 each, but tax depreciation is only $6,000. All of it goes to Ben, who is $4,000 short.\n\n- **Traditional:** Ben stays $4,000 short.\n- **Curative:** the partnership also has $9,000 of depreciation on equipment it bought, normally $4,500 each. It moves $4,000 of Ava's share to Ben.\n- **Remedial:** Ben gets $4,000 of extra depreciation on paper, and Ava reports $4,000 of income.",
+          "text": "Mira and Riley are equal partners. Mira contributed a machine, and Riley contributed cash. This year, book depreciation on the machine is $24,000, so each partner's share is $12,000. Tax depreciation is only $6,000. All of it goes to Riley, who is $6,000 short.\n\n1. **Traditional.** Riley deducts $6,000, and the shortfall stays.\n2. **Curative.** The partnership also has $16,000 of depreciation on trucks it bought, normally $8,000 each. It moves $6,000 of Mira's part to Riley. Riley deducts $6,000 + $14,000 = $20,000, and Mira deducts $2,000.\n3. **Remedial.** Riley gets $6,000 of extra depreciation on paper, and Mira reports $6,000 of income. The trucks are still split evenly.\n\n**Change one fact.** Depreciation on the trucks is only $4,000, or $2,000 each. A curative allocation can move only Mira's $2,000, so Riley is still $4,000 short. The remedial method does not depend on the trucks and still makes up the full $6,000.",
           "followups": [
-            "What if there were no other depreciation to move?",
-            "How much does Ava report under each method?",
-            "How long does the shortfall last?"
+            "What if the machine's tax depreciation were $14,000?",
+            "What if Riley owned only 25%?",
+            "Why does Mira's remedial income equal Riley's deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.section-704c-methods.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.section-704c-methods.card-matters.v2",
           "preset": "card-matters",
-          "text": "The method decides which partner pays for the missing deductions. In a deal where the cash partner is $4,000 short each year for four years, the traditional method costs that partner $16,000 of deductions. At a 35% rate, that is $5,600 they would have saved.\n\nThe contributor feels the opposite. Under the remedial method, they pay tax each year on income that no one paid them. So this is something to negotiate before the money goes in, and a cash investor who signs without asking usually ends up with whatever suits the partner who brought the property.",
+          "text": "The method decides which partner bears the cost of the low basis. The choice is made in the partnership agreement, usually before anyone has computed what it is worth.\n\nSuppose Dana invests cash in Panda Partners and is $10,000 short of depreciation each year for five years. Dana's tax rate is 35%.\n\n- **Under the traditional method,** Dana gives up 35% × $50,000 = $17,500 of tax savings over the five years.\n- **Under the remedial method,** Dana gets those deductions. The contributor, Ben, reports $10,000 of income a year without receiving any cash. At 24%, that costs Ben $2,400 a year.\n\nNeither result is an error. The harm comes from surprise. If nobody raises the subject, the partnership is likely to use the traditional method, because it is the simplest. Dana then finds out from the first K-1, when there is nothing left to bargain with.\n\nBefore signing, a cash investor should ask for one figure, the tax basis of what the other partners are putting in. A contributor should ask whether the method will produce taxable income with no cash to pay the tax.",
           "followups": [
-            "What is the ceiling rule?",
-            "How is a remedial allocation computed?",
-            "Can the partnership choose any method it likes?"
+            "Which method always removes the distortion?",
+            "What gain is allocated to Ben when the property is sold?",
+            "What are other planning points for a contribution?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.section-704c-methods.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.section-704c-methods.card-example": 1,
-        "tcp-tax-planning-for-partnerships.section-704c-methods.card-matters": 1
+        "tcp-tax-planning-for-partnerships.section-704c-methods.card-example": 2,
+        "tcp-tax-planning-for-partnerships.section-704c-methods.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.section-704c-methods.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "f0e8ab1d6a68",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Pat paid full value for half of the equipment's worth, so Pat expects half of the $30,000 yearly write-off. But the tax write-off runs on what Sam originally had left in the equipment, and that is only $10,000 a year.\n\nPat gets all of it, and Sam gets nothing. That is as fair as the simple method can be: you cannot serve $15,000 of deductions from a plate that holds $10,000. Pat goes $5,000 short, because of history that belongs to Sam.",
+          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Pat gets every dollar of tax depreciation the partnership has, and it is still not enough.\n\n**What Pat was promised.** Pat put in cash equal to the full value of Sam's equipment. For tax purposes, Pat should be treated as if the partnership had bought the equipment at that value. Half of the $30,000 of book depreciation is $15,000.\n\n**What the partnership can deliver.** Tax depreciation is based on Sam's old basis, which was much lower than the value. It comes to $10,000 for the year.\n\n**Who goes first.** Tax depreciation goes to the partner who did *not* contribute the property, up to that partner's book share. Only what is left goes to the contributor. Here nothing is left for Sam.\n\n**Why it stops there.** Under the traditional method, the partnership can divide only what it really has. This limit is called the ceiling rule. The other two methods exist to deal with the missing $5,000.\n\n**Is the $5,000 lost?** Mostly it is delayed. Pat's outside basis falls by only $10,000 instead of $15,000, so Pat has a smaller gain or a larger loss on leaving the partnership one day.\n\nThe ceiling rule matters only when tax depreciation is below the other partner's book share. If tax depreciation were $18,000, Pat would get $15,000, and Sam would get $3,000.",
           "followups": [
-            "Which methods would fill Pat's gap?",
-            "Does Pat ever recover the missing $5,000?",
-            "What if tax depreciation were $18,000?"
+            "How would curative allocations fill the gap?",
+            "What does the remedial method give Sam?",
+            "Does the ceiling rule apply to a sale of the equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Pat's book share.** 50% × $30,000 = $15,000.\n2. **Tax depreciation available.** $10,000 in all.\n3. **Pat goes first.** Pat should get tax depreciation equal to the book share, $15,000, but only $10,000 exists. Pat gets **all $10,000**.\n4. **Sam's share.** $10,000 - $10,000 = $0.\n5. **Shortfall.** $15,000 - $10,000 = **$5,000**, which the traditional method leaves alone.\n\nThe usual slip is to split the tax depreciation 50/50, for $5,000 each. Book depreciation follows the partners' shares, but tax depreciation goes to the noncontributing partner first.",
+          "text": "1. **Find Pat's share of book depreciation.** 50% × $30,000 = $15,000.\n2. **Find the tax depreciation available.** It is $10,000 for the whole partnership.\n3. **Give it to Pat first,** up to the $15,000 book share. Since $10,000 is less than $15,000, **Pat gets all $10,000**.\n4. **Find what is left for Sam.** $10,000 - $10,000 = $0.\n5. **Measure the shortfall.** $15,000 - $10,000 = **$5,000**, which stays under the traditional method.\n\nThe most common mistake is to split the tax depreciation equally, for $5,000 each, as if both partners had bought the equipment together. That leaves Pat $10,000 short of the book share and gives Sam a deduction that should have gone to Pat. Another is to give Pat the full $15,000. That is $5,000 more than the partnership has.",
           "followups": [
-            "What would the remedial method give each partner?",
             "What if tax depreciation were $20,000?",
-            "What if Pat owned only 25%?"
+            "What if Pat owned only 20%?",
+            "What would the remedial method add for each partner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters.v3",
           "preset": "card-matters",
-          "text": "Pat bought in at today's value and gets write-offs based on yesterday's cost. At a 24% rate, being $5,000 short means 24% × $5,000 = $1,200 more tax a year than Pat had planned on, while Sam puts off tax on a gain that is Sam's own.\n\nAn investor who compares two deals by their yearly deductions will get this one wrong unless somebody asks for the tax basis of what the other partner is bringing. Once the gap is known, Pat can ask for the remedial method or a lower price. After the agreement is signed, there is little to bargain with.",
+          "text": "A partner can pay full price for half of the equipment and still receive only part of the deductions that go with it. The ceiling rule is the reason, and it favors the partner who brought the old basis.\n\nSuppose Pat, in the 35% bracket, compares two investments. In each, Pat pays the same amount for half of a business with $30,000 of yearly book depreciation.\n\n- **In the first,** the partnership buys new equipment with the partners' cash. Pat deducts $15,000 a year.\n- **In the second,** Sam contributes old equipment, and the partnership uses the traditional method. Pat deducts $10,000 a year.\n- **Over five years,** the second gives Pat $25,000 less in deductions, or 35% × $25,000 = $8,750 more tax to pay in those years.\n\nThe two look the same in a business plan, which shows book figures. Pat would see the difference only by asking for the tax basis of Sam's equipment.\n\nSam should understand it as well. A careful investor will ask for the remedial method or a lower price, so knowing the $5,000 figure in advance keeps the deal from falling apart late.",
           "followups": [
-            "How does a curative allocation work?",
-            "What happens when the equipment is sold?",
-            "How would the remedial method treat this equipment?"
+            "Does Pat get anything back when leaving the partnership?",
+            "Which method would protect Pat completely?",
+            "How is Sam's built-in gain taxed later?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters": 2
+        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "49dd01488000",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Pat is owed $5,000 of deductions that the partnership does not have. The remedial method makes them up and sends the bill to the person the gap comes from.\n\nPat gets a $5,000 deduction that exists only on the tax return. Sam, who brought in equipment that had been mostly written off, reports $5,000 of income that nobody paid. One cancels the other, so the government collects tax on the same total. All that changes is which partner carries it.",
+          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The remedial method gives Pat the missing $5,000 deduction on paper and charges Sam the same amount as income.\n\n**Why Sam pays.** The shortage exists because Sam's equipment came in with a low basis. Sam avoided tax on its gain at the contribution. Reporting $5,000 of income a year makes Sam recognize some of that gain a little at a time.\n\n**What notional means.** No cash moves, and the partnership has no such item in its books. The deduction and the income exist only for tax. They are still real on the partners' returns: Pat's tax goes down, and Sam's goes up.\n\n**Why the two must be equal.** The partnership cannot create a net deduction out of nothing. With +$5,000 and -$5,000, total taxable income stays the same, and the IRS gives up nothing overall. It may still collect a little more or less, if the partners are in different brackets.\n\n**How it differs from a curative allocation.** A curative allocation moves a real deduction from one partner to the other, so the partnership must have one. The remedial method needs nothing except the size of the shortfall.\n\n**When it does nothing.** If tax depreciation covers Pat's full book share, there is no shortfall, and no remedial item is created.\n\nThe exam sometimes offers a choice that gives Pat the deduction and leaves Sam out. The other half is always required.",
           "followups": [
-            "Is the income real for Sam's tax return?",
-            "How is this different from a curative allocation?",
-            "Does it change the partners' cash?"
+            "How is the $5,000 shortfall computed?",
+            "Does this reduce the gain Sam reports on a later sale?",
+            "When would curative allocations be enough?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-example.v2",
           "preset": "card-example",
-          "text": "Mira and Dana are equal partners. Mira contributed equipment, and Dana contributed cash. This year, book depreciation on the equipment is $40,000, and tax depreciation is $12,000.\n\nDana's share of book depreciation is $20,000. Dana gets all $12,000 of the real tax depreciation and is still $20,000 - $12,000 = $8,000 short.\n\nThe remedial method gives **Dana $8,000 of notional depreciation and Mira $8,000 of notional income**. Dana now deducts $20,000, and Mira reports $8,000. The net is a $12,000 deduction, the same as the partnership really has.",
+          "text": "Dana and Mira are equal partners. Mira contributed equipment, and Dana contributed cash. This year, book depreciation on the equipment is $50,000, and tax depreciation is $16,000. The partnership uses the remedial method.\n\n1. **Dana's book share.** 50% × $50,000 = $25,000.\n2. **Real tax depreciation.** All $16,000 goes to Dana first.\n3. **Shortfall.** $25,000 - $16,000 = $9,000.\n4. **Remedial items.** Dana gets **$9,000 of notional depreciation**, and Mira gets **$9,000 of notional income**.\n5. **Check.** Dana deducts $25,000 and Mira reports $9,000. The net is a deduction of $16,000, which is what the partnership really has.\n\n**Change one fact.** Tax depreciation is $30,000. Dana now gets a full $25,000 of real depreciation, and the other $5,000 goes to Mira. There is no shortfall, so there are no remedial items, even though the partnership chose the remedial method.",
           "followups": [
             "What would Dana deduct under the traditional method?",
-            "What if tax depreciation were $22,000?",
-            "When would curative allocations be enough instead?"
+            "What if Dana owned 40% instead of 50%?",
+            "What if the partnership had other equipment to depreciate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Remedial allocation always works, since it needs no other deductions. At 24%, Pat gains $1,200 a year. Sam pays by reporting income with no cash, gradually recognizing the gain avoided at contribution. Someone short of cash should say so before agreeing.",
+          "text": "The method lets a cash investor get a full share of deductions without anyone else's agreement to give up real ones. The price is paid by the contributor, in tax without cash.\n\nSuppose Sam and Pat, on the card, are both in the 24% bracket, and the shortfall lasts for five years.\n\n- **Pat** saves 24% × $5,000 = $1,200 a year, or $6,000 in all.\n- **Sam** pays $1,200 a year on income that never reaches Sam's bank account.\n\nSam agreed to this and may have forgotten it by the time the first K-1 arrives. If the partnership distributes no cash that year, Sam has to pay from personal savings. A clause that requires the partnership to distribute enough to cover each partner's tax would solve that.\n\nThere is an error to watch for on the return as well. A preparer who enters Pat's extra deduction but not Sam's income reports partnership deductions that do not exist. Taxable income is $5,000 too low every year, and Sam learns about $25,000 of missing income all at once when it is corrected.",
           "followups": [
-            "What gain is left for Sam when the equipment is sold?",
-            "What does the ceiling rule limit?",
-            "Who chooses the method for a contributed property?"
+            "What does Sam gain by accepting the remedial method?",
+            "Which method would Sam have preferred?",
+            "Can the remedial method be used when property is sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-example": 1,
-        "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters": 2
+        "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-example": 2,
+        "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "ffe973e367f4",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Alex's equipment had already lost $20,000 of value before it went into the partnership. That loss happened to Alex alone, so only Alex may ever deduct it.\n\nSam joined when the equipment was worth $70,000 and shares only what came next. It lost another $10,000 while the two owned it together, and each takes half. If the law let Sam share the older loss, people could sell deductions by bringing worn-out property into a partnership with someone who had income to shelter.",
+          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Alex's equipment had already lost $20,000 before Sam had any interest in it, so only Alex may deduct that part.\n\n**How the loss got inside.** The partnership takes over Alex's $90,000 basis, although the equipment is worth $70,000. Contributing it was tax-free, which means that Alex could not deduct the loss at that point either.\n\n**How the law keeps it for Alex.** For everyone except the contributor, the equipment's basis is treated as its value on the day it went in, $70,000. Measured that way, Sam sees equipment that fell from $70,000 to $60,000. Half of that $10,000 is Sam's loss.\n\n**Why the rule is strict.** Without it, someone with a large unused loss could put the property into a partnership with a high-income partner and let that partner deduct it. The loss would be sold, in effect, to whoever valued it most.\n\n**Compared with a gain.** Built-in gain works the same way in reverse: it goes back to the contributor. In both cases, draw a line at the value on the day of contribution. What came before belongs to one partner, and what came after belongs to all.\n\nAn exam question may include the equal split of $15,000 each as a choice. It ignores the line at $70,000.",
           "followups": [
             "What if the equipment had sold for $80,000?",
-            "What basis does Sam's share of the equipment use?",
-            "When does Alex get to deduct the $20,000?"
+            "Could Alex have deducted the loss sooner?",
+            "Does the loss keep its character inside the partnership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Total loss.** The partnership took over Alex's $90,000 basis: $90,000 - $60,000 = $30,000.\n2. **Built-in part.** $90,000 - $70,000 = $20,000, for Alex only.\n3. **Later loss.** $70,000 - $60,000 = $10,000, or $5,000 to each partner.\n4. **Add up each partner.** Alex has $20,000 + $5,000 = **$25,000**. Sam has **$5,000**.\n\nThe usual slip is to split the $30,000 equally, $15,000 each. To check, ask how much Sam really lost: a half share of property that fell from $70,000 to $60,000 is $5,000.",
+          "text": "1. **Find the total tax loss.** The partnership has Alex's basis: $90,000 - $60,000 = $30,000.\n2. **Find the built-in loss.** Basis less FMV at contribution: $90,000 - $70,000 = $20,000. It goes to Alex only.\n3. **Find the later loss.** $70,000 - $60,000 = $10,000, which is $5,000 to each partner.\n4. **Add up each partner.** Alex: $20,000 + $5,000 = **$25,000**. Sam: **$5,000**.\n\nCheck: $25,000 + $5,000 = $30,000, the total from step 1.\n\nThe most common mistake is to divide the $30,000 equally, for $15,000 each. That gives Sam $10,000 that belongs to Alex. Another is to give Alex the whole $30,000. Alex's special share covers only the drop that took place before the contribution.",
           "followups": [
-            "What if Alex owned 80% of the partnership?",
-            "How do the losses change outside basis?",
-            "How would depreciation change these figures?"
+            "What if Alex owned 75% of the partnership?",
+            "What if the equipment sold for exactly $70,000?",
+            "What if the equipment's value had gone up instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A preparer who splits the loss down the middle gives Sam $10,000 of deductions that belong to Alex. Sam's return is then wrong in Sam's favor, and the IRS can collect the tax with interest. Alex's is wrong the other way, with $10,000 missing.\n\nFor Alex, the rule also shows what contributing the equipment cost: time. The $20,000 loss was there on the day of the contribution, and Alex can use it only when the partnership decides to sell, perhaps years later. Selling to an outsider first would have given Alex the deduction that year.",
+          "text": "The rule protects the government from people who would trade in losses. It also protects the contributor, whose deduction could otherwise be given away.\n\nSuppose Mira contributes equipment with a basis of $300,000, worth $200,000, to Cub Partners. Dana, an equal partner in the 35% bracket, contributes cash. Cub soon sells the equipment for $200,000, and the preparer splits the $100,000 loss.\n\n- **Dana** deducts $50,000 without having lost anything. If the loss is ordinary, Dana's tax is too low by 35% × $50,000 = $17,500.\n- **Mira** deducts $50,000 instead of $100,000, although the whole loss was Mira's.\n- **When it is corrected,** Dana owes the tax with interest. Mira has to amend a return to get the other half, and can do so only while that year is still open.\n\nThe figure that prevents this is the equipment's value on the day it went in. It should be supported by an appraisal or a price list and kept with the partnership's permanent records. Years later, nobody will be able to say what used equipment was worth back then.",
           "followups": [
-            "How do gains built in at contribution compare?",
-            "Can Alex sell the equipment to the partnership instead?",
-            "Does the loss keep its character in the partnership?"
+            "How are built-in gains allocated?",
+            "What would selling the equipment first have done for Mira?",
+            "What if Mira sold the equipment to Cub instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-matters": 1
+        "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "e062ed29a049",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The partner owns land that is worth less than it cost and wants to use the loss now, not someday.\n\nGiving the land to the partnership does not count as losing the money. The loss goes into storage, waiting for the partnership to sell. Selling it to a partnership the partner mostly owns does not count either, because the partner is on both sides of the deal. A sale to a stranger settles it. The partner has a real loss to deduct and real cash to put into the partnership.",
+          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A sale to an outsider makes the loss count this year, and the partnership still gets the land's value, in cash.\n\n**What happens on a contribution.** No loss is recognized. The built-in loss is reserved for the contributing partner, who has to wait until the partnership sells the land. That partner may not control when, or whether, it does.\n\n**What happens on a sale to the partnership.** If the seller owns more than 50% of the capital or profits, the loss is disallowed. The law sees someone selling to a business that person controls. At 50% or less, the sale can count, provided the price is fair.\n\n**What happens on a sale to an outsider.** The land is really gone, so the loss is recognized at once. Contributing the cash is tax-free and raises the partner's outside basis by the same amount.\n\n**The kind of loss.** Investment land gives a capital loss. For an individual, it offsets capital gains and then up to $3,000 of other income a year. The plan is worth most in a year with gains.\n\n**The reverse case.** Property that has *gained* value should be contributed, not sold, if the aim is to put off tax. So the first question about any property is which way its value has moved.",
           "followups": [
-            "What if the seller owns exactly 50%?",
-            "What if the partnership needs this particular land?",
-            "Does the contributed cash create outside basis?"
+            "What if the partnership later sells the contributed land?",
+            "What if the partner owns exactly half of the partnership?",
+            "What if the land carries a mortgage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-example.v2",
           "preset": "card-example",
-          "text": "Ben owns 60% of Panda Partners and holds investment land with a basis of $120,000 and a value of $90,000. Ben has $40,000 of capital gains this year.\n\n- **Contribute the land:** no loss now. The $30,000 is reserved for Ben until Panda sells.\n- **Sell it to Panda:** the $30,000 loss is disallowed, because Ben owns more than 50%.\n- **Sell it to an outsider and contribute $90,000:** the $30,000 loss offsets Ben's gains. At a 20% rate, that saves 20% × $30,000 = **$6,000** this year.\n\nBy the first or the third route, Panda ends up with $90,000 of new value.",
+          "text": "Dana owns 70% of Koala Partners. Dana's investment land has a basis of $240,000 and is worth $190,000. Dana also has $65,000 of capital gains this year, taxed at 20%.\n\n1. **Contribute the land.** The $50,000 loss is reserved for Dana until Koala sells. Nothing is saved this year.\n2. **Sell it to Koala for $190,000.** Dana owns more than 50%, so the $50,000 loss is disallowed.\n3. **Sell it to an outsider and contribute the $190,000.** The $50,000 loss offsets part of Dana's gains and saves 20% × $50,000 = **$10,000** this year. Dana's outside basis rises by $190,000.\n\n**Change one fact.** Dana owns 45%, and no relative owns the rest. Now Dana can sell the land straight to Koala at its fair value and deduct the loss. That is useful if Koala wants this particular land and not just the money.",
           "followups": [
-            "What if Ben owned 40% of Panda?",
-            "What if Ben had no capital gains?",
-            "What if the land were worth more than its basis?"
+            "What if Dana had no capital gains this year?",
+            "What if the land were worth $300,000?",
+            "What would Dana's outside basis be after contributing the land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters.v3",
           "preset": "card-matters",
-          "text": "The order of two ordinary steps decides whether a loss is worth something this year. For a $30,000 loss at 20%, that is $6,000 now, compared with $6,000 whenever the partnership gets around to selling, or nothing if the partner sold the land to their own partnership.\n\nContributing gives up control as well as time. The other partners may want to keep the land for ten years, and the contributor cannot make them sell. Once the deed is in the partnership's name, the simple choice is gone.",
+          "text": "The order of two steps decides whether a loss helps this year or at some unknown date. Once the land is in the partnership's name, the partner cannot change the order.\n\nSuppose Ben contributes land with a $50,000 built-in loss to Bruin Partners. Ben expects Bruin to sell it soon, but the other partners like the location and keep it for ten years.\n\n- **If Ben had sold first,** the loss would have saved 20% × $50,000 = $10,000 right away.\n- **After ten years,** the same $10,000 is worth about $4,600 in today's money at an 8% discount rate.\n- **If Bruin never sells at a loss,** because the land recovers, the deduction may never come.\n\nBen could make it worse by selling the land to Bruin while owning 60% of it. The contract and the price would look normal, Ben would deduct $50,000, and the IRS would take it back with interest.\n\nA partner who plans to contribute anything should make two columns first: property that has gained value, and property that has lost it. The two call for opposite plans, and the choice has to be made before the transfer.",
           "followups": [
-            "Who gets the loss if the partnership later sells?",
-            "Would the loss still be a capital loss inside?",
-            "What if the partner owns only 40%?"
+            "Does the loss stay capital inside a land-dealing partnership?",
+            "Who deducts a loss that arises after the contribution?",
+            "Do corporations have a similar rule?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-example": 1,
-        "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters": 2
+        "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-example": 2,
+        "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "56ec6fc8bc51",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some income is taxed at high rates and some at low ones, and some losses are more useful than others. A partnership could be used as a washing machine: put in the kind you do not want and take out the kind you do.\n\nThese rules stop that by making three things keep the label they came with. Unpaid bills for work are ordinary income forever. Goods held for sale stay ordinary for five years. And an investment that had already lost money keeps that loss as an investment loss for five years.",
+          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Three kinds of property keep the tax label they had in the contributor's hands, so a partnership cannot be used to change it.\n\n**What the rule is for.** Some income is taxed at lower rates, and some losses are easier to use. A partner might contribute goods held for sale to a partnership that holds them as an investment, hoping to turn ordinary income into capital gain. Section 724 stops that.\n\n**The three types.**\n\n- **Unrealized receivables** are bills for work already done. They are ordinary income forever, however long the partnership waits.\n- **Inventory** gives ordinary income or loss for 5 years. After that, the partnership's own use decides.\n- **A capital asset with a built-in loss** gives a capital loss for 5 years, but only up to the loss it had at contribution. Any further loss takes the partnership's character.\n\n**What is not on the list.** A capital asset that has *gained* value. Investment land worth more than its basis takes the partnership's character from the first day. If the partnership is a land dealer, the gain is ordinary.\n\n**A different question from Section 704(c).** That section decides *who* reports the built-in gain or loss. This one decides *what kind* it is. A question can ask for both.\n\nThe 5 years run from the contribution, not from the day the contributor bought the property.",
           "followups": [
-            "What happens to inventory after five years?",
-            "Who is taxed on the gain or loss?",
-            "Is there a similar rule for property distributed to partners?"
+            "What if investment land with a gain goes to a dealer?",
+            "Is there a similar rule for distributed property?",
+            "Who reports the built-in part of the gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example.v2",
           "preset": "card-example",
-          "text": "Riley deals in land and contributes lots held for sale (basis $40,000, value $70,000) to a partnership that holds land only as an investment.\n\n- **Sold in Year 3 for $90,000:** the whole $50,000 gain is ordinary income, although the partnership never dealt in land. The five years have not passed.\n- **Sold in Year 7 for $90,000:** the lots take the partnership's own character, so the gain is capital.\n\nIn both years, the first $30,000 of gain belongs to Riley, because it was built in at contribution. Section 704(c) decides whose gain it is, and Section 724 decides what kind.",
+          "text": "Ava, a cash-method art dealer, contributes two things to Bruin Partners, which is not a dealer and holds art as an investment. The first is unpaid customer bills worth $40,000 with a zero basis. The second is paintings Ava held for sale, with a basis of $25,000, worth $35,000.\n\n1. **Year 3: Bruin collects the bills.** The $40,000 is **ordinary income**, and all of it is Ava's, because it was built in at contribution.\n2. **Year 4: Bruin sells the paintings for $45,000.** The gain is $20,000. The 5 years have not passed, so it is **ordinary**.\n3. **Who reports it.** The first $10,000 was built in and goes to Ava. The other $10,000 is shared by the partners.\n\n**Change one fact.** Both events happen in Year 8. The bills still give ordinary income, because that rule has no time limit. The paintings have passed the 5-year mark, so their character follows Bruin's use, and the $20,000 is capital gain.",
           "followups": [
-            "What if Riley had contributed receivables instead?",
-            "Would later growth in the lots be ordinary too?",
-            "What if the lots were worth less than basis?"
+            "What if the paintings had lost value before the contribution?",
+            "What if Bruin gave the paintings to another partner?",
+            "Would Ava have ordinary income without contributing the bills?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-matters.v2",
           "preset": "card-matters",
-          "text": "On a $50,000 gain, reporting capital instead of ordinary could cut the tax from 35% to 20%, or $17,500 to $10,000. That $7,500 is what the rule protects, and it is what the partners would owe, with interest, if the return got the label wrong.\n\nThe partnership has to know something that its own books do not show: what the property was to the person who brought it in. Four years later, nobody remembers. A note made at contribution, saying what the property was, its basis, and its value, answers the question that the sale will raise.",
+          "text": "The label on a gain can change its tax by 15 cents on the dollar or more, and the partnership's own records do not show the label. They show only how the partnership uses the property.\n\nSuppose Mira, a land dealer, contributes lots to Kodiak Partners, which holds land for investment. Kodiak sells them 4 years and 8 months later at a gain of $200,000 and reports it as long-term capital gain.\n\n- **What it should report** is ordinary income, because Mira held the lots as inventory and 5 years have not passed.\n- **The difference** at 35% and 20% is 15% × $200,000 = $30,000 of tax, spread over the partners' returns, plus interest.\n- **What it missed** is that a sale five months later would have been capital gain in fact.\n\nNo one at Kodiak did anything careless with the sale. The missing piece was a note from the day of the contribution: what the property was to Mira, its basis, its value, and the date the 5 years end.\n\nWith that note, Kodiak could have timed the closing. Without it, the partners learn about Mira's old business from an IRS letter.",
           "followups": [
-            "Why do receivables never lose their character?",
-            "Does the rule cover investment land that had gained value?",
-            "How do Sections 704(c) and 724 work together?"
+            "How much of Kodiak's gain belongs to Mira alone?",
+            "Does the 5-year limit apply to receivables?",
+            "What if Mira had held the lots as an investment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example": 1,
-        "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-matters": 1
+        "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example": 2,
+        "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "f873574ef794",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Sam's land lost value while it was Sam's own investment. A loss on an investment is the less useful kind, good mostly against investment gains.\n\nSam might hope to improve it by giving the land to a business that sells land every day, since its losses are ordinary business losses. The law does not allow that. The $15,000 that was already lost stays Sam's and stays an investment loss. The $5,000 lost afterward really did happen inside the land business, so it is a business loss, and all the partners share it.",
+          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The $20,000 loss splits at the land's value on the day Sam contributed it. The older part stays a capital loss for Sam alone, and the newer part is an ordinary business loss for everyone.\n\n**The older part, $15,000.** The land fell from $65,000 to $50,000 while it was Sam's investment. Two rules apply to it.\n\n- Section 704(c) says *whose* it is: only the contributor can deduct a built-in loss.\n- Section 724 says *what kind* it is: a loss built into a capital asset stays capital for 5 years after the contribution.\n\n**The newer part, $5,000.** The land fell from $50,000 to $45,000 while the partnership held it for sale to customers. To the partnership, it was inventory, so this loss is ordinary. All partners share it under their agreement, and Sam gets a share too.\n\n**Why Sam would try this.** An ordinary loss offsets any income. A capital loss offsets capital gains and then only $3,000 of other income a year. The law does not let Sam trade one for the other by passing the land through a dealer.\n\n**After 5 years,** the limit ends, and the whole loss would take the partnership's character. Sam's $15,000 would still belong to Sam.\n\nA tempting wrong answer treats all $20,000 as ordinary because a dealer sold the land.",
           "followups": [
-            "What if the land were sold after six years?",
             "What if the land had sold for $55,000?",
-            "How can Sam use a capital loss?"
+            "Would selling the land first have been better for Sam?",
+            "Which other contributed property keeps its character?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Total loss.** The partnership took over Sam's basis: $65,000 - $45,000 = $20,000.\n2. **Built-in part.** $65,000 - $50,000 = **$15,000**. It is reserved for Sam. Because the sale comes within 5 years of the contribution, it is a **capital** loss.\n3. **Later part.** $50,000 - $45,000 = **$5,000**. The land was inventory in the partnership's hands, so this part is **ordinary**, and all the partners share it, Sam included.\n\nTwo questions are asked here, whose loss and what kind, and the split at the $50,000 contribution value answers both.\n\nThe slip is to call the whole $20,000 ordinary because a dealer sold the land.",
+          "text": "1. **Find the total loss.** The partnership has Sam's basis: $65,000 - $45,000 = $20,000.\n2. **Find the built-in part.** $65,000 - $50,000 = $15,000. It is Sam's alone.\n3. **Check the time.** The sale came two years after the contribution, within 5 years, so the $15,000 is a **capital loss**.\n4. **Find the later part.** $50,000 - $45,000 = $5,000. The land was the partnership's inventory, so this is an **ordinary loss**, shared by all partners.\n5. **Add Sam's share.** If Sam owns 40%, Sam also has 40% × $5,000 = $2,000 of ordinary loss.\n\nCheck: $15,000 + $5,000 = $20,000.\n\nThe most common mistake is to call all $20,000 ordinary. The opposite one is to call all $20,000 capital because Sam held the land as an investment. The special rule covers only the $15,000 that was there at the contribution.",
           "followups": [
-            "What does Sam report as a 40% partner?",
-            "What if the land had been Sam's inventory too?",
-            "What if Sam's basis had been $45,000?"
+            "What if the sale came six years after the contribution?",
+            "What if Sam had been a land dealer too?",
+            "What if the partnership had held the land as an investment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters.v3",
           "preset": "card-matters",
-          "text": "If Sam reports the $15,000 as an ordinary loss, at a 24% rate it saves $3,600 at once. As a capital loss with no gains to use it on, only $3,000 is deductible this year, saving $720. The return claims $2,880 too much, and Sam will have to give it back with interest.\n\nThe honest comparison is with doing nothing fancy. Had Sam sold the land to an outsider and contributed $50,000 of cash, the result would have been the same $15,000 capital loss, two years sooner. The trip through the partnership gained nothing and cost time.",
+          "text": "A person with a large unused investment loss has a strong reason to look for a way to make it ordinary. This plan looks clever, uses only ordinary steps, and does not work.\n\nSuppose Riley's investment land has a basis of $500,000 and is worth $300,000. Riley has no capital gains and is in the 35% bracket. Riley contributes the land to Bruin Partners, a lot dealer, which sells it a year later for $300,000.\n\n- **What Riley hoped for** was a $200,000 ordinary loss, saving 35% × $200,000 = $70,000.\n- **What Riley has** is a $200,000 capital loss. With no gains, only $3,000 is deductible this year, saving $1,050.\n- **If Riley's return takes the $70,000 anyway,** Riley owes $68,950 back, plus interest and perhaps a penalty.\n\nRiley also lost a year. A direct sale to an outsider would have given the same capital loss right away.\n\nA better plan accepts what the loss is and finds a use for it. Riley could sell other investments that have gained value in the same year as the land, so that the loss has gains to absorb.",
           "followups": [
-            "What other property keeps its character this way?",
-            "What limits a capital loss for an individual?",
-            "What if the partnership sold the land after six years?"
+            "What happens if Bruin holds the land for over 5 years?",
+            "Who shares a loss that arises after the contribution?",
+            "Could Riley sell the land directly to Bruin?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters": 2
+        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "46fe0621d40e",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Partners can be paid in two ways. One is a fixed amount, promised whatever the business earns, much like a salary. The other is a slice of the profit, big or small.\n\nThere is a tax deduction for business owners equal to a fifth of their business profit. A slice of profit counts for it. A fixed payment does not, because it looks like pay for work, and pay never counts. So a partner who asks for certainty gives up some of that deduction. A safe $60,000 and a $60,000 share of profit are not worth the same after tax.",
+          "id": "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A guaranteed payment is treated as pay for work, and a distributive share is treated as business profit. The QBI deduction is only for profit.\n\n**What the deduction is.** An owner of a partnership or other pass-through business can generally deduct 20% of qualified business income. It rewards the risk of owning a business. Wages never qualify.\n\n**Why a guaranteed payment is left out.** It is fixed without regard to the partnership's income. The partner receives it whether the business does well or badly, much like an employee. So it is not QBI to the partner who receives it.\n\n**Why a distributive share qualifies.** It goes up and down with the business. If the business earns nothing, the partner has nothing.\n\n**A second effect.** The partnership deducts the guaranteed payment, so there is less profit left for all the partners to share. The payment is not QBI for anyone, and total QBI falls by its full amount.\n\n**What does not change.** Both kinds are ordinary income. For a general partner, both also bear self-employment tax when the payment is for services.\n\n**Limits.** At higher incomes, the deduction is limited by wages and by the type of business, so the cost of a guaranteed payment depends on the partner.\n\nThe exam tip is short: fixed pay is never QBI, even when the partner calls it a share of profit.",
           "followups": [
-            "Do both kinds bear self-employment tax?",
-            "How is a guaranteed minimum treated?",
-            "Why does the partnership deduct a guaranteed payment?"
+            "How is a minimum guaranteed amount split between the two?",
+            "When does the partner report a guaranteed payment?",
+            "Does a guaranteed payment reduce outside basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-example.v2",
           "preset": "card-example",
-          "text": "Pat will receive $100,000 from Cub Partners, whose income is $200,000. Pat's taxable income is low enough that the wage limit on the QBI deduction does not apply.\n\n- **All profit share:** Pat's share is 50% × $200,000 = $100,000, all of it QBI. The deduction can be 20% × $100,000 = $20,000.\n- **Mostly guaranteed:** Pat gets a $60,000 guaranteed payment and $40,000 of the remaining $140,000. Only the $40,000 is QBI, so the deduction is 20% × $40,000 = $8,000.\n\nAt a 24% rate, the $12,000 difference costs Pat 24% × $12,000 = **$2,880**, for the same $100,000.",
+          "text": "Dana expects $120,000 from Honeycomb Partners, whose income before any payment to Dana is $300,000. Dana's taxable income is low enough that the wage limit does not apply, and Dana is in the 24% bracket.\n\n1. **All profit share.** Dana gets 40% × $300,000 = $120,000. All of it is QBI, and the deduction can be 20% × $120,000 = $24,000.\n2. **Mostly guaranteed.** Dana gets a $75,000 guaranteed payment and 20% of what is left: 20% × $225,000 = $45,000. The total is still $120,000, but only $45,000 is QBI, for a deduction of $9,000.\n3. **Compare.** The $15,000 smaller deduction costs 24% × $15,000 = **$3,600** a year.\n\n**Change one fact.** Honeycomb earns only $50,000. Under the first plan, Dana gets $20,000. Under the second, Dana is owed the full $75,000, less a $5,000 share of the resulting loss. The $3,600 is what Dana pays in a good year for safety in a bad one.",
           "followups": [
-            "What if Cub earned only $50,000 this year?",
-            "Does the other partner's deduction change?",
-            "What if the payment were for the use of capital?"
+            "How do the two plans change the other partners' income?",
+            "What if Dana were guaranteed a minimum of $75,000 instead?",
+            "Is Dana's share subject to self-employment tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-matters.v2",
           "preset": "card-matters",
-          "text": "For each $10,000 moved from profit share to guaranteed payment, a partner can lose a $2,000 deduction, or $480 at a 24% rate. On $100,000 that is $4,800 a year, and the agreement may run for many years before anyone adds it up.\n\nCertainty can still be the better choice. In a year when the partnership earns nothing, a profit share pays nothing, and the guaranteed payment is still owed. So a partner who lives on this money may gladly pay for the safety. What matters is that they know the price when they choose.",
+          "text": "Two payments of the same size can leave a partner with different amounts after tax. An agreement written without that in mind may cost the partner money every year it runs.\n\nSuppose Morgan, in the 24% bracket, asks Kodiak Partners for a fixed $150,000 a year in place of a profit share of about the same size.\n\n- **As a profit share,** $150,000 of QBI could give Morgan a $30,000 deduction, worth 24% × $30,000 = $7,200 a year.\n- **As a guaranteed payment,** it gives none. Over ten years, that is $72,000.\n- **If Morgan's return claims the deduction anyway,** because the money came from a partnership, it understates the tax by $7,200 every year.\n\nThe other partners are affected as well. Kodiak deducts the $150,000, which protects them from being taxed on it, but they must pay it even in a year when Kodiak loses money.\n\nMorgan may still want the fixed amount, to pay a mortgage or to feel secure. That is a fair choice. An adviser should show Morgan the $7,200 first, so that the price of certainty is part of the decision and not a discovery at tax time.",
           "followups": [
-            "How does a guaranteed payment affect the other partners?",
-            "When does a partner report a guaranteed payment?",
-            "Does it reduce the partner's outside basis?"
+            "What makes a payment guaranteed rather than a profit share?",
+            "How does a Section 707(a) payment differ?",
+            "Would a cash distribution be QBI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-example": 1,
-        "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-matters": 1
+        "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-example": 2,
+        "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.guaranteed-payments-and-qbi.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "f9c81a4980cc",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Self-employment tax is the version of Social Security and Medicare tax for people who work for themselves. So it is aimed at people who run the business, not at those who only put money in.\n\nA general partner is treated as running it, so the whole profit share counts, along with any fixed pay for work. A limited partner is treated as an investor. Their profit share is left alone, and only a fixed payment for actual work counts. Taking out cash is neither one: it is just moving money that was counted when it was earned.",
+          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Self-employment tax is meant for people who earn a living from running the business. It reaches a general partner's whole share and only a limited partner's pay for work.\n\n**General partner.** The law treats this partner as carrying on the business. The full distributive share of business income counts, whether or not it is paid out, together with guaranteed payments for services.\n\n**Limited partner.** This partner is treated mainly as an investor. A share of profit is a return on money put in, so it is left out. A guaranteed payment for services is pay for work, so it counts.\n\n**Cash distributions.** They count for neither partner. A distribution is a withdrawal of money, and the income behind it was already counted, or left out, when it was earned.\n\n**Do not mix this up with income tax.** Both partners pay income tax on their full share and on guaranteed payments. The difference is only in the self-employment tax.\n\n**Compared with an S corporation.** A shareholder's share of the profit there bears no self-employment tax, whatever the shareholder's role. Instead, the corporation has to pay reasonable wages for the shareholder's work.\n\nOn the exam, read for three facts: what type of partner it is, whether a payment is for services, and whether a figure is a share of income or only cash taken out.",
           "followups": [
-            "What about guaranteed payments for the use of capital?",
-            "How does an S corporation shareholder compare?",
-            "Does the tax apply if profits stay in the partnership?"
+            "Is a limited partner's guaranteed minimum partly self-employment income?",
+            "What if a guaranteed payment is for the use of capital?",
+            "How is a Section 707(a) payment treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-example.v2",
           "preset": "card-example",
-          "text": "Ava and Ben each have a $80,000 share of Grizzly Partners' business income and a $30,000 guaranteed payment for services. Each also takes out $50,000 in cash. Ava is a general partner, and Ben is a limited partner.\n\n- **Ava's self-employment income:** $80,000 + $30,000 = **$110,000**.\n- **Ben's:** **$30,000**, the guaranteed payment alone.\n\nThe $50,000 of cash counts for neither. Both still pay income tax on the full $110,000. If Ben's $30,000 had been part of the profit share instead of pay for services, Ben would have no self-employment income at all.",
+          "text": "Mira and Riley each have a $120,000 share of Panda Partners' business income. Each also gets a $40,000 guaranteed payment for services and takes $70,000 out in cash. Mira is a general partner, and Riley is a limited partner.\n\n1. **Mira's self-employment income.** $120,000 + $40,000 = **$160,000**.\n2. **Riley's.** Only the guaranteed payment for services: **$40,000**.\n3. **The cash.** The $70,000 counts for neither one.\n4. **Income tax.** Both are taxed on the full $160,000.\n\n**Change one fact.** Riley's $40,000 is paid for the use of capital that Riley left in the partnership, not for work. It is still a guaranteed payment and still ordinary income. But it is not pay for services, so Riley has no self-employment income at all. Only a limited partner's pay *for services* is counted.",
           "followups": [
-            "What if Ava did no work for the partnership?",
-            "What if Ava's profits were never distributed?",
-            "Is Ben's $30,000 qualified business income?"
+            "What if Mira left all of the cash in the partnership?",
+            "Which of these amounts are qualified business income?",
+            "What if Panda were an S corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters.v2",
           "preset": "card-matters",
-          "text": "The tax is about 15% on earnings up to the Social Security wage base, on top of income tax. On an $80,000 profit share, being a general partner rather than a limited one costs roughly $11,000 a year.\n\nGeneral partners tend to be caught the other way: they left the profits in the business, received no cash, and assumed there was nothing to pay. The tax follows the share of income, not the withdrawals. A partner who counts only the cash they took out will be short on both the tax and the estimated payments.",
+          "text": "The tax is about 15% of earnings up to the Social Security wage base, on top of income tax. For many partners, it is the larger surprise of the two.\n\nSuppose Ben becomes a general partner in Grizzly Partners and has a $120,000 share of its first good year. The partners leave all the profit in the business to buy equipment. Ben receives no cash and assumes that there is nothing to report.\n\n- **Self-employment tax** on $120,000 is roughly $17,000.\n- **Income tax** on the same $120,000 is due as well.\n- **Ben has made no estimated payments,** so there is a penalty for underpaying during the year.\n\nThe money to pay all of this is in Grizzly's equipment, not in Ben's account.\n\nThe mistake is to follow the cash instead of the share of income. It can also go the other way. A limited partner who pays the tax on an entire profit share, out of caution, pays thousands of dollars that were not due.\n\nAn agreement can help by requiring the partnership to distribute enough cash each year to cover the partners' taxes, including this one.",
           "followups": [
-            "Why does an S corporation owner's profit escape this tax?",
-            "How does a Section 707(a) payment differ?",
-            "How does a guaranteed minimum affect a limited partner?"
+            "Do all partners owe income tax on undistributed profit?",
+            "How would a guaranteed payment change Ben's position?",
+            "Does a draw against Ben's share add to the tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-example": 1,
-        "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters": 1
+        "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-example": 2,
+        "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "7b21fb46eb8c",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Jordan put land into the partnership that had already gained $90,000, and paid no tax then. The understanding was that Jordan would report that gain when the land was sold.\n\nNow the partnership gives the land to Dana. If that did not count, the land would be in someone else's hands and Jordan's gain would never have been taxed. So for seven years, handing it to another partner is treated as the moment of truth for Jordan. The $40,000 it gained later is not Jordan's alone, and it stays untaxed for now.",
+          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Giving the land to Dana takes it out of the partnership, and with it the only way to tax Jordan's old gain. So the law taxes Jordan at that moment.\n\n**The understanding at the start.** Jordan contributed the land tax-free, on the condition that the $90,000 gain would come back to Jordan when the partnership sold it. If the partnership could hand the land to Dana instead, there would be no sale, and Jordan would escape.\n\n**How the rule works.** If contributed property goes to *another* partner within 7 years, the contributor recognizes the built-in gain that remains, as if the property had been sold at its value. A built-in loss is treated the same way.\n\n**Why only $90,000.** The later $40,000 grew while everyone owned the land. It is not Jordan's old gain, and an ordinary distribution of property is not taxed. It waits in the land that Dana now holds.\n\n**Why both bases rise.** Jordan has now been taxed on $90,000, so Jordan's outside basis goes up by that much. The land's basis goes up too, so nobody is taxed on the same $90,000 again. Dana takes the land with the higher basis, if Dana's outside basis is large enough.\n\n**Two ways the rule does not apply:** the land goes back to Jordan, or more than 7 years have passed.",
           "followups": [
-            "What if the land went back to Jordan?",
-            "What if the distribution came after eight years?",
-            "What basis does Dana take in the land?"
+            "What if Jordan receives different property instead?",
+            "What if the land had a built-in loss?",
+            "What basis would Dana take with a low outside basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Check the time.** Four years is within 7, so the rule applies.\n2. **Find the built-in gain left.** Nothing has reduced it, so it is still $90,000.\n3. **Leave out later growth.** The $40,000 arose after the contribution and is not taxed on this distribution. Jordan recognizes **$90,000**.\n4. **Adjust the bases.** Jordan's outside basis rises by $90,000, and so does the partnership's basis in the land. The land then goes to Dana at the higher basis, if Dana's outside basis is at least that much.\n\nOne slip is to tax Jordan on $90,000 + $40,000 = $130,000. Another is to tax Dana, who received the land but not the gain.",
+          "text": "1. **Check the time.** Four years is within 7, so the rule applies.\n2. **Check who received it.** Dana is another partner. A return of the land to Jordan would not count.\n3. **Find the built-in gain that remains.** No earlier event has reduced it, so it is the full $90,000.\n4. **Leave out the later growth.** The $40,000 arose after the contribution. Jordan recognizes **$90,000**.\n5. **Adjust the bases.** Jordan's outside basis and the partnership's basis in the land each rise by $90,000, before Dana takes the land.\n\nThe most common mistake is to add the later growth: $90,000 + $40,000 = $130,000. Another is to tax Dana, because Dana received the land. A third is to report no gain at all, because distributions of property are usually tax-free. That general rule is right for the $40,000 and wrong for the $90,000.",
           "followups": [
-            "What if the land's value had fallen instead?",
-            "When is the $40,000 finally taxed?",
-            "What if Dana's outside basis is very low?"
+            "What if the distribution came eight years after the contribution?",
+            "What if half of the land went to Dana?",
+            "What if Jordan had already been taxed on $30,000 of the gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-matters.v2",
           "preset": "card-matters",
-          "text": "Jordan owes tax on $90,000, which is $18,000 at a 20% rate, because of something that happened to other people. No cash came with it, and Jordan may not even have been asked.\n\nA contributor can protect against this at the start. The agreement can require their consent before the property goes to another partner in the first seven years, or make the partnership cover the tax. The partnership has easy ways out too: wait until the seven years are over, or give Dana something else and leave the land where it is.",
+          "text": "The rule closes an easy way out, but it can hit a partner who did nothing and received nothing. That partner may hear about the transfer only when the K-1 arrives.\n\nSuppose Ava contributed a lot with a $240,000 built-in gain to Koala Partners. Six years and ten months later, the partners agree to give the lot to Ben, who wants to build on it. No one checks when it came in.\n\n- **Ava** recognizes $240,000 of gain. At 20%, the tax is $48,000, with no cash to pay it.\n- **Three months later,** the 7 years would have been over, and the same transfer would not have taxed Ava at all.\n- **If Koala's return leaves the gain out,** Ava's own return is wrong too, and Ava owes interest on the $48,000.\n\nA list would have been enough: each contributed property, who brought it, the date, and the built-in gain. Someone should read it before any property leaves the partnership.\n\nAva can also ask for protection when contributing. The agreement might require Ava's consent to any transfer within 7 years, or make the partnership pay the tax it causes.",
           "followups": [
-            "What if Jordan receives other property within seven years?",
-            "How do built-in losses work under this rule?",
-            "Why do both bases go up by the gain?"
+            "Could Koala have given Ben cash without taxing Ava?",
+            "How does the second 7-year rule work?",
+            "What happens to the gain if Koala sells the lot instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-matters": 1
+        "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "100ed4339c81",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Riley put in land that had grown in value and, three years later, took out equipment. Seen from a distance, Riley traded land for equipment and used a partnership to avoid calling it a trade.\n\nThe law taxes the part that looks like a trade. Riley could take out $70,000 of value and still be getting back their own investment. The other $30,000 is more than that, so it must be payment for the land's growth. The growth was $50,000, and Riley has now cashed in $30,000 of it.",
+          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Riley put in land that had gained value and took out equipment, which is close to a trade. Riley is taxed on the part of the trade that goes beyond getting an investment back.\n\n**What the rule prevents.** Swapping land for equipment directly would be taxable. Without Section 737, a partner could put the land into a partnership, wait a short while, and receive the equipment tax-free.\n\n**The first amount.** Riley could receive $70,000 of value and only be recovering outside basis. The equipment is worth $100,000, so $30,000 is more than that.\n\n**The second amount.** Riley's old gain on the land is $50,000. The rule taxes only gain that Riley brought in, so this is the ceiling.\n\n**Why the lesser.** The gain cannot be more than the excess value received or more than the gain that was waiting. Here the excess value is smaller.\n\n**What is left.** $50,000 - $30,000 = $20,000 of built-in gain remains in the land. It will be Riley's when the partnership sells the land.\n\n**When the rule does not apply.**\n\n- More than 7 years have passed.\n- Riley receives the same land back.\n- The equipment is worth no more than Riley's outside basis.\n\nThe companion rule covers the other case, where the *land* goes to a different partner. A question may describe either one, so note who receives what.",
           "followups": [
-            "What happens to the other $20,000 of built-in gain?",
-            "What if Riley had received cash instead?",
-            "What if Riley got the same land back?"
+            "What if the land had gone to another partner?",
+            "What if the partnership had already sold the land?",
+            "How are cash distributions taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Check the time.** Three years is within 7, and the partnership still holds the land.\n2. **Excess value received.** $100,000 - $70,000 = $30,000.\n3. **Net precontribution gain.** $50,000.\n4. **Take the lesser.** Riley's gain is **$30,000**.\n5. **Adjust.** Riley's outside basis rises to $70,000 + $30,000 = $100,000 before the equipment's basis is set, and the partnership's basis in the land rises by $30,000. Built-in gain of $50,000 - $30,000 = $20,000 remains.\n\nThe slip is to use the partnership's basis in the equipment in step 2. The test compares the equipment's **FMV** with Riley's outside basis.",
+          "text": "1. **Check the time and the land.** Three years is within 7, and the partnership still holds the land Riley contributed.\n2. **Find the excess value.** FMV of the equipment less outside basis: $100,000 - $70,000 = $30,000.\n3. **Find the net precontribution gain.** $50,000, the built-in gain on the land.\n4. **Take the lesser.** Riley recognizes **$30,000**.\n5. **Adjust the bases.** Riley's outside basis rises to $70,000 + $30,000 = $100,000, before the equipment's basis is set. The partnership's basis in the land also rises by $30,000.\n6. **See what remains.** $50,000 - $30,000 = $20,000 of built-in gain is still Riley's.\n\nThe most common mistake is to tax the full $50,000, because the 7 years have not passed. Another is to use the partnership's *basis* in the equipment in step 2. The test asks what the equipment is worth.",
           "followups": [
+            "What if Riley's outside basis had been $20,000?",
             "What if Riley also received $10,000 of cash?",
-            "What if outside basis had been $20,000?",
-            "What basis does Riley take in the equipment?"
+            "What if the equipment were worth $65,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-matters.v2",
           "preset": "card-matters",
-          "text": "Partners are used to hearing that property comes out of a partnership tax-free. Here, a distribution with no cash in it leaves Riley with $30,000 of gain, or $6,000 of tax at a 20% rate.\n\nThe numbers show several ways around it. Equipment worth $70,000 or less would have caused no gain. So would waiting until seven years had passed, or giving back the land Riley contributed. A partnership planning to hand out property needs a list of who contributed what, when, and at what gain, so that somebody checks before the title changes hands.",
+          "text": "Partners learn early that property comes out of a partnership without tax. This is one of the exceptions, and nothing about the distribution itself gives a warning.\n\nSuppose Ava contributed land with a $180,000 built-in gain to Koala Partners five years ago. Ava now receives a building worth $400,000, with an outside basis of $150,000. Koala's preparer reports a tax-free distribution.\n\n- **The correct gain** is the lesser of $400,000 - $150,000 = $250,000 and $180,000, so Ava has $180,000 of gain.\n- **Ava's tax** at 20% is $36,000, and Ava received no cash to pay it.\n- **The records are wrong too.** Koala's basis in the land should rise by $180,000. If it does not, the same gain is taxed again when Koala sells the land.\n\nThere were several ways to avoid the tax: wait two more years, give Ava the land back, or distribute property worth less. All of them had to be chosen before the deed changed hands.\n\nThe question to ask before any property distribution is short. Did this partner contribute anything with a built-in gain in the last 7 years?",
           "followups": [
-            "What happens if the land goes to another partner?",
-            "How are cash distributions taxed?",
-            "Does the rule apply to contributed cash?"
+            "Does the rule apply to a partner who contributed only cash?",
+            "What happens if Koala sells the land first?",
+            "What basis does Ava take in the building?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-matters": 1
+        "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "9fd9a27495bb",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you sell a house, a buyer who takes over your mortgage is paying you, even though the money goes to the bank. The same is true here. The seller received $50,000 in cash and also walked away from $40,000 of debt.\n\nSo the real price is $90,000. The seller's investment for tax purposes was $65,000, and that already included their share of the debt when it was taken on. The $25,000 above it is gain. Looking only at the cash would make it seem that the seller had lost money.",
+          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The seller was paid in two ways: $50,000 of cash, and freedom from $40,000 of debt. Both count as part of the price.\n\n**Why debt relief is payment.** A partner shares responsibility for the partnership's debts. When the interest is sold, the buyer takes over that share. If the seller had received $90,000 of cash and used $40,000 to pay off the debt, the seller would be in the same position.\n\n**Why leaving it out would be wrong on both sides.** The seller's outside basis of $65,000 already includes the $40,000 share of liabilities. A partner's basis goes up when the partnership borrows. If basis includes the debt and the price does not, the comparison makes no sense. It would show a loss of $15,000.\n\n**Check with the debt removed from both.** The basis without debt is $65,000 - $40,000 = $25,000. Cash of $50,000 less $25,000 is the same $25,000 gain.\n\n**What kind of gain it is.** Capital, except for the seller's share of hot assets, such as a cash-method partnership's receivables or depreciation recapture. None are mentioned here.\n\nDebt has a second effect that planners watch. A partner may have used up basis with losses paid for with borrowed money. On a sale, the debt comes back as part of the price, and the gain can be more than the cash.",
           "followups": [
-            "Why is the debt included in outside basis?",
-            "Is all of the gain capital?",
-            "What if the partnership had no debt?"
+            "What makes part of the gain ordinary?",
+            "Can the seller report the gain in installments?",
+            "What if the partnership had no liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Amount realized.** Cash plus relief from debt: $50,000 + $40,000 = $90,000.\n2. **Subtract outside basis.** $90,000 - $65,000 = **$25,000** gain.\n3. **Look for hot assets.** None are mentioned, so the gain is capital. If there were any, their part would be ordinary.\n\nThe usual slip is to leave out the debt: $50,000 - $65,000 looks like a $15,000 loss. The debt has to count on both sides. The seller's $65,000 basis already includes the $40,000 share of liabilities, so the price has to include it as well.",
+          "text": "1. **Find the amount realized.** Cash plus the share of liabilities the seller no longer has: $50,000 + $40,000 = $90,000.\n2. **Subtract outside basis.** $90,000 - $65,000 = **$25,000** of gain.\n3. **Decide the character.** The facts give no hot assets, so all of it is capital gain.\n\nThe most common mistake is to compare only the cash with basis: $50,000 - $65,000, which looks like a $15,000 loss. That is $40,000 away from the right answer, exactly the debt left out. Another is to subtract the debt from the cash, as if the seller had to pay it: $50,000 - $40,000 = $10,000. The seller is getting rid of the debt, so it is added.",
           "followups": [
             "What if outside basis were only $10,000?",
-            "What if the partnership repaid the debt before the sale?",
-            "How does the buyer figure their own basis?"
+            "What if $15,000 of the gain came from receivables?",
+            "What if the seller received land instead of cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-matters.v2",
           "preset": "card-matters",
-          "text": "A seller who forgets the debt reports a $15,000 loss instead of a $25,000 gain, and later owes tax on the $40,000 difference, or as much as $8,000 at a 20% rate.\n\nIt is worse for partners who deducted years of losses paid for with borrowed money. Suppose basis is down to zero, the debt share is still $40,000, and the buyer pays only $5,000. The gain is $45,000 and the tax at 20% is $9,000, more than the cash received. A partner in that position needs to know it before agreeing on a price.",
+          "text": "The debt can be much larger than the cash, and then the tax can be larger than the cash too. A seller who looks only at the check may agree to a price that leaves nothing.\n\nSuppose Mira owns part of Kodiak Partners, which holds mortgaged apartment buildings. Years of depreciation have reduced Mira's outside basis to $20,000. Mira's share of the mortgage is $300,000, and a buyer offers $60,000 in cash.\n\n- **What Mira expects** is a gain of $60,000 - $20,000 = $40,000 and tax of $8,000 at 20%.\n- **What Mira has** is an amount realized of $360,000 and a gain of $340,000. Even at 20%, the tax is $68,000.\n- **The result** is that Mira sells the interest and has to add $8,000 to the buyer's $60,000 to pay the tax.\n\nThe gain is real. It gives back deductions that Mira took in earlier years, paid for with the lender's money.\n\nMira can still sell, but should compute the tax before discussing the price. A higher price or a different year for the sale is worth talking about only while the contract is unsigned.",
           "followups": [
-            "How do losses reduce outside basis?",
-            "Can the gain be spread with an installment sale?",
-            "What part of the gain could be ordinary?"
+            "How did Mira's losses reduce outside basis?",
+            "Would a buyout by the partnership be taxed differently?",
+            "Which part of Mira's gain could be ordinary income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-matters": 1
+        "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "ff73591a6f69",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.hot-asset-types.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Selling a share of a partnership is usually taxed like selling stock, at the lower rates for investments. But a partnership may hold things that would have produced ordinary income had the partner stayed: bills that customers have not paid yet, equipment that was written off faster than it wore out, goods waiting to be sold.\n\nIf selling out turned all of that into investment gain, every partner would leave just before the income arrived. So the law looks inside the partnership and taxes the seller's share of those things at ordinary rates.",
+          "id": "tcp-tax-planning-for-partnerships.hot-asset-types.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Hot assets are items that would have given the seller ordinary income if the seller had stayed. Selling the interest does not turn that income into capital gain.\n\n**Unrealized receivables.** The name covers two things.\n\n- **Unpaid bills of a cash-method partnership.** The work is done, but the income has not been reported. An accrual-method partnership has already reported it, so its receivables usually hold no gain.\n- **Depreciation recapture.** Equipment written off faster than it lost value would give ordinary income if sold. The law puts that amount in the same group, although nobody owes the partnership anything.\n\n**Inventory.** All of it counts, even goods worth only a little more than they cost.\n\n**Why the \"substantially appreciated\" test is mentioned.** It is a separate test for certain distributions, where inventory counts only if it has grown a good deal. It is an easy way to go wrong, because it seems to excuse inventory with a small gain. On a sale of an interest, there is no such excuse.\n\n**What is not hot.** Land, a building's value above its cost, investments, and goodwill. Gain on those makes up the capital part.\n\nWhen you read a question, go down the partnership's list of assets and ask about each: would selling this produce ordinary income?",
           "followups": [
-            "Why is depreciation recapture treated as a receivable?",
-            "When does \"substantially appreciated\" matter?",
-            "Does an accrual-method partnership have hot receivables?"
+            "How is the seller's gain divided once hot assets are found?",
+            "Can hot assets create income when the sale is at a loss?",
+            "Do hot assets affect an installment sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.hot-asset-types.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.hot-asset-types.card-example.v2",
           "preset": "card-example",
-          "text": "Dana sells a 10% interest in Koala Partners, a cash-method design firm with no debt. If Koala sold everything, it would have these gains:\n\n- Receivables, zero basis: $60,000 (hot)\n- Computers, all recapture: $15,000 (hot)\n- Inventory of samples: $2,000 (hot, although it has barely appreciated)\n- Land: $100,000 (not hot)\n\nDana's share of the hot gain is 10% × $77,000 = **$7,700** of ordinary income. The rest of Dana's gain, including 10% of the land's, is capital. The small gain on inventory still counts, because on a sale there is no test of how much it has grown.",
+          "text": "Ben sells a 20% interest in Den Builders, a cash-method partnership with no debt, for a gain of $54,000. If Den Builders sold everything at fair value, it would have these gains:\n\n1. **Receivables, zero basis:** $90,000. Hot.\n2. **Trucks, all of it recapture:** $25,000. Hot.\n3. **Building supplies held for sale:** $5,000. Hot, although the gain is small.\n4. **Land:** $150,000. Not hot.\n\nThe hot gains total $120,000. Ben's ordinary income is 20% × $120,000 = **$24,000**. The rest of the gain, $54,000 - $24,000 = **$30,000**, is capital.\n\n**Change one fact.** Den Builders uses the accrual method. It has already reported the $90,000, and Ben's share, $18,000, has raised Ben's outside basis. Ben's total gain falls to $36,000. Only the trucks and supplies are hot, so the ordinary part is 20% × $30,000 = $6,000. The capital part is still $30,000.",
           "followups": [
-            "What if Koala used the accrual method?",
-            "What if Dana's overall sale produced a loss?",
-            "Would collecting the receivables first help Dana?"
+            "What if Den Builders had $100,000 of debt?",
+            "What if Ben sold the interest at a loss?",
+            "What if Den Builders sold the supplies before Ben left?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.hot-asset-types.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.hot-asset-types.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partner leaving a consulting or medical practice may think of the whole price as capital gain. If $100,000 of the gain comes from unpaid bills, taxing it at 35% rather than 20% adds $15,000.\n\nIt is the seller's problem, and it shows up at the worst time, after the price has been agreed. Nor can it be avoided by collecting the bills first, since the seller's share would then arrive as ordinary income through the partnership. What can be done is to find out the numbers early, so the seller negotiates on what they will keep rather than on what they will be paid.",
+          "text": "A partner who thinks hot assets mean unpaid bills will miss the equipment. With fast depreciation now common, recapture is often the larger of the two.\n\nSuppose Riley sells a 25% interest in Grizzly Partners, an accrual-method construction business. Its receivables have already been taxed, so Riley assumes that the gain is all capital. But Grizzly owns machines worth $800,000 that it has fully depreciated.\n\n- **The recapture** if Grizzly sold them would be $800,000.\n- **Riley's share** is 25% × $800,000 = $200,000 of ordinary income.\n- **The extra tax** at 35% instead of 20% is 15% × $200,000 = $30,000.\n\nRiley's return, showing one capital gain, understates the tax by that amount. Riley finds out later, with interest added, and after spending the money.\n\nThe machines appear in Grizzly's books at zero, so a quick look at the balance sheet would not reveal them. A seller should ask the partnership for the market value and tax basis of every asset before settling on a price. The income cannot be avoided, but the price can be negotiated with the tax in view.",
           "followups": [
-            "How is the gain divided between ordinary and capital?",
-            "Can hot asset income be deferred with installments?",
-            "Do hot assets matter in distributions too?"
+            "Would selling the machines before Riley leaves help?",
+            "Can Riley put off the ordinary income with installments?",
+            "How does the buyer benefit from a Section 754 election?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.hot-asset-types.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.hot-asset-types.card-example": 1,
-        "tcp-tax-planning-for-partnerships.hot-asset-types.card-matters": 1
+        "tcp-tax-planning-for-partnerships.hot-asset-types.card-example": 2,
+        "tcp-tax-planning-for-partnerships.hot-asset-types.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.hot-asset-types.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "ec0147fe67f8",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Morgan made $30,000 on the sale, and the question is what kind of money it is.\n\nPart of the price was for Morgan's share of bills the firm's customers still owe, and for equipment written down below its value. Had Morgan stayed, both would have come through as ordinary income, $20,000 in all. Selling does not change what that part is. Whatever remains, $10,000, came from the business itself becoming more valuable, and that is taxed as investment gain.",
+          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Morgan's gain is $30,000 however it is labeled. The question is how much of it comes from things that would have been ordinary income.\n\n**Start with the hot assets.** Imagine that the partnership sold everything for cash just before Morgan left. Morgan's share of the ordinary income would be:\n\n- $12,000 from the receivables. The partnership uses the cash method, so it has not reported this income, and the receivables have no basis.\n- $8,000 from depreciation recapture, for write-offs that went beyond the equipment's real loss in value.\n\n**The rest is capital.** The capital part is not computed by itself. It is what remains after the ordinary part is taken out of the total: $10,000. It comes from other things, such as land or the reputation of the business.\n\n**Why the order matters.** If you began with capital gain, you would have no way to know how much there is. The hot assets are the part you can measure.\n\n**The capital part can be negative.** If the hot assets came to $35,000, Morgan would have $35,000 of ordinary income and a $5,000 capital loss, for the same $30,000 in total.\n\nAn exam question gives the hot assets as Morgan's *share*, as here, or for the whole partnership. In the second case, multiply by Morgan's percentage first.",
           "followups": [
-            "What if the hot assets came to $35,000?",
-            "Is recapture always part of hot assets?",
-            "When is the $20,000 taxed in an installment sale?"
+            "When is each part taxed in an installment sale?",
+            "What if the partnership had inventory as well?",
+            "What if the interest were sold at a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Total gain.** $90,000 - $60,000 = $30,000.\n2. **Ordinary part.** The receivables have a zero basis, so all $12,000 is gain. Add the recapture: $12,000 + $8,000 = **$20,000 ordinary**.\n3. **Capital part.** What is left: $30,000 - $20,000 = **$10,000 capital**.\n\nAt 35% on ordinary income and 20% on long-term gain, the tax is $7,000 + $2,000 = $9,000. If all $30,000 were capital, it would be $6,000.\n\nOne slip is to call everything capital. Another is to add the $20,000 on top of the gain, for $50,000 in all. Hot assets change the character of the gain, not its size.",
+          "text": "1. **Find the total gain.** $90,000 - $60,000 = $30,000.\n2. **Find the ordinary part.** The receivables have a zero basis, so all $12,000 is gain. Add the recapture: $12,000 + $8,000 = **$20,000 ordinary**.\n3. **Find the capital part.** $30,000 - $20,000 = **$10,000 capital**.\n\nCheck: $20,000 + $10,000 = $30,000.\n\nThe most common mistake is to stop after step 1 and report $30,000 of capital gain. Another is to treat the receivables as hot and forget the recapture, for $12,000 ordinary and $18,000 capital. A third is to add the ordinary income to the total gain, which reports $50,000 on a sale that earned $30,000. The hot assets divide the gain and do not increase it.",
           "followups": [
-            "What if the interest had sold for $75,000?",
-            "What if the partnership used the accrual method?",
-            "What if Morgan had a share of the liabilities?"
+            "What if the sale price were $75,000?",
+            "What if the receivables had a basis of $5,000?",
+            "What if Morgan had a $10,000 share of liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-matters.v2",
           "preset": "card-matters",
-          "text": "At 35% on ordinary income and 20% on long-term gain, calling the whole gain capital saves 15% × $20,000 = $3,000 that Morgan is not entitled to, and it comes back with interest. In a large practice with big receivables, the same mistake runs to tens of thousands.\n\nMorgan cannot see the figures from outside, either. The sale contract shows a price, and Morgan's own records show a basis, but the receivables and the recapture are on the partnership's books. A seller who does not ask the partnership for a breakdown of its assets has no way to report the sale correctly.",
+          "text": "Congress did not want partners to leave just before ordinary income arrives and pay the lower rate instead. The split makes the seller's tax the same kind it would have been.\n\nSuppose Morgan pays 35% on ordinary income and 20% on long-term capital gain.\n\n- **The correct tax** is 35% × $20,000 + 20% × $10,000 = $7,000 + $2,000 = $9,000.\n- **If Morgan reports it all as capital gain,** the tax is $6,000, which is $3,000 too low.\n- **If Morgan reports the full $30,000 as capital and adds $20,000 of ordinary income,** the tax is $13,000, which is $4,000 too high. The IRS will not write to say so.\n\nMorgan cannot find the figures alone. The contract shows a price, and Morgan's own file shows a basis. The receivables and recapture are in the partnership's records.\n\nA partnership with hot assets has to report the sale of an interest to the IRS, so a return that shows only capital gain is easy to question. Morgan should ask for the breakdown when the sale closes, while the partnership still has a reason to answer quickly.",
           "followups": [
-            "Can Morgan have ordinary income and a capital loss?",
-            "What does the buyer of the interest care about?",
-            "Would a retirement payment be taxed differently?"
+            "Would a retirement payment from the partnership be taxed the same way?",
+            "What does the buyer want from the partnership?",
+            "Why can a seller have ordinary income and a capital loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.hot-asset-split.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.hot-asset-split.card-matters": 1
+        "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.hot-asset-split.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.hot-asset-split.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "15944376708f",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Losing money overall does not mean that every piece lost money. Inside this partnership, the seller's share of unpaid bills and similar things had a $15,000 gain waiting in it. Everything else must have done badly enough to swallow that and lose $20,000 more.\n\nThe law reports the two pieces separately, because they are taxed differently. The good piece is ordinary income. The rest is an investment loss, and it has to be $35,000 for the two to come out at the $20,000 the seller really lost.",
+          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The seller lost $20,000 overall, but one part of the interest had a gain, and that part has to be reported separately.\n\n**What is inside the interest.** Think of it as two bundles. One holds the seller's share of hot assets, such as uncollected bills or recapture, with a $15,000 gain waiting in it. The other holds everything else.\n\n**The first bundle comes first.** The rule asks what ordinary income the seller would have had if the partnership had sold the hot assets at fair value. That is $15,000. It does not matter that the sale as a whole lost money.\n\n**The second bundle takes the rest.** The two results have to add up to a $20,000 loss. If one part is a $15,000 gain, the other must be a $35,000 loss.\n\n**Why the seller minds.** The two do not cancel on an individual's return. The ordinary income is taxed in full. The capital loss offsets capital gains, then only $3,000 a year of other income. The rest carries forward.\n\n**What planning can do.** Little about the ordinary income. The seller can look for capital gains to use the loss, such as investments that have gained value.\n\nA useful check is that the capital loss is always *larger* than the overall loss when there is hot income. An answer with a smaller one has the sign wrong.",
           "followups": [
-            "What can the seller do with the $35,000 loss?",
-            "What if the hot assets had a loss built in?",
-            "Could the seller avoid the ordinary income?"
+            "Which assets count as hot on a sale?",
+            "What if the hot assets themselves had lost value?",
+            "How does relief from debt change the overall loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Overall result.** $70,000 - $90,000 = -$20,000.\n2. **Ordinary part first.** The hot assets would produce $15,000 of gain, so report **$15,000 of ordinary income**.\n3. **Capital part is what is left.** -$20,000 - $15,000 = **-$35,000**, a capital loss.\n4. **Check.** $15,000 - $35,000 = -$20,000, the overall loss.\n\nOne slip is to report a single $20,000 capital loss and miss the ordinary income. The other is to subtract the wrong way and report a $5,000 loss. Pulling out $15,000 of income must make the remaining loss bigger, not smaller.",
+          "text": "1. **Find the overall result.** $70,000 - $90,000 = -$20,000, a loss.\n2. **Take out the ordinary part.** The seller's share of hot asset gain is **$15,000 of ordinary income**.\n3. **Find what is left.** -$20,000 - $15,000 = -$35,000, a **$35,000 capital loss**.\n4. **Check the two together.** $15,000 - $35,000 = -$20,000, which matches step 1.\n\nThe most common mistake is to report a single $20,000 capital loss and skip the hot assets, because a loss does not seem to need splitting. The other is to go the wrong way in step 3 and subtract the $15,000 from the loss, for a capital loss of $5,000. Then the two parts would add up to a $10,000 gain, on a sale that lost $20,000.",
           "followups": [
-            "What if the interest had sold for $90,000 exactly?",
-            "What if the seller had a $10,000 debt share?",
-            "What if the hot asset gain were $30,000?"
+            "What if the interest had sold for exactly $90,000?",
+            "What if the hot asset gain were $40,000?",
+            "What if the seller also had a $10,000 share of liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "The seller lost $20,000 and still owes tax this year. At a 35% rate, the $15,000 of ordinary income costs $5,250. The $35,000 capital loss does little to help: with no capital gains, it can offset only $3,000 a year of other income, so it would take about 12 years to use.\n\nThat is a bad surprise in April and a manageable one beforehand. A partner who sees it coming can sell appreciated stock in the same year, so that the capital loss has gains to absorb. Preparing the return as a plain $20,000 loss hides the problem until the IRS finds it.",
+          "text": "A partner who sells at a loss expects a tax saving. With hot assets, there can be a tax bill instead, and the loss may take decades to use.\n\nSuppose Dana sells an interest in Honeycomb Partners, a cash-method practice, for $220,000. Dana's basis is $300,000, and Dana's share of the hot asset gain is $60,000. Dana has no capital gains and is in the 35% bracket.\n\n- **Ordinary income:** $60,000, for about $21,000 of tax.\n- **Capital loss:** $80,000 + $60,000 = $140,000. Only $3,000 of it is deductible this year.\n- **At $3,000 a year,** the loss would take more than 46 years to use.\n\nIf Dana reports one capital loss of $80,000, the return leaves out $60,000 of ordinary income, and the $21,000 will be collected later with interest.\n\nKnowing in time changes the plan. Dana may own stock that has gained $140,000 and could sell it in the same year. The capital loss would cover that gain, which saves 20% × $140,000 = $28,000 of tax Dana would have paid on it someday. After year-end, Dana can only wait for gains in later years.",
           "followups": [
-            "Which hot assets commonly cause this?",
-            "Would retiring from the partnership change the result?",
-            "Does an installment sale put off the ordinary income?"
+            "Would collecting the bills before the sale help Dana?",
+            "Could an installment sale postpone the $60,000?",
+            "How would a buyout by the partnership be taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-matters": 1
+        "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-detail": 1
       }
     },
     {
@@ -758,37 +774,37 @@
       "hash": "c5c3176fac8d",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A seller who is paid over several years can usually pay tax over several years as well. The tax follows the money.\n\nThere is an exception for income that would have been ordinary anyway: unpaid bills, past write-offs, and goods for sale. That part is taxed in full in the year of the deal, even if most of the price is still to come. So the seller has to sort the gain into two piles first. One can wait, and the other cannot.",
+          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only the capital part of the gain can wait for the buyer's payments. The hot asset part is taxed in full in the year of the sale.\n\n**Why installment reporting exists.** A seller who will be paid over several years may not have the cash to pay all the tax at once. So each payment carries its share of the gain, and the tax follows the money.\n\n**Why hot assets are left out.** If the partnership had sold its inventory, or its equipment with recapture, it could not have spread that income. Collected bills would have been taxed when the money came in. Selling the interest does not give the seller a better result for the same income.\n\n**How to use the rule.**\n\n- First, split the total gain into ordinary and capital parts.\n- Report all of the ordinary part in the year of sale.\n- Spread the capital part over the payments.\n\n**What can go wrong.** A low down payment does not reduce the ordinary income of the first year. The tax can be close to the cash received, or more.\n\n**When spreading is not wanted.** If rates are about to rise, or the seller has a capital loss about to expire, reporting all of the capital gain now may be better. The seller can elect out.\n\nOn the exam, the wrong answer applies the installment percentage to the whole gain.",
           "followups": [
-            "How do you find the hot asset part?",
-            "How is each later payment taxed?",
-            "Can the seller choose not to use installments?"
+            "Which assets are hot on the sale of an interest?",
+            "How is relief from liabilities counted in the price?",
+            "What if the interest has no hot assets at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-example.v2",
           "preset": "card-example",
-          "text": "Riley sells an interest in Kodiak Partners for $200,000: $50,000 now and $50,000 in each of the next three years, with interest. Riley's outside basis is $100,000, there is no debt, and Riley's share of the gain in Kodiak's receivables is $60,000.\n\nThe total gain is $100,000.\n\n- **Ordinary, $60,000:** all taxed in Year 1.\n- **Capital, $40,000:** spread over the four payments.\n\nIn Year 1, Riley receives $50,000 but reports more than $60,000 of income. At 35%, the ordinary part alone costs 35% × $60,000 = $21,000, almost half of the cash.",
+          "text": "Ava sells an interest in Honeycomb Partners for $300,000: $60,000 at closing and $60,000 in each of the next four years, with interest. Ava's outside basis is $180,000, there is no debt, and Ava's share of the hot asset gain is $70,000.\n\n1. **Total gain.** $300,000 - $180,000 = $120,000.\n2. **Ordinary part.** $70,000, all taxed in Year 1.\n3. **Capital part.** $120,000 - $70,000 = $50,000, spread over five equal payments at **$10,000 a year**.\n4. **Year 1 tax.** At 35% and 20%: $24,500 + $2,000 = $26,500, out of $60,000 of cash.\n\nEach later year brings $60,000 of cash and only $2,000 of tax.\n\n**Change one fact.** Honeycomb has no hot assets. All $120,000 is capital gain, spread at $24,000 a year. The Year 1 tax is only 20% × $24,000 = $4,800, and it is the same in each of the five years.",
           "followups": [
-            "What if the first payment were only $10,000?",
-            "What if Kodiak had no receivables or recapture?",
-            "What if Riley's debt share were $40,000?"
+            "What if the first payment were only $20,000?",
+            "What if Ava also had a $50,000 share of debt?",
+            "What if Ava elected to report all the gain now?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters.v3",
           "preset": "card-matters",
-          "text": "A small down payment can fail to cover the first year's tax. A partner leaving a cash-method practice might take 10% down, expecting to owe tax on 10% of the gain, and then find that all of the receivables' income is due in April.\n\nThe time to fix it is while the terms are open. The seller can ask for enough cash at closing to pay the tax on the hot assets and let the rest run over time. After signing, the buyer has no reason to pay faster, and the seller may have to borrow to pay tax on money they have not received.",
+          "text": "The terms of payment decide whether the seller can pay the first year's tax out of the sale. A schedule that suits the buyer may not suit the seller at all.\n\nSuppose Mira sells an interest in Bruin Partners, a cash-method design firm, for $400,000. The buyer pays $20,000 at closing and the rest over eight years. Mira's share of the gain in Bruin's receivables is $150,000.\n\n- **What Mira expects** is to be taxed on 5% of the gain, because 5% of the price has arrived.\n- **What the rule requires** is that all $150,000 be reported now, as ordinary income. At 35%, the tax is $52,500.\n- **The gap** is $32,500 more than the cash Mira has received, before any tax on the capital part.\n\nMira may have to borrow to pay it, and carries another risk: if the buyer stops paying in Year 3, the tax on the $150,000 has long been paid.\n\nThe remedy is a larger first payment. Mira can ask for enough at closing to cover the tax on the hot assets and still accept installments for the rest. The buyer has a reason to agree before the contract is signed, and none afterward.",
           "followups": [
-            "How much of each payment is capital gain?",
-            "When is installment reporting a poor choice?",
-            "Could collecting receivables before the sale help?"
+            "What else should a seller settle before signing?",
+            "Would a retirement buyout avoid the first-year tax?",
+            "Could Bruin collect its receivables before the sale to help?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -796,8 +812,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-example": 1,
-        "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters": 2
+        "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-example": 2,
+        "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "d52b051df57f",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The buyer pays today's price for a share of things the partnership bought long ago. The partnership's records still show the old, low costs, and the tax system uses those records.\n\nSo the buyer gets small write-offs based on old costs, and when the partnership sells something, the buyer is taxed on growth that happened before they arrived and that they already paid for. The election fixes the records for the buyer alone. Their share is brought up to what they really paid, and the other partners' numbers stay as they were.",
+          "id": "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The buyer pays today's value for a share of assets that the partnership still carries at old costs. The election closes the gap for the buyer.\n\n**Two kinds of basis.** The buyer's *outside* basis is what the buyer paid for the interest. The buyer's share of the partnership's *inside* basis is based on what the partnership paid for its assets, maybe long ago. After a purchase of an appreciated interest, the outside figure is higher.\n\n**What the gap costs the buyer.**\n\n- **Smaller deductions.** Depreciation is computed on the old, low basis.\n- **Tax on someone else's gain.** When the partnership sells an asset, the buyer's share of the gain includes growth from before the purchase, which the buyer already paid for.\n\n**What the election does.** The partnership makes a Section 754 election, and the buyer gets a special adjustment, called a Section 743(b) adjustment, equal to the gap. It belongs to the buyer alone. The other partners' figures stay the same.\n\n**What it does not do.** It does not change the seller's gain or the price of the assets. Without it, the inside basis stays as it is, unless the partnership has a substantial built-in loss.\n\nIf the interest has *lost* value, the adjustment goes down, and the buyer will not want it. The question's word \"appreciated\" is what makes the election attractive.",
           "followups": [
-            "Who makes the election, the buyer or partnership?",
-            "Does it change the seller's tax?",
-            "What if the interest had lost value instead?"
+            "Does the partnership's tax year end when an interest is sold?",
+            "What if the partnership has a large built-in loss?",
+            "What does the seller report on the same sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Partners has one asset, equipment worth $300,000 with a basis of $90,000, and no debt. Ben buys Ava's one-third interest for $100,000. Ben's share of the inside basis is only $30,000.\n\n- **With the election:** Ben gets a $70,000 adjustment and depreciates $100,000 in all. If Kodiak sold the equipment at once for $300,000, Ben would have no gain.\n- **Without it:** Ben depreciates $30,000. On the same sale, Ben would report $70,000 of gain, although Ben paid full value the day before.\n\nAt a 35% rate, $70,000 more of deductions is worth $24,500 over time.",
+          "text": "Koala Partners' only asset is a building worth $800,000 with a basis of $320,000. It has no debt. Riley buys Ben's 25% interest for $200,000. Riley's share of the inside basis is 25% × $320,000 = $80,000.\n\n1. **The gap.** $200,000 - $80,000 = $120,000.\n2. **With the election.** Riley gets a **$120,000 adjustment** and can depreciate $200,000 in all. If Koala sold the building at once, Riley would have no gain.\n3. **Without it.** Riley depreciates only $80,000. On the same sale, Koala's gain is $480,000, and Riley is taxed on 25% of it, $120,000, although Riley paid full value.\n\n**Change one fact.** The building has a basis of $1,000,000 and is still worth $800,000. Riley's share of the inside basis is $250,000, more than the $200,000 price. An election would *reduce* Riley's share by $50,000, so Riley would not ask for one.",
           "followups": [
-            "Does the adjustment affect the other partners?",
-            "How is the $70,000 adjustment written off?",
-            "What is Ben's outside basis?"
+            "What if Koala owned land instead of a building?",
+            "What if Koala had $400,000 of debt?",
+            "Does Koala's own depreciation change for the other partners?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two interests with the same price can be worth different amounts. If the partnership will not make the election, the buyer is paying for deductions they will never see and taking on tax on someone else's gain. On a $70,000 difference, that can be more than $20,000, and a well-advised buyer takes it off the price.\n\nThe buyer cannot make the election, though. The partnership does, so it depends on partners who may gain nothing from it and will have more records to keep. The time to ask is before closing, when the seller also has a reason to want it.",
+          "text": "Two interests with the same assets and the same price can be worth very different amounts to a buyer. The difference is whether the partnership will make the election.\n\nSuppose Panda Industries pays $200,000 for an interest in a partnership whose assets have a large built-in gain. Panda's share of that old gain is $120,000. Nobody asks about an election. A year later, the partnership sells its main asset.\n\n- **Panda's K-1** shows $120,000 of gain for growth that came before Panda arrived.\n- **At 21%,** the tax is $25,200 on an investment that has made no money.\n- **The relief comes late.** The gain raises Panda's outside basis, so Panda would get the amount back as a smaller gain or a loss, but only when it leaves the partnership.\n\nThe buyer cannot make the election alone, because it belongs to the partnership. The other partners get nothing from it and take on more record keeping.\n\nSo the request has to be part of the deal. Before closing, the seller wants the sale to go through and can press the other partners. A buyer who is refused can lower the offer.",
           "followups": [
-            "When is the adjustment required without an election?",
-            "Does selling a majority interest end the partnership?",
-            "How does the adjustment affect a later asset sale?"
+            "When must the basis be adjusted without an election?",
+            "How does the seller figure gain when there is debt?",
+            "Does buying a majority interest end the partnership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-example": 1,
-        "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-matters": 1
+        "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-example": 2,
+        "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.seller-and-buyer-of-an-interest.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "fe95cde75ce4",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Putting property into a partnership is tax-free, and so is taking out cash, up to a point. Put the two side by side and you could sell a building and call it something else: the building goes in on Monday, and the money comes out on Friday.\n\nThe law looks at how close together the two steps are. Within two years, it assumes they are one deal, a sale, and the partner must show otherwise. After two years, it assumes they are separate, and anyone who says they are connected must show it.",
+          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two years is the line that decides who has to prove something. It does not settle the matter by itself.\n\n**What the rule is after.** Contributing property is tax-free, and so is a cash distribution up to outside basis. Put together, they can look exactly like a sale: the property goes in, and its price comes out.\n\n**Within 2 years.** The law presumes that the two steps are one sale. A partner who disagrees must show facts that point the other way, such as a distribution that depended on how the business did.\n\n**After 2 years.** The law presumes that the steps are separate. The IRS can still show that they were connected, for example with an agreement made at the start that promised the cash.\n\n**The facts that count.**\n\n- How close together the two steps were.\n- Whether the cash is about equal to the property's value.\n- Whether the partner took any real business risk in between.\n\n**What happens if it is a sale.** The partner recognizes gain as a seller. If the cash is less than the property's value, only part of the property was sold, and the rest was contributed.\n\nOn the exam, \"18 months later\" points to a sale and \"30 months later\" points away from one. Read on for a fact that defeats the presumption.",
           "followups": [
-            "What facts suggest a disguised sale?",
-            "How is the gain figured on a disguised sale?",
-            "What if the cash is less than the property's value?"
+            "How is the gain computed on a partial sale?",
+            "How would the cash be taxed if it is not a sale?",
+            "What did the 2025 tax act change about disguised payments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example.v2",
+          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example.v3",
           "preset": "card-example",
-          "text": "Riley contributes land worth $150,000, basis $50,000, in January of Year 1.\n\n- **Paid $150,000 in September, Year 1:** presumed a sale, with a $100,000 gain.\n- **Paid $150,000 in June, Year 4,** from later profits: presumed not a sale.\n\nBut a Year 1 promise to pay in Year 4 regardless could still prove a sale.",
+          "text": "Ava contributes a warehouse worth $500,000, with a basis of $200,000, to Bruin Partners in March of Year 1. In February of Year 2, Bruin pays Ava $150,000 out of another partner's cash contribution.\n\n1. **Time.** Eleven months is within 2 years, so the law presumes a sale.\n2. **How much was sold.** $150,000 ÷ $500,000 = 30% of the warehouse.\n3. **Gain.** $150,000 - 30% × $200,000 = $150,000 - $60,000 = **$90,000**, unless Ava can rebut the presumption.\n\n**Change one fact.** Bruin pays the $150,000 in June of Year 4, from its profits, and nothing was promised when Ava joined. More than 2 years have passed, so the law presumes there was no sale. The cash is an ordinary distribution. It is less than Ava's outside basis of $200,000, so Ava has no gain and simply reduces that basis.",
           "followups": [
-            "How could Riley rebut the first presumption?",
-            "What if Riley received only $75,000 in September?",
-            "How would the Year 4 cash be taxed?"
+            "What facts could help Ava rebut the presumption?",
+            "What if Bruin had paid Ava the full $500,000?",
+            "What if a letter in Year 1 had promised the cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters.v3",
           "preset": "card-matters",
-          "text": "A partner expecting two tax-free steps may find one taxable sale: a $100,000 gain, or $20,000 of tax at 20%, on land worth $150,000 with $50,000 basis. Waiting over two years only shifts the burden of proof, and a side letter can defeat it.",
+          "text": "People who know the 2-year rule sometimes treat it as a waiting period. It is only a presumption, and a document in the file can overturn it.\n\nSuppose Mira contributes land worth $300,000, with a basis of $150,000, to Kodiak Partners. A side letter promises Mira $150,000 in 26 months, whatever happens to the business. Kodiak pays on time, and Mira reports a tax-free distribution, because the cash is no more than outside basis.\n\n- **What the letter shows** is that the payment was fixed from the beginning. Mira took no risk, so the IRS can treat half of the land as sold.\n- **The gain** is $150,000 - $75,000 = $75,000, for $15,000 of tax at 20%.\n- **The date** goes back to the contribution, so interest runs from Year 1.\n\nKodiak's records are wrong as well. It bought half of the land for $150,000 and should not be using Mira's old basis for that half.\n\nIf Mira really wants cash for the land, an open sale of half would cost the same tax without the interest. If Mira wants to be a partner, the distribution should depend on the business, with no promise made in advance.",
           "followups": [
-            "Does business risk between the steps matter?",
-            "Is cash above outside basis taxed even without this rule?",
-            "How is a partial disguised sale computed?"
+            "How long is the 7-year rule compared with this one?",
+            "When does cash above outside basis create gain?",
+            "What signs suggest that a partner took real risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example": 2,
-        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters": 2
+        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example": 3,
+        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-detail": 1
       }
     },
     {
@@ -899,84 +918,85 @@
       "hash": "ee21c1637666",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Sam gave the partnership something worth $200,000 and got $100,000 in cash for it. So half of it was sold and half was put in.\n\nIf you sell half of something, you can count only half of what it cost you. Sam's cost was $80,000, so $40,000 belongs to the half that was sold, and the gain on that half is $60,000. The other $40,000 of cost goes into the partnership with the other half, and the growth in that half is taxed later, when the partnership sells.",
+          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Sam did two things at once: sold half of the property to the partnership and contributed the other half.\n\n**Why half.** The partnership paid $100,000 for something worth $200,000. The cash measures how much was sold. The value Sam did not receive in cash went in as a contribution.\n\n**Why the basis is divided.** Sam's $80,000 basis belongs to the whole property. A seller of half can use only half of the cost, $40,000. The other $40,000 stays with the half that was contributed.\n\n**What each half does.**\n\n- **The sold half** is taxed now: $100,000 less $40,000 is a $60,000 gain.\n- **The contributed half** is tax-free. It takes its $40,000 basis into the partnership, with $60,000 of built-in gain that will come back to Sam when the partnership sells.\n\n**How it looks to the partnership.** It has bought half at a cost of $100,000 and taken over a $40,000 basis in the rest, so its basis is $140,000.\n\n**Why three months matters.** A contribution and a payment within 2 years are presumed to be a sale. The card tells you it is one, so you can go straight to the computation.\n\nThe whole property has $120,000 of gain. Taxing $60,000 now and leaving $60,000 for later accounts for all of it.",
           "followups": [
-            "What is Sam's outside basis afterward?",
+            "What if Sam could show the payment was not a sale?",
             "What if Sam had received the full $200,000?",
-            "Could Sam argue it was not a sale?"
+            "Who reports the gain when the partnership sells the property?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps.v1",
+          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Fraction sold.** $100,000 ÷ $200,000 = 50%.\n2. **Basis of that part.** 50% × $80,000 = $40,000.\n3. **Gain.** $100,000 - $40,000 = **$60,000**.\n4. **The rest is a contribution.** Property worth $100,000 with a basis of $40,000 goes in tax-free, so $60,000 of built-in gain is still waiting for Sam.\n\nThe usual slip is $100,000 - $80,000 = $20,000, which uses the basis of the whole property against the price of half of it. A check: the full gain is $200,000 - $80,000 = $120,000, and half of it is $60,000.",
+          "text": "1. **Find the part that was sold.** Cash ÷ FMV: $100,000 ÷ $200,000 = 50%.\n2. **Find the basis of that part.** 50% × $80,000 = $40,000.\n3. **Find the gain.** $100,000 - $40,000 = **$60,000**.\n4. **Account for the rest.** The other half, worth $100,000 with a $40,000 basis, is a tax-free contribution. It carries $60,000 of built-in gain.\n\nCheck: the full gain is $200,000 - $80,000 = $120,000, and $60,000 + $60,000 = $120,000.\n\nThe most common mistake is to subtract the whole basis from the cash: $100,000 - $80,000 = $20,000. That is also the gain Sam would have if the cash were an ordinary distribution above outside basis, which is why it looks right. Another is to tax the full $120,000, as if everything had been sold.",
           "followups": [
             "What if the cash were $50,000?",
-            "What if the cash came three years later?",
-            "Who reports the remaining built-in gain?"
+            "What if the property's basis were $200,000?",
+            "What if the cash came three years later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treated as a contribution followed by a distribution, Sam's $100,000 of cash would first use up $80,000 of outside basis, leaving a $20,000 gain. Treated as the sale it was, the gain is $60,000. The label moves $40,000 of gain, or $8,000 of tax at a 20% rate.\n\nThat gap is why the rule exists. It also shows why the partner should ask what the deal really is before taking cash early. If Sam needs $100,000 soon after contributing, the tax on the sale, $12,000 at 20%, should be part of the plan and not a discovery in an audit.",
+          "text": "A partner who takes cash soon after contributing property often expects no tax, since the cash is less than outside basis. As a sale, the same cash can carry a large gain.\n\nSuppose Ben contributes a building worth $1,000,000, with a basis of $400,000, to Grizzly Partners and receives $300,000 five months later. Both returns treat it as a contribution and a distribution.\n\n- **Ben reports no gain,** because $300,000 is less than $400,000. But Ben sold 30% of the building. The gain is $300,000 - $120,000 = $180,000, and the tax at 20% is $36,000, plus interest.\n- **Grizzly loses as well.** It carries the building at Ben's $400,000. It should have $300,000 for the part it bought and $280,000 for the rest, or $580,000. It has been giving up depreciation on $180,000.\n\nSo a wrong label hurts both sides, not only the IRS.\n\nIf Ben needs $300,000 at the start, the tax on the sale should be part of the plan, perhaps paid out of that cash. The partners can also ask whether Ben could wait and take a distribution that depends on how the business does.",
           "followups": [
-            "How long must Sam wait for a better presumption?",
-            "Would a loan from the partnership be different?",
-            "What are the signs of a disguised sale?"
+            "What would Ben's outside basis be after the sale?",
+            "What presumption applies after 2 years?",
+            "How is the remaining built-in gain allocated later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-matters": 1
+        "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-detail": 1
       }
     },
     {
       "question": "tcp-tax-planning-for-partnerships.retirement-payment-categories",
-      "hash": "2d95c40214f6",
+      "hash": "14378d7c3537",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a partner retires and the partnership pays them out, the money can be for two different things. Some of it buys back their share of what the partnership owns. That is like selling an investment, so the retiree may have a capital gain, and the others get no deduction for buying it.\n\nThe rest is extra: a thank-you, a pension, a continued slice of the profit. That is treated like pay. The retiree is taxed at ordinary rates, and the others are taxed on that much less.",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When the partnership buys out a retiring partner, the payment is split by asking what the money is for: the partner's share of property, or something else.\n\n**Section 736(b), property.** The partner is being paid for a share of cash, land, equipment, and other assets. It works like a distribution that ends the interest. The partner subtracts outside basis and has a capital gain or loss, except that a share of hot assets, such as inventory that has risen a lot in value, can bring ordinary income. The partnership is buying property, so it deducts nothing.\n\n**Section 736(a), everything else.** Examples are a retirement bonus or a continued share of profits. It is treated like pay. The partner has ordinary income, and the remaining partners report that much less.\n\n**The special case.** Two kinds of payments move to 736(a) when both of these are true: capital is not a material income-producing factor, as in a law or accounting firm, *and* the retiring partner is a general partner. They are payments for unrealized receivables, and payments for goodwill that the agreement does not provide for. In all other partnerships, both are 736(b).\n\n**Why the two sides disagree.** The retiring partner wants capital gain. The partners who stay want the reduction in their income. One dollar cannot do both.\n\nThese rules apply only when the *partnership* pays. If another partner or an outsider buys the interest, it is an ordinary sale.",
           "followups": [
-            "Which type do payments for receivables fall in?",
-            "How is goodwill treated?",
-            "What if an outside buyer purchases the interest instead?"
+            "How does the agreement decide the treatment of goodwill?",
+            "How is a sale to another partner taxed?",
+            "Do these rules cover a partner who has died?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-example.v2",
           "preset": "card-example",
-          "text": "Dana, a general partner in Bruin Partners, a service partnership with no debt, retires with an outside basis of $110,000. Bruin pays Dana $250,000: $150,000 for a share of its cash, land, and equipment, $50,000 for a share of unrealized receivables, and $50,000 as a retirement bonus.\n\n- **Section 736(b), $150,000:** a distribution. Dana's capital gain is $150,000 - $110,000 = $40,000.\n- **Section 736(a), $100,000:** the receivables and the bonus. Dana has ordinary income, and the remaining partners report $100,000 less.\n\nIf capital were a material income-producing factor for Bruin, as for a manufacturer, the $50,000 for receivables would move to 736(b).",
+          "text": "Mira, a general partner in Honeycomb Partners, an architecture firm with no debt, retires with an outside basis of $90,000. Honeycomb pays Mira $300,000: $200,000 for a share of its cash, land, and furniture (no recapture), $60,000 for a share of unrealized receivables, and $40,000 as a retirement bonus.\n\n1. **Section 736(b).** The $200,000 is for property. Mira's capital gain is $200,000 - $90,000 = **$110,000**.\n2. **Section 736(a).** The firm sells services and Mira is a general partner, so the receivables belong here with the bonus: $60,000 + $40,000 = **$100,000 of ordinary income**.\n3. **The other partners.** They report $100,000 less income and deduct nothing for the $200,000.\n\n**Change one fact.** Honeycomb makes furniture in a factory, so capital is a material factor. The $60,000 moves to 736(b), and the other partners lose that part of their reduction. The hot asset rules can still make it ordinary income for Mira.",
           "followups": [
-            "What if Dana were a limited partner?",
-            "What if the property included depreciation recapture?",
-            "Why does capital being material change the result?"
+            "What if Mira were a limited partner?",
+            "What if part of the payment were for goodwill?",
+            "What if Mira's outside basis were $250,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters.v3",
           "preset": "card-matters",
-          "text": "Every dollar moved between the two categories helps one side and costs the other. On $100,000 with no basis left, a 736(a) payment costs the retiree 35%, or $35,000, and can save the other partners $35,000. A 736(b) payment costs 20%, or $20,000, and saves them nothing.\n\nSo this belongs in the negotiation, not in the tax return. A retiree who agrees to \"$250,000\" without asking how it is divided may keep far less than expected. An agreement that says what each payment is for leaves both sides with the same story when the IRS asks.",
+          "text": "The two sides can each read an unclear agreement in the way that helps them. The IRS then has two returns that cannot both be right.\n\nSuppose Dana retires from Panda Partners, a consulting firm, for $400,000, with an outside basis of zero. The agreement states only the total.\n\n- **Dana reports** $400,000 of capital gain and pays 20%, or $80,000.\n- **The other partners** treat it as 736(a), report $400,000 less income, and save 35%, or $140,000.\n- **If it is 736(a),** Dana should have paid $140,000 and owes another $60,000.\n- **If it is 736(b),** the partners were not entitled to a reduction and owe $140,000.\n\nSomeone will owe tax and interest years after the money was divided, and former partners may end up in a dispute.\n\nA few sentences in the agreement prevent it: how much is for property, how much is for goodwill, and how much is an extra payment. The split also affects the fair price. A payment taxed at 35% is worth less to Dana than the same payment taxed at 20%, and it costs the others less.",
           "followups": [
-            "Does the partnership agreement control the goodwill split?",
-            "How would a sale to another partner be taxed?",
-            "Do these rules cover a deceased partner's estate?"
+            "Why do the staying partners prefer Section 736(a)?",
+            "When is goodwill treated as property?",
+            "Would selling the interest to one partner be simpler?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -984,8 +1004,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-example": 1,
-        "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters": 2
+        "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-example": 2,
+        "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "7380b5dec117",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Goodwill is what a firm is worth beyond the things you can count: its name, its clients, its reputation. When a partner retires from a service firm, part of the payment is often for that.\n\nHere the tax result depends on whether the partners wrote it down. If their agreement says that a retiring partner is paid for goodwill, it is treated as buying back property, and the retiree has a capital gain. If the agreement says nothing, the payment is treated like pay. The retiree owes more, and the partners who stay owe less.",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For this kind of partner, the partnership agreement decides how goodwill is taxed. Few other tax results depend so directly on what the partners wrote.\n\n**What goodwill is.** The value of a firm beyond its countable assets: its name, its clients, and its reputation. In a service firm, it may be the largest part of what a retiring partner is paid for.\n\n**If the agreement provides for it.** The partners have recognized goodwill as property the firm owns. The payment buys the retiring partner's share, so it is 736(b): capital gain for that partner, and no deduction for the others.\n\n**If the agreement is silent.** The payment is treated as something extra, like continued pay. It is 736(a): ordinary income, which reduces the income of the partners who stay.\n\n**When the choice exists.** Two conditions must be met.\n\n- Capital is not a material income-producing factor, so the firm earns its money from services.\n- The retiring partner is a general partner.\n\nIn a manufacturing partnership, or for a limited partner, a goodwill payment is 736(b) whatever the agreement says.\n\n**Who prefers what.** The retiring partner wants the clause, and the others would rather leave it out. Since every partner may retire one day, it is easier to agree on when nobody is leaving.",
           "followups": [
-            "Does this choice exist in a manufacturing partnership?",
-            "Is a limited partner treated the same way?",
-            "What about payments for unrealized receivables?"
+            "How are payments for unrealized receivables treated?",
+            "What if an outsider bought the interest instead?",
+            "What makes a payment part of Section 736(a)?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-example.v2",
           "preset": "card-example",
-          "text": "Morgan, a general partner in a service partnership, retires and receives $90,000 for goodwill. Morgan has no basis in it.\n\n- **The agreement provides for goodwill:** a $90,000 capital gain. At 20%, Morgan pays $18,000. The remaining partners get no deduction.\n- **The agreement is silent:** $90,000 of ordinary income. At 35%, Morgan pays $31,500. The remaining partners' income falls by $90,000, which at 35% saves them $31,500.\n\nMorgan is $13,500 better off when the agreement speaks. The other partners are $31,500 better off when it does not.",
+          "text": "Riley, a general partner in a consulting partnership, retires and receives $150,000 for goodwill, in which Riley has no basis. Riley pays 20% on capital gain and 35% on ordinary income. The other partners are in the 35% bracket.\n\n1. **The agreement provides for goodwill.** Riley has a $150,000 capital gain and pays 20% × $150,000 = **$30,000**. The others get no tax benefit.\n2. **The agreement is silent.** Riley has $150,000 of ordinary income and pays 35% × $150,000 = **$52,500**. The others report $150,000 less income and save $52,500.\n3. **The difference.** The clause is worth $22,500 to Riley and costs the others $52,500.\n\n**Change one fact.** Riley is a limited partner. The special rule for service partnerships covers only general partners, so the goodwill is property under 736(b) with or without the clause. Riley has a capital gain, and the others get no reduction.",
           "followups": [
-            "What if Morgan's rate were lower than the others'?",
-            "Could a higher payment make both sides better off?",
-            "When is the income reported if paid over years?"
+            "What if the partnership were a manufacturer?",
+            "What if Riley's ordinary rate were only 22%?",
+            "What if Riley were also paid for land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters.v3",
           "preset": "card-matters",
-          "text": "Silence in the agreement turns goodwill into ordinary income for the retiree. There is room to bargain. With 20% capital gain and 35% ordinary rates, a $90,000 goodwill payment under the clause leaves the retiree $72,000 and costs the others $90,000. Paying $120,000 without the clause leaves the retiree $78,000 and costs the others only $78,000 after their deduction, so both sides gain.",
+          "text": "Many partnership agreements are written from a template when the firm is new and has no goodwill to speak of. What it leaves out can cost a retiring partner a great deal decades later.\n\nSuppose Ava, a general partner in an accounting firm, retires and is paid $200,000 for goodwill. The agreement never mentions it.\n\n- **Ava expected** capital gain and tax of 20% × $200,000 = $40,000.\n- **Ava owes** 35% × $200,000 = $70,000, because the payment is ordinary income.\n- **The other partners** save $70,000, a benefit nobody mentioned to Ava.\n\nThe answer is not always to add the clause, since the two sides' savings differ. With the clause, a $200,000 payment leaves Ava $160,000 and costs the others $200,000. Without it, a payment of $280,000 leaves Ava 65% × $280,000 = $182,000. It costs the others only $182,000 after their tax savings. Both sides are better off.\n\nThat kind of bargain needs everyone to see the figures while the price is still open. It is much harder to reach after the check has been cashed.",
           "followups": [
-            "Why do the continuing partners prefer Section 736(a)?",
-            "How are other property payments taxed?",
-            "Would selling the interest to a partner avoid this?"
+            "How would a sale of the interest have been taxed?",
+            "Do payments to a deceased partner's estate follow these rules?",
+            "How are payments for other property treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-example": 1,
-        "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters": 2
+        "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-example": 2,
+        "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters": 3,
+        "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-detail": 1
       }
     }
   ]

@@ -6,37 +6,37 @@
       "hash": "1936354c51ab",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.agi-first.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Adjusted gross income is the measuring stick for much of what comes after it. The medical deduction, for one, counts only costs above a percentage of AGI. If AGI is still wrong, every deduction measured against it is wrong too, even if you check each one carefully.\n\nSo work from the top down. Settle what the person earned, then the adjustments that come off to reach AGI, and only then look at the deductions below. Do it the other way around, and each fix at the top undoes the work you just finished at the bottom.",
+          "id": "reg-how-to-review-form-1040.agi-first.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fix the top of the return first, because much of what comes later is measured against adjusted gross income (AGI). AGI is gross income minus the adjustments on Schedule 1. Until both of those are right, AGI is wrong, and so is everything calculated from it.\n\n**What moves when AGI moves:**\n\n- **Medical expenses.** Only the part above 7.5% of AGI counts.\n- **Charitable gifts.** Only the part above 0.5% of AGI counts, from 2026.\n- **State and local taxes.** The cap on the deduction shrinks at high incomes.\n- **Traditional IRA deduction and Schedule 1-A deductions.** They phase out as income rises. (For the IRA, a special version of AGI is used, so the deduction is not measured against itself.)\n- **The overall limit** on itemized deductions in the 37% bracket.\n\n**Which way the errors run.** Missed income makes AGI too low, so the floors are too low and the deductions too large. The correction then raises taxable income twice: once for the income, and again for the deductions that shrink.\n\n**What does not depend on AGI** can be reviewed at any time. Home mortgage interest is an example. It has limits of its own, but AGI is not one of them.\n\nOn the exam, a simulation may list several corrections together. Work through income, then adjustments, then recompute each floor and phase-out. An answer that uses the draft's original AGI for a floor will be one of the choices.",
           "followups": [
-            "Which deductions don't depend on AGI?",
-            "What are the medical and charitable floors?",
-            "Which adjustments reduce AGI?"
+            "Which items count as adjustments to income?",
+            "What are the steps for working one software message?",
+            "Where does AGI appear on Form 1040?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.agi-first.card-example.v1",
+          "id": "reg-how-to-review-form-1040.agi-first.card-example.v2",
           "preset": "card-example",
-          "text": "Ben itemizes. The draft shows AGI of $80,000, and Ben paid $10,000 of medical bills. The reviewer also finds $4,000 of interest that the draft left out.\n\n**Medical first:** the floor is 7.5% × $80,000 = $6,000, so the deduction is $4,000. Then the interest goes in, AGI becomes $84,000, and that answer is out of date.\n\n**AGI first:** AGI is $84,000, the floor is 7.5% × $84,000 = $6,300, and the deduction is $10,000 - $6,300 = **$3,700**. It is checked once and stays right.\n\nThe $4,000 correction raised taxable income by $4,300, not $4,000.",
+          "text": "Ben itemizes. The draft shows AGI of $80,000 and $10,000 of medical bills. The reviewer also finds $4,000 of interest that was left out.\n\n**In the wrong order:**\n\n1. Medical floor: 7.5% × $80,000 = $6,000. Deduction: $4,000.\n2. Add the interest. AGI is now $84,000, and the deduction just approved is out of date.\n\n**In the right order:**\n\n1. Add the interest. AGI is $84,000.\n2. Medical floor: 7.5% × $84,000 = $6,300. Deduction: $10,000 - $6,300 = **$3,700**.\n\nTaxable income rises by $4,000 + $300 = $4,300, more than the interest itself.\n\n**Change one fact.** The reviewer also finds a $3,000 HSA contribution that Ben made and the draft missed. It is an adjustment, so AGI falls to $81,000. The floor becomes $6,075, and the medical deduction rises to $3,925. An adjustment can change a deduction further down just as income can, so both have to be settled first.",
           "followups": [
-            "Would the charitable deduction change too?",
+            "Would Ben's charitable deduction change too?",
             "What if Ben took the standard deduction?",
-            "How does an IRA deduction depend on AGI?"
+            "Where does the HSA contribution go on the return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.agi-first.card-matters.v2",
+          "id": "reg-how-to-review-form-1040.agi-first.card-matters.v3",
           "preset": "card-matters",
-          "text": "A reviewer who works out of order signs off on numbers that a later fix has already made wrong, and nothing on the page shows it. The client then gets a notice for tax that everyone believed had been checked.\n\nThe knock-on effects can be larger than the original error. For a couple above $505,000 in 2026, each extra $1,000 of income takes away $300 of the deduction for state and local taxes, until it reaches its $10,000 floor. An income correction of $50,000 can cost them $15,000 of deductions as well. Reviewed first, that deduction would have looked fine.",
+          "text": "Congress ties many deductions to income so that they help people whose costs are large compared with what they earn. The result for a reviewer is that one correction at the top can change half a dozen lines below.\n\nAt high incomes, the second effect can be large. Take a couple whose 2026 draft shows AGI of $505,000. They paid $45,000 of state and local taxes, and the draft deducts the full 2026 cap of $40,400. The reviewer approves that deduction in the morning. In the afternoon, a missing Schedule K-1 adds $50,000 of income.\n\n- Above $505,000, the cap falls by 30 cents for each extra dollar.\n- $50,000 × 30% = $15,000, so the cap is now $25,400.\n- Taxable income should rise by $50,000 + $15,000 = $65,000. If nobody goes back to the morning's work, it rises by only $50,000.\n\nThe return would carry a $15,000 error with a tick mark beside it. The couple would hear about it later, with interest, from the IRS.\n\nThe deduction was reviewed correctly and still came out wrong. Only the order was at fault. Reviewing from the top down means that each number is checked once, when it can no longer change.",
           "followups": [
-            "Which deductions do not depend on AGI?",
-            "Can a correction lower AGI but raise taxable income?",
-            "What should be done after each fix?"
+            "How low can the cap on state taxes go?",
+            "Do tips and overtime deductions depend on income too?",
+            "What should I do after correcting an input?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.agi-first.card-plain": 1,
-        "reg-how-to-review-form-1040.agi-first.card-example": 1,
-        "reg-how-to-review-form-1040.agi-first.card-matters": 2
+        "reg-how-to-review-form-1040.agi-first.card-example": 2,
+        "reg-how-to-review-form-1040.agi-first.card-matters": 3,
+        "reg-how-to-review-form-1040.agi-first.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "81033202d4a3",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.nominee-interest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The bank put one name on the form, but the money belongs to two people. Your client should pay tax only on their own part. The trouble is that the IRS has a copy of the form showing $2,000 next to your client's name.\n\nSo the return tells the whole story in two lines: here is the $2,000 you were told about, and here is the $1,200 that belongs to somebody else. The numbers match, the tax is right, and the sibling gets a form of their own so that their share is reported too.",
+          "id": "reg-how-to-review-form-1040.nominee-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The client shows the whole $2,000 and then takes out the $1,200 that belongs to the sibling. A person who receives income for someone else is called a **nominee**. The bank usually puts only one Social Security number on its form, so one owner's name appears beside all of the interest.\n\n**Why both numbers are shown.** The IRS has a copy of the form that says $2,000. Its computers look for that amount on the client's return. The separate line, \"Nominee Distribution,\" explains why only $800 is taxed.\n\n**Why the sibling needs a form.** Income is taxed to the person who really owns it. The client issues a Form 1099 for $1,200, so the sibling's share is reported under the sibling's own number.\n\n**One exception.** If the other owner is the client's spouse, no Form 1099 is needed.\n\n**Do not confuse this with a wrong form.** If the bank had reported $2,000 when the account earned only $800, the client would ask for a corrected form. Here the bank is right about the interest. It just does not know who put in the money.\n\n**How the share is decided.** By who owns the money in the account, so the client should keep records of the deposits.\n\nOn the exam, watch for three wrong answers: report $800 alone, report $2,000 and pay tax on all of it, or leave the form off and wait for a corrected one.",
           "followups": [
-            "What if the other owner is the client's spouse?",
-            "Does the same method work for dividends?",
-            "What if the bank's form is simply wrong?"
+            "What if the bank refuses to correct a wrong form?",
+            "Does the nominee method work for dividends too?",
+            "What if no Form 1099 was issued at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.nominee-interest.card-steps.v1",
+          "id": "reg-how-to-review-form-1040.nominee-interest.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Report what the form says.** Schedule B shows the full $2,000.\n2. **Subtract the sibling's share** on its own line, labeled \"Nominee Distribution\": $2,000 - $1,200 = **$800** taxed to the client.\n3. **Pass the income on.** The client gives the sibling a Form 1099 for $1,200, and the sibling reports that amount.\n\nTogether the two returns tax $800 + $1,200 = $2,000, all of the interest, once.\n\nThe slip is to enter only $800. The tax comes out right, but the return no longer agrees with the IRS's copy of the form, and the $1,200 gap can bring a notice.",
+          "text": "1. **Enter the form as printed.** Schedule B shows $2,000 of interest from the bank.\n2. **Subtract the sibling's share** on a separate line labeled \"Nominee Distribution\": $2,000 - $1,200 = **$800**.\n3. **Carry $800** to the taxable interest line of Form 1040.\n4. **Issue a Form 1099** to the sibling for $1,200. The sibling reports it as interest.\n\n**Check it across both people.** $800 + $1,200 = $2,000. All of the interest is taxed, and each dollar is taxed once.\n\nThe usual mistake is to enter $800 on Schedule B and stop. The tax is right, so it seems harmless. But the IRS sees $2,000 on its copy and $800 on the return, and the $1,200 difference looks like unreported income. The other mistake is to leave the $2,000 alone. That avoids the question from the IRS and makes the client pay tax on $1,200 that is not theirs.",
           "followups": [
-            "What if the sibling put in all of the money?",
-            "Where does interest go after Schedule B?",
-            "What records should support the split?"
+            "What if the sibling had put in all of the money?",
+            "What if the joint owner were the client's spouse?",
+            "Does tax-exempt interest go on the same line?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.nominee-interest.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.nominee-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "The IRS matches forms to returns by computer. A client who reports only $800 may get a notice proposing tax on the missing $1,200, about $264 in the 22% bracket, plus interest. They can explain it, but only after letters back and forth that two lines on Schedule B would have prevented.\n\nReporting the full $2,000 with no subtraction avoids the notice but makes the client pay the sibling's tax every year. And if no form goes to the sibling, the $1,200 may not be reported by anyone, and the client is the one the IRS will ask about it.",
+          "text": "Two goals pull in different directions here. Tax should fall on the person who owns the income, and the return should match the forms the IRS holds. The nominee line satisfies both.\n\nSee what each shortcut costs. Suppose Mira's name is first on a joint account that earned $6,000. Mira's parent put in the money, and $5,000 of the interest is the parent's.\n\n- **Mira reports $1,000 only.** The IRS's matching program finds $5,000 missing and proposes tax of $1,100 at 22%, plus interest. Mira can explain, but it takes letters, records, and perhaps a preparer's fee.\n- **Mira reports $6,000 with no subtraction.** No letter comes. Mira pays the $1,100, this year and every year, and nobody ever points it out.\n- **Mira uses the nominee line but sends no form to the parent.** Mira's return is explained, but the parent may never learn that $5,000 has to be reported. The income goes untaxed, and the IRS will ask Mira who the owner is.\n\nThe account often continues for years, so the wrong choice is repeated. Families also change accounts when a parent grows older and a child's name is added for convenience, which is just when nobody is thinking about tax forms.",
           "followups": [
-            "What other mismatches bring notices?",
-            "Is income taxable if no form is issued?",
-            "Who counts as a nominee?"
+            "What records would show who owns the money?",
+            "How does the IRS match forms to returns?",
+            "What if the form itself has the wrong amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.nominee-interest.card-plain": 1,
-        "reg-how-to-review-form-1040.nominee-interest.card-steps": 1,
-        "reg-how-to-review-form-1040.nominee-interest.card-matters": 1
+        "reg-how-to-review-form-1040.nominee-interest.card-steps": 2,
+        "reg-how-to-review-form-1040.nominee-interest.card-matters": 2,
+        "reg-how-to-review-form-1040.nominee-interest.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "965a2759ad90",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.early-withdrawal-penalty.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The bank did two things: it paid you $300 of interest, and it charged you $450 for leaving early. The tax return keeps them apart. The interest is income, in full. The charge is a cost, and it comes off your income in a different place.\n\nYou don't have to itemize to deduct it, and it isn't limited to the interest you earned. So this person's income goes up by $300 and down by $450, and they end up $150 lower, which is what really happened to them.",
-          "followups": [
-            "Which boxes of the form show each amount?",
-            "Is this the same as the 10% tax on IRA withdrawals?",
-            "Does itemizing change where the penalty goes?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-how-to-review-form-1040.early-withdrawal-penalty.card-example.v1",
-          "preset": "card-example",
-          "text": "Ava cashed in a certificate of deposit at Kodiak Bank before it matured. Form 1099-INT shows $900 of interest in box 1 and a $250 penalty in box 2. Ava takes the standard deduction.\n\n- **Schedule B:** $900 of interest, matching box 1.\n- **Schedule 1:** a $250 adjustment to income.\n\nAGI includes $900 - $250 = **$650** from the account.\n\nA draft that entered $650 on Schedule B would reach the same AGI, but the IRS's copy of the form says $900. The difference of $250 is what its matching program would question.",
-          "followups": [
-            "What if the penalty had been $1,000?",
-            "Does Ava lose the adjustment by not itemizing?",
-            "What if the account had belonged to two people?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-how-to-review-form-1040.early-withdrawal-penalty.card-matters.v1",
-          "preset": "card-matters",
-          "text": "People who take the standard deduction often assume that no small cost can help them, so they never mention this one. Leaving out a $450 penalty in the 22% bracket gives up $99, and it also leaves AGI too high for anything measured against it.\n\nNetting the two amounts causes a different kind of trouble. Here the result would be zero interest, so $300 on the IRS's copy would have nothing to match on the return. The client gets a notice about income that was handled correctly in substance, and has to answer it anyway.",
+          "id": "reg-how-to-review-form-1040.early-withdrawal-penalty.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The $300 is income, and the $450 is an adjustment to income. They go in different places because two different things happened: the bank paid interest, and the bank charged a fee for breaking the deposit early.\n\n**The interest.** Form 1099-INT shows the full $300 in box 1, although the depositor never kept it. All of it goes on Schedule B, so that the return agrees with the form.\n\n**The penalty.** Box 2 shows $450. It goes on Schedule 1 as an adjustment, which means three things:\n\n- **No itemizing needed.** Someone who takes the standard deduction still gets it.\n- **No floor.** There is no percentage of income to get past first.\n- **No limit to the interest.** The extra $150 above the interest reduces other income, such as wages.\n\nSo AGI goes down by $450 - $300 = $150.\n\n**Do not mix it up with** the 10% additional tax on taking money out of a retirement account early. That one is an extra tax, and it cannot be deducted. This one is a charge by a bank on an ordinary certificate of deposit.\n\nOn the exam, the traps are to net the two amounts on Schedule B, to cap the deduction at $300, or to deny it because the taxpayer does not itemize. The standard deduction is mentioned in this question only to suggest that last mistake.",
           "followups": [
             "Which other adjustments are available without itemizing?",
-            "What should a preparer do with a mismatch message?",
-            "Is tax-exempt interest reported on Schedule B?"
+            "What happens if Schedule B shows a net amount?",
+            "When does the 10% additional tax apply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.early-withdrawal-penalty.card-example.v2",
+          "preset": "card-example",
+          "text": "Ava cashes in a certificate of deposit at Kodiak Bank a year before it matures. Form 1099-INT shows $900 of interest in box 1 and a $250 penalty in box 2. Ava takes the standard deduction.\n\n1. **Schedule B:** $900 of interest, the same as box 1.\n2. **Schedule 1:** a $250 adjustment to income.\n3. **Effect on AGI:** $900 - $250 = **$650** more.\n\nA draft with $650 on Schedule B and no adjustment gives the same AGI. It is still wrong, because the IRS's copy says $900.\n\n**Change one fact.** Ava left the bank only two months after opening the account, so the interest was $900 and the penalty $1,000. Schedule B still shows $900. The adjustment is the full $1,000, and Ava's AGI goes *down* by $100. A draft that nets the two would have to show negative interest or zero. Either one is wrong, and stopping at zero would also lose Ava $100 of deduction.",
+          "followups": [
+            "What if the certificate belonged to Ava and a sibling?",
+            "Does the adjustment affect Ava's other deductions?",
+            "Would itemizing change where the penalty goes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.early-withdrawal-penalty.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The depositor is taxed on interest that the bank took back, and that would be unfair with no relief. Making the penalty an adjustment gives relief to everyone, including the many people who do not itemize.\n\nIt is easy to lose, because clients do not think of it as a tax matter. Suppose Sam breaks a $50,000 certificate to buy a house. The form shows $1,800 of interest and a $1,200 penalty. Sam tells the preparer, \"I earned some interest,\" and hands over a stack of papers.\n\n- **Box 2 is overlooked.** Sam is taxed on $1,800, though only $600 was kept. At 22%, the missed $1,200 costs $264. No notice is likely to come, since nothing on the return looks unpaid.\n- **AGI is $1,200 too high.** Any deduction or credit that shrinks as income rises may be smaller as well.\n- **The preparer nets the amounts.** Sam's tax is right, but Schedule B shows $600 against the IRS's $1,800. Now there *is* a letter, about a return that owed nothing more.\n\nBoth problems have the same cure: read every box on the form, and give each one its own line. It takes no longer than doing it wrong.",
+          "followups": [
+            "What does box 8 of this form report?",
+            "How should I answer a notice about a mismatch?",
+            "Which deductions shrink when AGI rises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.early-withdrawal-penalty.card-plain": 1,
-        "reg-how-to-review-form-1040.early-withdrawal-penalty.card-example": 1,
-        "reg-how-to-review-form-1040.early-withdrawal-penalty.card-matters": 1
+        "reg-how-to-review-form-1040.early-withdrawal-penalty.card-example": 2,
+        "reg-how-to-review-form-1040.early-withdrawal-penalty.card-matters": 2,
+        "reg-how-to-review-form-1040.early-withdrawal-penalty.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "72f6f881f318",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.rollover-withholding.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The plan sent $50,000 out the door, but only $40,000 reached the employee. The other $10,000 went to the IRS as a deposit on taxes. The employee then moved every dollar of the check into an IRA and thinks that everything was rolled over.\n\nIt wasn't. The tax law counts from the $50,000. Whatever did not land in the IRA within 60 days was taken out for good, even though the employee never held it. To avoid tax completely, they would have to add $10,000 of their own money, and wait to get the withheld amount back when they file.",
+          "id": "reg-how-to-review-form-1040.rollover-withholding.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The tax law measures the rollover against the full $50,000 that left the plan, not against the check that arrived. Only $40,000 reached the IRA within 60 days. The missing $10,000 is treated as a distribution the employee kept.\n\n**Where the $10,000 went.** When an employer plan pays an eligible rollover distribution to the *participant*, it has to withhold 20% for federal income tax. The money went to the IRS as a payment toward the employee's tax. The employee gets credit for it on the return, but that does not put it in the IRA.\n\n**How to avoid any tax:**\n\n- **Best: a direct rollover.** The plan sends the money straight to the IRA. Nothing is withheld, and Form 1099-R shows code G.\n- **Otherwise: replace the money.** The employee deposits the $40,000 check plus $10,000 from savings within 60 days, and gets the withheld amount back through the tax return.\n\n**The extra tax.** If the employee is under 59½, the taxable $10,000 also bears the 10% additional tax, unless an exception applies. Leaving the employer in or after the year of turning 55 is one, for an employer plan.\n\nOn the exam, $0 and $50,000 are tempting wrong answers. The first forgets the withholding. The second forgets that a partial rollover counts for the part that was made.",
           "followups": [
-            "What is a direct rollover?",
-            "Does the 20% withholding apply to IRA withdrawals?",
-            "What if the 60 days have passed?"
+            "Where on the return does the withheld tax go?",
+            "What happens to money deposited after the 60 days?",
+            "What other exceptions remove the 10% additional tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.rollover-withholding.card-steps.v1",
+          "id": "reg-how-to-review-form-1040.rollover-withholding.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Withholding.** 20% × $50,000 = $10,000.\n2. **Check received.** $50,000 - $10,000 = $40,000.\n3. **Rolled over in time.** $40,000.\n4. **Taxable.** $50,000 - $40,000 = **$10,000**.\n5. **Additional tax.** Under 59½ with no exception, the employee also owes 10% × $10,000 = $1,000.\n\nThe $10,000 withheld isn't lost. It is claimed as a payment, like withholding from wages, so part of it may come back as a refund.\n\nThe slip is to say that nothing is taxable because the whole check went into the IRA. Compare the deposit with the gross distribution in box 1 of Form 1099-R, not with the check.",
+          "text": "1. **Withholding:** 20% × $50,000 = $10,000.\n2. **Check received:** $50,000 - $10,000 = $40,000.\n3. **Deposited in the IRA in time:** $40,000.\n4. **Taxable amount:** $50,000 - $40,000 = **$10,000**.\n5. **Additional tax, if under 59½ with no exception:** 10% × $10,000 = $1,000.\n6. **Credit for tax already paid:** the $10,000 withheld goes with the other payments on the return.\n\nThe same number, $10,000, plays two parts. In step 4 it is income. In step 6 it is a payment. Neither cancels the other.\n\nThe usual mistake is to answer **$0**, because \"the whole check went into the IRA.\" The comparison has to start with the gross distribution, which is box 1 of Form 1099-R. Another mistake is to subtract the withholding from the distribution and treat only $40,000 as paid out. Tax withheld from a distribution is still part of the distribution, just as tax withheld from a paycheck is still part of wages.",
           "followups": [
-            "What if the employee deposited $50,000?",
-            "What if the employee were 62?",
-            "Which distribution code would the form show?"
+            "What if the employee had deposited $45,000?",
+            "What would the form show for a direct rollover?",
+            "What if the employee were 60?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.rollover-withholding.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.rollover-withholding.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone changing jobs can lose part of their savings without meaning to. In the 24% bracket and under 59½, this employee owes $2,400 of income tax and $1,000 of additional tax, and the retirement account is $10,000 smaller for good, since the chance to put it back ends after 60 days.\n\nAsking the plan to send the money directly to the IRA avoids all of it, because nothing is withheld. By the time a preparer sees Form 1099-R, the choice is usually past fixing. What remains is to report the $10,000, and not the $0 the client expects.",
+          "text": "The withholding makes sure that some tax is paid if the money is spent. It also catches people who never meant to spend it.\n\nSuppose Kai, 45, changes jobs with $120,000 in the old employer's 401(k). A form offers two boxes: \"pay to me\" or \"pay to my IRA.\" Kai ticks the first, planning to move the money personally.\n\n- The plan withholds 20%, or $24,000, and sends a check for $96,000. Kai deposits all of it the next day.\n- The $24,000 is taxable. At a 24% rate, that is $5,760 of income tax, plus $2,400 of additional tax.\n- To avoid this, Kai would need $24,000 of other money within 60 days. Most people do not have it.\n- The retirement account is $24,000 smaller and loses all the growth that money would have had.\n\nKai gets back some of the withheld tax when the return is filed, but by then the 60 days are over and it cannot go into the IRA as a rollover.\n\nOne tick in the other box would have moved $120,000 with no tax at all. A preparer usually learns of it months later, from Form 1099-R, when there is nothing left to do but report it correctly. The useful time to ask is when a client mentions a new job.",
           "followups": [
-            "What are the exceptions to the 10% tax?",
-            "How is a direct rollover shown on Form 1099-R?",
-            "What happens to a plan loan when leaving a job?"
+            "What exceptions remove the 10% additional tax?",
+            "What happens to a plan loan when someone leaves a job?",
+            "Is a rollover shown on the return if nothing is taxable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.rollover-withholding.card-plain": 1,
-        "reg-how-to-review-form-1040.rollover-withholding.card-steps": 1,
-        "reg-how-to-review-form-1040.rollover-withholding.card-matters": 1
+        "reg-how-to-review-form-1040.rollover-withholding.card-steps": 2,
+        "reg-how-to-review-form-1040.rollover-withholding.card-matters": 2,
+        "reg-how-to-review-form-1040.rollover-withholding.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "db07c9dd7e35",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "At a certain age, you must take money out of your IRA each year and pay tax on it. If you were going to give some of it away anyway, there is a shortcut: have the IRA send that part straight to the charity. The money never counts as yours, so it isn't taxed.\n\nIt still counts toward the amount you had to take out. But you can't also deduct the gift. The tax benefit was that the $4,000 stayed out of your income, and deducting it too would count the same gift twice.",
+          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only the $8,000 that reached the owner is taxable, and the $4,000 gift gives no deduction. A qualified charitable distribution (QCD) goes from the IRA straight to a charity and is left out of income. The exclusion *is* the tax benefit, so deducting the gift too would count it twice.\n\n**The conditions, all of which must be met:**\n\n- **Age.** The owner is 70½ or older on the day of the transfer.\n- **Source.** The money comes from an IRA. A 401(k) or other employer plan does not qualify.\n- **Route.** The custodian pays the charity directly. If the owner gets the money first and passes it on, it is an ordinary taxable distribution.\n- **Recipient.** A public charity. Donor-advised funds, supporting organizations, and most private foundations do not qualify.\n- **Amount.** Up to $100,000 a year, indexed for inflation since 2024.\n\n**It counts toward the required minimum distribution (RMD).** The owner had to take out $12,000. The charity's $4,000 and the owner's $8,000 meet that together.\n\n**On the return,** the gross distribution is $12,000, the taxable amount is $8,000, and \"QCD\" is written beside it. Form 1099-R often shows all $12,000 as taxable, because the form does not separate the gift.\n\nOn the exam, check the route and the source before doing any arithmetic. \"The owner wrote a check to the charity\" turns the whole $12,000 into income.",
           "followups": [
-            "Is there a yearly limit on these transfers?",
-            "Can the owner receive the check and pass it on?",
-            "Which charities don't qualify?"
+            "Why is an exclusion usually better than a deduction?",
+            "Can a QCD be larger than the required distribution?",
+            "How would a preparer learn that a QCD was made?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps.v1",
+          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Gross distribution.** The IRA paid out $12,000 in all, and Form 1099-R shows that amount.\n2. **Take out the qualified charitable distribution.** $12,000 - $4,000 = **$8,000** taxable.\n3. **Check the required minimum.** $4,000 to the charity + $8,000 to the owner = $12,000, so it is met.\n4. **Charitable deduction for the $4,000:** **$0**.\n\nThe return shows $12,000 as the gross distribution, $8,000 as taxable, and \"QCD\" beside the line.\n\nThe slip is to report all $12,000 as taxable because the form does, or to leave the $4,000 out and also list it on Schedule A.",
+          "text": "1. **Start with the gross distribution:** $12,000, from box 1 of Form 1099-R.\n2. **Test the $4,000.** The owner is 80, the money came from an IRA, it went directly to the charity, and the charity is public. It qualifies.\n3. **Subtract it:** $12,000 - $4,000 = **$8,000 taxable**.\n4. **Check the required distribution:** $4,000 + $8,000 = $12,000. It is met.\n5. **Deduct nothing** on Schedule A for the gift: **$0**.\n\nOn Form 1040, the $12,000 goes on the line for the gross IRA distribution and the $8,000 on the taxable line, with \"QCD\" beside it.\n\nThe usual mistake is to report $12,000 as taxable because box 2a of the form says so. That taxes the gift. The opposite mistake is to report $8,000 *and* deduct $4,000, which would bring the taxable income from this IRA down to $4,000, as if the owner had given twice.",
           "followups": [
-            "Why doesn't Form 1099-R show the charity's part?",
-            "What if the money came from a 401(k)?",
-            "What if the owner were 69?"
+            "What if the owner had been 69?",
+            "What if the charity had received the full $12,000?",
+            "What if the owner had cashed the $4,000 check first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters.v2",
+          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters.v3",
           "preset": "card-matters",
-          "text": "Form 1099-R usually shows the whole $12,000 as taxable and says nothing about the charity. If the preparer doesn't ask, the client pays tax on money they gave away: $880 on $4,000 in the 22% bracket.\n\nThe exclusion usually beats a deduction. A retiree who takes the standard deduction would get little or nothing from deducting the gift, but excluding it always lowers AGI, and a lower AGI can also mean less tax on Social Security benefits. The mistake that can't be repaired is a check made out to the owner first, because then the $4,000 is taxable.",
+          "text": "Many retirees have to take money out of an IRA that they do not need, and many of them give to charity. The rule lets the two meet without passing through the tax return.\n\nSuppose Morgan, 76, gives $5,000 a year to a food bank and takes the standard deduction.\n\n- **Paid from the bank account:** the IRA distribution is fully taxable, and most of the gift brings no deduction, because Morgan does not itemize.\n- **Paid by the IRA custodian:** $5,000 never enters income. At 22%, that is $1,100 less tax. AGI is lower too, so less of Morgan's Social Security may be taxed.\n\nThe gift is the same, the food bank gets the same amount, and only the route differs.\n\nThe benefit is lost in two ways. Morgan may take the full distribution in January and send a check in December. By then, the money has passed through Morgan's hands and nothing can make it a QCD. Or Morgan does it properly, but the preparer sees one number on Form 1099-R, copies it, and taxes the $5,000. The form gives no hint that part of it went to charity.\n\nOne question protects against both: \"Did your IRA send anything straight to a charity, or would you like it to next year?\"",
           "followups": [
-            "How does AGI affect tax on Social Security?",
-            "Is there a yearly limit on these transfers?",
-            "Would an itemizer do better with a deduction?"
+            "How does AGI affect the tax on Social Security?",
+            "Would an itemizer also prefer a QCD?",
+            "Which organizations cannot receive a QCD?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.qualified-charitable-distribution.card-plain": 1,
-        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps": 1,
-        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters": 2
+        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps": 2,
+        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters": 3,
+        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "8b73ba08c736",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Part of this pension is the retiree's own money coming home. They paid $31,200 into the plan from wages that had already been taxed, so that part can't be taxed again.\n\nIt doesn't come back all at once, though. The law spreads it over the number of payments the retiree is expected to receive, here 260. That makes $120 of each monthly check a return of their own money, and the rest is pension income. After 260 payments, all of it has come back, and every check from then on is fully taxed.",
+          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The retiree gets $120 of each payment tax free, because that much of it is their own money. They put $31,200 into the plan from pay that had already been taxed, and it should not be taxed again on the way out.\n\n**Why it is spread out.** Nobody knows how many payments a person will receive. The **Simplified Method** settles it with a fixed number set by the retiree's age when payments begin. For one life, 61 to 65 gives 260 payments, which is the figure here. A younger retiree has more payments, so a smaller tax-free part of each one. A joint pension uses a second table based on both ages.\n\n**What stays fixed.** The $120 does not change, even if the pension rises later. A raise is fully taxable.\n\n**When it ends.** After 260 payments, all $31,200 has been recovered. From then on, every dollar is taxed.\n\n**What the form shows.** Form 1099-R reports the total after-tax contributions in box 9b. Box 2a may give the taxable amount, or it may be blank with \"taxable amount not determined\" checked. In that case, the preparer has to do this calculation.\n\n**When there are no after-tax contributions,** as in many pensions, there is nothing to recover, and the whole pension is taxable.\n\nOn the exam, the tempting errors are to treat the first $31,200 received as tax free, or to tax the full $18,000 because the form does not say otherwise.",
           "followups": [
-            "Where does the number 260 come from?",
-            "What if the monthly pension increases?",
-            "What if the retiree's spouse also gets a pension?"
+            "How many payments apply to someone who retires at 68?",
+            "Does an IRA with basis use the same method?",
+            "What if payments started partway through the year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-steps.v1",
+          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Tax-free part of each payment.** $31,200 ÷ 260 = $120.\n2. **Tax-free part of the year.** $120 × 12 = $1,440.\n3. **Total received.** $1,500 × 12 = $18,000.\n4. **Taxable.** $18,000 - $1,440 = **$16,560**.\n\nBy the month: $1,500 - $120 = $1,380, and $1,380 × 12 = $16,560.\n\nOne slip is to copy the gross $18,000 to the taxable line when the payer leaves box 2a blank. Another is to treat all of the first $31,200 received as tax free, which would make the first year's pension untaxed. The contributions come back evenly, not first.",
+          "text": "1. **Tax-free part of each payment:** $31,200 ÷ 260 = $120.\n2. **Payments in a full year:** 12.\n3. **Tax-free for the year:** $120 × 12 = $1,440.\n4. **Received for the year:** $1,500 × 12 = $18,000.\n5. **Taxable:** $18,000 - $1,440 = **$16,560**.\n\n**Check it by the month.** Each payment is $1,500 - $120 = $1,380 taxable, and $1,380 × 12 = $16,560.\n\nThe most common mistake is to copy the gross amount and report **$18,000**. It happens when the payer leaves box 2a blank, and it taxes $1,440 of the retiree's own money again. The other mistake is to recover the contributions first. Under that idea, the first year would show no taxable income at all, since $18,000 is less than $31,200. The law gives the money back evenly over 260 payments and does not let it come out first. Dividing by 12, or by the years of service, has no basis in the rule.",
           "followups": [
-            "What if payments began in July?",
-            "Where does the form show the after-tax contributions?",
-            "What happens after payment number 260?"
+            "What if the pension began in October?",
+            "What if the pension rises to $1,600 next year?",
+            "Which box shows the $31,200?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-matters.v2",
           "preset": "card-matters",
-          "text": "Copying the gross amount costs this retiree tax on $1,440 a year, about $317 in the 22% bracket. It is easy to miss, because the payer's form says \"taxable amount not determined\" and the return looks complete. Repeated over all 260 payments, the retiree is taxed a second time on the whole $31,200, or $6,864 at that rate.\n\nSomeone has to keep count, too. The tax-free part ends after payment 260, and a return that keeps subtracting $120 a month after that understates income. A new preparer should ask for the starting date and the contributions, not just last year's figure.",
+          "text": "Without this method, a retiree would pay tax twice on the same wages: once when they were earned and again when the plan paid them back.\n\nThe mistake is quiet and repeats itself. Suppose Riley retires at 63 with $52,000 of after-tax contributions. The payer checks \"taxable amount not determined\" and leaves box 2a blank. Riley's preparer copies the gross pension to the taxable line.\n\n- The tax-free part should have been $52,000 ÷ 260 = $200 a month, or $2,400 a year.\n- At 22%, Riley overpays $528 this year.\n- Next year's preparer starts from last year's return and does the same. After ten years, Riley has overpaid $5,280, and most of those years are too old to amend.\n\nThe IRS will not mention it. The return agrees with box 1 of its copy, and the government has been paid too much, not too little.\n\nThe error can also run the other way, near the end. The last tax-free payment is number 260. If a preparer in year 23 is still subtracting $2,400, income is understated. So the file needs three facts that no single year's form gives in full: the date payments began, the total contributions, and how much has been recovered so far.",
           "followups": [
-            "How does age change the number of payments?",
-            "Does this method apply to IRAs?",
-            "What does the payer's box 2a usually show?"
+            "What does \"taxable amount not determined\" mean?",
+            "What table applies to a pension for two lives?",
+            "Are most employer pensions fully taxable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.simplified-method-pension.card-plain": 1,
-        "reg-how-to-review-form-1040.simplified-method-pension.card-steps": 1,
-        "reg-how-to-review-form-1040.simplified-method-pension.card-matters": 1
+        "reg-how-to-review-form-1040.simplified-method-pension.card-steps": 2,
+        "reg-how-to-review-form-1040.simplified-method-pension.card-matters": 2,
+        "reg-how-to-review-form-1040.simplified-method-pension.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "c139d100211a",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.social-security-gross-benefits.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Your paycheck and your salary are different numbers, and so are your Social Security deposit and your benefit. This person was awarded $21,000. Medicare took $2,000 for insurance, and the IRS took $1,000 toward taxes. What reached the bank was only what was left.\n\nTax is figured from the benefit, not the deposit. The other two amounts aren't wasted: the premiums are a medical expense, and the tax withheld counts as already paid. But both have to be found on the form, because the bank statement shows neither.",
+          "id": "reg-how-to-review-form-1040.social-security-gross-benefits.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The computation starts with the $21,000 the person was entitled to, not the $18,000 that reached the bank. The other $3,000 was also theirs. It was used to pay two of their bills.\n\n**Where each piece goes on the return:**\n\n| Amount | What it is | Where it goes |\n|---|---|---|\n| $21,000 | Benefits | Computation of taxable benefits |\n| $2,000 | Medicare premiums | Medical expenses, if the person itemizes, subject to the 7.5%-of-AGI floor |\n| $1,000 | Tax withheld | Payments, like withholding from wages |\n\n**Where to find it.** Form SSA-1099. Box 3 is the total paid, before premiums and tax. Box 4 is any benefit that was repaid. **Box 5** is box 3 minus box 4, and it is the figure to use. Box 6 shows the tax withheld.\n\n**\"Net benefits\" can mislead.** Box 5 is called net, but it is net of *repayments* only. It is not the amount deposited.\n\n**This is not the taxable amount.** The $21,000 goes into the provisional income computation, which decides how much is taxed: none of it, or up to 50% or 85%.\n\nOn the exam, a question may give monthly deposits and deductions separately. Add the deductions back first. The choice that matches the bank deposits, or one that removes only the tax and forgets the premiums, is a trap.",
           "followups": [
-            "How much of the $21,000 is taxable?",
-            "Which box of the form shows the benefits?",
-            "What if some benefits were repaid?"
+            "What goes into provisional income besides benefits?",
+            "When is up to 85% of the benefit taxable?",
+            "What if the person repaid some benefits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.social-security-gross-benefits.card-example.v1",
+          "id": "reg-how-to-review-form-1040.social-security-gross-benefits.card-example.v2",
           "preset": "card-example",
-          "text": "Mira's Form SSA-1099 shows $30,000 of benefits. During the year, $2,400 went to Medicare premiums and $3,000 to federal tax, so Mira's bank received $24,600. The return needs three entries, not one:\n\n- **$30,000** goes into the computation of taxable benefits. Half of it, $15,000, counts in provisional income.\n- **$2,400** is a medical expense on Schedule A, if Mira itemizes.\n- **$3,000** is a tax payment, just like withholding from wages.\n\nA draft built from the $24,600 deposited would count only $12,300 in provisional income and miss the other two entries.",
+          "text": "Mira's benefits for the year are $30,000. Medicare premiums of $2,400 and federal tax of $3,000 are taken out, so Mira's bank receives $30,000 - $2,400 - $3,000 = $24,600.\n\n1. **Taxable benefits computation:** use **$30,000**. Half of it, $15,000, counts in provisional income.\n2. **Schedule A:** add $2,400 of premiums to medical expenses, if Mira itemizes.\n3. **Payments:** claim $3,000 of tax withheld.\n\nA draft based on bank statements would put $12,300 in provisional income, which is $2,700 too little, and miss the other two entries completely.\n\n**Change one fact.** Mira was overpaid the year before and repaid $1,500 of benefits this year. Now box 3 shows $30,000, box 4 shows $1,500, and box 5 shows $28,500. The computation uses **$28,500**. A repayment does reduce the benefit, because Mira gave that money back. Premiums and withholding do not, because they paid Mira's own costs.",
           "followups": [
-            "What else goes into provisional income?",
-            "Does the 7.5% floor apply to the premiums?",
-            "Why does tax-exempt interest matter here?"
+            "How does tax-exempt interest change Mira's result?",
+            "Does the medical floor apply to the premiums?",
+            "What if Mira's only income were these benefits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.social-security-gross-benefits.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.social-security-gross-benefits.card-matters.v2",
           "preset": "card-matters",
-          "text": "Working from deposits hurts in both directions. The benefits come out $3,000 too low, so up to 85% of that, $2,550, can be missing from taxable income. The IRS has the form and will ask.\n\nAt the same time, the client loses their own money. The $1,000 withheld is a payment already made, and leaving it off means paying it a second time. A retiree with large medical bills may also lose a deduction for $2,000 of premiums. One form, read from the right box, settles all three, which is why a preparer should ask for the form and not for bank statements.",
+          "text": "Paying a bill out of your income does not make the income smaller. Someone whose rent was taken from each paycheck would still have earned the full wage. The same idea holds for premiums and tax taken out of a benefit.\n\nA preparer who works from bank statements gets three things wrong at once. Suppose Dana, a retired teacher, brings in statements showing deposits of $18,000, and no Form SSA-1099. The true benefit was $21,000.\n\n- **Income is too low.** Up to 85% of the missing $3,000, or $2,550, may be left out. The IRS has its own copy of the form and will notice.\n- **A payment is lost.** The $1,000 withheld is not on the statements, so Dana pays that tax a second time. This costs more than the first error saves: $2,550 at 12% is $306.\n- **A deduction may be lost.** If Dana had a year of heavy medical bills and itemized, another $2,000 would have counted.\n\nSo the shortcut hurts Dana and still leaves a return the IRS can question.\n\nThe form arrives every January. A preparer who asks for it, and not for the total of the deposits, gets all three numbers from one page and does not have to guess what was taken out.",
           "followups": [
-            "When are Social Security benefits not taxed at all?",
-            "Which other premiums count as medical expenses?",
-            "Can a retiree choose how much tax is withheld?"
+            "Which box of the form shows tax withheld?",
+            "Are other insurance premiums medical expenses too?",
+            "Why does an error in tax-exempt interest affect benefits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.social-security-gross-benefits.card-plain": 1,
-        "reg-how-to-review-form-1040.social-security-gross-benefits.card-example": 1,
-        "reg-how-to-review-form-1040.social-security-gross-benefits.card-matters": 1
+        "reg-how-to-review-form-1040.social-security-gross-benefits.card-example": 2,
+        "reg-how-to-review-form-1040.social-security-gross-benefits.card-matters": 2,
+        "reg-how-to-review-form-1040.social-security-gross-benefits.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "3ba0428be206",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Pour a cup of milk into a pot of coffee, and you can't get just the milk back. Every cup you pour is part milk and part coffee.\n\nThis IRA works the same way. The owner put in $10,000 that had already been taxed, and it mixed with money that has never been taxed. Taxed money makes up a tenth of everything in all of the owner's IRAs, so a tenth of any withdrawal is tax free. Taking out exactly $10,000 doesn't mean that they took out \"their\" $10,000.",
+          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only a tenth of the withdrawal is tax free, because after-tax money is only a tenth of everything in the owner's IRAs.\n\n**What basis is.** The owner once put in $10,000 without deducting it. That money has already been taxed. It is tracked from year to year on Form 8606.\n\n**Why it does not come out first.** Money in an IRA is not kept in separate piles. The law treats every dollar taken out as a mixture, in the same proportion as the whole. If basis came out first, everyone would withdraw the tax-free part early and put off the tax for years.\n\n**How the total is built.** Two rules matter:\n\n- **Add the withdrawal back** to the year-end value. The $10,000 was in the account earlier in the year, so the pool was $100,000 and not $90,000. Any Roth conversion during the year is added back too.\n- **Combine every traditional, SEP, and SIMPLE IRA,** at every bank or broker. An owner cannot put after-tax money in a small separate account and withdraw only from it.\n\n**Roth IRAs are outside this rule.** They are left out of the total, and their own contributions come out first, tax free.\n\nOn the exam, the withdrawal may equal the basis exactly, as it does here. That is deliberate. It makes \"$0 taxable\" look natural. Another trap is a second IRA mentioned in passing, which belongs in the total.",
           "followups": [
-            "Why are all the IRAs combined?",
-            "Do Roth IRAs follow this rule?",
-            "Which form tracks the basis?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Rebuild the total before the withdrawal.** The year-end value no longer includes it, so add it back: $90,000 + $10,000 = $100,000.\n2. **Find the tax-free share.** $10,000 ÷ $100,000 = 10%.\n3. **Tax-free part of the withdrawal.** 10% × $10,000 = $1,000.\n4. **Taxable part.** $10,000 - $1,000 = **$9,000**.\n5. **Basis left for later.** $10,000 - $1,000 = $9,000.\n\nOne slip is to treat the withdrawal as basis first, with nothing taxable. Another is to forget to add the withdrawal back and use $10,000 ÷ $90,000. A third is to use only the account that made the payment.",
-          "followups": [
-            "What if another $100,000 were in a SEP IRA?",
+            "How does a nondeductible contribution arise?",
             "What if the owner is under 59½?",
-            "How would a Roth conversion change the ratio?"
+            "What happens to the basis that is left?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters.v2",
-          "preset": "card-matters",
-          "text": "An owner who plans on a tax-free $10,000 gets a bill instead: $1,980 on $9,000 in the 22% bracket, plus a 10% additional tax if they are under 59½ with no exception. The money may already be spent.\n\nThe opposite mistake costs just as much over time. Form 1099-R often shows the whole $10,000 as taxable, since the custodian doesn't know the owner's basis. A preparer who copies it taxes $1,000 twice, and will do the same with the remaining $9,000 unless someone carries the basis forward from year to year.",
+          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps.v2",
+          "preset": "card-steps",
+          "text": "1. **Rebuild the pool:** $90,000 at year-end + $10,000 withdrawn = $100,000.\n2. **Tax-free share:** $10,000 of basis ÷ $100,000 = 10%.\n3. **Tax-free part of the withdrawal:** 10% × $10,000 = $1,000.\n4. **Taxable part:** $10,000 - $1,000 = **$9,000**.\n5. **Basis carried to next year:** $10,000 - $1,000 = $9,000.\n\nIt is a coincidence that steps 4 and 5 give the same number. One is income this year, and the other is after-tax money still in the account.\n\nThe most common mistake is to let basis out first and report **$0**. Two smaller slips change the ratio. Leaving out the add-back gives $10,000 ÷ $90,000 = 11.1%, and $8,889 taxable. Using only the account that paid is worse. If that account held $20,000 at year-end, the ratio would be $10,000 ÷ $30,000 = 33.3%, and only $6,667 would be taxed.",
           "followups": [
-            "Where does basis in an IRA come from?",
-            "How do rollovers into an IRA affect the ratio?",
-            "Does a Roth IRA use the same pro rata rule?"
+            "What if the owner also had $50,000 in a SEP IRA?",
+            "How is next year's tax-free share figured?",
+            "Would a Roth IRA's value change this answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Two mistakes are possible here, one by the owner and one by the preparer, and both cost the owner money.\n\n**The owner expects no tax.** Suppose Jordan, 52, put $10,000 of after-tax money into an IRA years ago. The IRA has grown to $100,000, and Jordan withdraws $10,000 for a new roof, thinking, \"I already paid tax on this.\" Of the $10,000, $9,000 is taxable. At 22%, that is $1,980, plus 10% additional tax of $900, because Jordan is under 59½ and has no exception. The roof has cost $2,880 more than planned.\n\n**The preparer forgets the basis.** Form 1099-R usually shows the whole withdrawal as taxable or leaves the taxable amount undetermined, because the custodian does not know about nondeductible contributions. A preparer who copies $10,000 taxes $1,000 that was taxed before. This year's loss is small. The larger loss is that the record is dropped. The remaining $9,000 of basis will be taxed a second time over the following years, and at 22% that is $1,980.\n\nThe basis lives only on the owner's Form 8606, sometimes from decades ago. When a new client has an IRA, a preparer should ask whether any contribution was ever not deducted, and look for that form before touching the distribution.",
+          "followups": [
+            "How do exceptions to the 10% tax work?",
+            "Can basis ever come out all at once?",
+            "What does Form 1099-R show in box 2a?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.ira-basis-pro-rata.card-plain": 1,
-        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps": 1,
-        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters": 2
+        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps": 2,
+        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters": 3,
+        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "e5fc5f405802",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.roth-conversion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money in a traditional IRA has not been taxed yet. Money in a Roth IRA has, and it can grow tax free from then on. Moving it from one to the other means paying the tax now, as if you had taken the money out.\n\nYou didn't spend it, though, so the extra 10% charged for dipping into retirement savings early does not apply, at 45 or any other age. What you can't do is change your mind. Once the move is made, it stays made, even if the investments fall the next week.",
+          "id": "reg-how-to-review-form-1040.roth-conversion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A conversion turns money that has not been taxed into money that has. The three parts of the question have three separate reasons.\n\n**Taxable: yes.** The owner took a deduction, or never paid tax, when the money went into the traditional IRA. Withdrawals from a Roth IRA can later be tax free, so the tax has to be collected as the money crosses. The converted amount is ordinary income for the year.\n\n**10% additional tax: no, at any age.** That tax discourages people from *spending* retirement savings early. In a conversion, the money stays in a retirement account. Form 1099-R uses code 2 for an owner under 59½, which tells the IRS that an exception applies.\n\n**Reversible: no.** Before 2018, an owner could undo a conversion if the investments fell. That is no longer allowed.\n\n**If there is basis.** The after-tax part is not taxed again. But it comes out in proportion, over **all** of the owner's traditional, SEP, and SIMPLE IRAs, with the conversion added back to their year-end value. This is what surprises people who try a \"backdoor\" Roth while holding a large rollover IRA.\n\nOn the exam, a question about someone under 59½ may offer a choice with the 10% tax added. Ask where the money went. If it went into the Roth IRA, leave the 10% out. If it was spent, consider it.",
           "followups": [
-            "What is a \"backdoor\" Roth?",
-            "Which code does Form 1099-R show?",
-            "What if there is basis in the IRA?"
+            "What is a \"backdoor\" Roth contribution?",
+            "Does a conversion affect deductions that depend on AGI?",
+            "How does code 2 differ from code 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.roth-conversion.card-example.v1",
+          "id": "reg-how-to-review-form-1040.roth-conversion.card-example.v2",
           "preset": "card-example",
-          "text": "Dana, 50, converts $20,000 from a traditional IRA to a Roth IRA. Dana has $5,000 of basis from old nondeductible contributions, and Dana's traditional IRAs are worth $30,000 at year-end.\n\n- **Tax-free share:** $5,000 ÷ ($30,000 + $20,000) = 10%\n- **Tax-free part:** 10% × $20,000 = $2,000\n- **Taxable part:** $20,000 - $2,000 = **$18,000**, with no 10% additional tax\n\nIf Dana had spent the $20,000 instead, the $18,000 would bear $1,800 of additional tax as well, unless an exception applied. In December, Dana regrets the size of the tax bill. The conversion can't be undone.",
+          "text": "Dana, 50, converts $20,000 from a traditional IRA to a Roth IRA. Dana has $5,000 of basis, and Dana's traditional IRAs are worth $30,000 at year-end.\n\n1. **Pool:** $30,000 + $20,000 = $50,000.\n2. **Tax-free share:** $5,000 ÷ $50,000 = 10%.\n3. **Tax-free part:** 10% × $20,000 = $2,000.\n4. **Taxable part:** $20,000 - $2,000 = **$18,000**.\n5. **10% additional tax:** none, although Dana is only 50.\n\nIf Dana had spent the $20,000, the same $18,000 would be taxable, with $1,800 of additional tax unless an exception applied.\n\n**Change one fact.** Dana also has a SEP IRA worth $50,000 at year-end, from an old side business. The pool becomes $30,000 + $50,000 + $20,000 = $100,000, and the share falls to 5%. Only $1,000 of the conversion is tax free, and $19,000 is taxable. Dana never touched the SEP IRA, but it still counts.",
           "followups": [
-            "What if Dana had no other IRA money?",
-            "How much basis does Dana have left?",
-            "Does the conversion raise Dana's AGI?"
+            "How much basis does Dana have after converting?",
+            "What if Dana had no other IRA at all?",
+            "Would Dana's Roth IRA balance count in the pool?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.roth-conversion.card-matters.v2",
+          "id": "reg-how-to-review-form-1040.roth-conversion.card-matters.v3",
           "preset": "card-matters",
-          "text": "The decision can't be reversed, so the tax has to be worked out beforehand. Converting $100,000 in the 24% bracket adds at least $24,000 of tax, and part of it may fall in a higher bracket. If the account then drops to $70,000, the tax is still based on $100,000.\n\nHigh earners are often surprised by the basis rule. They add $7,000 of after-tax money to a traditional IRA and convert it, expecting almost no tax. If they also have a $63,000 rollover IRA, only a tenth of the conversion is tax free, and $6,300 of it is taxable.",
+          "text": "Because a conversion cannot be undone, the tax has to be worked out *before* the money moves. Afterward, the only question is how to pay.\n\nThe surprise usually comes from an account the owner forgot to mention. Suppose Morgan earns too much to contribute to a Roth IRA. A friend explains the \"backdoor\": put $7,500 of after-tax money into a traditional IRA, convert it the next day, and owe almost nothing. That works for the friend, who has no other IRA. Morgan has a $67,500 rollover IRA from an old job.\n\n- The pool is $7,500 + $67,500 = $75,000, so the tax-free share is 10%.\n- Of the $7,500 converted, $750 is tax free and $6,750 is taxable.\n- At 24%, Morgan owes $1,620 on a move that was supposed to be free.\n\nThe remaining $6,750 of basis is not lost. It stays with the traditional IRAs and must be tracked on Form 8606 for years.\n\nA bigger conversion brings a bigger risk. Someone who converts $100,000 at 24% owes at least $24,000, even if the investments fall to $70,000 the next month. Before 2018, that owner could have changed course. Now the price is fixed on the day of the conversion.",
           "followups": [
-            "How does the pro rata ratio work?",
-            "Could conversions once be reversed?",
-            "When are later Roth withdrawals tax free?"
+            "Why are all of Morgan's IRAs counted together?",
+            "Does the 10% additional tax apply to Morgan?",
+            "What review errors are common with Form 8606?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.roth-conversion.card-plain": 1,
-        "reg-how-to-review-form-1040.roth-conversion.card-example": 1,
-        "reg-how-to-review-form-1040.roth-conversion.card-matters": 2
+        "reg-how-to-review-form-1040.roth-conversion.card-example": 2,
+        "reg-how-to-review-form-1040.roth-conversion.card-matters": 3,
+        "reg-how-to-review-form-1040.roth-conversion.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "8f8b69359c66",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A W-2 shows more than one figure for the same pay, because different taxes count it differently. If you put part of your pay into a traditional 401(k), the income tax agrees to wait until you retire, so box 1 leaves it out. Social Security and Medicare don't wait. They tax it now, so box 5 keeps it in.\n\nRoth contributions work the other way. You pay income tax on that money now so that it can come out tax free later. It is already in box 1, and it belongs there. The income tax return wants box 1, exactly as printed.",
+          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two boxes measure the same pay for two different taxes. Box 1 is pay subject to *income* tax. Box 5 is pay subject to *Medicare* tax.\n\n**Traditional 401(k) deferrals.** Income tax waits until the money is withdrawn in retirement, so the employer leaves the deferral out of box 1. Payroll taxes do not wait, so it stays in box 5. That is the usual reason box 5 is larger.\n\n**Roth deferrals.** These are taxed now, so that they can come out tax free later. They stay in *both* boxes, and no gap appears.\n\n**Box 12 labels what happened:**\n\n- **D or E:** traditional deferrals to a 401(k) or 403(b), already out of box 1\n- **AA or BB:** Roth deferrals, still in box 1\n- **W:** employer HSA contributions, already out of box 1\n- **C:** taxable group-term life insurance, already *in* box 1\n- **DD:** cost of health coverage, for information only and never taxable\n\n**The rule for the reviewer** is short. Copy box 1 as printed. The employer has already made these adjustments, so making one again counts it twice.\n\nOn the exam, a draft may use box 5, add a box 12 amount to box 1, or subtract a Roth deferral. The first two overstate wages, and the third understates them. The code in box 12 tells you which mistake was made.",
           "followups": [
-            "What else is left out of box 1?",
-            "What do the codes in box 12 mean?",
-            "What if two employers' deferrals exceed the limit?"
+            "What if deferrals at two jobs exceed the yearly limit?",
+            "Which box holds Social Security wages?",
+            "Do pretax health premiums also lower box 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-example.v1",
+          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-example.v2",
           "preset": "card-example",
-          "text": "Kai earns $80,000 and puts $8,000 into the company's 401(k).\n\n| | Traditional 401(k) | Roth 401(k) |\n|---|---:|---:|\n| Box 1, to Form 1040 | $72,000 | $80,000 |\n| Box 5, Medicare wages | $80,000 | $80,000 |\n| Box 12 code | D | AA |\n\nWith traditional deferrals, the $72,000 is already right, so subtracting $8,000 again would be wrong. With Roth deferrals, the full $80,000 goes on the return, and there is nothing to subtract.\n\nThe code in box 12 tells the reviewer which case it is. It is a label, not an instruction to adjust box 1.",
+          "text": "Kai earns $80,000 and puts $8,000 into the company's 401(k).\n\n| | Traditional | Roth |\n|---|---:|---:|\n| Box 1 | $72,000 | $80,000 |\n| Box 5 | $80,000 | $80,000 |\n| Box 12 code | D | AA |\n\n1. **If the deferral is traditional,** $72,000 goes on the return. Subtracting the $8,000 shown in box 12 would take it out twice.\n2. **If it is Roth,** $80,000 goes on the return. There is nothing to subtract, because Kai chose to be taxed now.\n\nEither way, the reviewer copies box 1.\n\n**Change one fact.** Kai also pays $1,200 of health premiums through the employer's pretax plan. These come out of both boxes, since they are exempt from payroll taxes as well. With a traditional deferral, box 1 is $80,000 - $8,000 - $1,200 = $70,800, and box 5 is $78,800. The gap is still $8,000. So the difference between the boxes points to the retirement deferral, not to every pretax item Kai has.",
           "followups": [
-            "Are employer HSA contributions in box 1?",
-            "What does code DD mean?",
-            "Why do pretax health premiums lower box 1?"
+            "What would code DD on Kai's form mean?",
+            "What if Kai also worked for a second employer?",
+            "Is an employer's HSA contribution in either box?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters.v2",
+          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters.v3",
           "preset": "card-matters",
-          "text": "Using box 5 in place of box 1 taxes savings that aren't due to be taxed for decades. On an $8,000 deferral in the 22% bracket, the client overpays $1,760, and the IRS may not point it out.\n\nSubtracting a Roth deferral is the reverse. Wages come out $8,000 too low, and since the IRS has the same W-2, it will find the gap and bill the $1,760 with interest. The client may have chosen the Roth because they wanted to pay tax now, so the \"saving\" on the draft was never real.",
+          "text": "Saving for retirement in a traditional plan works because the tax is put off. A return that uses the wrong box collects it now and leaves the employee to pay it again when the money comes out.\n\nA form with several numbers for one salary invites that mistake. Suppose a new preparer handles two clients.\n\n- **Sam's Form W-2** shows $90,000 in box 1 and code DD with $15,000. The preparer thinks that employer health coverage is a taxable benefit and adds it. Wages come out at $105,000, and at 22% Sam overpays $3,300. The IRS may never question it, because Sam reported more than the form shows.\n- **Ava's Form W-2** shows $70,000 in box 1 and code AA with $10,000. The preparer remembers that 401(k) contributions are not taxed and subtracts them. Wages come out at $60,000. The IRS compares that with its copy, and Ava owes $2,200 at 22%, plus interest.\n\nBoth errors began with a true statement: health coverage has a value, and *some* 401(k) contributions are untaxed. In each case, the employer had already dealt with the item in box 1.\n\nOnly one of the two would be found by the IRS. The other depends entirely on a reviewer who knows the codes.",
           "followups": [
-            "Is employer-paid health coverage in box 12 taxable?",
-            "Is group-term life insurance already in box 1?",
-            "Who checks deferrals when someone changes jobs?"
+            "Which box 12 amounts are already in box 1?",
+            "When is the money in a traditional plan taxed?",
+            "How does the IRS check wages on a return?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-plain": 1,
-        "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-example": 1,
-        "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters": 2
+        "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-example": 2,
+        "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters": 3,
+        "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "27bed397a082",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The first box is the whole pie, and the second is a slice of it. \"Qualified\" dividends are the part of the $5,000 that gets a lower tax rate. They are already counted, so adding the two numbers would count $4,000 twice.\n\nThe $600 isn't a dividend in the tax sense at all. The company handed back some of the investors' own money. Getting your money back isn't income, but it does mean that you have less invested, so the cost of your shares goes down by $600. Once the cost is down to zero, anything more is a gain.",
+          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Dividend income is $5,000, because the $4,000 of qualified dividends is already inside it. The $600 is not dividend income at all.\n\n**Total ordinary dividends (box 1a).** \"Ordinary\" here means every taxable dividend, not only those taxed at ordinary rates. It goes on line 3b.\n\n**Qualified dividends (box 1b).** This is the part of box 1a that gets the lower capital gain rates. It goes on line 3a, beside the total. It is shown so that the tax can be calculated correctly, not so that it can be added.\n\n**Nondividend distributions (box 3).** A corporation can only pay a *dividend* out of its earnings. Anything beyond that is treated as giving shareholders part of their investment back. So:\n\n1. It is not income when received.\n2. It lowers the basis of the shares by $600.\n3. Once basis reaches zero, any more is capital gain.\n\n**Other boxes to know.** Box 2a, capital gain distributions from a mutual fund, is long-term gain. Box 12, exempt-interest dividends, goes with tax-exempt interest on line 2a.\n\nOn the exam, $9,000 comes from adding the two dividend boxes, $5,600 from adding the $600, and $1,000 from subtracting the qualified part. The return of capital is the piece people forget later, since nothing on this year's return records the lower basis.",
           "followups": [
-            "Which line of Form 1040 takes each box?",
-            "Where do capital gain distributions go?",
-            "What are exempt-interest dividends?"
+            "What are section 199A dividends in box 5?",
+            "When does a nondividend distribution become taxable?",
+            "How do reinvested dividends affect basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-example.v1",
+          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-example.v2",
           "preset": "card-example",
-          "text": "Riley's Form 1099-DIV from Polar Inc. shows $3,000 of total ordinary dividends, $2,500 of it qualified, and $700 of nondividend distributions. Riley's basis in the shares was down to $500.\n\n- **Dividend income:** $3,000 on line 3b, with $2,500 on line 3a as the qualified part. The $2,500 is taxed at capital gain rates and the other $500 at ordinary rates.\n- **Nondividend distribution:** the first $500 reduces basis to zero. The other $700 - $500 = **$200** is a capital gain.\n\nAny more nondividend distributions on these shares would be all capital gain.",
+          "text": "Riley owns shares of Polar Inc. with a basis of $500. The year's Form 1099-DIV shows $3,000 of total ordinary dividends, $2,500 of it qualified, and $700 of nondividend distributions.\n\n1. **Dividend income:** $3,000, on line 3b.\n2. **Qualified part:** $2,500, on line 3a. It is taxed at capital gain rates, and the other $500 at ordinary rates.\n3. **First $500 of the nondividend distribution:** reduces basis from $500 to zero. No tax.\n4. **Remaining $200:** there is no basis left, so it is **capital gain**.\n\nRiley reports $3,000 of dividends and $200 of gain.\n\n**Change one fact.** Riley's basis was $6,000 and not $500. The full $700 now fits within basis, so there is no gain this year. Basis falls to $5,300. The $700 has not escaped tax completely. If Riley later sells the shares, the gain will be $700 larger than it would have been, provided that someone wrote the reduction down.",
           "followups": [
-            "What will Riley's gain be when the shares are sold?",
-            "Is the $200 long-term or short-term?",
-            "Do reinvested dividends raise the basis?"
+            "Is the $200 gain long-term or short-term?",
+            "What if the payer were a mutual fund with box 2a?",
+            "Where is the $200 reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters.v2",
+          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters.v3",
           "preset": "card-matters",
-          "text": "Adding the boxes together reports $9,000 of dividends where there were $5,000. At a 15% rate, the extra $4,000 costs the client $600, and the IRS has no reason to complain about it. Leaving out the split has a cost too: if all $5,000 is taxed at a 24% ordinary rate, the client pays $360 too much on the qualified part.\n\nThe $600 causes trouble later. If nobody lowers the basis, the gain on a future sale is $600 too small, and the client answers for a mistake made years before.",
+          "text": "The form puts four or five amounts side by side, and they do not behave alike. Some overlap, some are taxed at special rates, and one is not income. Someone who adds them up gets a number that means nothing.\n\nThe basis reduction does its damage slowly. Suppose Ben has owned shares with a $12,000 basis for ten years. Each year the company paid $600 of nondividend distributions. Ben rightly paid no tax on them, but nobody recorded them.\n\n- True basis: $12,000 - (10 × $600) = $6,000.\n- Ben sells for $15,000 and reports a gain of $15,000 - $12,000 = $3,000.\n- The right gain is $15,000 - $6,000 = $9,000. At 15%, Ben has underpaid by $900.\n\nEach year's return was correct. The error was in what the preparer did *not* keep.\n\nThe first two boxes cause trouble at once. If a client has $5,000 of dividends, with $4,000 qualified, and the preparer reports $9,000, the client pays about $600 too much at 15%. A preparer who ignores the split makes a different mistake: all $5,000 is taxed at ordinary rates. At 24% against 15%, that costs $360. In neither case would the client know to complain.",
           "followups": [
-            "Who tracks the basis of the shares?",
-            "Which line shows qualified dividends?",
-            "Where do capital gain distributions in box 2a go?"
+            "Who should keep track of the basis of shares?",
+            "Where do exempt-interest dividends go?",
+            "Do dividends taken in cash change basis?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.form-1099-div-boxes.card-plain": 1,
-        "reg-how-to-review-form-1040.form-1099-div-boxes.card-example": 1,
-        "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters": 2
+        "reg-how-to-review-form-1040.form-1099-div-boxes.card-example": 2,
+        "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters": 3,
+        "reg-how-to-review-form-1040.form-1099-div-boxes.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "33ae7c4c49bb",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A blank on a form is a question, not an answer. The broker is saying \"I don't know what these shares cost,\" and it is up to the taxpayer to fill it in.\n\nFor inherited shares, the answer is simple: what they were worth on the day the owner died. The heir starts fresh from that number, so only the change since then is gain. Here that is $200. The law also treats inherited shares as if they had been held for a long time, so even a sale two months later gets the lower long-term rates.",
+          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The heir has a $200 long-term gain. The blank box means that the broker did not report a basis, and it is the taxpayer's job to supply one.\n\n**Why the broker leaves it blank.** Brokers must report basis for *covered* securities, generally stock acquired in 2011 or later. For older, noncovered shares, the box may be empty. A broker may also not know how the owner got the shares.\n\n**The basis of inherited shares** is their fair market value at the date of death, $8,800. What the person who died paid no longer matters. All the growth during that person's life drops out, and so would any loss.\n\n**The holding period** is always long-term, even though the heir held the shares for only two months. The usual more-than-a-year test does not apply to inherited property.\n\n**How gifts differ.** Shares received as a gift from a living person generally keep the giver's basis and holding period. \"Inherited\" and \"received as a gift\" lead to very different answers.\n\n**Reporting.** The sale goes on Form 8949 with the $8,800 basis, and the total moves to Schedule D.\n\nOn the exam, each fact has its trap. The blank suggests $9,000 of gain, two months suggests short-term, and an original cost, if one is given, suggests using it. Decide first *how* the shares were acquired.",
           "followups": [
-            "What if the shares had been a gift instead?",
-            "Why do brokers leave basis blank?",
-            "What if the price had fallen before the sale?"
+            "What if the broker reported a basis that is wrong?",
+            "What if the shares had fallen below $8,800?",
+            "What records prove the value at death?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-steps.v1",
+          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the basis.** The fair market value at death was $8,800.\n2. **Compute the gain.** $9,000 - $8,800 = **$200**.\n3. **Set the holding period.** Inherited shares are always **long-term**, even when held for only two months.\n4. **Report it on Form 8949** with the $8,800 basis, which then flows to Schedule D.\n\nOne slip is to read the blank as zero and report a $9,000 gain. Another is to call the gain short-term because of the two months. A third is to use what the person who died paid for the shares, which no longer matters.",
+          "text": "1. **Ask how the shares were acquired.** They were inherited.\n2. **Find the basis:** fair market value at the date of death, $8,800.\n3. **Compute the gain:** $9,000 - $8,800 = **$200**.\n4. **Set the holding period:** long-term, because the shares were inherited.\n5. **Report** the sale on Form 8949 with a basis of $8,800. The gain then goes to Schedule D and Form 1040.\n\nThe most common mistake is to read the blank as zero: $9,000 - $0 = **$9,000** of gain, which is 45 times the right amount. A second mistake gets the $200 right and calls it short-term, because two months is less than a year. A third, when the question gives it, is to use the price that the person who died paid. If that were $3,000, the gain would come out at $6,000, taxing growth that the date-of-death value was meant to remove.",
           "followups": [
-            "How is value at the date of death proved?",
-            "What if the broker had reported a wrong basis?",
-            "Which securities are noncovered?"
+            "What if the shares had been a gift from a living parent?",
+            "What if they had sold for $8,000?",
+            "What does an adjustment with code B do?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treating a blank as zero is one of the most expensive small mistakes on a return. A $9,000 short-term gain in the 24% bracket costs $2,160. The right answer, $200 of long-term gain at 15%, costs $30.\n\nThe IRS won't warn the taxpayer about it. Its copy of the form has the same blank, so a return that reports too much gain matches perfectly well. The only protection is a preparer who asks how the shares were acquired and gets their value on the date of death, which is far easier to find in the first year than ten years later.",
+          "text": "A tax on gain needs two numbers, and the broker often knows only one of them. When the second is missing, the law puts the burden on the taxpayer, who is the only person able to find it.\n\nThe cost of not looking can be very high. Suppose Jordan inherits shares worth $80,000 and sells them three months later for $82,000 to pay off a loan. The Form 1099-B has no basis, and the preparer leaves the box empty.\n\n- The software treats the basis as zero and reports $82,000 of short-term gain. At 24%, that is $19,680 of tax.\n- The right answer is $2,000 of long-term gain. At 15%, that is $300.\n- The IRS's copy shows the same $82,000 of proceeds and the same blank. The return matches, so nobody writes to Jordan.\n\nJordan may think that this is simply what inheriting costs.\n\nOne question, \"Where did these shares come from?\", would have saved $19,380. It should be asked early. The price on a given day can be looked up soon after a death without much trouble. Ten years later, when the shares have been split, moved between brokers, or renamed, it can take days to prove.",
           "followups": [
-            "What basis do gifted shares take?",
-            "What does code B on Form 8949 mean?",
-            "Why are inherited shares always long-term?"
+            "Which shares count as covered securities?",
+            "Does a gift keep the giver's holding period?",
+            "Which other sales come with no basis from the payer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.blank-broker-basis.card-plain": 1,
-        "reg-how-to-review-form-1040.blank-broker-basis.card-steps": 1,
-        "reg-how-to-review-form-1040.blank-broker-basis.card-matters": 1
+        "reg-how-to-review-form-1040.blank-broker-basis.card-steps": 2,
+        "reg-how-to-review-form-1040.blank-broker-basis.card-matters": 2,
+        "reg-how-to-review-form-1040.blank-broker-basis.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "2f36f3504d8f",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.stock-option-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The employee got a bargain: shares worth $45 for $30. The employer treated the $15 discount as pay and put it on the W-2, so the employee has already been taxed on it.\n\nThat makes the shares cost more than the cash handed over. For tax purposes, the employee paid $30 in money and $15 in taxed pay, $45 a share. When the shares sell for $48, the real profit is $3 each. The broker sees only the $30 and reports a profit six times too large, and it is up to the taxpayer to set that straight.",
+          "id": "reg-how-to-review-form-1040.stock-option-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The gain is only $300, because the employee's basis is what the shares were worth at exercise, not only the cash paid.\n\n**What happened at exercise.** The employee paid $30 for shares worth $45. The $15 discount is called the **bargain element**, and it is pay. The employer put 100 × $15 = $1,500 in box 1 of Form W-2, and also showed it in box 12 with code V. The employee paid income tax on it then.\n\n**Why that raises basis.** Basis is the money a person has already put in or been taxed on. The employee put in $3,000 of cash and was taxed on $1,500 more: $4,500 in all, or $45 a share.\n\n**Why the broker is wrong.** For options granted since 2014, brokers are to report only the price paid. So the $3,000 on Form 1099-B is correct under the broker's rules and wrong for the tax return.\n\n**How to report it.** Show the broker's $3,000 on Form 8949, since the IRS has that number. Then use code B and an adjustment of $1,500 to reduce the gain.\n\n**Holding period.** It starts the day after exercise, not when the option was granted.\n\nOn the exam, $1,800 is the choice that copies the broker. A choice of $1,500 confuses the wages with the gain. This rule is for **nonqualified** options. Incentive stock options work differently.",
           "followups": [
-            "Where does the W-2 show the bargain element?",
-            "When does the holding period start?",
-            "Do incentive stock options work the same way?"
+            "Which Form W-2 boxes show the bargain element?",
+            "When would the $300 be long-term?",
+            "What if the share price had fallen after exercise?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.stock-option-basis.card-steps.v1",
+          "id": "reg-how-to-review-form-1040.stock-option-basis.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Cash paid.** 100 × $30 = $3,000, which is the broker's figure.\n2. **Bargain element, already taxed as wages.** 100 × ($45 - $30) = $1,500.\n3. **Correct basis.** $3,000 + $1,500 = $4,500, the same as 100 × $45, the value at exercise.\n4. **Gain.** $4,800 - $4,500 = **$300**.\n5. **Form 8949.** Show the broker's $3,000 basis, code B, and a $1,500 adjustment that brings the $1,800 gain down to $300.\n\nThe slip is to accept the $1,800. Replacing the basis without the adjustment isn't right either, because the IRS was told $3,000.",
+          "text": "1. **Cash paid:** 100 × $30 = $3,000. This is the broker's basis.\n2. **Bargain element, already taxed as wages:** 100 × ($45 - $30) = $1,500.\n3. **Correct basis:** $3,000 + $1,500 = $4,500, which is also 100 × $45.\n4. **Gain:** $4,800 - $4,500 = **$300**.\n5. **On Form 8949:** proceeds of $4,800, the broker's basis of $3,000, code B, and an adjustment of -$1,500. $1,800 - $1,500 = $300.\n\n**Check the whole story.** The employee paid $3,000 and received $4,800, so the total profit is $1,800. It is taxed as $1,500 of wages plus $300 of gain.\n\nThe usual mistake is to report the **$1,800**. Together with the wages, that taxes $3,300 on a profit of $1,800. Another slip is to change the basis to $4,500 without an adjustment, which leaves the return out of step with the $3,000 the IRS was given.",
           "followups": [
-            "Is the $300 gain short-term or long-term?",
-            "What if the shares sold for $4,000?",
-            "Why doesn't the broker report the full basis?"
+            "What if the shares had sold for $4,200?",
+            "When does the holding period begin?",
+            "Do other box 12 codes affect basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.stock-option-basis.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.stock-option-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "The bargain element is taxed once at exercise, along with payroll taxes. Copy the broker's basis, and it is taxed again at sale. On this small grant, $1,500 at 24% is $360 of extra tax if the gain is short-term. An employee with 10,000 shares and the same discount would overpay $36,000.\n\nNothing prompts a correction. The broker's form says that basis was reported to the IRS, so it looks official, and the return matches. Employees who sell on the day of exercise are hit hardest, because they have almost no real gain and yet appear to have a large one.",
+          "text": "The same income should be taxed once. Here two different companies report it, the employer as wages and the broker as part of a gain, and neither form mentions the other.\n\nEmployees who sell at once are hit hardest. Suppose Alex exercises options on 1,000 shares of Grizzly Inc. at $20 when they are worth $50, and sells the same day for $50,000.\n\n- Alex's Form W-2 includes the bargain element: 1,000 × $30 = $30,000. Tax has been withheld on it.\n- The Form 1099-B shows proceeds of $50,000 and a basis of $20,000.\n- Copied to the return, that makes a $30,000 short-term gain. At 24%, it adds $7,200 of tax.\n- The real gain is zero. Alex's basis is $20,000 + $30,000 = $50,000.\n\nThe broker's form states that basis was reported to the IRS, so the $20,000 looks reliable. The return matches both forms perfectly, and no message appears.\n\nA reviewer can find it by putting the two documents next to each other. If a client's Form W-2 has code V in box 12 and there is a sale of the same employer's shares, the broker's basis is almost certainly too low. Many employees repeat this sale every year, so the same review often helps earlier returns that are still open.",
           "followups": [
-            "What does code V in box 12 mean?",
-            "What records should the employee keep?",
-            "Are other broker forms missing basis adjustments?"
+            "What does the adjustment on Form 8949 tell the IRS?",
+            "How are earlier returns with this error corrected?",
+            "What if Alex had kept the shares for two years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.stock-option-basis.card-plain": 1,
-        "reg-how-to-review-form-1040.stock-option-basis.card-steps": 1,
-        "reg-how-to-review-form-1040.stock-option-basis.card-matters": 1
+        "reg-how-to-review-form-1040.stock-option-basis.card-steps": 2,
+        "reg-how-to-review-form-1040.stock-option-basis.card-matters": 2,
+        "reg-how-to-review-form-1040.stock-option-basis.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "4e0bdba39a69",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each time the fund paid a dividend and used it to buy more shares, two things happened. The investor received income, and paid tax on it. Then the investor bought shares with that money, just as if they had mailed the fund another check.\n\nSo the investor has put in $14,000, not $10,000. The $1,000 taken in cash was taxed too, but it went into their pocket rather than back into the fund, so it bought nothing. Selling for $19,000 makes the real profit $5,000.",
+          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The gain is $5,000, because the investor has put $14,000 into the fund: the first $10,000, and $4,000 of dividends used to buy more shares.\n\n**Two events, not one.** When a fund reinvests a dividend, the investor first *receives* it and is taxed on it that year. Then the investor *buys* shares with it. The purchase adds to basis, as any purchase would.\n\n**Why cash dividends are different.** The $1,000 was also taxed when paid. But it bought nothing, so there are no shares to carry a basis. The test is whether the money went back into the fund, not whether it was taxed.\n\n**Capital gain distributions** that are reinvested follow the same rule as dividends.\n\n**Holding period.** Each reinvestment starts its own. If the whole position is sold, shares bought within the last year are short-term, even when the original shares are thirty years old.\n\n**Why the broker may not help.** Mutual fund shares bought before 2012 are generally noncovered, so Form 1099-B may show no basis for them.\n\nOn the exam, expect three totals among the choices. $9,000 ignores the reinvested dividends. $4,000 adds the cash dividends as well. $5,000 adds only what bought shares. When a question gives several kinds of distributions, sort them by where the money went before adding anything.",
           "followups": [
-            "When does the holding period start for reinvested shares?",
-            "Are reinvested dividends taxed in the year paid?",
-            "What about reinvested capital gain distributions?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps.v2",
-          "preset": "card-steps",
-          "text": "1. **Start with the original purchase.** $10,000.\n2. **Add every reinvested dividend.** $10,000 + $4,000 = $14,000 of basis.\n3. **Leave out the cash dividends.** The $1,000 bought no shares.\n4. **Compute the gain.** $19,000 - $14,000 = **$5,000**.\n\nUsing only the first check gives $19,000 - $10,000 = $9,000, which taxes the $4,000 a second time. Adding the cash dividends too gives a $15,000 basis and a $4,000 gain, which is $1,000 too little.\n\nThe test for each dollar is simple: did it buy shares? Being taxed on a dividend doesn't add to basis by itself.",
-          "followups": [
-            "Is any part of the gain short-term?",
-            "What if only half the shares were sold?",
-            "Why might Form 1099-B show no basis for the shares?"
+            "Are reinvested dividends taxed in the year they are paid?",
+            "What if only part of the shares were sold?",
+            "How is a sale with no broker basis reported?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Long-term savers lose the most here. The original check is the number people remember, and after thirty years, reinvested dividends can be larger than that check. On this sale, forgetting them costs $600 at a 15% rate ($4,000 × 15%). On $100,000 of reinvested dividends, it would be $15,000.\n\nFor funds bought before 2012, the broker often reports no basis, so nobody corrects the figure. The dividends were taxed on old returns that may be long gone. The investor should save the fund's yearly statements, or ask the fund for a full history before selling.",
+          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Original purchase:** $10,000.\n2. **Add the reinvested dividends:** $10,000 + $4,000 = $14,000. This is the basis.\n3. **Set aside the cash dividends.** The $1,000 bought no shares.\n4. **Compute the gain:** $19,000 - $14,000 = **$5,000**.\n\n**Check it against the cash.** The investor paid in $10,000 and took out $1,000 + $19,000 = $20,000, so the true profit is $10,000. It has been taxed as $5,000 of dividends over the years ($4,000 reinvested and $1,000 in cash) and $5,000 of gain now. The two add up.\n\nThe usual mistake is to use only the first check: $19,000 - $10,000 = **$9,000**. That taxes the $4,000 of reinvested dividends again. The opposite slip adds all $5,000 of dividends to basis and reports $4,000 of gain. That lets $1,000 of profit escape tax.",
           "followups": [
-            "Why do brokers lack basis for older fund shares?",
-            "Where is the sale reported?",
-            "When are reinvested shares short-term?"
+            "Could any of the $5,000 be short-term?",
+            "What if the fund had also reinvested capital gain distributions?",
+            "What if $500 had been a return of capital?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Long-term savers are the ones hurt, and the longer they have saved, the more it costs. People remember the check they wrote. They do not remember a hundred small purchases that the fund made for them.\n\nSuppose Riley put $25,000 into a fund in the 1990s and let everything be reinvested. Over the years, $40,000 of distributions were taxed and used to buy shares. Riley now sells for $90,000 and tells the preparer, \"I paid $25,000.\"\n\n- **Draft gain:** $90,000 - $25,000 = $65,000.\n- **Right gain:** $90,000 - $65,000 of basis = $25,000.\n- **Extra tax:** $40,000 × 15% = $6,000, on income that Riley had already paid tax on, year by year.\n\nThe fund's Form 1099-B shows no basis for shares that old. It gives no warning, and the IRS sees nothing missing, since the return reports more gain and not less.\n\nThe clue is the client's own history. If earlier returns show dividends from this fund and the client never received any checks, the money was reinvested. The fund can often supply a full record of the account. It is much easier to ask for it before the sale than in April, when the return is due and the old statements have been thrown away.",
+          "followups": [
+            "Which fund shares do brokers report basis for?",
+            "How is the holding period set for reinvested shares?",
+            "What other sales often come with a basis that is too low?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.reinvested-dividends-basis.card-plain": 1,
-        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps": 2,
-        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-matters": 1
+        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps": 3,
+        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-matters": 2,
+        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "2c506a710f59",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Other income\" is the drawer for odds and ends, such as a prize. Fees from work you do regularly for clients aren't odds and ends. They are the sales of a business, even if the business is one person with a laptop.\n\nMoving them to the business schedule changes two things. The costs of earning the fees can be deducted, so income drops. And the profit now bears self-employment tax, the freelancer's Social Security and Medicare, which the draft had left out. Often the second change is larger than the first, so the total bill goes up.",
+          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fees earned by a business belong on Schedule C. The draft put them with \"other income\" on Schedule 1, which is meant for income that has no line of its own and does *not* come from a business.\n\n**What decides it.** Is the work carried on regularly and for profit? A consultant with clients all year has a business, even with no office and no employees. A single payment for something outside a person's work may not be one.\n\n**What the move changes:**\n\n1. **Expenses.** On Schedule C, the costs of earning the fees are deducted. Schedule 1 has no place for them.\n2. **Self-employment tax.** Net profit goes to Schedule SE. This is Social Security and Medicare tax for someone with no employer to withhold it.\n3. **Half of that tax** is an adjustment to income, on Schedule 1.\n\n**Why AGI goes down but tax goes up.** The first and third changes lower AGI, and so they lower income tax. The second adds a new tax of about 14% of profit, which is usually larger than the savings.\n\n**The form is a clue.** Form 1099-NEC is for people who are *not* employees, so it nearly always points toward a business.\n\nOn the exam, a question may ask for the direction of each effect. \"AGI decreases; total tax increases\" is the usual pair. Choices that move both the same way assume that the two always travel together.",
           "followups": [
-            "What if the work was a one-time favor?",
-            "How is self-employment tax computed?",
-            "Which line is for income with no line of its own?"
+            "How is self-employment tax calculated?",
+            "What belongs on the \"other income\" line?",
+            "Where are business expenses without any fees reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example.v1",
+          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example.v2",
           "preset": "card-example",
-          "text": "Alex's draft shows $30,000 of consulting fees as other income. Alex consults all year and paid $10,000 of expenses. After the fix:\n\n- **Schedule C net profit:** $30,000 - $10,000 = $20,000\n- **Self-employment tax:** $20,000 × 92.35% × 15.3% = $2,826\n- **Deduction for half of it:** $1,413\n\nIncome in AGI falls from $30,000 to $20,000 - $1,413 = $18,587, a drop of $11,413. In the 12% bracket, that saves about $1,370 of income tax. But the $2,826 of new tax is larger, so Alex owes about **$1,456 more**, before any QBI deduction.",
+          "text": "Alex's draft shows $30,000 of consulting fees as other income. Alex consults all year and has $10,000 of expenses.\n\n1. **Schedule C net profit:** $30,000 - $10,000 = $20,000.\n2. **Self-employment tax:** $20,000 × 92.35% × 15.3% = $2,826.\n3. **Deduction for half of it:** $1,413.\n4. **Effect on AGI:** $20,000 - $1,413 = $18,587 in place of $30,000, a drop of $11,413.\n5. **Income tax saved at 12%:** about $1,370.\n6. **Net effect:** $2,826 - $1,370 = **$1,456 more tax**.\n\n**Change one fact.** Alex had no expenses. Self-employment tax is now $30,000 × 92.35% × 15.3% = $4,239, and half of it is $2,119. AGI drops by only $2,119, which saves $254 at 12%. Alex owes $4,239 - $254 = $3,985 more. The direction is the same, but expenses make a big difference to how much the correction hurts, so the reviewer should ask for them before giving Alex a number.",
           "followups": [
-            "Would Alex get a QBI deduction?",
-            "What if Alex had no expenses?",
-            "Does Alex need to make estimated payments?"
+            "Could Alex also claim a QBI deduction?",
+            "What if the $30,000 were from one unusual job?",
+            "Which lines of Schedule 1 are involved?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters.v2",
           "preset": "card-matters",
-          "text": "The misplaced entry hides an unpaid tax. On $20,000 of profit, $2,826 of self-employment tax never appears, and the IRS can bill it later with interest. The Form 1099-NEC in its files says plainly what kind of income it was.\n\nThe client is shortchanged as well. They lose the deduction for real expenses, and no Social Security earnings are credited for the year, which can lower a pension or disability benefit later. A preparer should explain it that way, because a client who hears \"your AGI went down\" won't expect to owe more.",
+          "text": "Employees pay Social Security and Medicare tax through their paychecks, with their employers paying half. A freelancer has no employer, so Schedule SE collects both halves. If fees are reported as \"other income,\" nobody collects either one.\n\nThe gap grows until it is found. Suppose Sam designs websites and receives $50,000 on Forms 1099-NEC. Expenses are $15,000. The draft shows $50,000 of other income.\n\n- **Sam pays too much income tax,** on $15,000 that was spent to earn the fees. At 22%, that is $3,300.\n- **Sam pays no self-employment tax.** On $35,000 of profit, it should be $4,945. The IRS knows from the form that the money was nonemployee pay, and it can bill Sam later, with interest.\n- **Sam's Social Security record shows nothing** for the year. A retirement or disability benefit may be smaller for good, and people rarely discover that until they apply.\n\nThe correction needs explaining. A client who hears \"your AGI went down by more than $17,000\" expects a refund and gets a larger bill. The preparer should say both parts together: income tax falls, because the costs now count, and a second tax appears, which was owed all along and which buys Sam Social Security coverage.",
           "followups": [
-            "Where does the self-employment tax deduction go?",
-            "Would a one-time fee be treated the same way?",
-            "What other income goes on Schedule 1?"
+            "Which income is not subject to self-employment tax?",
+            "Would a hobby be reported on Schedule C?",
+            "What if a partnership had paid Sam's fees?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-plain": 1,
-        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example": 1,
-        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters": 1
+        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example": 2,
+        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters": 2,
+        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-detail": 1
       }
     },
     {
@@ -711,37 +726,37 @@
       "hash": "8a92f593fdaa",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The same word covers two kinds of money. A novelist's royalties are pay for writing books, which is the novelist's job. The heir of an oil well did no work to earn that royalty. They own something, and it pays them.\n\nPay for work belongs on the business schedule and bears the self-employed person's Social Security and Medicare tax. Income from owning something goes on the schedule for rents and royalties, without that tax. Both arrive in the same box of the same form, so the form can't tell you which it is. Only the story behind it can.",
+          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The same word, \"royalty,\" covers pay for work and income from property, and the two belong on different schedules.\n\n**The author's novels: Schedule C.** Writing is the author's trade. The royalties are what that business earns, so they go with its expenses, and the net profit bears self-employment tax. The same holds for an artist's pictures or an inventor's own patents.\n\n**The inherited oil well: Schedule E.** The heir did no work to produce the income and holds the well as an investment. Expenses, including depletion, are deducted on Schedule E. There is no self-employment tax, because that tax falls on income from a trade or business and not on income from owning something.\n\n**Why the form cannot tell you.** Both amounts appear in the royalties box, box 2, of Form 1099-MISC. The payer knows only that it paid a royalty.\n\n**Copyrights go both ways.** A copyright held by the person who wrote the work is business income. The same copyright, bought or inherited by someone else as an investment, is Schedule E income.\n\n**Rent raises a similar question.** Ordinary rent goes on Schedule E. Rent that pays for substantial services, such as the meals and daily cleaning at a bed and breakfast, goes on Schedule C.\n\nOn the exam, look for who did the work. \"Inherited,\" \"purchased,\" and \"holds as an investment\" point to Schedule E.",
           "followups": [
-            "What if the novels were inherited from the author?",
-            "Which expenses reduce oil royalties?",
-            "Does the same question come up with rent?"
+            "What is depletion on a mineral interest?",
+            "What services turn rent into business income?",
+            "Where does the Schedule E total go next?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-example.v1",
+          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-example.v2",
           "preset": "card-example",
-          "text": "Mira is a professional photographer. Two Forms 1099-MISC arrive, both with an amount in box 2:\n\n- **$12,000** for licensing Mira's own photographs. Mira created them as part of a business, so the $12,000 goes on **Schedule C** with the cost of cameras and editing, and bears self-employment tax.\n- **$4,000** from a patent that Mira's aunt invented and left to Mira. Mira holds it as an investment, so the $4,000 goes on **Schedule E**, with no self-employment tax.\n\nIf the aunt were alive and received that $4,000 as a working inventor, it would go on her Schedule C.",
+          "text": "Mira is a professional photographer. Two Forms 1099-MISC arrive, each with an amount in box 2.\n\n1. **$12,000 for the use of Mira's own photographs.** Mira created them as part of a business. They go on **Schedule C**, with the cost of cameras and editing, and the profit bears self-employment tax.\n2. **$4,000 from a patent that Mira inherited from an aunt.** The aunt was the inventor. Mira did no work on it and holds it as an investment. It goes on **Schedule E**, with no self-employment tax.\n\nA draft that puts all $16,000 on one schedule is wrong whichever one it chooses.\n\n**Change one fact.** The aunt is alive, still works as an inventor, and receives the $4,000. Now it is Schedule C income, on the *aunt's* return, and it bears self-employment tax. The patent, the payer, and the amount are all the same. What changed is that the person receiving the money is the one whose work produced it.",
           "followups": [
-            "How much self-employment tax does the $12,000 add?",
-            "Where does Schedule E income go next?",
-            "What if Mira had bought the patent?"
+            "What if Mira had bought the patent?",
+            "Which expenses can Mira deduct against the $12,000?",
+            "What if Mira rented out a studio too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters.v2",
+          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters.v3",
           "preset": "card-matters",
-          "text": "The choice moves about 14 cents of every dollar. Put a writer's $12,000 of royalties on Schedule E, and $1,696 of self-employment tax goes missing ($12,000 × 92.35% × 15.3%), to be billed later with interest. The writer also loses Social Security credit for a year of real work.\n\nPut an heir's oil royalties on Schedule C, and the heir pays that same tax for nothing, every year the well produces. A reviewer can't catch either error by matching forms to the return, because the amounts agree. Someone has to ask the client where the money came from.",
+          "text": "Self-employment tax pays for Social Security and Medicare, so it belongs on earnings from work. The choice of schedule decides whether it is charged, and it is worth about 14 cents of every dollar.\n\nSuppose Jordan inherited a gas well that pays $30,000 a year after expenses. The preparer sees \"royalties,\" remembers a client who writes books, and uses Schedule C.\n\n- Self-employment tax comes to $30,000 × 92.35% × 15.3% = $4,239 a year. Jordan owes none of it.\n- The return matches the Form 1099-MISC, so no message appears.\n- The next year's return is started from this one. After five years, Jordan has paid more than $21,000 for nothing, and part of it may be too old to claim back.\n\nThe reverse is no kinder. A novelist with $12,000 of royalties on Schedule E skips $1,696 of self-employment tax, which can be billed later with interest. The year also adds nothing to the novelist's Social Security record.\n\nMatching forms to the return will never find either error, because the dollars are right and only the schedule is wrong. The reviewer has to ask a question the form does not answer: \"What did you do to earn this?\" If the honest reply is \"nothing, I own it,\" Schedule E is usually the place.",
           "followups": [
-            "What makes rental income business income?",
-            "Which schedule takes royalties on an inventor's own patent?",
-            "Is a copyright I bought treated as an investment?"
+            "How is self-employment tax figured on Schedule C profit?",
+            "Is half of the tax deductible?",
+            "When does rental income bear self-employment tax?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -749,8 +764,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-plain": 1,
-        "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-example": 1,
-        "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters": 2
+        "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-example": 2,
+        "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters": 3,
+        "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-detail": 1
       }
     }
   ]

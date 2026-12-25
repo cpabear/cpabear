@@ -6,46 +6,47 @@
       "hash": "f41da1c044af",
       "answers": [
         {
-          "id": "far-balance-sheet.current-noncurrent-line.card-plain.v2",
-          "preset": "card-plain",
-          "text": "\"Current\" means turned into cash, used up, or due soon. Soon usually means one year. A business that takes longer to turn cash into goods and back, such as a winery, uses its longer cycle instead.",
+          "id": "far-balance-sheet.current-noncurrent-line.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Find two lengths of time, one year and the company's operating cycle, and draw the line at the longer one. Items inside the line are current, and items beyond it are noncurrent.\n\n**The operating cycle** is the time a company needs to turn cash into inventory, inventory into receivables, and receivables back into cash. A grocer does it in weeks. A winery may need three years.\n\n**Why one year is the minimum.** Most companies complete several cycles in a year. If each used its own cycle, a grocer's line would be a few weeks and a builder's many months, and readers could not compare them. So a short cycle never shortens the line.\n\n**Why a longer cycle extends it.** Wine that is aging in barrels is ordinary stock on its way to being sold. A one-year line would push it in with buildings and machines, which the company never means to sell.\n\n**What the line applies to:**\n\n- **Assets** that will become cash, be sold, or be used up within the period.\n- **Liabilities** that are expected to be settled within it.\n\n**Where to count from.** The balance sheet date, not the date the item began. A five-year loan with ten months left is current.\n\nA few items do not follow the line. Deferred taxes are always noncurrent, and cash held for a long-term purpose is noncurrent, even though cash is the most liquid asset there is.",
           "followups": [
-            "What exactly is the operating cycle?",
-            "Does the same line apply to liabilities?",
-            "What if a company's cycle is only three months?"
+            "Are customer receivables due after a year ever current?",
+            "When does long-term debt become current?",
+            "Who may leave out the current and noncurrent groups?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.current-noncurrent-line.card-example.v1",
+          "id": "far-balance-sheet.current-noncurrent-line.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. ages cheese. From paying for milk to collecting from grocers takes 20 months. Cub Co. runs a sandwich shop with a cycle of a few weeks.\n\n- **Grizzly** has cheese that will be sold and collected in 16 months. Its cycle is longer than a year, so the line is 20 months, and the cheese is **current**.\n- **Cub** has a note receivable due in 16 months. Its cycle is shorter than a year, so the line is one year, and the note is **noncurrent**.\n\nThe wait is the same 16 months. The kind of business decides the answer.",
+          "text": "Kodiak Co. makes whiskey. From buying grain to collecting from customers takes three years. At year-end, it has:\n\n- whiskey that it will sell and collect for in 30 months, $400,000\n- a payable to its grain growers, due in 18 months, $60,000\n- copper stills that it will use for 20 years, $250,000\n\n1. **Find the line.** The cycle of three years is longer than one year, so the line is three years.\n2. **Sort the items.** The whiskey (30 months) and the payable (18 months) fall inside it, so both are **current**. The stills are **noncurrent**, since they will not be sold or used up within the cycle.\n\n**Change one fact.** Kodiak bottles spring water instead, with a cycle of two months. One year is now the longer period. A payable due in 18 months falls outside the line, so the same $60,000 is **noncurrent**. The debt is the same. The business around it has changed.",
           "followups": [
-            "How would Cub's note look a year from now?",
-            "Would Grizzly's aging building be current?",
-            "Does a longer cycle change the current portion of debt?"
+            "What if the payable were due in 11 months?",
+            "How would the water still in stock be classified?",
+            "What is Kodiak's working capital from these items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.current-noncurrent-line.card-matters.v1",
+          "id": "far-balance-sheet.current-noncurrent-line.card-matters.v2",
           "preset": "card-matters",
-          "text": "A banker who wants to know whether a company can pay its bills looks at the current group first. If items due in 18 months are mixed in with bills due next month, or cash that won't arrive for two years is counted as if it were near, the answer comes out wrong.\n\nThe longer line for slow businesses avoids the opposite mistake. A winery judged by one year alone would show little current inventory and look unable to pay its debts, and a sound business could be refused a loan because its product takes time.",
+          "text": "Every reader who asks \"can this company pay its bills?\" depends on where the line is drawn, so a company may not choose its own.\n\nSuppose Sloth Bear Co. is a winery with $50,000 of cash, $500,000 of wine, and $250,000 of current liabilities. Only $200,000 of the wine will be sold within a year. The rest will be sold within its three-year cycle.\n\n- **With a one-year line:** current assets are $250,000, and the current ratio is 1.0.\n- **With the cycle:** they are $550,000, and the ratio is 2.2.\n\nAt 1.0, a bank may turn down a sound winery, only because good wine takes time.\n\nThe opposite mistake flatters a weak company. Bear Co. runs a shop with a three-month cycle and owes $150,000 in ten months. If it argued that ten months is \"beyond our cycle\" and left the loan out of current liabilities, a supplier would ship goods without knowing that the money is due before next year-end. \"Whichever is **longer**\" closes that door.",
           "followups": [
-            "How is working capital computed from these groups?",
-            "Which businesses don't split current from noncurrent?",
-            "What happens to long-term debt as it comes due?"
+            "What does a current ratio of 1.0 mean?",
+            "Does working capital use the same line?",
+            "In what order are current assets listed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.current-noncurrent-line.card-plain": 2,
-        "far-balance-sheet.current-noncurrent-line.card-example": 1,
-        "far-balance-sheet.current-noncurrent-line.card-matters": 1
+        "far-balance-sheet.current-noncurrent-line.card-example": 2,
+        "far-balance-sheet.current-noncurrent-line.card-matters": 2,
+        "far-balance-sheet.current-noncurrent-line.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "56c610ffb067",
       "answers": [
         {
-          "id": "far-balance-sheet.unclassified-balance-sheet.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A store has a natural rhythm: buy, sell, collect, pay. Splitting its balance sheet at one year shows whether that rhythm will cover its bills.\n\nA bank doesn't work that way. It may have to hand you the money in your checking account this afternoon, yet you may leave it there for ten years. Its loans run from days to decades, and it lends, collects, and lends again all the time. A line drawn at one year would cut through all of this without telling you much. So a bank lists what is closest to cash first and works down.",
+          "id": "far-balance-sheet.unclassified-balance-sheet.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An unclassified balance sheet reports the same assets, liabilities, and equity as any other. It leaves out one thing: the split into current and noncurrent groups, with the subtotals that go with it.\n\n**Why banks do without the split.** The one-year line, or the operating cycle, works for a company that buys goods, sells them, and collects. A bank has no such cycle. Its \"goods\" are money. Customers may withdraw their deposits today or leave them for years, and loans of every length are repaid and made again all the time. A line at one year would cut through this without showing whether the bank can pay.\n\n**What they do instead.** They usually list items in order of liquidity. Cash comes first, then investments and loans, with buildings near the end. Readers can still see what could be turned into cash quickly.\n\n**What readers lose.** Without the subtotals, working capital and the current ratio cannot be read from the statement. Readers of a bank's statements look at other measures and at the notes.\n\n**Who uses which.** Commercial and industrial companies normally classify, and an exam question may test that format.\n\nTwo traps: \"unclassified\" does not mean that items are in no particular order. It also does not mean that something is missing or wrong. Total assets, total liabilities, and equity are the same in either format.",
           "followups": [
-            "Must every bank use this format?",
-            "Which kinds of companies classify their balance sheets?",
-            "Can I compute a current ratio for a bank?"
+            "How is this different from the report format?",
+            "What is an operating cycle?",
+            "Why does the exam prefer classified statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.unclassified-balance-sheet.card-example.v1",
+          "id": "far-balance-sheet.unclassified-balance-sheet.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is a bank. Its balance sheet runs in order of liquidity, with no subtotal for current items:\n\n- Cash and deposits at other banks, $40,000,000\n- Investment securities, $110,000,000\n- Loans, net of the allowance, $620,000,000\n- Buildings and equipment, $15,000,000\n\nOn the other side, customers' deposits come first and long-term debt later.\n\nBear Co., a furniture maker, would list its assets in much the same order but stop after prepaid expenses to show **total current assets**, because its readers want to set that figure against bills due within a year.",
+          "text": "Polar Inc. is a bank, and Panda Industries makes toys. Each has to choose a format.\n\n1. **Panda** buys plastic, makes toys, sells them, and collects, all within five months. The one-year line tells its readers something useful, so it classifies, with a subtotal for current assets.\n2. **Polar** has no such cycle. It lists its assets in order of liquidity:\n\n| Polar Inc. | Amount |\n|---|--:|\n| Cash | $30,000,000 |\n| Investment securities | 70,000,000 |\n| Loans, net | 400,000,000 |\n| Buildings and equipment | 10,000,000 |\n| **Total assets** | **$510,000,000** |\n\nThere is no subtotal along the way.\n\n**Change one fact.** Panda decides to drop the split too. Its total assets do not change by a dollar, but its lenders can no longer find working capital or the current ratio. For a toy maker, those are the first figures they want, so the simpler format would serve them badly.",
           "followups": [
-            "What order do current assets follow?",
-            "Where would Koala show its deferred taxes?",
-            "Which real companies use each format?"
+            "Which of Panda's assets would be current?",
+            "Where would Polar's customer deposits appear?",
+            "How would Panda order its current assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.unclassified-balance-sheet.card-matters.v1",
+          "id": "far-balance-sheet.unclassified-balance-sheet.card-matters.v2",
           "preset": "card-matters",
-          "text": "Force a bank into the usual format and most of its deposits would be current liabilities, since customers may withdraw them at any time. The bank would seem to be on the edge of failure every day, and readers would worry about the wrong thing.\n\nFor an ordinary company, the danger runs the other way. If a manufacturer dropped the split, a lender couldn't see that $3,000,000 of its debt falls due next spring. The format has to fit how the business gets and uses cash, or it hides what the reader came to find.",
+          "text": "A format can mislead even when every number in it is right. The bank shows it best.\n\nSuppose Koala Co. is a sound bank. Customers may withdraw $480,000,000 of deposits at any time. It has $120,000,000 in cash and assets that will turn into cash within a year. In a classified balance sheet, the current ratio would be $120,000,000 ÷ $480,000,000 = 0.25.\n\nFor a toy maker, 0.25 would mean that disaster is close. For a bank it is ordinary, because most depositors leave their money where it is. But customers who saw that figure might rush to take their money out, and that would create the very problem that the figure seemed to show.\n\nNow suppose that Grizzly Inc., a manufacturer, uses the bank's format. It owes $3,000,000, of which $900,000 is due in four months. The balance sheet shows one line of debt. A supplier who ships $200,000 of steel on credit has no way to see that Grizzly must find $900,000 first. In that business, leaving out the split hides the one fact that the supplier needed.",
           "followups": [
-            "What makes a balance sheet classified?",
-            "How long is a typical operating cycle?",
-            "Where can readers find when a bank's debts mature?"
+            "How is long-term debt split in a classified statement?",
+            "What do the notes say about debt maturities?",
+            "Which companies classify their balance sheets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.unclassified-balance-sheet.card-plain": 1,
-        "far-balance-sheet.unclassified-balance-sheet.card-example": 1,
-        "far-balance-sheet.unclassified-balance-sheet.card-matters": 1
+        "far-balance-sheet.unclassified-balance-sheet.card-example": 2,
+        "far-balance-sheet.unclassified-balance-sheet.card-matters": 2,
+        "far-balance-sheet.unclassified-balance-sheet.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "0dd362ede508",
       "answers": [
         {
-          "id": "far-balance-sheet.sinking-fund-cash.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money in an envelope marked \"for the mortgage in five years\" is still money, but you wouldn't count it when deciding whether you can pay this month's bills.\n\nA sinking fund is that envelope. The company puts cash aside bit by bit so that it can pay off its bonds when they mature. The cash can't be spent on payroll or suppliers, so it doesn't belong with the cash that can. What matters is not what the item is made of but what it is for, and when.",
+          "id": "far-balance-sheet.sinking-fund-cash.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Classification follows what an asset is **for**, not what it is made of. This cash will pay off bonds in five years, so it cannot help with anything due before then.\n\n**What a sinking fund is.** The company sets money aside, often with a trustee, so that it can retire a debt when it matures. The agreement with the bondholders restricts the money to that use.\n\n**Why it is not current.** A current asset will be turned into cash, sold, or used up within a year (or the operating cycle, if longer), and it is available for the company's running needs. The fund is tied up for five years. Its liquidity does not matter, because the company is not free to spend it.\n\n**Where it goes.** With investments and funds, in the noncurrent section. Held-to-maturity securities and the cash surrender value of life insurance are in the same group.\n\n**The restriction decides, together with the time.** Cash that is restricted for a purpose within the coming year can still be current. Cash that the company merely plans to save, with no restriction, is ordinary cash.\n\n**A link to the bonds.** When the bonds come close to maturity, the fund matters again. Debt due within a year that will be paid from this noncurrent fund stays noncurrent as well.\n\nOn the exam, the item may appear as \"cash in sinking fund\" in a list of current assets to be totaled. The word \"cash\" is the bait.",
           "followups": [
-            "What if the bonds are due within a year?",
-            "Where on the balance sheet do funds appear?",
-            "What if the cash were restricted for next month's rent?"
+            "Is every kind of restricted cash noncurrent?",
+            "What if the fund covers only part of the bonds?",
+            "Which other items belong in investments and funds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.sinking-fund-cash.card-example.v1",
+          "id": "far-balance-sheet.sinking-fund-cash.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries has bonds due in five years and puts $25,000 a year into a sinking fund with a trustee. After the first payment it has $90,000 in the bank and in the fund together.\n\n- Cash, a current asset: $90,000 - $25,000 = **$65,000**\n- Bond sinking fund, under investments and funds: **$25,000**, noncurrent\n\nIf Panda also held $10,000 in an account it simply *hoped* to use for the bonds, with nothing restricting it, that would be ordinary cash.",
+          "text": "Grizzly Inc. must retire bonds in five years. Under the bond agreement, it pays $60,000 a year to a trustee. It has made two payments. At year-end, its own bank account holds $75,000.\n\n1. **Ordinary cash:** $75,000, a **current** asset.\n2. **Sinking fund:** 2 × $60,000 = $120,000, a **noncurrent** investment.\n3. **Check the total:** $195,000 of money in all, but only $75,000 can pay next month's bills.\n\nInterest earned by the fund is ignored here.\n\n**Change one fact.** The $120,000 is not for bonds. It is held in a separate account, restricted to paying a contractor whose bill is due in three months. It is still restricted cash, but it will be used within the year, so it is **current**. The restriction alone did not make the sinking fund noncurrent. The long-term purpose did.",
           "followups": [
-            "How much will the fund hold after five years?",
-            "How does the fund affect the bonds' classification?",
-            "Does the fund change Panda's working capital?"
+            "How are the bonds classified in year five?",
+            "What if Grizzly could take the money back at will?",
+            "What does this do to the current ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.sinking-fund-cash.card-matters.v1",
+          "id": "far-balance-sheet.sinking-fund-cash.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose a company has $200,000 of current liabilities and $200,000 of current assets, plus a $100,000 sinking fund. Its current ratio is 1.0. Count the fund as current and the ratio becomes 1.5, which looks comfortable.\n\nA supplier who ships goods on the strength of 1.5 is relying on money that has been promised to the bondholders. If sales slow down, the company can't touch it, and the supplier waits. The bondholders, for their part, want to see the fund by name, as proof that the money is being put aside.",
+          "text": "Money that is already promised can be spent twice on paper. Keeping the fund out of current assets prevents it.\n\nSuppose Bear Co. has $80,000 in the bank and $100,000 in a sinking fund, and it reports $180,000 of cash. Its owners decide that Bear can afford a $120,000 machine and sign the order.\n\n- **What Bear can spend:** $80,000.\n- **What it has agreed to pay:** $120,000.\n- **What happens next:** the trustee refuses to release the fund, and Bear has to borrow $40,000 in a hurry, or break its contract with the seller.\n\nIf the owners found a way to take the money from the fund, the bondholders would be the ones hurt. They lent on the promise that cash would be building up to repay them.\n\nA lender who reads the statement makes the same mistake from the outside. Working capital looks $100,000 larger than it is. A separate line under investments tells both readers the truth: the money exists, it is safe, and it belongs to a debt that is years away.",
           "followups": [
-            "What else counts as a noncurrent investment?",
-            "Which other assets are left out of current assets?",
-            "What if the fund covers only part of the bonds?"
+            "How is working capital computed?",
+            "What if the bonds came due next year?",
+            "Would Treasury bills held by the fund be current?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.sinking-fund-cash.card-plain": 1,
-        "far-balance-sheet.sinking-fund-cash.card-example": 1,
-        "far-balance-sheet.sinking-fund-cash.card-matters": 1
+        "far-balance-sheet.sinking-fund-cash.card-example": 2,
+        "far-balance-sheet.sinking-fund-cash.card-matters": 2,
+        "far-balance-sheet.sinking-fund-cash.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "56614b2ea60b",
       "answers": [
         {
-          "id": "far-balance-sheet.total-current-assets.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Go down the list and ask of each item: will this become cash, be sold, or be used up within the year?\n\nCash already is. Customers will pay the receivables. The inventory will be sold. The prepaid rent or insurance will be used up, which saves cash the company would otherwise have to spend. The sinking fund fails the test, because it is promised to bondholders years from now. The deferred tax asset is ruled out by a flat rule. So four of the six count.",
+          "id": "far-balance-sheet.total-current-assets.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Four of the six items will become cash, be sold, or be used up within a year. The other two are kept out for two different reasons.\n\n**In:**\n\n- **Cash, $50,000,** can be spent now.\n- **Net receivables, $80,000,** will be collected from customers. \"Net\" means that the allowance for credit losses has been taken off already, so do not subtract it again.\n- **Inventory, $120,000,** will be sold.\n- **Prepaids, $10,000,** will be used up. They never turn into cash, but they spare cash that the company would otherwise have to pay in the coming year.\n\n**Out:**\n\n- **Bond sinking fund, $40,000.** It is held for a **long-term purpose**, so it is a noncurrent investment, even if it consists of cash.\n- **Deferred tax asset, $15,000.** A **flat rule** makes all deferred taxes noncurrent. It does not matter if the difference reverses next month.\n\n**The total is $260,000.** The order in the list, from cash to prepaids, is the order of liquidity in which they would be presented.\n\n**Details that would change the answer.** A prepayment for several years would be current only for the coming year's part. Installment receivables on normal trade terms would be current in full. An overdraft at another bank would be a current liability, not a reduction of cash. When a question gives you a note about an item, the note usually decides where it goes.",
           "followups": [
-            "Why do prepaid expenses count at all?",
-            "Why are the receivables shown net?",
-            "What is working capital with $150,000 of current liabilities?"
+            "What would working capital be with $150,000 of current liabilities?",
+            "When is an AFS debt security a current asset?",
+            "What if the fund's bonds were due next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.total-current-assets.card-steps.v1",
+          "id": "far-balance-sheet.total-current-assets.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Take out what isn't current.** The $40,000 sinking fund is held for long-term debt, so it is a noncurrent investment. The $15,000 deferred tax asset is always noncurrent.\n2. **Add what is left, from most to least liquid.** $50,000 + $80,000 + $120,000 + $10,000 = **$260,000**.\n3. **Check against the whole list.** All six add up to $315,000, and $315,000 - $40,000 - $15,000 = $260,000.\n\nThere are two slips to watch for. One is adding the sinking fund because it holds cash. The other is dropping the prepaids because they never turn into cash: they are current because they will be used up soon.",
+          "text": "1. **Test each item.** Will it become cash, be sold, or be used up within a year?\n2. **Keep the four that pass.** Cash $50,000, net receivables $80,000, inventory $120,000, and prepaids $10,000.\n3. **Leave out the two that fail.** The sinking fund ($40,000) is reserved for long-term debt. The deferred tax asset ($15,000) is noncurrent by rule.\n4. **Add.** $50,000 + $80,000 = $130,000. Add $120,000 to get $250,000, and $10,000 to get **$260,000**.\n5. **Check from the other side.** The whole list adds up to $315,000. Less $55,000 for the two noncurrent items, it is $260,000.\n\nThe most common mistake is to include the sinking fund, because it holds cash. That gives $300,000.\n\nIncluding the deferred tax asset gives $275,000, and including both gives $315,000. Leaving out the prepaids, because they will not become cash, gives $250,000. All four wrong totals are likely to appear among the choices.",
           "followups": [
-            "What if the prepaid covered two years?",
-            "What is the quick ratio's numerator here?",
-            "What if a trading security were on the list?"
+            "What if $4,000 of the prepaids covered later years?",
+            "What if the receivables were shown before the allowance?",
+            "What is the current ratio with $130,000 of current liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.total-current-assets.card-matters.v1",
+          "id": "far-balance-sheet.total-current-assets.card-matters.v2",
           "preset": "card-matters",
-          "text": "Total current assets feeds almost every test a lender runs, so one wrong item spreads. With $175,000 of current liabilities, the right total gives a current ratio of about 1.49. Leave the sinking fund and the deferred tax asset in, and the ratio is 1.8.\n\nIf the loan requires 1.6, the company would report that it passed when it had failed. When the bank recomputes the figure, it has two worries instead of one: the company is short of funds, and its reports can't be trusted.",
+          "text": "Owners use this total to decide how much they can safely spend, so an item in the wrong group can lead to a real shortage.\n\nSuppose these are Bear Co.'s figures, and it has $200,000 of current liabilities.\n\n- **Correct:** working capital is $260,000 - $200,000 = **$60,000**.\n- **With all six items:** $315,000 - $200,000 = **$115,000**.\n\nBear wants to open a second shop for $100,000 in cash. At $115,000, it seems to have enough and a little to spare. At $60,000, the plan would leave it $40,000 short of covering its current debts.\n\nBear opens the shop. The extra $55,000 it counted on turns out to be a fund it may not touch and a tax saving that no one will pay out in cash. Suppliers wait for their money, and some ask for payment before they deliver.\n\nA lender sees the same overstated total and may agree to a loan that it would have refused. The error does not show up as an imbalance, because total assets are the same wherever the two items are listed.",
           "followups": [
-            "How do classification errors affect working capital?",
-            "Where do the two excluded items appear?",
-            "Which current assets are the hardest to turn into cash?"
+            "What do lenders compute from current assets?",
+            "Why are deferred taxes never current?",
+            "Which current asset is the least liquid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.total-current-assets.card-plain": 1,
-        "far-balance-sheet.total-current-assets.card-steps": 1,
-        "far-balance-sheet.total-current-assets.card-matters": 1
+        "far-balance-sheet.total-current-assets.card-steps": 2,
+        "far-balance-sheet.total-current-assets.card-matters": 2,
+        "far-balance-sheet.total-current-assets.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "7201e223b75b",
       "answers": [
         {
-          "id": "far-balance-sheet.installment-receivables.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A furniture store that always lets customers pay over 30 months isn't doing anything unusual when it waits for the last payment. That is simply how it sells furniture.\n\nThe one-year line is meant to separate everyday business from long-term dealings, and these receivables are everyday business. So all of them stay together in current assets, even the payments furthest away. A one-off deal is different. If the same store lent money to its president, that isn't how it earns its living, and only the part due within a year would be current.",
+          "id": "far-balance-sheet.installment-receivables.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When long payment terms are simply how a company sells, its customers' installments are part of the normal cycle of goods, receivables, and cash. So the whole balance is current, although some of it will take 30 months to collect.\n\n**What has to be true.** Two things together:\n\n- The receivable comes from the company's **ordinary business**, that is, from selling its goods or services to customers.\n- The terms match its **normal trade practice**. Most customers get them, not one favored buyer.\n\n**What does not qualify.** A receivable from an unusual transaction follows the ordinary test. It is current only for the part expected to be collected within 12 months. Examples are:\n\n- a loan to an officer, an employee, or an affiliate\n- the sale of a building or of used equipment\n\n**Why the two are treated differently.** The balance sheet separates what the business runs on from its other long-term dealings. Installments from customers are what a furniture store runs on. A loan to its president is not.\n\n**What readers still need.** The classification does not say that the cash will arrive within a year. The timing matters to a lender, and so does the allowance for credit losses, since long terms leave more time for customers to stop paying. The receivable is reported net of that allowance.\n\nAn exam question may give the amount due after one year. For normal trade installments, that amount is there to tempt you into splitting the balance.",
           "followups": [
-            "What if 30 months weren't the normal terms?",
-            "How is a loan to an officer classified?",
-            "Does the allowance for credit losses still apply?"
+            "Does the operating cycle play a part here?",
+            "How is a loan to the president classified?",
+            "What if the store changes its terms next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.installment-receivables.card-example.v1",
+          "id": "far-balance-sheet.installment-receivables.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. sells pianos, and nearly all its customers pay over 36 months. At year-end they owe $120,000, of which $70,000 is due more than a year from now. Bear also sold an old delivery truck this year, and the buyer owes $15,000, payable $5,000 a year for three years.\n\n- **Piano receivables:** all **$120,000** is current, because these are Bear's normal trade terms.\n- **Truck receivable:** only **$5,000** is current, and $10,000 is noncurrent. Selling trucks isn't Bear's business.",
+          "text": "Polar Inc. sells tractors, and its customers normally pay over 36 months. At year-end, two groups of receivables are open:\n\n- **Customers:** $200,000, of which $110,000 is due after more than a year.\n- **Polar's president:** a $24,000 loan, repaid at $8,000 a year, with the first payment due in six months.\n\n1. **Customers.** Ordinary business on normal terms, so the full $200,000 is current.\n2. **President.** Not trade, so only the payment due within 12 months is current: $8,000. The other $16,000 is noncurrent.\n3. **Current receivables in total:** $200,000 + $8,000 = **$208,000**.\n\n**Change one fact.** Polar normally asks for payment in 30 days, and it gave 36 months to a single customer, who owes $45,000 in three equal yearly payments. That is not its normal practice, so only the first payment, $15,000, is current, and $30,000 is noncurrent. Being a customer is not enough. The terms have to be usual ones too.",
           "followups": [
-            "What if the truck buyer paid everything next month?",
-            "How would a loan to an employee be treated?",
-            "What if Bear offered 36 months to one customer only?"
+            "What if the president repaid everything next month?",
+            "What if Polar sold one of its own buildings?",
+            "Where is the noncurrent $16,000 reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.installment-receivables.card-matters.v1",
+          "id": "far-balance-sheet.installment-receivables.card-matters.v2",
           "preset": "card-matters",
-          "text": "Split the receivables at one year and a healthy furniture store can seem short of funds. With $300,000 of installment receivables, half due later, moving $150,000 out of current assets could cut its current ratio far enough to worry a bank, although the store has run this way for decades.\n\nThe rule asks something of the reader, too. A current asset usually suggests cash within a year, and here it doesn't. A lender counting on that cash for next month's bills should look at when the payments are due.",
+          "text": "A store that sells on long terms would look close to failure if its receivables were cut at one year.\n\nSuppose Panda Industries sells furniture on its usual 24-month terms. Customers owe $240,000, of which $140,000 is due after a year. Other current assets are $60,000, and current liabilities are $150,000.\n\n- **Split at one year:** $160,000 ÷ $150,000 = a current ratio of about 1.07.\n- **Kept together:** $300,000 ÷ $150,000 = 2.0.\n\nAt 1.07, a supplier may refuse credit to a store that has sold this way, and paid its bills, for years.\n\nThe exception can be abused, so its limits matter. Suppose Panda also lends $90,000 to its president, repayable in four years, and puts it with the customers' receivables. Current assets now look $90,000 larger, and a lender believes that customers owe the money. In fact, it depends on one person inside the company, who has the power to put off repayment. The lender would want to know that, and the noncurrent line for the officer's loan is what shows it.",
           "followups": [
-            "What is a normal trade practice?",
-            "Which receivables are never treated this way?",
-            "How does this affect the current ratio?"
+            "How are loans to related parties disclosed?",
+            "What does the current ratio leave out here?",
+            "When is a note receivable partly current?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.installment-receivables.card-plain": 1,
-        "far-balance-sheet.installment-receivables.card-example": 1,
-        "far-balance-sheet.installment-receivables.card-matters": 1
+        "far-balance-sheet.installment-receivables.card-example": 2,
+        "far-balance-sheet.installment-receivables.card-matters": 2,
+        "far-balance-sheet.installment-receivables.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "0ed13e90a708",
       "answers": [
         {
-          "id": "far-balance-sheet.multiyear-prepayment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company bought four years of protection and paid for it all at once. On the balance sheet date it hasn't used a day of it, so the whole $40,000 is still an asset.\n\nThe only question is how soon each part will be used up. One year's worth, $10,000, goes in the coming year, so it is current. The other three years are further off, so $30,000 is noncurrent. Each year another $10,000 moves over from the long-term group and is then used up.",
+          "id": "far-balance-sheet.multiyear-prepayment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A prepaid expense is current because it saves cash in the coming year. Only one of these four years of insurance does that, so only one year's cost is current.\n\n**What the company has on December 31, Year 1.** Coverage starts the next day, so nothing has been used. The full $40,000 is an asset, and there is no insurance expense for Year 1.\n\n**How it is divided.** One year costs $10,000. The Year 2 coverage is a current asset. The coverage for Years 3, 4, and 5 is a noncurrent asset of $30,000, listed with other noncurrent assets as a long-term prepayment.\n\n**What happens as time passes:**\n\n| December 31 | Current | Noncurrent |\n|---|--:|--:|\n| Year 1 | $10,000 | $30,000 |\n| Year 2 | $10,000 | $20,000 |\n| Year 3 | $10,000 | $10,000 |\n| Year 4 | $10,000 | $0 |\n| Year 5 | $0 | $0 |\n\nInsurance expense is $10,000 in each of Years 2 through 5.\n\n**If the operating cycle is longer than a year,** the longer period applies. A company with a two-year cycle would report $20,000 as current at the end of Year 1.\n\nAn exam question may test this with the label. \"Prepaid insurance\" sounds like a current asset, and usually it is, because most policies run for a year or less. Look for the length of the coverage, and for the date on which it starts.",
           "followups": [
-            "What does the balance sheet show a year later?",
-            "Why isn't any of it an expense in Year 1?",
-            "Why are prepaid expenses current assets at all?"
+            "What if coverage had started six months earlier?",
+            "What entry records the first year's expense?",
+            "Is prepaid rent divided in the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.multiyear-prepayment.card-steps.v1",
+          "id": "far-balance-sheet.multiyear-prepayment.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the cost of one year.** $40,000 ÷ 4 = $10,000.\n2. **See what has been used.** Coverage starts the next day, so nothing has. The full $40,000 is an asset at December 31, Year 1.\n3. **Split it by time.** The coming year's coverage, **$10,000**, is current. The three years after it, $40,000 - $10,000 = **$30,000**, are noncurrent.\n\nThere are two slips here. One is calling all $40,000 current because it is labeled \"prepaid insurance\". The other is charging $10,000 to expense in Year 1, when the coverage hasn't begun.",
+          "text": "1. **Check how much has been used.** The policy starts on January 1, Year 2, so none of it. The asset is still $40,000.\n2. **Find the cost of a year.** $40,000 ÷ 4 = $10,000.\n3. **Find what will be used within one year of the balance sheet date.** All of Year 2's coverage: **$10,000**, current.\n4. **Put the rest in the noncurrent group.** Years 3, 4, and 5: 3 × $10,000 = **$30,000**.\n5. **Check.** $10,000 + $30,000 = $40,000, the amount paid.\n\nThe most common mistake is to report all $40,000 as current, because prepaid expenses are normally in that group. That overstates current assets by $30,000.\n\nAnother is to treat Year 1 as the first year of coverage. This gives $10,000 of expense that belongs to Year 2, and only $20,000 in the noncurrent group. The payment was made on December 31, but the protection had not begun.",
           "followups": [
-            "What entry is made at the end of Year 2?",
-            "What if the policy had started on July 1?",
-            "What if the company's operating cycle were two years?"
+            "What is reported on December 31, Year 2?",
+            "What if the company had a two-year operating cycle?",
+            "What if it had paid for one year only?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.multiyear-prepayment.card-matters.v1",
+          "id": "far-balance-sheet.multiyear-prepayment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reporting the full $40,000 as current makes the company look $30,000 stronger for the coming year than it is. Those later years of insurance save no cash next year, so they can't help pay next year's bills.\n\nFor a small business this can be a large error. With $60,000 of real current assets and $50,000 of current liabilities, the current ratio is 1.2. Add the extra $30,000 and it becomes 1.8, enough to persuade a supplier to give credit that the company may struggle to repay.",
+          "text": "A company that prepays for years ahead has less cash and no more ability to pay next year's bills. The split makes sure that readers see this.\n\nSuppose Koala Co. has $90,000 of other current assets and $55,000 of current liabilities after paying this premium. Its loan requires working capital of at least $50,000.\n\n- **All $40,000 as current:** $130,000 - $55,000 = $75,000. The loan condition seems to be met easily.\n- **Split correctly:** $100,000 - $55,000 = $45,000. Koala has missed it by $5,000.\n\nIf Koala reports the first figure, the bank does not find out that its borrower is short until a payment is late. By then, Koala may owe other lenders as well, and there is less for each of them to recover.\n\nThere is a lesson for Koala too. Paying for one year instead of four would have kept $30,000 in the bank, and the loan condition would have been met. The correct classification shows the price of that decision, and the wrong one hides it from the people who made it.",
           "followups": [
-            "Where does the noncurrent part appear?",
-            "Do other prepayments follow the same rule?",
-            "How does the insurance expense get recorded?"
+            "What happens when a loan covenant is violated?",
+            "Is any of the $40,000 an expense in Year 1?",
+            "Can a prepayment ever be turned back into cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.multiyear-prepayment.card-plain": 1,
-        "far-balance-sheet.multiyear-prepayment.card-steps": 1,
-        "far-balance-sheet.multiyear-prepayment.card-matters": 1
+        "far-balance-sheet.multiyear-prepayment.card-steps": 2,
+        "far-balance-sheet.multiyear-prepayment.card-matters": 2,
+        "far-balance-sheet.multiyear-prepayment.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "1de413f305df",
       "answers": [
         {
-          "id": "far-balance-sheet.deferred-taxes-classification.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Every other item is sorted by asking \"how soon?\" Deferred taxes don't get asked. They go in the long-term group whatever the answer would have been.\n\nThe reason is mostly practical. A deferred tax balance isn't a bill with a due date. It is made of many small timing differences, some unwinding while new ones appear, and working out which part belongs to next year took effort and told readers little. So the rule makers settled on one place for all of it.",
+          "id": "far-balance-sheet.deferred-taxes-classification.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In a classified balance sheet, a deferred tax asset or liability goes in the noncurrent group without any test of timing. Next month or in ten years, the answer is the same.\n\n**Why there is no timing test.** Most items on a balance sheet are single claims with a date. A deferred tax balance is not. It comes from many differences between book and tax amounts, and as some reverse, new ones usually take their place. Dividing it by year would take effort, and it would not tell a reader what will be paid next year.\n\n**It does not follow the related item either.** Receivables are current, but a deferred tax asset that comes from the allowance for credit losses is noncurrent. Unearned revenue due next year is a current liability, and the deferred tax asset on it is noncurrent.\n\n**What the rule does not cover.** Tax that is owed or refundable **now** is not deferred:\n\n- **Income taxes payable** for this year's return is a current liability.\n- **An income tax receivable,** such as a refund due, is a current asset if it will be collected within a year.\n\n**How the balances are shown.** Within one taxpayer and one jurisdiction, deferred tax assets and liabilities are netted, and the single amount is noncurrent.\n\nThe trap in most questions is a phrase such as \"expected to reverse in Year 2.\" It sounds decisive, and for almost any other item it would be. For deferred taxes, cross it out.",
           "followups": [
-            "What about income taxes the company owes now?",
-            "Where would an income tax receivable go?",
-            "What creates a deferred tax liability?"
+            "What creates a deferred tax asset?",
+            "Can deferred taxes of two countries be netted?",
+            "How does this rule affect the current ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.deferred-taxes-classification.card-example.v1",
+          "id": "far-balance-sheet.deferred-taxes-classification.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. sold equipment on an installment plan. The buyer's last payment arrives in March, and the profit in it will be taxed then. At December 31, Polar has:\n\n- a $6,000 deferred tax liability on that profit, which will reverse in three months\n- $9,000 still owed on this year's tax return\n\nThe deferred tax liability is **noncurrent**, despite the three months. The $9,000 of income taxes payable is **current**, because it is an actual bill due soon. Both are about taxes, but only one is asked \"how soon?\"",
+          "text": "Grizzly Inc. accrued repair costs under its warranties this year. It will pay them, and deduct them for tax, by next June. It also paid too much in estimated tax. At December 31, it has:\n\n- a $5,000 deferred tax asset from the warranties\n- a $7,000 refund due from the government in April\n\n1. **Deferred tax asset.** It reverses within six months, but the rule ignores that: **$5,000 noncurrent**.\n2. **Refund.** This is a claim to cash for a year that is over, and it will be collected in April: **$7,000 current**.\n\nOnly $7,000 goes into current assets, not $12,000.\n\n**Change one fact.** Grizzly's estimated payments were too **low**, and it owes $4,000 with its return. The refund becomes income taxes payable, a **current liability** of $4,000. The deferred tax asset stays where it was, $5,000 noncurrent. What a company owes for this year has a due date. What it will save later does not.",
           "followups": [
-            "What happens to the $6,000 in March?",
-            "Would a deferred tax asset be treated the same way?",
-            "How do these two affect Polar's current ratio?"
+            "What if Grizzly also had a $9,000 deferred tax liability?",
+            "How is the warranty liability itself classified?",
+            "What if the refund were due in two years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.deferred-taxes-classification.card-matters.v1",
+          "id": "far-balance-sheet.deferred-taxes-classification.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put a $50,000 deferred tax asset in current assets and the company seems to have $50,000 more to meet its bills. It can't collect that money from anyone. It is a smaller tax payment some day, so working capital is overstated, and so is the current ratio that a lender relies on.\n\nA deferred tax liability in the wrong place does the reverse. It makes a company look as if a large bill is due within the year, and it could appear to break a loan covenant that it is really meeting.",
+          "text": "A deferred tax balance can be large, so putting it in the wrong group can change what the whole balance sheet seems to say.\n\nSuppose Koala Co. has $300,000 of current assets, $200,000 of current liabilities, and a $50,000 deferred tax liability that will reverse next year. Its loan requires a current ratio of at least 1.4.\n\n- **Correct:** $300,000 ÷ $200,000 = 1.5. Koala meets the condition.\n- **With the liability as current:** $300,000 ÷ $250,000 = 1.2. Koala seems to have broken it.\n\nIts bank could now demand repayment, or ask for a higher rate, over a mistake in classification. Koala's managers spend weeks on a problem that does not exist.\n\nThe flat rule also helps investors who compare companies. If each one estimated how much would reverse within a year, two companies with the same differences could report different current ratios, and nobody outside could tell which estimate was better. With one place for everything, a difference in the ratio comes from the business, and not from someone's guess about tax timing.",
           "followups": [
-            "What other items are always noncurrent?",
-            "How are deferred tax assets and liabilities combined?",
-            "Which taxes count as accrued liabilities?"
+            "Which tax balances do belong in current liabilities?",
+            "What happens when a loan covenant is broken?",
+            "How does netting deferred taxes work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.deferred-taxes-classification.card-plain": 1,
-        "far-balance-sheet.deferred-taxes-classification.card-example": 1,
-        "far-balance-sheet.deferred-taxes-classification.card-matters": 1
+        "far-balance-sheet.deferred-taxes-classification.card-example": 2,
+        "far-balance-sheet.deferred-taxes-classification.card-matters": 2,
+        "far-balance-sheet.deferred-taxes-classification.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "9ae5a8dbe82e",
       "answers": [
         {
-          "id": "far-balance-sheet.due-on-demand.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Bear plans to pay this loan off gently over five years. But the bank could phone tomorrow and ask for all of it, and Bear would have to pay.\n\nA balance sheet has to show what Bear can be *made* to pay soon, not what it hopes to pay. The bank may have been patient for years. Patience isn't a promise, and banks lose it when a borrower gets into trouble, which is just when the borrower can't afford it. So the whole $250,000 sits with the debts due now.",
+          "id": "far-balance-sheet.due-on-demand.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The bank may ask for all $250,000 tomorrow, so all $250,000 is a current liability. The five-year plan is Bear's, and the bank has not agreed to it.\n\n**Whose view counts.** For most items, the balance sheet uses expectations: when will this be collected, sold, or used? For debt that a lender can call, it uses the lender's **right**. A borrower's intention does not bind the lender, and a kind history is not a contract.\n\n**How far the rule reaches.** It covers debt that is due on demand now. It also covers debt that **will become** due on demand within a year (or the operating cycle, if longer). A note that the bank may call from next June is current this December.\n\n**What does not change the answer:**\n\n- The bank has never called a loan.\n- Bear has always paid on time.\n- Bear has the cash to repay in installments.\n\n**What would change it.** An agreement that takes the right away for long enough, such as a new loan with a fixed due date. Then only the installments due within the year would be current.\n\n**How it differs from two similar cases.** After a covenant violation, the debt becomes callable because the borrower broke a condition. A subjective acceleration clause lets the lender act only if it believes that the borrower's condition has worsened, so the likelihood matters. A demand note needs no reason at all, and there is nothing to weigh.",
           "followups": [
-            "What would let Bear report the note as noncurrent?",
-            "What if the bank could call it only after two years?",
-            "How is a covenant violation different?"
+            "What if Bear refinances before issuing its statements?",
+            "What if the bank could call the note in 14 months?",
+            "How does the full amount affect working capital?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.due-on-demand.card-example.v1",
+          "id": "far-balance-sheet.due-on-demand.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has two loans from the same bank, $90,000 each. The first is payable on demand. The bank has never called it, and Grizzly has been paying it down slowly for years. The second has a fixed due date three years away.\n\n- Demand loan: all **$90,000 is current**.\n- Fixed loan: all **$90,000 is noncurrent** until its due date is within a year.\n\nThe payments Grizzly expects to make next year could be the same on both. The only difference is what the bank is entitled to ask for.",
+          "text": "Sloth Bear Co. owes its bank $160,000 on a note payable on demand. It plans to repay $40,000 a year. It has $240,000 of current assets and $80,000 of other current liabilities.\n\n1. **Ask what the bank may demand.** All of it, at any time. So the full $160,000 is current.\n2. **Total the current liabilities.** $80,000 + $160,000 = **$240,000**.\n3. **Compute the current ratio.** $240,000 ÷ $240,000 = 1.0.\n\nIf Sloth Bear had counted only the $40,000 it plans to pay, the ratio would have been $240,000 ÷ $120,000 = 2.0.\n\n**Change one fact.** The note is not payable on demand. It has a fixed schedule of four yearly payments of $40,000, and the first is due in ten months. Now the schedule is an agreement, not a hope. Only **$40,000** is current, $120,000 is noncurrent, and a ratio of 2.0 is correct. The payments Sloth Bear expects to make are the same in both cases.",
           "followups": [
-            "What if the fixed loan had annual installments?",
-            "What if the bank signed a waiver for the demand loan?",
-            "What if Grizzly plans to refinance the demand loan?"
+            "What if the bank said that it won't call the note?",
+            "What if a covenant had been violated under the fixed schedule?",
+            "How is next year's payment classified after a year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.due-on-demand.card-matters.v1",
+          "id": "far-balance-sheet.due-on-demand.card-matters.v2",
           "preset": "card-matters",
-          "text": "If Bear showed only the $50,000 it means to repay next year, its current liabilities would be $200,000 too low. A supplier would think that Bear had plenty of room, and would find out otherwise on the day the bank asked for its money.\n\nThe full amount can look harsh to an owner who trusts the bank, and that is useful as well. Seeing $250,000 among the current debts may push Bear to negotiate a loan with a fixed term while it is healthy enough to get one.",
+          "text": "A loan on demand can be the cheapest money a company borrows and the most dangerous, and only the classification shows the danger.\n\nSuppose Bear uses the $250,000 to buy machinery. Things go well for three years. Then the bank runs into trouble of its own and calls in its demand loans. Bear has done nothing wrong, but it owes the balance now.\n\n- **What Bear owns** is machinery, which would sell for perhaps half of its cost in a hurry.\n- **What Bear needs** is cash within days.\n- **Who else is hurt:** suppliers and employees, who find that the bank comes first.\n\nIf the balance sheet had listed only one year's payments as current, nobody outside could have seen this coming. A supplier who sold on credit would have believed that Bear's long-term loan had years to run.\n\nWith $250,000 among the current liabilities, the question comes up every year: what if the bank asks? A buyer, a supplier, or Bear's own board can push for a fixed term while the bank is still friendly.",
           "followups": [
-            "How does this affect Bear's current ratio?",
-            "What is a subjective acceleration clause?",
-            "Does the interest rate affect the classification?"
+            "Which debt terms protect a borrower from a call?",
+            "Is a bank line of credit a current liability?",
+            "What must the notes say about debt maturities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.due-on-demand.card-plain": 1,
-        "far-balance-sheet.due-on-demand.card-example": 1,
-        "far-balance-sheet.due-on-demand.card-matters": 1
+        "far-balance-sheet.due-on-demand.card-example": 2,
+        "far-balance-sheet.due-on-demand.card-matters": 2,
+        "far-balance-sheet.due-on-demand.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "61459c541c7c",
       "answers": [
         {
-          "id": "far-balance-sheet.subjective-acceleration-clause.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some loans carry a sentence that says, in effect, \"if we start to worry about you, we can ask for our money back early.\" There's no test to pass or fail. It is up to the lender.\n\nSo the question is how worried the lender is likely to be. A borrower that keeps losing money should expect the call, and its debt is treated as due soon. A strong borrower whose lender never does this can ignore the clause. In the space between, the debt stays long term, but readers are told that the clause exists.",
+          "id": "far-balance-sheet.subjective-acceleration-clause.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The clause lets the lender ask for early repayment if, in its own judgment, the borrower's condition gets worse. There is no number to test, so classification depends on how **likely** the lender is to use it.\n\n**Likely.** The borrower has recurring losses or trouble paying its bills. A lender would reasonably worry, so the debt is treated as if it could be called soon: current.\n\n**Remote.** The borrower is strong, and the lender has not accelerated loans with similar clauses. The clause is only words on paper. The debt stays noncurrent, and nothing has to be said about the clause.\n\n**In between.** Acceleration is not likely, but nobody could call it remote. The debt stays noncurrent, and the notes describe the clause, so that readers can judge for themselves.\n\n**Compare the neighbors:**\n\n- **A demand note** is always current, because the lender needs no reason.\n- **A covenant violation** makes the debt callable because a measurable condition has been broken. Likelihood does not matter, since the right already exists. The debt is current unless the lender waives it for more than a year, or a grace period applies and a cure within it is probable.\n\n**The evidence** comes from both sides: the borrower's results and cash, and the way this lender has behaved with other borrowers.\n\nA common wrong answer makes the debt current as soon as the clause appears in the contract. Another leaves out the middle case and its disclosure.",
           "followups": [
-            "How does this differ from a loan covenant?",
-            "How does it differ from a loan due on demand?",
-            "What makes acceleration remote?"
+            "What counts as a liquidity problem?",
+            "Is the assessment made again each year?",
+            "What if the lender agrees to remove the clause?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.subjective-acceleration-clause.card-example.v1",
+          "id": "far-balance-sheet.subjective-acceleration-clause.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. and Polar Inc. each owe $300,000, due in four years, under loans with the same subjective acceleration clause.\n\n- **Cub** has lost money three years in a row and is paying suppliers late. Its bank will probably step in, so all **$300,000 is current**.\n- **Polar** is profitable, and its bank has never called a loan under such a clause. Acceleration is remote, so the debt is **noncurrent**, with no disclosure needed.\n\nIf Polar had one weak year with no cash trouble, it would fall in between: still noncurrent, but with the clause described in the notes.",
+          "text": "Koala Co. owes $420,000, due in five years, under a loan with a subjective acceleration clause. It has $500,000 of current assets and $250,000 of other current liabilities. This year it reported its first loss in ten years, but it still has plenty of cash and pays its bills on time.\n\n1. **Is acceleration likely?** One loss with strong cash does not point to it.\n2. **Is it remote?** Not quite. A lender might take notice.\n3. **So it is in between.** The $420,000 is **noncurrent**, and Koala describes the clause in its notes. The current ratio is $500,000 ÷ $250,000 = 2.0.\n\n**Change one fact.** Koala has lost money for four years and is late with its payroll taxes. Acceleration is now likely, so the $420,000 moves to **current** liabilities. The ratio is $500,000 ÷ $670,000, or about 0.75. The loan contract is word for word the same.",
           "followups": [
-            "What if Cub returns to profit next year?",
-            "What would the note about the clause say?",
-            "What if Cub had also broken a covenant?"
+            "What would make acceleration remote for Koala?",
+            "What if the loan also had a minimum ratio covenant?",
+            "Does the move change Koala's total debt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.subjective-acceleration-clause.card-matters.v1",
+          "id": "far-balance-sheet.subjective-acceleration-clause.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company sliding into trouble has every reason to say that its loan isn't due for years. The clause means that the due date depends on the lender's mood. If the debt is still shown as long term, investors learn of the danger only when the bank acts, and by then it is too late to sell.\n\nCalling every such loan current would be wrong too. The clause is common, so sound companies would appear to have huge debts due at once. Weighing how likely the call is keeps both pictures fair.",
+          "text": "The clause gives a lender the power to end a loan on the borrower's worst day. Outsiders need to know when that power is close to being used.\n\nSuppose Panda Industries has $1,200,000 of debt \"due in six years\" and two years of losses. Its cash is almost gone. It reports the debt as long term and says nothing about the clause.\n\n- **A supplier** sees no large payment ahead and ships $80,000 of parts on credit.\n- **The bank,** reading the same losses, accelerates the loan a month later.\n- **Panda** cannot pay both, and the bank may have its machines as security. The supplier waits in line with everyone else.\n\nReporting the debt as current would have told the supplier to ask for cash. A note about the clause would have been the least it deserved.\n\nThe three-way test also protects sound borrowers. Suppose that strong companies had to report such loans as current. Their ratios would drop, and other lenders could react to a threat that does not exist. By asking how likely the call is, the rule saves the warning for the borrowers who deserve it.",
           "followups": [
-            "Who judges whether acceleration is likely?",
-            "What happens to working capital if the debt moves?",
-            "What is a waiver, and when does it help?"
+            "How is this different from a broken covenant?",
+            "What would the note about the clause describe?",
+            "Where do readers find the due dates of debt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.subjective-acceleration-clause.card-plain": 1,
-        "far-balance-sheet.subjective-acceleration-clause.card-example": 1,
-        "far-balance-sheet.subjective-acceleration-clause.card-matters": 1
+        "far-balance-sheet.subjective-acceleration-clause.card-example": 2,
+        "far-balance-sheet.subjective-acceleration-clause.card-matters": 2,
+        "far-balance-sheet.subjective-acceleration-clause.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "985e6bbc3378",
       "answers": [
         {
-          "id": "far-balance-sheet.current-portion-of-debt.card-plain.v1",
-          "preset": "card-plain",
-          "text": "One loan can be two debts at the same time: the slice due soon and the rest.\n\nThe company borrowed $600,000 and pays it back in six slices of $100,000. The first is due in eight months, so it needs cash this coming year. The other five fall due after that. A year from now, the next slice will step forward into the current group. The accounting records usually keep the whole loan in one account, so someone has to remember to split it each year-end.",
+          "id": "far-balance-sheet.current-portion-of-debt.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A note repaid in installments is really a row of separate payments, and each one is classified by its own due date.\n\n**Which payments are current.** Count one year forward from the balance sheet date. The first installment falls in month 8, and the second in month 20. Only the first is inside the year, so $100,000 is current. The other five, $500,000, are noncurrent.\n\n**Only principal is divided this way.** Interest that has built up by the balance sheet date is a separate current liability, interest payable. Interest for future months is not a liability yet, so do not add it to the $100,000.\n\n**It happens again every year.** After the first payment, $500,000 is left, and the next $100,000 becomes current. In the last year, the whole remaining balance is current. The entry that moves an installment changes the classification only. Total debt, cash, and income stay the same.\n\n**Why it is missed.** The ledger keeps the note in one account, and a trial balance shows one figure, $600,000. Nothing in the numbers tells you that part of it is due soon. You have to look at the loan agreement or the maturity schedule in the notes.\n\n**When the split does not apply.** If the whole note is payable on demand, all of it is current. If an installment will be paid from a noncurrent sinking fund, it can stay noncurrent.\n\nThe same split applies to lease liabilities.",
           "followups": [
-            "What does the balance sheet show a year later?",
-            "Is the interest owed part of the current portion?",
-            "What if the note were due all at once?"
+            "What if a covenant had been violated at year-end?",
+            "What if the company plans to refinance the first installment?",
+            "How does the split affect working capital?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.current-portion-of-debt.card-steps.v1",
+          "id": "far-balance-sheet.current-portion-of-debt.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find one installment.** $600,000 ÷ 6 = $100,000.\n2. **Count the installments due within a year.** The first is due in eight months and the second in 20 months, so only one falls inside the year.\n3. **Split the balance.** **$100,000** is current, and $600,000 - $100,000 = **$500,000** is noncurrent.\n\nThe usual slip is to copy the trial balance, where the note is a single $600,000 long-term account. Another is to count the installments due in the next *calendar* year without checking the dates against the balance sheet date.",
+          "text": "1. **Find the principal in each payment.** $600,000 ÷ 6 = $100,000.\n2. **Place the payments on a timeline.** The first is due in 8 months, the second in 20, the third in 32, and so on.\n3. **Count those within 12 months.** One.\n4. **Classify.** 1 × $100,000 = **$100,000 current**, and 5 × $100,000 = **$500,000 noncurrent**.\n5. **Check.** The two parts add up to $600,000, the balance of the note.\n\nThe most common mistake is to report the full $600,000 as noncurrent, because the note is a \"long-term\" loan. Current liabilities are then $100,000 too low.\n\nThe opposite mistake is to report all $600,000 as current, because a payment is due within the year. That would be right only if the lender could demand the whole balance.\n\nIf payments were due every six months instead, with the first in four months, two would fall inside the year, and $200,000 would be current.",
           "followups": [
-            "What if payments were due every six months?",
-            "What entry moves the current portion?",
-            "Where else must the $100,000 appear?"
+            "What is current one year from now?",
+            "What if the first payment were due in 14 months?",
+            "Where does accrued interest on the note go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.current-portion-of-debt.card-matters.v1",
+          "id": "far-balance-sheet.current-portion-of-debt.card-matters.v2",
           "preset": "card-matters",
-          "text": "Miss the split and current liabilities are $100,000 too low. Total debt is right, so the balance sheet still balances and nothing flags the error. But a lender working out whether the company can pay next year's bills never sees the biggest of them.\n\nTake $250,000 of current assets against $100,000 of other current liabilities. The current ratio looks like 2.5, when it is really $250,000 ÷ $200,000 = 1.25. A second bank could lend on the first figure and be surprised by the second.",
+          "text": "The total debt is right with or without the split, so the balance sheet gives no hint that something is wrong. The people who plan by it find out later.\n\nSuppose Sloth Bear Co. has this note, $180,000 of current assets, and $120,000 of other current liabilities.\n\n- **Without the split:** working capital is $180,000 - $120,000 = $60,000.\n- **With it:** $180,000 - $220,000 = -$40,000.\n\nThe owners see $60,000 to spare and pay themselves a $50,000 dividend. Eight months later, the bank expects $100,000. Sloth Bear has to delay its suppliers, or borrow at whatever rate it can get.\n\nA supplier who had asked for the balance sheet would have been misled too. It would have seen current assets one and a half times as large as current liabilities, when in fact they do not even cover them.\n\nThe remedy is simple, and auditors apply it every year. They read the loan agreement, list the payments due in the next twelve months, and compare the list with the current portion on the balance sheet.",
           "followups": [
-            "How do the notes help catch this error?",
-            "Do leases have a current portion too?",
-            "When can debt due soon stay noncurrent?"
+            "What does negative working capital mean?",
+            "When can debt due within a year stay noncurrent?",
+            "What do the notes show about future payments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.current-portion-of-debt.card-plain": 1,
-        "far-balance-sheet.current-portion-of-debt.card-steps": 1,
-        "far-balance-sheet.current-portion-of-debt.card-matters": 1
+        "far-balance-sheet.current-portion-of-debt.card-steps": 2,
+        "far-balance-sheet.current-portion-of-debt.card-matters": 2,
+        "far-balance-sheet.current-portion-of-debt.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "d73ad1438212",
       "answers": [
         {
-          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Debts due soon are listed as current to warn readers that everyday cash will be needed. But for most of these bonds, it won't be. The company has been filling a separate fund for years, and that fund will pay $350,000.\n\nSo only the $150,000 that must come out of ordinary cash gets the warning. The rest stays with the long-term debts, matched with the long-term fund that will pay it. When the bonds come due, the fund and that part of the debt disappear together, without touching the company's everyday money.",
+          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two facts decide where these bonds go: when they are due, and which assets will pay them. The date alone would make all $500,000 current. The source of payment changes the answer for part of it.\n\n**The idea behind current liabilities.** They are debts that will use up current assets, so readers can compare the two groups. If a debt will be paid with something that is **not** in current assets, putting it in current liabilities would spoil the comparison.\n\n**The part paid by the fund, $350,000.** The sinking fund is a noncurrent investment. When the bonds mature, the fund and this part of the debt go away together, and working capital does not change. So it stays noncurrent.\n\n**The part paid from general cash, $150,000.** General cash is a current asset. Paying this part will reduce working capital, so it is a current liability.\n\n**The two sides must match.** The fund is reported with investments and funds, not with current assets. If the fund were classified as **current**, the debt it pays would have to be current too. You cannot count the fund among the resources for next year and leave out the debt it is meant for.\n\n**What does not matter** is whether the fund is large enough. If it covers only a part, only that part stays noncurrent. A fund of $500,000 would keep all of the bonds noncurrent.\n\nA plan to pay from the fund is what makes this work. A fund for another purpose would not help.",
           "followups": [
-            "What if the fund held the full $500,000?",
-            "What if the fund were classified as current?",
-            "Where does the sinking fund itself appear?"
+            "What if the company refinances the bonds instead?",
+            "Why is the sinking fund noncurrent at all?",
+            "What if the company adds to the fund next month?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-steps.v1",
+          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Ask what will pay each part.** The sinking fund, a *noncurrent* asset, pays $350,000. General cash, a *current* asset, pays the rest: $500,000 - $350,000 = $150,000.\n2. **Match the debt to its source.** The part paid from current assets is current: **$150,000**. The part paid from the noncurrent fund stays noncurrent: **$350,000**.\n3. **Check the effect.** Paying the bonds will use $150,000 of current assets, and exactly $150,000 is in current liabilities.\n\nThe slip is to look only at the date. Eight months is less than a year, so the whole $500,000 seems current. For debt, the asset that will pay it matters as well.",
+          "text": "1. **Check the due date.** Eight months is within a year, so the bonds would normally be current. Go on to the source of payment.\n2. **Find what the noncurrent fund will pay.** $350,000. Paying it uses no current assets.\n3. **Find what general cash will pay.** $500,000 - $350,000 = $150,000. This does use current assets.\n4. **Classify each part.** **$150,000 current** and **$350,000 noncurrent**.\n5. **Check.** The parts add up to $500,000. The noncurrent part equals the noncurrent fund.\n\nThe most common mistake is to stop after step 1 and report $500,000 as current. Current liabilities are then $350,000 too high.\n\nThe other is to report the full $500,000 as noncurrent, because \"there is a sinking fund.\" The fund does not cover all of it. The last $150,000 comes out of everyday cash within eight months, and readers need to know that.",
           "followups": [
-            "How does this change working capital?",
-            "What if the bonds were due in three years?",
-            "What if the company adds $50,000 to the fund?"
+            "What if the fund held $500,000?",
+            "What if the bonds were due in 18 months?",
+            "How does paying the bonds change working capital?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-matters.v1",
+          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put all $500,000 in current liabilities while the $350,000 fund sits among the long-term assets, and the balance sheet tells half a story. The company appears to need half a million dollars from its everyday funds. A supplier might cut off its credit, and a loan covenant might seem to be broken, although the company did the careful thing and saved up.\n\nThe opposite error, leaving all of it noncurrent, hides a real need for $150,000 within eight months. Readers would miss the one part that will strain the company's cash.",
+          "text": "The company spent years setting money aside for this day. The balance sheet should show neither a crisis nor a free ride.\n\nSuppose Polar Inc. has these bonds, $400,000 of current assets, and $250,000 of other current liabilities.\n\n| Bonds shown as current | Current liabilities | Current ratio |\n|---|--:|--:|\n| All $500,000 | $750,000 | about 0.53 |\n| None | $250,000 | 1.6 |\n| **$150,000** | **$400,000** | **1.0** |\n\nAt 0.53, suppliers would think that Polar was about to fail, and some would stop its credit. That would punish it for a debt whose payment is mostly waiting in a trustee's account.\n\nAt 1.6, a bank might lend Polar another $100,000 for the year, and find out in eight months that $150,000 of cash has gone to the bondholders.\n\nAt 1.0, readers see what is really coming. Polar can cover its short-term debts, but with nothing to spare. That is useful to know while there is still time to arrange a loan for the last $150,000.",
           "followups": [
-            "What is a bond sinking fund?",
-            "What other debt due soon can stay noncurrent?",
-            "How does the current ratio look under each answer?"
+            "What if the lender required a ratio of 1.2?",
+            "Where does the fund appear on the balance sheet?",
+            "What other debt due soon may stay noncurrent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.debt-paid-from-sinking-fund.card-plain": 1,
-        "far-balance-sheet.debt-paid-from-sinking-fund.card-steps": 1,
-        "far-balance-sheet.debt-paid-from-sinking-fund.card-matters": 1
+        "far-balance-sheet.debt-paid-from-sinking-fund.card-steps": 2,
+        "far-balance-sheet.debt-paid-from-sinking-fund.card-matters": 2,
+        "far-balance-sheet.debt-paid-from-sinking-fund.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "655613f190b2",
       "answers": [
         {
-          "id": "far-balance-sheet.noncontrolling-interest-in-equity.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a company owns 80% of another, its balance sheet includes *all* of the other company's assets and debts, not 80% of them. That leaves a question: who owns the other 20%?\n\nOutside shareholders do. They are owners, not lenders. Nobody has promised to pay them back on a certain day, so their share isn't a debt. It belongs in equity. But it isn't the parent's either, so it gets its own line, and each group of owners can see what is theirs.",
+          "id": "far-balance-sheet.noncontrolling-interest-in-equity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Noncontrolling interest (NCI) is the part of a subsidiary that outside shareholders own. It is an ownership interest, so it is in equity, on a line of its own.\n\n**Why it exists.** A parent that controls a subsidiary consolidates **all** of its assets and liabilities, even if it owns only 80%. The consolidated net assets then include a share that belongs to others. NCI reports that share.\n\n**Why it is not a liability.** A liability is a present obligation to transfer an economic benefit. The group owes the outside owners no fixed payment and has no date on which it must buy them out. They hold shares, just as the parent does.\n\n**Why it is separate.** The parent's shareholders have no claim to it. The equity section therefore shows the parent's own equity, then NCI, then total equity.\n\n**What does not belong in the parent's equity.** The subsidiary's own common stock and retained earnings do not appear as extra lines. In consolidation, they are replaced by the parent's figures and the NCI line.\n\n**How it moves.** It goes up with the outsiders' share of the subsidiary's income and down with the dividends paid to them.\n\nExam choices may place it among liabilities, or between liabilities and equity, or subtract it from equity. All three are wrong. It is **added**, below the parent's equity, to reach total equity.",
           "followups": [
-            "What does the parent's own equity include?",
-            "Is noncontrolling interest part of total equity?",
-            "What if the parent owned 100%?"
+            "Why does the parent consolidate 100% of the subsidiary?",
+            "Is NCI part of accumulated other comprehensive income?",
+            "Which equity figure belongs to the parent's shareholders?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.noncontrolling-interest-in-equity.card-example.v1",
+          "id": "far-balance-sheet.noncontrolling-interest-in-equity.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries owns 80% of Cub Co., and outsiders own the other 20%, carried at $20,000. Panda's shareholders have equity of $500,000. The equity section of the consolidated balance sheet ends like this:\n\n| | |\n|---|--:|\n| Total Panda Industries stockholders' equity | $500,000 |\n| Noncontrolling interest | 20,000 |\n| **Total equity** | **$520,000** |\n\nThe $20,000 isn't listed with liabilities, because Panda owes the outsiders no payment. Nor is it folded into the $500,000, which would tell Panda's shareholders that they own something they don't.",
+          "text": "Grizzly Inc. owns 75% of a subsidiary, and outside shareholders own 25%. At year-end, Grizzly's own equity consists of common stock of $50,000, APIC of $250,000, and retained earnings of $400,000. The outsiders' share of the subsidiary is $60,000.\n\n1. **Grizzly's own equity:** $50,000 + $250,000 + $400,000 = $700,000.\n2. **Noncontrolling interest:** $60,000, on its own line.\n3. **Total equity:** $700,000 + $60,000 = **$760,000**.\n\nIn the next year, the subsidiary earns $20,000 and pays no dividends. The outsiders' share is $20,000 × 25% = $5,000, so NCI grows to $65,000.\n\n**Change one fact.** Grizzly owns 100% of the subsidiary. Nobody else has a claim, so there is no NCI line, and all of the equity in the consolidated balance sheet belongs to Grizzly's shareholders. The subsidiary's assets and liabilities are consolidated in full in both cases. Only the question of who owns them has changed.",
           "followups": [
-            "What makes up the $500,000?",
-            "Would Cub's own balance sheet show this line?",
-            "Which total goes in debt-to-equity?"
+            "What if the subsidiary had paid a dividend?",
+            "Where does the outsiders' share of income appear?",
+            "What does Grizzly's own balance sheet leave out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.noncontrolling-interest-in-equity.card-matters.v1",
+          "id": "far-balance-sheet.noncontrolling-interest-in-equity.card-matters.v2",
           "preset": "card-matters",
-          "text": "List it with the liabilities and the group seems more indebted than it is. With $480,000 of real liabilities and $520,000 of total equity, moving $20,000 across raises debt-to-equity from about 0.92 to 1.0, for money that no one can demand.\n\nLeave it inside the parent's equity with no separate line, and the harm falls on the parent's shareholders. Someone working out book value per share would count $20,000 that belongs to other people, and might pay too much for the stock.",
+          "text": "Two groups of owners read the same balance sheet, and each needs to find its own share. Mixing them costs somebody money.\n\nSuppose Kodiak Co. has $800,000 of its own equity and $200,000 of noncontrolling interest. It has 100,000 shares outstanding.\n\n- **Correct book value per share:** $800,000 ÷ 100,000 = $8.00.\n- **With NCI mixed in:** $1,000,000 ÷ 100,000 = $10.00.\n\nAn investor who pays $10.00 because the shares seem to be backed by $10.00 of net assets has paid 25% too much. The extra $2.00 belongs to people who own part of a subsidiary, and Kodiak's shareholders will never receive it.\n\nLenders are misled by the other mistake. With $900,000 of real liabilities, debt-to-equity is $900,000 ÷ $1,000,000 = 0.9. If NCI is listed as a liability, it becomes $1,100,000 ÷ $800,000, or about 1.38. Kodiak could seem to break a limit of 1.0 in its loan agreement, although no one can ask it to pay the $200,000.",
           "followups": [
-            "How do the parent's equity and total equity differ?",
-            "What other items make up equity?",
-            "Does noncontrolling interest change working capital?"
+            "What is included in the parent's own equity?",
+            "How does treasury stock affect total equity?",
+            "Does an equity method investment create NCI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.noncontrolling-interest-in-equity.card-plain": 1,
-        "far-balance-sheet.noncontrolling-interest-in-equity.card-example": 1,
-        "far-balance-sheet.noncontrolling-interest-in-equity.card-matters": 1
+        "far-balance-sheet.noncontrolling-interest-in-equity.card-example": 2,
+        "far-balance-sheet.noncontrolling-interest-in-equity.card-matters": 2,
+        "far-balance-sheet.noncontrolling-interest-in-equity.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "92fda834cce3",
       "answers": [
         {
-          "id": "far-balance-sheet.total-equity-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Equity is the owners' side of the story: what they put in, what the business kept for them, and what has been lost or handed back.\n\nThey put in $250,000 for their shares, and the company kept $150,000 of past profits. Against that, $10,000 of losses haven't been through net income yet, and the company spent $40,000 buying some of its own shares back. That cash went out to former owners, so it shrinks what is left: $350,000.",
+          "id": "far-balance-sheet.total-equity-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Three of the five amounts increase equity, and two reduce it. The signs matter more than the arithmetic.\n\n**Added:**\n\n- **Common stock, $30,000,** and **APIC, $220,000.** Together they are what investors paid for the shares: par value and the amount above it.\n- **Retained earnings, $150,000.** This is all past net income, less all dividends.\n\n**Subtracted:**\n\n- **Accumulated other comprehensive loss, $10,000.** AOCI collects gains and losses that skip net income, such as unrealized changes on AFS debt securities and foreign currency translation. It can have either sign. Here the word **loss** tells you to subtract.\n- **Treasury stock, $40,000.** The company bought back its own shares, and cash went out to the shareholders who sold them. That reduces what is left for the others. It is deducted at cost, and it always reduces equity.\n\n**Why treasury stock is not an asset.** An asset is a right to an economic benefit. A company gains no benefit from holding a claim on itself, and it receives no dividends on these shares.\n\n**What else might appear in a question.** Preferred stock is added at par. Noncontrolling interest is added after the parent's equity. A dividend that was declared but not paid has already been taken out of retained earnings and is a liability.\n\nA quick check is available if the question gives assets and liabilities: the difference must equal your total.",
           "followups": [
-            "Why isn't treasury stock an asset?",
-            "What goes into accumulated other comprehensive income?",
-            "What changes retained earnings from year to year?"
+            "How would noncontrolling interest change this total?",
+            "What if retained earnings were a deficit?",
+            "Where are the numbers of shares disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.total-equity-computation.card-steps.v1",
+          "id": "far-balance-sheet.total-equity-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Add what the owners paid in.** Common stock and APIC: $30,000 + $220,000 = $250,000.\n2. **Add the profits kept.** $250,000 + $150,000 = $400,000.\n3. **Subtract the accumulated other comprehensive loss.** $400,000 - $10,000 = $390,000.\n4. **Subtract treasury stock, at cost.** $390,000 - $40,000 = **$350,000**.\n\nA trial balance shows treasury stock and the AOCI loss as debits, while the other three are credits. Adding all five gives $450,000. The other slip is to treat treasury stock as an investment and leave it out of equity, which gives $390,000.",
+          "text": "1. **Add the paid-in amounts.** $30,000 + $220,000 = $250,000.\n2. **Add retained earnings.** $250,000 + $150,000 = $400,000.\n3. **Read the sign of AOCI.** It is a loss, so subtract it: $400,000 - $10,000 = $390,000.\n4. **Subtract treasury stock.** $390,000 - $40,000 = **$350,000**.\n5. **Check with debits and credits.** The credits are $30,000 + $220,000 + $150,000 = $400,000. The debits are $10,000 + $40,000 = $50,000. Equity is a credit balance of $350,000.\n\nThe most common mistake is to add everything in the list, which gives $450,000. It is $100,000 too high, twice the $50,000 that should have been subtracted.\n\nGetting only one sign wrong gives $370,000 (AOCI added) or $430,000 (treasury stock added). Stopping after step 3, because treasury stock looks like an investment, gives $390,000.",
           "followups": [
-            "What if AOCI were a $10,000 gain?",
-            "What if the company resold the treasury stock?",
-            "How would preferred stock enter the total?"
+            "What if there were also $25,000 of preferred stock?",
+            "What if the treasury stock were sold for $45,000?",
+            "What would total assets be with $500,000 of liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.total-equity-computation.card-matters.v2",
+          "id": "far-balance-sheet.total-equity-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Total equity is the bottom of the debt-to-equity ratio, so overstating it makes the company look safer than it is. With $700,000 of liabilities, the right figure gives a ratio of 2.0. Add the last two items instead of subtracting them, and equity of $450,000 gives about 1.6.\n\nThe treasury stock mistake is worse than arithmetic. A company can't own itself. Showing its own shares as something of value tells creditors that there is $40,000 behind their loans, when that cash has already been paid out.",
+          "text": "Loan agreements often set a limit on debt compared with equity, so one wrong sign can decide whether a company passes.\n\nSuppose Panda Industries has these balances and $370,000 of liabilities. Its bank allows debt-to-equity of no more than 1.0.\n\n- **Correct:** $370,000 ÷ $350,000 = about 1.06. Panda is over the limit.\n- **Treasury stock shown as an asset:** $370,000 ÷ $390,000 = about 0.95. Panda seems to be within it.\n\nThe second balance sheet still balances, because the $40,000 is on the asset side and equity is $40,000 higher. So nothing in the totals gives it away. The bank believes that its loan is protected as agreed, and it learns the truth only if someone asks what the \"investment\" is.\n\nIt would be a poor thing to rely on. If Panda failed, its own shares would be worth nothing at that very moment.\n\nRemaining shareholders should look at the same line. Buying back shares sends cash out of the company. Each share that is left has a larger claim, but on a smaller business.",
           "followups": [
-            "What must be disclosed about shares outstanding?",
-            "Where does noncontrolling interest fit in?",
-            "How can I check equity against total assets?"
+            "What does an AOCI loss tell a reader?",
+            "Why does buying treasury stock reduce equity?",
+            "Which items in equity can have a debit balance?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "far-balance-sheet.total-equity-computation.card-plain": 1,
-        "far-balance-sheet.total-equity-computation.card-steps": 1,
-        "far-balance-sheet.total-equity-computation.card-matters": 2
+        "far-balance-sheet.total-equity-computation.card-steps": 2,
+        "far-balance-sheet.total-equity-computation.card-matters": 3,
+        "far-balance-sheet.total-equity-computation.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "6b07940de22c",
       "answers": [
         {
-          "id": "far-balance-sheet.liquidity-formulas.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both compare what is coming soon with what is owed soon. Working capital answers in dollars: after paying this year's bills, how much would be left? The current ratio answers in proportion: how many times over could the bills be paid?\n\nYou need both. Being $1,000 ahead is comfortable for a lemonade stand and nothing at all for an airline. The dollar figure can't tell you that, but the ratio can. The ratio, in turn, doesn't say how many dollars there are to spend.",
+          "id": "far-balance-sheet.liquidity-formulas.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both formulas use the same two totals. Subtracting them gives dollars, and dividing them gives a proportion.\n\n**Working capital** is what would be left if all current assets turned into cash at the amounts shown and all current debts were paid. A negative figure means that the debts due soon are larger than the resources due soon.\n\n**The current ratio** says how many dollars of current assets stand behind each dollar of current liabilities. At 1.0, the two are equal, and working capital is zero. Above 1.0, working capital is positive, and below it, negative. So the two measures never disagree about the sign.\n\n**Why use both.** Dollars show the size of the cushion, and the ratio lets you compare companies of different sizes.\n\n**What they depend on.** Classification. Moving an item between current and noncurrent changes both, although nothing has happened in the business. Before you compute, check these:\n\n- Is the current portion of long-term debt in current liabilities?\n- Are sinking funds and deferred taxes left out?\n- Is the allowance for credit losses deducted from receivables?\n\n**What they do not show.** They treat all current assets alike. A dollar of slow inventory counts as much as a dollar of cash. They also describe one day, the balance sheet date.\n\nAn easy exam slip is to use **total** assets or **total** liabilities in the ratio. Only the current groups belong in it.",
           "followups": [
-            "What does a current ratio below 1.0 mean?",
             "What does moving debt to current do to both?",
-            "Can working capital be too high?"
+            "Why does the operating cycle matter for these totals?",
+            "How are sinking funds treated in these formulas?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.liquidity-formulas.card-example.v1",
+          "id": "far-balance-sheet.liquidity-formulas.card-example.v2",
           "preset": "card-example",
-          "text": "Two companies each have $100,000 of working capital:\n\n| | Current assets | Current liabilities | Current ratio |\n|---|--:|--:|--:|\n| Cub Co. | $150,000 | $50,000 | **3.0** |\n| Grizzly Inc. | $1,100,000 | $1,000,000 | **1.1** |\n\nCub could lose half of its current assets and still pay everyone. If Grizzly's lost just 10% of their value, $110,000, it would come up $10,000 short. In dollars the cushions match. Measured against the debts they protect, they don't.",
+          "text": "Panda Industries has $360,000 of current assets and $240,000 of current liabilities.\n\n1. **Working capital:** $360,000 - $240,000 = **$120,000**.\n2. **Current ratio:** $360,000 ÷ $240,000 = **1.5**.\n\nThen Panda pays $60,000 of accounts payable in cash. Both totals fall by $60,000, to $300,000 and $180,000.\n\n3. **Working capital:** still $120,000.\n4. **Current ratio:** $300,000 ÷ $180,000 = about 1.67.\n\nThe dollars did not change, but the ratio went up.\n\n**Change one fact.** Panda starts with current assets of only $200,000, and its current liabilities are $240,000 as before. The ratio is about 0.83. It pays the same $60,000, which leaves $140,000 and $180,000. Working capital is -$40,000 before and after. The ratio **falls** to about 0.78. Paying a debt raises the ratio only when it is above 1.0 to begin with.",
           "followups": [
-            "What if Grizzly paid $500,000 of its payables?",
-            "What would the quick ratio add here?",
-            "Which items make up current liabilities?"
+            "What if Panda bought inventory on credit instead?",
+            "What if it collected a receivable in cash?",
+            "What if it paid off long-term debt with cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.liquidity-formulas.card-matters.v1",
+          "id": "far-balance-sheet.liquidity-formulas.card-matters.v2",
           "preset": "card-matters",
-          "text": "These two figures are often written into loan agreements, so a classification mistake can have legal effects. Leave a $100,000 loan payment out of current liabilities, and working capital is $100,000 too high. The company certifies to its bank that it meets the minimum when it doesn't.\n\nThey also warn of trouble earlier than profit does. A company can earn a good income while its cash is locked up in unsold goods. Shrinking working capital shows that before the first missed payroll, while there is still time to act.",
+          "text": "A comfortable ratio can hide a company that is running out of money, so readers have to look at what is inside it.\n\nSuppose Grizzly Inc. has $500,000 of current assets and $250,000 of current liabilities. The ratio is 2.0, and working capital is $250,000. Both look healthy. But $350,000 of the current assets is last season's coats.\n\n- **Cash and receivables** are only $150,000.\n- **Bills due soon** are $250,000.\n- **If the coats sell slowly,** Grizzly is $100,000 short within months.\n\nA supplier who saw only the 2.0 would keep shipping. One who looked at the parts would ask when the coats are going to sell.\n\nThe ratios are still worth having, because they give the first signal. If Grizzly's ratio had been 3.0 a year ago, the fall to 2.0 would tell its managers to act: cut orders, hold a sale, or arrange a loan while the bank is still willing. Profit alone would not have warned them, because unsold goods do not reduce profit until they are sold or written down.",
           "followups": [
-            "What counts as a current asset?",
-            "What happens when a covenant is violated?",
-            "Which transactions leave working capital unchanged?"
+            "Why is inventory listed after receivables?",
+            "How can a classification error change these figures?",
+            "Can a profitable company have negative working capital?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.liquidity-formulas.card-plain": 1,
-        "far-balance-sheet.liquidity-formulas.card-example": 1,
-        "far-balance-sheet.liquidity-formulas.card-matters": 1
+        "far-balance-sheet.liquidity-formulas.card-example": 2,
+        "far-balance-sheet.liquidity-formulas.card-matters": 2,
+        "far-balance-sheet.liquidity-formulas.card-detail": 1
       }
     },
     {
@@ -664,37 +678,37 @@
       "hash": "ef20654803dd",
       "answers": [
         {
-          "id": "far-balance-sheet.reclassified-debt-effect.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nothing was borrowed and nothing was paid. A $100,000 loan simply moved from the \"later\" pile to the \"soon\" pile.\n\nBut the \"soon\" pile is what gets compared with the company's ready resources. Those are still $600,000, and now they have to cover $400,000 instead of $300,000. So the amount left over shrinks by $100,000, and the coverage drops from $2.00 to $1.50 for each dollar due. Total debt hasn't changed. Only the calendar has.",
+          "id": "far-balance-sheet.reclassified-debt-effect.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Moving the loan adds $100,000 to current liabilities and leaves current assets alone. So working capital falls by the full $100,000, and the ratio falls because the same assets now cover more debt.\n\n**What changes:**\n\n| | Before | After |\n|---|--:|--:|\n| Current assets | $600,000 | $600,000 |\n| Current liabilities | $300,000 | $400,000 |\n| Working capital | $300,000 | $200,000 |\n| Current ratio | 2.0 | 1.5 |\n\n**What does not change.** Total liabilities, total assets, equity, income, and cash are the same. Noncurrent liabilities go down by what current liabilities gain, so debt-to-equity is not affected.\n\n**What can cause such a move:**\n\n- The due date comes within a year.\n- A covenant violation makes the loan callable, and the lender does not waive its right for more than a year.\n- The loan is, or will soon be, payable on demand.\n- A plan to refinance falls through before the statements are issued.\n\n**The direction is always the same.** A liability that moves to current lowers both measures, whatever the starting ratio was. This is different from **paying** a current liability, which raises a ratio above 1.0 and lowers one below it.\n\nIn a question that gives an incorrect balance sheet, look for this move first. It is one of the most common errors in the simulations, and the effect on the two measures is often the thing asked for.",
           "followups": [
-            "What makes a loan move to current?",
-            "Does the debt-to-equity ratio change?",
-            "How could the company keep the loan noncurrent?"
+            "When may a loan due soon stay noncurrent?",
+            "What if the loan is then paid in cash?",
+            "What if inventory were moved out of current assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.reclassified-debt-effect.card-steps.v1",
+          "id": "far-balance-sheet.reclassified-debt-effect.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Restate current liabilities.** $300,000 + $100,000 = $400,000. Current assets stay at $600,000.\n2. **Working capital.** $600,000 - $400,000 = **$200,000**, down from $300,000.\n3. **Current ratio.** $600,000 ÷ $400,000 = **1.5**, down from $600,000 ÷ $300,000 = 2.0.\n\nWorking capital falls by exactly the amount moved, but the ratio has to be worked out again from the start: you can't simply take a fixed amount off it. The slip is to lower current assets as well, as if the loan had been *paid*. That gives $500,000 and a ratio of about 1.67.",
+          "text": "1. **Leave current assets alone.** Reclassifying a debt uses no cash: $600,000.\n2. **Add the loan to current liabilities.** $300,000 + $100,000 = $400,000.\n3. **Subtract for working capital.** $600,000 - $400,000 = **$200,000**.\n4. **Divide for the current ratio.** $600,000 ÷ $400,000 = **1.5**.\n5. **Check the direction.** Both figures should be lower than before: $300,000 and 2.0. They are.\n\nThe most common mistake is to treat the move as a payment and take $100,000 off current assets. With current liabilities left at $300,000, that gives working capital of $200,000, which happens to be right, but a ratio of $500,000 ÷ $300,000, or about 1.67.\n\nSubtracting the loan from current liabilities is the other one. It gives $400,000 and a ratio of 3.0, so the company looks safer when it should look weaker.",
           "followups": [
-            "What if the loan were then paid with cash?",
-            "What if only $40,000 of it were current?",
-            "How large a loan would bring the ratio to 1.0?"
+            "How much more debt would bring the ratio to 1.0?",
+            "What if current assets had been $300,000?",
+            "What happens to total liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.reclassified-debt-effect.card-matters.v2",
+          "id": "far-balance-sheet.reclassified-debt-effect.card-matters.v3",
           "preset": "card-matters",
-          "text": "One reclassified loan can set off a chain. Suppose that another bank requires a current ratio of at least 1.75. At 2.0 the company was fine. At 1.5 it is in violation, so that second loan may become payable on demand and move to current as well, which pushes the ratio down again.\n\nThat is why companies resist the move, and why auditors read loan agreements closely. If the loan stays in the wrong place, investors see a comfortable 2.0 and miss a problem that could spread to every lender.",
+          "text": "Managers plan their spending from working capital, so a loan in the wrong group can lead them to promise cash they need for the bank.\n\nSuppose Bear Co. has these figures and has not noticed that its $100,000 loan falls due in nine months. Its rule is to keep at least $150,000 of working capital.\n\n- **What it believes:** $300,000 of working capital, so $150,000 is free to spend.\n- **What is true:** $200,000, so only $50,000 is free.\n\nBear orders a $150,000 machine and pays in cash. True working capital drops to $50,000, a third of the minimum. When the loan comes due, Bear has to ask the bank for more time, with a balance sheet that has just become weaker.\n\nThe bank, for its part, may have lent on the strength of a 2.0 ratio and would now learn that it was 1.5 all along.\n\nFinding the due date early changes the story. Bear could buy a smaller machine, or refinance the loan before the year-end statements are issued. Both are easy at a ratio of 1.5 and hard once cash is short.",
           "followups": [
-            "When does a waiver keep debt noncurrent?",
-            "What if the company refinances before issuing its statements?",
-            "Can a grace period in the loan prevent the move?"
+            "What shows that a company is able to refinance?",
+            "How does a covenant violation move debt to current?",
+            "Does the move affect debt-to-equity?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "far-balance-sheet.reclassified-debt-effect.card-plain": 1,
-        "far-balance-sheet.reclassified-debt-effect.card-steps": 1,
-        "far-balance-sheet.reclassified-debt-effect.card-matters": 2
+        "far-balance-sheet.reclassified-debt-effect.card-steps": 2,
+        "far-balance-sheet.reclassified-debt-effect.card-matters": 3,
+        "far-balance-sheet.reclassified-debt-effect.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "62a6f5255f74",
       "answers": [
         {
-          "id": "far-balance-sheet.right-of-setoff.card-plain.v2",
-          "preset": "card-plain",
-          "text": "You may show one net amount only if the same two parties owe each other known amounts, and you have the right and the plan to net them, enforceable in court. Otherwise show both in full.",
+          "id": "far-balance-sheet.right-of-setoff.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Assets and liabilities are normally shown in full. The four conditions describe the one situation in which a single net amount tells the truth: the two balances will really be settled as one.\n\n1. **Two parties, determinable amounts.** Each owes the other, and both amounts can be determined. A debt to one company cannot be set against a claim on another, even if the two belong to the same group. An amount that is still in dispute does not count.\n2. **The right.** The reporting entity may subtract what it owes from what it is owed. A contract usually gives this right.\n3. **The intent.** It means to do so. A right that will not be used does not describe what is going to happen.\n4. **Enforceable at law.** The right would hold up in court, above all if the other party went bankrupt.\n\n**All four are needed.** Three out of four means gross.\n\n**Bank accounts** are the familiar case. An overdraft at one bank may be set against a balance at the **same** bank, because a legal right of offset exists. It cannot be set against an account at another bank. There, the overdraft is a current liability.\n\n**What netting changes.** Total assets and total liabilities both fall by the smaller amount. Working capital stays the same if both items are current, but the current ratio changes.\n\nEach company makes its own judgment, since intent may differ on the two sides.",
           "followups": [
-            "What if one of the amounts is only an estimate?",
-            "How does this apply to bank overdrafts?",
-            "Why are assets and liabilities normally shown gross?"
+            "Why isn't the right alone enough?",
+            "Is a bank overdraft ever shown as negative cash?",
+            "How does netting raise the current ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.right-of-setoff.card-example.v1",
+          "id": "far-balance-sheet.right-of-setoff.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. owes Kodiak Co. $50,000, and Kodiak owes Koala $35,000. Their contract gives each a legally enforceable right to net the two, and Kodiak intends to. All four conditions are met, so Kodiak may report one receivable of $50,000 - $35,000 = **$15,000**.\n\nKodiak also owes $20,000 to Panda Industries, which has the same owner as Koala. Kodiak can't subtract that. Koala and Panda are separate parties, so the condition about *two parties owing each other* fails, and the $20,000 stays a payable.",
+          "text": "Polar Inc. owes Grizzly Inc. $80,000 for goods. Grizzly owes Polar $55,000 for repairs. Their contract, which a court would enforce, lets either company settle the net amount, and Grizzly plans to do that.\n\n1. **Two parties, known amounts?** Yes, $80,000 and $55,000.\n2. **A right to set off?** Yes, in the contract.\n3. **Intent?** Yes.\n4. **Enforceable?** Yes.\n\nGrizzly may report one receivable of $80,000 - $55,000 = **$25,000**.\n\n**Change one fact.** The $80,000 is not a bill for goods. It is what Grizzly **claims** for a damaged machine, and Polar disputes both the blame and the amount. The amount cannot be determined, so the first condition fails. Grizzly may not use the claim to reduce what it owes, and it reports the full **$55,000** payable. A claim that may come to nothing cannot make a real debt disappear.",
           "followups": [
-            "What if Kodiak planned to pay and collect separately?",
-            "What would Koala report?",
-            "What if the contract gave no right to net?"
+            "What would Polar report in the first case?",
+            "What if Polar paid the $80,000 in advance?",
+            "What if the contract expired before year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.right-of-setoff.card-matters.v1",
+          "id": "far-balance-sheet.right-of-setoff.card-matters.v2",
           "preset": "card-matters",
-          "text": "Netting makes debts vanish from view. A company that owes $900,000 and is owed $1,000,000 would show a tidy $100,000 receivable and no payable. If its customers then fail, the whole $900,000 is still due, and lenders never saw it.\n\nEnforceability is the condition that saves people. When the other party goes bankrupt, a court may let its creditors collect every dollar owed *to* it and pay out cents on what it owes. Without a right that holds up in court, a company that owes $35,000 and is owed $50,000 pays the first in full and may see very little of the second.",
+          "text": "A net figure is only as safe as the right behind it. The test comes when the other party fails.\n\nSuppose Sloth Bear Co. is owed $100,000 by Koala Co. and owes it $70,000. It shows one receivable of $30,000. Koala then goes bankrupt, and its creditors get 10 cents for each dollar.\n\n- **If the right holds up in court:** Sloth Bear sets off $70,000 and has a claim for the other $30,000. It receives $3,000, and its loss is $27,000.\n- **If it does not:** Sloth Bear must pay its $70,000 in full. For its $100,000, it receives $10,000. Its loss is $90,000.\n\nA lender who saw \"receivable, $30,000\" believed that $30,000 was the most Sloth Bear could lose. The real exposure was $100,000, and the $70,000 debt was nowhere on the page.\n\nThat is why a handshake or a long habit of netting is not enough. When the right is not enforceable, showing both amounts gives readers what they need: how much depends on Koala, and how much must be paid whatever happens to it.",
           "followups": [
-            "Does netting change the current ratio?",
-            "May a receivable from one customer offset another's payable?",
-            "What kind of contract gives a right of setoff?"
+            "How can a company show that it intends to net?",
+            "Does netting change working capital?",
+            "What do readers lose when amounts are netted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.right-of-setoff.card-plain": 2,
-        "far-balance-sheet.right-of-setoff.card-example": 1,
-        "far-balance-sheet.right-of-setoff.card-matters": 1
+        "far-balance-sheet.right-of-setoff.card-example": 2,
+        "far-balance-sheet.right-of-setoff.card-matters": 2,
+        "far-balance-sheet.right-of-setoff.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "4e6f5651f281",
       "answers": [
         {
-          "id": "far-balance-sheet.setoff-without-intent.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Bear is allowed to say \"let's call it $35,000\", but it isn't going to. It plans to collect the full $60,000 and to pay the full $25,000, as two separate payments.\n\nThe balance sheet should show what is really going to happen: $60,000 coming in and $25,000 going out. Having the right to net is only one of the conditions. Bear also has to mean to use it. If it changes its mind and decides to settle the difference, it may then show the single amount.",
+          "id": "far-balance-sheet.setoff-without-intent.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Bear meets three of the four conditions and misses the one about intent, so it reports both amounts in full.\n\n**Going through the four:**\n\n- **Two parties with determinable amounts.** Yes. Polar owes $60,000, and Bear owes $25,000.\n- **The right to set off.** Yes. The card says that Bear can.\n- **Enforceable at law.** Assume so. It does not rescue the answer.\n- **Intent to set off.** **No.** Bear plans to settle separately.\n\n**Why intent matters.** A balance sheet should tell readers which payments to expect. Bear will receive $60,000 and pay $25,000. These are two events, perhaps weeks apart. A single $35,000 receivable would describe a settlement that is not going to happen.\n\n**Why gross is the starting point.** Netting is an exception that has to be earned. When any condition is missing, there is no \"partly net\" answer.\n\n**What the choice changes.** Total assets and total liabilities are both $25,000 higher than they would be if netted. Equity is the same. Working capital is the same too, at $35,000 for these two items, but the current ratio is lower.\n\n**If the plan changes.** When Bear decides to settle the net amount, all four conditions are met, and it may report $35,000 from then on.\n\nOn the exam, intent may be hidden in a phrase such as \"expects to collect and pay separately.\" The question describes the contract at length and mentions the plan only once.",
           "followups": [
-            "What are the other three conditions?",
-            "What does Polar show on its own balance sheet?",
-            "What if Bear had the intent but no legal right?"
+            "Must Polar report the same way as Bear?",
+            "What if the right were not legally enforceable?",
+            "Does the same test apply to bank accounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.setoff-without-intent.card-example.v1",
+          "id": "far-balance-sheet.setoff-without-intent.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. owes Grizzly Inc. $30,000, and Grizzly owes Cub $30,000. Their contract lets either one net the balances, but Grizzly's accounting system pays and collects every invoice separately, and Grizzly plans to keep it that way.\n\nGrizzly reports a **$30,000 receivable** and a **$30,000 payable**. It doesn't report zero, even though the amounts cancel exactly. Until the payments are made, Grizzly needs $30,000 of cash to pay Cub, and it is exposed if Cub doesn't pay in return.",
+          "text": "Kodiak Co. is owed $45,000 by Panda Industries for freight and owes Panda $12,000 for packing boxes. A contract gives each company the legally enforceable right to net the two. Kodiak's bank wants to see every customer payment arrive in full in Kodiak's account, so Kodiak collects and pays separately.\n\n1. **Is there a right?** Yes.\n2. **Is there an intent to use it?** No, because of the arrangement with the bank.\n3. **Report gross:** a **$45,000 receivable** and a **$12,000 payable**.\n\n**Change one fact.** Before year-end, the bank drops its requirement, and Kodiak decides to settle with Panda in one payment. Now all four conditions are met, and Kodiak may report a single receivable of $45,000 - $12,000 = **$33,000**. The contract, the amounts, and the parties are the same. Only the plan is different. Kodiak's total assets and total liabilities are each $12,000 lower than in the first version.",
           "followups": [
-            "What would Grizzly report if it intended to net?",
-            "What happens if Cub goes bankrupt first?",
-            "Does Cub have to report the same way?"
+            "What if Kodiak changes its mind after year-end?",
+            "How do the two versions affect the current ratio?",
+            "What would Panda report if it means to pay in full?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.setoff-without-intent.card-matters.v1",
+          "id": "far-balance-sheet.setoff-without-intent.card-matters.v2",
           "preset": "card-matters",
-          "text": "Netting would improve the current ratio without any change in the business. Suppose Bear has $100,000 of current assets and $50,000 of current liabilities, counting these two amounts. The ratio is 2.0. Net them, and it is $75,000 ÷ $25,000 = 3.0.\n\nA lender would be misled about cash as well. Bear is going to pay out $25,000, perhaps weeks before Polar's $60,000 comes in. Showing only a $35,000 receivable hides that payment, and hides the risk on the other $25,000 if Polar runs into trouble.",
+          "text": "A reader who sees one net receivable expects cash to come in and none to go out. If the company really plans two payments, that expectation can be badly wrong.\n\nSuppose Bear has $10,000 in the bank. It has to pay Polar $25,000 on January 10, and Polar will pay its $60,000 on March 1.\n\n- **Shown net:** a $35,000 receivable. A lender sees no payment to Polar at all.\n- **Shown gross:** a $25,000 payable against $10,000 of cash. The lender sees that Bear is $15,000 short in January.\n\nWith the net figure, the bank is surprised by an urgent request for a loan. With the gross figures, it could have asked about January in December.\n\nThe rule on intent also stops companies from choosing the better-looking version. The right to net costs nothing to put into a contract. If it were enough, companies could shrink their reported debts whenever it suited them and go on paying as before. Tying the presentation to the plan means that the balance sheet follows what the company does.",
           "followups": [
-            "Does netting change working capital?",
-            "When may accounts at the same bank be netted?",
-            "How would Bear show that it intends to net?"
+            "What evidence would show an intent to net?",
+            "Which totals change if Bear nets the amounts?",
+            "When may an overdraft be netted against cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.setoff-without-intent.card-plain": 1,
-        "far-balance-sheet.setoff-without-intent.card-example": 1,
-        "far-balance-sheet.setoff-without-intent.card-matters": 1
+        "far-balance-sheet.setoff-without-intent.card-example": 2,
+        "far-balance-sheet.setoff-without-intent.card-matters": 2,
+        "far-balance-sheet.setoff-without-intent.card-detail": 1
       }
     }
   ]

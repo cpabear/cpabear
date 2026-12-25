@@ -6,46 +6,47 @@
       "hash": "4f27f835d743",
       "answers": [
         {
-          "id": "isc-sql-queries.select-query-clauses.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A query is a request to a very literal clerk. \"From the customer cabinet (`FROM`), pull the files of customers in Illinois (`WHERE`), copy out just the name and the credit limit (`SELECT`), and hand them to me with the biggest limit on top (`ORDER BY`).\"\n\nLeave out a part, and the clerk does not ask what you meant. With no `WHERE`, you get every customer. With no `ORDER BY`, you get them in whatever order comes out.\n\nTo read someone else's query, turn it back into a sentence like that one, and see whether it is the request you would have made.",
+          "id": "isc-sql-queries.select-query-clauses.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A query names a table, picks rows from it, picks columns, and sorts what is left. Each clause does one of those jobs, and the database takes each one literally.\n\n- **`FROM`** names the source. If it points to an old copy of the table, everything that follows is out of date.\n- **`WHERE`** is a test applied to each row. Rows for which it is true are kept. If the clause is left out, every row is kept.\n- **`SELECT`** lists the columns to show. `SELECT *` shows all of them. The list decides what you can see about a row, not which rows you receive.\n- **`ORDER BY`** sorts the result, from low to high unless `DESC` is written. Without it, the order is not guaranteed.\n\n**A column can be tested without being shown.** `WHERE State = 'IL'` works even when State is not in the `SELECT` list. So you cannot tell from the output alone how the rows were chosen.\n\n**The written order is not the running order.** `SELECT` comes first on the page, but the database reads the table and filters the rows before it picks the columns.\n\nTo review a query, turn it into one sentence: \"The name and limit of every customer in Illinois, largest limit first.\" Then compare that sentence with what was needed.\n\nOn the exam, a question about missing rows points to `FROM` or `WHERE`, and one about missing fields points to `SELECT`.",
           "followups": [
-            "What does SELECT * return?",
-            "Which of these clauses can lose rows?",
-            "What does DESC do?"
+            "In what order does the database run these clauses?",
+            "What does AS do in a query?",
+            "When are quotes needed around a value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.select-query-clauses.card-example.v1",
+          "id": "isc-sql-queries.select-query-clauses.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s Staff table:\n\n| Name | Dept | Hours |\n|---|---|---:|\n| Ana | Shop | 42 |\n| Sam | Office | 38 |\n| Lena | Shop | 45 |\n\n```sql\nSELECT Name, Hours\nFROM Staff\nWHERE Dept = 'Shop'\nORDER BY Hours DESC;\n```\n\n`WHERE` keeps Ana and Lena, and drops Sam. `SELECT` shows two of the three columns, so Dept is not in the result even though it was used to choose the rows. `DESC` puts the larger number first:\n\n| Name | Hours |\n|---|---:|\n| Lena | 45 |\n| Ana | 42 |",
+          "text": "Grizzly Inc. keeps staff hours in a table:\n\n| Name | Dept | Hours |\n|---|---|---:|\n| Ana | Shop | 42 |\n| Sam | Office | 38 |\n| Lena | Shop | 45 |\n\n```sql\nSELECT Name, Hours\nFROM Staff\nWHERE Dept = 'Shop'\nORDER BY Hours DESC;\n```\n\n1. **`FROM`** reads all three rows.\n2. **`WHERE`** keeps Ana and Lena. Sam is in the office.\n3. **`SELECT`** shows two columns. Dept is not among them, though it chose the rows.\n4. **`ORDER BY ... DESC`** puts the larger number first.\n\nThe result is **Lena, 45**, then **Ana, 42**.\n\n**Change one fact.** Suppose the `WHERE` line were left out. All three people would be listed: Lena 45, Ana 42, and Sam 38. The output shows only names and hours, so a reader who expected the shop alone would have no way to see that Sam does not belong. Adding Dept to the `SELECT` list would make it plain.",
           "followups": [
-            "What changes without the WHERE line?",
-            "Can I sort by a column I do not show?",
-            "What if Dept were empty for someone?"
+            "What would SELECT * return here?",
+            "What if Lena's Dept were NULL?",
+            "How would I total the shop's hours?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.select-query-clauses.card-matters.v2",
+          "id": "isc-sql-queries.select-query-clauses.card-matters.v3",
           "preset": "card-matters",
-          "text": "You may rely on lists others pulled, and these clauses show where they can go wrong. An outdated table in `FROM` gives old data. A narrow `WHERE` drops unpaid invoices and understates an allowance. A `SELECT` without approval dates blocks approval testing. Ask to see the query.",
+          "text": "Many audit procedures begin with a list that someone else pulled. The list shows its rows and hides the decisions behind them. Those decisions are in these four clauses.\n\nSuppose Koala Co.'s auditor asks for unpaid vendor bills at year-end, to test whether payables are complete. The list arrives with 212 bills and a neat total. The query behind it has `FROM Bills_Nov`, a copy made on November 30.\n\nThe auditor tests the 212 bills and finds them all supported. The bills that came in during December, $180,000 of them, were never in the table that was read. Payables and expenses are understated by that amount, and net income is overstated. The bank relies on those figures when it renews Koala's loan.\n\nNobody lied, and nothing on the list looked wrong. The error was a single word after `FROM`.\n\nAn auditor who asks for the query along with the list can read it in a minute: which table, which rows, which columns. That is a better use of time than testing 212 bills from the wrong month.",
           "followups": [
-            "Which clause should a reviewer read first?",
-            "How does a query read two tables?",
-            "What makes a data set relevant and complete?"
+            "How would the auditor check that the list is complete?",
+            "What makes a data set relevant?",
+            "Which clause most often drops rows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.select-query-clauses.card-plain": 1,
-        "isc-sql-queries.select-query-clauses.card-example": 1,
-        "isc-sql-queries.select-query-clauses.card-matters": 2
+        "isc-sql-queries.select-query-clauses.card-example": 2,
+        "isc-sql-queries.select-query-clauses.card-matters": 3,
+        "isc-sql-queries.select-query-clauses.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "d74f1ff5b33b",
       "answers": [
         {
-          "id": "isc-sql-queries.order-by-and-completeness.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Shuffling a deck of cards does not change how many cards are in it. `ORDER BY` only rearranges, so if a row was in the result before, it is still there after.\n\nThat makes it the one clause you can skim when you are asking, \"Is anything missing?\"\n\nWhat catches people is the direction. Unless told otherwise, SQL counts up: smallest number, earliest date, or A first. If you expected the biggest invoices on the first page and got a page of tiny ones, nothing is wrong with the data. Someone just left off **`DESC`**.",
+          "id": "isc-sql-queries.order-by-and-completeness.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Sorting happens after the rows have been chosen. The database has already read the table, filtered it, and picked the columns, and `ORDER BY` only arranges what is left. The same rows are in the result with or without it.\n\n**The default direction.** `ORDER BY Amount` means `ORDER BY Amount ASC`: smallest number, earliest date, or A first. To see the largest first, the query must say `DESC`.\n\n**Sorting by several columns.** `ORDER BY State, Amount DESC` sorts by state from A to Z, and within each state by amount from high to low. `DESC` applies only to the column it follows.\n\n**What it means for a review.** When you ask whether anything is missing, you can pass over this clause and spend your time on `FROM`, `WHERE`, `GROUP BY`, and `HAVING`.\n\n**The one exception.** Some queries keep only the first rows of the result, with a clause such as `LIMIT 10`. The cut comes after the sort, so the sort now decides which rows survive. The rows are still lost to the cut and not to the sort, but the two must be read together.\n\nOn the exam, a choice that says \"the query is incomplete because it is sorted in ascending order\" is wrong, unless the query also keeps only the first rows.",
           "followups": [
-            "How do I sort by two columns?",
-            "When can sorting go along with lost rows?",
-            "How are numbers stored as text sorted?"
+            "How do other databases write LIMIT?",
+            "What order do rows come in without ORDER BY?",
+            "Does DISTINCT remove rows that ORDER BY would keep?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.order-by-and-completeness.card-example.v1",
+          "id": "isc-sql-queries.order-by-and-completeness.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. has bills of 900, 120, and 4500.\n\n```sql\nSELECT Amount\nFROM Bills\nORDER BY Amount;\n```\n\nThe result is 120, 900, 4500. Add `DESC`, and it is 4500, 900, 120. Three bills go in and three come out either way, and both lists total $5,520.\n\nNow suppose a colleague prints only the first two rows. In the first list, that is 120 and 900, so the $4,500 bill is **left out**. The sort did not lose it. Keeping only the top of the list did, and the sort decided which bill that would be.",
+          "text": "Koala Co. has three bills, of 900, 120, and 4500.\n\n1. **`SELECT Amount FROM Bills ORDER BY Amount;`** returns 120, 900, 4500.\n2. **With `DESC` at the end,** it returns 4500, 900, 120.\n3. **Compare the two.** Each has 3 rows, and each adds up to 120 + 900 + 4,500 = **$5,520**. The sort changed the order and nothing else.\n\nA manager who expected the largest bill at the top might think that the first list is wrong. It is complete. It only runs from low to high, because no direction was given.\n\n**Change one fact.** Suppose the query kept only the first two rows, with `LIMIT 2` after the sort. The first version would return 120 and 900, for $1,020, and the $4,500 bill would be gone. The second would return 4500 and 900, for $5,400. Now the direction matters, because it decides which bill is cut. A total that no longer agrees with the $5,520 in the table is the sign that something was dropped.",
           "followups": [
-            "How does a query keep only the first rows?",
-            "Where do missing values appear in a sorted list?",
-            "What if two bills have the same amount?"
+            "What if LIMIT 2 were used with no sort?",
+            "How would I sort by vendor and then amount?",
+            "Which clause would keep only bills over 500?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.order-by-and-completeness.card-matters.v1",
+          "id": "isc-sql-queries.order-by-and-completeness.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reviewers have limited time, and it pays to know where not to spend it. A strange `ORDER BY` may be ugly, but it cannot hide an invoice from you.\n\nThe danger comes when a sort is combined with a cut. \"The 50 largest payments\" depends completely on the direction. Leave off `DESC`, and you receive the 50 **smallest**, a list of coffee and parking. An auditor who tests those has covered almost none of the money, and the file still says that 50 payments were tested.\n\nSo if a list was cut to its first rows, check the sort. Otherwise, move on to `WHERE`.",
+          "text": "A reviewer has limited time, and a clause that cannot lose rows does not deserve much of it. The mistake goes both ways: worrying about a harmless sort, or failing to notice when a sort has become part of a filter.\n\nSuppose an auditor at Honeycomb & Hollow LLP asks Kodiak Co. for \"the 50 largest payments.\" The analyst sorts by amount, forgets `DESC`, and keeps the first 50 rows. What arrives is the 50 *smallest*: parking, coffee, and postage, $600 in all.\n\nThe auditor tests 50 payments and records that all were supported. The workpaper says \"largest payments tested.\" The year's payments came to $8,000,000, and the largest, $400,000 to a company that a director owns, was never opened.\n\nIf that payment was improper, expenses are misstated, and the owners do not learn where their money went.\n\nThe sort by itself would have done no harm. If the whole table had been delivered in the wrong order, the auditor would have scrolled to the end. The harm came from cutting a list that ran the wrong way, and one look at the amounts would have shown it.",
           "followups": [
-            "How can I tell a list was cut short?",
-            "Which clauses deserve the closest reading?",
-            "Why does sorting come last in processing?"
+            "How should the query for the 50 largest be written?",
+            "What check would show how much was covered?",
+            "Is a list of the largest items a full population?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.order-by-and-completeness.card-plain": 1,
-        "isc-sql-queries.order-by-and-completeness.card-example": 1,
-        "isc-sql-queries.order-by-and-completeness.card-matters": 1
+        "isc-sql-queries.order-by-and-completeness.card-example": 2,
+        "isc-sql-queries.order-by-and-completeness.card-matters": 2,
+        "isc-sql-queries.order-by-and-completeness.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "4a1c71092bc6",
       "answers": [
         {
-          "id": "isc-sql-queries.select-distinct.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It is like asking, \"What flavors do you have?\" and not wanting to hear about every single tub. A thousand invoices may hold just four different statuses, and this shows you those four.\n\nIt is worth asking before you filter. You may think that the statuses are Paid and Open, because that is what the manual says. The column may also hold \"paid\", \"Pd\", and \"On hold\". A filter for `'Paid'` will not find \"Pd\".\n\nSo first look at what is **really** in the column, and then write the filter to match.",
+          "id": "isc-sql-queries.select-distinct.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`DISTINCT` removes repeated rows from the output. When only one column is selected, that leaves each value once, however many rows hold it.\n\n**Why it belongs before a filter.** A condition such as `Status = 'Paid'` finds only rows that hold exactly that text. The manual may list three statuses, while the column also holds \"Pd,\" \"On hold,\" and a typing slip. `SELECT DISTINCT Status` shows what is really there, so the filter can be written to fit.\n\n**What it reveals.**\n\n- **Unexpected codes,** such as \"Override,\" which nobody mentioned.\n- **Variations of one value,** such as \"Canceled\" and \"Cancelled.\"\n- **Missing values.** All the rows with no status appear as a single NULL.\n\n**What it does not show.** It gives no counts. To see how many rows hold each value, use `GROUP BY Status` with `COUNT(*)`.\n\n**With two columns,** `DISTINCT` applies to the combination. `SELECT DISTINCT State, Status` returns each pair of values once, so \"IL, Open\" and \"IL, Paid\" are separate rows.\n\n**A caution.** On a list of transactions, `DISTINCT` can remove real ones. Two sales for the same customer and amount look alike if no invoice number is selected.\n\nOn the exam, `DISTINCT` is the tool for learning which values exist. It does not count rows, and it does not change what is stored.",
           "followups": [
-            "Does DISTINCT show missing values?",
-            "How do I count how often each value occurs?",
-            "What does DISTINCT do with two columns?"
+            "What does COUNT(DISTINCT CustomerID) return?",
+            "How would GROUP BY show the same values?",
+            "At which step does DISTINCT run?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.select-distinct.card-example.v1",
+          "id": "isc-sql-queries.select-distinct.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s Orders table has a Region column:\n\n| OrderID | Region |\n|---|---|\n| 1 | West |\n| 2 | East |\n| 3 | Wset |\n| 4 | West |\n\n```sql\nSELECT DISTINCT Region\nFROM Orders;\n```\n\nThe result is three rows: West, East, and Wset. West is listed once, though two orders have it.\n\n\"Wset\" is a typing slip. A report that uses `WHERE Region = 'West'` finds orders 1 and 4 and misses order 3. One quick look at the distinct values shows the problem **before** the report is run, not after the West manager complains.",
+          "text": "Polar Inc.'s Orders table has a Region column:\n\n| OrderID | Region | Amount |\n|---:|---|---:|\n| 1 | West | 400 |\n| 2 | East | 250 |\n| 3 | Wset | 900 |\n| 4 | West | 100 |\n\n1. **`SELECT DISTINCT Region FROM Orders;`** returns three rows: West, East, and Wset. West appears once, though two orders hold it.\n2. **Spot the problem.** \"Wset\" is a typing slip, and no filter for West will match it.\n3. **See what it would have cost.** `WHERE Region = 'West'` finds orders 1 and 4, for $400 + $100 = $500. The true figure for the West is $500 + $900 = **$1,400**.\n\nThe largest order was the one the report would have missed.\n\n**Change one fact.** Suppose order 3 had no region at all. `DISTINCT` would again return three rows: West, East, and NULL. The NULL is easy to take for a blank line at the edge of the screen. It carries the same warning, since a filter for West would skip that order too.",
           "followups": [
-            "How would Polar stop \"Wset\" from being saved?",
-            "What is the sort order of the result?",
-            "Would COUNT(DISTINCT Region) return 3?"
+            "How would I list the orders with odd regions?",
+            "What stops a misspelled region from being saved?",
+            "What would COUNT(DISTINCT Region) return with the NULL?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.select-distinct.card-matters.v1",
+          "id": "isc-sql-queries.select-distinct.card-matters.v2",
           "preset": "card-matters",
-          "text": "A filter that matches nothing does not complain. If the system stores \"Canceled\" and the query asks for \"Cancelled\", the answer is an empty list, and an empty list looks like good news.\n\nAn auditor testing cancelled orders would report that there were none. Refunds paid on cancelled orders would never be examined.\n\nLooking at the distinct values first takes one line. It also brings out codes that nobody mentioned, such as a status of \"Override\" on nine payments. No one would have thought to ask about it, and it may be the **most interesting** thing in the file.",
+          "text": "A filter that matches nothing gives no error. It returns an empty list, and an empty list looks like good news.\n\nSuppose Panda Industries' auditor tests refunds on cancelled orders. The query asks for `Status = 'Cancelled'`, and nothing comes back. The file says, \"No cancelled orders in the year. No further work.\"\n\nThe system spells the word with one L. It holds 340 orders marked \"Canceled,\" with refunds of $96,000. A sales clerk had been cancelling orders after customers paid in full and sending the refunds to a personal card. The test for this was planned, run, and recorded, and it looked at nothing.\n\nPanda has lost part of the $96,000. Customers who received their goods never complain, so nobody outside will raise it either.\n\nOne line, `SELECT DISTINCT Status FROM Orders`, would have shown \"Canceled\" on the screen before the filter was written.\n\nIt might also have shown a value that nobody knew about. A status such as \"Override\" on nine payments can be more interesting than the question the auditor set out to ask.",
           "followups": [
-            "What should I do about an unexpected code?",
-            "Which constraint limits a column's values?",
-            "Can capital letters create extra values?"
+            "What does an empty result return for a SUM?",
+            "What should I do about an unexpected status?",
+            "Which constraint limits the values in a column?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.select-distinct.card-plain": 1,
-        "isc-sql-queries.select-distinct.card-example": 1,
-        "isc-sql-queries.select-distinct.card-matters": 1
+        "isc-sql-queries.select-distinct.card-example": 2,
+        "isc-sql-queries.select-distinct.card-matters": 2,
+        "isc-sql-queries.select-distinct.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "fa76cdd9a3b3",
       "answers": [
         {
-          "id": "isc-sql-queries.query-processing-order.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The database does not run clauses in the order written. It fetches (`FROM`), filters rows (`WHERE`), groups (`GROUP BY`), filters groups (`HAVING`), picks output (`SELECT`), then sorts (`ORDER BY`). So `WHERE` cannot test a total, because no groups exist yet.",
+          "id": "isc-sql-queries.query-processing-order.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each step works on what the step before it left behind. That explains most of the rules about what a clause can and cannot do.\n\n1. **`FROM` and `JOIN`** read the tables and combine them.\n2. **`WHERE`** tests single rows. No groups exist yet, so it cannot test a total.\n3. **`GROUP BY`** gathers the remaining rows into groups.\n4. **`HAVING`** tests the groups. Totals can now be used.\n5. **`SELECT`** works out the output columns, and `DISTINCT` then removes repeated rows.\n6. **`ORDER BY`** sorts the finished result.\n\n**What follows from the order.**\n\n- Totals cover only the rows that `WHERE` kept. A total of open invoices is not a total of all invoices.\n- A name given in `SELECT`, such as `SUM(Amount) AS Total`, does not exist when `WHERE` runs, so `WHERE Total > 100` fails.\n- `ORDER BY Total` works, because sorting comes after `SELECT`.\n- The population is settled by the end of step 4. After that, the query decides only what is shown.\n\n**How to use it.** Take a few rows and walk them through the steps on paper. After each step, write down how many are left.\n\nThe exam trap is to read from the top. The candidate sees `SUM(Amount)` first, adds up every row, and only then notices the filter. Start with `FROM`, and the total will cover the right rows.",
           "followups": [
-            "Why can HAVING use a total when WHERE cannot?",
-            "At which steps can rows be lost?",
-            "Can ORDER BY use a name given in SELECT?"
+            "At which steps can rows disappear?",
+            "Why can't WHERE test SUM(Amount)?",
+            "What does DISTINCT do after SELECT?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.query-processing-order.card-example.v1",
+          "id": "isc-sql-queries.query-processing-order.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. asks which departments worked more than 50 hours in week 1.\n\n| Dept | Week | Hours |\n|---|---:|---:|\n| Shop | 1 | 40 |\n| Shop | 1 | 20 |\n| Shop | 2 | 35 |\n| Office | 1 | 30 |\n\n```sql\nSELECT Dept, SUM(Hours) AS Total\nFROM Timesheets\nWHERE Week = 1\nGROUP BY Dept\nHAVING SUM(Hours) > 50;\n```\n\n1. `FROM` reads four rows.\n2. `WHERE` drops the week 2 row and leaves three.\n3. `GROUP BY` makes two groups: Shop (40 + 20 = 60) and Office (30).\n4. `HAVING` drops Office.\n5. `SELECT` shows **Shop, 60**.",
+          "text": "Kodiak Co. asks which departments worked more than 50 hours in week 1.\n\n| Dept | Week | Hours |\n|---|---:|---:|\n| Shop | 1 | 40 |\n| Shop | 1 | 20 |\n| Shop | 2 | 35 |\n| Office | 1 | 30 |\n\n```sql\nSELECT Dept, SUM(Hours) AS Total\nFROM Timesheets\nWHERE Week = 1\nGROUP BY Dept\nHAVING SUM(Hours) > 50;\n```\n\n1. **`FROM`** reads four rows.\n2. **`WHERE`** drops the week 2 row. Three are left.\n3. **`GROUP BY`** makes two groups: Shop, with 40 + 20 = 60 hours, and Office, with 30.\n4. **`HAVING`** drops Office.\n5. **`SELECT`** shows **Shop, 60**.\n\n**Change one fact.** Suppose the `WHERE` line were missing. All four rows would reach the grouping, and Shop's total would be 40 + 20 + 35 = 95. The result would still be one row for Shop, so it would look much the same. Only the number would be wrong, since it covers two weeks and not one.",
           "followups": [
-            "What would the result be without WHERE?",
-            "What if Hours were missing on one row?",
-            "Where would ORDER BY fit in?"
+            "Where would ORDER BY Total go?",
+            "What if the limit were 60 instead of 50?",
+            "What happens if one row's Hours is NULL?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.query-processing-order.card-matters.v1",
+          "id": "isc-sql-queries.query-processing-order.card-matters.v2",
           "preset": "card-matters",
-          "text": "Read a query from top to bottom, and you judge it by the least important part, the list of columns. Read it in the order it runs, and you follow the population as it shrinks.\n\nIt also explains results that look wrong and are not. A manager sees that a customer who bought $30,000 is missing from a list of customers over $20,000. The filter for open invoices ran first, only $18,000 was still open, and the total was taken **after that**.\n\nSomeone who does not know the order may \"correct\" the customer's balance, or conclude that the system cannot add.",
+          "text": "A person who does not know the running order can read a correct result as an error, or an error as a correct result.\n\nSuppose Bear Co.'s credit manager receives a list titled \"Customers over $20,000.\" Polar Inc. bought $30,000 of goods and is not on it. The manager decides that the system has dropped a customer and has a clerk add $30,000 to the schedule of receivables by hand.\n\nThe query was right. `WHERE Status = 'Open'` ran first and removed a paid invoice of $12,000. Only $18,000 was still open, and the total was taken after that. Polar is under $20,000 and does not belong on the list.\n\nReceivables on the schedule are now too high, and they no longer agree with the ledger. Someone spends a day looking for the difference, or, worse, books an entry to force agreement. Polar gets a call about money it has already paid.\n\nReading the clauses in order would have settled it: which rows, then which groups, then which groups are large enough. The heading should have said \"open invoices\" as well, since the first filter shaped every total on the page.",
           "followups": [
-            "How should a reviewer describe a query's population?",
-            "What if a date filter is placed in HAVING?",
-            "Does the order matter in a query with no groups?"
+            "How would I show open and paid totals together?",
+            "What heading would describe this list correctly?",
+            "Which clause removed Polar from the list?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.query-processing-order.card-plain": 2,
-        "isc-sql-queries.query-processing-order.card-example": 1,
-        "isc-sql-queries.query-processing-order.card-matters": 1
+        "isc-sql-queries.query-processing-order.card-example": 2,
+        "isc-sql-queries.query-processing-order.card-matters": 2,
+        "isc-sql-queries.query-processing-order.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "f0c907292334",
       "answers": [
         {
-          "id": "isc-sql-queries.where-rows-are-lost.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Follow the rows the way you would follow water through pipes. The leaks are all in the first stretch: joining tables, filtering rows, making groups, and filtering groups. By the time the database is choosing columns and sorting, whatever is gone is gone.\n\nSo when the question is \"Is anything missing?\", start there. Does the join drop records without a match? Does the filter forget a status, or skip blanks? Do the groups hide the detail? Does the test on totals remove small customers?\n\nThe list of columns tells you **what you can see** about each row, not which rows you were given.",
+          "id": "isc-sql-queries.where-rows-are-lost.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The first four steps decide which records are in the result. The later ones decide only how those records are shown. So when the question is \"What is missing?\", read the first four.\n\n**How each one loses rows.**\n\n- **`FROM` and `JOIN`.** The wrong table holds the wrong records. An inner join drops every row with no match, such as a payment to a vendor who is not on file.\n- **`WHERE`.** It drops rows that fail a condition, and rows for which the condition is unknown because a value is NULL. A missing status or a date range that stops too early is typical.\n- **`GROUP BY`.** It gathers many rows into one line. The amounts are still in the totals, but the single records can no longer be seen.\n- **`HAVING`.** It drops whole groups, such as every vendor with a small total.\n\n**Losing rows is not always wrong.** A filter exists to leave things out. For each clause, ask whether the objective called for that loss.\n\n**What comes after.** `SELECT` may hide a field you need, and `ORDER BY` only sorts. `DISTINCT` can also remove a row that looks like another one, so read it when the output lists transactions.\n\n**The proof** is a comparison. Agree the record count and the total with the whole table or the general ledger.\n\nOn the exam, a query described as \"incomplete\" is likely to have its fault in a join or in `WHERE`.",
           "followups": [
-            "How does a join lose rows?",
-            "Can DISTINCT hide rows as well?",
-            "What check proves that nothing was lost?"
+            "How does a missing value cause a row to be dropped?",
+            "Which join keeps rows that have no match?",
+            "What does HAVING see that WHERE cannot?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.where-rows-are-lost.card-example.v1",
+          "id": "isc-sql-queries.where-rows-are-lost.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s auditor traces a query on 1,000 vendor payments:\n\n- `JOIN Vendors`: 12 payments go to vendor IDs that are not on file, so an inner join drops them. **988 left.**\n- `WHERE Amount >= 500`: 640 small payments go. **348 left.**\n- `GROUP BY VendorID`: the 348 payments become 90 vendor totals.\n- `HAVING SUM(Amount) > 5000`: 65 vendors go. **25 left.**\n\nThe second and fourth losses were what the auditor asked for. The first was not. Those 12 payments to unknown vendors are perhaps the most important in the file, and nothing in the result says that they existed.",
+          "text": "Bear Co.'s auditor traces a query on 1,000 vendor payments, step by step.\n\n1. **`JOIN Vendors`:** 12 payments went to vendor IDs that are not on file, so an inner join drops them. That leaves 1,000 - 12 = **988**.\n2. **`WHERE Amount >= 500`:** 640 small payments go. That leaves 988 - 640 = **348**.\n3. **`GROUP BY VendorID`:** the 348 payments become 90 vendor totals. No amount is lost, but the single payments can no longer be seen.\n4. **`HAVING SUM(Amount) > 5000`:** 65 vendors go. That leaves 90 - 65 = **25** vendors.\n\nThe auditor had asked for the losses in steps 2 and 4. Nobody had asked for the one in step 1, and those 12 payments may matter most.\n\n**Change one fact.** Suppose the join were a left join from Payments. All 1,000 rows would pass step 1, and the 12 would carry NULLs in the vendor columns. Those of $500 or more would go on to step 3. Even so, they could be dropped at step 4 if their totals were small, so each step needs its own look.",
           "followups": [
-            "Which join would keep the 12 payments?",
-            "How could the auditor have noticed the loss?",
-            "Is losing rows to WHERE always a problem?"
+            "How would I list the 12 payments on their own?",
+            "What count should the auditor compare with 1,000?",
+            "What if some amounts were NULL?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.where-rows-are-lost.card-matters.v2",
+          "id": "isc-sql-queries.where-rows-are-lost.card-matters.v3",
           "preset": "card-matters",
-          "text": "Missing rows are silent: nobody questions a customer who never appears on the list. Unlisted payables understate liabilities, and filtered-out exceptions make a control look better than it is. So read those clauses closely and compare the count and total with the whole table.",
+          "text": "A wrong number may catch someone's eye. A missing record leaves no mark at all, so nobody asks about it unless they have read the clauses that could have dropped it.\n\nSuppose Sloth Bear Co. draws up its year-end payables from a query with `WHERE Status = 'Approved'`. The list of $640,000 goes to the auditor, who checks the bills on it and finds each one correct.\n\nBills still waiting for approval are not on the list. There are 31 of them, for goods that had arrived before year-end, and they come to $85,000. Payables should be $640,000 + $85,000 = $725,000. If the goods have been sold, cost of goods sold is understated and net income is overstated by $85,000, before tax.\n\nA supplier who is owed money and a lender who is reading the balance sheet both see a company in better shape than it is.\n\nTesting more of the bills on the list would never have found this, since every bill on it was right. Reading one line of the query, and asking \"What other statuses are there?\", would have.",
           "followups": [
-            "Which filters lose rows by accident most often?",
-            "How do NULLs cause rows to disappear?",
-            "What should the totals be compared with?"
+            "How do I see every status in the column?",
+            "What independent total would show the $85,000 gap?",
+            "Why does the order of the steps matter here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.where-rows-are-lost.card-plain": 1,
-        "isc-sql-queries.where-rows-are-lost.card-example": 1,
-        "isc-sql-queries.where-rows-are-lost.card-matters": 2
+        "isc-sql-queries.where-rows-are-lost.card-example": 2,
+        "isc-sql-queries.where-rows-are-lost.card-matters": 3,
+        "isc-sql-queries.where-rows-are-lost.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "7b7b64a6f4d8",
       "answers": [
         {
-          "id": "isc-sql-queries.and-before-or.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Someone tells you, \"Bring me cake or pie with cream.\" Does the cake need cream? In everyday speech, it depends on the tone. SQL has no tone, only a rule: `AND` glues its two neighbors together first. So it is \"cake, or (pie with cream)\", and plain cake is fine.\n\nHere `AND` ties the amount test to California alone. Texas was already settled with no strings attached, so a $10 Texas order comes back too.\n\nParentheses replace the tone of voice. They say **which words belong together**, and a careful writer puts them in even when they are not needed.",
+          "id": "isc-sql-queries.and-before-or.card-detail.v1",
+          "preset": "card-detail",
+          "text": "SQL joins the two conditions around `AND` first, as arithmetic multiplies before it adds. So the filter reads:\n\n`State = 'TX' OR (State = 'CA' AND Amount > 5000)`\n\n**What each order goes through.**\n\n- **Texas, any amount:** the first condition is true, so the order is kept. The amount is never a factor.\n- **California, over 5,000:** both parts of the bracket are true, so it is kept.\n- **California, 5,000 or less:** the amount test fails, and it is not in Texas, so it is dropped.\n\n**The repair.** `WHERE (State = 'TX' OR State = 'CA') AND Amount > 5000` settles the state first and then applies the amount to both. `State IN ('TX', 'CA') AND Amount > 5000` says the same with no `OR` at all, which leaves less to go wrong.\n\n**What does not help.** Line breaks and indents are for people. The database ignores them, so a query can be laid out as if the amount covered both states and still not work that way.\n\n**Where `NOT` fits.** It is applied before `AND`, and only to the condition right after it.\n\nOn the exam, when a filter has both `AND` and `OR` and no parentheses, write them in yourself around the `AND`. Then test one row of each kind. The usual wrong choice is the one that describes what the author meant, not what the query says.",
           "followups": [
-            "Where exactly do the parentheses go?",
-            "Would using IN avoid the problem?",
-            "Does line spacing change how SQL reads it?"
+            "How does De Morgan's law affect NOT with OR?",
+            "What if the amount test were written first?",
+            "When does this mistake return too few rows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.and-before-or.card-example.v2",
+          "id": "isc-sql-queries.and-before-or.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. wants IT or HR staff at grade 5 or above. Ana is IT grade 3, Sam HR grade 3, and Lena HR grade 6. Without parentheses, `Dept = 'IT' OR Dept = 'HR' AND Grade >= 5` returns Ana and Lena. With `(Dept = 'IT' OR Dept = 'HR')`, only **Lena** returns.",
+          "text": "Polar Inc. wants people in IT or HR who are at grade 5 or above.\n\n| Name | Dept | Grade |\n|---|---|---:|\n| Ana | IT | 3 |\n| Sam | HR | 3 |\n| Lena | HR | 6 |\n\nThe filter is `Dept = 'IT' OR Dept = 'HR' AND Grade >= 5`.\n\n1. **Put in the parentheses that SQL assumes:** `Dept = 'IT' OR (Dept = 'HR' AND Grade >= 5)`.\n2. **Ana:** in IT, so Ana is kept at grade 3. That was not intended.\n3. **Sam:** in HR at grade 3, so the bracket is false. Sam is dropped.\n4. **Lena:** in HR at grade 6, so Lena is kept.\n\nThe result is Ana and Lena. With `(Dept = 'IT' OR Dept = 'HR') AND Grade >= 5`, it is **Lena** alone.\n\n**Change one fact.** Suppose Ana were at grade 7. Both versions would return Ana and Lena, and the faulty query would pass a test on this data. The mistake shows only when some row in IT fails the grade test. So test a filter with a row that *should* be left out.",
           "followups": [
-            "How would this look written with IN?",
-            "What if the IT test came last?",
-            "How does NOT fit into the order?"
+            "How would I write this filter with IN?",
+            "What if the HR test came before the IT test?",
+            "What would the query return for a NULL grade?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.and-before-or.card-matters.v2",
+          "id": "isc-sql-queries.and-before-or.card-matters.v3",
           "preset": "card-matters",
-          "text": "The result is close enough to right that nobody checks. The Texas orders are real, the California ones are over $5,000, and the list looks sensible.\n\nWhich way it goes wrong depends on the query. Here it returns too much, so an auditor wastes time on trivial Texas orders, or draws a sample in which they crowd out the large ones. In another query, a condition meant for every status attaches to only one, and \"approved orders over the limit\" includes orders **nobody approved**.\n\nSpotting an `AND` and an `OR` in one filter with no parentheses should make you stop and read it again, slowly.",
+          "text": "The output of this mistake is close to right, and that is why it survives. Every row is real, most of them belong, and the count seems reasonable.\n\nSuppose Grizzly Inc.'s auditor wants payments over $25,000 from two plants and writes `Plant = 'A' OR Plant = 'B' AND Amount > 25000`. The result holds 1,900 payments. Nearly all are small ones from plant A, which the amount test never touched.\n\nThe auditor picks 40 at random. With so many small payments in the pool, 38 of the 40 are under $1,000. Plant B's large payments, including one of $310,000 for equipment that was never delivered, are barely represented, and that one is not chosen.\n\nAssets are overstated by $310,000, and a dishonest supplier keeps the money. The workpaper says that payments over $25,000 were sampled.\n\nA look at the smallest amount in the result would have exposed it. If the filter says \"over $25,000\" and the list includes one for $12, the filter does not say what its author thought. Two parentheses would have put it right.",
           "followups": [
-            "How do I test which rows a filter really returns?",
-            "Does this mistake hurt relevance or completeness?",
-            "Can this mistake also drop rows?"
+            "How do I check the smallest amount in a result?",
+            "Does this error harm relevance or completeness?",
+            "Would sorting the result have revealed the problem?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "isc-sql-queries.and-before-or.card-plain": 1,
-        "isc-sql-queries.and-before-or.card-example": 2,
-        "isc-sql-queries.and-before-or.card-matters": 2
+        "isc-sql-queries.and-before-or.card-example": 3,
+        "isc-sql-queries.and-before-or.card-matters": 3,
+        "isc-sql-queries.and-before-or.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "7a21d36a2e4d",
       "answers": [
         {
-          "id": "isc-sql-queries.excluding-several-values.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A bouncer is told, \"Let someone in if they are not Tom, or if they are not Jerry.\" Tom walks up. Is he not Jerry? True, so he goes in. Jerry walks up. Is he not Tom? True, so he goes in too. Nobody can ever be both, so nobody is kept out.\n\nThe person giving the orders meant \"not Tom **and** not Jerry\". In speech we often say \"or\" when we mean this, and people understand. SQL takes the word literally.\n\n`NOT IN` is the easiest way out: one list of who stays outside, with no \"and\" or \"or\" to get wrong.",
+          "id": "isc-sql-queries.excluding-several-values.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each test removes one status, but `OR` lets a row back in if it passes either test. No invoice can be paid and void at once, so none can fail both.\n\n**Take each status in turn.**\n\n- **Paid:** the first test is false. The second, \"not void,\" is true. The row is kept.\n- **Void:** the first test, \"not paid,\" is true. The row is kept.\n- **Open:** both tests are true. The row is kept.\n\n**Why it sounds right.** In English, \"leave out the ones that are paid or void\" uses \"or.\" Turned into tests for what to *keep*, it becomes \"not paid **and** not void.\" The general rule, De Morgan's law, is that `NOT (A OR B)` equals `NOT A AND NOT B`.\n\n**Three correct versions.**\n\n- `Status <> 'Paid' AND Status <> 'Void'`\n- `NOT (Status = 'Paid' OR Status = 'Void')`\n- `Status NOT IN ('Paid', 'Void')`\n\nThe parentheses in the second matter. Without them, `NOT` applies only to the first condition.\n\n**With a missing status,** none of these returns the row. NULL is not known to differ from 'Paid', so the result is unknown. That is why the question says that there are no NULLs.\n\nOn the exam, a string of `<>` tests joined by `OR` is almost always a mistake, and \"every row that has a value\" is the answer to look for. A quick check is to try one row of each status.",
           "followups": [
-            "How do missing statuses behave here?",
-            "What does De Morgan's law say?",
-            "When is OR the right word with not-equal tests?"
+            "How do I include rows with no status too?",
+            "What does NOT apply to without parentheses?",
+            "When does AND run compared with OR?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.excluding-several-values.card-example.v1",
+          "id": "isc-sql-queries.excluding-several-values.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. wants orders from outside the East and West regions.\n\n| OrderID | Region |\n|---|---|\n| 1 | East |\n| 2 | North |\n| 3 | West |\n\n```sql\nSELECT OrderID FROM Orders\nWHERE Region <> 'East'\n  OR Region <> 'West';\n```\n\n- Order 1: not West, so it passes.\n- Order 2: passes both.\n- Order 3: not East, so it passes.\n\nAll **three** come back, and the filter did nothing. With `AND`, order 1 fails the first test, order 3 fails the second, and only order 2 is returned. `Region NOT IN ('East', 'West')` gives the same answer.",
+          "text": "Polar Inc. wants orders from outside the East and West regions.\n\n| OrderID | Region |\n|---:|---|\n| 1 | East |\n| 2 | North |\n| 3 | West |\n\nThe filter is `Region <> 'East' OR Region <> 'West'`.\n\n1. **Order 1:** it is East, so the first test fails. It is not West, so the second passes. It is kept.\n2. **Order 2:** it passes both. It is kept.\n3. **Order 3:** it is not East, so the first test passes. It is kept.\n\nAll three come back, and the filter did nothing. With `AND`, order 1 fails the first test and order 3 fails the second, so only **order 2** is returned.\n\n**Change one fact.** Suppose a fourth order had no region. With `OR`, both tests are unknown for it, so it would be the only order left out. The filter would keep the two regions that Polar wanted gone. With `AND`, it would be left out as well. To see it, Polar would add `OR Region IS NULL` after the two tests, with parentheses around them.",
           "followups": [
-            "What if an order had no region?",
-            "What would NOT (Region = 'East' OR Region = 'West') return?",
-            "How would I notice that a filter did nothing?"
+            "How would NOT IN treat the order with no region?",
+            "What would Region NOT IN ('East', 'West') return here?",
+            "How do I write the parentheses in that last version?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.excluding-several-values.card-matters.v1",
+          "id": "isc-sql-queries.excluding-several-values.card-matters.v2",
           "preset": "card-matters",
-          "text": "The query was meant to list what customers still owe. Instead, it lists every invoice, paid and void ones included. If someone adds up the result as receivables, the total is **far too high**, and staff start sending reminders to customers who paid months ago.\n\nThere is a simple giveaway. The filter returned exactly as many rows as the table holds. A filter that removes nothing is either pointless or broken.\n\nIt is also a slip that a tired, competent person makes, because the English sentence sounds right. That is reason enough to compare the row count before and after.",
+          "text": "A filter that removes nothing looks like a filter that works. The query runs, the rows are real, and the heading says what the author intended.\n\nSuppose Kodiak Co. builds its list of unpaid invoices this way. The table holds 2,000 invoices for $5,000,000. Of those, 1,700 are paid and 60 are void. The list should show 240 invoices for $620,000. It shows all 2,000.\n\nIf the total goes into the accounts as receivables, assets are overstated by $5,000,000 - $620,000 = $4,380,000. An error of that size will probably be caught. The next one may not be. The collections team uses the same list and sends reminders to customers who paid months ago. Some are annoyed, and one takes its business elsewhere.\n\nThe auditor who draws a sample from the list to confirm balances will pick mostly invoices with nothing owed, and learn little about the 240 that matter.\n\nOne comparison gives it away. The query returned 2,000 rows, and the table holds 2,000. A filter that was supposed to remove 1,760 of them removed none.",
           "followups": [
-            "What total should open receivables agree with?",
-            "How do I count the rows a filter removed?",
-            "Does NOT IN have a problem with NULLs?"
+            "What should the $620,000 agree with?",
+            "How do I count the rows for each status?",
+            "Could the same slip happen with three values?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.excluding-several-values.card-plain": 1,
-        "isc-sql-queries.excluding-several-values.card-example": 1,
-        "isc-sql-queries.excluding-several-values.card-matters": 1
+        "isc-sql-queries.excluding-several-values.card-example": 2,
+        "isc-sql-queries.excluding-several-values.card-matters": 2,
+        "isc-sql-queries.excluding-several-values.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "1e89ba4693e3",
       "answers": [
         {
-          "id": "isc-sql-queries.between-endpoints.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If a shop says that it is open from Monday to Friday, you can go on Monday, and you can go on Friday. `BETWEEN` talks the same way: both ends count.\n\nPeople sometimes hear \"between\" as \"strictly inside\", as in \"between the two houses\". SQL never means that. If you want the inside only, write it out: more than 500 and less than 900.\n\nSo the only values that need any thought are the two on the edge. 500 is in, and 900 is in. One step beyond either, and you are out.",
+          "id": "isc-sql-queries.between-endpoints.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`BETWEEN 500 AND 900` is short for `Amount >= 500 AND Amount <= 900`. Both comparisons have an equals sign, so a value that sits exactly on either end passes.\n\n**The five values.** 499 is below the lower end, and 901 is above the upper one. 500 and 900 equal an endpoint and are kept. 750 is inside.\n\n**When an end should be left out,** `BETWEEN` cannot do it. Write the two comparisons yourself: `Amount > 500 AND Amount <= 900` leaves out 500 and keeps 900.\n\n**The order of the two numbers matters.** The smaller comes first. `BETWEEN 900 AND 500` asks for values that are at least 900 and at most 500. No number is both, so nothing is returned, and there is no error.\n\n**With a NULL,** both comparisons are unknown, so the row is dropped.\n\n**With dates,** the same rule applies: both dates are included. If the column also stores a time, the upper date means the first instant of that day, so most of the last day is lost. That case needs its own form of the filter.\n\nThe word in ordinary speech causes the usual mistake. A policy may say \"purchases between $500 and $900\" and mean the edges to be in, or out, or not have thought about it. Settle that first.\n\nOn the exam, look at the choices for a value that equals an endpoint. That is the one being tested.",
           "followups": [
-            "How do I leave out the upper endpoint?",
-            "Does BETWEEN work on dates and text?",
-            "What if the two numbers are reversed?"
+            "What is the safe filter for dates with times?",
+            "How do I write a range that excludes both ends?",
+            "How does NOT BETWEEN treat the endpoints?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.between-endpoints.card-example.v1",
+          "id": "isc-sql-queries.between-endpoints.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. splits its expense claims into two lists: `Amount BETWEEN 0 AND 100` for a quick look, and `Amount BETWEEN 100 AND 500` for a full review. There are three claims: $40, $100, and $350.\n\n- The first list has $40 and $100, or $140.\n- The second list has $100 and $350, or $450.\n\nTogether they show $590, but the claims total $40 + $100 + $350 = $490. The $100 claim sits on the shared edge, so it is in **both** lists.\n\nWriting the second list as `Amount > 100 AND Amount <= 500` puts each claim in one list only.",
+          "text": "Bear Co. sorts expense claims into two lists. Claims `BETWEEN 0 AND 100` get a quick look, and claims `BETWEEN 100 AND 500` get a full review. There are three claims: $40, $100, and $350.\n\n1. **First list:** $40 and $100, for $140.\n2. **Second list:** $100 and $350, for $450.\n3. **Add them:** $140 + $450 = $590.\n4. **Compare with the source:** $40 + $100 + $350 = $490. The lists are **$100 too high**, because the claim on the shared edge is in both.\n\nWriting the second list as `Amount > 100 AND Amount <= 500` puts it in the first list only.\n\n**Change one fact.** Suppose Bear had tried to fix this by starting the second list at 101: `BETWEEN 101 AND 500`. A claim of $100.50 would then be in neither list, and nobody would review it. Amounts have cents, so a gap of one dollar is a real gap. Using `> 100` leaves neither an overlap nor a gap.",
           "followups": [
-            "Could CASE have avoided the double count?",
-            "What if a claim were $100.50?",
-            "Which list should hold the $100 claim?"
+            "Could CASE put each claim in one list?",
+            "What would happen to a claim of $500.25?",
+            "How should claims with no amount be handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.between-endpoints.card-matters.v1",
+          "id": "isc-sql-queries.between-endpoints.card-matters.v2",
           "preset": "card-matters",
-          "text": "Limits in a business usually sit on round numbers, and people crowd up against them. If purchases up to $5,000 need one signature, there will be a cluster at exactly $5,000. Whether that edge is in or out of a test may decide whether **the most telling items** are looked at.\n\nTwo reports that share an endpoint cause a different problem: items on the edge are counted twice, and the totals no longer add up to the ledger.\n\nBefore using a range, say aloud what should happen at each end. Then check that the query does it.",
+          "text": "Limits in a business sit on round numbers, and people know where they are. So the values exactly at the edge are often the ones chosen on purpose.\n\nSuppose Panda Industries requires a second signature for purchases over $5,000. A buyer who wants to avoid it places orders for exactly $5,000. The internal auditor looks for orders just under the limit and writes `Amount > 4500 AND Amount < 5000`, thinking that this means \"between.\" It finds a handful of ordinary purchases.\n\nThere are 14 orders for exactly $5,000, all to a company run by the buyer's cousin. Together they come to 14 × $5,000 = $70,000. None is in the result. Panda has paid too much for goods it may not have needed, and the report says that no splitting was found.\n\n`BETWEEN 4500 AND 5000` would have returned all 14, one below the other.\n\nThe same care applies in reverse when two ranges meet. An item on a shared edge can be counted twice, and the two totals no longer add up to the ledger. Say what should happen at each end before writing the filter.",
           "followups": [
-            "How does a missing amount behave in BETWEEN?",
-            "Why are period-end dates a special case?",
-            "How should adjoining ranges be written?"
+            "How would I total the orders by vendor?",
+            "Which filter should be used for period-end dates?",
+            "How do I count orders at exactly $5,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.between-endpoints.card-plain": 1,
-        "isc-sql-queries.between-endpoints.card-example": 1,
-        "isc-sql-queries.between-endpoints.card-matters": 1
+        "isc-sql-queries.between-endpoints.card-example": 2,
+        "isc-sql-queries.between-endpoints.card-matters": 2,
+        "isc-sql-queries.between-endpoints.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "ab0830ffdc64",
       "answers": [
         {
-          "id": "isc-sql-queries.between-with-times.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A date with no time means midnight at the **start** of that day. So the filter stops just as December 31 begins, and payments made during that day are left out. The safe way is to take everything before the first moment of January.",
+          "id": "isc-sql-queries.between-with-times.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`BETWEEN` includes its upper end, but here the upper end is a moment and not a day. When a column holds times, `'2026-12-31'` is read as December 31 at 00:00:00. Anything later that day is past the end of the range.\n\n**What is kept and what is lost.**\n\n- A payment on December 30 at 11 p.m. is earlier than that moment, so it is kept.\n- A payment on December 31 at 9 a.m. is later, so it is lost.\n- A payment stamped exactly at midnight as December 31 began would be kept.\n\n**Why the safe form works.** `PaidOn >= '2026-12-01'` starts at the first instant of the month. `PaidOn < '2027-01-01'` takes everything before the first instant of January, including the last second of December. It gives the right answer whether the column stores times or dates only.\n\n**Two repairs that are weaker.**\n\n- `BETWEEN '2026-12-01' AND '2027-01-01'` lets in a payment stamped at the first instant of January 1. If the column holds dates only, it lets in *every* payment of that day.\n- An upper end of 23:59:59 can miss a payment recorded in the last fraction of a second.\n\n**If only dates are stored,** the original filter is correct.\n\nOn the exam, look for a time in the sample data or a sentence saying that the system records one. Without that, `BETWEEN` on dates is fine.",
           "followups": [
-            "Is BETWEEN safe if only dates are stored?",
-            "How can I tell whether a field stores times?",
-            "Why not use 23:59:59 as the end?"
+            "How would I list only the December 31 payments?",
+            "Does the start of the range have the same problem?",
+            "What does BETWEEN do when the column has dates only?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.between-with-times.card-example.v1",
+          "id": "isc-sql-queries.between-with-times.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. wants its June shipments:\n\n| ShipmentID | ShippedOn |\n|---|---|\n| 1 | 2026-06-01 09:15 |\n| 2 | 2026-06-30 16:20 |\n| 3 | 2026-07-01 08:05 |\n\n`BETWEEN '2026-06-01' AND '2026-06-30'` returns only shipment 1. Shipment 2 left at 4:20 in the afternoon, after the instant at which June 30 began.\n\n```sql\nSELECT ShipmentID FROM Shipments\nWHERE ShippedOn >= '2026-06-01'\n  AND ShippedOn < '2026-07-01';\n```\n\nThis returns shipments **1 and 2**. Shipment 3 is out, as it should be.",
+          "text": "Grizzly Inc. wants its June shipments.\n\n| ShipmentID | ShippedOn | Amount |\n|---:|---|---:|\n| 1 | 2026-06-01 09:15 | 2000 |\n| 2 | 2026-06-30 16:20 | 7500 |\n| 3 | 2026-07-01 08:05 | 1000 |\n\n1. **`BETWEEN '2026-06-01' AND '2026-06-30'`** returns shipment 1 only, for $2,000. Shipment 2 left at 4:20 p.m., which is after the instant at which June 30 began.\n2. **`ShippedOn >= '2026-06-01' AND ShippedOn < '2026-07-01'`** returns shipments 1 and 2, for $2,000 + $7,500 = **$9,500**.\n3. **Shipment 3** is out in both cases, as it should be.\n\n**Change one fact.** Suppose the system stored only the date, with no time. Shipment 2 would be `2026-06-30`, which equals the upper end, and `BETWEEN` includes it. Both filters would return $9,500. So a query that has worked for years can start to lose the last day when a new system begins to record times. The second filter does not depend on how the column is stored.",
           "followups": [
-            "What about a shipment at exactly midnight on July 1?",
-            "How would the BETWEEN version affect revenue?",
-            "Could the end date simply be July 1 in BETWEEN?"
+            "What if a shipment left at midnight on July 1?",
+            "How can I tell whether a column stores times?",
+            "What would the filter for July look like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.between-with-times.card-matters.v2",
+          "id": "isc-sql-queries.between-with-times.card-matters.v3",
           "preset": "card-matters",
-          "text": "The last day of a period is when late sales are rushed in, or January sales are slipped into December. A cutoff test that misses December 31 misses the day it was built for. It also leaves December payments lower than the bank statement, so check the end of the date range first.",
+          "text": "The lost day is the last one of the period, when the most important transactions are recorded. Late sales are pushed through to meet a target, and next year's sales are slipped into this one.\n\nSuppose Koala Co.'s auditor tests cutoff with a query for December sales. The system stamps every invoice with a time, and the filter uses `BETWEEN` with December 31 as its end. It returns 820 invoices, and all of them belong to December.\n\nOn December 31, between 2 p.m. and 9 p.m., the sales manager entered 15 invoices for goods that were shipped in January. They total $260,000. The query left them all out. The cutoff test covered 30 days without a problem and missed the one day it was designed for.\n\nRevenue and receivables are overstated by $260,000. The manager's bonus depends on that figure, and so does the price that investors pay for the shares.\n\nThe total of the query would have been lower than December revenue in the general ledger, by the whole of the last day. Comparing the two takes one minute, and so does reading the end of the date range.",
           "followups": [
-            "What other periods does this affect?",
-            "How would I list what the filter missed?",
-            "Which date field should a cutoff test use?"
+            "Which date should a cutoff test use?",
+            "What other period-end filters have this problem?",
+            "How do I agree the result to the ledger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.between-with-times.card-plain": 2,
-        "isc-sql-queries.between-with-times.card-example": 1,
-        "isc-sql-queries.between-with-times.card-matters": 2
+        "isc-sql-queries.between-with-times.card-example": 2,
+        "isc-sql-queries.between-with-times.card-matters": 3,
+        "isc-sql-queries.between-with-times.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "1006c994726d",
       "answers": [
         {
-          "id": "isc-sql-queries.like-wildcards.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In a crossword, an empty square stands for exactly one letter. That is the underscore: `_` leaves one square, and something must go in it.\n\nThe percent sign is an elastic band. It stretches over any number of characters, or none at all.\n\nSo `'Bear%'` finds anything that starts with Bear, however long, including plain \"Bear\". `'Bear_'` finds Bear with one more character after it, such as \"Bears\", and nothing else. When you read a pattern, count the underscores, because each one **demands** a character, while the percent sign demands nothing.",
+          "id": "isc-sql-queries.like-wildcards.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`LIKE` compares text with a pattern. Ordinary characters must match exactly, and the two wildcards say where anything is allowed and how much of it.\n\n**`%` allows any length.** Its position decides what the pattern means.\n\n- `'Bear%'`: begins with Bear. Plain \"Bear\" matches too, because `%` may stand for nothing.\n- `'%Bear'`: ends with Bear.\n- `'%Bear%'`: contains Bear anywhere.\n\n**`_` holds one place.** Each underscore must be filled by one character, no more and no less. `'Bear_'` matches \"Bears\" and not \"Bear\" or \"Bearing.\" Two underscores need two characters.\n\n**They can be combined.** `'_e%'` means one character of any kind, then an e, then anything. \"Den Builders\" fits, and \"Oak Tools\" does not.\n\n**Without a wildcard,** `LIKE 'Bear'` finds only \"Bear,\" much as an equals sign would.\n\n**Two things to check.** Whether capitals matter depends on the database's settings, so a careful query does not assume it. And a NULL never matches any pattern, not even `'%'`.\n\n**A pattern relies on a convention.** `LIKE '4%'` finds revenue accounts only if every revenue account, and no other, begins with 4.\n\nOn the exam, count the characters. If the pattern has underscores and no percent sign, the text must be exactly as long as the pattern. That rule alone removes most wrong choices.",
           "followups": [
-            "How do I find text anywhere in a name?",
-            "Does LIKE care about capital letters?",
-            "What happens to missing values?"
+            "What would the pattern '_e%' match?",
+            "How do I find names that end in \"Inc.\"?",
+            "How do I make a pattern ignore capitals?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.like-wildcards.card-example.v1",
+          "id": "isc-sql-queries.like-wildcards.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries has four item codes: T, T1, T12, and XT1.\n\n| Pattern | Matches |\n|---|---|\n| `'T%'` | T, T1, T12 |\n| `'T_'` | T1 |\n| `'T__'` | T12 |\n| `'%T1'` | T1, XT1 |\n\nThe first pattern takes plain T, because `%` may stand for nothing. The second does not, because `_` must be filled. XT1 fails the first three patterns, since they all insist that the code **begin** with T.\n\nA request for \"all T items\" needs `'T%'`. Someone who writes `'T_'` gets one item out of three.",
+          "text": "Panda Industries has four item codes: T, T1, T12, and XT1.\n\n| Pattern | Meaning | Matches |\n|---|---|---|\n| `'T%'` | Begins with T | T, T1, T12 |\n| `'T_'` | T and one more | T1 |\n| `'T__'` | T and two more | T12 |\n| `'%T1'` | Ends with T1 | T1, XT1 |\n\n1. **Plain T** passes the first pattern, since `%` may stand for nothing. It fails the second, since `_` must be filled.\n2. **T12** fails the second pattern because it is one character too long.\n3. **XT1** fails the first three, which all insist on a T at the start.\n\nA request for \"all T items\" needs `'T%'`. Someone who writes `'T_'` gets one item out of three.\n\n**Change one fact.** Suppose a fifth item is saved with a space in front, as \" T9.\" The pattern `'T%'` would miss it, because the first character is now a space. Nothing on the screen would show why. `'%T9'` would find it, and so would removing the space before the comparison.",
           "followups": [
-            "What would the pattern '%1%' match?",
-            "How would I match exactly four characters?",
-            "What would the pattern 'T%1' match?"
+            "What would the pattern '%1%' match here?",
+            "Which function removes a leading space?",
+            "What would the pattern 'T%2' match?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.like-wildcards.card-matters.v1",
+          "id": "isc-sql-queries.like-wildcards.card-matters.v2",
           "preset": "card-matters",
-          "text": "A pattern defines a population, and a small slip in it changes who is included. Suppose expense accounts begin with 6 and have four digits, and a query uses `'6__'`. That finds three-character codes only, so it returns nothing, or just a few old ones. An analyst may report that travel spending was close to zero.\n\nToo loose is just as bad. `'%ALDER%'` finds ALDER FREIGHT, and BALDER TOOLS as well.\n\nPatterns also depend on people following the **naming rules**. One account set up as \"X-6100\" is invisible to every pattern that starts with 6, along with whatever was charged to it.",
+          "text": "A pattern draws the boundary of a population, and one wrong symbol moves it. The query still runs, and the result still looks like a list of accounts.\n\nSuppose Sloth Bear Co. numbers its travel accounts 6410, 6420, and so on, and an auditor wants everything in that group. The query uses `LIKE '64_'`. That matches codes of three characters. Only an old account, 640, qualifies, with a balance of $1,200.\n\nThe auditor concludes that travel spending is trivial and plans no work on it. The real figure is $430,000, and it includes family holidays charged by a director. The owners have paid for them, and the expense is not a business cost at all. Nobody looks, because the workpaper says $1,200.\n\nA pattern that is too loose does harm of another kind. `'%ALDER%'` finds \"ALDER FREIGHT\" and \"BALDER TOOLS\" as well, and hours go into vendors who have nothing to do with the question.\n\nCompare what the pattern returned with the chart of accounts, or run `SELECT DISTINCT` on the code column first. Either shows in seconds that travel codes have four digits.",
           "followups": [
-            "How do I test a pattern before relying on it?",
-            "What is safer than a pattern for account groups?",
-            "How would I match every code ending in 1?"
+            "Which pattern would match 6410 and 6420?",
+            "What should the travel total agree with?",
+            "What if one travel account breaks the numbering rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.like-wildcards.card-plain": 1,
-        "isc-sql-queries.like-wildcards.card-example": 1,
-        "isc-sql-queries.like-wildcards.card-matters": 1
+        "isc-sql-queries.like-wildcards.card-example": 2,
+        "isc-sql-queries.like-wildcards.card-matters": 2,
+        "isc-sql-queries.like-wildcards.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "457da0fbea9e",
       "answers": [
         {
-          "id": "isc-sql-queries.like-pattern-scenario.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Draw the pattern as three boxes: a 5, a blank, and a 0. A code fits only if it fills those boxes exactly, with nothing left over.\n\n500, 510, and 5B0 each have three characters, with a 5 in front and a 0 at the end. The middle box takes anything, letters included, and that is why 5B0 gets in.\n\n5000 has four characters, so one hangs over the edge. 505 has the right length but the wrong ending. The pattern checks the **shape** of the code and knows nothing about its value. 5000 is not \"too big\" but too long.",
+          "id": "isc-sql-queries.like-pattern-scenario.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The pattern `'5_0'` has three positions: a 5, one character of any kind, and a 0. A code must fill all three and have nothing left over.\n\n| Code | Length | First | Last | Match? |\n|---|---:|---|---|---|\n| 500 | 3 | 5 | 0 | Yes |\n| 510 | 3 | 5 | 0 | Yes |\n| 5B0 | 3 | 5 | 0 | Yes |\n| 5000 | 4 | 5 | 0 | No, too long |\n| 505 | 3 | 5 | 5 | No, wrong end |\n\n**The middle can be a letter.** `_` means any character, not any digit. That is why 5B0 gets in, though it is probably not a valid account.\n\n**The database sees text.** It does not read 5000 as five thousand. The number is not \"out of range.\" It simply has one character too many.\n\n**How to widen the pattern.** `'5%0'` lets any number of characters stand in the middle, so 5000 would match, and so would 50. `'5__'` takes every three-character code that begins with 5, including 505.\n\n**If you want a range of numbers,** a pattern is the wrong tool. For accounts 500 to 599 stored as numbers, `BETWEEN 500 AND 599` says it directly.\n\nOn the exam, check the length first, then the fixed characters. Length removes 5000, and the last character removes 505. What remains matches, however odd the middle looks.",
           "followups": [
-            "What pattern would also match 5000?",
-            "How would I allow only digits in the middle?",
-            "Would 50 match this pattern?"
+            "Would the code 50 match '5_0'?",
+            "What does '5%' return from this list?",
+            "How do I list the codes that a pattern missed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.like-pattern-scenario.card-example.v1",
+          "id": "isc-sql-queries.like-pattern-scenario.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. searches its asset codes with a pattern that uses both wildcards:\n\n```sql\nSELECT Code FROM Assets\nWHERE Code LIKE 'A_%';\n```\n\n| Code | In the result? |\n|---|---|\n| A | No: nothing for `_` to match |\n| A7 | Yes: 7 fills `_`, and `%` matches nothing |\n| A723 | Yes: 7 fills `_`, and `%` takes 23 |\n| BA7 | No: it starts with B |\n\nIn words, the pattern says \"A, followed by **at least one** more character\". Taking a pattern one symbol at a time, from the left, is the surest way to read it.",
+          "text": "Koala Co. searches its asset codes with a pattern that uses both wildcards: `LIKE 'A_%'`. The codes are A, A7, A723, and BA7.\n\n1. **Read the pattern from the left:** an A, then exactly one character, then anything or nothing. In words, \"A followed by at least one more character.\"\n2. **A:** nothing is there to fill `_`. No match.\n3. **A7:** the 7 fills `_`, and `%` stands for nothing. Match.\n4. **A723:** the 7 fills `_`, and `%` takes 23. Match.\n5. **BA7:** the first character is B. No match.\n\nThe result is **A7 and A723**.\n\n**Change one fact.** Suppose the pattern were `'A%_'`, with the wildcards the other way around. It still needs an A and at least one more character, so it returns the same two codes. If the pattern were only `'A%'`, plain A would match as well, because nothing has to follow it. The underscore is what demands the extra character, wherever it stands.",
           "followups": [
-            "What would 'A__' return from this list?",
-            "How is 'A%' different from 'A_%'?",
-            "Could a missing code ever match?"
+            "What would 'A__' return from these codes?",
+            "Which pattern would find BA7 as well?",
+            "Could a NULL code match any pattern?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.like-pattern-scenario.card-matters.v2",
+          "id": "isc-sql-queries.like-pattern-scenario.card-matters.v3",
           "preset": "card-matters",
-          "text": "Account codes often carry meaning, so people use patterns to pull a series. This one, likely meant for the 500 series, misses 505 and 512, so group totals are **understated**. It also catches 5B0, perhaps an error. Compare the results with the chart of accounts.",
+          "text": "Account codes carry meaning, and people use patterns to pull a whole group at once. A pattern that matches most of the group gives a total that looks plausible and is too low.\n\nSuppose Grizzly Inc.'s accountant totals the 500 series, its cost of materials, with `LIKE '5_0'`. The result covers accounts 500, 510, 520, and so on, for $910,000. Two more accounts were opened during the year: 505 for freight and 512 for scrap, with $64,000 and $26,000. Neither code ends in 0, so both are missing.\n\nThe report shows cost of $910,000. The true figure is $910,000 + $64,000 + $26,000 = $1,000,000. Gross profit on the report is overstated by $90,000. The sales team, which sets prices from it, offers discounts that Grizzly cannot afford.\n\nThe pattern was right when it was written, since every account then ended in 0. Nobody told the query about the new ones.\n\nCompare the accounts that a pattern returns with the chart of accounts each time, and agree the total to the trial balance. Either would have shown $90,000 missing.",
           "followups": [
-            "How would I select every account from 500 to 599?",
-            "What would the pattern '5__' return?",
-            "How can I list accounts the pattern missed?"
+            "Which filter would catch every account from 500 to 599?",
+            "How could account 5B0 have been created?",
+            "Why might a pattern stop working over time?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.like-pattern-scenario.card-plain": 1,
-        "isc-sql-queries.like-pattern-scenario.card-example": 1,
-        "isc-sql-queries.like-pattern-scenario.card-matters": 2
+        "isc-sql-queries.like-pattern-scenario.card-example": 2,
+        "isc-sql-queries.like-pattern-scenario.card-matters": 3,
+        "isc-sql-queries.like-pattern-scenario.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "6ce8823368b5",
       "answers": [
         {
-          "id": "isc-sql-queries.null-meaning.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You ask two people how many children they have. One says \"none\". The other has not answered yet. A zero is an answer. NULL is the unanswered question.\n\nNow ask, \"Does the second person have more than two children?\" You cannot say yes, and you cannot say no. You do not know. SQL calls this **unknown**, and it treats every comparison with NULL that way.\n\nA filter keeps a row only when the answer is a definite yes. So \"do not know\" is left out, along with \"no\", and people who never answered vanish from your list.",
+          "id": "isc-sql-queries.null-meaning.card-detail.v1",
+          "preset": "card-detail",
+          "text": "NULL says, \"We have no value here.\" It does not say why, and it does not stand for any amount.\n\n**How it differs from its neighbors.**\n\n- **Zero** is a known number. A credit limit of 0 means that someone decided to give no credit.\n- **Blank text** is a known value with no characters in it.\n- **NULL** means that nobody has supplied an answer.\n\n**Why comparisons are unknown.** Is a missing limit less than 25,000? It might be, or it might not. SQL does not guess, so the result is neither true nor false. That holds for `=`, `<>`, `<`, `>`, `LIKE`, `IN`, and `BETWEEN` alike. Even NULL compared with NULL is unknown, because two missing values need not be the same.\n\n**Why the row disappears.** `WHERE` keeps a row only if its condition is *true*. Unknown is not good enough, so the row is dropped as if the test had failed. No message appears.\n\n**What does work.** `IS NULL` asks whether the value is missing, and it always gets a yes or a no. Its opposite is `IS NOT NULL`.\n\n**Elsewhere,** most aggregates skip NULLs, arithmetic with a NULL gives NULL, and `GROUP BY` puts them all in one group.\n\nOn the exam, look for NULL in the sample table before you read the query. If a condition uses that column, decide first what happens to that row. Treating NULL as zero is the most common wrong choice.",
           "followups": [
-            "Is blank text the same as NULL?",
-            "How do I ask for the missing ones?",
-            "Is one NULL equal to another NULL?"
+            "What does COUNT do with a NULL?",
+            "How do I treat a missing value as zero on purpose?",
+            "What makes a column refuse NULLs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.null-meaning.card-example.v1",
+          "id": "isc-sql-queries.null-meaning.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. wants to reorder anything with fewer than 10 on hand.\n\n| Item | OnHand |\n|---|---:|\n| Lamp | 4 |\n| Tent | 0 |\n| Stove | NULL |\n| Rug | 25 |\n\n```sql\nSELECT Item FROM Stock\nWHERE OnHand < 10;\n```\n\nLamp (4) and Tent (0) come back. Rug has plenty. Stove was never counted: is \"unknown\" less than 10? Nobody can say, so it is **left off**, with no message.\n\nThere may be no stoves at all. Adding `OR OnHand IS NULL` puts Stove on the list, so that someone goes and looks.",
+          "text": "Kodiak Co. wants to reorder any item with fewer than 10 on hand.\n\n| Item | OnHand |\n|---|---:|\n| Lamp | 4 |\n| Tent | 0 |\n| Stove | NULL |\n| Rug | 25 |\n\nThe filter is `WHERE OnHand < 10`.\n\n1. **Lamp:** 4 is less than 10. It is kept.\n2. **Tent:** 0 is less than 10. It is kept, because zero is a known quantity.\n3. **Stove:** nobody has counted the stoves, so the comparison is unknown. It is dropped.\n4. **Rug:** 25 is not less than 10. It is dropped.\n\nThe list shows **Lamp and Tent**. Kodiak may have no stoves at all, and nothing says so. Adding `OR OnHand IS NULL` brings Stove back, so that someone goes and looks.\n\n**Change one fact.** Suppose the filter were `OnHand >= 10`. Rug would be returned, and Stove would be dropped again. So \"fewer than 10\" and \"10 or more\" together show three items out of four. A row with a NULL can fail a test and fail its opposite too.",
           "followups": [
-            "What would OnHand >= 10 return?",
-            "Should Kodiak store a zero for Stove?",
-            "How would NULL affect a total of OnHand?"
+            "What would SUM(OnHand) return for this table?",
+            "What would COUNT(OnHand) return?",
+            "Should Kodiak store a zero for the stoves?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.null-meaning.card-matters.v1",
+          "id": "isc-sql-queries.null-meaning.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rows with a missing value are often the ones that need attention. A customer with no credit limit is a greater worry than one with a low limit, and an entry with no approver is worse than one approved late. Yet a normal filter passes over them, because nothing definite can be said about them.\n\nThe result is a list of exceptions that is **shorter than the truth**. Management feels reassured, and the customer nobody approved keeps ordering.\n\nWhenever a column can be empty, ask one extra question about any query that uses it: where did the empty ones go?",
+          "text": "The rows with a missing value are often the ones that need attention most, and an ordinary filter is certain to skip them.\n\nSuppose Bear Co.'s credit manager lists customers with limits under $25,000, to watch them more closely. The query returns 40 customers. Another customer has no limit on file, because the form was never finished when the account was opened. It is not on the list, and the manager does not know that it exists.\n\nThe system blocks an order only when a balance goes above a limit. With no limit to compare, nothing is blocked. The customer's balance grows to $210,000, and then it closes. Bear writes off most of the balance, and the allowance for credit losses had nothing in it for this customer.\n\nA customer with a limit of $5,000 was on the watch list. One whose limit nobody had set was not, though the control had failed for it on the first day.\n\nFor any query, find the columns that can be empty and ask what the query does with those rows. Here the answer takes one more condition: `OR CreditLimit IS NULL`.",
           "followups": [
-            "How do I find out whether a column can be empty?",
-            "How do totals treat missing values?",
-            "What does COALESCE do about them?"
+            "How would I count customers with no limit?",
+            "What does COALESCE do in a filter like this?",
+            "Which other comparisons skip missing values?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.null-meaning.card-plain": 1,
-        "isc-sql-queries.null-meaning.card-example": 1,
-        "isc-sql-queries.null-meaning.card-matters": 1
+        "isc-sql-queries.null-meaning.card-example": 2,
+        "isc-sql-queries.null-meaning.card-matters": 2,
+        "isc-sql-queries.null-meaning.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "1abd38b83c2a",
       "answers": [
         {
-          "id": "isc-sql-queries.testing-for-null.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Asking whether something equals NULL is like asking whether a blank answer sheet is the same as another blank answer sheet. Two students who wrote nothing did not give the same answer. You simply do not know what either would have said.\n\nSo `= NULL` never comes out true, not even when the box is empty, and a filter that needs a yes returns nothing at all.\n\nThe right question is about the box and not about its contents: \"Is it empty?\" That is what **`IS NULL`** asks, and it gets a plain yes or no.",
+          "id": "isc-sql-queries.testing-for-null.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An equals sign compares two values, and NULL is the absence of one. So `ApprovedBy = NULL` is unknown for every row: those with an approver, and those without.\n\n**Row by row.**\n\n- An entry approved by Lee: is \"Lee\" equal to an unknown value? Unknown.\n- An entry with no approver: is one unknown equal to another? Also unknown.\n\n`WHERE` keeps only true, so nothing passes, whatever the table holds. `ApprovedBy <> NULL` returns nothing for the same reason.\n\n**Why there is no error.** In most databases, the comparison is allowed. It has a result, and the result is just never true. The query runs quickly and returns a tidy, empty table.\n\n**The right test.** `IS NULL` does not compare values. It asks whether a value is missing, and the answer is always yes or no. `IS NOT NULL` finds the entries that have an approver.\n\n**What `IS NULL` does not catch.** Someone may have typed a space, \"N/A,\" or \"none\" in the field. Those are real values, so the field counts as filled in. `SELECT DISTINCT ApprovedBy` brings them to light.\n\n**A way to check the result.** `COUNT(*) - COUNT(ApprovedBy)` gives the number of missing approvers. If it is not zero and the query found nothing, the query is wrong.\n\nOn the exam, `= NULL` and \"no exceptions\" together are the whole question. Choose the answer that says the test could never find any.",
           "followups": [
-            "Why does the database not show an error?",
-            "How do I find rows that do have an approver?",
-            "Would IS NULL also find blank text?"
+            "How do I find approvers typed as blank text?",
+            "Would COALESCE help in this test?",
+            "What constraint would require an approver?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.testing-for-null.card-example.v1",
+          "id": "isc-sql-queries.testing-for-null.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries checks for unsigned contracts:\n\n| ContractID | SignedOn |\n|---|---|\n| 1 | 2026-02-10 |\n| 2 | NULL |\n| 3 | NULL |\n\n- `WHERE SignedOn = NULL` returns **no rows**. The analyst reports, \"All contracts are signed.\"\n- `WHERE SignedOn IS NULL` returns contracts 2 and 3.\n\nBoth queries ran without an error message. The first one is not a broken query, only a useless one.\n\nA quick cross-check exposes it: `COUNT(*)` is 3 and `COUNT(SignedOn)` is 1, so two dates must be missing, whatever the first query said.",
+          "text": "Panda Industries checks for unsigned contracts.\n\n| ContractID | SignedOn |\n|---:|---|\n| 1 | 2026-02-10 |\n| 2 | NULL |\n| 3 | NULL |\n\n1. **`WHERE SignedOn = NULL`** is unknown for all three rows. It returns nothing, and the analyst writes, \"All contracts are signed.\"\n2. **`WHERE SignedOn IS NULL`** is false for contract 1 and true for the others. It returns **contracts 2 and 3**.\n3. **Cross-check with counts.** `COUNT(*)` is 3 and `COUNT(SignedOn)` is 1. The difference, 3 - 1 = 2, is the number with no date. The first query cannot be right.\n\nNeither query produced an error message.\n\n**Change one fact.** Suppose SignedOn were a text field, and someone had typed \"pending\" for contract 3. `IS NULL` would then return contract 2 only, because \"pending\" is a value. The counts would show 3 - 2 = 1 missing. Contract 3 is unsigned all the same, and only a look at the values in the column would show it.",
           "followups": [
+            "How would I list the contracts that are signed?",
             "What would SignedOn <> NULL return?",
-            "How do I count the unsigned contracts directly?",
-            "What if someone typed \"pending\" in the field?"
+            "Why is a date column better than text here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.testing-for-null.card-matters.v1",
+          "id": "isc-sql-queries.testing-for-null.card-matters.v2",
           "preset": "card-matters",
-          "text": "A control test that cannot find a failure always passes. Written this way, a search for entries with no approver would report zero exceptions in a company where **nobody approves anything**.\n\nThe auditor then relies on the control, does less detailed testing, and an unapproved entry that inflates income goes through. If the test runs every month as part of a monitoring report, it gives the same false comfort for years.\n\nA sensible habit with any test that finds nothing: run it once on data where you know there is something to find.",
+          "text": "A control test that cannot find a failure always passes, and it passes most convincingly where the control does not work at all.\n\nSuppose Polar Inc. runs a report each month of journal entries with no approver. Its condition is `ApprovedBy = NULL`. For two years, the report has been empty. Management shows it to the auditor as proof that every entry is approved, and the auditor, relying on the control, cuts back on testing entries directly.\n\nIn fact, 6% of entries have no approver. One of them, for $190,000, moves repair costs into equipment. Repairs expense is understated, and assets and net income are overstated by $190,000 before depreciation and tax. An accountant made the entry to help the company meet its loan agreement, and nobody else ever saw it.\n\nThe lender believes that Polar met its requirement. Two years of empty reports made the control look strong.\n\nA simple habit would have caught it. When a test finds nothing, run it once on data in which you know there is something to find. A test entry with no approver would have come back missing.",
           "followups": [
-            "How would I prove that a test works?",
-            "What else makes an exception test look clean?",
-            "What should follow once missing approvers are found?"
+            "How do I count entries with no approver?",
+            "What should happen once the missing approvals are found?",
+            "What other filters can return nothing by mistake?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.testing-for-null.card-plain": 1,
-        "isc-sql-queries.testing-for-null.card-example": 1,
-        "isc-sql-queries.testing-for-null.card-matters": 1
+        "isc-sql-queries.testing-for-null.card-example": 2,
+        "isc-sql-queries.testing-for-null.card-matters": 2,
+        "isc-sql-queries.testing-for-null.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "db5ecf82c53a",
       "answers": [
         {
-          "id": "isc-sql-queries.not-equal-skips-null.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A teacher says, \"Everyone who did not vote yes, stand up.\" The ones who voted no stand up. A few never voted, and they are not sure whether that means them, so they stay in their seats.\n\n`Status <> 'Paid'` works like that. An invoice marked Open is definitely not Paid, so it is returned. An invoice with no status might be paid or might not. The database will not swear that it is different from Paid, so it leaves it out.\n\n\"Paid\" and \"not Paid\" together ought to cover every invoice. Here they cover **60 + 30 = 90**, and the table has 100.",
+          "id": "isc-sql-queries.not-equal-skips-null.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`Status <> 'Paid'` returns rows whose status is *known* to be something other than Paid. For the 10 invoices with no status, nothing is known, so the test is unknown and `WHERE` drops them.\n\n**The count.**\n\n- 60 Paid: the test is false. Dropped.\n- 30 Open: the test is true. Kept.\n- 10 NULL: the test is unknown. Dropped.\n\n**Why this one is easy to miss.** \"Not equal to Paid\" sounds like \"everything else.\" Two opposite tests ought to cover the whole table between them. Here `= 'Paid'` finds 60 and `<> 'Paid'` finds 30, so together they cover 90 of 100.\n\n**Other forms behave alike.** `NOT Status = 'Paid'` and `Status NOT IN ('Paid')` also skip the 10. Turning an unknown around gives another unknown.\n\n**Two repairs.**\n\n- `Status <> 'Paid' OR Status IS NULL` returns 30 + 10 = 40.\n- `COALESCE(Status, 'None') <> 'Paid'` gives the empty rows a stand-in value first, and also returns 40.\n\nIf the filter has other conditions joined with `AND`, put parentheses around the repaired pair, since `AND` is applied before `OR`.\n\nOn the exam, when a table shows a few NULLs, the tempting wrong answer is 40. It is what the author wanted and not what the query returns.",
           "followups": [
-            "How do I write the filter so nobody is missed?",
-            "Would NOT Status = 'Paid' behave differently?",
-            "Does IN skip missing values too?"
+            "How does GROUP BY treat the 10 invoices?",
+            "Where exactly do the parentheses go?",
+            "How do I count the invoices with no status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.not-equal-skips-null.card-example.v1",
+          "id": "isc-sql-queries.not-equal-skips-null.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. wants everyone outside Sales to take a course.\n\n| Name | Dept |\n|---|---|\n| Ana | Sales |\n| Sam | IT |\n| Lena | NULL |\n\n```sql\nSELECT Name FROM Staff\nWHERE Dept <> 'Sales'\n  OR Dept IS NULL;\n```\n\nWithout the last line, only Sam is returned. Lena is a new hire whose department has not been entered, and the database cannot tell that it differs from Sales, so she would **not be invited**.\n\nWith the last line, both Sam and Lena come back. Ana is out in either case, because she is known to be in Sales.",
+          "text": "Grizzly Inc. wants everyone outside Sales to take a course.\n\n| Name | Dept |\n|---|---|\n| Ana | Sales |\n| Sam | IT |\n| Lena | NULL |\n\n1. **`WHERE Dept <> 'Sales'`** is false for Ana, true for Sam, and unknown for Lena. Only **Sam** is invited.\n2. **Count the cover.** One person is in Sales and one is known not to be. That makes 2 of 3, so somebody has dropped out.\n3. **Add `OR Dept IS NULL`.** Lena is a new hire whose department was never entered. The extra condition is true for Lena, so **Sam and Lena** are invited.\n\n**Change one fact.** Suppose the course were for one site only, and the filter became `Site = 'North' AND Dept <> 'Sales' OR Dept IS NULL`. `AND` is applied first, so anyone with no department would be invited, at any site. Parentheses are needed: `Site = 'North' AND (Dept <> 'Sales' OR Dept IS NULL)`. A repair for one problem can bring in another.",
           "followups": [
             "What would Dept = 'Sales' say about Lena?",
-            "How could COALESCE do the same job?",
-            "What constraint would keep Dept from being empty?"
+            "How could COALESCE replace the extra condition?",
+            "Would Dept NOT IN ('Sales') include Lena?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.not-equal-skips-null.card-matters.v1",
+          "id": "isc-sql-queries.not-equal-skips-null.card-matters.v2",
           "preset": "card-matters",
-          "text": "The reader of the report believes that it shows every unpaid invoice. It shows 30, and 10 more are missing, with no note to say so. If customers owe money on those 10, no one chases it, and a schedule of open receivables built from the list is **too low**.\n\nInvoices without a status are odd to begin with. Something went wrong when they were saved, so they deserve more attention than the rest, not less.\n\nOne line of arithmetic catches it: the invoices that are paid, plus those that are not, should equal all of the invoices. If they do not, look for the blanks.",
+          "text": "The reader of a report titled \"Unpaid invoices\" expects all of them. This one leaves out the invoices whose status is missing and says nothing about it.\n\nSuppose Koala Co. builds its schedule of open receivables with `Status <> 'Paid'`. It shows $300,000. Another 10 invoices, for $85,000, have no status because a file transfer failed partway in October. The schedule should show $300,000 + $85,000 = $385,000.\n\nCollections staff work from the list, so nobody contacts those 10 customers. Two of them are in trouble, and by the time anyone calls, one has closed, owing $30,000. An accountant who corrects the ledger to agree with the schedule would make things worse, because receivables would then be understated.\n\nThe invoices with no status had already shown that something was wrong with them. They needed more attention than the others and received none.\n\nOne sum exposes it. Paid invoices plus unpaid invoices should equal all invoices. When the two counts add up to 90 and the table holds 100, look for the empty ones.",
           "followups": [
-            "How do I count invoices with no status?",
-            "How would GROUP BY show the missing ones?",
-            "How might an invoice end up with no status?"
+            "What could leave an invoice with no status?",
+            "Which constraint would stop a missing status?",
+            "How would a summary by status show the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.not-equal-skips-null.card-plain": 1,
-        "isc-sql-queries.not-equal-skips-null.card-example": 1,
-        "isc-sql-queries.not-equal-skips-null.card-matters": 1
+        "isc-sql-queries.not-equal-skips-null.card-example": 2,
+        "isc-sql-queries.not-equal-skips-null.card-matters": 2,
+        "isc-sql-queries.not-equal-skips-null.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "ba743b30a774",
       "answers": [
         {
-          "id": "isc-sql-queries.null-in-arithmetic.card-plain.v1",
-          "preset": "card-plain",
-          "text": "What is 5% more than a number you do not know? Another number you do not know. That is why multiplying a missing rate gives a missing answer. The database refuses to make one up.\n\nAdding a column is a different kind of request. You are saying, \"Add up what is there.\" So `SUM` passes over the empty box and totals the rest.\n\nBoth are reasonable, and both are **silent**. The first leaves a hole in one person's row. The second gives a total that looks complete and covers 19 people out of 20.",
+          "id": "isc-sql-queries.null-in-arithmetic.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two expressions ask different questions. `PayRate * 1.05` asks for one person's new rate, and with no rate to start from, there is no answer. `SUM(PayRate)` asks for the total of the rates on file, and it can answer for the 19 that exist.\n\n**In arithmetic, NULL spreads.** Adding, subtracting, multiplying, or dividing with a NULL gives NULL. The row stays in the result, with an empty cell. If a later step filters on the new rate, such as `WHERE NewRate > 20`, the row is dropped then.\n\n**In an aggregate, NULL is skipped.** `SUM`, `AVG`, `MIN`, `MAX`, and `COUNT(column)` work with the values that are present. The total is correct for 19 people, and nothing says that it leaves one out.\n\n**The order of operations matters.** `SUM(Goods + Shipping)` adds each row first. A row with a missing shipping charge becomes NULL, and then `SUM` skips the whole row, goods included. `SUM(Goods) + SUM(Shipping)` loses only the missing charge.\n\n**How to see the gap.** Compare `COUNT(*)`, which is 20, with `COUNT(PayRate)`, which is 19.\n\n**How to fill it.** `COALESCE(PayRate, 0)` prevents the NULL, but it says that the person works for nothing. Finding the real rate is better.\n\nOn the exam, a choice that says \"the query stops with an error\" is wrong for both expressions. So is one that treats the missing rate as zero in the multiplication.",
           "followups": [
-            "What does AVG do with the missing rate?",
-            "How do I make the missing rate visible?",
-            "Does PayRate + 2 behave the same way?"
+            "What would AVG(PayRate) divide by?",
+            "When is a zero a fair stand-in for NULL?",
+            "What if all 20 rates were NULL?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.null-in-arithmetic.card-example.v1",
+          "id": "isc-sql-queries.null-in-arithmetic.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. bills goods plus shipping:\n\n| OrderID | Goods | Shipping |\n|---|---:|---:|\n| 1 | 100 | 10 |\n| 2 | 200 | NULL |\n| 3 | 50 | 5 |\n\n- `SUM(Goods + Shipping)` works row by row first: 110, NULL, 55. `SUM` skips the NULL: **165**.\n- `SUM(Goods) + SUM(Shipping)` adds each column first: 350 + 15 = **365**.\n\nThe two look like the same sum and differ by 200. In the first, a missing shipping charge wiped out the whole of order 2, goods included. The total of billings is short by $200, and nothing on the screen says why.",
+          "text": "Polar Inc. bills goods plus shipping.\n\n| OrderID | Goods | Shipping |\n|---:|---:|---:|\n| 1 | 100 | 10 |\n| 2 | 200 | NULL |\n| 3 | 50 | 5 |\n\n1. **`SUM(Goods + Shipping)`** adds each row first: 100 + 10 = 110, then 200 + NULL = NULL, then 50 + 5 = 55. `SUM` skips the NULL, so the total is 110 + 55 = **165**.\n2. **`SUM(Goods) + SUM(Shipping)`** adds each column first: 100 + 200 + 50 = 350, and 10 + 5 = 15. The total is 350 + 15 = **365**.\n3. **The difference** is 365 - 165 = 200, the goods on order 2.\n\nA missing shipping charge removed the whole order from the first total.\n\n**Change one fact.** Suppose order 2's shipping were 0, because the customer collected the goods. Its row would be 200 + 0 = 200, and both versions would give 365. A zero can be added, and a NULL cannot. So the two versions agree only while no value is missing, and a check on complete data would not tell them apart.",
           "followups": [
-            "How would COALESCE fix the first version?",
-            "What should Polar do about order 2's shipping?",
-            "Which version should a reviewer trust?"
+            "How would COALESCE repair the first version?",
+            "Which total should Polar compare with the ledger?",
+            "How do I list the orders with no shipping charge?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.null-in-arithmetic.card-matters.v1",
+          "id": "isc-sql-queries.null-in-arithmetic.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the payroll team raises everyone's rate by 5% with one calculation. The person with no rate still has none, and the pay run may skip them. They find out on payday, when nothing arrives.\n\nMeanwhile, the budget built from `SUM(PayRate)` leaves that person out, so labor cost is planned **too low**, and the total gives no hint that it covers 19 people.\n\nSince there is no error message, someone has to look for the hole. Comparing `COUNT(*)` with `COUNT(PayRate)` before calculating anything shows at once that one rate is missing.",
+          "text": "Neither result comes with a warning. One leaves a hole in a single row, and the other gives a total that looks complete.\n\nSuppose Sloth Bear Co. plans a 5% raise. Payroll calculates `PayRate * 1.05` for 20 people and loads the results. One rate was missing, so that person's new rate is missing too. The pay run skips anyone without a rate. On payday, a warehouse worker receives nothing and cannot pay the rent.\n\nMeanwhile, the budget is built on `SUM(PayRate)`. It covers 19 people, and nobody mentions that. If the missing rate is $30 an hour, for 2,000 hours a year, planned wages are too low by $30 × 2,000 = $60,000. Management approves spending that the company cannot cover.\n\nThe two mistakes have one cause, and they point different ways, so nobody connects them. The worker complains to HR, and the budget is overspent in the autumn.\n\nRunning `COUNT(*)` beside `COUNT(PayRate)` first would have shown 20 and 19. Finding one missing rate before the raise is a phone call.",
           "followups": [
-            "What if the NULL is replaced by zero?",
-            "Which constraint would require a pay rate?",
-            "Do later filters drop the NULL row too?"
+            "What constraint would require a pay rate?",
+            "Would replacing the NULL with zero have helped?",
+            "What else is dropped when a calculated value is NULL?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.null-in-arithmetic.card-plain": 1,
-        "isc-sql-queries.null-in-arithmetic.card-example": 1,
-        "isc-sql-queries.null-in-arithmetic.card-matters": 1
+        "isc-sql-queries.null-in-arithmetic.card-example": 2,
+        "isc-sql-queries.null-in-arithmetic.card-matters": 2,
+        "isc-sql-queries.null-in-arithmetic.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "0ab54865cb8d",
       "answers": [
         {
-          "id": "isc-sql-queries.coalesce.card-plain.v2",
-          "preset": "card-plain",
-          "text": "`COALESCE` says, \"Use the value if there is one; if not, use this.\" With several choices, it takes the first that exists. It does not judge whether the stand-in makes sense. A 0 for a missing credit limit may be fine, but a 0 for a missing exam score says the student failed.",
+          "id": "isc-sql-queries.coalesce.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`COALESCE` looks at its arguments from left to right and returns the first one that has a value. With two arguments, the second acts as a stand-in when the first is missing.\n\n- A limit of 50,000 gives 50,000.\n- A limit of 0 gives 0, since zero is a value.\n- A NULL limit gives the stand-in, 0.\n\nIt may have more than two arguments. `COALESCE(MobilePhone, OfficePhone, 'None')` tries each in turn.\n\n**What it does not do.** It changes the value in the query's result. The table still holds NULL.\n\n**When the stand-in is right.** In a credit review, \"no limit on file\" can fairly be treated as \"approved for no credit.\" `WHERE COALESCE(CreditLimit, 0) < 25000` then brings in the customers that a plain comparison would skip.\n\n**When it misleads.** Put into an average, the same zeros say that several customers were given a limit of nothing. The average falls, though no limit has changed.\n\nThe test is one sentence: \"If this value is missing, it means ___.\" If the blank is truly zero, use 0. If it is \"we do not know,\" a zero makes up an answer.\n\nSQL Server's `ISNULL` and Oracle's `NVL` do the same with two arguments.\n\nOn the exam, first work out what the function returns, then ask whether that suits the stated objective. The same function can be right in one choice and wrong in the next.",
           "followups": [
-            "When does replacing a NULL mislead?",
-            "Does COALESCE change the stored data?",
-            "What are ISNULL and NVL?"
+            "How does COALESCE change an average?",
+            "How should replaced values be documented?",
+            "What does COALESCE do for a SUM over no rows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.coalesce.card-example.v1",
+          "id": "isc-sql-queries.coalesce.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. adds up hours for the week. A blank in Overtime means that there was none.\n\n| Name | Regular | Overtime |\n|---|---:|---:|\n| Ana | 40 | 5 |\n| Sam | 40 | NULL |\n\n- `Regular + Overtime` gives 45 for Ana and **NULL** for Sam.\n- `Regular + COALESCE(Overtime, 0)` gives 45 and **40**.\n\nHere the zero is true: no overtime is zero hours.\n\nNow try it on a missing pay rate: `COALESCE(PayRate, 0)`. The zero says that Sam works for free. The calculation runs without a hitch, and Sam's pay comes out as nothing. The rate was not zero. It was missing.",
+          "text": "Kodiak Co. adds up hours for the week. A blank in Overtime means that there was none.\n\n| Name | Regular | Overtime |\n|---|---:|---:|\n| Ana | 40 | 5 |\n| Sam | 40 | NULL |\n\n1. **`Regular + Overtime`** gives 40 + 5 = 45 for Ana. For Sam, 40 + NULL is NULL, so 40 hours of work disappear.\n2. **`Regular + COALESCE(Overtime, 0)`** gives **45** for Ana and 40 + 0 = **40** for Sam.\n\nThe zero is true here. No overtime is zero hours of overtime.\n\n**Change one fact.** Suppose the blank were in PayRate. `COALESCE(PayRate, 0)` would run just as smoothly, and Sam's pay would be 40 × $0 = $0. That zero is false. Sam has a rate that nobody typed in. The NULL would have left Sam's pay empty, and someone might have asked why. The zero looks like an answer, so the payroll goes out with Sam on it, at nothing.",
           "followups": [
-            "What should be done about the missing pay rate?",
+            "How would I list the people with no pay rate?",
             "Could the stand-in be another column?",
-            "How should the replacement be documented?"
+            "What would AVG(Overtime) return here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.coalesce.card-matters.v2",
+          "id": "isc-sql-queries.coalesce.card-matters.v3",
           "preset": "card-matters",
-          "text": "A blank warns that something was never filled in, and a zero hides it. Zeros that mean \"unknown\" drag an average of credit limits down, which could lead to looser credit policy. So tell users which blanks were replaced, how many, and with what.",
+          "text": "A blank shows that something was never filled in. Once `COALESCE` has turned it into a zero, the report no longer shows that anything is missing.\n\nSuppose Bear Co. wants to know its average credit limit before it sets a policy for new customers. Eight customers have limits that add up to $480,000, and two have none on file. The analyst uses `AVG(COALESCE(CreditLimit, 0))` so that the report has no gaps. It gives $480,000 ÷ 10 = $48,000.\n\nThe average of the limits that were actually set is $480,000 ÷ 8 = $60,000. Bear's sales manager uses the lower figure as the standard for new customers. Good customers are offered less credit than others like them, and two of them buy elsewhere.\n\nThere is a second loss. Two customers are buying with no approved limit. The report could have shown that, and its author replaced the evidence with zeros.\n\nWhoever fills in a blank should say so beside the figure: how many values were replaced, and with what. \"Two customers with no limit counted as zero\" would have been enough for the manager to ask about both problems.",
           "followups": [
-            "Which purpose makes zero the right stand-in?",
-            "How do I count the values that were replaced?",
-            "What does COALESCE do to a SUM with no rows?"
+            "When does a credit review need the zero?",
+            "How do I count how many values were replaced?",
+            "Who should set limits for the two customers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.coalesce.card-plain": 2,
-        "isc-sql-queries.coalesce.card-example": 1,
-        "isc-sql-queries.coalesce.card-matters": 2
+        "isc-sql-queries.coalesce.card-example": 2,
+        "isc-sql-queries.coalesce.card-matters": 3,
+        "isc-sql-queries.coalesce.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "d6b71f1029fa",
       "answers": [
         {
-          "id": "isc-sql-queries.count-star-vs-column.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Count the envelopes in a pile: 400. Now open them, and count the letters inside: 385. Fifteen envelopes are empty.\n\n`COUNT(*)` counts envelopes. It does not care what is in them. `COUNT(TaxID)` counts letters, so a vendor with nothing in that box is not counted.\n\nThe difference between the two is the number of blanks, and you get it without scrolling through a single record. What it does **not** tell you is which vendors they are, or whether the 385 numbers are any good. A wrong number still counts as a letter in the envelope.",
+          "id": "isc-sql-queries.count-star-vs-column.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two functions count different things. `COUNT(*)` counts rows and does not look inside them. `COUNT(TaxID)` looks at one column and counts the rows in which it has a value.\n\n**What the gap means.** 400 - 385 = 15 rows have NULL in TaxID. You learn that without opening a single record.\n\n**What the gap does not tell you.**\n\n- **Which vendors they are.** For that, run `SELECT VendorID FROM Vendors WHERE TaxID IS NULL`.\n- **Whether the 385 are right.** A mistyped number is still a value. So is a space or \"N/A\" typed into the field, so the real number of missing IDs may be more than 15.\n- **Whether any repeat.** Two vendors with one tax ID count as 2.\n\n**The third form.** `COUNT(DISTINCT TaxID)` counts different values and skips NULLs as well. If it returned 380, then 385 - 380 = 5 rows repeat an ID that is already there, which may point to vendors set up twice.\n\n**Where auditors use it.** The same pair of counts tests any required field: approvers on entries, dates on contracts, and credit limits.\n\nOn the exam, a tempting wrong answer is that 15 vendors were deleted or duplicated. Another is that `COUNT(TaxID)` gives the number of different IDs. Remember what each skips: `COUNT(*)` skips nothing, and `COUNT(column)` skips NULLs.",
           "followups": [
-            "How do I list the 15 vendors?",
-            "Would blank text be counted?",
-            "What does COUNT(DISTINCT TaxID) reveal?"
+            "How do I find tax IDs used by two vendors?",
+            "Which constraint would prevent missing tax IDs?",
+            "How do SUM and AVG treat the missing values?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.count-star-vs-column.card-example.v1",
+          "id": "isc-sql-queries.count-star-vs-column.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. has five drivers:\n\n| DriverID | Phone |\n|---|---|\n| 1 | 555-0101 |\n| 2 | 555-0102 |\n| 3 | 555-0102 |\n| 4 | NULL |\n| 5 | 555-0103 |\n\n```sql\nSELECT COUNT(*),\n  COUNT(Phone),\n  COUNT(DISTINCT Phone)\nFROM Drivers;\n```\n\nThe result is **5, 4, 3**. There are five drivers, four phone numbers on file, and three different numbers.\n\nSo driver 4 has no number (5 - 4 = 1), and one number is used twice (4 - 3 = 1). Either drivers 2 and 3 share a phone, or one of them was typed in wrongly.",
+          "text": "Bear Co. has five drivers.\n\n| DriverID | Phone |\n|---:|---|\n| 1 | 555-0101 |\n| 2 | 555-0102 |\n| 3 | 555-0102 |\n| 4 | NULL |\n| 5 | 555-0103 |\n\n1. **`COUNT(*)`** counts rows: **5** drivers.\n2. **`COUNT(Phone)`** skips driver 4: **4** numbers on file.\n3. **`COUNT(DISTINCT Phone)`** counts 555-0102 once: **3** different numbers.\n4. **Read the gaps.** 5 - 4 = 1 driver has no number. 4 - 3 = 1 number is a repeat, so drivers 2 and 3 share a phone, or one was typed wrongly.\n\n**Change one fact.** Suppose someone enters \"none\" for driver 4. `COUNT(Phone)` rises to 5, and the first gap closes, though Bear still cannot call driver 4. `COUNT(DISTINCT Phone)` rises to 4, as \"none\" counts as another value. The counts test whether the field holds something. They do not test whether it is a phone number.",
           "followups": [
-            "How would I find the shared number?",
+            "How would I list the drivers who share a phone?",
             "What if two drivers had no phone?",
-            "Which count should agree with the payroll list?"
+            "Which count should agree with the payroll records?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.count-star-vs-column.card-matters.v1",
+          "id": "isc-sql-queries.count-star-vs-column.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone asks, \"How many vendors do we have?\" and a colleague runs `COUNT(TaxID)`. The answer, 385, is **15 too low**, and the 15 left out are the ones without a tax ID, the very ones to worry about.\n\nUsed on purpose, the same difference is a quick test of a control. If the policy says that every vendor must supply a tax ID, 15 did not, and someone approved them all the same.\n\nMissing IDs lead to trouble at tax time, and they are one of the marks of a vendor that does not exist. Two counts tell you whether to look further.",
+          "text": "A person who picks the wrong count reports the wrong number of vendors, and leaves out the ones that most need a question.\n\nSuppose Polar Inc.'s auditor asks how many vendors are on file, in order to choose a sample. A clerk runs `COUNT(TaxID)` and answers 385. The list behind the sample is then built from vendors with a tax ID, and it agrees with the 385, so it is accepted as complete.\n\nThe 15 vendors without one are never sampled. One of them is a company that exists only on paper. An employee set it up and could not supply a real tax ID. It has been paid $72,000 this year. Expenses include $72,000 for services that nobody provided, and the cash is gone.\n\nPolar's own rule says that every vendor must supply a tax ID before the first payment. Fifteen did not, and someone paid them all the same.\n\nUsed on purpose, the two counts are a cheap test of that rule. 400 against 385 shows in a second that it was broken 15 times. Then the auditor asks which 15, and who approved them.",
           "followups": [
-            "What should I do with the 15 vendors?",
-            "Which data quality dimension does this measure?",
-            "What constraint would prevent the blanks?"
+            "What else should be checked for the 15 vendors?",
+            "How do I list vendors with no tax ID?",
+            "What does a matching count fail to prove?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.count-star-vs-column.card-plain": 1,
-        "isc-sql-queries.count-star-vs-column.card-example": 1,
-        "isc-sql-queries.count-star-vs-column.card-matters": 1
+        "isc-sql-queries.count-star-vs-column.card-example": 2,
+        "isc-sql-queries.count-star-vs-column.card-matters": 2,
+        "isc-sql-queries.count-star-vs-column.card-detail": 1
       }
     },
     {
@@ -805,37 +822,37 @@
       "hash": "91b0b8904738",
       "answers": [
         {
-          "id": "isc-sql-queries.average-with-null.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Four friends are asked how much they won, and one does not reply. What is the average? You could divide by the three who answered. Or you could assume that the silent one won nothing and divide by four. The total is the same. Only the **number of people** changes.\n\nSQL takes the first road unless you tell it otherwise, because a blank is not a zero. `COALESCE` takes the second, by writing in a zero for the one who did not reply.\n\nNeither is wrong in itself. It depends on whether the blank means \"no bonus\" or \"we do not know the bonus\".",
+          "id": "isc-sql-queries.average-with-null.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An average is a total divided by a count. The total is the same in both versions, because adding a zero changes nothing. The count is what differs: 3 values in one, and 4 in the other.\n\n**`AVG(Bonus)`** works with the values that exist. The NULL is left out of the total and of the count. It answers, \"What is the average bonus among people who have one on file?\"\n\n**`AVG(COALESCE(Bonus, 0))`** fills the gap before averaging. The fourth person now has a value, zero, and is counted. It answers, \"What is the average per person, if a blank means no bonus?\"\n\n**Which is right depends on the blank.**\n\n- If the person gets no bonus, 0 is a fact, and $4,500 is the average per person.\n- If the bonus was never entered, 0 is invented, and $4,500 is too low.\n\n**How the other functions behave.** `SUM` gives $18,000 both ways. `MIN` changes: without the zero it is $3,000, and with it, 0. `COUNT(Bonus)` is 3, and `COUNT(COALESCE(Bonus, 0))` is 4.\n\n**A related form.** `SUM(Bonus) / COUNT(*)` also gives $18,000 ÷ 4 = $4,500, because `COUNT(*)` counts every row. So a query can treat the blank as zero without any `COALESCE` in sight.\n\nOn the exam, count the values before you divide. The number of rows in the table is there to tempt you.",
           "followups": [
-            "How do I know what the blank means?",
-            "Would SUM give the same total both ways?",
-            "How does MIN treat the replaced zero?"
+            "How do I find out what the blank means?",
+            "What would both averages be if all bonuses were NULL?",
+            "What happens if the NULL is used in arithmetic?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.average-with-null.card-steps.v1",
+          "id": "isc-sql-queries.average-with-null.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **`AVG(Bonus)`: add the values that exist.** $3,000 + $6,000 + $9,000 = $18,000.\n2. **Divide by how many values there are.** The NULL is ignored, so there are 3: $18,000 ÷ 3 = **$6,000**.\n3. **`AVG(COALESCE(Bonus, 0))`: fill the blank first.** The list becomes 3,000, 6,000, 9,000, and 0. The total is still $18,000.\n4. **Divide by the new count.** The zero is a real value, so there are now 4: $18,000 ÷ 4 = **$4,500**.\n\nThe usual slip is to divide by 4 in step 2, because the table has four rows. `AVG` counts values, not rows, and a NULL is not a value.",
+          "text": "1. **For `AVG(Bonus)`, add the values that exist.** $3,000 + $6,000 + $9,000 = $18,000. The NULL has nothing to add.\n2. **Count those values.** There are 3. The NULL is skipped here too, because aggregates ignore it.\n3. **Divide.** $18,000 ÷ 3 = **$6,000**.\n4. **For the second expression, work from the inside out.** `COALESCE(Bonus, 0)` runs on each row first, so the list becomes 3,000, 6,000, 9,000, and 0.\n5. **Add the new list.** The total is still $18,000.\n6. **Count it.** Zero is a real value, so there are now 4.\n7. **Divide.** $18,000 ÷ 4 = **$4,500**.\n\n**Check the two against each other.** $6,000 × 3 = $18,000, and $4,500 × 4 = $18,000. Both come from one total, so only the count can explain the gap.\n\nThe most common mistake is to divide by 4 in step 3, because the table has four rows. That gives $4,500 for `AVG(Bonus)` and makes the two expressions look the same. `AVG` counts values, not rows.",
           "followups": [
             "What would SUM(Bonus) / COUNT(*) return?",
-            "Which average belongs in a bonus report?",
-            "What if all four bonuses were NULL?"
+            "What would MIN return in each version?",
+            "Why does COUNT(*) include the NULL row?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.average-with-null.card-matters.v2",
+          "id": "isc-sql-queries.average-with-null.card-matters.v3",
           "preset": "card-matters",
-          "text": "The first average is a third higher than the second, from the same four people. A manager who budgets next year's bonuses at $6,000 for each of 40 staff sets aside $240,000. At $4,500, it is $180,000. That is a **$60,000** gap caused by one blank box in the sample.\n\nIf the fourth person really gets no bonus, $6,000 is too high. If the bonus was simply never entered, $4,500 is too low, and someone is about to be underpaid.\n\nThe query cannot settle it. Someone has to find out what the blank stands for, and the report should say which way it was counted.",
+          "text": "One empty box moves the average by a third, and people multiply averages. The larger the number they multiply by, the larger the error.\n\nSuppose Panda Industries sets next year's bonus budget from these four people and applies the average to 40 staff. At $6,000 each, it sets aside $240,000. At $4,500, it sets aside $180,000. The gap is $60,000, and it rests on how a query treated one missing value.\n\n**If the blank meant no bonus,** the $240,000 budget is too high. Panda turns down a $50,000 repair because the money seems to be spoken for.\n\n**If the bonus was simply never entered,** the $180,000 budget is probably too low. People who were promised bonuses find that there is not enough, and Panda may record too small a liability for them at year-end.\n\nNeither query is wrong, and neither can say which case is the real one. Someone has to ask HR about the fourth person.\n\nA report that shows an average should show the count beside it. \"Average bonus $6,000 (3 of 4 staff)\" tells the reader at once that a question is open.",
           "followups": [
-            "How should missing bonuses be recorded?",
-            "How would I show both figures in one query?",
-            "Does COUNT(*) skip the blank too?"
+            "How should HR record a person with no bonus?",
+            "How would one query show both averages?",
+            "Which count belongs beside an average?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -843,8 +860,9 @@
       ],
       "versions": {
         "isc-sql-queries.average-with-null.card-plain": 1,
-        "isc-sql-queries.average-with-null.card-steps": 1,
-        "isc-sql-queries.average-with-null.card-matters": 2
+        "isc-sql-queries.average-with-null.card-steps": 2,
+        "isc-sql-queries.average-with-null.card-matters": 3,
+        "isc-sql-queries.average-with-null.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "c7c95121fd1b",
       "answers": [
         {
-          "id": "isc-sql-queries.aggregates-over-no-rows.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You are handed an empty box and asked two questions. \"How many coins are in it?\" Zero: you looked, and there are none. \"What do they add up to?\" There is nothing to add, so SQL answers \"no value\" and not \"zero\".\n\nThat is why one line can show a 0 and a NULL side by side.\n\nThe more useful question is **why the box is empty**. Perhaps there are no such invoices. Or perhaps you were handed the wrong box, because the query asked for \"Void\" and the system calls them \"Voided\". The answer looks the same in both cases.",
+          "id": "isc-sql-queries.aggregates-over-no-rows.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Without `GROUP BY`, an aggregate query always returns one row, because it was asked for one summary of whatever `WHERE` left. If nothing was left, it summarizes nothing, and the functions answer differently.\n\n- **`COUNT`** returns 0. It looked and found no rows, and zero is an honest count.\n- **`SUM`, `AVG`, `MIN`, and `MAX`** return NULL. There is no value to add, average, or compare.\n\n**With `GROUP BY`, the result changes.** No rows means no groups, so the query returns no rows at all, not even a zero.\n\n**Why the NULL total causes trouble.** Arithmetic with it gives NULL. `Ledger - SUM(Amount)` comes back empty, and a report may print a blank that reads as \"no difference.\" `COALESCE(SUM(Amount), 0)` returns 0 instead, which is proper once you know that the filter is right.\n\n**Two reasons for an empty result.** Either no such records exist, or the filter asks for a value that the system does not use. The output is the same for both. To tell them apart, run `SELECT DISTINCT Status` and look for the value you filtered on.\n\nOn the exam, watch for two wrong choices: \"a count of 0 and a sum of 0,\" and \"no rows.\" The first forgets that `SUM` needs a value. The second describes the query with a `GROUP BY`.",
           "followups": [
-            "What if the query has a GROUP BY?",
-            "What do AVG and MAX return here?",
-            "How do I turn the NULL total into zero?"
+            "How does a spreadsheet read the NULL total?",
+            "What would SUM return if all amounts were NULL?",
+            "When should I use COALESCE around a SUM?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.aggregates-over-no-rows.card-example.v1",
+          "id": "isc-sql-queries.aggregates-over-no-rows.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. checks for cancelled orders:\n\n| OrderID | Status | Amount |\n|---|---|---:|\n| 1 | Canceled | 500 |\n| 2 | Open | 200 |\n| 3 | Canceled | 300 |\n\n```sql\nSELECT COUNT(*), SUM(Amount)\nFROM Orders\nWHERE Status = 'Cancelled';\n```\n\nThe result is one row: **0 and NULL**. The analyst writes, \"No cancelled orders.\"\n\nThe system spells it with one L. With `'Canceled'`, the same query returns **2 and 800**. `SELECT DISTINCT Status FROM Orders` would have shown the spelling before anyone drew a conclusion.",
+          "text": "Koala Co. checks for cancelled orders.\n\n| OrderID | Status | Amount |\n|---:|---|---:|\n| 1 | Canceled | 500 |\n| 2 | Open | 200 |\n| 3 | Canceled | 300 |\n\nThe query is `SELECT COUNT(*), SUM(Amount) FROM Orders WHERE Status = 'Cancelled'`.\n\n1. **`WHERE`** compares each status with \"Cancelled,\" spelled with two Ls. None matches, so no rows are left.\n2. **The result** is one row: **0 and NULL**.\n3. **Test the filter.** `SELECT DISTINCT Status FROM Orders` returns Canceled and Open. The system uses one L.\n4. **Correct it.** With `'Canceled'`, the query returns **2 and 800**, since 500 + 300 = 800.\n\n**Change one fact.** Suppose the first query had also said `GROUP BY Status`. With no rows there are no groups, so the result would be completely empty: no 0 and no NULL. A reader might think that the query had failed to run. The cause would be the same misspelled word.",
           "followups": [
-            "How would a spreadsheet show the NULL?",
-            "What would SUM return if the filter found zeros?",
-            "Could a lookup table prevent spelling mix-ups?"
+            "What would AVG(Amount) return in the first query?",
+            "What keeps two spellings out of a status column?",
+            "How could the filter accept both spellings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.aggregates-over-no-rows.card-matters.v1",
+          "id": "isc-sql-queries.aggregates-over-no-rows.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Nothing found\" is a finding, and people act on it. If a search for void invoices returns nothing because of a spelling, the auditor writes that there were none, and a clerk who voids invoices after pocketing the cash is never looked at.\n\nThe NULL total does damage of its own. Subtract it from the ledger balance, and the difference is NULL as well, and a report may print that as a blank. A blank difference is easily taken for **no difference**.\n\nSo treat an empty result as a question. Look at the values the column holds, and confirm that the filter matches one of them.",
+          "text": "\"None found\" is a conclusion, and people act on it. An empty result supports it only if the query could have found something.\n\nSuppose Grizzly Inc.'s auditor asks whether cashiers are voiding sales after taking the customer's cash. The query filters on `Status = 'Void'` and returns a count of 0. The workpaper says, \"No voided sales. Risk is low.\"\n\nThe system's word is \"Voided.\" There were 610 of them, for $27,000. One cashier entered 480. This person had been ringing up a sale, taking the cash, and voiding the sale once the customer had left. Sales are understated, the cash is gone, and inventory comes up short at the count with no explanation.\n\nThe NULL total does harm of its own. The report subtracts it from the ledger's total of voided sales, and the answer is NULL. The page shows a blank under \"Difference,\" and a reviewer takes the blank for zero.\n\nTreat every empty result as a question about the filter. Looking at the values in the column takes one line and settles it.",
           "followups": [
-            "When is it right to replace NULL with zero?",
-            "What evidence supports a claim of \"none\"?",
-            "Which other filters can match nothing by mistake?"
+            "How would I count voided sales by cashier?",
+            "When is an empty result good evidence?",
+            "How do I stop the difference from printing as blank?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.aggregates-over-no-rows.card-plain": 1,
-        "isc-sql-queries.aggregates-over-no-rows.card-example": 1,
-        "isc-sql-queries.aggregates-over-no-rows.card-matters": 1
+        "isc-sql-queries.aggregates-over-no-rows.card-example": 2,
+        "isc-sql-queries.aggregates-over-no-rows.card-matters": 2,
+        "isc-sql-queries.aggregates-over-no-rows.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "e1835ff944fc",
       "answers": [
         {
-          "id": "isc-sql-queries.group-by-rule.card-plain.v2",
-          "preset": "card-plain",
-          "text": "After grouping, each line stands for many rows. So each column must either be the same for the whole group, like a region, or be boiled down to one value, like a total. A sales rep's name, for example, has no single answer for a region with several reps.",
+          "id": "isc-sql-queries.group-by-rule.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each line of a grouped result stands for many rows. A column can be shown only if it has one value for the whole line, and there are two ways to be sure of that.\n\n- **It is in the `GROUP BY`.** All rows in a group share it by definition. If you group by region, every row in the West group says West.\n- **It sits inside an aggregate function.** `SUM`, `COUNT`, `AVG`, `MIN`, and `MAX` turn many values into one.\n\nAny other column may hold several values in a group. If the West has two sales reps, there is no single rep to print.\n\n**What the database does.** Standard SQL rejects the query with an error. A few products accept it, such as SQLite, and MySQL with one of its default settings turned off. They print a value from any one row in the group. The output looks normal.\n\n**How to repair a query that breaks the rule.** There are two choices, and they answer different questions:\n\n- Add the column to the `GROUP BY`. The result now has a line for each combination, such as region and rep.\n- Remove it from the `SELECT`, or wrap it in a function.\n\n**The rule covers `HAVING` too.** It tests groups, so it can use a grouped column or an aggregate.\n\nOn the exam, compare the two lists. Cross off each `SELECT` column that is in the `GROUP BY`. Whatever is left must be inside a function.",
           "followups": [
-            "Which functions boil a group down to one value?",
-            "Can I group by two columns?",
-            "How do I show the detail behind a group?"
+            "What does grouping by two columns return?",
+            "Does the rule apply to columns in WHERE?",
+            "Can a column in GROUP BY be left out of SELECT?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.group-by-rule.card-example.v2",
+          "id": "isc-sql-queries.group-by-rule.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co.'s sales: in the West, Ana sold 100 and Sam 300; in the East, Lena sold 200. Selecting Region, Rep, and `SUM(Amount)` while grouping only by Region is **rejected**, because the West has two reps and only one line. Drop Rep to get West 400 and East 200.",
+          "text": "Kodiak Co. has three sales.\n\n| Region | Rep | Amount |\n|---|---|---:|\n| West | Ana | 100 |\n| West | Sam | 300 |\n| East | Lena | 200 |\n\nThe query is `SELECT Region, Rep, SUM(Amount) FROM Sales GROUP BY Region`.\n\n1. **Region** is in the `GROUP BY`. It is allowed.\n2. **`SUM(Amount)`** is an aggregate. It is allowed.\n3. **Rep** is neither. The West line would need to show both Ana and Sam, so the query is **rejected**.\n\nTwo repairs work. Without Rep, the result is West 100 + 300 = 400 and East 200. With `GROUP BY Region, Rep`, it is three lines: West and Ana 100, West and Sam 300, East and Lena 200.\n\n**Change one fact.** Suppose Kodiak's database accepts the first query. It might print \"West, Ana, 400.\" The total is right and Ana is real, but Ana sold only 100. The East line, \"East, Lena, 200,\" would be correct, because that region has one rep. One good line can hide the bad one.",
           "followups": [
-            "What does grouping by both columns return?",
-            "Why does East look right even with the error?",
-            "Could MAX(Rep) be used here?"
+            "What would MAX(Rep) show for the West?",
+            "How do I show each rep's share of a region?",
+            "Do the totals still agree with the table?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.group-by-rule.card-matters.v1",
+          "id": "isc-sql-queries.group-by-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rule protects the reader from a line that mixes two kinds of fact. In a product that lets it pass, a report can print a real total beside a name that has **nothing to do with it**. One rep is paid commission on the whole region, and another gets none.\n\nA reviewer cannot see it from the output, because each value on the line is genuine. Only the pairing is false. Reading the query shows it at once: compare the columns after `SELECT` with those after `GROUP BY`, and check that whatever is left over sits inside a function such as `SUM` or `COUNT`.",
+          "text": "The rule stops a report from printing a true total beside a name that has nothing to do with it. Where a product lets the query through, nobody gets a warning.\n\nSuppose Sloth Bear Co. pays commission of 5% from a report of sales by region, with the rep's name on each line. The query groups by region only, and the database accepts it. The West line reads \"Ana, $400,000.\"\n\nFour people sold in the West. Ana sold $70,000 and is paid 5% × $400,000 = $20,000. The right amount is 5% × $70,000 = $3,500. The other three are paid nothing, though they sold the remaining $330,000.\n\nTotal commission expense for the region is correct, so a check against the ledger finds no difference. The error is in who was paid. Three people have been underpaid by $16,500 between them, and one has $16,500 that belongs to the others. Two of them leave before it is sorted out.\n\nA reviewer cannot see this in the output. Reading the query shows it: the name is in the `SELECT` list, and it is neither grouped nor inside a function.",
           "followups": [
-            "Which products accept the faulty query?",
-            "How do I check a grouped total against the table?",
-            "Can HAVING use a column that is not grouped?"
+            "Which databases accept a query like this?",
+            "How should the commission query be written?",
+            "What check would catch the error in the output?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.group-by-rule.card-plain": 2,
-        "isc-sql-queries.group-by-rule.card-example": 2,
-        "isc-sql-queries.group-by-rule.card-matters": 1
+        "isc-sql-queries.group-by-rule.card-example": 3,
+        "isc-sql-queries.group-by-rule.card-matters": 2,
+        "isc-sql-queries.group-by-rule.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "d47860f345ec",
       "answers": [
         {
-          "id": "isc-sql-queries.where-vs-having.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A coach picks a tournament entry in two rounds. First, she looks at players one at a time: anyone injured is out. Then she forms teams and looks at each team's score: any team under 50 is out. She could not judge a team's score in the first round, since there were no teams.\n\n`WHERE` is the first round, and `HAVING` is the second. One judges single rows by what is written on them. The other judges groups by something that exists only **once the group is formed**: a sum, a count, or an average.\n\nIf a test contains a total, it belongs in `HAVING`.",
+          "id": "isc-sql-queries.where-vs-having.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask what the test looks at. If one row can answer it, the test goes in `WHERE`. If it takes a whole group, the test goes in `HAVING`.\n\n| Test | Looks at | Clause |\n|---|---|---|\n| Status is Open | One invoice | `WHERE` |\n| Date is in December | One invoice | `WHERE` |\n| Total is over 20,000 | A customer's invoices | `HAVING` |\n| More than 5 invoices | A customer's invoices | `HAVING` |\n\n**Why it cannot be the other way.** `WHERE` runs first, while the rows are still separate. A total does not exist yet, so `WHERE SUM(Amount) > 20000` is an error.\n\n**How each one affects the result.** `WHERE` removes rows *before* they are added, so it changes the totals. `HAVING` removes finished groups and leaves the totals of the others alone.\n\n**The confusing pair.** `WHERE Amount > 1000` finds single invoices over 1,000. `HAVING SUM(Amount) > 1000` finds customers whose invoices add up to more than that. Both are valid, and they answer different questions.\n\n**Both in one query** is common: filter the rows, group them, and then filter the groups.\n\nOn the exam, look for the word \"total,\" \"average,\" \"number of,\" or \"more than five\" in the objective. It points to `HAVING`. A property of a single record, such as its date, status, or state, points to `WHERE`.",
           "followups": [
-            "Can one query use both?",
-            "Can HAVING be used without GROUP BY?",
-            "Which one should a date test go in?"
+            "What happens when both clauses are in one query?",
+            "Can HAVING test an average or a count?",
+            "Where in the processing order does GROUP BY fall?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.where-vs-having.card-example.v1",
+          "id": "isc-sql-queries.where-vs-having.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. has four orders:\n\n| Customer | Amount |\n|---|---:|\n| Cub | 600 |\n| Cub | 700 |\n| Koala | 1200 |\n| Koala | 50 |\n\n- **\"Orders over 1000\"** is about single rows: `WHERE Amount > 1000`. It returns one order, Koala's 1200.\n- **\"Customers over 1000\"** is about totals: `GROUP BY Customer HAVING SUM(Amount) > 1000`. It returns both: Cub (600 + 700 = 1300) and Koala (1200 + 50 = 1250).\n\nSomeone who uses the first for the second question misses Cub entirely, because Cub never placed a **single** large order.",
+          "text": "Polar Inc. has four orders from two customers.\n\n| Customer | Amount |\n|---|---:|\n| Bear Co. | 600 |\n| Bear Co. | 700 |\n| Koala Co. | 1200 |\n| Koala Co. | 50 |\n\n1. **\"Orders over 1000\"** is about single rows: `WHERE Amount > 1000`. It returns **one order**, Koala's 1200.\n2. **\"Customers whose orders total over 1000\"** is about groups: `GROUP BY Customer HAVING SUM(Amount) > 1000`. The totals are 600 + 700 = 1,300 for Bear and 1,200 + 50 = 1,250 for Koala. It returns **both customers**.\n\nSomeone who uses the first filter for the second question misses Bear entirely. It bought the most and never placed one large order.\n\n**Change one fact.** Suppose both filters were in the query: `WHERE Amount > 1000`, then the same `HAVING`. `WHERE` would remove three orders before anything was added. Koala's total would be 1,200, and Bear would have no rows at all. The result would be Koala alone, and its total would be 50 too low.",
           "followups": [
-            "What if both filters were in one query?",
             "How would I find customers with over five orders?",
-            "Can WHERE contain SUM at all?"
+            "What if the limit were exactly 1,250?",
+            "How would I sort the customers by total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.where-vs-having.card-matters.v1",
+          "id": "isc-sql-queries.where-vs-having.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two answer different questions, and mixing them up lets something large slip through in small pieces.\n\nSuppose a policy requires a review of vendors paid more than $10,000. A filter on single payments finds nobody, because one vendor was paid $4,000 three times. The vendor's **$12,000** goes unreviewed. Splitting a big amount into small ones is a well-known way around an approval limit, and only a test on totals can see it.\n\nThe reverse also happens: a reviewer wants large invoices and gets customers with many small ones. The list is not wrong. It answers a question that nobody asked.",
+          "text": "Large sums can be made of small pieces. A filter on single rows sees the pieces and never the sum.\n\nSuppose Kodiak Co. requires the controller to review any vendor paid more than $10,000 in a month. The clerk who prepares the list uses `WHERE Amount > 10000`. It returns two payments, and the controller reviews both.\n\nA third vendor was paid $4,000 three times in the month, for $12,000. No single payment is over the limit, so the vendor is not on the list. The purchasing agent who approves these payments gets part of the money back from the vendor, and learned long ago to keep each one small. Over a year, that comes to 12 × $12,000 = $144,000. Kodiak is paying for work that was overpriced or never done.\n\nThe controller did the review every month, exactly as the policy asks. The list was the weak point.\n\nGrouping by vendor and testing `HAVING SUM(Amount) > 10000` would have put the vendor on the first month's list. Splitting an amount to stay under a limit is an old trick, and only a test on totals can see it.",
           "followups": [
-            "How would the split-payment query look?",
-            "Does the order of the clauses affect the total?",
-            "What else can HAVING test besides SUM?"
+            "What would the full query for this review look like?",
+            "How would I also limit it to one month?",
+            "Can HAVING count the payments to each vendor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.where-vs-having.card-plain": 1,
-        "isc-sql-queries.where-vs-having.card-example": 1,
-        "isc-sql-queries.where-vs-having.card-matters": 1
+        "isc-sql-queries.where-vs-having.card-example": 2,
+        "isc-sql-queries.where-vs-having.card-matters": 2,
+        "isc-sql-queries.where-vs-having.card-detail": 1
       }
     },
     {
@@ -993,37 +1014,37 @@
       "hash": "e32d6a2bca0a",
       "answers": [
         {
-          "id": "isc-sql-queries.where-and-having-together.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two sieves, one after the other. The first works on single bills, and only open ones get through. Vendor A arrives with 1,200 of bills, but 900 of that is already paid and is caught in the first sieve. Only 300 goes on.\n\nThen the bills are added up by vendor. The second sieve keeps totals above 1,000. A has 300 and is out. B has 700 + 500 = 1,200 and is in.\n\nA's lifetime total of 1,200 is **never seen**. By the time anything is added, the paid bill is gone.",
+          "id": "isc-sql-queries.where-and-having-together.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two filters run one after the other, and the second sees only what the first left behind.\n\n**Walk the four bills through.**\n\n1. **`FROM`** reads A's bills of 900 (paid) and 300 (open), and B's of 700 and 500 (both open).\n2. **`WHERE Status = 'Open'`** removes A's 900. Three bills are left.\n3. **`GROUP BY Vendor`** makes two groups: A with 300, and B with 700 + 500 = 1,200.\n4. **`HAVING SUM(Amount) > 1000`** keeps B and drops A.\n\nVendor A's bills add up to 900 + 300 = 1,200 in all, the same as B's. The query never works out that number for A, because the paid bill is gone before anything is added.\n\n**What the total means.** `SUM(Amount)` is the total of *open* bills. The column is named Owed, which is fair. A heading such as \"Vendors with more than $1,000 of bills\" would not be.\n\n**At the limit.** `>` leaves out a total of exactly 1,000. `>=` would keep it.\n\n**If a status were missing,** that bill would be removed as well, since NULL is not known to equal 'Open'.\n\nOn the exam, the tempting wrong choice lists both vendors at 1,200. It comes from adding first and filtering later. Cross out the rows that `WHERE` removes before you add anything.",
           "followups": [
-            "What would happen without the WHERE line?",
-            "Would a total of exactly 1000 be returned?",
-            "What if A's paid bill had no status?"
+            "How would I show paid and open totals side by side?",
+            "Why can't the total test go in WHERE?",
+            "What would the query return with no HAVING clause?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.where-and-having-together.card-example.v1",
+          "id": "isc-sql-queries.where-and-having-together.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. looks for people with more than 40 **approved** hours:\n\n| Name | Approved | Hours |\n|---|---|---:|\n| Ana | Yes | 30 |\n| Ana | No | 20 |\n| Sam | Yes | 25 |\n| Sam | Yes | 20 |\n\n```sql\nSELECT Name, SUM(Hours) AS Total\nFROM Timesheets\nWHERE Approved = 'Yes'\nGROUP BY Name\nHAVING SUM(Hours) > 40;\n```\n\n`WHERE` drops Ana's 20 hours, so her total is 30. Sam's is 25 + 20 = 45. The result is one row: **Sam, 45**.\n\nWithout `WHERE`, Ana would be there too, with 50 hours, 20 of which nobody has approved.",
+          "text": "Grizzly Inc. looks for people with more than 40 *approved* hours.\n\n| Name | Approved | Hours |\n|---|---|---:|\n| Ana | Yes | 30 |\n| Ana | No | 20 |\n| Sam | Yes | 25 |\n| Sam | Yes | 20 |\n\n```sql\nSELECT Name, SUM(Hours) AS Total\nFROM Timesheets\nWHERE Approved = 'Yes'\nGROUP BY Name\nHAVING SUM(Hours) > 40;\n```\n\n1. **`WHERE`** drops Ana's 20 hours, which nobody approved. Three rows are left.\n2. **`GROUP BY`** gives Ana a total of 30 and Sam 25 + 20 = 45.\n3. **`HAVING`** drops Ana, because 30 is not more than 40. The result is one row: **Sam, 45**.\n\n**Change one fact.** Suppose the `WHERE` line were left out. Ana's total would be 30 + 20 = 50, and both people would be returned. Grizzly might then pay overtime for 10 hours that no supervisor has approved. Sam's line would be the same in both versions, so a check of Sam's hours alone would not show the mistake.",
           "followups": [
-            "What if the hours test were in WHERE instead?",
             "How would I list people with unapproved hours?",
-            "Could the approval test go in HAVING?"
+            "What if one approval field were NULL?",
+            "What if the hours test were in WHERE instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.where-and-having-together.card-matters.v2",
+          "id": "isc-sql-queries.where-and-having-together.card-matters.v3",
           "preset": "card-matters",
-          "text": "A reader sees one vendor on the list and may think that the company deals with nobody else of that size. The heading should say \"vendors with more than $1,000 of **open** bills\", because the first filter shaped every total.\n\nLeave out `WHERE`, and vendor A appears as owed $1,200 when it is owed $300. Someone paying from that list could pay a $900 bill twice.\n\nLeave out `HAVING`, and a report meant to show the large balances fills up with small ones.\n\nWorking the filters in order, on a few rows, is the quickest way to see whether a list means what its title says.",
+          "text": "Each filter shapes the list in its own way, and leaving one out gives a list that still looks finished.\n\nSuppose Panda Industries pays its larger vendors every Friday from this query.\n\n**With `WHERE` left out,** vendor A appears as owed $1,200. Of that, $900 was paid last month. The treasurer pays the full $1,200, so A receives the $900 twice. Cash is $900 too low, and Panda may not find out unless A says so. Repeated for 30 vendors, that is $27,000.\n\n**With `HAVING` left out,** no amount is wrong, but the list fills with small balances. The treasurer wanted to look closely at the large ones and now skims 400 lines. A bill of $80,000 with the wrong bank account gets the same quick glance as one for $15.\n\nA heading can mislead too. If the page says \"Vendors over $1,000,\" a reader may think that Panda deals with only one vendor of that size. A has $1,200 of bills in all.\n\nPutting both conditions into the title, \"Vendors with more than $1,000 of open bills,\" tells the reader what was filtered out and lets a reviewer check the query against it.",
           "followups": [
-            "Could the status test go in HAVING instead?",
-            "What total should the open bills agree with?",
-            "Which filter would I test first, and how?"
+            "What should the total of open bills agree with?",
+            "How would I test these filters on a few rows?",
+            "How would disputed bills be treated here?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1031,8 +1052,9 @@
       ],
       "versions": {
         "isc-sql-queries.where-and-having-together.card-plain": 1,
-        "isc-sql-queries.where-and-having-together.card-example": 1,
-        "isc-sql-queries.where-and-having-together.card-matters": 2
+        "isc-sql-queries.where-and-having-together.card-example": 2,
+        "isc-sql-queries.where-and-having-together.card-matters": 3,
+        "isc-sql-queries.where-and-having-together.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "584d7af11d46",
       "answers": [
         {
-          "id": "isc-sql-queries.nulls-in-groups.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you sort the mail into pigeonholes, a letter with no name still has to go somewhere. You make one extra pigeonhole marked \"no name\" and put all such letters there. You do not throw them away.\n\n`GROUP BY` does that. `COUNT(*)` counts the letters in that hole: 3. `COUNT(Status)` counts the names written on them: 0.\n\nA filter is harsher. Ask for \"letters that are not for Ana\", and the nameless ones are skipped. So a summary by group is the better way to see **everything**, as long as you notice that one of the lines has a blank for a label.",
-          "followups": [
-            "Does DISTINCT also show one NULL?",
-            "Where does the NULL group appear in the list?",
-            "Would blank text form its own group?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-sql-queries.nulls-in-groups.card-example.v2",
-          "preset": "card-example",
-          "text": "| Region | Orders | Total |\n|---|---:|---:|\n| East | 1 | 50 |\n| West | 2 | 400 |\n| NULL | 2 | 200 |\n\nCub Co.'s summary keeps orders with no region as their own group, so 50 + 400 + 200 = 650 matches the table. The filter `WHERE Region <> 'West'` returns only East, silently dropping the NULL rows.",
-          "followups": [
-            "What would COUNT(Region) show for each group?",
-            "How should Cub present the $200?",
-            "What could cause orders with no region?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-sql-queries.nulls-in-groups.card-matters.v2",
-          "preset": "card-matters",
-          "text": "A NULL group can print as a blank label, so someone may delete it as a glitch. The totals then stop matching the ledger. That line may hold real money, such as orders with no region. Grouping keeps it, so a summary by group is a good first check of a new file.",
+          "id": "isc-sql-queries.nulls-in-groups.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`GROUP BY` has to put every row somewhere, so all the rows with no status share one group. This differs from a comparison, in which one NULL is never known to equal another. For grouping, SQL simply treats them as alike. `DISTINCT` does the same and lists NULL once.\n\n**Reading the line.** Inside the NULL group, the usual rules for aggregates hold.\n\n- `COUNT(*)` counts rows: 3.\n- `COUNT(Status)` counts values, and there are none: 0.\n- `SUM(Amount)` adds the three amounts as normal, since the amounts are not missing.\n\n**Why this helps an auditor.** Every row of the table is in exactly one group. So the counts and totals of all the groups add up to the whole table, and the summary can be reconciled. A filter such as `Status <> 'Paid'` loses the three rows without a word.\n\n**What to watch for.** The label may print as an empty space, first or last depending on the database, and it is easy to take for a stray line. Text that is blank but not NULL forms its own group, so two lines may look unlabeled.\n\n**A later filter can still drop the group.** `HAVING Status <> 'Paid'` would remove it, for the same reason that `WHERE` would.\n\nOn the exam, \"the rows are ignored\" is a tempting wrong choice, along with \"each NULL forms its own group.\"",
           "followups": [
             "How do I list the rows in the NULL group?",
-            "Which filters would drop these rows?",
-            "What does the summary need to reconcile to?"
+            "How could the group get a clearer label?",
+            "Which other place treats NULLs as alike?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-sql-queries.nulls-in-groups.card-example.v3",
+          "preset": "card-example",
+          "text": "Koala Co. has five orders and summarizes them with `GROUP BY Region`.\n\n| Region | COUNT(*) | COUNT(Region) | Total |\n|---|---:|---:|---:|\n| East | 1 | 1 | 50 |\n| West | 2 | 2 | 400 |\n| NULL | 2 | 0 | 200 |\n\n1. **Add the row counts:** 1 + 2 + 2 = 5, which agrees with the table.\n2. **Add the totals:** 50 + 400 + 200 = **$650**, which agrees too.\n3. **Compare a filter.** `WHERE Region <> 'West'` returns the East order only, for $50. The two orders with no region, for $200, are skipped.\n\nThe summary shows that something is missing, and how much it is worth. The filter shows neither.\n\n**Change one fact.** Suppose one of the two orders had an empty string for its region, not a NULL. In most databases, it would form a fourth group with `COUNT(Region)` of 1. The report would show two lines with no visible label. The totals would still come to $650. Only the third column would tell the two lines apart.",
+          "followups": [
+            "What would SELECT DISTINCT Region return?",
+            "What should Koala do about the $200?",
+            "What would COALESCE(Region, 'Unknown') do here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-sql-queries.nulls-in-groups.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The line with no label is where the unfinished records are gathered. It can look like a fault in the report, and people tidy up faults.\n\nSuppose Bear Co.'s accountant prepares sales by region for the board. The report has an unlabeled line at the bottom with 85 orders for $340,000. It looks like a glitch, so the accountant deletes it before sending the report. The four regions now add up to $3,660,000, while the ledger shows $4,000,000.\n\nThe board reads that sales are $340,000 lower than they are. The West's manager, whose team made most of those sales, misses a bonus target and loses a payment that was earned. The orders had no region because a new website did not send one, and nobody repairs the website, since the only sign of the problem has been removed.\n\nLeaving the line in and labeling it \"Region not recorded\" would have cost nothing. The totals would have agreed with the ledger, and someone would have asked where 85 orders came from.\n\nThat is why a summary by group makes a good first look at a new file. It keeps the rows that filters drop.",
+          "followups": [
+            "What should the regional totals reconcile to?",
+            "Which constraint would make region a required field?",
+            "How do I find where the 85 orders came from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.nulls-in-groups.card-plain": 1,
-        "isc-sql-queries.nulls-in-groups.card-example": 2,
-        "isc-sql-queries.nulls-in-groups.card-matters": 2
+        "isc-sql-queries.nulls-in-groups.card-example": 3,
+        "isc-sql-queries.nulls-in-groups.card-matters": 3,
+        "isc-sql-queries.nulls-in-groups.card-detail": 1
       }
     },
     {
@@ -1087,46 +1110,47 @@
       "hash": "6eb260ebe40e",
       "answers": [
         {
-          "id": "isc-sql-queries.case-first-true-condition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "`CASE` reads its list from the top and stops at the first line that fits. It does not look for the best fit.\n\nAn invoice 120 days late meets \"more than 30\" on the first line, so it is stamped \"Late\", and the reading stops. The line about 90 days never gets a look. And since everything over 90 is also over 30, that second line can **never** be reached by anything.\n\nThe cure is to ask the hardest question first. More than 90? If not, more than 30? If not, current. Each invoice then falls out at the highest step it reaches.",
+          "id": "isc-sql-queries.case-first-true-condition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`CASE` works like a list of questions asked in order. The first yes gives the answer, and the rest are not asked.\n\n**For 120 days:** is it more than 30? Yes, so the result is 'Late'. The test for more than 90 is never reached.\n\n**Why the second line can never fire.** Every number above 90 is also above 30. Whatever could pass the second test has already passed the first. The line is there, but it does nothing.\n\n**The repair.** Put the narrowest test first:\n\n```sql\nCASE\n  WHEN Days > 90 THEN 'Very late'\n  WHEN Days > 30 THEN 'Late'\n  ELSE 'Current'\nEND\n```\n\nNow 120 gives 'Very late', 60 gives 'Late', and 10 gives 'Current'. Another way is to write full ranges, such as `Days > 30 AND Days <= 90`, and then the order does not matter.\n\n**What reaches `ELSE`.** Any row that passes no test, including one where Days is NULL, since a comparison with NULL is unknown. So an invoice with no due date is labeled 'Current', which may be far from true. With no `ELSE`, the result would be NULL.\n\nOn the exam, test the largest value first. If it stops at an early, broad condition, the order is wrong. The tempting choice is 'Very late', because it describes the invoice best. `CASE` does not look for the best fit.",
           "followups": [
-            "What does ELSE do with a missing number?",
-            "What if there is no ELSE?",
-            "Does the order matter for ranges that do not overlap?"
+            "How do I flag invoices with no due date?",
+            "What does CASE do inside a SUM?",
+            "Does an overlap matter if the order is right?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.case-first-true-condition.card-example.v1",
+          "id": "isc-sql-queries.case-first-true-condition.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries gives discounts by quantity:\n\n```sql\nSELECT Qty,\n  CASE\n    WHEN Qty >= 10 THEN '5%'\n    WHEN Qty >= 100 THEN '15%'\n    ELSE 'None'\n  END AS Discount\nFROM Orders;\n```\n\n| Qty | As written | With 100 tested first |\n|---:|---|---|\n| 4 | None | None |\n| 40 | 5% | 5% |\n| 250 | 5% | **15%** |\n\nThe order for 250 meets the first test, since 250 is at least 10, so the 15% line is never read. The first two orders come out right either way, and that is how the error survives a quick check.",
+          "text": "Panda Industries sets discounts by quantity with this expression:\n\n```sql\nCASE\n  WHEN Qty >= 10 THEN '5%'\n  WHEN Qty >= 100 THEN '15%'\n  ELSE 'None'\nEND\n```\n\n| Qty | As written | With 100 tested first |\n|---:|---|---|\n| 4 | None | None |\n| 40 | 5% | 5% |\n| 250 | 5% | **15%** |\n\n1. **Qty 4** fails both tests and falls to `ELSE`.\n2. **Qty 40** passes the first test. That is right in both versions.\n3. **Qty 250** is at least 10, so it stops at the first line and gets 5%. The 15% line is never read.\n\nTwo of the three results are correct, so a quick check on small orders would pass.\n\n**Change one fact.** Suppose Qty were missing on an order. Neither test is true for a NULL, so the order would get 'None', whichever test comes first. If the customer had in fact ordered 300, the right discount would be lost, and changing the order of the tests would not bring it back.",
           "followups": [
-            "How would I test every branch of a CASE?",
-            "What discount would a missing quantity get?",
-            "Could the first test be written as a range?"
+            "How would I test every branch of this CASE?",
+            "What would the result be with no ELSE?",
+            "How could the first test be written as a range?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.case-first-true-condition.card-matters.v1",
+          "id": "isc-sql-queries.case-first-true-condition.card-matters.v2",
           "preset": "card-matters",
-          "text": "An aging report built this way has no \"Very late\" group. Everything over 90 days is sitting among the merely late, where a lower loss rate applies. The allowance for credit losses comes out **too small**, and net receivables too high. Nobody calls the customers who are most likely not to pay.\n\nThe totals still reconcile, so the usual check does not catch it. Each invoice is counted once, in the wrong place.\n\nWhat gives it away is a group you expected and do not see. Read the conditions from the top, and ask whether anything can ever reach the last one.",
+          "text": "An aging report sorts receivables by how late they are, and the oldest group is the one expected to lose the most. If the tests are in the wrong order, that group is empty and its invoices are sitting among the milder ones.\n\nSuppose Kodiak Co. expects to lose 5% of its late receivables and 40% of its very late ones. It has $500,000 that is 31 to 90 days late and $200,000 that is more than 90 days late.\n\n- **Correct allowance:** 5% × $500,000 + 40% × $200,000 = $25,000 + $80,000 = $105,000.\n- **With the faulty `CASE`:** all $700,000 is 'Late', so 5% × $700,000 = $35,000.\n\nThe allowance for credit losses is $105,000 - $35,000 = $70,000 too low. Net receivables and income are overstated by that amount, before tax. A bank that lends against receivables lends too much.\n\nThe total still agrees with the ledger, since every invoice is counted once. Reconciling cannot find this mistake.\n\nWhat gives it away is a group that should be there and is not. An aging report with nothing over 90 days is either very good news or a sign that a line of the query can never be reached.",
           "followups": [
-            "Which checks catch CASE errors?",
-            "How does an aging schedule use these groups?",
-            "Can CASE be used inside a SUM?"
+            "What two checks catch most CASE errors?",
+            "How would I write this aging with more groups?",
+            "Where would an invoice with no due date go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.case-first-true-condition.card-plain": 1,
-        "isc-sql-queries.case-first-true-condition.card-example": 1,
-        "isc-sql-queries.case-first-true-condition.card-matters": 1
+        "isc-sql-queries.case-first-true-condition.card-example": 2,
+        "isc-sql-queries.case-first-true-condition.card-matters": 2,
+        "isc-sql-queries.case-first-true-condition.card-detail": 1
       }
     },
     {
@@ -1134,46 +1158,47 @@
       "hash": "fe04b009646e",
       "answers": [
         {
-          "id": "isc-sql-queries.customers-over-a-total.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Take each test, and ask, \"Could I answer this by looking at one invoice?\"\n\nIs it open? Yes, that is written on the invoice. So the test can be made early, one invoice at a time. Does the customer owe more than $10,000? No single invoice can tell you that. You must first gather all of the customer's invoices and add them up. So the test has to wait.\n\n**One invoice, `WHERE`. A pile of invoices, `HAVING`.** The order matters as well: clear out the paid ones first, or the pile will be too high.",
+          "id": "isc-sql-queries.customers-over-a-total.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Split the sentence into its two tests, and ask of each whether a single invoice could answer it.\n\n- **\"Open\"** is written on each invoice. The test can be made at once, so it goes in `WHERE`.\n- **\"Total over $10,000\"** is not on any invoice. It exists only after a customer's invoices are added, so it goes in `HAVING`.\n\n**The complete query:**\n\n```sql\nSELECT CustomerID,\n  SUM(Amount) AS OpenTotal\nFROM Invoices\nWHERE Status = 'Open'\nGROUP BY CustomerID\nHAVING SUM(Amount) > 10000;\n```\n\n**What goes wrong if a test is moved or changed.**\n\n- `WHERE Amount > 10000` compares each invoice with the limit. A customer with many small invoices is missed.\n- `WHERE SUM(Amount) > 10000` is an error, because no totals exist yet.\n- `HAVING Status = 'Open'` breaks the rule for grouped queries, since Status is neither grouped nor inside a function.\n- With no status test, paid invoices are added in, and the totals are too high.\n\n**A question about the objective.** \"Open\" may leave out disputed invoices, which are not paid either. If the aim is to know what customers owe, `Status IN ('Open', 'Disputed')` may fit better.\n\nOn the exam, underline the word \"total\" in the objective. The choice that puts that amount in `HAVING` and the status in `WHERE` is the one to take.",
           "followups": [
-            "What would the complete query look like?",
-            "What if I also need the customer's name?",
-            "What about disputed invoices?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-sql-queries.customers-over-a-total.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. wants vendors paid more than 5000 in 2026:\n\n| Vendor | PaidOn | Amount |\n|---|---|---:|\n| A | 2025-12-20 | 4000 |\n| A | 2026-03-02 | 3000 |\n| B | 2026-02-10 | 2500 |\n| B | 2026-06-05 | 3500 |\n\n```sql\nSELECT Vendor, SUM(Amount) AS Paid\nFROM Payments\nWHERE PaidOn >= '2026-01-01'\n  AND PaidOn < '2027-01-01'\nGROUP BY Vendor\nHAVING SUM(Amount) > 5000;\n```\n\nEach payment has its own date, so the year goes in `WHERE`. That leaves A with 3000 and B with 2500 + 3500 = 6000. Only **B** passes. Without the date test, A would show 7000 and be listed as well.",
-          "followups": [
-            "What if the amount test were in WHERE?",
-            "How would I sort the vendors by total?",
-            "Would a payment with no date be counted?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "isc-sql-queries.customers-over-a-total.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A credit manager uses this list to decide whose orders to hold. Put the tests in the wrong places, and the wrong customers are held.\n\nWith `WHERE Amount > 10000`, a customer with six open invoices of $3,000 is missed. That customer owes **$18,000**, and the next order ships. With the status test left out, a good customer who bought and paid for $50,000 this year appears as a debtor, and their order is stopped for no reason.\n\nOne mistake costs the company money, and the other costs it a customer. Neither gives any sign on the screen.",
-          "followups": [
-            "How would I compare each total with a credit limit?",
-            "Should disputed invoices count toward the total?",
+            "How do I add the customer's name to the result?",
+            "How would I list the largest totals first?",
             "What if some invoices have no status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-sql-queries.customers-over-a-total.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. wants the vendors that it paid more than 5,000 in 2026.\n\n| Vendor | PaidOn | Amount |\n|---|---|---:|\n| A | 2025-12-20 | 4000 |\n| A | 2026-03-02 | 3000 |\n| B | 2026-02-10 | 2500 |\n| B | 2026-06-05 | 3500 |\n\n1. **Sort the tests.** Each payment has its own date, so the year goes in `WHERE`. The total needs a group, so it goes in `HAVING SUM(Amount) > 5000`.\n2. **Apply `WHERE`.** A's payment from 2025 is removed.\n3. **Group and add.** A has 3,000. B has 2,500 + 3,500 = 6,000.\n4. **Apply `HAVING`.** Only **vendor B** is returned, with 6,000.\n\n**Change one fact.** Suppose the amount test were in `WHERE`, as `Amount > 5000`. No single payment is that large, so nothing would be returned, and Bear would conclude that it has no vendor of that size. Now suppose the amount test stayed in `HAVING` and the date test were left out. A would show 4,000 + 3,000 = 7,000 and look like the larger vendor.",
+          "followups": [
+            "How should the date test for 2026 be written?",
+            "Would a payment with no date be counted?",
+            "What would the query return with a limit of 6,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "isc-sql-queries.customers-over-a-total.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A credit manager uses a list like this to decide whose orders to stop. If the tests are in the wrong place, the wrong customers are stopped.\n\n**A customer who should be on the list and is not.** Suppose Grizzly Inc. tests `WHERE Amount > 10000`. A customer with six open invoices of $3,000 owes 6 × $3,000 = $18,000. No invoice is over the limit, so the customer does not appear, and the next order ships. When it fails to pay, Grizzly loses the $18,000 and the new shipment too.\n\n**A customer who should not be on the list and is.** Suppose the status test is left out. A customer who bought $50,000 of goods this year and paid for all of it shows up with a \"balance\" of $50,000. Grizzly holds the next order. The customer, who owes nothing, buys from someone else.\n\nThe first mistake costs money, and the second costs a good customer. Neither shows on the screen, because each list holds real customers and real invoices.\n\nTo check, pick one customer from the list and one who is missing, and add up their open invoices by hand.",
+          "followups": [
+            "How would I compare each total with a credit limit?",
+            "Should disputed invoices count toward the total?",
+            "What should all the open totals add up to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.customers-over-a-total.card-plain": 1,
-        "isc-sql-queries.customers-over-a-total.card-example": 1,
-        "isc-sql-queries.customers-over-a-total.card-matters": 1
+        "isc-sql-queries.customers-over-a-total.card-example": 2,
+        "isc-sql-queries.customers-over-a-total.card-matters": 2,
+        "isc-sql-queries.customers-over-a-total.card-detail": 1
       }
     }
   ]

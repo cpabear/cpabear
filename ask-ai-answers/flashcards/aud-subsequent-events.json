@@ -6,46 +6,47 @@
       "hash": "112052fe322e",
       "answers": [
         {
-          "id": "aud-subsequent-events.deciding-question.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The balance sheet is a photograph taken on one day, but it is developed weeks later. In between, news arrives. Some of it helps you see what was already in the picture: the shape in the corner turns out to be a crack in the wall. That belongs in the photo, so the numbers change.\n\nOther news is about something that walked in after the shutter clicked. The photo was right as taken, so the numbers stay, and a note tells readers what has happened since if it is big enough to affect them.",
+          "id": "aud-subsequent-events.deciding-question.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The balance sheet describes one day. News that arrives afterward either tells you more about that day or tells you about a later one, and the question sorts the two.\n\n**Recognized (Type 1).** The condition was already there at year-end, and the later event only gives better evidence of it. Many year-end figures are estimates: what customers will pay, what a lawsuit will cost. When a January ruling shows the true cost of an October accident, the year-end estimate is replaced with the better number.\n\n**Nonrecognized (Type 2).** The condition arose after year-end. The December figures were right for December, so changing them would make them wrong. But if the event is material, readers would be misled by silence, so a note describes it.\n\nLook for the date of the **condition**, not the date of the event. A lawsuit filed in January over an October injury concerns a year-end condition. The same suit over a January injury does not. The filing date is the same.\n\nTwo things do not decide the type. Size does not: a huge fire in February is still nonrecognized. Neither does the kind of event: a customer's bankruptcy can fall on either side, depending on why the customer failed.\n\nMateriality comes in second. It decides whether a nonrecognized event needs a note. It never turns a nonrecognized event into an adjustment.",
           "followups": [
-            "Which events are usually recognized?",
-            "What must a note about a nonrecognized event say?",
-            "Does the size of the event decide its type?"
+            "What must the note about a nonrecognized event say?",
+            "How do falling market prices fit this test?",
+            "Until what date does the company look for these events?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.deciding-question.card-example.v1",
+          "id": "aud-subsequent-events.deciding-question.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. has a December 31 year-end. Two things happen the next month.\n\nOn January 14, a court orders Koala to pay $400,000 over a defective heater it sold in October. Koala had accrued $250,000. The harm was done before year-end, and the ruling only shows its cost, so the liability is **adjusted** to $400,000.\n\nOn January 22, a Koala truck causes an accident, and the injured driver sues for the same $400,000. Nothing about that accident existed on December 31, so nothing is recorded in Year 1. Koala **discloses** it if it is material.",
+          "text": "Koala Co. has a December 31 year-end. Two things happen in January, before its statements are issued.\n\n1. **January 14: a court ruling.** Koala must pay $400,000 over a defective heater it sold in October. It had accrued $250,000. The injury happened before year-end, so the condition existed on December 31, and the ruling shows what it cost. Koala **adjusts** the Year 1 liability by $400,000 - $250,000 = $150,000.\n2. **January 22: an accident.** A Koala truck hits a parked van, and the van's owner sues for $400,000. On December 31 there had been no accident, so there was no condition. Koala records nothing in Year 1 and **discloses** the suit if it is material.\n\nThe amounts are the same and both are legal claims. Only the date of the underlying harm differs.\n\n**Change one fact.** Suppose the truck accident happened on December 22 and the owner sued on January 22. The suit still arrives in January, but now the condition existed at year-end. Koala considers it in the Year 1 statements and accrues a loss if one is probable and can be reasonably estimated.",
           "followups": [
-            "What if the heater ruling came after the report date?",
-            "When will the truck lawsuit reach the financial statements?",
-            "What if Koala had accrued nothing for the heater?"
+            "Which procedures would find the January lawsuit?",
+            "What if Koala refuses to adjust the heater liability?",
+            "What if the ruling came after the auditor's report date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.deciding-question.card-matters.v1",
+          "id": "aud-subsequent-events.deciding-question.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sorting an event the wrong way puts a loss in the wrong year. Treat a long-troubled customer's collapse as \"new,\" and December's receivables and profit are overstated: a lender counts on cash that was already lost at year-end. Treat a February fire as \"old,\" and last year is charged with a loss that had not happened.\n\nManagers have a motive here too. Calling bad news nonrecognized moves it from the numbers to a note, where bonus formulas and loan covenants do not look. The auditor's test, whether the condition existed, takes that choice away.",
+          "text": "Sorting an event the wrong way puts a gain or loss in the wrong year, and the sorting is easy to bend. Management often prefers \"nonrecognized,\" because that moves bad news out of the figures and into a note, where bonus formulas and loan covenants do not reach it.\n\nSuppose Panda Industries reports $700,000 of income for Year 1. In January it settles a lawsuit over a July accident for $500,000, having accrued nothing. Management calls the settlement \"a January event\" and writes a note.\n\n- **Liabilities** at December 31 are $500,000 too low.\n- **Income before tax** is $500,000 too high. It should be $200,000.\n- **Year 2** is charged with a loss it did not cause.\n\nPanda's lender sees that a covenant requiring $600,000 of income has been met and renews the loan. In truth it was broken.\n\nThe error can also run the other way. Charging Year 1 for a February fire reports a loss that had not happened and makes Year 2 look better than it was.\n\nA test based on when the condition existed takes the choice away from the person who benefits from it. The auditor can check it against facts such as the date of the accident, instead of debating how the event feels.",
           "followups": [
-            "How does the auditor find out when a condition began?",
-            "Who decides the type first, management or the auditor?",
-            "Can good news be a recognized event?"
+            "What opinion follows if Panda will not adjust?",
+            "Who is responsible for evaluating subsequent events first?",
+            "Is an error found in January recognized or nonrecognized?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.deciding-question.card-plain": 1,
-        "aud-subsequent-events.deciding-question.card-example": 1,
-        "aud-subsequent-events.deciding-question.card-matters": 1
+        "aud-subsequent-events.deciding-question.card-example": 2,
+        "aud-subsequent-events.deciding-question.card-matters": 2,
+        "aud-subsequent-events.deciding-question.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "9c9f157a2027",
       "answers": [
         {
-          "id": "aud-subsequent-events.customer-bankruptcy.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A bankruptcy filing has a date, but the money trouble behind it usually started long before. If the customer was already sinking on December 31, the receivable was worth less than face value on that day, even though nobody had the court papers yet. The filing just confirms it.\n\nA sound customer ruined by a February fire is different. On December 31, it could have paid in full, so the year-end receivable was right. The filing looks the same in both cases; what you compare is the customer's health on the balance sheet date.",
+          "id": "aud-subsequent-events.customer-bankruptcy.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both customers filed in February, but the filing date is not what matters. The question is whether the receivable was already impaired on December 31.\n\n**The long-failing customer.** Its cash was running out before year-end. The receivable was worth less than its face amount on that day, even though no court papers existed. The filing confirms it, so the company raises the year-end allowance and the expense goes in the year just ended.\n\n**The fire victim.** On December 31 this customer was healthy and could have paid in full. The February fire created the problem, so the year-end receivable was measured correctly. The loss belongs to the new year, with a note now if it is material.\n\nA bankruptcy is usually recognized, because companies rarely collapse overnight. Treat that as the starting point, then look for a sudden outside cause that would change it.\n\nThe evidence is in the customer's history: late payments, partial payments, returned checks, a disputed balance, or news of store closings before year-end all point to an old condition. A record of prompt payment up to the disaster points to a new one.\n\nExam questions plant one of these clues in the facts. \"Had been paying late for months\" means adjust. \"Its only plant was destroyed in February\" means disclose. If a question gives you only the filing date, it has not given you enough.",
           "followups": [
-            "What evidence shows a customer was failing at year-end?",
-            "Which account changes in the recognized case?",
-            "When is the fire victim's bad debt recorded?"
+            "What else counts as a recognized subsequent event?",
+            "What must the note about the fire victim's debt include?",
+            "Which procedures bring a customer's bankruptcy to light?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.customer-bankruptcy.card-example.v1",
+          "id": "aud-subsequent-events.customer-bankruptcy.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is owed money by two retailers at December 31, and both go bankrupt on February 10.\n\n**Elm Stores** owes $120,000. It had bounced two checks in the fall and closed half its shops by November. Its trouble was there at year-end, so Cub raises its Year 1 allowance.\n\n**Oak Outfitters** owes $90,000. It paid every bill on time until January 20, when thieves emptied its only warehouse, which was uninsured. That condition is new, so the Year 1 allowance stays as it is, and Cub discloses the loss if it is material.\n\nSame day, same court, opposite treatment.",
+          "text": "Two retailers owe Cub Co. money at December 31, and both file for bankruptcy on February 10, before the auditor's report is dated.\n\n1. **Elm Stores owes $120,000.** It returned two checks unpaid in the fall and had closed half of its shops by November. Cub's lawyer expects to recover 25%, or $30,000. The trouble existed at year-end, so the allowance for Elm should be $120,000 - $30,000 = **$90,000**. Cub had allowed $20,000, so it adds $90,000 - $20,000 = $70,000 in Year 1.\n2. **Oak Outfitters owes $90,000.** It paid every bill on time until January 20, when a fire destroyed its only warehouse, which was uninsured. The condition is new. The Year 1 allowance for Oak stays as it was, and Cub discloses the likely loss if it is material.\n\n**Change one fact.** Suppose Oak had also been four months behind on its bills in December. The fire finished it off, but the receivable was already in doubt at year-end. Cub would have to reconsider how much of Oak's balance was collectible on December 31 and adjust for that part.",
           "followups": [
-            "By how much would Cub raise the allowance for Elm?",
-            "What would the auditor read to check Elm's history?",
-            "What if Oak had also been paying late?"
+            "How does Cub's auditor check Elm's payment history?",
+            "When does Oak's loss reach the income statement?",
+            "What if management will not raise the allowance for Elm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.customer-bankruptcy.card-matters.v1",
+          "id": "aud-subsequent-events.customer-bankruptcy.card-matters.v2",
           "preset": "card-matters",
-          "text": "Management will often describe a February bankruptcy as a shock, because a shock leaves last year's profit alone. If the auditor accepts that without looking at the customer's payment history, the December receivables stay overstated, and a bank lending against them counts an asset that was already going bad.\n\nThe opposite mistake hurts as well. Writing down a sound year-end receivable because of a later disaster makes Year 1 look worse than it was and Year 2 better, which misleads anyone comparing the two.",
+          "text": "Management will often call a February bankruptcy a shock. A shock leaves last year's profit alone, so the description deserves a check against the customer's record.\n\nSuppose Grizzly Inc. borrows against its receivables, and its bank lends 80% of the balance. One customer owes $1,000,000. It stopped paying in September and files for bankruptcy on February 3, with nothing left for creditors. Grizzly treats the filing as nonrecognized and mentions it in a note.\n\n- **Receivables** at December 31 are overstated by $1,000,000.\n- **Income before tax** is overstated by the same amount.\n- **The bank** has lent $1,000,000 × 80% = $800,000 against an account that was already worthless.\n\nAn auditor who read the customer's payment history would have seen five months of silence before the filing. The bank carries the loss because no one asked when the trouble began.\n\nThe opposite error misleads too. Writing off a sound December receivable because of a February fire makes Year 1 look worse than it was and Year 2 better. Someone comparing the two years sees an improvement that never took place. Asking what condition the customer was in on December 31 puts each loss in the year that caused it.",
           "followups": [
-            "How do cash receipts after year-end help here?",
             "Is a customer's bankruptcy usually recognized or nonrecognized?",
-            "What does the auditor do if management will not adjust?"
+            "What opinion follows if Grizzly will not adjust?",
+            "Does the auditor look for such filings after the report date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.customer-bankruptcy.card-plain": 1,
-        "aud-subsequent-events.customer-bankruptcy.card-example": 1,
-        "aud-subsequent-events.customer-bankruptcy.card-matters": 1
+        "aud-subsequent-events.customer-bankruptcy.card-example": 2,
+        "aud-subsequent-events.customer-bankruptcy.card-matters": 2,
+        "aud-subsequent-events.customer-bankruptcy.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "98e6163d3664",
       "answers": [
         {
-          "id": "aud-subsequent-events.sorting-events.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Finding a mistake in January does not mean the mistake was made in January. If a December number was wrong, it was wrong on December 31, and the discovery only tells you so. You fix it.\n\nBorrowing money by issuing bonds and being hit by a flood are things that actually happened after year-end. On December 31, the company had no such debt and its building was dry, so changing that day's balance sheet would make it false. Readers may still need to know, which is what the note is for.",
+          "id": "aud-subsequent-events.sorting-events.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Take each event and ask what was true on December 31.\n\n- **The error.** If a December balance was recorded wrongly, it was wrong on December 31. Finding it in January is only the discovery. The statements have not gone out yet, so the company corrects them. A fraud found after year-end works the same way when it already affected the year-end balances.\n- **The bond issue.** On December 31 the company had neither the cash nor the debt. Both came into being when the bonds were sold. Recording them early would show a liability that did not exist. Issuing stock is treated the same way.\n- **The flood.** On December 31 the building was dry and whole. The damage is a loss of the new year.\n\nThe last two are disclosed if material because they change what a reader should expect. New debt means new interest and repayments. A flood may stop production.\n\nThe trap is to sort by how serious an event feels. A flood is dramatic and a bookkeeping slip is dull, so candidates adjust for the flood. The dull item is the only one that makes the December figures wrong.\n\nA second trap is the word \"found\" or \"discovered.\" It places the discovery after year-end, which tempts people to call the event new. Ask when the error was made, not when somebody noticed it.",
           "followups": [
-            "What if the error found was a fraud?",
-            "Is a stock issue treated like a bond issue?",
-            "How would a note describe the flood?"
+            "How is a business combination completed after year-end treated?",
+            "What does the note about the flood have to say?",
+            "What if the flood's cost cannot be estimated yet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.sorting-events.card-example.v1",
+          "id": "aud-subsequent-events.sorting-events.card-example.v2",
           "preset": "card-example",
-          "text": "In January, before the auditor's report is dated, Polar Inc. has three pieces of news:\n\n- It buys a small competitor.\n- Its accountant finds that an $80,000 December sale was invoiced and recorded twice.\n- A storm sinks a barge carrying its goods.\n\nOnly the duplicate invoice touches December 31. Revenue and receivables were too high that day, so both come down by $80,000 in the Year 1 statements.\n\nThe purchase and the storm began after year-end. Polar leaves its Year 1 balances alone and describes each in a note if it is material.",
+          "text": "In January, before the auditor's report is dated, Polar Inc. has three pieces of news about the year ended December 31, Year 1.\n\n1. **It buys a small competitor for $2,000,000.** On December 31 there was no purchase, so the event is nonrecognized. Polar discloses it if it is material.\n2. **Its accountant finds that an $80,000 December sale was recorded twice.** Revenue and receivables were too high on December 31. The event is recognized, so Polar **adjusts** the Year 1 statements.\n3. **A storm sinks a barge carrying its goods.** The goods were safe at year-end. The event is nonrecognized, and disclosed if material.\n\nThe correction for the second item, before tax, is:\n\n```journal\nDr. Sales Revenue[r] 80,000\nCr. Accounts Receivable[a] 80,000\n```\n\n**Change one fact.** Suppose the storm hit on December 29, and Polar heard about the barge only on January 6. Now the goods were already lost at year-end. The news arrived in January, but the loss belongs to Year 1, so Polar adjusts for it.",
           "followups": [
-            "Would income taxes change as well?",
-            "What if the $80,000 is immaterial?",
-            "Which procedures would find the purchase?"
+            "Which procedure would reveal the purchase of the competitor?",
+            "What if the double-recorded sale turned out to be fraud?",
+            "Which date ends the auditor's search for such events?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.sorting-events.card-matters.v1",
+          "id": "aud-subsequent-events.sorting-events.card-matters.v2",
           "preset": "card-matters",
-          "text": "A dramatic event pulls attention, and a flood feels more serious than a bookkeeping slip. Yet the slip is the one that makes the year-end numbers wrong. An auditor who sorts by drama might let the error go to \"next year's books\" and leave investors with overstated earnings.\n\nRecording the bonds would mislead in another way. The December balance sheet would show cash and debt that did not exist, and a lender working out how much the company owed at year-end would get the wrong answer.",
+          "text": "The three events compete for attention, and the wrong one tends to win. A flood gets meetings, photographs, and a paragraph in the notes. An error found by a clerk may be waved off as something to \"fix in next year's books.\"\n\nSuppose Kodiak Co. finds in January that year-end inventory was overstated by $300,000 because a storeroom was counted twice. In the same month, a flood does $900,000 of damage. Kodiak records the flood in Year 1 and carries the error into Year 2.\n\n- **Year 1 income before tax** is too low by the $900,000 flood and too high by the $300,000 error. The net effect is $600,000 too low.\n- **The balance sheet** shows a building already damaged, though it was sound on December 31, and inventory that was never there.\n- **Year 2** escapes the flood and is charged for a counting mistake it did not make.\n\nA buyer who sets a price from Year 1 income offers too little to the owners. A lender who takes the inventory as security counts $300,000 of goods that do not exist.\n\nEach figure in the statements is dated December 31. Sorting events by what was true on that date is what lets a reader believe them.",
           "followups": [
-            "Why are bonds issued in January disclosed at all?",
-            "Can management correct the error in Year 2 instead?",
-            "Do any later events change December 31 cash?"
+            "How do auditors learn of events such as a flood?",
+            "What opinion results if Kodiak will not correct these items?",
+            "When would pro forma data accompany the flood note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.sorting-events.card-plain": 1,
-        "aud-subsequent-events.sorting-events.card-example": 1,
-        "aud-subsequent-events.sorting-events.card-matters": 1
+        "aud-subsequent-events.sorting-events.card-example": 2,
+        "aud-subsequent-events.sorting-events.card-matters": 2,
+        "aud-subsequent-events.sorting-events.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "70117ccab3a3",
       "answers": [
         {
-          "id": "aud-subsequent-events.evaluation-end-dates.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two parties are keeping watch, and they stop at different times. The company vouches for its statements until it hands them over, so it keeps looking until they are issued, or, for a business that does not file with the SEC, until they are finished, approved, and ready to be handed over.\n\nThe auditor vouches for its own report, so its active search stops on the date it puts on that report. Private companies also have to print the date they stopped, because their readers have no public filing date to go by.",
+          "id": "aud-subsequent-events.evaluation-end-dates.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each party looks for as long as it is vouching for something. The company vouches for its statements until it hands them over. The auditor vouches for its report, so its search ends on the date of that report.\n\n**SEC filers** evaluate events through the date the statements are issued, which means widely distributed to shareholders and other users. That date is visible from the public filing, so they need not state it.\n\n**Other entities** evaluate events through the date the statements are available to be issued: complete in a form that follows GAAP, with all the approvals needed to issue them. Readers cannot see that date from outside, so the entity must disclose it.\n\n**The auditor** performs procedures through the report date, or as close to it as practicable. The report date is no earlier than the day the auditor has sufficient appropriate evidence for its opinion.\n\nThe company's date may be later than the auditor's, and that leaves a short stretch in which only the company is looking. The auditor has no duty to search in those days. It must still respond if a fact comes to its attention.\n\nAn exam question may swap these around. Watch for a choice that gives the auditor the issuance date, or one that says an SEC filer must disclose the date through which it evaluated events. Both are wrong.",
           "followups": [
-            "What if something happens after the report date?",
-            "How is the date of the auditor's report chosen?",
-            "Does an SEC filer have to disclose its date?"
+            "What does the auditor do if news arrives after its report date?",
+            "When does a registration statement extend the auditor's search?",
+            "Which procedures does the auditor perform during its search?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.evaluation-end-dates.card-example.v1",
+          "id": "aud-subsequent-events.evaluation-end-dates.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. files with the SEC. Its auditor's report is dated February 20, and Polar issues its statements on February 24. On February 22, a storm destroys one of its plants.\n\nPolar must consider the storm, because its own evaluation runs to **February 24**. It should disclose it if material.\n\nThe auditor's search ended on **February 20**, so it was not required to go looking on the 22nd. Once it hears about the storm, though, it has to respond: discuss it with management, look at the new note, and deal with the date of its report.",
+          "text": "Polar Inc. files with the SEC. Its auditor's report is dated February 20, and Polar issues its statements on February 24. On February 22, a storm destroys one of its plants.\n\n1. **Polar's search runs to February 24,** the issuance date. The storm falls inside it. The plant was standing on December 31, so Polar does not adjust. It discloses the storm if it is material.\n2. **The auditor's search ended on February 20.** It had no duty to look for news on the 22nd.\n3. **Once the auditor hears of the storm,** it must respond. It discusses the matter with management, checks the new note, and decides how to date its report.\n\n**Change one fact.** Polar is a private company that does not file with the SEC, and its statements were complete and approved on February 21. Its own search then ends on **February 21**, the date they were available to be issued, and the notes state that date. The storm came a day later. A reader who sees \"February 21\" in the notes knows that anything after it was not considered.",
           "followups": [
-            "How would the auditor date the report after the storm?",
-            "What if Polar were a private company?",
-            "What if Polar refuses to disclose the storm?"
+            "How would the auditor dual date its report for the storm?",
+            "What if Polar refuses to disclose the storm?",
+            "What would the note about the storm include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.evaluation-end-dates.card-matters.v1",
+          "id": "aud-subsequent-events.evaluation-end-dates.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mixing up the two dates leaves a gap. A controller who thinks \"the auditor is done, so we are done\" may issue statements that say nothing about a plant lost two days earlier, and shareholders buy or sell without knowing. The duty in those last days belongs to the company, not to the auditor.\n\nFor private companies, the printed date protects the reader. A bank that receives the statements in June can see that management stopped looking on March 10, and knows to ask what has happened since.",
+          "text": "If the two dates are confused, there are days when nobody is looking. The auditor stops at its report date because it is supposed to. If the company stops there too, thinking that the auditor's work covers everyone, an event in the gap reaches no one.\n\nSuppose Bear Co., an SEC filer, has an auditor's report dated March 1 and issues its statements on March 6. On March 3, its largest customer, with $5,000,000 of yearly orders, moves to a competitor. The controller knows but says nothing, because \"the audit is done.\"\n\n- The statements go out on March 6 without a word about the customer.\n- Investors who buy shares that week expect those sales to continue.\n- The auditor did nothing wrong. The duty in those last days was the company's.\n\nThe investors lose, and Bear Co. has issued statements that were misleading on the day it issued them.\n\nThe disclosure rule for private companies protects a different reader. A bank receives the statements in July. The notes say that management evaluated events through March 10. The bank can see that four months are not covered and knows to ask about them. Without the date, it might assume that the statements were current.",
           "followups": [
-            "What does \"available to be issued\" mean?",
-            "Does the auditor ever search past the report date?",
-            "Why does the auditor's search end at the report?"
+            "How is the date of the auditor's report chosen?",
+            "What if Bear Co.'s auditor had heard about the customer?",
+            "Why must investors in a public offering get a longer search?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.evaluation-end-dates.card-plain": 1,
-        "aud-subsequent-events.evaluation-end-dates.card-example": 1,
-        "aud-subsequent-events.evaluation-end-dates.card-matters": 1
+        "aud-subsequent-events.evaluation-end-dates.card-example": 2,
+        "aud-subsequent-events.evaluation-end-dates.card-matters": 2,
+        "aud-subsequent-events.evaluation-end-dates.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "568df990ecf1",
       "answers": [
         {
-          "id": "aud-subsequent-events.rates-that-change-later.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A price tag is good for the day it was printed. A debt in euros is measured with the exchange rate on December 31, and future taxes are measured with the tax law in force on December 31. If the rate moves in January or Congress acts in February, that is January's or February's news.\n\nThe earlier number was not a poor guess that later information corrected. It was exactly right for its date, using the rate that applied then. So it stays, and the change shows up in the next year's results.",
+          "id": "aud-subsequent-events.rates-that-change-later.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some balances are measured at a rate that applies on one date. Whether the rate later moves has nothing to do with how good the measurement was. The December 31 rate was not an estimate waiting to be improved. It was the actual rate for that day.\n\n- **Foreign currency receivables and payables** use the exchange rate on the balance sheet date. A currency that jumps in February creates a gain or loss of the new year.\n- **Deferred taxes** use the tax rates enacted by the balance sheet date. A rate enacted in February is reflected in the year that includes the enactment date, not in the year just ended.\n\n\"Enacted\" is a precise word. A bill that is being debated on December 31 is not enacted, however likely it seems. It is also different from the date on which the law takes effect. A rate enacted on or before December 31 that applies to later years does count at December 31, for the differences that will reverse in those years.\n\nThe contrast is with items that are estimates, such as the allowance for credit losses, a lawsuit accrual, or obsolete inventory. Later evidence can show that those estimates were wrong on December 31. Later evidence cannot show that the December 31 exchange rate was something else.\n\nIf the change is material, a note describes it and gives an estimate of its effect or says that none can be made.",
           "followups": [
-            "Which year reports the effect of a new tax rate?",
-            "Why is inventory treated differently?",
-            "What if the law was enacted in December but starts later?"
+            "Do equity securities that fall in January follow the same rule?",
+            "Why can a January sale change the inventory figure?",
+            "What opinion follows if a needed note is left out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.rates-that-change-later.card-example.v1",
+          "id": "aud-subsequent-events.rates-that-change-later.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. owes a supplier 100,000 euros at December 31, when a euro costs $1.10. By February 10, before the statements are issued, a euro costs $1.20.\n\n- Reported at December 31: 100,000 × $1.10 = $110,000\n- At the February rate: 100,000 × $1.20 = $120,000\n\nKodiak reports **$110,000**. The extra $10,000 comes from exchange rates in Year 2 and belongs to Year 2.\n\nIf a law enacted on February 3 also raises the tax rate, Kodiak's Year 1 deferred taxes stay at the old rate. Either change is disclosed if it is material.",
+          "text": "Kodiak Co. owes a supplier 100,000 euros at December 31, Year 1, when a euro costs $1.10. By February 10, Year 2, before the statements are issued, a euro costs $1.20.\n\n1. **Year-end amount.** 100,000 × $1.10 = **$110,000**. This is the liability Kodiak reports.\n2. **February amount.** 100,000 × $1.20 = $120,000.\n3. **The difference.** $120,000 - $110,000 = $10,000. It comes from a change in Year 2, so it is a Year 2 loss. Kodiak discloses it if it is material.\n\nKodiak also has a $300,000 taxable temporary difference and measured its deferred tax liability at the enacted rate of 20%: $300,000 × 20% = **$60,000**. On February 3, a law raises the rate to 25%, which would make it $75,000. The Year 1 liability stays at $60,000, and the $15,000 increase goes in Year 2.\n\n**Change one fact.** Suppose the law was enacted on December 20, Year 1. The new rate was enacted by the balance sheet date, so Kodiak would use 25% for differences that reverse once it applies, and report $75,000.",
           "followups": [
-            "Would a stronger dollar change the answer?",
-            "What if Kodiak had paid the supplier in January?",
-            "How large must the change be to disclose it?"
+            "Would Kodiak's note have to give the $15,000 amount?",
+            "Does it matter how large the exchange rate change is?",
+            "Is any year-end balance changed by a later price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.rates-that-change-later.card-matters.v1",
+          "id": "aud-subsequent-events.rates-that-change-later.card-matters.v2",
           "preset": "card-matters",
-          "text": "Letting year-end balances drift with later rates would make them depend on when the accountants happened to finish. Two companies with identical debts would report different amounts because one closed its books in January and the other in March, and nobody could compare them.\n\nIt would also put gains and losses in the wrong year. A company could absorb a February tax cut into last year's profit, and investors would pay for income that the law had not yet created on December 31. The note tells them about the change without moving it.",
+          "text": "If balances followed later rates, they would depend on how long the accountants took to finish. Two companies that owe the same euros would report different debts because one closed its books in January and the other in March. Nobody could compare them, and a company could wait for a better rate before finishing.\n\nSuppose Panda Industries has an $8,000,000 deferred tax liability at December 31, measured at a 25% rate. On February 10, a new law cuts the rate to 20%, which would reduce the liability to $6,400,000. Panda books the change in Year 1.\n\n- **Liabilities** at December 31 are understated by $8,000,000 - $6,400,000 = $1,600,000.\n- **Net income for Year 1** is overstated by $1,600,000, from a law that did not exist that year.\n- **Year 2** loses a benefit that belongs to it.\n\nManagement collects a bonus on Year 1 income, and investors pay for growth that came from Congress in February. They may expect it to continue, though it happens only once.\n\nA note does better. It tells readers that the law passed after year-end and what it is expected to do, without moving the effect into a year in which it did not happen.",
           "followups": [
-            "Is a big currency drop always disclosed?",
-            "How does the auditor check the year-end exchange rate?",
-            "Do falling stock prices follow the same rule?"
+            "What if Panda cannot yet estimate the law's effect?",
+            "What must the auditor do if Panda will not reverse the entry?",
+            "Which year-end balances are estimates that later news can change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.rates-that-change-later.card-plain": 1,
-        "aud-subsequent-events.rates-that-change-later.card-example": 1,
-        "aud-subsequent-events.rates-that-change-later.card-matters": 1
+        "aud-subsequent-events.rates-that-change-later.card-example": 2,
+        "aud-subsequent-events.rates-that-change-later.card-matters": 2,
+        "aud-subsequent-events.rates-that-change-later.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "237083574c72",
       "answers": [
         {
-          "id": "aud-subsequent-events.securities-vs-obsolete-inventory.card-plain.v1",
-          "preset": "card-plain",
-          "text": "On December 31, anyone could have sold those securities for $300,000. That was a real price in a real market, not an estimate waiting to be improved. The market fell in January because of what people learned and feared in January.\n\nSo the drop says nothing about December 31. The company did own something worth $300,000 that day, and it lost $40,000 later. The loss goes in the year it happened. If it is large enough to matter to readers, a note warns them.",
+          "id": "aud-subsequent-events.securities-vs-obsolete-inventory.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Equity securities are reported at fair value on the balance sheet date, and $300,000 is what the market paid that day. The January price answers a different question: what are they worth in January? The $40,000 drop came from what investors learned or feared after year-end, so it is a new condition.\n\nThat is why this is not like a late-paying customer. A year-end receivable is partly a guess about the future, and later news can show that the guess was wrong. A quoted price is not a guess. Nothing that happens in January can change what buyers were paying on December 31.\n\nThe $40,000 loss goes in the income of the new year. If it is material, the note describes the decline and gives the amount.\n\nTwo distinctions matter on the exam:\n\n- **Market decline or measurement error.** If the company used the wrong price for December 31, the balance was wrong on that day, and correcting it is an adjustment.\n- **Securities or inventory.** Inventory that was already obsolete at year-end is written down when a January sale shows what it was worth. Its year-end value is an estimate, so the sale is evidence. Questions often put both in one set of facts to see whether you treat them differently.\n\nCaution is not a reason to use the lower figure. Statements dated December 31 report December 31 values.",
           "followups": [
-            "Where does the $40,000 loss appear?",
-            "Why is obsolete inventory written down instead?",
-            "What if the price had risen in January?"
+            "What if obsolete inventory sells for less than cost in January?",
+            "Does a rise in January prices change the year-end amount?",
+            "Do foreign currency balances follow the same rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.securities-vs-obsolete-inventory.card-example.v1",
+          "id": "aud-subsequent-events.securities-vs-obsolete-inventory.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries owns 10,000 shares of a listed company. The price is $25 on December 31 and $19 on February 1, after a weak jobs report shakes the market.\n\nYear-end value: 10,000 × $25 = **$250,000**. That is what Panda reports, even though its statements are not finished until March and the shares are then worth 10,000 × $19 = $190,000.\n\nThe $60,000 decline is a loss of Year 2. If it is material to Panda, the Year 1 notes describe it and give the amount.",
+          "text": "Panda Industries owns 10,000 shares of a listed company. The price is $25 on December 31, Year 1. A weak jobs report shakes the market, and the price is $19 on February 1, before Panda's statements are finished.\n\n1. **Year-end fair value.** 10,000 × $25 = **$250,000**. Panda reports this amount.\n2. **February value.** 10,000 × $19 = $190,000.\n3. **The decline.** $250,000 - $190,000 = $60,000. It is a loss of Year 2. If it is material, the Year 1 notes describe it and give the amount.\n\nSelling the shares in February would not change the answer. A sale at $19 proves the February price, not the December one.\n\n**Change one fact.** Panda's accountant finds in February that the December 31 closing price was $23, and that $25 was the price a week earlier. Now the year-end balance was wrong on December 31. Panda **adjusts** it to 10,000 × $23 = $230,000. The difference between $25 and $23 is an error, while the later drop from $23 to $19 is still a new event.",
           "followups": [
-            "Would the answer change if Panda sold in February?",
-            "How does the auditor check the $25 price?",
-            "What if the fair value on December 31 was miscalculated?"
+            "What would the note about the decline say?",
+            "What if Panda's fair value loss is immaterial?",
+            "How would Panda treat obsolete inventory sold in February?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.securities-vs-obsolete-inventory.card-matters.v1",
+          "id": "aud-subsequent-events.securities-vs-obsolete-inventory.card-matters.v2",
           "preset": "card-matters",
-          "text": "It feels prudent to use the lower number, and a cautious manager may want to. But a lender who compares year-end balance sheets relies on all of them being measured on the same day. Slip in a January price, and last year's income drops for a loss that shareholders had not suffered yet, while Year 2 escapes it.\n\nThe note is what protects the reader. If the decline is material and the auditor lets it go unmentioned, people see $300,000 of securities and never learn that $40,000 of it is gone.",
+          "text": "Using the lower January price can feel like the careful choice. It breaks what makes year-end balances useful, which is that they are all measured on the same day.\n\nSuppose Grizzly Inc. holds $2,000,000 of equity securities on December 31, and they fall to $1,500,000 by late January. A cautious controller reports $1,500,000.\n\n- **Assets and income** for Year 1 are understated by $500,000.\n- **Year 2** shows no loss, though that is when the money was lost.\n- A shareholder who sells in March, going by the weak Year 1 result, takes too low a price.\n\nNext year the same freedom could be used the other way. If prices rise in January, a manager could reach for the later figure and report a gain that had not been earned. A fixed date removes the choice in both directions.\n\nThe other danger is silence. Grizzly correctly reports $2,000,000 but says nothing about the drop. A lender reads the balance sheet in March and counts $500,000 that is already gone. The number is right, and the reader is still misled. That is what the note is for, and if the decline is material, leaving it out is a misstatement that the auditor cannot pass over.",
           "followups": [
-            "When is the omission of this note a misstatement?",
-            "Is a market decline ever a recognized event?",
-            "What would the note say about the decline?"
+            "What opinion follows if the note is left out?",
+            "Could an emphasis-of-matter paragraph replace the note?",
+            "Which procedures would show the auditor the January decline?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.securities-vs-obsolete-inventory.card-plain": 1,
-        "aud-subsequent-events.securities-vs-obsolete-inventory.card-example": 1,
-        "aud-subsequent-events.securities-vs-obsolete-inventory.card-matters": 1
+        "aud-subsequent-events.securities-vs-obsolete-inventory.card-example": 2,
+        "aud-subsequent-events.securities-vs-obsolete-inventory.card-matters": 2,
+        "aud-subsequent-events.securities-vs-obsolete-inventory.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "ab3f6aa699be",
       "answers": [
         {
-          "id": "aud-subsequent-events.obsolete-inventory-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody posts an official price for a pile of outdated goods, so on December 31 the company has to estimate what they will bring. The January sale answers that question. The goods were already out of date, nothing about them changed over the holiday, and a buyer paid $35,000 after selling costs. So $35,000 is the best evidence of what they were worth at year-end.\n\nThe company paid $50,000 but cannot carry goods above what it can get for them, so the year-end figure drops.",
+          "id": "aud-subsequent-events.obsolete-inventory-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most inventory is carried at the lower of cost and net realizable value, which is the expected selling price less the costs to complete and sell. For outdated goods, nobody quotes that value on December 31. The company has to estimate it.\n\nThe January sale replaces the estimate with a fact. The goods were already obsolete at year-end, nothing about them changed in between, and a buyer paid $35,000 after selling costs. So $35,000 is the best evidence of what they were worth on December 31.\n\n- Cost: $50,000\n- Net realizable value: $35,000\n- Write-down in the year just ended: $50,000 - $35,000 = $15,000\n\nWhat makes it a recognized event is the reason for the low price, not the low price itself. Obsolescence or damage that existed at year-end is an old condition. A rival's product launched in January is a new one. In that case the goods could still have been sold for more on December 31, so the year-end amount stands, and the drop is disclosed if material.\n\nOn the exam, read the sentence that explains why the price fell before you look at the amounts. Also use the **net** amount. If a question gives a gross selling price and separate selling costs, subtract the costs first.\n\nA sale above cost changes nothing, because inventory is never written up above cost for it.",
           "followups": [
-            "How much is the write-down?",
-            "Why are equity securities not treated this way?",
-            "What kind of new event would prevent the write-down?"
+            "Why are equity securities not written down the same way?",
+            "What if the statements were already issued before the sale?",
+            "Is a customer's bankruptcy judged by the same test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.obsolete-inventory-sale.card-example.v1",
+          "id": "aud-subsequent-events.obsolete-inventory-sale.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has 1,000 coats that cost $70 each, or $70,000. A leak stained them in December. In January, Grizzly sells the lot for $28 a coat and pays $3 a coat to ship them.\n\n- Net amount received: 1,000 × ($28 - $3) = $25,000\n- Year-end write-down: $70,000 - $25,000 = **$45,000**\n\nThe stains were there on December 31, so the sale is evidence about that date and Year 1 bears the loss.\n\nSuppose instead the coats were perfect and the price fell because a rival launched a cheaper coat on January 15. Then the year-end inventory would stay at $70,000.",
+          "text": "Grizzly Inc. holds 1,000 coats that cost $70 each, or $70,000. A leak stained them in December. In January, before the statements are issued, Grizzly sells the lot for $28 a coat and pays $3 a coat to ship them.\n\n1. **When did the problem start?** The stains were there on December 31, so the sale is evidence about that date.\n2. **Net realizable value.** 1,000 × ($28 - $3) = $25,000.\n3. **Compare with cost.** $25,000 is lower than $70,000, so Grizzly reports **$25,000**.\n4. **Write-down.** $70,000 - $25,000 = $45,000, charged to Year 1.\n\n**Change one fact.** The coats were in perfect condition at year-end, and shops were paying $90. On January 15, a rival launched a cheaper coat, and Grizzly cleared its stock for $25 net. The condition began in January. The Year 1 inventory stays at its cost of **$70,000**, and the $45,000 loss belongs to Year 2. Grizzly discloses it if it is material.\n\nThe cash received is identical in both cases. The date the trouble began decides which year bears the loss.",
           "followups": [
-            "What if only half the coats were sold in January?",
-            "How would the auditor confirm when the leak happened?",
-            "What if the coats had sold above cost?"
+            "What would the note about the second case say?",
+            "What if Grizzly's shares also fell in January?",
+            "Does the auditor test January sales as part of its search?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.obsolete-inventory-sale.card-matters.v1",
+          "id": "aud-subsequent-events.obsolete-inventory-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without looking at January sales, an auditor may accept a $50,000 inventory that nobody would buy for $50,000. Assets and income before tax are then overstated by $15,000, and a bank that lends against inventory is relying on goods that cannot cover the loan.\n\nThe reason for the low price matters just as much as the price. An auditor who writes down everything sold cheaply in January would charge Year 1 for problems that began later. That is why the question to ask the warehouse is not only \"what did it sell for?\" but \"what was wrong with it, and since when?\"",
+          "text": "A clean count proves that the goods are on the shelf. It does not prove that anyone wants them. Sales after year-end are some of the best evidence of what old stock is worth, and skipping them leaves the value untested.\n\nSuppose Sloth Bear Co. carries $600,000 of last year's phones at cost. The count is perfect. In January it sells them all for $240,000 net, and the auditor does not look.\n\n- **Inventory** on December 31 is overstated by $600,000 - $240,000 = $360,000.\n- **Income before tax** for Year 1 is overstated by $360,000.\n- **Year 2** takes the loss, though nothing went wrong in Year 2.\n\nThe bank had agreed to lend half of the inventory balance. It advances $300,000 against goods that brought in $240,000. If Sloth Bear fails, the security does not cover the loan.\n\nAsking only about the price would cause the opposite mistake. Suppose the phones were current on December 31 and a new model came out on January 20. Writing them down in Year 1 would charge that year for something that had not happened. So the auditor asks two things: what did the goods sell for, and what was wrong with them on December 31?",
           "followups": [
-            "Which records show the goods were obsolete at year-end?",
-            "How does net realizable value fit in?",
-            "Is the write-down recorded in Year 1 or Year 2?"
+            "What if Sloth Bear refuses to record the write-down?",
+            "Which other year-end balances rest on estimates?",
+            "Until what date must the company consider such sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.obsolete-inventory-sale.card-plain": 1,
-        "aud-subsequent-events.obsolete-inventory-sale.card-example": 1,
-        "aud-subsequent-events.obsolete-inventory-sale.card-matters": 1
+        "aud-subsequent-events.obsolete-inventory-sale.card-example": 2,
+        "aud-subsequent-events.obsolete-inventory-sale.card-matters": 2,
+        "aud-subsequent-events.obsolete-inventory-sale.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "a5413b634a1a",
       "answers": [
         {
-          "id": "aud-subsequent-events.nonrecognized-event-note.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Since the numbers themselves do not change, the note is the only place readers will hear about the event. It has to answer the two things anyone would ask: **what happened, and how much will it cost or bring in?**\n\nSometimes nobody knows the second answer yet. That is acceptable, but the note has to say so. \"We cannot estimate it\" tells readers there is an open question. Silence leaves them wondering whether the company forgot, or knows and will not say.",
+          "id": "aud-subsequent-events.nonrecognized-event-note.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A nonrecognized event leaves every figure unchanged, so the note is the only place in the statements where readers can learn of it. It has to answer two questions: what happened, and what will it cost or bring in?\n\n**The nature of the event** covers what happened and when: a fire at a named plant on February 5, a stock issue on January 20, an agreement to buy a business.\n\n**The financial effect** is an estimate, not a final amount. It may be the price of a purchase, the expected loss, or the cash raised. If no estimate can be made yet, the note must say so. That statement is information: it tells readers that the question is open.\n\nLeaving out both the estimate and the statement makes the note incomplete, even if it describes the event in detail. This is the point to know best for the exam. \"The amount is unknown, so nothing needs to be said about it\" is wrong.\n\nThe requirement applies to events material enough that leaving them out would make the statements misleading. A small fire in a storeroom needs no note.\n\nOccasionally an event is so significant that a note alone is not enough. The entity may then also present **pro forma** data, which shows the figures as if the event had occurred on the balance sheet date. The year-end statements themselves still do not change.",
           "followups": [
-            "When does a company present pro forma data as well?",
-            "What if the estimate is only a range?",
-            "Does an immaterial event need a note?"
+            "What opinion follows if management will not complete the note?",
+            "Which events are typically nonrecognized?",
+            "Can the audit report itself supply the missing information?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.nonrecognized-event-note.card-example.v1",
+          "id": "aud-subsequent-events.nonrecognized-event-note.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s draft note reads: \"On January 28, Year 2, the Company agreed to sell its delivery division.\"\n\nThat covers the nature of the event and stops. The auditor points out that readers cannot tell whether the sale is good news or bad. Management has the contract, so it can add: \"The sale price is $2,000,000, and the Company expects a gain of about $300,000.\"\n\nIf the price depended on an appraisal still under way, the second sentence could be: \"An estimate of the financial effect cannot be made at this time.\" Either version is complete. The first draft was not.",
+          "text": "Koala Co. has a December 31 year-end. Its draft note reads: \"On January 28, Year 2, the Company agreed to sell its delivery division.\" The auditor checks it against the two requirements.\n\n1. **Nature of the event?** Yes. Readers know what was agreed and when.\n2. **Estimate of the effect, or a statement that none can be made?** No. Readers cannot tell whether this is a large gain or a large loss.\n\nThe note is **incomplete**. Management has the signed contract, so it adds: \"The sale price is $2,000,000, and the Company expects a gain of about $300,000.\" The auditor compares the price with the contract and the expected gain with the division's carrying amount: $2,000,000 - $1,700,000 = $300,000. The note is now complete.\n\n**Change one fact.** The price depends on an appraisal that will not be finished until May. Koala cannot give an amount, so the second sentence becomes: \"An estimate of the financial effect cannot be made at this time.\" The note is still complete, because it tells readers that the effect is unknown.\n\nIn both versions, the Year 1 figures stay as they were.",
           "followups": [
-            "How would the auditor check the $300,000 estimate?",
-            "What if management will not add the second sentence?",
-            "Why is the Year 1 income statement unchanged?"
+            "Why are Koala's Year 1 figures not adjusted?",
+            "What if Koala refuses to add the second sentence?",
+            "When would Koala present pro forma data?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.nonrecognized-event-note.card-matters.v1",
+          "id": "aud-subsequent-events.nonrecognized-event-note.card-matters.v2",
           "preset": "card-matters",
-          "text": "A note that says only \"a fire occurred at our Ohio plant\" is almost worse than none. Investors cannot tell a scorched storeroom from a lost year of production, so some panic and others shrug.\n\nA half-finished note can also be deliberate: management names the event to look open and leaves out the part that would alarm the bank. By asking for the amount, or a plain statement that it is unknown, the auditor closes that gap. A lender reading \"cannot be estimated\" knows to call and ask before renewing the loan.",
+          "text": "A note that names an event without its effect can mislead almost as much as no note. Readers fill the gap with their own guess.\n\nSuppose Grizzly Inc.'s note says, \"On February 12, a flood occurred at one of our plants.\" Management knows that the plant makes 60% of its products, that repairs will cost about $6,000,000, and that insurance covers $1,000,000. It leaves these facts out and tells the auditor that the event is disclosed.\n\n- A supplier assumes that a few pumps and a week of cleaning solved it and ships $500,000 of materials on credit.\n- The bank sees no figure and does not ask.\n- Grizzly must find $6,000,000 - $1,000,000 = $5,000,000, and it cannot pay the supplier on time.\n\nThe note was true, and it still hid the part that mattered. Because it gives neither an estimate nor a statement that none can be made, it does not meet the requirement, and the auditor can insist on more.\n\nAn honest \"cannot be estimated\" would also have helped. A supplier who reads that the effect is unknown knows there is a risk and can ask for cash in advance. The second sentence of the note turns news into something readers can act on.",
           "followups": [
-            "Is an incomplete note a misstatement?",
-            "Who prepares the estimate, management or the auditor?",
-            "Does an uncertain effect change the auditor's opinion?"
+            "Is an incomplete note treated as a misstatement?",
+            "Which procedures bring such an event to the auditor's attention?",
+            "Would the flood ever change the year-end balances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.nonrecognized-event-note.card-plain": 1,
-        "aud-subsequent-events.nonrecognized-event-note.card-example": 1,
-        "aud-subsequent-events.nonrecognized-event-note.card-matters": 1
+        "aud-subsequent-events.nonrecognized-event-note.card-example": 2,
+        "aud-subsequent-events.nonrecognized-event-note.card-matters": 2,
+        "aud-subsequent-events.nonrecognized-event-note.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "026e11852382",
       "answers": [
         {
-          "id": "aud-subsequent-events.missing-event-disclosure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Leaving out something readers are entitled to know makes the statements wrong, even when every number in them is right. So the auditor reacts as it would to a wrong number: \"fair, except for this\" (**qualified**) when the problem is contained, or \"not fair\" (**adverse**) when it colors everything.\n\nAn emphasis-of-matter paragraph is a pointer. It says \"please read Note 8.\" If there is no Note 8, it has nothing to point to, and the auditor would be making the company's disclosure for it while still calling the statements fair.",
+          "id": "aud-subsequent-events.missing-event-disclosure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Financial statements include the notes, so a required note that is missing is a misstatement, even when every number on the face of the statements is right. The auditor responds as it would to any uncorrected misstatement.\n\n1. **Ask for the disclosure.** The statements are management's, and so is the duty to disclose. If management adds the note, the problem is gone and the opinion is unmodified.\n2. **If management refuses, judge the effect.** A material omission confined to one matter leads to a **qualified** opinion. If it affects the statements so broadly that they mislead as a whole, the opinion is **adverse**.\n\nA disclaimer is not the answer. A disclaimer, like a scope qualification, is for an auditor who could not obtain evidence. Here the auditor knows exactly what happened. The trouble is that readers do not.\n\nAn emphasis-of-matter paragraph is the tempting wrong choice, because it seems to give readers the information. But it refers to a note, and here there is none. It also says that the opinion is not modified, which would tell readers that the statements are fairly presented when they are not.\n\nThe event need not have affected the year-end figures. A January loan is correctly left out of the December balance sheet, and leaving out the note is still wrong. \"It isn't a Year 1 item\" explains why there is no adjustment. It does not excuse the silence.",
           "followups": [
-            "When would the missing note be pervasive?",
-            "What if management adds the note at the last minute?",
-            "Is a missing note ever a scope limitation?"
+            "What must the missing note have contained?",
+            "What if management adds the note after the report date?",
+            "Does an immaterial event need a note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.missing-event-disclosure.card-example.v1",
+          "id": "aud-subsequent-events.missing-event-disclosure.card-example.v2",
           "preset": "card-example",
-          "text": "In January, privately held Cub Co. borrows $4,000,000 to buy out a founder. The loan is material, but management refuses to mention it because \"it isn't a Year 1 item.\"\n\nTrue, Cub should not record the loan in Year 1. It should still disclose it. The auditor concludes that the omission is material and confined to one matter, so it issues a **qualified opinion** and describes the omission in the basis paragraph.\n\nManagement offers a compromise: a clean opinion with an emphasis paragraph about the loan. The auditor declines, because the notes contain nothing to emphasize.",
+          "text": "On January 20, Year 2, privately held Cub Co. borrows $4,000,000 to buy out a founder. Its total liabilities at December 31, Year 1, were $3,000,000. Management leaves the loan out of the Year 1 notes because \"it isn't a Year 1 item.\"\n\n1. **Should Cub record it in Year 1?** No. The loan did not exist at year-end, so the event is nonrecognized.\n2. **Should Cub disclose it?** Yes. The loan more than doubles its debt, so it is material.\n3. **Management refuses.** The statements are misstated by the omission. The auditor judges the effect to be material and confined to one matter, so the opinion is **qualified**, and the report describes what was left out.\n\nManagement offers a trade: a clean opinion with an emphasis-of-matter paragraph about the loan. The auditor declines, because the notes contain nothing to emphasize.\n\n**Change one fact.** Cub agrees and adds a note giving the loan's date, amount, and purpose. The statements are now complete and the opinion is **unmodified**. The auditor may still add an emphasis-of-matter paragraph if it judges the matter to be fundamental, since there is now a note to point to.",
           "followups": [
-            "What would Cub's note need to say?",
-            "How would the opinion change if Cub adds the note?",
-            "Could an auditor ever choose adverse here?"
+            "What could make the omission pervasive?",
+            "Which procedure would have revealed the loan?",
+            "How would the report be dated if the note came late?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.missing-event-disclosure.card-matters.v1",
+          "id": "aud-subsequent-events.missing-event-disclosure.card-matters.v2",
           "preset": "card-matters",
-          "text": "Think about the bank that receives the report. A clean opinion with an extra paragraph reads as \"all is well, and here is something of interest.\" A qualified opinion reads as \"these statements break the rules.\" If the company hid a major new loan, the bank needs the second message.\n\nAccepting the softer version would also teach management that notes are optional, since the auditor will fill in the gap. The statements belong to management, and so does the duty to disclose. The opinion is the auditor's only real leverage to make it happen.",
+          "text": "The form of the report tells readers how much to worry. \"Qualified\" says that something in the statements is wrong. A clean opinion with an extra paragraph says that all is well and one item deserves a look. If a company hides a major event, the first message is the true one.\n\nSuppose Bear Co. loses a warehouse and $7,000,000 of uninsured goods to a fire on February 2. It refuses to disclose the fire. The auditor accepts a softer answer: a clean opinion with a paragraph that mentions it.\n\n- The bank reads \"present fairly\" and files the report. A clean opinion meets the loan agreement, so no one reviews the credit.\n- The notes, which the bank's analyst does study, say nothing.\n- The bank renews a loan to a company that has just lost much of its ability to repay.\n\nA qualified opinion would have broken the loan agreement's condition, and the bank would have asked questions.\n\nThere is a longer effect too. If the auditor supplies the missing facts and still calls the statements fair, management learns that it can leave out what it likes. The statements are management's responsibility. The threat of a modified opinion is what persuades most companies to write the note.",
           "followups": [
             "When is an emphasis-of-matter paragraph appropriate?",
-            "What does the basis paragraph say about the omission?",
-            "Who should hear about management's refusal?"
+            "What is the difference between material and pervasive here?",
+            "What must Bear Co.'s note say about the loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.missing-event-disclosure.card-plain": 1,
-        "aud-subsequent-events.missing-event-disclosure.card-example": 1,
-        "aud-subsequent-events.missing-event-disclosure.card-matters": 1
+        "aud-subsequent-events.missing-event-disclosure.card-example": 2,
+        "aud-subsequent-events.missing-event-disclosure.card-matters": 2,
+        "aud-subsequent-events.missing-event-disclosure.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "fd79cd9ea28b",
       "answers": [
         {
-          "id": "aud-subsequent-events.subsequent-events-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Auditors cannot watch a company every day between year-end and the report, so they look where news leaves a trace. How does management itself keep track of events? What do the people in charge say has happened? What did the board vote on? What do the newest monthly numbers show?\n\nEach source checks the others. Someone may forget or avoid a subject in conversation, but a big loan or purchase needed a vote, and its effect is likely to appear in January's figures.",
+          "id": "aud-subsequent-events.subsequent-events-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The four steps look for the same news in different places, and each covers a weakness in the others.\n\n1. **Understanding management's procedures** shows how the company itself would learn of an event. If no one tracks new lawsuits, the auditor knows where to look harder.\n2. **Inquiry** is broad and quick. Typical topics are new borrowings and guarantees, purchases and sales of assets, stock issues, casualties, lawsuits, and unusual adjustments. Its weakness is that people forget, or choose not to say.\n3. **Minutes** record what the board decided, so a large loan or acquisition usually leaves a trace there. If the minutes of a recent meeting are not ready, the auditor asks what was discussed.\n4. **Interim statements** show the effect in numbers: a sudden drop in sales, or a new liability.\n\nThe procedures cover the period from the balance sheet date through the report date, or as close to it as practicable. Two other pieces of evidence support the same period: the response from the entity's legal counsel, dated close to the report date, and written representations dated as of the report date.\n\nA common trap is a procedure that uses later documents to test a year-end balance. Confirming receivables and testing sales cutoff both happen after December 31, but they ask whether the December figures are right. Subsequent events procedures ask what has happened since.",
           "followups": [
-            "What should the auditor ask management about?",
-            "What if minutes of a meeting are not ready?",
-            "Which other evidence is dated near the report date?"
+            "Must the auditor keep looking after the report date?",
+            "What does the representation letter say about subsequent events?",
+            "What happens when these steps find a nonrecognized event?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.subsequent-events-procedures.card-example.v1",
+          "id": "aud-subsequent-events.subsequent-events-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is private. In February, the auditor asks the CFO about new borrowing since year-end. \"None,\" says the CFO.\n\nThe auditor then reads the minutes. On January 19, the board approved a guarantee of $3,000,000 of a sister company's debt. The CFO had not thought of a guarantee as borrowing.\n\nJanuary's interim statements hold another surprise: sales are down 40% from a year earlier. Asked why, management explains that its largest customer left on January 5.\n\nInquiry alone would have found neither. Both are new conditions, so the auditor checks that Grizzly discloses them if they are material.",
+          "text": "Grizzly Inc. is private, and its auditor plans to date the report March 5. In late February the auditor works through the steps.\n\n1. **Management's procedures.** The controller lists new contracts and claims each week. The auditor sees that guarantees are not on the list.\n2. **Inquiry.** Asked about new borrowing since year-end, the CFO says, \"None.\"\n3. **Minutes.** On January 19, the board approved a guarantee of $3,000,000 of a sister company's debt. The CFO had not thought of a guarantee as borrowing.\n4. **Interim statements.** January sales are down 40% from a year earlier. Management explains that its largest customer left on January 5.\n\nInquiry alone would have found neither item. Both conditions arose after year-end, so the auditor checks that Grizzly discloses each one if it is material.\n\n**Change one fact.** The interim statements show a $200,000 payment in January to settle a claim over a product sold in October, and nothing was accrued. That claim existed on December 31, so the same procedure has now found a **recognized** event, and Grizzly adjusts its year-end liability.",
           "followups": [
-            "Could the lost customer raise going concern doubt?",
-            "How would the auditor test the guarantee?",
-            "When should these procedures be done?"
+            "Which other evidence is dated close to March 5?",
+            "Would confirming Grizzly's receivables count as one of these steps?",
+            "What if Grizzly refuses to disclose the guarantee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.subsequent-events-procedures.card-matters.v1",
+          "id": "aud-subsequent-events.subsequent-events-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rest of the audit looks back at the year. These steps are what connect a December balance sheet to a March report. Skip the minutes, and the auditor can sign a clean opinion three weeks after the board voted to sell half the company, with nothing in the notes.\n\nReaders date their trust from the report, not from year-end. A lender who sees a report dated March 10 assumes that someone asked what had happened up to March 10. If no one did, that lender may extend credit to a business that no longer looks like its statements.",
+          "text": "Most of the audit looks back at the year. These steps connect a December balance sheet to a report that readers receive in March, and without them the weeks between are a blank.\n\nSuppose Honeycomb & Hollow LLP audits Kodiak Co. and is short of time. It asks the CEO whether anything has happened since year-end, hears \"nothing important,\" and dates its report March 10. No one asks for the minutes.\n\n- On January 30, the board had voted to sell the division that earns two thirds of Kodiak's profit.\n- The statements say nothing about it, so a required disclosure is missing.\n- The auditor gives a clean opinion on statements that are misstated by the omission.\n\nA lender reads a report dated March 10 and assumes that someone checked up to that day. It lends on the strength of profits that are about to leave with the division.\n\nReading the minutes would have taken less than an hour. It would also have shown that the CEO's answer was not complete, which matters for everything else the CEO told the auditor. The steps work as a set because no single source can be trusted to volunteer bad news.",
           "followups": [
-            "Is confirming receivables a subsequent events procedure?",
-            "How close to the report date must the procedures run?",
-            "Do these steps differ for a public company?"
+            "How does the auditor respond once it learns of the vote?",
+            "What questions should the auditor ask management?",
+            "Would the sale of the division change December 31 balances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.subsequent-events-procedures.card-plain": 1,
-        "aud-subsequent-events.subsequent-events-procedures.card-example": 1,
-        "aud-subsequent-events.subsequent-events-procedures.card-matters": 1
+        "aud-subsequent-events.subsequent-events-procedures.card-example": 2,
+        "aud-subsequent-events.subsequent-events-procedures.card-matters": 2,
+        "aud-subsequent-events.subsequent-events-procedures.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "3e10f151486c",
       "answers": [
         {
-          "id": "aud-subsequent-events.duty-after-report-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Every job needs a finish line. The date on the report is the auditor's: it says, \"I looked until this day.\" After that, the auditor does not keep calling the client or reading its minutes.\n\nBut the auditor cannot close its eyes. If news arrives by itself, say a phone call or a newspaper story, and it might have changed the report, the auditor has to deal with it.\n\nSelling securities to the public under a registration statement moves the finish line, because investors rely on the statements on a later day.",
+          "id": "aud-subsequent-events.duty-after-report-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report date says how far the auditor's work reaches. By that day the auditor has sufficient appropriate evidence for its opinion, and the search for later events ends there. If the duty went on, no audit could ever be finished.\n\nThe rule has two halves, and an exam question may test both.\n\n- **No duty to search.** After the report date, the auditor does not have to ask management for news, read new minutes, or perform any other procedure.\n- **A duty to respond.** If a fact comes to the auditor's attention, and it might have caused the auditor to revise the report had it been known at the report date, the auditor cannot ignore it. The first steps are to discuss it with management and determine whether the statements need revision.\n\nIt makes no difference how the fact arrives. A phone call, a news story, or work on another client all count.\n\nWhat the auditor does next depends on whether the report has been released. Before release, the auditor can still change it. After release, people may already be relying on it.\n\nThe 1933 Act exception exists because investors in a public offering rely on the statements as of a later day, when the registration statement becomes effective. The search then runs to that date.\n\nDo not confuse the auditor's end date with the company's. The company keeps evaluating events until its statements are issued or available to be issued.",
           "followups": [
-            "What does the auditor do when such a fact arrives?",
-            "How late does a registration statement push the search?",
-            "What decides the date of the report?"
+            "How does the auditor choose the date of its report?",
+            "What if management refuses to revise after the report is released?",
+            "Does redating the report extend the search?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.duty-after-report-date.card-example.v1",
+          "id": "aud-subsequent-events.duty-after-report-date.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor's report on Kodiak Co. is dated March 5. For the next two weeks, the auditor does nothing on the engagement, and that is fine.\n\nOn March 20, the auditor reads in a trade paper that Kodiak's biggest customer had filed for bankruptcy on March 1. Nobody was looking for this, but now the auditor knows, and it might have changed the report.\n\nSo the auditor discusses it with management, decides with them whether the statements need revision, and asks how management will handle it. Not searching was allowed. Ignoring what it read would not be.",
+          "text": "The auditor's report on Kodiak Co. is dated March 5 and has not yet been released.\n\n1. **March 5 to March 19.** The auditor does no work on the engagement. That is fine, because the search ended on March 5.\n2. **March 20.** The auditor reads in a trade paper that Kodiak's biggest customer filed for bankruptcy on March 1 after months of late payments. The filing had already happened on March 5, and knowing of it might have changed the report.\n3. **The response.** The auditor discusses it with management and determines whether the statements need revision. The customer was failing at year-end, so the allowance probably needs an adjustment. The auditor asks how management will handle it.\n\nNot looking was allowed. Ignoring what it read would not be.\n\n**Change one fact.** Kodiak's statements are included in a registration statement that becomes effective on May 15. Now the auditor must actively search for events up to May 15, or as close to it as is reasonable and practicable. Waiting for news to arrive is no longer enough.",
           "followups": [
-            "Does it matter whether the report was already released?",
-            "Is this bankruptcy a recognized event?",
-            "What if management refuses to revise?"
+            "What if Kodiak will not revise its statements?",
+            "How would the auditor date the report after a revision?",
+            "What extra reading does a registration statement require?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.duty-after-report-date.card-matters.v2",
+          "id": "aud-subsequent-events.duty-after-report-date.card-matters.v3",
           "preset": "card-matters",
-          "text": "If the duty to search never ended, an auditor would be answerable for everything that happened to every past client, and no one could price or finish an audit. The end date makes the promise a definite one.\n\nReaders need to know that promise has a limit. Someone who buys a private company in August on the strength of a report dated March 5 is relying on work that stopped five months earlier. Whatever happened after March 5, the buyer has to find out alone, unless a fact reached the auditor and called for action.",
+          "text": "An end date makes the auditor's promise clear. Everyone can see how far the work reached, and the auditor can finish the job. If the duty never ended, each firm would be watching every past client forever, and audits would cost far more than most companies could pay.\n\nThe limit also shifts some of the work to the reader. Suppose an investor pays $3,000,000 for Cub Co. in August, relying on statements with a clean report dated March 5. In April, Cub's main supplier cut it off, and sales fell by half.\n\n- The auditor did not know, and it had no duty to find out.\n- The statements were right for the year they covered.\n- The investor assumed that the report still held in August and paid far too much.\n\nThe investor should have asked Cub what had changed since March 5.\n\nThe other half of the rule protects readers when the auditor does learn something. If someone told the auditor in April that half of Cub's year-end receivables were invented, silence would leave a false report in use. \"We had stopped looking\" would be no defense, because by then the auditor knew.",
           "followups": [
-            "Why does the 1933 Act extend the search?",
-            "Do facts found by chance have to be investigated?",
-            "Can the auditor choose a later report date?"
+            "What are the auditor's first steps when it learns of such a fact?",
+            "Why does a public stock offering get a longer search?",
+            "Who can the auditor warn if Cub does nothing?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "aud-subsequent-events.duty-after-report-date.card-plain": 1,
-        "aud-subsequent-events.duty-after-report-date.card-example": 1,
-        "aud-subsequent-events.duty-after-report-date.card-matters": 2
+        "aud-subsequent-events.duty-after-report-date.card-example": 2,
+        "aud-subsequent-events.duty-after-report-date.card-matters": 3,
+        "aud-subsequent-events.duty-after-report-date.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "51b63cf7ce7a",
       "answers": [
         {
-          "id": "aud-subsequent-events.subsequently-discovered-facts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Sometimes, after signing, an auditor learns something and thinks, \"If I had known that, I might have written a different report.\" That is the whole test. It has two parts: the auditor found out after the report date, and the news is serious enough that it might have changed the report.\n\nThe auditor did not have to go looking. But once such a fact turns up, staying silent would mean leaving people to rely on a report the auditor now doubts.",
+          "id": "aud-subsequent-events.subsequently-discovered-facts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The definition is a two-part test, and both parts must be met before the auditor has to act.\n\n1. **The auditor learns of it after the report date.** Something the auditor knew before that date is not a new discovery. It should have been dealt with in the audit.\n2. **It might have changed the report.** Imagine that the auditor had known it on the report date. Would the report perhaps have been different? \"Might\" is enough. The auditor does not need to be sure before raising the matter with management.\n\nFor a report that has been released, the fact must be one that existed at the report date. A plant that burns down in June does not make a March report wrong, because nobody could have known of it in March.\n\nThe auditor is not required to search for these facts. The duty begins when one comes to its attention.\n\nThey differ from two neighbors:\n\n- **Subsequent events** are events between the balance sheet date and the report date. The auditor actively looks for those.\n- **Omitted procedures** are gaps in the auditor's own work, found later, with no sign that the statements are wrong.\n\nWhat follows depends on timing. Before release, the auditor can hold the report until the matter is settled. After release, it must also think about the people who already have it.",
           "followups": [
-            "What are the auditor's first steps?",
-            "Does the auditor have to look for these facts?",
-            "How is this different from an omitted procedure?"
+            "What if management refuses to revise the statements before release?",
+            "What does the new report say after a restatement?",
+            "When must an omitted procedure be performed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.subsequently-discovered-facts.card-example.v1",
+          "id": "aud-subsequent-events.subsequently-discovered-facts.card-example.v2",
           "preset": "card-example",
-          "text": "The report on Bear Co. is dated February 28 and released on March 3. In April, the auditor learns two things.\n\nFirst, a $900,000 December sale never left Bear's warehouse; an employee had forged the shipping papers. This was true on February 28, and knowing it would have changed the report. It is a **subsequently discovered fact**, and the auditor takes it up with management.\n\nSecond, a customer canceled a large order on April 9. That had not happened when the auditor signed or released the report. Knowing everything there was to know on February 28 would have led to the same report, so nothing follows from it.",
+          "text": "The report on Bear Co. is dated February 28 and released on March 3. In April, the auditor learns two things.\n\n1. **A forged shipment.** A $900,000 sale recorded in December never left the warehouse. An employee had forged the shipping papers. This was true on February 28, and knowing it might have changed the report, since the amount is material. It is a **subsequently discovered fact**. The auditor discusses it with management and determines whether the statements need revision.\n2. **A canceled order.** On April 9, a customer cancels a large order for Year 2. On February 28 this had not happened, so knowing everything there was to know that day would have led to the same report. The auditor does nothing.\n\n**Change one fact.** Suppose the auditor had found the forged papers on February 20, before the report date. Now it is not a subsequently discovered fact at all. It is an ordinary audit finding, and the auditor must resolve the misstatement and consider what the fraud means for the rest of the audit before it dates the report.",
           "followups": [
-            "What does the auditor do about the $900,000 sale?",
-            "Would the $900,000 matter if it were immaterial?",
-            "Who must be told if the statements are revised?"
+            "Who must be told if Bear Co. restates?",
+            "What if Bear Co.'s management does nothing in April?",
+            "Is the forged sale a recognized event for the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.subsequently-discovered-facts.card-matters.v1",
+          "id": "aud-subsequent-events.subsequently-discovered-facts.card-matters.v2",
           "preset": "card-matters",
-          "text": "The definition decides when an auditor may leave a finished report alone and when it may not. Set the bar too low, and every bit of April news would reopen the audit. Set it too high, and an auditor who learns that a major receivable was invented could file the information away while a bank keeps lending on the statements.\n\nThe words \"might have caused\" matter here. The auditor does not need to be certain that the report would change before raising the matter with management. Waiting for certainty gives a false set of statements more time to do harm.",
+          "text": "The definition settles when an auditor may leave a finished report alone. Both a loose test and a strict one would cause harm.\n\nIf every later event reopened the audit, no report would ever be final. A canceled order in April or a price drop in May would send the auditor back to work, and clients would pay for it.\n\nIf the test required certainty, false statements would stay in use longer. Suppose the auditor of Panda Industries gets a letter in May, after the report is released. It says that a $2,000,000 receivable is owed by a company that does not exist. The auditor thinks, \"This isn't proven,\" and files the letter.\n\n- Panda's bank lends against that receivable in June and again in July.\n- In August the bank learns that the customer was invented. It has lost the money.\n- The file shows that the auditor had the warning in May.\n\n\"Might have caused the auditor to revise the report\" was met on the day the letter arrived. The auditor should have raised it with management at once and found out whether it was true. If the letter had proved false, the cost would have been a few days of work.",
           "followups": [
-            "What if the fact turns out not to matter?",
-            "What happens if management does nothing?",
-            "Is a fraud found later always such a fact?"
+            "What if Panda agrees to restate its statements?",
+            "How does the auditor stop people from relying on the report?",
+            "Did the auditor have a duty to look for this in May?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.subsequently-discovered-facts.card-plain": 1,
-        "aud-subsequent-events.subsequently-discovered-facts.card-example": 1,
-        "aud-subsequent-events.subsequently-discovered-facts.card-matters": 1
+        "aud-subsequent-events.subsequently-discovered-facts.card-example": 2,
+        "aud-subsequent-events.subsequently-discovered-facts.card-matters": 2,
+        "aud-subsequent-events.subsequently-discovered-facts.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "3ea003d6a43b",
       "answers": [
         {
-          "id": "aud-subsequent-events.refusal-before-release.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The report is signed but still in the auditor's hands, so nobody has relied on it yet. That makes this the easy moment to act. If the statements need a correction and management says no, the auditor simply does not hand over the old clean report. It rewrites the opinion to say what is wrong, and releases that instead.\n\nThere is no one to warn and nothing to take back, because the wrong version never went out.",
+          "id": "aud-subsequent-events.refusal-before-release.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Before the release date, the report is still in the auditor's hands. The auditor has not given the entity permission to use it, so no one is relying on it. That is why the remedy is simple: change the opinion, then release the report.\n\nThe steps that lead there are:\n\n1. **Discuss** the matter with management and, when appropriate, those charged with governance.\n2. **Determine** whether the financial statements need revision.\n3. **Ask** how management intends to deal with it.\n\nIf management revises, the auditor performs the necessary procedures on the revision and uses a later date or a dual date. If management refuses a revision that the auditor believes is necessary, the statements are misstated, and the opinion must say so. It is **qualified** if the misstatement is material but not pervasive and **adverse** if it is pervasive.\n\nA disclaimer does not fit, because the auditor has the evidence. An emphasis-of-matter paragraph does not fit either, since it cannot stand in for a correction.\n\nAn exam question may mix in the steps that apply **after** release: telling management that the auditor will seek to prevent reliance, and notifying regulators or other users. Before release there is no one to notify. So the first thing to find in the question is whether the report has gone out. The report date alone does not tell you.",
           "followups": [
-            "Which modified opinion would the auditor choose?",
-            "What if management agrees to revise?",
-            "How do the steps differ after release?"
+            "How would a revised report be dual dated?",
+            "What does the auditor do if the report is already out?",
+            "Did the auditor have to search for this fact?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.refusal-before-release.card-example.v1",
+          "id": "aud-subsequent-events.refusal-before-release.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' unmodified report is dated March 3 and has not been released. On March 9, the auditor learns that a lawsuit over a Year 1 accident settled on March 2 for $800,000. Panda had accrued $200,000.\n\nThe accident happened in Year 1, so the liability should rise by $800,000 - $200,000 = $600,000. The amount is material. Management refuses, saying the books are closed.\n\nThe effect is limited to one liability and its expense, so the auditor changes the opinion to **qualified**, explains the $600,000 understatement, and only then releases the report.",
+          "text": "Panda Industries' unmodified report on Year 1 is dated March 3, Year 2, and has not been released. On March 9, the auditor learns that a lawsuit over a Year 1 accident was settled on March 2 for $800,000. Panda had accrued $200,000.\n\n1. **Does it affect the statements?** Yes. The accident happened in Year 1, so the condition existed at year-end.\n2. **By how much?** $800,000 - $200,000 = $600,000. Liabilities are understated and income before tax is overstated by that amount, which is material.\n3. **What does management say?** It refuses, because \"the books are closed.\"\n4. **What does the auditor do?** The effect is limited to one liability and its expense, so it is not pervasive. The auditor changes the opinion to **qualified**, explains the $600,000, and only then releases the report.\n\n**Change one fact.** Panda records the $600,000. The auditor checks the settlement papers, and the opinion stays unmodified. The report now needs a later date, either for the whole report or, by dual dating, for the revised matter alone.",
           "followups": [
-            "How would the report be dated if Panda had adjusted?",
-            "What if the effect had been pervasive?",
-            "Why is the settlement a recognized event?"
+            "What if the report had been released on March 5?",
+            "How would the dual date read?",
+            "When would the opinion be adverse instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.refusal-before-release.card-matters.v1",
+          "id": "aud-subsequent-events.refusal-before-release.card-matters.v2",
           "preset": "card-matters",
-          "text": "Once a report leaves the auditor's office, it is copied, filed, and relied on, and getting it back is slow and public. Before release, one decision prevents all of that.\n\nThe pressure runs the other way, though. The client is waiting, the bank has a deadline, and the report is already signed. An auditor who gives in and releases it knows that the statements are misstated and that the opinion is wrong, which is far harder to defend in court than a mistake made in good faith. The lender who trusted it bears the loss first.",
+          "text": "Once a report leaves the auditor's office, it is copied, filed, and relied on. Taking it back is slow, public, and never complete. Before release, one decision avoids all of that.\n\nThe pressure pushes the other way. The report is signed, the client is waiting, and the bank has set a deadline. Suppose Sloth Bear Co. must deliver audited statements by March 15 to close a $5,000,000 loan. On March 12, the auditor learns that $1,200,000 of year-end inventory was counted twice. Management says, \"We'll fix it next year,\" and the auditor releases the clean report.\n\n- Inventory and income before tax are overstated by $1,200,000.\n- The bank lends the $5,000,000 relying on a report that the auditor knew was wrong.\n- When Sloth Bear cannot repay, the bank asks what the auditor knew on March 12.\n\nAn honest mistake can be explained. Releasing an opinion that the auditor knows to be wrong cannot, and the firm may face claims from the bank and action by its regulators.\n\nA modified opinion might have stopped the loan or changed its terms. More often, the prospect of one persuades management to correct the statements, which is the best result for everyone.",
           "followups": [
-            "What is the report release date?",
-            "Can the auditor withhold the report altogether?",
-            "Who does the auditor discuss the refusal with?"
+            "What exactly is the report release date?",
+            "What must the auditor do if management agrees to correct it?",
+            "What steps follow if the error surfaces after release?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.refusal-before-release.card-plain": 1,
-        "aud-subsequent-events.refusal-before-release.card-example": 1,
-        "aud-subsequent-events.refusal-before-release.card-matters": 1
+        "aud-subsequent-events.refusal-before-release.card-example": 2,
+        "aud-subsequent-events.refusal-before-release.card-matters": 2,
+        "aud-subsequent-events.refusal-before-release.card-detail": 1
       }
     },
     {
@@ -617,37 +630,37 @@
       "hash": "ce6713d56141",
       "answers": [
         {
-          "id": "aud-subsequent-events.revision-after-release.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Two versions of the same year's statements are now in circulation, and the first one was wrong. A reader holding the new one needs to know that the numbers changed and where to read why. The extra paragraph does that: it says that the statements were restated and points to the note.\n\nUsually the opinion is the same as before, only on better numbers. If the opinion itself changed, readers also need to know what the auditor said the first time and why it is different now, so the report tells them.",
+          "id": "aud-subsequent-events.revision-after-release.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two versions of the same year's statements now exist, and one of them was wrong. The new report has to help a reader who may hold either version.\n\n**What always applies when a material misstatement is corrected.** The emphasis-of-matter paragraph says that the statements have been restated to correct a misstatement and points to the note. The note gives the details. As with any such paragraph, the opinion is not modified because of it, so the new report can be clean.\n\n**What applies only if the opinion changed.** Suppose the first opinion was unmodified and the new one is qualified, or the other way around. A reader who sees both would wonder which to believe. An emphasis-of-matter or other-matter paragraph then gives the date of the earlier report, the type of opinion it expressed, the main reasons for the change, and the fact that the two opinions differ.\n\nThe paragraph is the last step, not the first. Before it, the auditor discusses the matter with management, determines that a revision is needed, and performs the necessary procedures on the revision. The auditor also assesses whether management is taking timely and appropriate steps to inform everyone who received the original statements.\n\nThe common trap is to assume that a restatement needs a qualified opinion. It does not. Once the misstatement is corrected, the statements are fairly presented.",
           "followups": [
-            "Does the extra paragraph make the opinion modified?",
-            "What does the auditor test before reissuing?",
-            "What if management corrects the numbers but tells nobody?"
+            "What if management corrects the statements but tells no one?",
+            "How is the new report dated?",
+            "What counts as a subsequently discovered fact?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.revision-after-release.card-example.v2",
+          "id": "aud-subsequent-events.revision-after-release.card-example.v3",
           "preset": "card-example",
-          "text": "Cub Co.'s audited statements went to its bank in March. In May, the company finds that a warehouse was counted twice, which overstated inventory by $500,000, a material amount. It corrects the statements and explains the change in Note 14.\n\nThe auditor tests the correction and issues a new report. The opinion is unmodified, as it was in March, so the emphasis-of-matter paragraph has one job: it says that the statements were restated to correct a misstatement and refers to Note 14.\n\nSuppose instead that the March opinion had been qualified and the correction removed the reason for it. The new report would also give the March report's date, say that its opinion was qualified and why, and say that the new opinion is different.",
+          "text": "Cub Co.'s audited statements went to its bank in March with a clean opinion. In May, Cub finds that one warehouse was counted twice, which overstated inventory by $500,000, a material amount. It corrects the statements and explains the change in Note 14.\n\n1. **Test the revision.** The auditor checks the count sheets and the corrected amounts.\n2. **Issue a new report.** The opinion is unmodified again, now on correct figures.\n3. **Add the paragraph.** An emphasis-of-matter paragraph says that the statements have been restated to correct a misstatement and refers to Note 14.\n4. **Look at the readers.** The auditor confirms that Cub has told the bank and given it the new version.\n\nThe opinion did not change, so nothing more is needed about the March report.\n\n**Change one fact.** The March opinion was qualified because Cub would not write down some old stock, and the May revision fixes that too. The new opinion is unmodified, so it differs from the first. The report also has to give the March report's date, say that its opinion was qualified and why, and state that the new opinion is different.",
           "followups": [
-            "Which date goes on the new report?",
-            "What if Cub will not tell the bank?",
-            "Is the double count a subsequently discovered fact?"
+            "What if Cub refuses to tell the bank?",
+            "Would the new report use one date or two?",
+            "What if the error had been found before release?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.revision-after-release.card-matters.v2",
+          "id": "aud-subsequent-events.revision-after-release.card-matters.v3",
           "preset": "card-matters",
-          "text": "A corrected set of statements helps no one who does not know it exists. If the bank keeps the March version in its file, it goes on lending against $500,000 of inventory that was never there, even though a correct version sits on the company's website.\n\nThe paragraph prevents a second kind of confusion. Someone who comes across both versions, each with a clean opinion and the same year-end, would otherwise have no way to tell which to believe, or might suspect that the auditor had signed two conflicting reports without noticing.",
+          "text": "A correction only helps the people who learn of it. The old version is already in loan files and inboxes, and nothing about it looks wrong.\n\nSuppose Koala Co. restates its Year 1 income from $900,000 to $300,000 because of invented sales. It posts the new version on its website, and the auditor's new report has no paragraph about the restatement.\n\n- A supplier downloads the new version and has no idea that there was an earlier one, or that invented sales caused the change.\n- An investor holds the old version, sees the new one, and finds two clean opinions on two different incomes for the same year. Neither mentions the other.\n- The investor cannot tell whether the change was a correction or a dispute, and may go on using the $900,000.\n\nWith the paragraph, anyone who opens the new report sees at once that the figures replace earlier ones and which note explains why. That also protects the auditor, who would otherwise seem to have signed two conflicting reports without noticing.\n\nThe step that goes with it is telling the people who have the first version. A paragraph in the new report cannot reach a bank that has never been sent it, which is why the auditor looks at what management does as well as what it writes.",
           "followups": [
-            "What makes management's steps timely and appropriate?",
-            "What should the note about the revision explain?",
-            "Is this paragraph used when nothing was released yet?"
+            "What does the auditor do if Koala does not tell its users?",
+            "When must the new report describe the earlier opinion?",
+            "Does the paragraph modify the auditor's opinion?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -655,8 +668,9 @@
       ],
       "versions": {
         "aud-subsequent-events.revision-after-release.card-plain": 2,
-        "aud-subsequent-events.revision-after-release.card-example": 2,
-        "aud-subsequent-events.revision-after-release.card-matters": 2
+        "aud-subsequent-events.revision-after-release.card-example": 3,
+        "aud-subsequent-events.revision-after-release.card-matters": 3,
+        "aud-subsequent-events.revision-after-release.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "f157d80cbb61",
       "answers": [
         {
-          "id": "aud-subsequent-events.refusal-after-release.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor's name is on a report that people are using, and the auditor now knows it is wrong. The company could fix this by correcting the statements and telling people, but it will not. So the auditor gives a warning first: \"If you do not act, we will act to stop people relying on our report.\"\n\nThat warning often works. If it does not, the auditor carries it out by telling the people it knows are using the report, and regulators where that applies. A lawyer usually helps, because the auditor also owes the client confidentiality.",
+          "id": "aud-subsequent-events.refusal-after-release.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two steps begin only after the auditor has tried the normal route: it has discussed the matter, determined that the statements need revision, and asked how management will handle it. Management then does nothing useful.\n\n\"Necessary steps\" has two parts. Management must **revise the statements**, and it must **inform the people relying on the old ones**. A company that quietly corrects its books and tells nobody has done only half.\n\n1. **The notice.** The auditor tells management and those charged with governance that it will seek to prevent future reliance on the report. The board may not know that management has refused, so this often settles the matter. It also gives the client a fair chance to act first.\n2. **The action.** If they still do not act, the auditor does what it takes to stop people from relying on the report. That may mean telling a lender that the report should no longer be relied on, or notifying a regulator. Legal counsel usually advises, because the auditor also has a duty to keep client information confidential.\n\nThe order matters on the exam. A choice that sends the auditor straight to the bank skips the notice.\n\nResigning is not the answer either. Leaving the client does nothing about the report that is already in use. Nor is modifying the opinion, which works only while the auditor still holds the report.",
           "followups": [
-            "What does the auditor do before giving the warning?",
-            "What if management revises but does not tell users?",
-            "Why not just withdraw from the engagement?"
+            "What does the auditor do if management agrees to revise?",
+            "How does the response differ before release?",
+            "Which facts trigger these steps in the first place?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.refusal-after-release.card-example.v1",
+          "id": "aud-subsequent-events.refusal-after-release.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is private, and its bank has relied on the audited statements since March. In June, the auditor learns that $1,000,000 of December sales were invented. Bear's CEO agrees they were but says, \"We'll clean it up next year.\"\n\n**Step 1.** The auditor notifies the CEO and the board that it will seek to prevent future reliance on its report unless Bear acts. Two weeks pass, and nothing happens.\n\n**Step 2.** After consulting its lawyer, the auditor notifies the bank that its report on the Year 1 statements should no longer be relied on.",
+          "text": "Bear Co. is private, and its bank has relied on the audited Year 1 statements since March. In June, the auditor learns that $1,000,000 of December sales were invented. The CEO agrees, but says, \"We'll clean it up next year.\"\n\n1. **Notify.** The auditor tells the CEO and the board that it will seek to prevent future reliance on its report unless Bear Co. revises the statements and informs the bank. Two weeks pass, and nothing happens.\n2. **Act.** After consulting its lawyer, the auditor notifies the bank that its report on the Year 1 statements should no longer be relied on.\n\nCorrecting the sales in Year 2 would not have been enough. The bank is using the Year 1 statements now.\n\n**Change one fact.** After the notice, the board overrules the CEO. Bear Co. restates Year 1 and sends the new version to the bank. The auditor does not contact the bank. It audits the revision, issues a new report with an emphasis-of-matter paragraph about the restatement, and checks that the bank was told promptly. The first step did its job, so the second was never needed.",
           "followups": [
-            "Would a public company's regulator be told too?",
-            "What if the board acts after the first notice?",
-            "Does confidentiality prevent telling the bank?"
+            "What does the emphasis-of-matter paragraph say?",
+            "What if Bear Co. had restated but not told the bank?",
+            "Would a regulator also be notified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.refusal-after-release.card-matters.v1",
+          "id": "aud-subsequent-events.refusal-after-release.card-matters.v2",
           "preset": "card-matters",
-          "text": "Doing nothing lets the damage grow while the auditor watches. Each month, the bank may advance more money on sales that never took place, and the auditor's report is part of the reason it does. When the truth comes out, \"management would not cooperate\" is a poor answer from someone who knew in June.\n\nThe order matters too. Going straight to the bank would break the client's confidence before giving it a chance to correct the statements itself, which is the faster and more complete fix for everyone who relied on them.",
+          "text": "The auditor's name is part of the reason people trust the statements. Once the auditor knows that they are wrong, keeping quiet lets that trust do damage.\n\nSuppose Panda Industries has a credit line that lets it borrow $100,000 a month as long as its audited statements stand. In June, the auditor learns that the statements hide a $2,000,000 loss. Management refuses to act, and the auditor writes a memo to its own files and waits.\n\n- From July through December, the bank lends 6 × $100,000 = $600,000.\n- In January, Panda fails, and little of that money is recovered.\n- The memo shows that the auditor knew in June.\n\n\"Management would not cooperate\" is a poor answer, because the auditor had a remedy that did not depend on management.\n\nThe notice protects the client as well. Going straight to the bank would disclose confidential information before giving the board a chance to put things right. A correction from the company is also better for readers. It gives them the true figures, while a warning from the auditor says only that the old report should not be used. So the rule gives the company the first chance to act, and gives the readers protection if it does not.",
           "followups": [
-            "Whom can the auditor notify?",
-            "How does the auditor know who is relying on the report?",
-            "What does this do to the client relationship?"
+            "Which users might the auditor notify?",
+            "Why does the auditor usually consult legal counsel first?",
+            "What if the auditor had learned this before releasing the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.refusal-after-release.card-plain": 1,
-        "aud-subsequent-events.refusal-after-release.card-example": 1,
-        "aud-subsequent-events.refusal-after-release.card-matters": 1
+        "aud-subsequent-events.refusal-after-release.card-example": 2,
+        "aud-subsequent-events.refusal-after-release.card-matters": 2,
+        "aud-subsequent-events.refusal-after-release.card-detail": 1
       }
     },
     {
@@ -711,37 +726,37 @@
       "hash": "8dda36831650",
       "answers": [
         {
-          "id": "aud-subsequent-events.dual-dating.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A report date is a promise: \"I looked for news up to here.\" When one new note is added after that date, the auditor can stretch the promise in two ways.\n\nDual dating stretches it for that note alone: \"I looked until February 20, except for this note, which I checked later.\" A single later date stretches it for everything, so the auditor has to go back and look for all other news up to the new day. The first is a small patch. The second moves the whole finish line.",
+          "id": "aud-subsequent-events.dual-dating.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The choice comes up when the statements are revised after the original report date, usually because a new event was added to the notes. The report's date tells readers how far the auditor looked, so changing it changes the promise.\n\n**With dual dating,** the report keeps its original date for everything except one note, which gets a later date. The auditor tests the new note and nothing else. If another event happened in between, it is outside the auditor's responsibility, unless the auditor learns of it.\n\n**With a single later date,** the whole report moves. The auditor is now saying that it searched for all events up to the new day, so it must actually do that: ask management again, read the newest minutes and interim statements, and get representations as of the new date.\n\nDual dating is usually preferred because it adds the least work and responsibility. The single date is allowed, and it is simpler for readers, but it costs more.\n\nThe date is the auditor's choice, not management's. Both choices are available whether or not the original report was released before the revision.\n\nWatch for two exam traps. One choice says that dual dating extends responsibility for everything to the later date, which describes the single date. Another says that dual dating modifies the opinion. It does not. An unmodified opinion can carry two dates.",
           "followups": [
-            "Which option do auditors usually prefer?",
-            "What extra work does a single later date need?",
-            "When does the need for a second date arise?"
+            "How is a dual date worded?",
+            "What evidence must be updated for a single later date?",
+            "How is the original report date chosen?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.dual-dating.card-example.v1",
+          "id": "aud-subsequent-events.dual-dating.card-example.v2",
           "preset": "card-example",
-          "text": "The report on Koala Co. is dated February 15 and not yet released. On February 25, Koala buys a competitor and adds Note 11. The auditor finishes its work on the note on February 27. It does not know that thieves emptied a Koala warehouse on February 22.\n\nWith a **dual date**, the auditor answers after February 15 only for Note 11. The theft falls outside its responsibility.\n\nWith a **single date** of February 27, the auditor is saying that it searched through that day. It needs to have asked management again and read the newest minutes, and the theft is just the kind of event that work should find.",
+          "text": "The report on Koala Co. is dated February 15 and has not been released. On February 25, Koala buys a competitor and adds Note 11. The auditor finishes its work on the note on February 27. It does not know that thieves emptied a Koala warehouse on February 22.\n\n1. **Dual date.** The report is dated February 15, except for Note 11, as to which the date is February 27. After February 15, the auditor answers only for the purchase. The theft falls outside its responsibility.\n2. **Single date of February 27.** The auditor is saying that it searched through that day for everything. It must ask management again and read the latest minutes, and that work should uncover the theft. If the theft goes undisclosed, the auditor has to explain why it was missed.\n\n**Change one fact.** While checking Note 11, the auditor hears about the theft from Koala's CFO. Now a dual date does not let the auditor ignore it. The auditor had no duty to search, but the fact has come to its attention, so it must consider whether the notes should disclose the theft as well.",
           "followups": [
-            "How would the dual date be written here?",
-            "What if the auditor hears about the theft anyway?",
-            "Would the purchase change Koala's year-end balances?"
+            "Would Koala adjust its December 31 balances for the theft?",
+            "What representations would the single date require?",
+            "What if Koala refuses to disclose the theft?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.dual-dating.card-matters.v2",
+          "id": "aud-subsequent-events.dual-dating.card-matters.v3",
           "preset": "card-matters",
-          "text": "The date decides who answers for whatever went unnoticed. An auditor who retypes the later date because it looks tidier has promised that the search ran through that day. If a big lawsuit was filed between the two dates and nobody asked, investors can point to the date on the report and say the auditor should have known.\n\nReaders gain from the distinction as well. A dual date tells a lender exactly which part of the statements is fresher than the rest, so it does not assume that everything was checked again.",
+          "text": "The date decides who answers for whatever went unnoticed. A later date looks like a small edit, but it is a claim about work.\n\nSuppose the report on Grizzly Inc. is dated March 1. On March 15, Grizzly adds a note about a stock issue. The auditor tests the note and then types \"March 15\" at the bottom, because one date looks tidier. No one asks about anything else.\n\n- On March 8, a former customer had filed a $6,000,000 lawsuit against Grizzly. The notes do not mention it.\n- A lender sees a report dated March 15 and assumes that the auditor checked through that day.\n- The lawsuit succeeds, and Grizzly cannot repay its loan.\n\nThe lender can point to the date on the report and ask why the auditor did not find a public filing made a week before it. With a dual date, the answer would have been on the page: March 1 for everything, and March 15 for the stock issue alone.\n\nSo the choice protects both sides. The auditor takes on only the responsibility it has done the work for. The reader learns which part of the statements is fresher than the rest, and knows to ask about the other two weeks.",
           "followups": [
-            "Is a single later date ever the better choice?",
-            "Does dual dating weaken the opinion?",
-            "Can a report carry more than one later date?"
+            "When is a single later date a reasonable choice?",
+            "Does the lawsuit change Grizzly's year-end figures?",
+            "What should the auditor have done before using March 15 alone?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -749,8 +764,9 @@
       ],
       "versions": {
         "aud-subsequent-events.dual-dating.card-plain": 1,
-        "aud-subsequent-events.dual-dating.card-example": 1,
-        "aud-subsequent-events.dual-dating.card-matters": 2
+        "aud-subsequent-events.dual-dating.card-example": 2,
+        "aud-subsequent-events.dual-dating.card-matters": 3,
+        "aud-subsequent-events.dual-dating.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "aaecb20907f8",
       "answers": [
         {
-          "id": "aud-subsequent-events.dual-date-wording.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The sentence makes two promises. The first date covers everything: the auditor finished its search on February 20. The second carves out one note and says when the auditor finished with that.\n\nThree dates are floating around, and only two belong in the wording. March 4 is when the water came in. It tells you about the flood and belongs in Note 9 itself. The report's dates are always about the **auditor's work**, so the one that goes on the report is March 8, the day the evidence on the note was complete.",
+          "id": "aud-subsequent-events.dual-date-wording.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The sentence has three parts, and each one tells the reader something.\n\n- **\"February 20, Year 2\"** is the original report date. The auditor's search for all other events ended there.\n- **\"except for Note 9\"** limits the later date to one matter.\n- **\"as to which the date is March 8, Year 2\"** says when the auditor finished its work on that note.\n\nThree dates appear in the facts, and only two belong in the wording. March 4 is when the flood happened. It goes in Note 9, which describes the event. A report date always describes the auditor's work, and on March 4 there was no note to audit yet. The auditor needed until March 8 to get evidence about the damage and check the disclosure.\n\nThat matches the general rule: a report is dated no earlier than the day the auditor has sufficient appropriate evidence. Dual dating applies the same rule twice, once to the statements as a whole and once to the revised matter.\n\nThe flood arose after year-end, so it is disclosed and no December 31 balance changes. The dual date does not make the opinion modified.\n\nWrong choices usually put the event date in the second position, or drop the exception and use March 8 alone. The second version is allowed only if the auditor extends all of its subsequent events work to March 8.",
           "followups": [
-            "Why keep the February 20 date at all?",
-            "What would a single later date look like?",
-            "What does the auditor do between March 4 and 8?"
+            "What must Note 9 say about the flood?",
+            "What added work would a single date of March 8 require?",
+            "Why do auditors usually prefer the dual date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.dual-date-wording.card-example.v1",
+          "id": "aud-subsequent-events.dual-date-wording.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor's report on Polar Inc. is dated March 1, Year 2. On March 12, before release, Polar issues new stock and adds Note 13. The auditor reads the stock agreement, traces the cash, checks the note, and finishes on March 17.\n\nThe report is dated:\n\n\"March 1, Year 2, except for Note 13, as to which the date is March 17, Year 2.\"\n\nWriting March 12 would claim that the auditor had finished checking the note on the day of the sale. Writing only March 17 would say that the whole audit was brought up to that day, which it was not.",
+          "text": "The auditor's report on Polar Inc. is dated March 1, Year 2. On March 12, before the report is released, Polar issues new stock and adds Note 13. The auditor reads the stock agreement, traces the cash to the bank, checks the note, and finishes on March 17.\n\n1. **Original date.** March 1, Year 2, for everything except the new matter.\n2. **The exception.** Note 13.\n3. **The later date.** March 17, when the work on the note was complete.\n\nThe report is dated \"**March 1, Year 2, except for Note 13, as to which the date is March 17, Year 2.**\"\n\nMarch 12 is the date of the stock issue, so it belongs in the note, not on the report.\n\n**Change one fact.** After finishing Note 13, the auditor also asks management about all other events, reads the March 10 and March 15 minutes, updates the lawyer's response, and gets a representation letter dated March 17. Its evidence now reaches March 17 for the whole report, so it may simply use \"**March 17, Year 2**.\" The auditor also takes on responsibility for every event through that day.",
           "followups": [
-            "What if the auditor did extend all its work to March 17?",
-            "Is a representation from management needed for Note 13?",
-            "Is a stock issue a recognized event?"
+            "Why is the stock issue not recorded at December 31?",
+            "Which of the two dates costs the auditor less work?",
+            "Can management's representation cover Note 13 alone?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.dual-date-wording.card-matters.v1",
+          "id": "aud-subsequent-events.dual-date-wording.card-matters.v2",
           "preset": "card-matters",
-          "text": "A date on a report is a statement of fact about the auditor's work, and people hold the auditor to it. If it names March 4, the day of the flood, it claims evidence the auditor did not yet have, since the note had not even been written.\n\nThe note number matters just as much. Without \"except for Note 9,\" a reader would think that all of the statements were examined through March 8. If a lawsuit filed on March 6 went unmentioned, that reader would blame the auditor for missing it, with some reason.",
+          "text": "A report date is a statement of fact about the auditor's work, and people hold the auditor to it. Each wrong version of the wording makes a claim that is not true.\n\nSuppose a storm damages a Kodiak Co. plant on March 6. The original report date is February 24, and the auditor finishes checking the new Note 10 on March 14.\n\n- **If the second date is March 6,** the auditor claims to have finished its work on the day of the storm. Kodiak's first loss estimate was $1,000,000. By March 14 it was $4,000,000. A reader could fairly ask which estimate the auditor checked.\n- **If the report says only March 14,** it claims that the auditor looked for every kind of event through that day. A $3,000,000 lawsuit filed on March 9 is not in the notes. A lender relies on the date, makes the loan, and learns of the suit later.\n\nIn the second case, the auditor did good work on Note 10 and is still blamed for the lawsuit, because the date promised more than was done.\n\nThe words \"except for Note 10\" are what keep the promise accurate. They tell the lender that the rest of the statements were last examined on February 24, so it knows what to ask Kodiak before it lends.",
           "followups": [
-            "Whose responsibility is the flood note?",
-            "Does the flood change any December 31 balance?",
-            "Where on the report does the date appear?"
+            "Would the storm change Kodiak's year-end balances?",
+            "What if the auditor learned of the lawsuit on March 14?",
+            "What must Note 10 include about the storm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.dual-date-wording.card-plain": 1,
-        "aud-subsequent-events.dual-date-wording.card-example": 1,
-        "aud-subsequent-events.dual-date-wording.card-matters": 1
+        "aud-subsequent-events.dual-date-wording.card-example": 2,
+        "aud-subsequent-events.dual-date-wording.card-matters": 2,
+        "aud-subsequent-events.dual-date-wording.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "72f8b54e68d0",
       "answers": [
         {
-          "id": "aud-subsequent-events.evidence-for-later-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Moving the report date is like moving the date on a health certificate: you cannot just change the paper, you have to examine the patient again. If the whole report now says March 16, everything that was supposed to be fresh at the report date has gone stale and needs renewing.\n\nThat means asking and looking for new events again, getting management to sign for the new date, and usually checking with the lawyers. When only one note gets a later date, only that note needs fresh evidence.",
+          "id": "aud-subsequent-events.evidence-for-later-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some audit evidence is meant to be fresh on the report date. When the whole report moves to a later date, that evidence goes stale and has to be renewed.\n\n1. **Subsequent events procedures.** The auditor asks management again, reads the minutes and interim statements that have appeared since, and carries the search to the new date.\n2. **Written representations.** Management's letter is dated as of the report date. A letter dated two weeks earlier says nothing about those two weeks, and it includes the statement that all subsequent events have been reflected.\n3. **Legal counsel's response.** It should be dated close to the report date. The word \"usually\" allows for judgment, since an earlier response may still be close enough.\n\nYear-end evidence does not go stale in the same way. The inventory count and the receivable confirmations concern December 31, and a later report date does not change what was there on that day. The auditor need not repeat them.\n\nWith dual dating, the original date still governs the rest of the report. The auditor tests the revision and its note, and may ask management for a representation about that matter alone.\n\nOn the exam, match the evidence to the date. If a question redates the whole report but keeps the old representation letter, something is missing. If it dual dates and repeats every procedure, that is more than the rule requires.",
           "followups": [
-            "Why must representations match the report date?",
-            "What does the auditor ask the lawyer to update?",
-            "Why is dual dating less work?"
+            "How is a dual date written?",
+            "When does the auditor's duty to search normally end?",
+            "What does the auditor ask management about?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.evidence-for-later-date.card-example.v1",
+          "id": "aud-subsequent-events.evidence-for-later-date.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s report was going to be dated March 2. A new note is added, and the auditor chooses to date the entire report March 16.\n\n- It asks management again about events since March 2 and reads the minutes of a March 10 board meeting.\n- It gets a new representation letter dated March 16. The one dated March 2 says nothing about the two weeks since.\n- The lawyer's response is dated February 27, so the auditor asks for an update. The lawyer reports a claim filed on March 9.\n\nHad the auditor dual dated the report, it would have gathered evidence on the new note alone.",
+          "text": "Grizzly Inc.'s report was dated March 2 and has not been released. Grizzly then buys a building and adds a note. The auditor decides to date the entire report March 16.\n\n1. **Search again.** It asks management about all events since March 2, and reads the minutes of a March 10 board meeting and the February interim statements.\n2. **New representations.** It gets a letter from management dated March 16. The March 2 letter does not cover the last two weeks.\n3. **Update from counsel.** The lawyer's response is dated February 27. The auditor asks for an update and learns of a claim filed on March 9.\n\nThe claim is new information that the March 2 report could not have covered. Because the report will say March 16, the auditor must now find out whether the claim needs disclosure or an adjustment.\n\n**Change one fact.** The auditor dual dates the report instead: March 2, except for the note on the building, as to which the date is March 16. It reads the purchase contract, checks the note, and may ask management for a representation about the purchase. The other three steps are not needed.",
           "followups": [
-            "What happens to the claim filed on March 9?",
-            "What if management will not sign a new letter?",
-            "Could the auditor still switch to dual dating?"
+            "What decides whether the March 9 claim is recognized?",
+            "What if the auditor hears of the claim after dual dating?",
+            "Why might the auditor choose the single date anyway?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.evidence-for-later-date.card-matters.v1",
+          "id": "aud-subsequent-events.evidence-for-later-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "Changing the date without doing the work is easy, and that is the danger. The report would then say March 16 while the evidence stops at March 2. A lawsuit filed on March 9 would go undisclosed, and a lender would read the later date as assurance that nothing like it had happened.\n\nThe auditor would be badly exposed as well. The files would show a representation letter and a lawyer's letter that both end before the date on the report, which is plain evidence that the promised work was never done.",
+          "text": "Changing a date takes a second, and that is the danger. If the evidence does not move with it, the report claims work that no one did.\n\nSuppose Honeycomb & Hollow LLP finishes the audit of Cub Co. on March 3. Cub adds a note about a loan, and the firm changes the date on the report to March 20 without any other work.\n\n- On March 11, Cub's largest supplier sued it for $2,500,000. Nobody asked, so the notes say nothing.\n- A buyer reads a report dated March 20, relies on it, and pays full price for the company.\n- Two weeks later the buyer learns of the lawsuit.\n\nIn court, the firm's own files prove the case against it. Management's letter is dated March 3. The lawyer's response is dated February 28. No minutes were read after March 3. Each document ends well before the date the firm put on its report.\n\nAsking for a new letter would also have made management think. An officer who must sign a statement on March 20 that all subsequent events have been reflected has a reason to mention the supplier's lawsuit. Updating the evidence is how the missing event would have come to light, not only how the file would have looked complete.",
           "followups": [
-            "How close to the report date should counsel's letter be?",
-            "Which procedures are repeated for the later date?",
-            "Does management also update its own evaluation?"
+            "How could the firm have avoided most of this work?",
+            "What does the representation letter say about subsequent events?",
+            "Is the supplier's lawsuit a recognized event?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.evidence-for-later-date.card-plain": 1,
-        "aud-subsequent-events.evidence-for-later-date.card-example": 1,
-        "aud-subsequent-events.evidence-for-later-date.card-matters": 1
+        "aud-subsequent-events.evidence-for-later-date.card-example": 2,
+        "aud-subsequent-events.evidence-for-later-date.card-matters": 2,
+        "aud-subsequent-events.evidence-for-later-date.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "2814b626cf6f",
       "answers": [
         {
-          "id": "aud-subsequent-events.omitted-procedure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Months after an audit, someone checking the files notices that a planned step was never done. Nothing suggests that the client's numbers are wrong. The gap is in the auditor's own work.\n\nTwo questions decide what happens. Can we still stand behind our opinion with the work we did do? And is anybody still using the report? If other work covers the gap, or nobody is relying on the report, going back would achieve little. If the opinion is shaky and people depend on it, the auditor goes back promptly and does the work.",
+          "id": "aud-subsequent-events.omitted-procedure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The problem here is in the auditor's work, not in the client's numbers. An inspection or a peer review finds that a procedure considered necessary at the time was never done, though nothing suggests that the statements are misstated.\n\n**Condition 1: present ability to support the opinion.** The auditor looks at everything else in the file. If other procedures covered the same risk, the opinion still stands. An unsent receivable confirmation, for example, may be made up for by cash collected after year-end on the same accounts.\n\n**Condition 2: reliance.** If no one uses the report any more, or is likely to, doing the work now would protect nobody.\n\nWhen both conditions are met, the auditor **promptly** performs the omitted procedure or an alternative that gives the evidence. What happens next depends on the result:\n\n- **The balance holds up.** The opinion is now supported.\n- **The work reveals facts that existed at the report date and would have affected the report.** The auditor moves to the rules for subsequently discovered facts and takes the matter to management.\n\nTwo limits are tested. The auditor has no duty to search old files for omissions. The rule starts once it learns of one. And telling users not to rely on the report is not the first step, because at this point no one knows that anything is wrong with the statements.",
           "followups": [
-            "How might other procedures make up for the gap?",
-            "What if the late work finds a misstatement?",
-            "Must auditors search old files for omissions?"
+            "What does the auditor do about a subsequently discovered fact?",
+            "Who might discover an omitted procedure?",
+            "What if management refuses to restate after the late work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.omitted-procedure.card-example.v1",
+          "id": "aud-subsequent-events.omitted-procedure.card-example.v2",
           "preset": "card-example",
-          "text": "An internal inspection finds two gaps in last year's audits.\n\nFor **Cub Co.**, nobody observed the count of a $3,000,000 inventory, and no other test covered it. Cub's bank is about to renew a loan using the report. Both conditions are met, so the auditor acts promptly, for example by observing a count now and working back to the year-end quantities.\n\nFor **Koala Co.**, the team skipped a confirmation of a loan, but it had read the loan agreement and traced each payment to the bank statements. That work supports the balance, so nothing more is needed.",
+          "text": "Six months after the reports were released, Honeycomb & Hollow LLP's inspection finds two gaps.\n\n1. **Cub Co.: no one observed the count of a $3,000,000 inventory.**\n   - Can the firm still support its opinion? No. No other test covered the quantities.\n   - Is anyone relying on the report? Yes. Cub's bank is about to renew a loan.\n   - Both conditions are met, so the firm acts **promptly**. It observes a count now and works back to the year-end quantities, using purchases and sales since then.\n2. **Koala Co.: a loan was not confirmed with the lender.**\n   - Can the firm still support its opinion? Yes. The team read the loan agreement and traced every payment to the bank statements.\n   - Nothing more is needed.\n\n**Change one fact.** Cub's new count, worked back, shows that year-end inventory was $2,400,000, so it was overstated by $3,000,000 - $2,400,000 = $600,000. This is no longer only a gap in the file. The fact existed at the report date and would have affected the report, so the firm discusses a revision with Cub's management.",
           "followups": [
-            "What if Cub refuses to allow a new count?",
-            "What if the count shows inventory was overstated?",
-            "Who might discover an omitted procedure?"
+            "What if Cub will not allow the new count?",
+            "What would a new report on restated statements include?",
+            "Did the firm have a duty to look for these gaps?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.omitted-procedure.card-matters.v1",
+          "id": "aud-subsequent-events.omitted-procedure.card-matters.v2",
           "preset": "card-matters",
-          "text": "The awkward truth is that acting means admitting a mistake to the client, so a firm may be tempted to add a note to the file and hope. If the untested balance turns out to be wrong, the bank has renewed a loan on an opinion the firm already knew it could not support.\n\nThe two conditions also keep the rule sensible. Redoing work on a report nobody uses, or on a balance other tests already covered, would spend the client's time and the firm's money and protect no one.",
+          "text": "Acting means admitting a mistake to the client, so the temptation is to add a memo to the file and hope. The rule takes that option away when people are still relying on the report.\n\nSuppose an inspection shows that no one tested the value of Ursa Security's $4,000,000 investment in a private company. No other work covered it, and Ursa's lender still uses the report. The firm does nothing.\n\n- In September, the lender renews a $3,000,000 loan with the investment as security.\n- In November, it turns out that the investment was worth $500,000 at year-end.\n- The lender's security is $2,500,000 short, and the inspection report shows that the firm knew in July that it had never checked.\n\nPrompt work in July would have found the problem before the renewal.\n\nThe two conditions also keep the rule reasonable. Repeating work on a balance that other tests already covered, or for a report that nobody uses, would cost the client time and the firm money and help no one. The rule spends effort only where the opinion has a real gap and a reader could be hurt by it.",
           "followups": [
-            "How does the auditor judge whether anyone still relies?",
-            "Why consult legal counsel?",
-            "How is this different from a subsequently discovered fact?"
+            "When does the auditor consult legal counsel?",
+            "What would the firm do after finding the $500,000 value?",
+            "How is an omitted procedure different from a discovered fact?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.omitted-procedure.card-plain": 1,
-        "aud-subsequent-events.omitted-procedure.card-example": 1,
-        "aud-subsequent-events.omitted-procedure.card-matters": 1
+        "aud-subsequent-events.omitted-procedure.card-example": 2,
+        "aud-subsequent-events.omitted-procedure.card-matters": 2,
+        "aud-subsequent-events.omitted-procedure.card-detail": 1
       }
     },
     {
@@ -899,37 +918,37 @@
       "hash": "6305d8622686",
       "answers": [
         {
-          "id": "aud-subsequent-events.registration-statement-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Normally the auditor stops looking on the report date. But when a company sells securities to the public, investors decide on a later day: the day the registration statement takes effect and the sale can go ahead. The law treats the document as speaking on **that** day.\n\nSo the auditor has to look again, up to that day or as near to it as is practical. If it does, it can show that it made a reasonable investigation. If it does not, it may have to answer for statements that had become misleading in the meantime.",
+          "id": "aud-subsequent-events.registration-statement-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In an ordinary audit, the search ends on the report date. A public offering changes that because of when investors rely on the statements. Under the Securities Act of 1933, a registration statement speaks as of its **effective date**, which may be weeks or months after the report date.\n\nIf the document is misleading on that day, the auditor can be liable for its part. The defense is a reasonable investigation, and one that stopped at the report date would not cover the months in between. So the auditor extends its subsequent events procedures to the effective date, or as close to it as is reasonable and practicable.\n\nAt or near that date, the auditor performs the usual procedures and also:\n\n- **reads** the entire prospectus and other pertinent portions of the registration statement; and\n- **inquires of, and gets written representations from,** the officers responsible for financial and accounting matters about later events that have a material effect or should be disclosed.\n\nA **predecessor auditor** whose earlier report appears in the filing does less. It reads the pertinent portions and obtains a representation letter from the successor auditor.\n\nThe date to pick on the exam is the effective date. Common wrong choices are the filing date, the date of the auditor's report, and the date the shares are sold. The extension applies to 1933 Act filings, not to every document that contains audited statements.",
           "followups": [
-            "What extra steps does the auditor perform?",
-            "What does a predecessor auditor have to do?",
-            "Does this apply to ordinary annual filings?"
+            "What happens if the late search finds a nonrecognized event?",
+            "What must the successor auditor's letter say?",
+            "Which ordinary procedures are repeated near the effective date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.registration-statement-date.card-example.v1",
+          "id": "aud-subsequent-events.registration-statement-date.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s auditor dates its report February 26, Year 2. Polar then files a registration statement to sell new shares, and it becomes effective on June 10.\n\nIn early June, the auditor reads the whole prospectus, the board minutes and interim statements since February, and gets written representations from Polar's financial officers. The minutes of May 20 show a decision to close the company's largest plant, and the prospectus does not mention it.\n\nUnder the usual rule, the search would have ended on February 26. Here it reaches **June 10**, so the auditor raises the closing with management before investors buy.",
+          "text": "Polar Inc.'s auditor dates its report February 26, Year 2. Polar then files a registration statement to sell new shares, and it becomes effective on June 10.\n\n1. **Set the end date.** The search runs to **June 10**, or as close to it as is practicable, not February 26.\n2. **Do the usual work again.** In early June, the auditor asks management about events and reads the minutes and interim statements since February.\n3. **Do the added work.** It reads the entire prospectus and gets written representations from Polar's CEO and CFO.\n4. **Act on the result.** The May 20 minutes show a decision to close the company's largest plant. The prospectus does not mention it. The auditor raises it with management before investors buy.\n\nThe closing was decided after year-end, so the Year 1 balances do not change. The question is disclosure.\n\n**Change one fact.** Polar only sends its statements to its bank, with no registration statement. The search ended on **February 26**. The auditor would not have read the May minutes, and it had no duty to. It would have to respond only if the closing came to its attention and might have changed the report.",
           "followups": [
-            "What if Polar refuses to disclose the plant closing?",
-            "Is the plant closing a recognized or nonrecognized event?",
-            "Which officers give the representations?"
+            "What does a predecessor auditor do in a filing like Polar's?",
+            "What must a note about the plant closing include?",
+            "What if Polar refuses to mention the closing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.registration-statement-date.card-matters.v2",
+          "id": "aud-subsequent-events.registration-statement-date.card-matters.v3",
           "preset": "card-matters",
-          "text": "People who buy shares in an offering hand over money on the strength of one document, often having never followed the company before. If a major customer left in April and the audited statements inside are dated February, they pay a price that the company's own managers know is too high.\n\nThe law gives those buyers a claim against the auditor as well as the company. An auditor who let its work rest on the February date would have no reasonable investigation to point to, only a report that was true when signed and misleading when used.",
+          "text": "People who buy shares in an offering may never have followed the company before. The registration statement is what they have, and they pay on the strength of it.\n\nSuppose Panda Industries' auditor dates its report March 5. Panda sells $50,000,000 of new shares under a registration statement that becomes effective on July 1. In April, Panda lost a customer that brought in 30% of its revenue. The auditor does no further work, because \"our report was dated March 5.\"\n\n- The prospectus shows last year's strong revenue and nothing about the customer.\n- Investors pay a price that Panda's own managers know is too high.\n- The news comes out in August, and the shares lose a third of their value.\n\nThe investors can sue Panda, and they can look to the auditor too, because its report was in the document on the day it took effect. The auditor has no reasonable investigation to point to. Its report was right in March and part of a misleading document in July.\n\nA look at the April minutes and interim statements would have shown the loss. Panda would then have had to disclose it, and the investors could have paid a fair price or walked away. The extra search is timed for the day when the money changes hands on the strength of these statements.",
           "followups": [
-            "Which law makes the auditor liable here?",
-            "What is a reasonable investigation?",
-            "Why does the report date not protect the auditor here?"
+            "Which officers give written representations near the effective date?",
+            "Which standards cover this work for issuers and nonissuers?",
+            "Does the lost customer change last year's balances?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -937,8 +956,9 @@
       ],
       "versions": {
         "aud-subsequent-events.registration-statement-date.card-plain": 1,
-        "aud-subsequent-events.registration-statement-date.card-example": 1,
-        "aud-subsequent-events.registration-statement-date.card-matters": 2
+        "aud-subsequent-events.registration-statement-date.card-example": 2,
+        "aud-subsequent-events.registration-statement-date.card-matters": 3,
+        "aud-subsequent-events.registration-statement-date.card-detail": 1
       }
     }
   ]
