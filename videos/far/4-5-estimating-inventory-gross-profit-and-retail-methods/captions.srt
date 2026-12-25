@@ -1,0 +1,631 @@
+1
+00:00:00,600 --> 00:00:05,501
+On August 31, a flood wipes out
+one of Grizzly Inc.'s stores.
+
+2
+00:00:05,501 --> 00:00:07,208
+There's nothing left to count,
+
+3
+00:00:07,208 --> 00:00:10,941
+and the insurance company wants
+to know how much was in there.
+
+4
+00:00:10,941 --> 00:00:13,021
+The office still has its records.
+
+5
+00:00:13,021 --> 00:00:16,421
+They show what the store started
+the year with, what it bought,
+
+6
+00:00:16,421 --> 00:00:17,901
+and what it sold.
+
+7
+00:00:17,901 --> 00:00:23,741
+And the store's manager adds one
+more thing: we always make 25%.
+
+8
+00:00:23,741 --> 00:00:30,061
+If that means 25% of sales, there was
+$60,000 of inventory in the store.
+
+9
+00:00:30,061 --> 00:00:35,181
+If it means 25% of cost,
+there was $44,000.
+
+10
+00:00:35,181 --> 00:00:40,959
+In this video, you'll learn how to
+work out inventory without counting
+
+11
+00:00:40,959 --> 00:00:44,858
+it, and why that one
+word is worth $16,000.
+
+12
+00:00:45,558 --> 00:00:47,390
+The idea is simple.
+
+13
+00:00:47,390 --> 00:00:54,270
+The store started with $60,000 of
+goods, and it bought $240,000 more.
+
+14
+00:00:54,270 --> 00:00:58,670
+So it had $300,000 of
+goods to sell this year.
+
+15
+00:00:58,670 --> 00:01:01,630
+We call that goods available for sale.
+
+16
+00:01:01,790 --> 00:01:07,230
+By August 31, every bit of it was
+either sold, or still in the store.
+
+17
+00:01:07,230 --> 00:01:09,470
+There's nowhere else for it to be.
+
+18
+00:01:09,710 --> 00:01:12,951
+So if you can work out the
+cost of what was sold,
+
+19
+00:01:12,951 --> 00:01:15,630
+the rest must have been in the store.
+
+20
+00:01:15,630 --> 00:01:17,710
+And we know how much was sold.
+
+21
+00:01:17,710 --> 00:01:20,550
+It just isn't in the right prices yet.
+
+22
+00:01:20,670 --> 00:01:24,757
+Sales are what customers paid,
+and inventory is at cost.
+
+23
+00:01:25,457 --> 00:01:28,563
+That's where the 25% comes in.
+
+24
+00:01:28,563 --> 00:01:33,603
+Let's say that the manager means gross
+profit, as a percentage of sales.
+
+25
+00:01:33,603 --> 00:01:37,123
+Customers paid $320,000.
+
+26
+00:01:37,123 --> 00:01:43,300
+If 25% of that was profit,
+then the other 75% was cost,
+
+27
+00:01:43,300 --> 00:01:45,803
+and that's $240,000.
+
+28
+00:01:45,803 --> 00:01:51,643
+So out of the $300,000,
+about $240,000 was sold,
+
+29
+00:01:51,643 --> 00:01:54,483
+and $60,000 was in the store.
+
+30
+00:01:54,483 --> 00:01:56,723
+That's the gross profit method.
+
+31
+00:01:56,723 --> 00:02:00,963
+Take what you had, and take off
+the estimated cost of goods sold.
+
+32
+00:02:00,963 --> 00:02:03,260
+The 25% comes from past years,
+
+33
+00:02:03,260 --> 00:02:07,067
+so it only works if this
+year looks like them.
+
+34
+00:02:07,767 --> 00:02:09,047
+Now for the trap.
+
+35
+00:02:09,047 --> 00:02:13,287
+Suppose the manager
+means a markup on cost.
+
+36
+00:02:13,527 --> 00:02:20,367
+With a gross profit of 25%, something
+that sells for $100 cost $75,
+
+37
+00:02:20,367 --> 00:02:22,807
+and the profit is $25.
+
+38
+00:02:22,967 --> 00:02:26,007
+The percentage is measured on the price.
+
+39
+00:02:26,007 --> 00:02:30,327
+With a markup of 25%, you
+start from the other end.
+
+40
+00:02:30,327 --> 00:02:37,847
+Something costs $100, you add 25%
+of that, and you sell it for $125.
+
+41
+00:02:37,847 --> 00:02:45,207
+The profit is $25 out of $125,
+and that's only 20% of the price.
+
+42
+00:02:45,207 --> 00:02:52,487
+So a 25% markup on cost is the same
+thing as a 20% gross profit on sales.
+
+43
+00:02:52,727 --> 00:02:54,327
+Go back to the store.
+
+44
+00:02:54,327 --> 00:02:57,767
+Sales are still $320,000.
+
+45
+00:02:57,767 --> 00:03:04,567
+But now sales are 125% of
+cost, so divide by 1.25.
+
+46
+00:03:04,807 --> 00:03:12,807
+Cost of goods sold is $256,000, and
+that leaves only $44,000 in the store.
+
+47
+00:03:12,807 --> 00:03:17,767
+Same records, same 25%,
+and a different answer.
+
+48
+00:03:17,767 --> 00:03:21,603
+So on the exam, circle the
+words after the percent sign.
+
+49
+00:03:22,303 --> 00:03:23,947
+Where can you use this?
+
+50
+00:03:24,107 --> 00:03:26,587
+For an insurance claim, like this one.
+
+51
+00:03:26,747 --> 00:03:29,397
+For interim reports,
+when a company doesn't
+
+52
+00:03:29,397 --> 00:03:32,027
+want to stop and count every quarter.
+
+53
+00:03:32,187 --> 00:03:36,667
+And as a check, to see whether the
+number in the books is reasonable.
+
+54
+00:03:36,667 --> 00:03:39,707
+But not in annual financial statements.
+
+55
+00:03:39,707 --> 00:03:42,747
+GAAP doesn't allow the
+gross profit method there.
+
+56
+00:03:42,747 --> 00:03:44,330
+For the year-end balance sheet,
+
+57
+00:03:44,330 --> 00:03:47,600
+you need something better than
+a percentage from the past.
+
+58
+00:03:48,300 --> 00:03:52,661
+For that, many stores use
+the retail inventory method.
+
+59
+00:03:52,661 --> 00:03:55,861
+A store has thousands of
+things on its shelves.
+
+60
+00:03:55,861 --> 00:04:00,821
+The price is right there on
+every tag, but the cost isn't.
+
+61
+00:04:00,821 --> 00:04:05,141
+So the store keeps two
+columns, cost and retail.
+
+62
+00:04:05,381 --> 00:04:07,621
+Here's another of Grizzly's stores.
+
+63
+00:04:07,621 --> 00:04:11,414
+It started the year with
+goods that cost $40,000,
+
+64
+00:04:11,414 --> 00:04:13,941
+and were priced at $70,000.
+
+65
+00:04:13,941 --> 00:04:17,221
+It bought more, and wrote
+those down both ways.
+
+66
+00:04:17,221 --> 00:04:19,461
+Then it raised some prices.
+
+67
+00:04:19,461 --> 00:04:23,861
+Those are net markups, and they
+only change the retail column.
+
+68
+00:04:23,861 --> 00:04:30,341
+So its goods cost $240,000, and
+they were priced at $400,000.
+
+69
+00:04:30,341 --> 00:04:34,901
+Divide one by the other,
+and cost is 60% of retail.
+
+70
+00:04:34,901 --> 00:04:37,461
+That's the cost-to-retail ratio.
+
+71
+00:04:37,621 --> 00:04:41,434
+Customers bought $325,000 of those goods,
+
+72
+00:04:41,434 --> 00:04:45,821
+and Grizzly marked some
+prices down by $25,000.
+
+73
+00:04:45,821 --> 00:04:50,341
+So there should be $50,000 left
+on the shelves, at retail.
+
+74
+00:04:50,341 --> 00:04:55,621
+Take 60% of that, and
+inventory is $30,000 at cost.
+
+75
+00:04:55,621 --> 00:05:00,190
+And at year-end, the store can count
+its shelves at the price on the tag,
+
+76
+00:05:00,190 --> 00:05:01,887
+and use the same 60%.
+
+77
+00:05:02,587 --> 00:05:05,261
+Did you notice what we
+did with the markdowns?
+
+78
+00:05:05,261 --> 00:05:09,741
+We took them off the shelves, but
+we didn't put them in the ratio.
+
+79
+00:05:09,741 --> 00:05:11,741
+That's the conventional method.
+
+80
+00:05:11,741 --> 00:05:19,341
+It uses the $240,000 of cost, over
+the $400,000, before any markdowns.
+
+81
+00:05:19,341 --> 00:05:24,061
+The other version, average cost,
+takes the markdowns off first.
+
+82
+00:05:24,061 --> 00:05:29,381
+That's $375,000, and a ratio of 64%.
+
+83
+00:05:29,381 --> 00:05:35,901
+So average cost gives you $32,000,
+and conventional gives you $30,000.
+
+84
+00:05:35,901 --> 00:05:39,181
+The conventional answer
+is lower on purpose.
+
+85
+00:05:39,181 --> 00:05:43,261
+It's meant to come out close to
+the lower of cost or market.
+
+86
+00:05:43,261 --> 00:05:46,301
+Either way, the markdowns
+come off the shelves.
+
+87
+00:05:46,301 --> 00:05:49,290
+The only question is whether
+they're in the ratio.
+
+88
+00:05:49,990 --> 00:05:52,201
+Real records have a few more lines,
+
+89
+00:05:52,201 --> 00:05:55,000
+and there's one question that sorts them.
+
+90
+00:05:55,000 --> 00:05:57,640
+Does it change the goods
+that you had to sell?
+
+91
+00:05:57,640 --> 00:06:01,480
+If it does, it goes in before
+you work out the ratio.
+
+92
+00:06:01,640 --> 00:06:04,720
+Freight-in adds to cost, and only to cost,
+
+93
+00:06:04,720 --> 00:06:08,120
+because nobody puts
+freight on a price tag.
+
+94
+00:06:08,120 --> 00:06:10,840
+Purchase returns come out of both columns.
+
+95
+00:06:10,840 --> 00:06:13,320
+Purchase discounts come out of cost.
+
+96
+00:06:13,320 --> 00:06:17,640
+And an abnormal loss, like a
+break-in, comes out of both.
+
+97
+00:06:17,640 --> 00:06:22,360
+If it doesn't, it comes off the retail
+column afterward, just like a sale.
+
+98
+00:06:22,360 --> 00:06:26,920
+That's employee discounts, and the
+normal shrinkage that every store has.
+
+99
+00:06:26,920 --> 00:06:29,720
+And sales discounts don't go anywhere.
+
+100
+00:06:29,720 --> 00:06:31,847
+The customer paid a little less cash,
+
+101
+00:06:31,847 --> 00:06:34,486
+but what's on the shelves didn't change.
+
+102
+00:06:35,186 --> 00:06:36,854
+Here it is on one screen.
+
+103
+00:06:36,854 --> 00:06:40,774
+Take the goods you had, less
+the cost of what was sold,
+
+104
+00:06:40,774 --> 00:06:42,294
+and that's what's left.
+
+105
+00:06:42,294 --> 00:06:48,374
+If gross profit is 25% of
+sales, cost is 75% of sales.
+
+106
+00:06:48,374 --> 00:06:54,294
+If the markup is 25% of
+cost, divide sales by 1.25.
+
+107
+00:06:54,294 --> 00:06:57,494
+With the retail method,
+find what's left at retail,
+
+108
+00:06:57,494 --> 00:06:59,574
+and multiply by the ratio.
+
+109
+00:06:59,574 --> 00:07:04,893
+And for the conventional ratio,
+markups go in, and markdowns stay out.
+
+110
+00:07:05,593 --> 00:07:07,671
+Now you try one from the book.
+
+111
+00:07:07,671 --> 00:07:11,831
+It's a store with two columns
+again, cost and retail.
+
+112
+00:07:12,071 --> 00:07:15,794
+The first sentence tells you which
+version of the method to use,
+
+113
+00:07:15,794 --> 00:07:17,511
+so read that one twice.
+
+114
+00:07:17,671 --> 00:07:20,026
+Stop the video here, and work it out.
+
+115
+00:07:28,726 --> 00:07:33,206
+Polar wants average cost, so
+the markdowns go in the ratio.
+
+116
+00:07:33,206 --> 00:07:36,486
+Start with what it had,
+and add what it bought.
+
+117
+00:07:36,486 --> 00:07:41,126
+Then the markups raise the retail
+column, and the markdowns lower it.
+
+118
+00:07:41,126 --> 00:07:47,766
+That's $234,000 at cost,
+and $360,000 at retail.
+
+119
+00:07:47,766 --> 00:07:52,806
+Divide one by the other,
+and cost is 65% of retail.
+
+120
+00:07:52,806 --> 00:07:55,206
+Now find what's still on the shelves.
+
+121
+00:07:55,206 --> 00:07:59,606
+The $360,000 already has
+the markdowns taken off,
+
+122
+00:07:59,606 --> 00:08:03,526
+so just take off the $280,000 of sales.
+
+123
+00:08:03,526 --> 00:08:06,806
+That leaves $80,000, at retail.
+
+124
+00:08:06,806 --> 00:08:12,726
+Take 65% of that, and the
+inventory is $52,000 at cost.
+
+125
+00:08:13,366 --> 00:08:15,206
+Now the wrong answers.
+
+126
+00:08:15,206 --> 00:08:21,686
+$44,087 forgets the markups, both
+in the ratio and on the shelves.
+
+127
+00:08:21,686 --> 00:08:24,782
+$49,263 is the conventional method,
+
+128
+00:08:24,782 --> 00:08:28,646
+which leaves the markdowns
+out of the ratio.
+
+129
+00:08:28,646 --> 00:08:32,646
+It's a real method, but it
+isn't the one that Polar uses.
+
+130
+00:08:32,646 --> 00:08:35,060
+And $65,000 has the right ratio,
+
+131
+00:08:35,060 --> 00:08:38,726
+but it never takes the
+markdowns off the shelves.
+
+132
+00:08:38,726 --> 00:08:41,212
+They come off whichever version you use.
+
+133
+00:08:41,912 --> 00:08:44,232
+That's how you estimate inventory.
+
+134
+00:08:44,232 --> 00:08:49,432
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+135
+00:08:49,432 --> 00:08:52,721
+In the next video, we can
+count the goods again,
+
+136
+00:08:52,721 --> 00:08:55,312
+and the count doesn't match the books.
+
+137
+00:08:55,312 --> 00:08:56,712
+We'll find out why.
+
+138
+00:08:56,712 --> 00:08:57,722
+See you there.

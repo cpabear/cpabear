@@ -1,0 +1,633 @@
+1
+00:00:00,600 --> 00:00:03,539
+Bear Co. sells robots to factories.
+
+2
+00:00:03,539 --> 00:00:07,139
+On its own, the robot is $50,000.
+
+3
+00:00:07,139 --> 00:00:10,459
+The software that runs it is $30,000,
+
+4
+00:00:10,459 --> 00:00:14,059
+and training for the workers is $20,000.
+
+5
+00:00:14,059 --> 00:00:16,819
+That's $100,000.
+
+6
+00:00:16,979 --> 00:00:21,179
+But one customer gets
+all three for $80,000.
+
+7
+00:00:21,179 --> 00:00:25,219
+The robot ships today, so
+Bear needs a number today.
+
+8
+00:00:25,379 --> 00:00:28,819
+How much of that $80,000 is for the robot?
+
+9
+00:00:29,059 --> 00:00:32,179
+The usual answer is $40,000.
+
+10
+00:00:32,179 --> 00:00:36,739
+But if Bear can prove one
+more thing, it's $50,000,
+
+11
+00:00:36,739 --> 00:00:41,619
+and that's $10,000 more
+revenue on the day it ships.
+
+12
+00:00:41,619 --> 00:00:44,929
+In this video, you'll learn
+what Bear has to prove,
+
+13
+00:00:44,929 --> 00:00:48,175
+what to do when something
+has no price of its own,
+
+14
+00:00:48,175 --> 00:00:51,503
+and what happens when
+the price changes later.
+
+15
+00:00:52,203 --> 00:00:57,392
+Step four splits the price in proportion
+to standalone selling prices,
+
+16
+00:00:57,392 --> 00:01:00,123
+so the first job is to find them.
+
+17
+00:01:00,123 --> 00:01:03,323
+Bear has a different kind
+of evidence for each one.
+
+18
+00:01:03,323 --> 00:01:08,043
+It sells the robot by itself
+all the time, for $50,000.
+
+19
+00:01:08,043 --> 00:01:12,523
+That's an observable price, and it's
+the best evidence you can have.
+
+20
+00:01:12,683 --> 00:01:17,003
+It never sells the software
+alone, so it looks at the market.
+
+21
+00:01:17,003 --> 00:01:21,003
+Customers pay about $30,000
+for similar software.
+
+22
+00:01:21,003 --> 00:01:23,403
+That's the adjusted market assessment.
+
+23
+00:01:23,643 --> 00:01:29,236
+Nobody else offers this training,
+so Bear starts with what it costs,
+
+24
+00:01:29,236 --> 00:01:33,003
+$16,000, and adds its
+normal margin, $4,000.
+
+25
+00:01:33,003 --> 00:01:37,403
+That's $20,000, by
+expected cost plus margin.
+
+26
+00:01:37,563 --> 00:01:40,123
+Watch out for a list price on the exam.
+
+27
+00:01:40,123 --> 00:01:44,443
+A number in a catalog doesn't tell
+you what customers really pay.
+
+28
+00:01:44,443 --> 00:01:48,234
+There's a third way to make an estimate,
+and we'll get to it in a minute.
+
+29
+00:01:48,934 --> 00:01:49,974
+Now split it.
+
+30
+00:01:49,974 --> 00:01:53,894
+You did this in 10.1, so we'll go quickly.
+
+31
+00:01:53,894 --> 00:01:58,174
+The robot is half of the
+total, the software is 30%,
+
+32
+00:01:58,174 --> 00:02:00,574
+and the training is 20%.
+
+33
+00:02:00,574 --> 00:02:05,414
+Take those shares of the $80,000
+that the customer is really paying.
+
+34
+00:02:05,414 --> 00:02:10,574
+The robot gets $40,000,
+the software gets $24,000,
+
+35
+00:02:10,574 --> 00:02:13,614
+and the training gets $16,000.
+
+36
+00:02:13,614 --> 00:02:16,814
+They add back up to $80,000.
+
+37
+00:02:16,814 --> 00:02:19,654
+So everybody gave up 20%.
+
+38
+00:02:19,654 --> 00:02:23,174
+That's what you do when you
+don't know whose discount it is.
+
+39
+00:02:23,174 --> 00:02:25,553
+But what if Bear does know?
+
+40
+00:02:26,253 --> 00:02:28,965
+Look at what Bear regularly sells.
+
+41
+00:02:28,965 --> 00:02:33,365
+The robot, alone, is always $50,000.
+
+42
+00:02:33,365 --> 00:02:39,365
+On their own, the software would be
+$30,000 and the training $20,000,
+
+43
+00:02:39,365 --> 00:02:43,605
+so separately, those two are $50,000.
+
+44
+00:02:43,605 --> 00:02:49,245
+But Bear regularly sells them
+together, as a pair, for $30,000.
+
+45
+00:02:49,245 --> 00:02:53,205
+So the pair always comes with $20,000 off.
+
+46
+00:02:53,205 --> 00:02:56,125
+And that's exactly what
+this customer saves.
+
+47
+00:02:56,125 --> 00:02:58,591
+So Bear can show, from its own sales,
+
+48
+00:02:58,591 --> 00:03:01,765
+that the whole discount
+belongs to the pair.
+
+49
+00:03:01,765 --> 00:03:04,085
+It has nothing to do with the robot.
+
+50
+00:03:04,245 --> 00:03:06,485
+Here's the split that we made before.
+
+51
+00:03:06,485 --> 00:03:08,325
+And here's the new one.
+
+52
+00:03:08,325 --> 00:03:11,725
+The robot keeps its full $50,000.
+
+53
+00:03:11,725 --> 00:03:17,325
+The other $30,000 is 60% of what
+the pair sells for separately.
+
+54
+00:03:17,325 --> 00:03:22,005
+So the software gets 60%
+of its price, $18,000,
+
+55
+00:03:22,005 --> 00:03:24,885
+and the training gets $12,000.
+
+56
+00:03:24,885 --> 00:03:28,085
+That's the one more thing
+that Bear had to prove.
+
+57
+00:03:28,085 --> 00:03:30,554
+The evidence has to be observable,
+
+58
+00:03:30,554 --> 00:03:33,525
+and it has to explain the whole discount.
+
+59
+00:03:33,525 --> 00:03:36,237
+A sales manager's opinion isn't enough.
+
+60
+00:03:36,937 --> 00:03:39,137
+Now for that third estimate.
+
+61
+00:03:39,137 --> 00:03:43,945
+This time, say that Bear sells both
+the robot and the training on their
+
+62
+00:03:43,945 --> 00:03:47,497
+own, but the software's
+price is all over the place.
+
+63
+00:03:47,497 --> 00:03:53,297
+One customer paid $5,000 for
+it, and another paid $60,000.
+
+64
+00:03:53,297 --> 00:03:56,217
+There's no good way to
+say what it sells for.
+
+65
+00:03:56,217 --> 00:03:58,097
+So work backward.
+
+66
+00:03:58,097 --> 00:04:03,057
+Take the $80,000 price, and
+subtract the $50,000 robot,
+
+67
+00:04:03,057 --> 00:04:05,417
+and the $20,000 training.
+
+68
+00:04:05,417 --> 00:04:09,257
+What's left, $10,000,
+goes to the software.
+
+69
+00:04:09,497 --> 00:04:11,497
+That's the residual approach.
+
+70
+00:04:11,497 --> 00:04:14,377
+It's quick, and that makes it tempting.
+
+71
+00:04:14,377 --> 00:04:17,337
+But you can't use it
+just because it's easy.
+
+72
+00:04:17,337 --> 00:04:21,497
+It's allowed only when the price
+is highly variable or uncertain,
+
+73
+00:04:21,497 --> 00:04:25,097
+and you need observable
+prices for everything else.
+
+74
+00:04:25,097 --> 00:04:29,586
+On the exam, look for words
+like "widely varying amounts."
+
+75
+00:04:30,286 --> 00:04:33,406
+Sometimes, part of the price is a bonus.
+
+76
+00:04:33,406 --> 00:04:34,766
+Who gets that?
+
+77
+00:04:34,766 --> 00:04:37,086
+Ask what the bonus depends on.
+
+78
+00:04:37,086 --> 00:04:42,046
+Say that Bear earns $10,000 if the
+factory hits its output target.
+
+79
+00:04:42,206 --> 00:04:45,486
+That takes the robot, the
+software, and the workers,
+
+80
+00:04:45,486 --> 00:04:47,566
+so split it across all three.
+
+81
+00:04:48,126 --> 00:04:53,646
+Now say that Bear earns $2,000 if
+every worker passes a safety test.
+
+82
+00:04:53,646 --> 00:04:55,726
+That's only about the training.
+
+83
+00:04:55,726 --> 00:04:59,246
+So the training can take the whole $2,000.
+
+84
+00:04:59,246 --> 00:05:01,166
+There's one more condition.
+
+85
+00:05:01,166 --> 00:05:04,374
+The result still has to
+fit the goal of step four,
+
+86
+00:05:04,374 --> 00:05:08,606
+which is that each promise ends up
+with a fair share of the price.
+
+87
+00:05:08,606 --> 00:05:12,269
+If it does, the bonus
+goes to that one promise.
+
+88
+00:05:12,969 --> 00:05:17,990
+Let's follow that first bonus, because
+this is where the exam gets tricky.
+
+89
+00:05:17,990 --> 00:05:22,108
+When the contract is signed,
+Bear isn't sure about the bonus,
+
+90
+00:05:22,108 --> 00:05:25,110
+so the constraint keeps
+it out of the price.
+
+91
+00:05:25,110 --> 00:05:29,350
+We'll use the plain split, 50, 30, and 20.
+
+92
+00:05:29,350 --> 00:05:33,350
+In Year 1, Bear delivers
+the robot and the software.
+
+93
+00:05:33,350 --> 00:05:36,797
+Early in Year 2, the
+factory hits its target,
+
+94
+00:05:36,797 --> 00:05:39,350
+and the price goes up by $10,000.
+
+95
+00:05:39,350 --> 00:05:41,630
+The training hasn't happened yet.
+
+96
+00:05:41,630 --> 00:05:45,350
+How much of the $10,000 is revenue now?
+
+97
+00:05:45,350 --> 00:05:51,430
+The robot and the software were 80%
+on day one, so they get $8,000.
+
+98
+00:05:51,430 --> 00:05:56,390
+They're already delivered, so all of
+that is revenue today, in Year 2.
+
+99
+00:05:56,390 --> 00:05:59,030
+You don't go back and change Year 1.
+
+100
+00:05:59,030 --> 00:06:01,670
+The training gets the other $2,000,
+
+101
+00:06:01,670 --> 00:06:04,790
+and that waits until the
+training is delivered.
+
+102
+00:06:04,790 --> 00:06:06,230
+Here's the trap.
+
+103
+00:06:06,230 --> 00:06:11,870
+By the time the factory hits its
+target, the robot sells for $70,000.
+
+104
+00:06:11,870 --> 00:06:13,310
+That doesn't matter.
+
+105
+00:06:13,310 --> 00:06:16,497
+You always split with
+the prices from day one.
+
+106
+00:06:16,497 --> 00:06:19,644
+A change in the price isn't
+a reason to start over.
+
+107
+00:06:20,344 --> 00:06:22,019
+Here it is on one screen.
+
+108
+00:06:22,019 --> 00:06:24,819
+If you sell it alone, use that price.
+
+109
+00:06:24,819 --> 00:06:30,419
+If you don't, estimate it from the
+market, or from cost plus a margin.
+
+110
+00:06:30,419 --> 00:06:34,179
+If the price is all over the
+place, take what's left.
+
+111
+00:06:34,179 --> 00:06:35,939
+Everybody shares a discount,
+
+112
+00:06:35,939 --> 00:06:39,659
+unless there's evidence that it
+belongs to only some of them.
+
+113
+00:06:39,659 --> 00:06:44,012
+And when the price changes later,
+use the same split as day one.
+
+114
+00:06:44,712 --> 00:06:46,706
+Now you try one from the book.
+
+115
+00:06:47,026 --> 00:06:51,026
+Grizzly Inc. sells three
+products together at a discount.
+
+116
+00:06:51,266 --> 00:06:54,402
+Read what it regularly
+sells, and at what price,
+
+117
+00:06:54,402 --> 00:06:56,466
+before you split anything.
+
+118
+00:06:56,626 --> 00:06:59,007
+Stop the video here, and work it out.
+
+119
+00:07:07,707 --> 00:07:12,667
+Grizzly regularly sells
+A alone for $40,000.
+
+120
+00:07:12,667 --> 00:07:16,482
+It also sells B and C
+together for $80,000,
+
+121
+00:07:16,482 --> 00:07:19,947
+when they're $100,000 separately.
+
+122
+00:07:19,947 --> 00:07:25,427
+That's $20,000 off, and it's the
+whole discount in this contract.
+
+123
+00:07:25,427 --> 00:07:29,187
+So the evidence says
+that A isn't part of it.
+
+124
+00:07:29,187 --> 00:07:32,187
+A gets its full $40,000.
+
+125
+00:07:32,187 --> 00:07:38,907
+B and C share the other $80,000, so
+each one gets 80% of its own price.
+
+126
+00:07:38,907 --> 00:07:45,227
+For B, that's 80% of $55,000, or $44,000.
+
+127
+00:07:45,227 --> 00:07:51,707
+C gets $36,000, and the total is $120,000.
+
+128
+00:07:51,707 --> 00:07:53,627
+Now the wrong answers.
+
+129
+00:07:53,627 --> 00:07:56,953
+$35,000 takes all $20,000 off B,
+
+130
+00:07:56,953 --> 00:08:01,467
+but the evidence points
+to B and C together.
+
+131
+00:08:01,467 --> 00:08:07,307
+$47,143 is the plain
+split across all three.
+
+132
+00:08:07,307 --> 00:08:10,507
+That's right only when
+there's no evidence.
+
+133
+00:08:10,507 --> 00:08:14,413
+And $55,000 ignores the
+discount completely.
+
+134
+00:08:15,113 --> 00:08:16,633
+That's step four.
+
+135
+00:08:16,633 --> 00:08:19,422
+The full chapter is free on cpabear.com,
+
+136
+00:08:19,422 --> 00:08:23,033
+along with practice
+questions and simulations.
+
+137
+00:08:23,033 --> 00:08:25,919
+In the next video, we'll get to step five,
+
+138
+00:08:25,919 --> 00:08:29,274
+with a building that takes
+three years to finish,
+
+139
+00:08:29,274 --> 00:08:33,513
+and a year where a good contract
+shows no profit at all.
+
+140
+00:08:33,513 --> 00:08:34,580
+See you there.

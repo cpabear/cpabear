@@ -1,0 +1,706 @@
+1
+00:00:00,600 --> 00:00:03,320
+Bear Co. sells electric heaters.
+
+2
+00:00:03,320 --> 00:00:07,800
+It has 100,000 of them out there
+under a one-year warranty.
+
+3
+00:00:07,960 --> 00:00:11,280
+It says that 2,000 of those
+are going to come back,
+
+4
+00:00:11,280 --> 00:00:14,680
+that each one will cost $250 to fix,
+
+5
+00:00:14,680 --> 00:00:18,880
+and that adds up to a reserve of $500,000.
+
+6
+00:00:18,880 --> 00:00:20,360
+Now, hold on.
+
+7
+00:00:20,360 --> 00:00:23,560
+Those 2,000 heaters are working right now.
+
+8
+00:00:23,560 --> 00:00:25,880
+Nobody knows which ones will break.
+
+9
+00:00:25,880 --> 00:00:27,760
+So how do you audit that?
+
+10
+00:00:27,760 --> 00:00:29,040
+There's no invoice.
+
+11
+00:00:29,040 --> 00:00:31,120
+There's nobody to confirm it with.
+
+12
+00:00:31,120 --> 00:00:35,120
+It's a guess, and an
+audit can still test it.
+
+13
+00:00:35,120 --> 00:00:37,921
+There are three ways to do
+that, and in this video,
+
+14
+00:00:37,921 --> 00:00:40,423
+we'll use all three on the same number.
+
+15
+00:00:41,123 --> 00:00:43,043
+How worried should we be?
+
+16
+00:00:43,203 --> 00:00:45,123
+That depends on the guess.
+
+17
+00:00:45,123 --> 00:00:47,644
+Compare Bear's warranty
+with something harder,
+
+18
+00:00:47,644 --> 00:00:50,163
+like some shares in a private company.
+
+19
+00:00:50,163 --> 00:00:52,483
+Can anyone really measure it?
+
+20
+00:00:52,483 --> 00:00:54,963
+Bear has years of claims to go on.
+
+21
+00:00:54,963 --> 00:00:58,163
+The private company has
+no market price at all.
+
+22
+00:00:58,163 --> 00:00:59,763
+Is it complicated?
+
+23
+00:00:59,763 --> 00:01:02,203
+The warranty is one line of math.
+
+24
+00:01:02,203 --> 00:01:04,843
+The other one takes a long model.
+
+25
+00:01:04,843 --> 00:01:07,603
+And how much of it is somebody's judgment?
+
+26
+00:01:07,603 --> 00:01:10,043
+For the warranty, it's two numbers.
+
+27
+00:01:10,043 --> 00:01:13,043
+For the shares, it's almost everything.
+
+28
+00:01:13,043 --> 00:01:17,603
+So the shares have more inherent
+risk, and we'd do more work on it.
+
+29
+00:01:17,603 --> 00:01:21,491
+It's also where management has the
+most room to lean on the number.
+
+30
+00:01:22,191 --> 00:01:26,111
+So before we look at this
+year, we look at the old ones.
+
+31
+00:01:26,111 --> 00:01:28,991
+This is called a retrospective review.
+
+32
+00:01:28,991 --> 00:01:33,311
+We take the reserves from the last few
+years, and see how they turned out.
+
+33
+00:01:33,311 --> 00:01:37,151
+In Year 1, Bear's guess was a little low.
+
+34
+00:01:37,151 --> 00:01:39,871
+In Year 2, it was a little high.
+
+35
+00:01:39,871 --> 00:01:42,511
+In Year 3, a little low again.
+
+36
+00:01:42,511 --> 00:01:44,591
+We're not trying to catch anybody out.
+
+37
+00:01:44,591 --> 00:01:46,111
+They couldn't have known.
+
+38
+00:01:46,111 --> 00:01:48,511
+But we want to know two things.
+
+39
+00:01:48,511 --> 00:01:50,551
+Is Bear any good at this?
+
+40
+00:01:50,551 --> 00:01:53,711
+And does it always miss
+in the same direction?
+
+41
+00:01:53,711 --> 00:01:56,831
+It doesn't, and it's never off by much.
+
+42
+00:01:56,831 --> 00:01:58,351
+That's a good sign.
+
+43
+00:01:58,351 --> 00:02:01,942
+If it did lean one way, we'd
+have a different problem,
+
+44
+00:02:01,942 --> 00:02:04,039
+and that's the next video.
+
+45
+00:02:04,739 --> 00:02:06,156
+Here's the first way.
+
+46
+00:02:06,156 --> 00:02:08,476
+Wait, and see what happens.
+
+47
+00:02:08,476 --> 00:02:12,076
+The balance sheet is at December 31,
+
+48
+00:02:12,076 --> 00:02:14,956
+but we don't sign our report until March.
+
+49
+00:02:14,956 --> 00:02:17,836
+Whatever happens in
+between, we get to see.
+
+50
+00:02:17,836 --> 00:02:21,516
+By the end of February, some of
+those heaters have come back.
+
+51
+00:02:21,516 --> 00:02:23,916
+Bear's records show that in past years,
+
+52
+00:02:23,916 --> 00:02:26,956
+about a fifth of the claims
+had come in by then.
+
+53
+00:02:26,956 --> 00:02:31,196
+So if 2,000 is right,
+we'd expect about 400.
+
+54
+00:02:31,196 --> 00:02:37,676
+There are 410, and Bear
+paid $102,500 to fix them.
+
+55
+00:02:37,676 --> 00:02:43,756
+If that's a fifth of them, the whole
+thing should cost around $512,500.
+
+56
+00:02:43,756 --> 00:02:46,876
+That's close to Bear's $500,000.
+
+57
+00:02:46,876 --> 00:02:50,316
+And those 410 claims
+aren't anybody's guess.
+
+58
+00:02:50,316 --> 00:02:51,968
+They really happened.
+
+59
+00:02:52,668 --> 00:02:56,574
+That's a great way to test an
+estimate, when you can use it.
+
+60
+00:02:56,574 --> 00:02:58,654
+But you can't always.
+
+61
+00:02:58,654 --> 00:03:00,334
+Try these three.
+
+62
+00:03:00,334 --> 00:03:04,560
+A company marked some old
+goods down to $8 at year-end,
+
+63
+00:03:04,560 --> 00:03:07,374
+and they sell for $9 in January.
+
+64
+00:03:07,694 --> 00:03:13,134
+Another one has a five-year warranty,
+and we've seen two months of claims.
+
+65
+00:03:13,134 --> 00:03:17,485
+And the last one owns some shares
+that it carries at fair value,
+
+66
+00:03:17,485 --> 00:03:20,014
+and in February, the price falls.
+
+67
+00:03:20,014 --> 00:03:24,494
+Which of these tell you something
+about the estimate at December 31?
+
+68
+00:03:24,494 --> 00:03:26,835
+Stop the video here, and work it out.
+
+69
+00:03:34,435 --> 00:03:36,660
+The old goods, yes.
+
+70
+00:03:36,660 --> 00:03:41,380
+The January price shows that
+they were worth at least $8.
+
+71
+00:03:41,380 --> 00:03:44,260
+The five-year warranty, not much.
+
+72
+00:03:44,260 --> 00:03:47,220
+Nearly all of those
+claims are still to come.
+
+73
+00:03:47,220 --> 00:03:49,540
+And the shares, no.
+
+74
+00:03:49,540 --> 00:03:52,260
+Fair value is the price on that day.
+
+75
+00:03:52,260 --> 00:03:55,780
+If it falls in February, that's
+because of something new.
+
+76
+00:03:56,480 --> 00:04:00,242
+The second way is to test
+how management got there.
+
+77
+00:04:00,242 --> 00:04:01,882
+Take the reserve apart.
+
+78
+00:04:01,882 --> 00:04:10,282
+It's 100,000 heaters, times 2%,
+times $250, and that's $500,000.
+
+79
+00:04:10,282 --> 00:04:12,802
+Each piece gets a different test.
+
+80
+00:04:12,802 --> 00:04:14,882
+The number of heaters is data.
+
+81
+00:04:14,882 --> 00:04:19,002
+It's a fact, and we can check it
+against the sales and shipping records.
+
+82
+00:04:19,002 --> 00:04:23,242
+But the 2% and the $250 are different.
+
+83
+00:04:23,242 --> 00:04:25,162
+Nobody can look those up.
+
+84
+00:04:25,162 --> 00:04:29,082
+Those are assumptions, and we
+ask what they're based on.
+
+85
+00:04:29,082 --> 00:04:30,762
+Then there's the method.
+
+86
+00:04:30,762 --> 00:04:32,619
+Is it one that GAAP allows,
+
+87
+00:04:32,619 --> 00:04:36,042
+and is it the same one
+that Bear used last year?
+
+88
+00:04:36,042 --> 00:04:40,851
+And last, we do the math again, to see
+that Bear followed its own method.
+
+89
+00:04:41,551 --> 00:04:46,397
+The hard part is the assumptions,
+so let's stay on the 2%.
+
+90
+00:04:46,397 --> 00:04:49,282
+Bear says that it comes
+from the last three years,
+
+91
+00:04:49,282 --> 00:04:52,397
+so we count the claims in
+the records ourselves.
+
+92
+00:04:52,637 --> 00:04:54,557
+1.9%.
+
+93
+00:04:54,557 --> 00:04:56,317
+2.1%.
+
+94
+00:04:56,317 --> 00:04:57,597
+2.0%.
+
+95
+00:04:57,597 --> 00:04:59,766
+So 2% looks fair.
+
+96
+00:05:00,366 --> 00:05:03,040
+But there's one more question to ask.
+
+97
+00:05:03,040 --> 00:05:05,040
+Is this the same heater?
+
+98
+00:05:05,200 --> 00:05:07,620
+If Bear changed the design this year,
+
+99
+00:05:07,620 --> 00:05:10,167
+or found a cheaper supplier for a part,
+
+100
+00:05:10,167 --> 00:05:14,640
+then three years of old claims don't
+tell you much about the new one.
+
+101
+00:05:14,640 --> 00:05:17,680
+We ask, and we look at the purchases.
+
+102
+00:05:17,680 --> 00:05:20,880
+It's the same heater, with the same parts.
+
+103
+00:05:20,880 --> 00:05:25,656
+And the $250 agrees with what
+Bear has been paying for repairs.
+
+104
+00:05:26,356 --> 00:05:30,724
+The third way is to come up with
+our own number, and then compare.
+
+105
+00:05:30,884 --> 00:05:34,244
+It can be a single amount,
+or it can be a range.
+
+106
+00:05:34,244 --> 00:05:36,644
+We don't have to build a whole new model.
+
+107
+00:05:36,644 --> 00:05:40,724
+We can use Bear's, and put in
+assumptions that we found for ourselves.
+
+108
+00:05:40,964 --> 00:05:43,924
+Say that we agree with the 2,000 heaters.
+
+109
+00:05:43,924 --> 00:05:49,098
+But we get our own prices
+from other repair shops,
+
+110
+00:05:49,098 --> 00:05:52,364
+and they run from $240 to $265.
+
+111
+00:05:52,364 --> 00:05:58,924
+So our range goes from
+$480,000 to $530,000.
+
+112
+00:05:58,924 --> 00:06:02,564
+Everything in that range has
+to be backed up by evidence.
+
+113
+00:06:02,564 --> 00:06:07,300
+If you say that it's somewhere
+between $100,000 and $2 million,
+
+114
+00:06:07,300 --> 00:06:11,697
+you'll never be wrong, and
+you'll never find anything.
+
+115
+00:06:12,397 --> 00:06:13,902
+Now put them together.
+
+116
+00:06:14,142 --> 00:06:19,127
+Bear says $500,000, and when
+we tested how it got there,
+
+117
+00:06:19,127 --> 00:06:20,782
+the parts held up.
+
+118
+00:06:20,782 --> 00:06:26,542
+The claims since year-end are
+heading for about $512,500.
+
+119
+00:06:26,542 --> 00:06:31,402
+And our own range goes
+from $480,000 to $530,000,
+
+120
+00:06:31,402 --> 00:06:34,422
+with Bear's number inside it.
+
+121
+00:06:34,422 --> 00:06:37,502
+So we say that the estimate is reasonable.
+
+122
+00:06:37,502 --> 00:06:41,555
+We don't say that it's right,
+because nobody can know that yet.
+
+123
+00:06:41,555 --> 00:06:44,249
+You don't always need all three, either.
+
+124
+00:06:44,249 --> 00:06:47,875
+When there's a lot of risk,
+you'd often use more than one.
+
+125
+00:06:47,875 --> 00:06:50,709
+And you'll see the same three ways in the
+
+126
+00:06:50,709 --> 00:06:53,403
+AICPA's standards and the PCAOB's.
+
+127
+00:06:54,103 --> 00:06:56,413
+You can look at what
+happened after year-end,
+
+128
+00:06:56,413 --> 00:06:58,951
+if it tells you something about year-end.
+
+129
+00:06:58,951 --> 00:07:02,951
+You can test management's work,
+and that has three parts.
+
+130
+00:07:02,951 --> 00:07:05,591
+The data is the facts that went in.
+
+131
+00:07:05,591 --> 00:07:07,991
+The method is how they were used.
+
+132
+00:07:07,991 --> 00:07:11,671
+And the assumptions are the parts
+that somebody had to guess.
+
+133
+00:07:11,831 --> 00:07:14,305
+Or you can come up with your own number.
+
+134
+00:07:15,005 --> 00:07:16,832
+Here's one from the book.
+
+135
+00:07:16,832 --> 00:07:20,742
+Sloth Security uses a model for
+its allowance for credit losses,
+
+136
+00:07:20,742 --> 00:07:24,752
+and the auditor is testing how
+management got to the number.
+
+137
+00:07:24,992 --> 00:07:27,792
+All four of these are real tests.
+
+138
+00:07:27,792 --> 00:07:31,792
+But the question only wants the
+one that tests an assumption.
+
+139
+00:07:31,792 --> 00:07:35,952
+So look for the part of the model
+that somebody had to guess.
+
+140
+00:07:35,952 --> 00:07:38,326
+Stop the video here, and work it out.
+
+141
+00:07:47,026 --> 00:07:50,692
+Take Sloth's model apart, the
+way we did with the heaters.
+
+142
+00:07:50,692 --> 00:07:53,332
+The aged receivables are data.
+
+143
+00:07:53,332 --> 00:07:57,092
+Taking the old loss rates and
+adjusting them is the method.
+
+144
+00:07:57,092 --> 00:08:00,212
+And the unemployment
+forecast is the guess.
+
+145
+00:08:00,212 --> 00:08:04,852
+So you compare that forecast with
+forecasts from outside the company.
+
+146
+00:08:04,852 --> 00:08:08,244
+Agreeing the receivables to
+the ledger is a good test,
+
+147
+00:08:08,244 --> 00:08:10,212
+but it's a test of the data.
+
+148
+00:08:10,212 --> 00:08:14,052
+Asking if GAAP allows the
+approach is a test of the method.
+
+149
+00:08:14,052 --> 00:08:17,135
+And if you recalculate with
+management's own inputs,
+
+150
+00:08:17,135 --> 00:08:19,412
+you'll get management's own answer.
+
+151
+00:08:19,412 --> 00:08:23,493
+The forecast could be way off,
+and the math would still work.
+
+152
+00:08:24,193 --> 00:08:26,353
+So even a guess can be tested.
+
+153
+00:08:26,353 --> 00:08:30,433
+See what happened, check
+the work, or make your own.
+
+154
+00:08:30,433 --> 00:08:35,169
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+155
+00:08:35,169 --> 00:08:39,793
+and a simulation where you decide
+how risky some estimates are.
+
+156
+00:08:39,793 --> 00:08:43,153
+In the next video, the
+numbers won't agree.
+
+157
+00:08:43,153 --> 00:08:47,067
+We'll see what to do when an
+estimate falls outside our range,
+
+158
+00:08:47,067 --> 00:08:50,033
+and when every guess leans the same way.
+
+159
+00:08:50,033 --> 00:08:51,031
+See you there.

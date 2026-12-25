@@ -1,0 +1,695 @@
+1
+00:00:00,600 --> 00:00:05,301
+Here are the last four days of the
+year at Polar Inc. On the left are the
+
+2
+00:00:05,301 --> 00:00:06,836
+sales that it recorded.
+
+3
+00:00:06,836 --> 00:00:09,396
+On the right are the
+papers from its warehouse,
+
+4
+00:00:09,396 --> 00:00:11,116
+for the goods that it shipped.
+
+5
+00:00:11,116 --> 00:00:12,876
+Two things are wrong here.
+
+6
+00:00:12,876 --> 00:00:15,596
+The sale to Kodiak never happened.
+
+7
+00:00:15,596 --> 00:00:18,596
+And the shipment to Panda
+was never recorded.
+
+8
+00:00:18,596 --> 00:00:20,636
+There's a test for each of them.
+
+9
+00:00:20,636 --> 00:00:23,393
+But neither test can
+find the other problem,
+
+10
+00:00:23,393 --> 00:00:25,556
+no matter how many items you pick.
+
+11
+00:00:25,556 --> 00:00:28,739
+In this video, you'll learn
+which test finds which,
+
+12
+00:00:28,739 --> 00:00:32,384
+and all you'll need to know
+is where the test starts.
+
+13
+00:00:33,084 --> 00:00:36,636
+An auditor can walk into this
+company through two doors.
+
+14
+00:00:36,636 --> 00:00:39,356
+The first one is the accounting office.
+
+15
+00:00:39,356 --> 00:00:42,065
+You pick something that's
+already in the records,
+
+16
+00:00:42,065 --> 00:00:44,636
+and you go looking for
+the proof behind it.
+
+17
+00:00:44,636 --> 00:00:46,316
+That's vouching.
+
+18
+00:00:46,316 --> 00:00:48,796
+Think of what it means
+to vouch for somebody.
+
+19
+00:00:48,796 --> 00:00:50,796
+You're saying that they're real.
+
+20
+00:00:51,036 --> 00:00:53,516
+The other door is the loading dock.
+
+21
+00:00:53,516 --> 00:00:56,010
+You start with something
+that really happened,
+
+22
+00:00:56,010 --> 00:00:59,436
+and you follow it to see if
+it ever got into the records.
+
+23
+00:00:59,436 --> 00:01:01,196
+That's tracing.
+
+24
+00:01:01,196 --> 00:01:03,916
+Both tests use the same two papers.
+
+25
+00:01:03,916 --> 00:01:06,712
+The only difference is
+which one you pick from.
+
+26
+00:01:07,412 --> 00:01:08,538
+Let's do it.
+
+27
+00:01:08,538 --> 00:01:12,098
+We'll vouch first, so we
+pick from the sales journal.
+
+28
+00:01:12,098 --> 00:01:15,378
+Cub Entertainment, $4,200.
+
+29
+00:01:15,378 --> 00:01:18,898
+We look for the shipping
+document, and there it is.
+
+30
+00:01:18,898 --> 00:01:20,658
+Grizzly has one, too.
+
+31
+00:01:20,658 --> 00:01:24,738
+Then Kodiak Partners, for $9,600.
+
+32
+00:01:24,738 --> 00:01:27,698
+We look, and there's nothing.
+
+33
+00:01:27,698 --> 00:01:28,978
+Sloth is fine.
+
+34
+00:01:29,218 --> 00:01:31,618
+So what do you do about Kodiak?
+
+35
+00:01:31,618 --> 00:01:35,138
+You ask, and you don't
+stop at the first answer.
+
+36
+00:01:35,138 --> 00:01:39,298
+You look for the customer's order,
+and for a payment after year-end.
+
+37
+00:01:39,298 --> 00:01:44,306
+If nobody can show you any of
+that, the sale may not be real,
+
+38
+00:01:44,306 --> 00:01:47,778
+and Polar's revenue is too high by $9,600.
+
+39
+00:01:47,778 --> 00:01:49,858
+But what about Panda?
+
+40
+00:01:49,858 --> 00:01:53,538
+We went through every line in the
+journal, and we never saw it.
+
+41
+00:01:53,538 --> 00:01:54,658
+We couldn't have.
+
+42
+00:01:54,658 --> 00:01:56,668
+It isn't in there to be picked.
+
+43
+00:01:57,368 --> 00:01:58,396
+Now turn around.
+
+44
+00:01:58,396 --> 00:02:01,268
+This time, we pick from
+the shipping documents,
+
+45
+00:02:01,268 --> 00:02:03,422
+and we get them from the warehouse,
+
+46
+00:02:03,422 --> 00:02:06,076
+not from the people who keep the books.
+
+47
+00:02:06,076 --> 00:02:07,436
+Cub's shipment.
+
+48
+00:02:07,436 --> 00:02:08,796
+Is it in the journal?
+
+49
+00:02:08,796 --> 00:02:09,596
+Yes.
+
+50
+00:02:09,596 --> 00:02:11,116
+So is Grizzly's.
+
+51
+00:02:11,116 --> 00:02:14,236
+Panda Industries, on December 30.
+
+52
+00:02:14,236 --> 00:02:17,436
+The goods left the building,
+and there's no sale.
+
+53
+00:02:17,436 --> 00:02:18,796
+Sloth's is there.
+
+54
+00:02:18,956 --> 00:02:22,167
+So Polar shipped something
+and never recorded it,
+
+55
+00:02:22,167 --> 00:02:24,236
+and its sales are too low.
+
+56
+00:02:24,396 --> 00:02:27,796
+This is the only one of the two
+tests that could find that.
+
+57
+00:02:27,796 --> 00:02:30,396
+And what about Kodiak, the fake one?
+
+58
+00:02:30,396 --> 00:02:31,996
+It never comes up.
+
+59
+00:02:31,996 --> 00:02:35,000
+Nothing was shipped, so
+there's no paper to pick.
+
+60
+00:02:35,700 --> 00:02:38,000
+So let's put names on this.
+
+61
+00:02:38,000 --> 00:02:40,960
+When you vouch, you pick from the records.
+
+62
+00:02:40,960 --> 00:02:44,240
+When you trace, you pick
+from the source documents.
+
+63
+00:02:44,240 --> 00:02:47,280
+And each one asks its own question.
+
+64
+00:02:47,280 --> 00:02:49,760
+Vouching asks, is it real?
+
+65
+00:02:49,760 --> 00:02:52,720
+Tracing asks, was it recorded?
+
+66
+00:02:52,720 --> 00:02:56,000
+On the exam, you'll need
+the name of the assertion.
+
+67
+00:02:56,000 --> 00:02:57,874
+For vouching, it's occurrence,
+
+68
+00:02:57,874 --> 00:03:01,280
+if you're testing something
+that happened, like a sale.
+
+69
+00:03:01,280 --> 00:03:06,320
+If it's a balance, like receivables
+at year-end, it's existence.
+
+70
+00:03:06,320 --> 00:03:08,880
+For tracing, it's completeness.
+
+71
+00:03:08,880 --> 00:03:12,240
+Is everything that should
+be there really there?
+
+72
+00:03:12,240 --> 00:03:15,600
+And that tells you which
+mistakes each one can find.
+
+73
+00:03:15,600 --> 00:03:18,204
+Vouching finds amounts that are too high,
+
+74
+00:03:18,204 --> 00:03:20,640
+because something in there isn't real.
+
+75
+00:03:20,640 --> 00:03:24,760
+Tracing finds amounts that are too
+low, because something got left out.
+
+76
+00:03:25,460 --> 00:03:27,137
+Here's another way to see it.
+
+77
+00:03:27,297 --> 00:03:29,697
+Every sale leaves a trail.
+
+78
+00:03:29,857 --> 00:03:32,097
+First there's the customer's order.
+
+79
+00:03:32,097 --> 00:03:34,097
+The warehouse ships the goods.
+
+80
+00:03:34,097 --> 00:03:36,097
+Somebody sends an invoice.
+
+81
+00:03:36,097 --> 00:03:39,777
+It goes in the sales journal,
+and then in the general ledger.
+
+82
+00:03:39,937 --> 00:03:43,382
+Tracing goes forward, the
+same way that the sale did,
+
+83
+00:03:43,382 --> 00:03:45,777
+from the paper to the records.
+
+84
+00:03:45,777 --> 00:03:49,617
+Vouching goes back, from
+the records to the paper.
+
+85
+00:03:49,937 --> 00:03:52,899
+So in a question, find the two documents,
+
+86
+00:03:52,899 --> 00:03:55,537
+and work out which one came first.
+
+87
+00:03:55,537 --> 00:03:58,977
+If the auditor picked the
+earlier one, it's tracing.
+
+88
+00:03:58,977 --> 00:04:01,756
+If they picked the later
+one, it's vouching.
+
+89
+00:04:02,456 --> 00:04:04,216
+How do you know which one to use?
+
+90
+00:04:04,216 --> 00:04:06,776
+Ask what you're worried about.
+
+91
+00:04:06,776 --> 00:04:07,976
+Take sales.
+
+92
+00:04:07,976 --> 00:04:11,656
+A company that wants to look better
+would like them to be higher.
+
+93
+00:04:11,656 --> 00:04:14,776
+So you worry about sales
+that never happened.
+
+94
+00:04:14,776 --> 00:04:16,296
+Which way do you go?
+
+95
+00:04:17,396 --> 00:04:20,596
+You vouch, starting from
+the sales in the journal.
+
+96
+00:04:20,756 --> 00:04:22,596
+Now take accounts payable.
+
+97
+00:04:22,756 --> 00:04:25,876
+Nobody makes up a bill
+that they'd have to pay.
+
+98
+00:04:26,036 --> 00:04:29,036
+You worry about the ones
+that somebody left out.
+
+99
+00:04:29,036 --> 00:04:32,907
+So you start at the receiving dock,
+with the reports of what came in,
+
+100
+00:04:32,907 --> 00:04:35,636
+and you trace those to
+the purchases journal.
+
+101
+00:04:35,636 --> 00:04:37,869
+If you started from the list of payables,
+
+102
+00:04:37,869 --> 00:04:40,131
+a missing bill would never come up.
+
+103
+00:04:40,831 --> 00:04:41,692
+Your turn.
+
+104
+00:04:41,692 --> 00:04:46,452
+Polar is counting its inventory,
+and we've got three tests.
+
+105
+00:04:46,452 --> 00:04:49,517
+In the first one, you pick
+a line on the count sheet,
+
+106
+00:04:49,517 --> 00:04:51,732
+and you go find it on the shelf.
+
+107
+00:04:51,892 --> 00:04:54,646
+In the second, you pick
+something off the shelf,
+
+108
+00:04:54,646 --> 00:04:57,012
+and look for it on the count sheet.
+
+109
+00:04:57,172 --> 00:04:59,629
+In the third, you pick a receiving report,
+
+110
+00:04:59,629 --> 00:05:02,372
+and look for it in the purchases journal.
+
+111
+00:05:02,612 --> 00:05:05,252
+Which assertion does each one address?
+
+112
+00:05:05,412 --> 00:05:07,813
+Stop the video here, and work it out.
+
+113
+00:05:15,413 --> 00:05:17,484
+Look only at the first step.
+
+114
+00:05:17,484 --> 00:05:19,964
+A count sheet is a record.
+
+115
+00:05:19,964 --> 00:05:24,444
+You're asking if the item is
+really there, so it's existence.
+
+116
+00:05:24,444 --> 00:05:27,164
+An item on the shelf is a real thing.
+
+117
+00:05:27,164 --> 00:05:31,164
+You're asking if somebody counted
+it, and that's completeness.
+
+118
+00:05:31,164 --> 00:05:33,884
+And a receiving report shows what came in.
+
+119
+00:05:33,884 --> 00:05:35,164
+Was it recorded?
+
+120
+00:05:35,164 --> 00:05:36,758
+That's completeness, too.
+
+121
+00:05:37,458 --> 00:05:42,138
+So when a question describes a
+test, look at where it starts.
+
+122
+00:05:42,138 --> 00:05:45,722
+If the auditor picks from
+the records, it's vouching,
+
+123
+00:05:45,722 --> 00:05:48,498
+and it tests occurrence or existence.
+
+124
+00:05:48,498 --> 00:05:52,411
+If they pick from something that
+shows what really happened,
+
+125
+00:05:52,411 --> 00:05:55,298
+it's tracing, and it tests completeness.
+
+126
+00:05:55,298 --> 00:05:57,474
+And if something was never recorded,
+
+127
+00:05:57,474 --> 00:06:00,415
+you'll never find it by
+picking from the records,
+
+128
+00:06:00,415 --> 00:06:02,639
+even if you look at every line.
+
+129
+00:06:03,339 --> 00:06:04,916
+Here's one from the practice set.
+
+130
+00:06:04,916 --> 00:06:10,116
+The client is Panda Industries,
+and this time it's payroll.
+
+131
+00:06:10,276 --> 00:06:13,586
+The auditor runs two tests
+on the same two records,
+
+132
+00:06:13,586 --> 00:06:16,596
+and picks from a different one each time.
+
+133
+00:06:16,836 --> 00:06:19,236
+Look at where each test starts.
+
+134
+00:06:19,236 --> 00:06:21,774
+Stop the video here, and work it out.
+
+135
+00:06:30,474 --> 00:06:35,203
+The first test starts in the payroll
+register, and that's the record.
+
+136
+00:06:35,203 --> 00:06:38,443
+So it's asking if each payment is real.
+
+137
+00:06:38,443 --> 00:06:40,763
+Did a real person do this work?
+
+138
+00:06:40,763 --> 00:06:43,787
+A made-up employee would
+be in the register,
+
+139
+00:06:43,787 --> 00:06:45,883
+with no file and no time card.
+
+140
+00:06:45,883 --> 00:06:47,723
+That's occurrence.
+
+141
+00:06:47,723 --> 00:06:50,625
+The second test starts
+from the time cards,
+
+142
+00:06:50,625 --> 00:06:52,843
+and those show who really worked.
+
+143
+00:06:52,843 --> 00:06:56,683
+It's asking if all of that
+work got into the register.
+
+144
+00:06:56,683 --> 00:06:58,363
+So it's completeness.
+
+145
+00:06:58,363 --> 00:07:00,963
+Occurrence, then completeness.
+
+146
+00:07:00,963 --> 00:07:02,716
+If you got them backwards,
+
+147
+00:07:02,716 --> 00:07:06,043
+you were probably looking
+at where each test ends.
+
+148
+00:07:06,043 --> 00:07:08,174
+The second test can't be occurrence,
+
+149
+00:07:08,174 --> 00:07:10,443
+since it doesn't start in the records.
+
+150
+00:07:10,443 --> 00:07:12,535
+And the first one can't be completeness,
+
+151
+00:07:12,535 --> 00:07:15,639
+because the register can't
+show you what it left out.
+
+152
+00:07:16,339 --> 00:07:18,259
+So look at the first step.
+
+153
+00:07:18,259 --> 00:07:22,499
+It tells you what the test can
+find, and what it'll never see.
+
+154
+00:07:22,499 --> 00:07:25,226
+The full chapter is free on cpabear.com,
+
+155
+00:07:25,226 --> 00:07:28,499
+along with practice
+questions on all of this.
+
+156
+00:07:28,499 --> 00:07:32,822
+In the next video, we'll sit in on
+an interview with a sales manager,
+
+157
+00:07:32,822 --> 00:07:35,619
+and see what an answer
+is worth as evidence.
+
+158
+00:07:35,619 --> 00:07:36,648
+See you there.

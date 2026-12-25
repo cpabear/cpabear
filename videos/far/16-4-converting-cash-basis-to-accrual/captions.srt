@@ -1,0 +1,660 @@
+1
+00:00:00,600 --> 00:00:04,311
+Sloth Security puts in alarms
+and watches over them.
+
+2
+00:00:04,311 --> 00:00:06,031
+Its bookkeeping is simple.
+
+3
+00:00:06,031 --> 00:00:08,351
+When cash comes in, it's revenue.
+
+4
+00:00:08,351 --> 00:00:11,031
+When cash goes out, it's an expense.
+
+5
+00:00:11,031 --> 00:00:16,031
+And this year, that says
+Sloth made $112,000.
+
+6
+00:00:16,031 --> 00:00:20,484
+But the bank wants the same year
+on the accrual basis, and there,
+
+7
+00:00:20,484 --> 00:00:23,591
+the profit is $100,000.
+
+8
+00:00:23,591 --> 00:00:26,911
+Nobody stole anything, and
+the cash is all there.
+
+9
+00:00:26,911 --> 00:00:30,751
+So where did the other $12,000 go?
+
+10
+00:00:30,751 --> 00:00:34,751
+In this video, you'll turn cash
+records into accrual numbers.
+
+11
+00:00:34,751 --> 00:00:39,445
+You'll use one tool for every account,
+and then a shortcut for the exam.
+
+12
+00:00:40,145 --> 00:00:41,983
+Start with the alarms.
+
+13
+00:00:41,983 --> 00:00:45,903
+Sloth puts one in, sends a
+bill, and gets paid later.
+
+14
+00:00:45,903 --> 00:00:50,463
+In Year 2, it collected $250,000.
+
+15
+00:00:50,463 --> 00:00:52,388
+But when the year began,
+
+16
+00:00:52,388 --> 00:00:56,743
+customers already owed it
+$40,000 for work from Year 1.
+
+17
+00:00:56,743 --> 00:01:01,223
+So $40,000 of that cash
+paid for last year's work.
+
+18
+00:01:01,223 --> 00:01:04,863
+Only $210,000 was for this year's.
+
+19
+00:01:04,863 --> 00:01:06,663
+Now, the revenue.
+
+20
+00:01:06,663 --> 00:01:10,346
+Accrual accounting asks what
+Sloth earned in Year 2,
+
+21
+00:01:10,346 --> 00:01:12,343
+no matter when it got paid.
+
+22
+00:01:12,343 --> 00:01:14,943
+The old $40,000 is out.
+
+23
+00:01:14,943 --> 00:01:17,863
+The $210,000 is in.
+
+24
+00:01:17,863 --> 00:01:23,463
+And so is the $55,000 that customers
+still owe for this year's alarms.
+
+25
+00:01:23,463 --> 00:01:27,063
+That's $265,000.
+
+26
+00:01:27,063 --> 00:01:29,361
+It earned more than it collected.
+
+27
+00:01:30,061 --> 00:01:34,461
+You won't want to draw bars on
+the exam, so here's the tool.
+
+28
+00:01:34,461 --> 00:01:37,981
+Take the account that sits
+between the cash and the revenue.
+
+29
+00:01:37,981 --> 00:01:41,021
+For alarms, that's accounts receivable.
+
+30
+00:01:41,181 --> 00:01:43,101
+Now fill in what you know.
+
+31
+00:01:43,101 --> 00:01:45,741
+It began at $40,000.
+
+32
+00:01:45,741 --> 00:01:49,021
+It ended at $55,000.
+
+33
+00:01:49,021 --> 00:01:52,061
+Cash collected takes
+it down, on the right.
+
+34
+00:01:52,061 --> 00:01:56,541
+Only one thing is missing, and
+that's what took it up: revenue.
+
+35
+00:01:56,541 --> 00:01:58,141
+So solve for it.
+
+36
+00:01:58,141 --> 00:02:02,661
+It ended at 55, even though 250 went out.
+
+37
+00:02:02,661 --> 00:02:05,661
+That's 305 that must have been there.
+
+38
+00:02:05,661 --> 00:02:07,541
+It began with 40.
+
+39
+00:02:07,541 --> 00:02:11,221
+So $265,000 came in.
+
+40
+00:02:11,221 --> 00:02:13,461
+The same answer as the bars.
+
+41
+00:02:13,461 --> 00:02:16,501
+And here's why I like
+this more than a formula.
+
+42
+00:02:16,501 --> 00:02:21,981
+Suppose that Sloth also gave up on
+some customers, and wrote off $4,000.
+
+43
+00:02:21,981 --> 00:02:24,941
+Put it on the right, because
+it left the account.
+
+44
+00:02:24,941 --> 00:02:29,461
+Now revenue has to be $269,000.
+
+45
+00:02:29,461 --> 00:02:31,781
+That $4,000 was earned.
+
+46
+00:02:31,781 --> 00:02:34,141
+It just never turned into cash.
+
+47
+00:02:34,141 --> 00:02:38,134
+This only works with the
+receivables before any allowance.
+
+48
+00:02:38,834 --> 00:02:43,874
+Sloth also watches the alarms, and
+customers pay for that in advance.
+
+49
+00:02:43,874 --> 00:02:48,594
+So the account in the middle is
+a liability, unearned revenue.
+
+50
+00:02:48,594 --> 00:02:51,234
+It began at $10,000.
+
+51
+00:02:51,234 --> 00:02:53,658
+Sloth collected another $50,000,
+
+52
+00:02:53,658 --> 00:02:58,754
+and since a liability goes up on
+the right, that's where it goes.
+
+53
+00:02:58,754 --> 00:03:03,354
+At the end of the year,
+$16,000 still wasn't earned.
+
+54
+00:03:03,354 --> 00:03:05,474
+So what left the account?
+
+55
+00:03:05,474 --> 00:03:07,634
+$44,000.
+
+56
+00:03:07,634 --> 00:03:08,914
+That's the revenue.
+
+57
+00:03:09,154 --> 00:03:12,834
+Add it to the $265,000 from alarms,
+
+58
+00:03:12,834 --> 00:03:17,514
+and Sloth's accrual revenue is $309,000.
+
+59
+00:03:17,514 --> 00:03:20,698
+It only collected $300,000.
+
+60
+00:03:21,398 --> 00:03:23,229
+Now the expenses.
+
+61
+00:03:23,389 --> 00:03:27,469
+For wages, the account in
+the middle is wages payable.
+
+62
+00:03:27,629 --> 00:03:31,069
+Sloth owed $9,000 when the year began.
+
+63
+00:03:31,069 --> 00:03:33,869
+It paid $84,000.
+
+64
+00:03:33,869 --> 00:03:37,269
+And it owed $14,000 at the end.
+
+65
+00:03:37,269 --> 00:03:40,789
+So the expense was $89,000.
+
+66
+00:03:40,789 --> 00:03:46,109
+That's $5,000 more than it paid,
+because it fell further behind.
+
+67
+00:03:46,109 --> 00:03:48,589
+For rent, it's the other way around.
+
+68
+00:03:48,589 --> 00:03:53,629
+Sloth pays that early, so the
+account is an asset, prepaid rent.
+
+69
+00:03:53,629 --> 00:03:56,109
+It began with $6,000.
+
+70
+00:03:56,109 --> 00:03:58,829
+It paid $24,000 more.
+
+71
+00:03:58,829 --> 00:04:02,429
+And at the end, only $2,000 was left.
+
+72
+00:04:02,429 --> 00:04:05,709
+So it used up $28,000.
+
+73
+00:04:05,709 --> 00:04:08,661
+Part of this year's rent
+was paid for last year.
+
+74
+00:04:09,361 --> 00:04:12,373
+There's one expense that
+needs two accounts.
+
+75
+00:04:12,373 --> 00:04:17,813
+Sloth buys the alarms from
+suppliers, and it paid them $80,000.
+
+76
+00:04:17,813 --> 00:04:21,573
+But the expense is the cost
+of the alarms that it sold.
+
+77
+00:04:21,573 --> 00:04:24,053
+So first, how much did it buy?
+
+78
+00:04:24,533 --> 00:04:26,213
+Look at accounts payable.
+
+79
+00:04:26,213 --> 00:04:31,333
+It began at 12, Sloth paid
+80, and it ended at 20.
+
+80
+00:04:31,333 --> 00:04:35,173
+So it bought $88,000 of alarms.
+
+81
+00:04:35,173 --> 00:04:37,333
+Now, run that through inventory.
+
+82
+00:04:37,333 --> 00:04:39,093
+It began with 30.
+
+83
+00:04:39,093 --> 00:04:41,733
+The purchases came in, 88.
+
+84
+00:04:41,733 --> 00:04:45,253
+At the end, there was
+26 left on the shelf.
+
+85
+00:04:45,253 --> 00:04:49,333
+So $92,000 of alarms went out the door.
+
+86
+00:04:49,333 --> 00:04:52,633
+A common wrong answer stops
+after the first step,
+
+87
+00:04:52,633 --> 00:04:55,475
+or skips it and starts from the cash.
+
+88
+00:04:56,175 --> 00:04:59,775
+Sometimes, a question
+only wants net income.
+
+89
+00:04:59,775 --> 00:05:02,655
+Then you don't need any
+of those T accounts.
+
+90
+00:05:02,655 --> 00:05:07,455
+Start with the cash basis profit, and
+look at how each balance changed.
+
+91
+00:05:07,455 --> 00:05:08,735
+Assets first.
+
+92
+00:05:08,735 --> 00:05:11,085
+Receivables went up by $15,000,
+
+93
+00:05:11,085 --> 00:05:15,175
+which means that Sloth earned
+more than it collected.
+
+94
+00:05:15,175 --> 00:05:16,455
+So add that.
+
+95
+00:05:16,455 --> 00:05:20,415
+Prepaid rent went down by
+four, and so did inventory.
+
+96
+00:05:20,415 --> 00:05:25,015
+Sloth used up things that it paid
+for last year, so subtract those.
+
+97
+00:05:25,015 --> 00:05:27,455
+That's $7,000 to add.
+
+98
+00:05:27,455 --> 00:05:29,535
+Liabilities are the opposite.
+
+99
+00:05:29,535 --> 00:05:31,775
+When they go up, subtract.
+
+100
+00:05:31,775 --> 00:05:36,215
+Unearned revenue went up by
+six, wages payable by five,
+
+101
+00:05:36,215 --> 00:05:38,535
+and accounts payable by eight.
+
+102
+00:05:38,535 --> 00:05:40,895
+Take off $19,000.
+
+103
+00:05:40,895 --> 00:05:44,815
+And you get $100,000, the bank's number.
+
+104
+00:05:44,815 --> 00:05:47,935
+So where did the $12,000 go?
+
+105
+00:05:47,935 --> 00:05:52,095
+$6,000 was cash for work
+that Sloth hasn't done yet.
+
+106
+00:05:52,095 --> 00:05:56,415
+$13,000 was wages and alarms
+that it hasn't paid for.
+
+107
+00:05:56,415 --> 00:06:00,788
+$8,000 was rent and alarms
+left over from last year.
+
+108
+00:06:00,788 --> 00:06:05,775
+And going the other way, $15,000
+was earned, but not collected.
+
+109
+00:06:05,775 --> 00:06:07,455
+It's all timing.
+
+110
+00:06:07,455 --> 00:06:09,455
+There's one more thing to check.
+
+111
+00:06:09,455 --> 00:06:12,832
+If the cash figure deducted
+a new truck, add that back,
+
+112
+00:06:12,832 --> 00:06:15,944
+and subtract the year's
+depreciation instead.
+
+113
+00:06:16,645 --> 00:06:18,312
+So here's the method.
+
+114
+00:06:18,472 --> 00:06:22,480
+Pick the account that sits between
+the cash and the number you want,
+
+115
+00:06:22,480 --> 00:06:25,432
+fill in what you know,
+and solve for the rest.
+
+116
+00:06:25,432 --> 00:06:29,112
+For revenue that you bill,
+that's accounts receivable.
+
+117
+00:06:29,112 --> 00:06:32,952
+For cash that you get in
+advance, it's unearned revenue.
+
+118
+00:06:32,952 --> 00:06:37,112
+For expenses, it's what you
+owe, or what you've prepaid.
+
+119
+00:06:37,112 --> 00:06:41,832
+Cost of goods sold takes two,
+payables and then inventory.
+
+120
+00:06:41,832 --> 00:06:45,590
+And if you only need net
+income, use the changes.
+
+121
+00:06:46,290 --> 00:06:48,522
+Now you try one from the book.
+
+122
+00:06:48,522 --> 00:06:52,602
+Panda Industries wants
+operating expenses for Year 2.
+
+123
+00:06:52,602 --> 00:06:54,825
+There are three accounts in the table,
+
+124
+00:06:54,825 --> 00:06:57,962
+and one of them has nothing
+to do with expenses.
+
+125
+00:06:58,122 --> 00:07:00,602
+Watch which way the other two moved.
+
+126
+00:07:00,602 --> 00:07:03,045
+Stop the video here, and work it out.
+
+127
+00:07:11,745 --> 00:07:12,362
+Here it is.
+
+128
+00:07:12,362 --> 00:07:16,362
+Panda paid $420,000.
+
+129
+00:07:16,362 --> 00:07:21,682
+Accrued expenses went down,
+from 26,000 to 18,000.
+
+130
+00:07:21,682 --> 00:07:25,962
+So $8,000 of that cash paid
+off last year's bills.
+
+131
+00:07:25,962 --> 00:07:28,042
+It isn't a Year 2 expense.
+
+132
+00:07:28,042 --> 00:07:29,162
+Take it out.
+
+133
+00:07:29,162 --> 00:07:34,162
+Prepaid expenses went up,
+from 9,000 to 15,000.
+
+134
+00:07:34,162 --> 00:07:37,482
+So $6,000 more was paid for next year.
+
+135
+00:07:37,482 --> 00:07:38,842
+Take that out too.
+
+136
+00:07:38,842 --> 00:07:42,282
+The expense is $406,000.
+
+137
+00:07:42,282 --> 00:07:43,882
+And the receivables?
+
+138
+00:07:43,882 --> 00:07:47,962
+They'd matter for revenue, but
+nobody asked about revenue.
+
+139
+00:07:47,962 --> 00:07:52,202
+$418,000 goes the wrong
+way on the prepaids.
+
+140
+00:07:52,202 --> 00:07:55,522
+$420,000 is just the cash.
+
+141
+00:07:55,522 --> 00:08:00,762
+And $422,000 goes the wrong
+way on the accrued expenses.
+
+142
+00:08:00,762 --> 00:08:03,562
+If you mix up the signs,
+draw the T account.
+
+143
+00:08:03,562 --> 00:08:04,970
+It won't let you.
+
+144
+00:08:05,670 --> 00:08:08,630
+That's how you get from cash to accrual.
+
+145
+00:08:08,630 --> 00:08:11,412
+The full chapter is free on cpabear.com,
+
+146
+00:08:11,412 --> 00:08:15,830
+along with practice questions
+and a simulation on this topic.
+
+147
+00:08:15,830 --> 00:08:19,639
+In the next video, we'll look at
+companies that never make that switch,
+
+148
+00:08:19,639 --> 00:08:22,630
+and what they have to call
+their statements instead.
+
+149
+00:08:22,630 --> 00:08:23,717
+See you there.

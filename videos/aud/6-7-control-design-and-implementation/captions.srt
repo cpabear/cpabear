@@ -1,0 +1,775 @@
+1
+00:00:00,600 --> 00:00:05,062
+When a customer sends something
+back, Bear Co. gives it a credit.
+
+2
+00:00:05,062 --> 00:00:07,622
+That means the customer owes less.
+
+3
+00:00:07,622 --> 00:00:09,599
+From January to October,
+
+4
+00:00:09,599 --> 00:00:14,742
+the clerks at Bear gave out more
+than $1.2 million of credits.
+
+5
+00:00:14,742 --> 00:00:17,062
+A manager approved some of them.
+
+6
+00:00:17,062 --> 00:00:23,702
+But $842,300 went out with
+no approval from anybody.
+
+7
+00:00:23,702 --> 00:00:27,862
+That's more than twice what
+Bear's auditors call material.
+
+8
+00:00:27,862 --> 00:00:31,302
+So how many of those
+clerks broke the rules?
+
+9
+00:00:31,302 --> 00:00:32,502
+Not one.
+
+10
+00:00:32,502 --> 00:00:35,142
+They did exactly what they were told.
+
+11
+00:00:35,142 --> 00:00:38,317
+In this video, we'll take
+five controls at Bear,
+
+12
+00:00:38,317 --> 00:00:42,334
+and decide which ones are fine,
+which ones have a bad design,
+
+13
+00:00:42,334 --> 00:00:44,678
+and which one nobody is using.
+
+14
+00:00:45,378 --> 00:00:50,476
+For every control, there are two
+questions, and the order matters.
+
+15
+00:00:50,716 --> 00:00:55,836
+First, say that somebody did this
+perfectly, every single time.
+
+16
+00:00:55,996 --> 00:00:57,596
+Would it catch the problem?
+
+17
+00:00:57,836 --> 00:01:00,476
+If not, it's a design deficiency.
+
+18
+00:01:00,636 --> 00:01:02,156
+And you can stop there.
+
+19
+00:01:02,156 --> 00:01:06,316
+There's no point in checking whether
+people use a control that can't work.
+
+20
+00:01:06,476 --> 00:01:10,076
+If it could work, is
+anybody really doing it?
+
+21
+00:01:10,076 --> 00:01:14,636
+If not, the design's fine, but
+the control isn't in operation.
+
+22
+00:01:14,956 --> 00:01:19,001
+Only when you get two yeses can
+you say that it's designed well,
+
+23
+00:01:19,001 --> 00:01:20,396
+and implemented.
+
+24
+00:01:20,716 --> 00:01:25,676
+Bear's a private company, so
+the standard is AU-C 315.
+
+25
+00:01:25,676 --> 00:01:30,267
+For the controls that you identify,
+it wants both answers in every audit,
+
+26
+00:01:30,267 --> 00:01:32,777
+even if you'll never rely on them.
+
+27
+00:01:33,477 --> 00:01:34,981
+Here are the five.
+
+28
+00:01:35,141 --> 00:01:38,581
+Auditors call this a
+risk and control matrix.
+
+29
+00:01:38,581 --> 00:01:43,381
+It has what could go wrong, and the
+control that's supposed to stop it.
+
+30
+00:01:43,381 --> 00:01:46,981
+A customer can't pay, so
+there's a credit check.
+
+31
+00:01:46,981 --> 00:01:51,461
+A credit isn't real, so a
+manager approves the big ones.
+
+32
+00:01:51,621 --> 00:01:53,705
+A shipment never gets billed,
+
+33
+00:01:53,705 --> 00:01:57,381
+so a supervisor clears
+a report every morning.
+
+34
+00:01:57,381 --> 00:02:00,356
+The customer accounts and
+the ledger don't agree,
+
+35
+00:02:00,356 --> 00:02:02,501
+so somebody reconciles them.
+
+36
+00:02:02,501 --> 00:02:06,079
+And somebody types a fake
+sale right into the ledger,
+
+37
+00:02:06,079 --> 00:02:09,461
+so the controller has
+to approve those first.
+
+38
+00:02:09,621 --> 00:02:11,461
+They all sound pretty good.
+
+39
+00:02:11,461 --> 00:02:14,038
+On paper, they always do.
+
+40
+00:02:14,738 --> 00:02:16,658
+So how can you tell?
+
+41
+00:02:16,818 --> 00:02:20,418
+Once you know which risk
+it's for, ask these.
+
+42
+00:02:20,418 --> 00:02:21,938
+Who does it cover?
+
+43
+00:02:21,938 --> 00:02:25,858
+Bear's credit check only
+looks at new customers,
+
+44
+00:02:25,858 --> 00:02:28,258
+and they're 6.4% of sales.
+
+45
+00:02:28,258 --> 00:02:30,818
+How small a mistake would it catch?
+
+46
+00:02:30,818 --> 00:02:35,158
+If a review only looks at
+differences over $500,000,
+
+47
+00:02:35,158 --> 00:02:38,178
+it'll never find a $300,000 one.
+
+48
+00:02:38,418 --> 00:02:39,778
+Is it in time?
+
+49
+00:02:39,778 --> 00:02:40,898
+Who does it?
+
+50
+00:02:40,898 --> 00:02:43,938
+If I check my own work, nobody's checking.
+
+51
+00:02:44,098 --> 00:02:46,258
+Is the information any good?
+
+52
+00:02:46,258 --> 00:02:49,458
+You can't clear a shipment
+that isn't on the report.
+
+53
+00:02:49,458 --> 00:02:52,178
+And what happens when it finds something?
+
+54
+00:02:52,338 --> 00:02:54,258
+One no is enough.
+
+55
+00:02:54,258 --> 00:02:58,068
+The first control on our list
+fails on the first question.
+
+56
+00:02:58,768 --> 00:03:01,888
+Now let's do the second one, the credits.
+
+57
+00:03:01,888 --> 00:03:07,008
+The rule says that a manager
+approves anything over $2,500.
+
+58
+00:03:07,008 --> 00:03:10,368
+So we ask to see what a
+clerk's login can do.
+
+59
+00:03:10,368 --> 00:03:12,008
+It can enter an order.
+
+60
+00:03:12,008 --> 00:03:14,368
+It can change a customer's credit limit,
+
+61
+00:03:14,368 --> 00:03:16,528
+and the address where the bills go.
+
+62
+00:03:16,528 --> 00:03:21,408
+And it can give a credit of
+up to $2,500, all by itself.
+
+63
+00:03:21,408 --> 00:03:23,608
+Bear did that for a good reason.
+
+64
+00:03:23,608 --> 00:03:27,608
+When a customer calls, one
+person can fix everything.
+
+65
+00:03:27,608 --> 00:03:31,568
+And there's a log of all those
+changes, so who reads it?
+
+66
+00:03:31,568 --> 00:03:32,927
+Nobody does.
+
+67
+00:03:33,527 --> 00:03:36,782
+What could somebody do
+with a login like that?
+
+68
+00:03:37,482 --> 00:03:41,402
+Say that a clerk has a friend who
+works for one of the customers.
+
+69
+00:03:41,402 --> 00:03:45,722
+The clerk gives that customer
+a credit for $2,400.
+
+70
+00:03:45,722 --> 00:03:48,762
+Nothing came back, but
+the friend doesn't mind.
+
+71
+00:03:48,762 --> 00:03:53,402
+And it's under $2,500,
+so no manager sees it.
+
+72
+00:03:53,402 --> 00:03:56,097
+Then the clerk changes
+the billing address,
+
+73
+00:03:56,097 --> 00:03:58,442
+so the statements go somewhere quiet.
+
+74
+00:03:58,442 --> 00:04:00,922
+And next week, they do it again.
+
+75
+00:04:00,922 --> 00:04:02,602
+Did the control catch it?
+
+76
+00:04:02,602 --> 00:04:04,482
+It wasn't supposed to.
+
+77
+00:04:04,482 --> 00:04:10,122
+That's 1,052 credits this year that
+nobody was ever going to look at.
+
+78
+00:04:10,122 --> 00:04:14,922
+So could it do the job, even if
+everybody followed it perfectly?
+
+79
+00:04:14,922 --> 00:04:15,762
+No.
+
+80
+00:04:15,762 --> 00:04:17,402
+It's a bad design.
+
+81
+00:04:17,402 --> 00:04:20,987
+It's in use every day, and
+that doesn't help at all.
+
+82
+00:04:21,687 --> 00:04:24,567
+The other three all have good designs.
+
+83
+00:04:24,567 --> 00:04:26,967
+So we go to the second question.
+
+84
+00:04:26,967 --> 00:04:28,727
+Is anybody using them?
+
+85
+00:04:28,967 --> 00:04:33,367
+You should ask, but asking
+is never enough by itself.
+
+86
+00:04:33,367 --> 00:04:35,207
+You need to see one.
+
+87
+00:04:35,207 --> 00:04:38,522
+If the control leaves something
+behind, like a signature,
+
+88
+00:04:38,522 --> 00:04:39,847
+you can inspect it.
+
+89
+00:04:39,847 --> 00:04:43,207
+If it doesn't, you can
+stand there and watch.
+
+90
+00:04:43,207 --> 00:04:47,127
+Or you can do it again yourself,
+and see if you get the same thing.
+
+91
+00:04:47,127 --> 00:04:49,235
+And a job description won't do it,
+
+92
+00:04:49,235 --> 00:04:53,127
+because that only proves that
+somebody wrote the control down.
+
+93
+00:04:53,127 --> 00:04:57,970
+One real one, from this year, is
+enough to show that it's being used.
+
+94
+00:04:58,670 --> 00:05:01,439
+It's November, so let's go and look.
+
+95
+00:05:01,599 --> 00:05:04,639
+We ask for the report
+on unbilled shipments.
+
+96
+00:05:04,639 --> 00:05:07,199
+The last initials on it are from August.
+
+97
+00:05:07,199 --> 00:05:10,319
+The supervisor left, and
+nobody took it over.
+
+98
+00:05:10,319 --> 00:05:13,199
+Good design, and not in use.
+
+99
+00:05:13,199 --> 00:05:15,839
+We ask for the October reconciliation.
+
+100
+00:05:15,839 --> 00:05:19,519
+It agrees, and the controller
+signed it on November 7.
+
+101
+00:05:19,519 --> 00:05:22,159
+And we ask for the manual entries.
+
+102
+00:05:22,159 --> 00:05:23,999
+There were three in October.
+
+103
+00:05:23,999 --> 00:05:27,839
+The controller approved every one,
+before it went into the ledger.
+
+104
+00:05:27,839 --> 00:05:29,919
+So those last two pass.
+
+105
+00:05:29,919 --> 00:05:32,399
+But be careful what you say.
+
+106
+00:05:32,399 --> 00:05:34,079
+We've seen one month.
+
+107
+00:05:34,079 --> 00:05:36,319
+That's enough to say that they're in use.
+
+108
+00:05:36,319 --> 00:05:39,508
+It isn't enough to say
+that they worked all year.
+
+109
+00:05:40,208 --> 00:05:42,208
+So here's the whole thing.
+
+110
+00:05:42,208 --> 00:05:45,528
+The credit check and the
+credits are both in use,
+
+111
+00:05:45,528 --> 00:05:47,968
+and neither design can do the job.
+
+112
+00:05:47,968 --> 00:05:52,168
+The unbilled report has a good
+design, and nobody's using it.
+
+113
+00:05:52,168 --> 00:05:56,608
+The reconciliation and the manual
+entries get two yeses each.
+
+114
+00:05:56,608 --> 00:05:59,608
+Does it matter which kind of no it is?
+
+115
+00:05:59,608 --> 00:06:01,248
+It does to Bear.
+
+116
+00:06:01,248 --> 00:06:05,035
+A bad design means that somebody
+has to change the rule.
+
+117
+00:06:05,035 --> 00:06:08,640
+If it's just not in use,
+somebody has to go and do it.
+
+118
+00:06:09,340 --> 00:06:11,454
+And it changes what we do.
+
+119
+00:06:11,454 --> 00:06:14,097
+We can't rely on a control like that,
+
+120
+00:06:14,097 --> 00:06:18,974
+so control risk stays at the maximum,
+and we don't bother to test it.
+
+121
+00:06:18,974 --> 00:06:23,806
+We take all 1,140 credits,
+and sort them by clerk,
+
+122
+00:06:23,806 --> 00:06:26,254
+by customer, and by size.
+
+123
+00:06:26,254 --> 00:06:29,774
+Are there a lot of them just under $2,500?
+
+124
+00:06:29,774 --> 00:06:33,107
+We take some of them, and look
+for the goods that came back.
+
+125
+00:06:33,107 --> 00:06:35,438
+And if the problem is serious enough,
+
+126
+00:06:35,438 --> 00:06:38,443
+a significant deficiency
+or a material weakness,
+
+127
+00:06:38,443 --> 00:06:43,076
+we tell the people in charge of the
+company, and we do it in writing.
+
+128
+00:06:43,776 --> 00:06:45,376
+Now you try three.
+
+129
+00:06:45,376 --> 00:06:50,496
+It's another company, and
+materiality is $300,000.
+
+130
+00:06:50,496 --> 00:06:54,976
+A clerk posts the customers' payments,
+and also reconciles the bank.
+
+131
+00:06:54,976 --> 00:06:58,396
+A manager is supposed to review
+the shipments every day,
+
+132
+00:06:58,396 --> 00:07:00,976
+and the last signature is from May.
+
+133
+00:07:00,976 --> 00:07:06,176
+And another manager looks into
+any variance over $500,000.
+
+134
+00:07:06,176 --> 00:07:11,216
+For each one, is it a bad design,
+or is it just not in use?
+
+135
+00:07:11,376 --> 00:07:13,838
+Stop the video here, and work it out.
+
+136
+00:07:21,438 --> 00:07:23,742
+The first one's a bad design.
+
+137
+00:07:23,742 --> 00:07:27,462
+It's the wrong person, no matter
+how carefully they do it.
+
+138
+00:07:27,462 --> 00:07:29,662
+The second one isn't in use.
+
+139
+00:07:29,662 --> 00:07:31,142
+The review was fine.
+
+140
+00:07:31,142 --> 00:07:32,342
+It stopped.
+
+141
+00:07:32,342 --> 00:07:34,870
+And the third one's a bad design,
+
+142
+00:07:34,870 --> 00:07:38,616
+because a $400,000 mistake
+would go right by.
+
+143
+00:07:39,316 --> 00:07:41,236
+So, two questions.
+
+144
+00:07:41,236 --> 00:07:44,436
+Could it work, if somebody
+did it perfectly?
+
+145
+00:07:44,596 --> 00:07:47,396
+And is somebody really doing it?
+
+146
+00:07:47,556 --> 00:07:51,316
+To find out, you ask, and then you look.
+
+147
+00:07:51,316 --> 00:07:54,729
+And whether it worked all
+year is a different question,
+
+148
+00:07:54,729 --> 00:07:56,958
+and it takes a different test.
+
+149
+00:07:57,658 --> 00:07:58,820
+Here's one from the book.
+
+150
+00:07:58,820 --> 00:08:02,970
+A supervisor at Panda checks
+every truck before it leaves,
+
+151
+00:08:02,970 --> 00:08:05,620
+and doesn't write anything down.
+
+152
+00:08:05,780 --> 00:08:09,300
+You want to know if the control
+has really been implemented.
+
+153
+00:08:09,540 --> 00:08:12,178
+Stop the video here, and work it out.
+
+154
+00:08:20,878 --> 00:08:23,578
+What does this control leave behind?
+
+155
+00:08:23,578 --> 00:08:28,298
+You could ask the supervisor how
+it's done, but that's only asking.
+
+156
+00:08:28,298 --> 00:08:31,578
+You could go through the bills of
+lading, and look for initials.
+
+157
+00:08:31,578 --> 00:08:32,858
+There aren't any.
+
+158
+00:08:32,858 --> 00:08:37,658
+The supervisor never signs, so
+a blank one tells you nothing.
+
+159
+00:08:37,658 --> 00:08:42,298
+The job description says who's supposed
+to do it, not that anybody does.
+
+160
+00:08:42,298 --> 00:08:43,818
+So what's left?
+
+161
+00:08:43,818 --> 00:08:45,658
+The check itself.
+
+162
+00:08:45,658 --> 00:08:47,073
+You go down to the dock,
+
+163
+00:08:47,073 --> 00:08:51,178
+and watch the supervisor compare a
+real load with its bill of lading.
+
+164
+00:08:51,178 --> 00:08:53,258
+That shows you it's in use.
+
+165
+00:08:53,258 --> 00:08:57,601
+It doesn't show you that every
+truck got checked, all year.
+
+166
+00:08:58,301 --> 00:09:01,515
+So those clerks followed
+the rule every time,
+
+167
+00:09:01,515 --> 00:09:03,821
+and the rule was the problem.
+
+168
+00:09:03,821 --> 00:09:06,502
+The full chapter is free on cpabear.com,
+
+169
+00:09:06,502 --> 00:09:11,581
+and all seven of Bear's controls are
+in it, along with practice questions.
+
+170
+00:09:11,581 --> 00:09:14,828
+In the next video, we'll
+go over to the other side,
+
+171
+00:09:14,828 --> 00:09:16,861
+where the company buys things.
+
+172
+00:09:16,861 --> 00:09:21,021
+Three pieces of paper have to
+agree before anybody gets paid.
+
+173
+00:09:21,021 --> 00:09:22,020
+See you there.

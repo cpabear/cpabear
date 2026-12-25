@@ -1,0 +1,1190 @@
+[
+  {
+    "number": "0.1",
+    "title": "How the ISC exam works and how to use this series",
+    "folder": "0-1-how-the-isc-exam-works-and-how-to-use-this-series",
+    "type": "lesson",
+    "minutes": 6,
+    "visual": "Bar in three parts, one for each content area, over a strip of the five testlets",
+    "chapter": "Information Systems and Controls (ISC)",
+    "sources": [
+      "/isc#the-2027-isc-blueprint",
+      "/isc#what-this-section-covers",
+      "/isc#how-to-study-isc"
+    ]
+  },
+  {
+    "number": "1.1",
+    "title": "One journal entry, six layers of technology",
+    "folder": "1-1-journal-entry-six-layers",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Stack of six layers drawn under one journal entry, with the same number changed at three of them and the log that would notice marked beside each",
+    "question": "MCQ-ISC-00006",
+    "chapter": "IT Infrastructure",
+    "sources": [
+      "/isc/information-systems/it-infrastructure#key-components-of-it-architecture",
+      "/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack"
+    ]
+  },
+  {
+    "number": "1.2",
+    "title": "IaaS, PaaS, or SaaS: where the line moves",
+    "folder": "1-2-iaas-paas-saas-line",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Stack of layers with one line between customer and provider that climbs as Bear moves in three systems, with patching and access hung on the side they belong to",
+    "question": "MCQ-ISC-00017",
+    "simulation": "TBS-ISC-00001",
+    "chapter": "IT Infrastructure",
+    "sources": [
+      "/isc/information-systems/it-infrastructure#cloud-computing",
+      "/isc/information-systems/it-infrastructure#cloud-service-models",
+      "/isc/information-systems/it-infrastructure#choosing-a-service-model",
+      "/isc/information-systems/it-infrastructure#the-shared-responsibility-model",
+      "/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider"
+    ]
+  },
+  {
+    "number": "1.3",
+    "title": "Before you move: deployment models and who governs the cloud",
+    "folder": "1-3-cloud-deployment-and-governance",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Map of shared and private buildings with each company's systems placed in them, then a decision tree of what the board asks before the move",
+    "question": "MCQ-ISC-00011",
+    "chapter": "IT Infrastructure",
+    "sources": [
+      "/isc/information-systems/it-infrastructure#cloud-deployment-models",
+      "/isc/information-systems/it-infrastructure#multi-cloud",
+      "/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance"
+    ]
+  },
+  {
+    "number": "1.4",
+    "title": "One wrong price, five modules",
+    "folder": "1-4-wrong-price-five-modules",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "One order's path through five modules, with a wrong price followed downstream until it reaches the general ledger",
+    "question": "MCQ-ISC-00028",
+    "chapter": "Enterprise and Accounting Information Systems",
+    "sources": [
+      "/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#accounting-information-systems-ais",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#the-audit-trail"
+    ]
+  },
+  {
+    "number": "1.5",
+    "title": "Two companies, no paper: EDI and blockchain",
+    "folder": "1-5-edi-and-blockchain",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Two companies' systems joined by one line that carries an order, then a chain of four blocks in which one changed entry breaks every link after it",
+    "question": "MCQ-ISC-00035",
+    "simulation": "TBS-ISC-00019",
+    "chapter": "Enterprise and Accounting Information Systems",
+    "sources": [
+      "/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#blockchain"
+    ]
+  },
+  {
+    "number": "1.6",
+    "title": "Stop the bad record: edit checks and run-to-run totals",
+    "folder": "1-6-edit-checks-and-run-to-run-totals",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Order screen with six bad fields, each stopped by a different check, then payroll hours carried through three runs until one card goes missing",
+    "question": "MCQ-ISC-00045",
+    "simulation": "TBS-ISC-00052",
+    "chapter": "Enterprise and Accounting Information Systems",
+    "sources": [
+      "/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#output-controls",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#batch-and-real-time-processing"
+    ]
+  },
+  {
+    "number": "2.1",
+    "title": "RTO, RPO, and MTD: two clocks from one outage",
+    "folder": "2-1-rto-rpo-mtd",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Timeline with one outage in the middle, lost data measured to its left and hours down to its right, and three kinds of site placed by how soon they start",
+    "question": "MCQ-ISC-00060",
+    "simulation": "TBS-ISC-00072",
+    "chapter": "Availability",
+    "sources": [
+      "/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery",
+      "/isc/information-systems/availability#alternate-processing-sites",
+      "/isc/information-systems/availability#business-impact-analysis-bia"
+    ]
+  },
+  {
+    "number": "2.2",
+    "title": "Full, incremental, or differential: restore Thursday morning",
+    "folder": "2-2-backup-types-restore-thursday",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Week of backups as bars on a timeline, each as long as what it copies, with the copies that one restore needs ringed for each plan",
+    "question": "MCQ-ISC-00071",
+    "simulation": "TBS-ISC-00005",
+    "chapter": "Availability",
+    "sources": [
+      "/isc/information-systems/availability#data-backup-types",
+      "/isc/information-systems/availability#recovery-considerations"
+    ]
+  },
+  {
+    "number": "2.3",
+    "title": "A mirror is not a backup",
+    "folder": "2-3-mirror-is-not-a-backup",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Two disks side by side as a deletion crosses from one to the other, then a third copy, somewhere else, that still has the file",
+    "question": "MCQ-ISC-00850",
+    "chapter": "Availability",
+    "sources": [
+      "/isc/information-systems/availability#mirroring-and-replication",
+      "/isc/information-systems/availability#redundant-disks-raid",
+      "/isc/information-systems/availability#backup-retention-and-the-3-2-1-rule"
+    ]
+  },
+  {
+    "number": "2.4",
+    "title": "What 99.9 percent allows",
+    "folder": "2-4-what-99-9-percent-allows",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Bar of a 720-hour month with the allowed downtime cut from its end, then a line of running and repair time that gives MTBF and MTTR",
+    "question": "MCQ-ISC-00070",
+    "simulation": "TBS-ISC-00053",
+    "chapter": "Availability",
+    "sources": [
+      "/isc/information-systems/availability#measures-of-system-availability",
+      "/isc/information-systems/availability#availability-from-mtbf-and-mttr"
+    ]
+  },
+  {
+    "number": "2.5",
+    "title": "Simulation: three backup schedules against the RPO and RTO",
+    "folder": "2-5-simulation-backup-schedules",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-ISC-00063",
+    "chapter": "Availability",
+    "sources": [
+      "/isc/information-systems/availability#business-impact-analysis-bia",
+      "/isc/information-systems/availability#data-backup-types",
+      "/isc/information-systems/availability#recovery-considerations"
+    ]
+  },
+  {
+    "number": "3.1",
+    "title": "Four tests, and the bug each one catches",
+    "folder": "3-1-four-tests-four-bugs",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Strip of three environments with four bugs moving along it, each stopped by a different test before production",
+    "question": "MCQ-ISC-00090",
+    "simulation": "TBS-ISC-00007",
+    "chapter": "Change Management",
+    "sources": [
+      "/isc/information-systems/change-management#environments",
+      "/isc/information-systems/change-management#types-of-testing",
+      "/isc/information-systems/change-management#acceptance-criteria-and-user-sign-off"
+    ]
+  },
+  {
+    "number": "3.2",
+    "title": "The deployment with no ticket",
+    "folder": "3-2-deployment-with-no-ticket",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Change tickets on the left and the system's own deployment log on the right, joined by lines until two log entries have nothing to join",
+    "question": "MCQ-ISC-00085",
+    "simulation": "TBS-ISC-00008",
+    "chapter": "Change Management",
+    "sources": [
+      "/isc/information-systems/change-management#purpose-of-change-management",
+      "/isc/information-systems/change-management#tools-and-documentation",
+      "/isc/information-systems/change-management#emergency-changes",
+      "/isc/information-systems/change-management#standard-changes",
+      "/isc/information-systems/change-management#testing-change-control-policies",
+      "/isc/information-systems/change-management#walking-through-the-change-management-process"
+    ]
+  },
+  {
+    "number": "3.3",
+    "title": "Direct, parallel, phased, or pilot: switching systems",
+    "folder": "3-3-switching-systems",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Old and new systems as bands on a timeline, drawn four ways, then the conversion totals for 4,800 invoices filled in line by line",
+    "question": "MCQ-ISC-00109",
+    "simulation": "TBS-ISC-00073",
+    "chapter": "Change Management",
+    "sources": [
+      "/isc/information-systems/change-management#system-conversion-approaches",
+      "/isc/information-systems/change-management#data-conversion-controls"
+    ]
+  },
+  {
+    "number": "3.4",
+    "title": "Many small releases: the gates in a CI/CD pipeline",
+    "folder": "3-4-cicd-pipeline-gates",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Pipeline from left to right with a gate after each stage, then eight servers in a row, one of them still running the old code",
+    "question": "MCQ-ISC-00113",
+    "simulation": "TBS-ISC-00064",
+    "chapter": "Change Management",
+    "sources": [
+      "/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd",
+      "/isc/information-systems/change-management#testing-change-control-policies",
+      "/isc/information-systems/change-management#tools-and-documentation"
+    ]
+  },
+  {
+    "number": "3.5",
+    "title": "The setting that switched off a control",
+    "folder": "3-5-setting-that-switched-off-a-control",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Price differences on a set of invoices plotted as dots, with the tolerance line drawn at 2 percent and then where the auditor found it, at 20",
+    "question": "MCQ-ISC-00101",
+    "simulation": "TBS-ISC-00009",
+    "chapter": "Change Management",
+    "sources": [
+      "/isc/information-systems/change-management#configuration-parameters",
+      "/isc/information-systems/change-management#selecting-parameters-for-acquired-software"
+    ]
+  },
+  {
+    "number": "4.1",
+    "title": "A star with a sale in the middle: warehouses and schemas",
+    "folder": "4-1-star-schema-and-warehouses",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "One sales table with four tables joined round it as a star, one point then split to make a snowflake, beside the lake the raw data came from",
+    "question": "MCQ-ISC-00122",
+    "simulation": "TBS-ISC-00013",
+    "chapter": "Data Management",
+    "sources": [
+      "/isc/data-management#data-extraction-methods-and-techniques",
+      "/isc/data-management#etl-and-elt",
+      "/isc/data-management#data-storage-types",
+      "/isc/data-management#operational-databases-and-data-warehouses",
+      "/isc/data-management#database-schemas",
+      "/isc/data-management#the-grain-of-a-fact-table"
+    ]
+  },
+  {
+    "number": "4.2",
+    "title": "Keys, and the invoice with no customer",
+    "folder": "4-2-keys-and-the-orphan-invoice",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Bear's customer and invoice tables side by side, with a line from each invoice to its customer and one line that ends nowhere",
+    "question": "MCQ-ISC-00164",
+    "chapter": "Relational Databases",
+    "sources": [
+      "/isc/data-management/relational-databases#the-sample-database",
+      "/isc/data-management/relational-databases#tables-records-and-fields",
+      "/isc/data-management/relational-databases#keys",
+      "/isc/data-management/relational-databases#relationships-and-cardinality",
+      "/isc/data-management/relational-databases#data-integrity-rules"
+    ]
+  },
+  {
+    "number": "4.3",
+    "title": "One spreadsheet becomes three tables: normalization",
+    "folder": "4-3-normalization-three-tables",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One wide table with its repeated facts ringed, cut into smaller tables one normal form at a time",
+    "question": "MCQ-ISC-00204",
+    "chapter": "Normalization and Database Review",
+    "sources": [
+      "/isc/data-management/normalization-and-database-review#normalization",
+      "/isc/data-management/normalization-and-database-review#anomalies-why-normalize",
+      "/isc/data-management/normalization-and-database-review#first-normal-form",
+      "/isc/data-management/normalization-and-database-review#second-normal-form",
+      "/isc/data-management/normalization-and-database-review#third-normal-form"
+    ]
+  },
+  {
+    "number": "4.4",
+    "title": "What the dictionary says and what the rows say",
+    "folder": "4-4-data-dictionary-against-the-rows",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Polar's data dictionary above its rows, with a mark on each row that breaks a rule and the rule it breaks lit above it",
+    "question": "MCQ-ISC-00211",
+    "simulation": "TBS-ISC-00012",
+    "chapter": "Relational Databases",
+    "sources": [
+      "/isc/data-management/relational-databases#the-data-dictionary",
+      "/isc/data-management/normalization-and-database-review#examining-a-databases-structure",
+      "/isc/data-management/normalization-and-database-review#example-examining-polar-incs-purchasing-database"
+    ]
+  },
+  {
+    "number": "5.1",
+    "title": "Read a query in the order it runs",
+    "folder": "5-1-query-in-the-order-it-runs",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Query in a code block with a number beside each clause, and eight invoices that drop out and gather into groups as each number lights",
+    "question": "MCQ-ISC-00228",
+    "simulation": "TBS-ISC-00011",
+    "chapter": "SQL Queries",
+    "sources": [
+      "/isc/data-management/sql-queries#reading-a-select-query",
+      "/isc/data-management/sql-queries#the-order-a-query-runs-in",
+      "/isc/data-management/sql-queries#filtering-rows-with-where",
+      "/isc/data-management/sql-queries#summarizing-with-aggregate-functions",
+      "/isc/data-management/sql-queries#group-by-and-having"
+    ]
+  },
+  {
+    "number": "5.2",
+    "title": "Joins and the missing $4,000",
+    "folder": "5-2-joins-and-the-missing-4000",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two tables matched row by row, then a bridge from $110,000 of open invoices down to the $106,000 that the join returns",
+    "question": "MCQ-ISC-00248",
+    "simulation": "TBS-ISC-00074",
+    "chapter": "SQL Joins and Query Review",
+    "sources": [
+      "/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins",
+      "/isc/data-management/sql-joins-and-query-review#inner-joins",
+      "/isc/data-management/sql-joins-and-query-review#missing-join-conditions",
+      "/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records",
+      "/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins"
+    ]
+  },
+  {
+    "number": "5.3",
+    "title": "The query ran. Is the answer right?",
+    "folder": "5-3-is-the-query-right",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Three queries in code blocks with one line marked in each, beside the rows that the line lost: the credits, the blank limits, and the addresses typed two ways",
+    "question": "MCQ-ISC-00267",
+    "chapter": "SQL Joins and Query Review",
+    "sources": [
+      "/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness",
+      "/isc/data-management/sql-joins-and-query-review#string-functions",
+      "/isc/data-management/sql-queries#filtering-rows-with-where",
+      "/isc/data-management/sql-queries#missing-values-null"
+    ]
+  },
+  {
+    "number": "5.4",
+    "title": "Two sales systems, one customer list",
+    "folder": "5-4-two-sales-systems-one-list",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Two customer lists as overlapping circles with 40 shared customers, then a bar of $10,000,000 rebuilt from both and found $200,000 short",
+    "question": "MCQ-ISC-00133",
+    "simulation": "TBS-ISC-00014",
+    "chapter": "Data Management",
+    "sources": [
+      "/isc/data-management#data-integration",
+      "/isc/data-management#data-quality-dimensions"
+    ]
+  },
+  {
+    "number": "5.5",
+    "title": "Simulation: pick the query that answers the question",
+    "folder": "5-5-simulation-pick-the-query",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-ISC-00017",
+    "chapter": "SQL Joins and Query Review",
+    "sources": [
+      "/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins",
+      "/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness"
+    ]
+  },
+  {
+    "number": "6.1",
+    "title": "One invoice, drawn three ways",
+    "folder": "6-1-one-invoice-drawn-three-ways",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "The same invoice match drawn as a flowchart, a data flow diagram, and a BPMN diagram, with what each one leaves out marked",
+    "question": "MCQ-ISC-00295",
+    "chapter": "Business Process Models",
+    "sources": [
+      "/isc/data-management/business-process-models#the-running-case",
+      "/isc/data-management/business-process-models#three-ways-to-draw-a-process",
+      "/isc/data-management/business-process-models#which-notation-answers-which-question"
+    ]
+  },
+  {
+    "number": "6.2",
+    "title": "Find the step that holds up the rest",
+    "folder": "6-2-bottleneck-and-cycle-time",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Columns for what three steps can handle in an hour, the lowest one capping the flow, then a 2,400-minute bar with 12 minutes of work in it",
+    "question": "MCQ-ISC-00299",
+    "simulation": "TBS-ISC-00015",
+    "chapter": "Business Process Models",
+    "sources": [
+      "/isc/data-management/business-process-models#reading-a-model-for-improvements",
+      "/isc/data-management/business-process-models#value-added-analysis",
+      "/isc/data-management/business-process-models#cycle-time-and-capacity"
+    ]
+  },
+  {
+    "number": "6.3",
+    "title": "The process on paper and the process in the room",
+    "folder": "6-3-process-on-paper-and-in-the-room",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Polar's written steps and the steps seen on the floor in two strips, joined where they match and marked where they part",
+    "question": "MCQ-ISC-00308",
+    "simulation": "TBS-ISC-00061",
+    "chapter": "Reconciling and Improving Processes",
+    "sources": [
+      "/isc/data-management/reconciling-and-improving-processes#reconciling-the-observed-process-to-the-documented-process",
+      "/isc/data-management/reconciling-and-improving-processes#case-polar-inc-purchase-to-pay"
+    ]
+  },
+  {
+    "number": "6.4",
+    "title": "A robot, a setting, or somebody else?",
+    "folder": "6-4-robot-setting-or-outsource",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three columns of cost and saving, one for each option, that net to a three-year figure, with the control each one changes named under it",
+    "question": "MCQ-ISC-00048",
+    "simulation": "TBS-ISC-00062",
+    "chapter": "Reconciling and Improving Processes",
+    "sources": [
+      "/isc/data-management/reconciling-and-improving-processes#choosing-improvements",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais"
+    ]
+  },
+  {
+    "number": "7.1",
+    "title": "Who HIPAA covers, and what it lets out",
+    "folder": "7-1-who-hipaa-covers",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Map of a clinic with a patient's record leaving for seven places, each line ruled free, limited, or barred until the patient signs",
+    "question": "MCQ-ISC-00344",
+    "simulation": "TBS-ISC-00021",
+    "chapter": "HIPAA, GDPR, and PCI DSS",
+    "sources": [
+      "/isc/regulations-standards-and-frameworks#hipaa"
+    ]
+  },
+  {
+    "number": "7.2",
+    "title": "GDPR on a sign-up form",
+    "folder": "7-2-gdpr-on-a-sign-up-form",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Map that rules three companies in or out by where their customers are, then a sign-up form marked with the principle each field breaks",
+    "question": "MCQ-ISC-00352",
+    "chapter": "HIPAA, GDPR, and PCI DSS",
+    "sources": [
+      "/isc/regulations-standards-and-frameworks#gdpr"
+    ]
+  },
+  {
+    "number": "7.3",
+    "title": "Follow the card: PCI DSS",
+    "folder": "7-3-pci-dss-follow-the-card",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Path of one card number through a store's network, the six goals placed along it, and a line drawn round everything in scope",
+    "question": "MCQ-ISC-00364",
+    "chapter": "HIPAA, GDPR, and PCI DSS",
+    "sources": [
+      "/isc/regulations-standards-and-frameworks#pci-dss"
+    ]
+  },
+  {
+    "number": "7.4",
+    "title": "Where you are and where you want to be: the NIST CSF",
+    "folder": "7-4-nist-csf-profiles",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Six functions in columns, each with today's level and the target, and the gaps shaded, then two overlapping circles for security and privacy risk",
+    "question": "MCQ-ISC-00384",
+    "chapter": "NIST, CIS, and COBIT Frameworks",
+    "sources": [
+      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-cybersecurity-framework-csf",
+      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework"
+    ]
+  },
+  {
+    "number": "7.5",
+    "title": "From a goal to a control: SP 800-53 and the CIS Controls",
+    "folder": "7-5-sp-800-53-and-cis-controls",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "One control with its blanks filled in by two companies, then a grid of the 18 CIS Controls that lights up in groups",
+    "question": "MCQ-ISC-00401",
+    "chapter": "NIST, CIS, and COBIT Frameworks",
+    "sources": [
+      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53",
+      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81"
+    ]
+  },
+  {
+    "number": "7.6",
+    "title": "COBIT 2019: the board at the top of the page",
+    "folder": "7-6-cobit-2019-goals-cascade",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Goals cascading down four levels, from what the shareholders need to one job in the IT department, then the frameworks placed level by level",
+    "question": "MCQ-ISC-00414",
+    "chapter": "NIST, CIS, and COBIT Frameworks",
+    "sources": [
+      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019",
+      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together"
+    ]
+  },
+  {
+    "number": "8.1",
+    "title": "The email from the chief financial officer",
+    "folder": "8-1-email-from-the-cfo",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Email marked up with the signs that it is false, then the same request made by phone and on a video call",
+    "question": "MCQ-ISC-00459",
+    "chapter": "Threats and Attacks",
+    "sources": [
+      "/isc/security/threats-and-attacks#types-of-attacks"
+    ]
+  },
+  {
+    "number": "8.2",
+    "title": "One office, four kinds of malware",
+    "folder": "8-2-four-kinds-of-malware",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "The same six computers drawn four times, with each kind of malware arriving and spreading in its own way",
+    "question": "MCQ-ISC-00432",
+    "chapter": "Threats and Attacks",
+    "sources": [
+      "/isc/security/threats-and-attacks#types-of-attacks"
+    ]
+  },
+  {
+    "number": "8.3",
+    "title": "What the program took on trust: attack techniques",
+    "folder": "8-3-attack-techniques-and-trust",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Four small drawings of one online shop, each with the thing it trusted marked: the text, the length, the order of two steps, and the date of a message",
+    "question": "MCQ-ISC-00443",
+    "chapter": "Threats and Attacks",
+    "sources": [
+      "/isc/security/threats-and-attacks#types-of-attacks",
+      "/isc/security/threats-and-attacks#cyber-attack-techniques"
+    ]
+  },
+  {
+    "number": "8.4",
+    "title": "The stages of an attack: Target, 2013",
+    "folder": "8-4-stages-of-an-attack-target",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Strip of six stages filled in from a public report, with a mark at each stage where a control or a warning could have ended it",
+    "question": "MCQ-ISC-00445",
+    "simulation": "TBS-ISC-00023",
+    "chapter": "Threats and Attacks",
+    "sources": [
+      "/isc/security/threats-and-attacks#stages-of-a-cyber-attack"
+    ]
+  },
+  {
+    "number": "8.5",
+    "title": "Who attacks Grizzly, and through which door?",
+    "folder": "8-5-threat-agents-and-doors",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Map of Grizzly's network with a door for vendors, customers, the cloud, phones, and connected devices, and a different attacker placed at each",
+    "question": "MCQ-ISC-00427",
+    "simulation": "TBS-ISC-00024",
+    "chapter": "Threats and Attacks",
+    "sources": [
+      "/isc/security/threats-and-attacks#types-of-threat-agents",
+      "/isc/security/threats-and-attacks#cloud-iot-and-mobile-risks",
+      "/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape",
+      "/isc/security/threats-and-attacks#determining-the-threats-to-an-organization"
+    ]
+  },
+  {
+    "number": "9.1",
+    "title": "One request meets the firewall",
+    "folder": "9-1-request-meets-the-firewall",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Path of three requests down a list of rules in a code block, each stopped or passed at one line, then the line where a second firewall reads the content",
+    "question": "MCQ-ISC-00473",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#protecting-networks-and-remote-access"
+    ]
+  },
+  {
+    "number": "9.2",
+    "title": "How far does one infected laptop get?",
+    "folder": "9-2-flat-or-segmented-network",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "The same office network drawn flat and then in segments, with the reach of one infected laptop shaded in each",
+    "question": "MCQ-ISC-00496",
+    "simulation": "TBS-ISC-00076",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#protecting-networks-and-remote-access",
+      "/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know"
+    ]
+  },
+  {
+    "number": "9.3",
+    "title": "Simulation: review a firewall's rules",
+    "folder": "9-3-simulation-firewall-rules",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-ISC-00055",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#protecting-networks-and-remote-access"
+    ]
+  },
+  {
+    "number": "9.4",
+    "title": "Equifax, 2017: one missed patch, and every layer behind it",
+    "folder": "9-4-equifax-one-missed-patch",
+    "type": "lesson",
+    "minutes": 11,
+    "visual": "Row of layers between the attacker and the data, with a hole opened in each from the public report until a line runs all the way through",
+    "question": "MCQ-ISC-00477",
+    "simulation": "TBS-ISC-00028",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#vulnerability-management",
+      "/isc/security/mitigation#layered-security-and-defense-in-depth",
+      "/isc/information-systems/change-management#patch-management"
+    ]
+  },
+  {
+    "number": "9.5",
+    "title": "Prevent, detect, correct: one ransomware night",
+    "folder": "9-5-prevent-detect-correct",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline of one night at Bear with each control placed before, during, or after, and a log with one odd line in a code block",
+    "question": "MCQ-ISC-00486",
+    "simulation": "TBS-ISC-00025",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#preventive-detective-and-corrective-controls"
+    ]
+  },
+  {
+    "number": "9.6",
+    "title": "Passwords fail: factors, codes, and keys",
+    "folder": "9-6-passwords-factors-and-keys",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Grid of accounts against guesses, filled along a row and then down a column so that no account locks, then three kinds of proof added one at a time",
+    "question": "MCQ-ISC-00489",
+    "simulation": "TBS-ISC-00066",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#identification-and-authentication",
+      "/isc/security/threats-and-attacks#types-of-attacks"
+    ]
+  },
+  {
+    "number": "9.7",
+    "title": "Who decides who gets in? DAC, RBAC, and MAC",
+    "folder": "9-7-dac-rbac-mac",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Grid of five people against five files, filled in three times by three different deciders",
+    "question": "MCQ-ISC-00505",
+    "simulation": "TBS-ISC-00027",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know",
+      "/isc/security/mitigation#authorization-models"
+    ]
+  },
+  {
+    "number": "9.8",
+    "title": "Your phone, our data: the acceptable use policy",
+    "folder": "9-8-acceptable-use-and-your-phone",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "One-page policy marked up where it says nothing about personal phones, with the missing sentence written in at each mark",
+    "question": "MCQ-ISC-00501",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/isc/security/mitigation#technology-acceptable-use-policies"
+    ]
+  },
+  {
+    "number": "9.9",
+    "title": "Is 95 percent of the staff trained?",
+    "folder": "9-9-awareness-training-95-percent",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "The training system's list and the HR roster side by side, then two bars, 285 of 300 and 285 of 330, with the 30 missing people shaded",
+    "question": "MCQ-ISC-00507",
+    "simulation": "TBS-ISC-00031",
+    "chapter": "Security Testing",
+    "sources": [
+      "/isc/security/security-testing#security-awareness-training-programs",
+      "/isc/security/security-testing#walkthroughs-of-it-security-procedures"
+    ]
+  },
+  {
+    "number": "9.10",
+    "title": "Write one finding, in five parts",
+    "folder": "9-10-write-one-finding",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Report page that fills in one part at a time, then the finding placed on a grid of likelihood against impact beside a second one",
+    "question": "MCQ-ISC-01074",
+    "simulation": "TBS-ISC-00030",
+    "chapter": "Security Testing",
+    "sources": [
+      "/isc/security/security-testing#security-assessment-reports"
+    ]
+  },
+  {
+    "number": "10.1",
+    "title": "Two keys: seal it or sign it",
+    "folder": "10-1-two-keys-seal-or-sign",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Two people and two pairs of keys, with one message locked by one key and opened by the other, drawn once to keep it secret and once to prove who sent it",
+    "question": "MCQ-ISC-00537",
+    "simulation": "TBS-ISC-00058",
+    "chapter": "Confidentiality and Privacy",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#encryption-fundamentals"
+    ]
+  },
+  {
+    "number": "10.2",
+    "title": "One card number, five disguises",
+    "folder": "10-2-one-card-number-five-disguises",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Table with one card number written five ways, and a column for who can turn it back filled in line by line",
+    "question": "MCQ-ISC-00539",
+    "simulation": "TBS-ISC-00033",
+    "chapter": "Confidentiality and Privacy",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#encryption-fundamentals",
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications"
+    ]
+  },
+  {
+    "number": "10.3",
+    "title": "What a data loss tool can and cannot see",
+    "folder": "10-3-what-dlp-can-see",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Office plan with five ways out and one customer file trying each, stopped at some and gone through others",
+    "question": "MCQ-ISC-00549",
+    "simulation": "TBS-ISC-00035",
+    "chapter": "Confidentiality and Privacy",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp"
+    ]
+  },
+  {
+    "number": "10.4",
+    "title": "One customer record, from sign-up to shredder",
+    "folder": "10-4-record-from-sign-up-to-shredder",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Timeline of one customer's record from collection to destruction, with a hold that stretches one stretch of it and a disk that leaves the building",
+    "question": "MCQ-ISC-00882",
+    "simulation": "TBS-ISC-00034",
+    "chapter": "Confidentiality and Privacy",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data",
+      "/isc/data-management#the-data-life-cycle"
+    ]
+  },
+  {
+    "number": "10.5",
+    "title": "Delete my data: one request, three weeks",
+    "folder": "10-5-delete-my-data",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Calendar of one request from March 3 to March 24, each day checked against the written procedure, beside two circles for private and confidential",
+    "question": "MCQ-ISC-01096",
+    "simulation": "TBS-ISC-00077",
+    "chapter": "Confidentiality and Privacy",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-and-privacy-compared",
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walkthroughs-of-confidentiality-and-privacy-procedures",
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data"
+    ]
+  },
+  {
+    "number": "10.6",
+    "title": "What a breach costs, and who pays",
+    "folder": "10-6-what-a-breach-costs",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Bar for the expected loss a year that a control cuts from $200,000 to $80,000, then the cost of one breach split between Polar and its insurer",
+    "question": "MCQ-ISC-01102",
+    "simulation": "TBS-ISC-00040",
+    "chapter": "Confidentiality and Privacy",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach",
+      "/isc/security/mitigation#coso-frameworks-for-cyber-risk",
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance"
+    ]
+  },
+  {
+    "number": "10.7",
+    "title": "One breach, three clocks",
+    "folder": "10-7-one-breach-three-clocks",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three timelines that start at the same Monday morning and run to three different deadlines",
+    "question": "MCQ-ISC-00584",
+    "simulation": "TBS-ISC-00037",
+    "chapter": "HIPAA, GDPR, and PCI DSS",
+    "sources": [
+      "/isc/regulations-standards-and-frameworks#one-organization-under-all-three",
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track"
+    ]
+  },
+  {
+    "number": "10.8",
+    "title": "The night the plan was tested",
+    "folder": "10-8-night-the-plan-was-tested",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Funnel from 10,000 events to one incident, then the plan's hours above the real hours on one timeline, with each miss marked",
+    "question": "MCQ-ISC-00579",
+    "simulation": "TBS-ISC-00038",
+    "chapter": "Incident Response",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents",
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan",
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response",
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan"
+    ]
+  },
+  {
+    "number": "10.9",
+    "title": "Simulation: did they follow their own response plan?",
+    "folder": "10-9-simulation-response-plan",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-ISC-00039",
+    "chapter": "Incident Response",
+    "sources": [
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan",
+      "/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan"
+    ]
+  },
+  {
+    "number": "11.1",
+    "title": "Four readers, four reports",
+    "folder": "11-1-four-readers-four-soc-reports",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Decision tree that starts from who is asking and what they need to know, with four people sent down it to four different reports",
+    "question": "MCQ-ISC-00608",
+    "simulation": "TBS-ISC-00042",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#the-parties",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions"
+    ]
+  },
+  {
+    "number": "11.2",
+    "title": "The trust services criteria, drawn as a tree",
+    "folder": "11-2-trust-services-criteria-tree",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Trunk of nine common criteria with four branches, and three of Polar's promises to customers hung where they belong",
+    "question": "MCQ-ISC-00613",
+    "simulation": "TBS-ISC-00041",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#the-trust-services-criteria",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#service-commitments-and-system-requirements"
+    ]
+  },
+  {
+    "number": "11.3",
+    "title": "Vendor or subservice organization?",
+    "folder": "11-3-vendor-or-subservice-organization",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Chain of Bear, its data center, and its cleaning company, with the line round the report drawn twice, once with the data center inside",
+    "question": "MCQ-ISC-00627",
+    "simulation": "TBS-ISC-00043",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods",
+      "/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods"
+    ]
+  },
+  {
+    "number": "11.4",
+    "title": "The controls that are left for you",
+    "folder": "11-4-controls-left-for-the-customer",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One control objective as a wall built from three sets of blocks, the provider's, its host's, and the customer's, that falls short when one is left out",
+    "question": "MCQ-ISC-01137",
+    "simulation": "TBS-ISC-00044",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs",
+      "/isc/information-systems/it-infrastructure#the-shared-responsibility-model",
+      "/isc/soc-engagements/reporting-on-soc-engagements#the-effect-of-cuecs-on-the-report"
+    ]
+  },
+  {
+    "number": "11.5",
+    "title": "Can this firm take the job?",
+    "folder": "11-5-can-this-firm-take-the-soc-job",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Service auditor, client, vendor, and customers as four points, with a line drawn wherever the auditor must be independent and a past project that cuts one",
+    "question": "MCQ-ISC-01127",
+    "simulation": "TBS-ISC-00050",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#independence",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#materiality",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment"
+    ]
+  },
+  {
+    "number": "11.6",
+    "title": "After the period ends",
+    "folder": "11-6-after-the-soc-period-ends",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline from the last day of the period to the report and beyond, with four discoveries placed on it and a different duty in each stretch",
+    "question": "MCQ-ISC-01143",
+    "simulation": "TBS-ISC-00060",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts"
+    ]
+  },
+  {
+    "number": "11.7",
+    "title": "Inside the line, or outside it?",
+    "folder": "11-7-system-boundaries",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Drawing of Bear's payroll system with a boundary round it and ten items placed inside or outside in turn",
+    "question": "MCQ-ISC-00691",
+    "simulation": "TBS-ISC-00069",
+    "chapter": "The System Description",
+    "sources": [
+      "/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it",
+      "/isc/soc-engagements/the-system-description#common-sections-of-a-description",
+      "/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries"
+    ]
+  },
+  {
+    "number": "11.8",
+    "title": "Polar's draft description, marked up",
+    "folder": "11-8-draft-description-marked-up",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Draft description marked up line by line against what the engagement team found, with the criterion each line breaks in the margin",
+    "question": "MCQ-ISC-00671",
+    "simulation": "TBS-ISC-00049",
+    "chapter": "Evaluating the System Description",
+    "sources": [
+      "/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria",
+      "/isc/soc-engagements/evaluating-the-system-description#case-polar-incs-draft-soc-2-description",
+      "/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one"
+    ]
+  },
+  {
+    "number": "11.9",
+    "title": "Where does a complaint go?",
+    "folder": "11-9-where-a-complaint-goes",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Path of three reports, from a customer, a clerk, and a worried employee, to the person who acts, with the one that goes round the boss",
+    "question": "MCQ-ISC-01138",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints",
+      "/isc/soc-engagements/the-system-description#managements-process-for-preparing-the-description",
+      "/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one"
+    ]
+  },
+  {
+    "number": "12.1",
+    "title": "Bad design, or a bad day?",
+    "folder": "12-1-bad-design-or-bad-day",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Decision tree from one failed test to its cause, with four findings from Polar sent down it",
+    "question": "MCQ-ISC-00527",
+    "chapter": "Evaluating SOC 2® Controls",
+    "sources": [
+      "/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation",
+      "/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations",
+      "/isc/security/security-testing#evaluating-security-controls-in-a-soc-2-engagement"
+    ]
+  },
+  {
+    "number": "12.2",
+    "title": "One failure in 25: what now?",
+    "folder": "12-2-one-failure-in-25",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Grid of 25 boxes with one marked, a second grid of 40, and a table of sample sizes with the failures each one can bear",
+    "question": "MCQ-ISC-00745",
+    "simulation": "TBS-ISC-00046",
+    "chapter": "Evaluating SOC 2® Controls",
+    "sources": [
+      "/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations",
+      "/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes",
+      "/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness"
+    ]
+  },
+  {
+    "number": "12.3",
+    "title": "The bank file nobody counted, and the restore nobody ran",
+    "folder": "12-3-bank-file-and-restore-test",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Row of numbered bank files with gaps in it, then a year in quarters with one restore test missing, each carried to a conclusion",
+    "question": "MCQ-ISC-00083",
+    "simulation": "TBS-ISC-00006",
+    "chapter": "SOC 2® Control Cases",
+    "sources": [
+      "/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity",
+      "/isc/soc-engagements/soc-2-control-cases#case-2-availability",
+      "/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement",
+      "/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement"
+    ]
+  },
+  {
+    "number": "12.4",
+    "title": "Twenty-five leavers and one bad month",
+    "folder": "12-4-twenty-five-leavers",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Twenty-five leavers as dots on a calendar, plotted by how long their access stayed open, until the late ones turn out to sit together",
+    "question": "MCQ-ISC-01184",
+    "simulation": "TBS-ISC-00068",
+    "chapter": "SOC 2® Control Cases",
+    "sources": [
+      "/isc/soc-engagements/soc-2-control-cases#case-3-security",
+      "/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations"
+    ]
+  },
+  {
+    "number": "12.5",
+    "title": "Deleted on the screen, alive on the backup",
+    "folder": "12-5-deleted-but-on-the-backup",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Bars for how long each customer's data stayed, against a line at the promised day, with two bars that have a reason to run past it",
+    "question": "MCQ-ISC-00779",
+    "simulation": "TBS-ISC-00036",
+    "chapter": "SOC 2® Control Cases",
+    "sources": [
+      "/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy",
+      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#soc-2-confidentiality-and-privacy-criteria"
+    ]
+  },
+  {
+    "number": "12.6",
+    "title": "Write the result, not the excuse",
+    "folder": "12-6-write-the-test-result",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Row of a test results table written badly and then rewritten, one column at a time",
+    "question": "MCQ-ISC-00794",
+    "simulation": "TBS-ISC-00080",
+    "chapter": "Reporting on SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/reporting-on-soc-engagements#preparing-test-results-for-a-soc-2-report"
+    ]
+  },
+  {
+    "number": "12.7",
+    "title": "Which opinion on a SOC 2 report?",
+    "folder": "12-7-which-soc-2-opinion",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three yes-or-no gates, for the description, the design, and the operation, with five cases sent through them to an opinion",
+    "question": "MCQ-ISC-00813",
+    "simulation": "TBS-ISC-00047",
+    "chapter": "Reporting on SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications",
+      "/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified"
+    ]
+  },
+  {
+    "number": "12.8",
+    "title": "Read the whole report: SOC 1 beside SOC 2",
+    "folder": "12-8-soc-1-beside-soc-2",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Two reports opened side by side, section by section, with the lines that a reader must check marked on the auditor's page",
+    "question": "MCQ-ISC-00798",
+    "simulation": "TBS-ISC-00079",
+    "chapter": "Reporting on SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/reporting-on-soc-engagements#form-and-content-of-soc-1-and-soc-2-reports",
+      "/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared"
+    ]
+  },
+  {
+    "number": "12.9",
+    "title": "Simulation: fix a draft SOC 2 report",
+    "folder": "12-9-simulation-draft-soc-2-report",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-ISC-00048",
+    "chapter": "Reporting on SOC Engagements",
+    "sources": [
+      "/isc/soc-engagements/reporting-on-soc-engagements#form-and-content-of-soc-1-and-soc-2-reports",
+      "/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications"
+    ]
+  }
+]

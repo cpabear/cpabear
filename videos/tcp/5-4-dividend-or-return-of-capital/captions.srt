@@ -1,0 +1,617 @@
+1
+00:00:00,600 --> 00:00:04,582
+Morgan owns all of the stock
+of Grizzly Inc. On June 30,
+
+2
+00:00:04,582 --> 00:00:08,878
+Grizzly sends her a check for $100,000.
+
+3
+00:00:08,878 --> 00:00:11,918
+And on the memo line, it says "dividend."
+
+4
+00:00:11,918 --> 00:00:15,358
+So she figures that she
+owes tax on all of it.
+
+5
+00:00:15,358 --> 00:00:16,518
+She doesn't.
+
+6
+00:00:16,518 --> 00:00:19,798
+The tax law doesn't care
+what the memo line says.
+
+7
+00:00:19,798 --> 00:00:23,262
+It cuts that check into
+as many as three pieces,
+
+8
+00:00:23,262 --> 00:00:25,958
+and each one is taxed in its own way.
+
+9
+00:00:25,958 --> 00:00:28,478
+In this video, we'll do the cutting.
+
+10
+00:00:28,478 --> 00:00:31,727
+Then we'll look at the two
+things that make it hard:
+
+11
+00:00:31,727 --> 00:00:35,989
+more than one check in a year,
+and a balance that's below zero.
+
+12
+00:00:36,689 --> 00:00:39,701
+Think of the money as
+filling three layers,
+
+13
+00:00:39,701 --> 00:00:43,615
+and you can't start one until
+the one before it is full.
+
+14
+00:00:43,615 --> 00:00:46,855
+The first is Grizzly's
+earnings and profits.
+
+15
+00:00:46,855 --> 00:00:49,695
+You'll see it written as E&P.
+
+16
+00:00:49,695 --> 00:00:53,681
+It's a rough measure of what the
+company can really afford to pay its
+
+17
+00:00:53,681 --> 00:00:56,655
+owners, and we worked one
+out in the last video.
+
+18
+00:00:56,655 --> 00:00:59,055
+Here, it's $60,000.
+
+19
+00:00:59,055 --> 00:01:03,455
+So the first $60,000 of
+the check is a dividend.
+
+20
+00:01:03,455 --> 00:01:05,882
+The second layer belongs to Morgan.
+
+21
+00:01:05,882 --> 00:01:10,095
+It's her basis in the
+stock, and that's $30,000.
+
+22
+00:01:10,095 --> 00:01:14,735
+So the next $30,000 is just her
+own money coming back to her.
+
+23
+00:01:14,735 --> 00:01:17,055
+It's called a return of capital.
+
+24
+00:01:17,055 --> 00:01:19,695
+And the third layer is whatever's left.
+
+25
+00:01:19,695 --> 00:01:23,257
+That's $10,000, and it's a capital gain.
+
+26
+00:01:23,957 --> 00:01:26,319
+What does that do to her tax?
+
+27
+00:01:26,319 --> 00:01:31,479
+Say that her rate is 15% for dividends,
+and for long-term gains, too.
+
+28
+00:01:31,479 --> 00:01:34,439
+The dividend costs her $9,000.
+
+29
+00:01:34,439 --> 00:01:37,039
+The return of capital costs nothing.
+
+30
+00:01:37,039 --> 00:01:40,239
+And the gain costs $1,500.
+
+31
+00:01:40,239 --> 00:01:43,519
+She's had the stock for
+years, so it's long-term.
+
+32
+00:01:43,519 --> 00:01:46,399
+That's $10,500.
+
+33
+00:01:46,399 --> 00:01:51,199
+If the whole check had been a
+dividend, she'd owe $15,000.
+
+34
+00:01:51,199 --> 00:01:54,719
+But don't think of that $30,000 as free.
+
+35
+00:01:54,719 --> 00:01:58,999
+It came out of her basis,
+and her basis is now zero.
+
+36
+00:01:58,999 --> 00:02:04,482
+So when she sells the stock someday,
+her gain will be $30,000 bigger.
+
+37
+00:02:05,182 --> 00:02:07,502
+Now open up that first layer.
+
+38
+00:02:07,502 --> 00:02:10,062
+There are really two balances in there.
+
+39
+00:02:10,062 --> 00:02:15,822
+Current E&P is what Grizzly earned
+this year, and that's $40,000.
+
+40
+00:02:15,822 --> 00:02:21,982
+Accumulated E&P is what's left from
+the years before, and that's $20,000.
+
+41
+00:02:22,142 --> 00:02:25,822
+You use up current first,
+and then accumulated.
+
+42
+00:02:25,822 --> 00:02:28,462
+With one check, that
+doesn't change a thing.
+
+43
+00:02:28,462 --> 00:02:30,062
+You just add them up.
+
+44
+00:02:30,062 --> 00:02:33,062
+But a lot of companies pay
+more than once a year,
+
+45
+00:02:33,062 --> 00:02:36,062
+and then each balance
+goes by its own rule.
+
+46
+00:02:36,222 --> 00:02:38,542
+Current E&P is shared.
+
+47
+00:02:38,542 --> 00:02:42,702
+Every check in the year gets a piece
+of it, in proportion to its size.
+
+48
+00:02:42,702 --> 00:02:45,502
+Accumulated E&P isn't shared.
+
+49
+00:02:45,502 --> 00:02:49,791
+It goes by date, and the earliest
+check takes as much as it can.
+
+50
+00:02:50,491 --> 00:02:53,291
+So let's split Morgan's check in two.
+
+51
+00:02:53,451 --> 00:03:00,411
+Grizzly pays $40,000 on March
+31, and $60,000 on September 30.
+
+52
+00:03:00,411 --> 00:03:03,851
+Start with current E&P, and go by size.
+
+53
+00:03:03,851 --> 00:03:10,411
+The March check is 40% of the total,
+so it gets 40% of the $40,000.
+
+54
+00:03:10,411 --> 00:03:13,211
+That's $16,000.
+
+55
+00:03:13,211 --> 00:03:18,691
+September is the other
+60%, so it gets $24,000.
+
+56
+00:03:18,811 --> 00:03:21,771
+Then accumulated, by date.
+
+57
+00:03:21,771 --> 00:03:27,611
+March is first, and it still has
+$24,000 with no E&P behind it.
+
+58
+00:03:27,611 --> 00:03:30,971
+So it takes the whole $20,000.
+
+59
+00:03:31,131 --> 00:03:32,971
+September gets none.
+
+60
+00:03:32,971 --> 00:03:37,051
+Whatever isn't a dividend
+goes to basis, in date order.
+
+61
+00:03:37,051 --> 00:03:41,691
+$4,000 in March, and $26,000 in September.
+
+62
+00:03:41,691 --> 00:03:44,811
+And the last $10,000 is gain.
+
+63
+00:03:44,811 --> 00:03:47,931
+Add it all up, and it's
+the same as before.
+
+64
+00:03:47,931 --> 00:03:49,771
+So why bother?
+
+65
+00:03:49,771 --> 00:03:52,091
+Because the owner can change.
+
+66
+00:03:52,091 --> 00:03:54,480
+Say that Morgan gets the March check,
+
+67
+00:03:54,480 --> 00:03:58,491
+and then on July 1 she sells
+all of her stock to Alex.
+
+68
+00:03:58,491 --> 00:04:00,811
+The September check is his.
+
+69
+00:04:00,811 --> 00:04:05,962
+They each have their share of current
+E&P, but Morgan's check came first,
+
+70
+00:04:05,962 --> 00:04:08,571
+so she has all of the accumulated.
+
+71
+00:04:08,571 --> 00:04:13,845
+Her dividend is $36,000,
+and his is $24,000.
+
+72
+00:04:14,545 --> 00:04:16,700
+Now let's change the balances.
+
+73
+00:04:16,700 --> 00:04:20,140
+Say that Grizzly lost money for years.
+
+74
+00:04:20,140 --> 00:04:26,860
+It starts 2026 with a deficit
+of $100,000 in accumulated E&P.
+
+75
+00:04:26,860 --> 00:04:30,860
+Then it has a good year,
+and it earns $40,000.
+
+76
+00:04:30,860 --> 00:04:35,260
+It sends Morgan one check, for $100,000.
+
+77
+00:04:35,260 --> 00:04:37,263
+How much of it is a dividend?
+
+78
+00:04:38,363 --> 00:04:40,683
+Most people want to add those up.
+
+79
+00:04:40,683 --> 00:04:43,355
+The company's still $60,000 in the hole,
+
+80
+00:04:43,355 --> 00:04:46,363
+so there can't be any profit to pay out.
+
+81
+00:04:46,523 --> 00:04:50,083
+But when this year is
+positive, you use this year,
+
+82
+00:04:50,083 --> 00:04:52,323
+and you ignore the old deficit.
+
+83
+00:04:52,323 --> 00:04:55,163
+So $40,000 is a dividend.
+
+84
+00:04:55,163 --> 00:05:01,598
+After that it's basis, for $30,000,
+and the other $30,000 is gain.
+
+85
+00:05:02,298 --> 00:05:03,466
+And now flip it.
+
+86
+00:05:03,466 --> 00:05:09,034
+Grizzly comes into 2026 with
+$50,000 of accumulated E&P,
+
+87
+00:05:09,034 --> 00:05:12,506
+but this year it's losing money.
+
+88
+00:05:12,666 --> 00:05:17,666
+The loss for the year is
+$40,000, and it comes in evenly.
+
+89
+00:05:17,666 --> 00:05:23,946
+So the balance slides from $50,000
+in January to $10,000 in December.
+
+90
+00:05:23,946 --> 00:05:27,266
+The check goes out on March 31.
+
+91
+00:05:27,266 --> 00:05:30,146
+This time, you do put the two together.
+
+92
+00:05:30,146 --> 00:05:31,106
+But when?
+
+93
+00:05:31,106 --> 00:05:33,106
+On the day of the check.
+
+94
+00:05:33,106 --> 00:05:36,426
+By March 31, a quarter
+of the year is over,
+
+95
+00:05:36,426 --> 00:05:38,906
+so you count a quarter of the loss.
+
+96
+00:05:38,906 --> 00:05:40,826
+That's $10,000.
+
+97
+00:05:40,826 --> 00:05:43,862
+$50,000 less $10,000 is $40,000,
+
+98
+00:05:43,862 --> 00:05:48,226
+and up to that much of
+the check is a dividend.
+
+99
+00:05:48,226 --> 00:05:52,377
+If you take off the whole
+year's loss, you get $10,000,
+
+100
+00:05:52,377 --> 00:05:53,866
+and that's too low.
+
+101
+00:05:53,866 --> 00:05:56,026
+Most of that loss hasn't happened yet.
+
+102
+00:05:56,026 --> 00:05:59,222
+And if you know what Grizzly
+really lost by March 31,
+
+103
+00:05:59,222 --> 00:06:01,398
+use that instead of a quarter.
+
+104
+00:06:02,098 --> 00:06:06,098
+So before you cut up a check,
+look at the two balances.
+
+105
+00:06:06,098 --> 00:06:10,418
+If they're both positive, you use
+both, and current goes first.
+
+106
+00:06:10,418 --> 00:06:13,893
+If only this year is
+positive, you use this year,
+
+107
+00:06:13,893 --> 00:06:16,178
+and forget about the old deficit.
+
+108
+00:06:16,178 --> 00:06:19,432
+If this year is the one that's
+negative, you net them,
+
+109
+00:06:19,432 --> 00:06:21,378
+as of the date of the check.
+
+110
+00:06:21,378 --> 00:06:24,898
+And if they're both negative,
+nothing is a dividend.
+
+111
+00:06:24,898 --> 00:06:28,818
+Whatever's left goes to the
+owner's basis, until that's gone.
+
+112
+00:06:28,818 --> 00:06:30,733
+And the rest is gain.
+
+113
+00:06:31,433 --> 00:06:33,490
+Here's one from the practice set.
+
+114
+00:06:33,490 --> 00:06:37,490
+This time it's Bear Co.,
+and the owner is Dana.
+
+115
+00:06:37,810 --> 00:06:41,730
+Look at the sign on each
+balance, and look at the date.
+
+116
+00:06:41,890 --> 00:06:44,443
+Stop the video here, and work it out.
+
+117
+00:06:53,143 --> 00:06:57,436
+Current is negative, and
+accumulated is positive.
+
+118
+00:06:57,436 --> 00:07:00,156
+So you net them on the date of the check.
+
+119
+00:07:00,316 --> 00:07:03,996
+Bear came into the year with $100,000.
+
+120
+00:07:03,996 --> 00:07:10,196
+The loss for the year is $80,000, and
+by June 30, half of it has happened.
+
+121
+00:07:10,196 --> 00:07:12,356
+That's $40,000.
+
+122
+00:07:12,356 --> 00:07:15,196
+So there's $60,000 left.
+
+123
+00:07:15,196 --> 00:07:20,796
+The check is for $90,000, and
+$60,000 of it is a dividend.
+
+124
+00:07:20,796 --> 00:07:24,467
+The other $30,000 is a return of capital,
+
+125
+00:07:24,467 --> 00:07:29,356
+and it takes Dana's basis
+from $50,000 down to $20,000.
+
+126
+00:07:29,356 --> 00:07:31,196
+There's no gain.
+
+127
+00:07:31,196 --> 00:07:33,116
+Now the wrong answers.
+
+128
+00:07:33,116 --> 00:07:37,663
+Zero says that a loss this year rules
+out a dividend, and it doesn't,
+
+129
+00:07:37,663 --> 00:07:40,956
+because there's plenty
+left from earlier years.
+
+130
+00:07:40,956 --> 00:07:44,716
+$20,000 takes off the whole year's loss.
+
+131
+00:07:44,716 --> 00:07:50,085
+And $90,000 ignores the loss, and
+calls the whole check a dividend.
+
+132
+00:07:50,785 --> 00:07:55,825
+So when a check says "dividend" on
+the memo line, ask what's behind it.
+
+133
+00:07:55,825 --> 00:08:00,553
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+134
+00:08:00,553 --> 00:08:05,105
+and a simulation that sorts out
+a whole year of distributions.
+
+135
+00:08:05,105 --> 00:08:07,815
+In the next video, Grizzly hands Morgan a
+
+136
+00:08:07,815 --> 00:08:10,145
+piece of land instead of a check.
+
+137
+00:08:10,145 --> 00:08:14,065
+And we'll find some dividends
+that nobody ever declared.
+
+138
+00:08:14,065 --> 00:08:15,115
+See you there.

@@ -1,0 +1,618 @@
+1
+00:00:00,600 --> 00:00:02,932
+In the second quarter of 2025,
+
+2
+00:00:02,932 --> 00:00:07,000
+Southwest Airlines ended the
+last of its fuel hedges.
+
+3
+00:00:07,000 --> 00:00:09,187
+The contracts are closed.
+
+4
+00:00:09,187 --> 00:00:11,100
+But at the end of June,
+
+5
+00:00:11,100 --> 00:00:16,680
+about $209 million from those
+contracts was still sitting in equity.
+
+6
+00:00:16,680 --> 00:00:20,316
+Southwest said that it would
+add to fuel expense later,
+
+7
+00:00:20,316 --> 00:00:25,160
+as the fuel that it had planned for
+gets bought, all the way through 2027.
+
+8
+00:00:25,160 --> 00:00:28,379
+So how can a contract
+that's gone raise the
+
+9
+00:00:28,379 --> 00:00:30,760
+cost of fuel two years from now?
+
+10
+00:00:30,760 --> 00:00:34,888
+In this video, we'll follow a
+loan and a swap for two years,
+
+11
+00:00:34,888 --> 00:00:39,213
+and you'll see why a gain or
+a loss sometimes has to wait.
+
+12
+00:00:39,912 --> 00:00:46,412
+Here's Polar Inc. On January 1, it
+borrows $2,000,000 for two years.
+
+13
+00:00:46,412 --> 00:00:48,052
+The rate isn't fixed.
+
+14
+00:00:48,052 --> 00:00:50,666
+It's SOFR, which follows the market,
+
+15
+00:00:50,666 --> 00:00:53,572
+and it resets at the start of each year.
+
+16
+00:00:53,572 --> 00:00:59,172
+Right now it's 4%, so Year
+1's interest is $80,000.
+
+17
+00:00:59,172 --> 00:01:00,452
+But Year 2?
+
+18
+00:01:00,452 --> 00:01:01,892
+Nobody knows.
+
+19
+00:01:01,892 --> 00:01:06,532
+If SOFR goes up one point,
+that's another $20,000.
+
+20
+00:01:06,852 --> 00:01:09,812
+In the last video, we
+had a fixed-rate note.
+
+21
+00:01:09,812 --> 00:01:13,492
+Its payments never changed,
+but its value did.
+
+22
+00:01:13,652 --> 00:01:15,972
+Polar has the opposite problem.
+
+23
+00:01:15,972 --> 00:01:17,972
+It's the payments that move.
+
+24
+00:01:17,972 --> 00:01:21,677
+And when you hedge payments,
+it's called a cash flow hedge.
+
+25
+00:01:22,377 --> 00:01:27,922
+So Polar goes to a bank, and it
+signs a swap on the same $2,000,000.
+
+26
+00:01:27,922 --> 00:01:33,522
+Polar pays the bank a fixed 4%,
+and the bank pays Polar SOFR.
+
+27
+00:01:33,522 --> 00:01:35,522
+Now watch what that does.
+
+28
+00:01:35,522 --> 00:01:37,442
+Here's the interest on the loan.
+
+29
+00:01:37,442 --> 00:01:40,122
+It goes up when SOFR goes up.
+
+30
+00:01:40,122 --> 00:01:43,802
+At 5%, it's $100,000.
+
+31
+00:01:43,802 --> 00:01:50,642
+But at 5%, the swap pays Polar
+the extra 1%, and that's $20,000.
+
+32
+00:01:50,642 --> 00:01:53,882
+So Polar is back to $80,000.
+
+33
+00:01:53,882 --> 00:01:56,602
+What if SOFR drops to 3%?
+
+34
+00:01:56,602 --> 00:02:03,162
+The interest is only $60,000, but
+now Polar owes the bank $20,000.
+
+35
+00:02:03,162 --> 00:02:05,882
+So it's $80,000 again.
+
+36
+00:02:05,882 --> 00:02:09,002
+Whatever happens, Polar pays 4%.
+
+37
+00:02:09,002 --> 00:02:11,068
+It gave up the chance of a lower rate,
+
+38
+00:02:11,068 --> 00:02:13,534
+and it got a cost that it can count on.
+
+39
+00:02:14,234 --> 00:02:16,693
+Now here's the accounting problem.
+
+40
+00:02:16,693 --> 00:02:21,973
+On December 31, SOFR
+resets to 5% for Year 2.
+
+41
+00:02:21,973 --> 00:02:26,773
+So a year from now, the swap
+will pay Polar $20,000.
+
+42
+00:02:26,773 --> 00:02:28,977
+Today, that's worth $19,000,
+
+43
+00:02:28,977 --> 00:02:33,253
+and the swap goes on the
+balance sheet as an asset.
+
+44
+00:02:33,493 --> 00:02:35,653
+So where does the gain go?
+
+45
+00:02:35,813 --> 00:02:39,573
+A derivative's gains normally
+go straight to earnings.
+
+46
+00:02:39,573 --> 00:02:40,853
+Try that here.
+
+47
+00:02:40,853 --> 00:02:47,813
+Take $19,000 off Year 1's interest,
+and Year 1 looks like $61,000.
+
+48
+00:02:47,813 --> 00:02:51,413
+And Year 2 looks like $99,000.
+
+49
+00:02:51,573 --> 00:02:55,333
+But Polar never had a cheap
+year or an expensive one.
+
+50
+00:02:55,333 --> 00:02:57,893
+It locked in 4% for both.
+
+51
+00:02:57,893 --> 00:03:01,333
+$80,000, and $80,000.
+
+52
+00:03:01,333 --> 00:03:02,933
+The gain isn't wrong.
+
+53
+00:03:02,933 --> 00:03:04,453
+It's just early.
+
+54
+00:03:04,453 --> 00:03:07,733
+It showed up a year before
+the interest that it's for.
+
+55
+00:03:07,733 --> 00:03:09,606
+So it has to wait.
+
+56
+00:03:10,306 --> 00:03:13,426
+The waiting room is other
+comprehensive income.
+
+57
+00:03:13,426 --> 00:03:18,946
+Debit the swap for $19,000,
+and credit OCI, not a gain.
+
+58
+00:03:19,106 --> 00:03:24,386
+So Year 1's interest expense
+is just the interest, $80,000.
+
+59
+00:03:24,386 --> 00:03:30,226
+The swap didn't settle for anything,
+because 4% in and 4% out cancel.
+
+60
+00:03:30,226 --> 00:03:35,346
+And the $19,000 collects in
+equity, in accumulated OCI.
+
+61
+00:03:35,346 --> 00:03:39,826
+In FAR, that's where the gains on
+available-for-sale bonds waited.
+
+62
+00:03:39,826 --> 00:03:42,146
+This is the same place.
+
+63
+00:03:42,146 --> 00:03:44,306
+Now look at what isn't here.
+
+64
+00:03:44,306 --> 00:03:48,946
+In a fair value hedge, you also change
+the carrying amount of the debt.
+
+65
+00:03:48,946 --> 00:03:52,466
+In a cash flow hedge, you
+leave the loan alone.
+
+66
+00:03:52,466 --> 00:03:57,203
+So if an answer adjusts the loan,
+it's describing the other hedge.
+
+67
+00:03:57,903 --> 00:03:59,343
+Now you do Year 2.
+
+68
+00:03:59,343 --> 00:04:02,463
+The loan is still $2,000,000.
+
+69
+00:04:02,463 --> 00:04:04,543
+The rate is 5%.
+
+70
+00:04:04,543 --> 00:04:10,283
+The swap starts the year at $19,000,
+and just before it settles,
+
+71
+00:04:10,283 --> 00:04:12,863
+it's worth the full $20,000.
+
+72
+00:04:13,103 --> 00:04:15,103
+So, three questions.
+
+73
+00:04:15,103 --> 00:04:18,223
+How much cash does Polar
+get from the swap?
+
+74
+00:04:18,223 --> 00:04:20,783
+What's its interest expense for the year?
+
+75
+00:04:20,783 --> 00:04:24,303
+And what's left in AOCI at the end?
+
+76
+00:04:24,303 --> 00:04:26,662
+Stop the video here, and work it out.
+
+77
+00:04:35,362 --> 00:04:36,235
+Let's go through it.
+
+78
+00:04:36,235 --> 00:04:41,675
+The swap starts at
+$19,000, and so does AOCI.
+
+79
+00:04:41,675 --> 00:04:46,555
+The swap goes up by one more
+thousand, and that goes to OCI, too.
+
+80
+00:04:46,715 --> 00:04:48,555
+Then the bank pays.
+
+81
+00:04:48,555 --> 00:04:54,875
+5% less 4%, on $2,000,000,
+is $20,000 in cash.
+
+82
+00:04:54,875 --> 00:04:56,635
+And the swap is gone.
+
+83
+00:04:56,635 --> 00:04:58,635
+But look at the other account.
+
+84
+00:04:58,635 --> 00:05:02,235
+There's still $20,000 in AOCI.
+
+85
+00:05:02,235 --> 00:05:06,475
+The cash didn't clear it, and
+that's the step that people forget.
+
+86
+00:05:06,475 --> 00:05:07,995
+So what does?
+
+87
+00:05:07,995 --> 00:05:09,355
+The interest.
+
+88
+00:05:09,515 --> 00:05:14,195
+Year 2's interest is an expense
+now, so the gain can stop waiting,
+
+89
+00:05:14,195 --> 00:05:16,635
+and AOCI goes to zero.
+
+90
+00:05:16,635 --> 00:05:18,075
+Here's that entry.
+
+91
+00:05:18,075 --> 00:05:22,955
+Debit OCI for $20,000, and
+credit interest expense.
+
+92
+00:05:22,955 --> 00:05:23,995
+Not a gain.
+
+93
+00:05:23,995 --> 00:05:27,115
+It goes on the same line as
+the thing that it was hedging.
+
+94
+00:05:27,115 --> 00:05:29,915
+The loan cost $100,000.
+
+95
+00:05:29,915 --> 00:05:35,026
+Take off the $20,000, and
+interest expense is $80,000.
+
+96
+00:05:35,726 --> 00:05:37,383
+Here are both years together.
+
+97
+00:05:37,383 --> 00:05:40,983
+$80,000 of interest in Year 1.
+
+98
+00:05:41,143 --> 00:05:46,823
+$100,000 in Year 2, less the
+$20,000 that was waiting.
+
+99
+00:05:46,823 --> 00:05:48,903
+And there's your flat line.
+
+100
+00:05:48,903 --> 00:05:52,663
+Underneath it, AOCI starts with nothing.
+
+101
+00:05:52,663 --> 00:05:59,143
+It holds $19,000 at the end of Year
+1, and $20,000 by the end of Year 2.
+
+102
+00:05:59,383 --> 00:06:03,017
+Then the interest arrives, and it lets go.
+
+103
+00:06:03,717 --> 00:06:08,000
+With interest, the wait ends
+when the interest is recorded.
+
+104
+00:06:08,320 --> 00:06:11,280
+What if you hedge something
+that you're going to buy?
+
+105
+00:06:11,280 --> 00:06:14,640
+Panda Industries hedges
+a purchase of copper.
+
+106
+00:06:14,640 --> 00:06:19,597
+By the day that it buys, the
+hedge has gained $100,000,
+
+107
+00:06:19,597 --> 00:06:21,360
+and that's in AOCI.
+
+108
+00:06:21,360 --> 00:06:28,000
+Panda pays $2,100,000 for the copper,
+and that's what goes into inventory.
+
+109
+00:06:28,000 --> 00:06:30,400
+The gain doesn't come off the cost.
+
+110
+00:06:30,400 --> 00:06:35,600
+And it doesn't go to earnings yet,
+because buying copper isn't an expense.
+
+111
+00:06:35,600 --> 00:06:40,480
+By December, Panda has sold the
+products that used 60% of it.
+
+112
+00:06:40,480 --> 00:06:46,240
+So 60% of the gain, $60,000,
+goes to cost of goods sold.
+
+113
+00:06:46,240 --> 00:06:49,600
+The other $40,000 keeps waiting.
+
+114
+00:06:49,600 --> 00:06:52,160
+So always ask the same question.
+
+115
+00:06:52,160 --> 00:06:54,960
+When does the hedged item reach earnings?
+
+116
+00:06:54,960 --> 00:06:58,320
+For a loan, it's as the
+interest is recorded.
+
+117
+00:06:58,320 --> 00:07:01,200
+For inventory, it's as you sell it.
+
+118
+00:07:01,200 --> 00:07:04,240
+For equipment, it's as you depreciate it.
+
+119
+00:07:04,240 --> 00:07:07,255
+And if the purchase probably
+won't happen at all,
+
+120
+00:07:07,255 --> 00:07:09,306
+there's nothing left to wait for,
+
+121
+00:07:09,306 --> 00:07:12,000
+so the amount goes to earnings right away.
+
+122
+00:07:12,000 --> 00:07:13,840
+So back to Southwest.
+
+123
+00:07:13,840 --> 00:07:17,120
+Ending the contract didn't empty AOCI.
+
+124
+00:07:17,120 --> 00:07:22,165
+That $209 million is a loss,
+and it's waiting for the fuel.
+
+125
+00:07:22,865 --> 00:07:24,482
+Let's put it together.
+
+126
+00:07:24,482 --> 00:07:29,362
+In a cash flow hedge, what moves
+is the payments, not the value.
+
+127
+00:07:29,362 --> 00:07:33,642
+The swap is on the balance sheet at
+fair value, like any derivative.
+
+128
+00:07:33,642 --> 00:07:36,362
+Its gain or loss goes to OCI.
+
+129
+00:07:36,362 --> 00:07:38,562
+The loan doesn't get adjusted.
+
+130
+00:07:38,562 --> 00:07:42,865
+And the amount comes out of AOCI when
+the hedged item reaches earnings,
+
+131
+00:07:42,865 --> 00:07:44,859
+and it goes on the same line.
+
+132
+00:07:45,559 --> 00:07:50,999
+So when you see a gain in AOCI,
+don't think of it as extra income.
+
+133
+00:07:50,999 --> 00:07:53,159
+Think of it as early.
+
+134
+00:07:53,159 --> 00:07:55,867
+The full chapter is free on cpabear.com,
+
+135
+00:07:55,867 --> 00:07:58,879
+along with practice
+questions on all of this.
+
+136
+00:07:58,879 --> 00:08:02,810
+In the next video, we'll work
+through a full simulation on this,
+
+137
+00:08:02,810 --> 00:08:07,044
+with a three-year loan, a swap that
+goes up and then comes back down,
+
+138
+00:08:07,044 --> 00:08:08,999
+and the entries for both years.
+
+139
+00:08:08,999 --> 00:08:10,025
+See you there.

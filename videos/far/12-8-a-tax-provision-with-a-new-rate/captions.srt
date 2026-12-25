@@ -1,0 +1,487 @@
+1
+00:00:00,600 --> 00:00:04,301
+Calloway Medical Supply needs
+its tax numbers for Year 2,
+
+2
+00:00:04,301 --> 00:00:07,069
+and the tax director has sent an email.
+
+3
+00:00:07,069 --> 00:00:09,909
+There are three tax rates in the exhibits.
+
+4
+00:00:09,909 --> 00:00:12,709
+21% is the rate for this year.
+
+5
+00:00:12,709 --> 00:00:17,909
+25% comes from a law that was signed
+in November, and it starts next year.
+
+6
+00:00:17,909 --> 00:00:21,629
+And 18% is in a bill that
+one house has passed.
+
+7
+00:00:21,629 --> 00:00:23,702
+If you know which rate goes where,
+
+8
+00:00:23,702 --> 00:00:26,389
+the rest of this simulation is arithmetic.
+
+9
+00:00:26,389 --> 00:00:28,456
+So that's what we'll work on first.
+
+10
+00:00:29,156 --> 00:00:33,712
+Here it is in our practice exam view,
+and the link is below the video.
+
+11
+00:00:33,872 --> 00:00:37,469
+There are three exhibits:
+the data for the year,
+
+12
+00:00:37,469 --> 00:00:40,832
+last year's deferred taxes, and the email.
+
+13
+00:00:40,832 --> 00:00:45,792
+The workpaper has nine lines, and
+each one has a short note beside it.
+
+14
+00:00:45,792 --> 00:00:46,992
+Read the notes.
+
+15
+00:00:46,992 --> 00:00:49,952
+That's where it says
+what's taxed, and when.
+
+16
+00:00:50,112 --> 00:00:54,594
+Part 1 has seven amounts, and
+part 2 is the journal entry.
+
+17
+00:00:55,294 --> 00:00:57,759
+Put the rates on a line first.
+
+18
+00:00:57,759 --> 00:01:01,279
+Year 2's income is taxed at 21%.
+
+19
+00:01:01,279 --> 00:01:05,071
+The new law was signed on
+November 18, so at year-end,
+
+20
+00:01:05,071 --> 00:01:06,799
+it's already the law.
+
+21
+00:01:06,799 --> 00:01:10,999
+And every temporary difference
+will reverse in Year 3 or later,
+
+22
+00:01:10,999 --> 00:01:13,359
+when the rate is 25%.
+
+23
+00:01:13,359 --> 00:01:16,719
+So there are two rates, with two jobs.
+
+24
+00:01:16,719 --> 00:01:19,599
+This year's income uses 21%.
+
+25
+00:01:19,599 --> 00:01:22,092
+The deferred taxes at year-end use 25%,
+
+26
+00:01:22,092 --> 00:01:24,879
+because that's what they'll be worth.
+
+27
+00:01:24,879 --> 00:01:27,119
+And the bill gets nothing.
+
+28
+00:01:27,119 --> 00:01:31,398
+A bill isn't a law, even if
+everyone expects it to pass.
+
+29
+00:01:32,098 --> 00:01:33,772
+Now try it yourself.
+
+30
+00:01:33,772 --> 00:01:36,252
+Open the simulation from the link below.
+
+31
+00:01:36,252 --> 00:01:39,714
+Give it about 18 minutes,
+and finish the entry, too,
+
+32
+00:01:39,714 --> 00:01:41,932
+before you look at the answers.
+
+33
+00:01:42,092 --> 00:01:45,197
+Stop the video here, and
+come back when you're done.
+
+34
+00:01:53,897 --> 00:01:58,537
+Start with book income, $1,200,000.
+
+35
+00:01:58,537 --> 00:02:02,377
+The bond interest is never
+taxed, so it comes out.
+
+36
+00:02:02,377 --> 00:02:06,217
+The fines are never deducted,
+so they go back in.
+
+37
+00:02:06,217 --> 00:02:08,057
+Those two are permanent.
+
+38
+00:02:08,217 --> 00:02:13,737
+The tax return has $120,000 more
+depreciation than the books.
+
+39
+00:02:13,737 --> 00:02:16,297
+For the warranty, use the net.
+
+40
+00:02:16,297 --> 00:02:22,927
+The books took $90,000 of expense,
+but only $60,000 of claims were paid,
+
+41
+00:02:22,927 --> 00:02:25,497
+so $30,000 has to wait.
+
+42
+00:02:25,497 --> 00:02:29,337
+And $50,000 of next year's
+rent came in early.
+
+43
+00:02:29,337 --> 00:02:33,497
+It isn't income in the books yet,
+but it's taxed when it's received.
+
+44
+00:02:33,497 --> 00:02:38,377
+Taxable income is $1,135,000.
+
+45
+00:02:38,377 --> 00:02:42,116
+Five adjustments, and the notes
+told you what to do with each one.
+
+46
+00:02:42,816 --> 00:02:45,049
+Current tax is easy now.
+
+47
+00:02:45,049 --> 00:02:48,169
+It's this year's income,
+at this year's rate.
+
+48
+00:02:48,169 --> 00:02:52,209
+That's $238,350.
+
+49
+00:02:52,209 --> 00:02:57,729
+Calloway already paid $220,000
+of it, in estimated payments.
+
+50
+00:02:57,729 --> 00:03:04,249
+So $18,350 is left, and
+that's income taxes payable.
+
+51
+00:03:04,249 --> 00:03:06,569
+Two cells, from one line.
+
+52
+00:03:06,729 --> 00:03:14,025
+If your number was $283,750, you
+used the new rate too early.
+
+53
+00:03:14,725 --> 00:03:16,605
+Now the deferred taxes.
+
+54
+00:03:16,605 --> 00:03:19,754
+Find each difference as
+it stands at year-end,
+
+55
+00:03:19,754 --> 00:03:22,565
+and not only what changed this year.
+
+56
+00:03:22,725 --> 00:03:26,325
+Depreciation started at $300,000.
+
+57
+00:03:26,325 --> 00:03:32,645
+This year adds $120,000,
+and that makes $420,000.
+
+58
+00:03:32,645 --> 00:03:36,765
+At 25%, it's $105,000.
+
+59
+00:03:36,765 --> 00:03:39,285
+That's the deferred tax liability.
+
+60
+00:03:39,285 --> 00:03:46,885
+The warranty was $80,000, it grew
+by $30,000, and it's $110,000 now.
+
+61
+00:03:46,885 --> 00:03:50,325
+That's worth $27,500.
+
+62
+00:03:50,325 --> 00:03:51,965
+And the rent is new.
+
+63
+00:03:51,965 --> 00:03:58,525
+There's $50,000 of it, all still
+to come, and it's worth $12,500.
+
+64
+00:03:58,525 --> 00:04:03,165
+Add those two, and the
+deferred tax asset is $40,000.
+
+65
+00:04:03,165 --> 00:04:08,015
+The most common mistake here is
+to use 25% on this year's part,
+
+66
+00:04:08,015 --> 00:04:10,689
+and leave the old part at 21%.
+
+67
+00:04:11,389 --> 00:04:14,029
+Next, compare with last year.
+
+68
+00:04:14,029 --> 00:04:19,869
+The liability went from
+$63,000 to $105,000.
+
+69
+00:04:19,869 --> 00:04:23,229
+That adds $42,000 of expense.
+
+70
+00:04:23,389 --> 00:04:32,309
+The asset went from $16,800 to
+$40,000, and that takes away $23,200.
+
+71
+00:04:32,309 --> 00:04:36,909
+The deferred tax expense is $18,800.
+
+72
+00:04:36,909 --> 00:04:39,629
+And there's one more cell in part 1.
+
+73
+00:04:39,629 --> 00:04:42,829
+How much of that came
+from the new law alone?
+
+74
+00:04:42,829 --> 00:04:47,269
+The law changed the value of what
+was already there on January 1.
+
+75
+00:04:47,269 --> 00:04:53,149
+That's $300,000 of depreciation,
+less $80,000 of warranty,
+
+76
+00:04:53,149 --> 00:04:56,669
+or $220,000, net.
+
+77
+00:04:56,669 --> 00:05:01,869
+The rate went up by four points,
+so the answer is $8,800.
+
+78
+00:05:01,869 --> 00:05:06,802
+The rest of the $18,800 would come
+from this year's differences.
+
+79
+00:05:06,802 --> 00:05:09,298
+And all of it goes
+through Year 2's expense,
+
+80
+00:05:09,298 --> 00:05:11,750
+because the law was signed in Year 2.
+
+81
+00:05:12,450 --> 00:05:13,810
+Now the entry.
+
+82
+00:05:13,810 --> 00:05:16,050
+You have every number already.
+
+83
+00:05:16,050 --> 00:05:21,530
+The deferred tax liability went
+up by $42,000, so credit it.
+
+84
+00:05:21,530 --> 00:05:26,810
+The asset went up by
+$23,200, so debit that.
+
+85
+00:05:26,810 --> 00:05:32,810
+Credit income taxes payable
+for the whole $238,350.
+
+86
+00:05:32,810 --> 00:05:37,444
+Calloway debited that account
+when it made the payments,
+
+87
+00:05:37,444 --> 00:05:40,530
+so what's left in it is the $18,350.
+
+88
+00:05:40,530 --> 00:05:45,102
+And income tax expense
+is the current part,
+
+89
+00:05:45,102 --> 00:05:48,610
+plus the deferred part, $257,150.
+
+90
+00:05:48,610 --> 00:05:50,090
+Here's a way to prove it.
+
+91
+00:05:50,090 --> 00:05:57,450
+Take the income that will ever
+be taxed, $1,175,000, at 21%.
+
+92
+00:05:57,450 --> 00:06:00,490
+Add the $8,800 from the new law.
+
+93
+00:06:00,490 --> 00:06:03,832
+And this year's new
+differences, $40,000 net,
+
+94
+00:06:03,832 --> 00:06:07,517
+will also cost four points
+more when they reverse.
+
+95
+00:06:07,517 --> 00:06:09,490
+That's $1,600.
+
+96
+00:06:09,490 --> 00:06:14,077
+You land on $257,150.
+
+97
+00:06:14,077 --> 00:06:17,980
+If your entry balances, and
+this check agrees, you're done.
+
+98
+00:06:18,681 --> 00:06:20,840
+So here's what to take with you.
+
+99
+00:06:21,000 --> 00:06:24,040
+This year's income uses this year's rate.
+
+100
+00:06:24,040 --> 00:06:27,858
+Deferred taxes use the rate that's
+in the law on the last day of the
+
+101
+00:06:27,858 --> 00:06:30,360
+year, for the years when they reverse.
+
+102
+00:06:30,520 --> 00:06:34,440
+Use that rate on the whole
+balance, old and new.
+
+103
+00:06:34,440 --> 00:06:37,509
+And if it's only a bill, leave it alone.
+
+104
+00:06:38,209 --> 00:06:40,369
+That's the end of income taxes.
+
+105
+00:06:40,369 --> 00:06:43,419
+This simulation is free on cpabear.com,
+
+106
+00:06:43,419 --> 00:06:47,169
+along with more like it
+and the full chapter.
+
+107
+00:06:47,169 --> 00:06:51,421
+Next, we'll look at what happens
+when a company changes its mind,
+
+108
+00:06:51,421 --> 00:06:54,529
+or finds a mistake, after
+the books are closed.
+
+109
+00:06:54,529 --> 00:06:55,593
+See you there.

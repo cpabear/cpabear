@@ -1,0 +1,614 @@
+1
+00:00:00,600 --> 00:00:03,956
+Here's Bear Co.'s list of
+cash at the end of the year.
+
+2
+00:00:03,956 --> 00:00:07,236
+It adds up to $100,000.
+
+3
+00:00:07,236 --> 00:00:12,196
+But that isn't the right number, because
+some of these things aren't cash.
+
+4
+00:00:12,196 --> 00:00:14,436
+Start with the two Treasury bills.
+
+5
+00:00:14,436 --> 00:00:19,316
+The government will pay both of
+them on the same day, January 31.
+
+6
+00:00:19,316 --> 00:00:21,396
+One of them belongs on this list.
+
+7
+00:00:21,396 --> 00:00:23,236
+The other one doesn't.
+
+8
+00:00:23,236 --> 00:00:26,588
+In this video, you'll learn the
+test that tells them apart,
+
+9
+00:00:26,588 --> 00:00:30,563
+and we'll go down the rest of the
+list until the total is right.
+
+10
+00:00:31,263 --> 00:00:34,336
+Cash is what a company can spend today.
+
+11
+00:00:34,336 --> 00:00:36,776
+That means currency and coins,
+
+12
+00:00:36,776 --> 00:00:40,398
+and money in the bank that
+it can take out at any time,
+
+13
+00:00:40,398 --> 00:00:42,096
+with no strings attached.
+
+14
+00:00:42,096 --> 00:00:45,376
+So Bear's main checking account is cash.
+
+15
+00:00:45,616 --> 00:00:49,296
+Then there's a second group,
+called cash equivalents.
+
+16
+00:00:49,456 --> 00:00:53,216
+These are investments, but
+they're almost as good as cash.
+
+17
+00:00:53,216 --> 00:00:56,416
+They're easy to turn into
+an amount you already know.
+
+18
+00:00:56,416 --> 00:00:59,008
+And they'll be paid so
+soon that a change in
+
+19
+00:00:59,008 --> 00:01:01,216
+interest rates hardly matters.
+
+20
+00:01:01,216 --> 00:01:03,616
+A money market fund usually counts.
+
+21
+00:01:03,616 --> 00:01:07,376
+A Treasury bill counts
+if it passes one test.
+
+22
+00:01:07,376 --> 00:01:11,288
+The balance sheet adds the two
+groups together, on one line.
+
+23
+00:01:11,988 --> 00:01:14,035
+The test is three months.
+
+24
+00:01:14,035 --> 00:01:20,035
+Bear bought bill A on December
+1, and it's paid on January 31.
+
+25
+00:01:20,035 --> 00:01:23,235
+That's two months, so
+it's a cash equivalent.
+
+26
+00:01:23,395 --> 00:01:27,475
+Bill B was bought much
+earlier, on August 1.
+
+27
+00:01:27,475 --> 00:01:30,191
+That's six months, which is too long,
+
+28
+00:01:30,191 --> 00:01:33,235
+so bill B is a short-term investment.
+
+29
+00:01:33,555 --> 00:01:35,955
+Now look at December 31.
+
+30
+00:01:35,955 --> 00:01:40,195
+Each bill has just one month
+left, and it doesn't matter.
+
+31
+00:01:40,195 --> 00:01:42,835
+The rule counts from the
+day that Bear buys it,
+
+32
+00:01:42,835 --> 00:01:44,995
+and the clock never starts over.
+
+33
+00:01:45,155 --> 00:01:49,715
+Bill B won't become a cash equivalent
+just by getting closer to January.
+
+34
+00:01:50,035 --> 00:01:54,195
+The exam has two ways to make
+you watch the wrong clock.
+
+35
+00:01:54,195 --> 00:01:57,075
+One is to tell you when
+something was issued.
+
+36
+00:01:57,075 --> 00:02:01,397
+Say Bear buys some commercial paper
+that was issued for nine months,
+
+37
+00:02:01,397 --> 00:02:03,875
+but it buys it with two months to go.
+
+38
+00:02:03,875 --> 00:02:05,635
+That's a cash equivalent.
+
+39
+00:02:05,635 --> 00:02:08,675
+The other seven months
+were somebody else's.
+
+40
+00:02:08,675 --> 00:02:12,675
+The second is to tell you how
+much time is left at year-end.
+
+41
+00:02:12,675 --> 00:02:16,115
+A certificate of deposit
+might have one month left.
+
+42
+00:02:16,115 --> 00:02:19,974
+But if Bear bought it for six months,
+it's a short-term investment.
+
+43
+00:02:20,674 --> 00:02:23,554
+Next, the other things in the drawer.
+
+44
+00:02:23,554 --> 00:02:29,634
+There's a customer's check for
+$3,000, but it's dated January 15.
+
+45
+00:02:29,634 --> 00:02:34,834
+Until then, the customer still owes
+Bear the money, so it's a receivable.
+
+46
+00:02:34,834 --> 00:02:37,102
+A check that the bank sends back for
+
+47
+00:02:37,102 --> 00:02:39,634
+insufficient funds is a receivable, too.
+
+48
+00:02:39,634 --> 00:02:44,194
+And if there are postage stamps in the
+drawer, they're a prepaid expense.
+
+49
+00:02:44,194 --> 00:02:47,634
+They'll mail a letter, but
+they won't pay a supplier.
+
+50
+00:02:47,634 --> 00:02:51,234
+Petty cash does count,
+but be careful with it.
+
+51
+00:02:51,234 --> 00:02:54,914
+Bear keeps $500 in a box for small bills.
+
+52
+00:02:54,914 --> 00:02:59,554
+By late December, there's only
+$120 of currency in there.
+
+53
+00:02:59,554 --> 00:03:04,474
+There are receipts for $340,
+but that money is gone.
+
+54
+00:03:04,474 --> 00:03:07,554
+And $40 is simply missing.
+
+55
+00:03:07,554 --> 00:03:09,954
+Only the currency is cash.
+
+56
+00:03:09,954 --> 00:03:14,186
+So at year-end, Bear
+writes a check for $380,
+
+57
+00:03:14,186 --> 00:03:17,394
+and the box really does hold $500.
+
+58
+00:03:17,394 --> 00:03:21,240
+That's also when it records the
+expenses from the receipts,
+
+59
+00:03:21,240 --> 00:03:25,550
+and charges the $40 to an account
+called cash over and short.
+
+60
+00:03:26,250 --> 00:03:28,090
+Now the bank accounts.
+
+61
+00:03:28,090 --> 00:03:32,090
+Checking at First Bank is
+cash, so that one's easy.
+
+62
+00:03:32,090 --> 00:03:36,970
+But Bear also has $15,000
+in a savings account there.
+
+63
+00:03:37,130 --> 00:03:40,738
+Its loan agreement says that
+the money has to stay put,
+
+64
+00:03:40,738 --> 00:03:42,570
+so Bear can't use it.
+
+65
+00:03:42,570 --> 00:03:44,650
+That's restricted cash.
+
+66
+00:03:44,810 --> 00:03:49,411
+If it's material, it goes on a line
+of its own, current or noncurrent,
+
+67
+00:03:49,411 --> 00:03:53,130
+depending on what it's for
+and when it'll be used.
+
+68
+00:03:53,130 --> 00:03:55,130
+Then there's Second Bank.
+
+69
+00:03:55,130 --> 00:03:58,325
+Bear's account there is
+overdrawn by $5,000,
+
+70
+00:03:58,325 --> 00:04:02,490
+and the list subtracts that
+from the money at First Bank.
+
+71
+00:04:02,490 --> 00:04:06,330
+But Second Bank doesn't care
+what Bear keeps somewhere else.
+
+72
+00:04:06,330 --> 00:04:10,730
+Bear owes it $5,000, and
+that's a current liability.
+
+73
+00:04:10,730 --> 00:04:15,456
+An overdraft can be netted only against
+another account at the same bank.
+
+74
+00:04:16,156 --> 00:04:17,823
+Now fix the list.
+
+75
+00:04:17,823 --> 00:04:20,383
+Start with $100,000.
+
+76
+00:04:20,383 --> 00:04:24,863
+Take out bill B, the restricted
+savings, and the customer's check.
+
+77
+00:04:24,863 --> 00:04:27,263
+And then something goes up.
+
+78
+00:04:27,263 --> 00:04:32,543
+The draft subtracted the overdraft,
+so add that $5,000 back.
+
+79
+00:04:32,543 --> 00:04:36,663
+Cash and cash equivalents are $73,000.
+
+80
+00:04:36,663 --> 00:04:38,623
+That's what the balance sheet shows.
+
+81
+00:04:38,623 --> 00:04:41,171
+But the statement of
+cash flows is different,
+
+82
+00:04:41,171 --> 00:04:43,743
+and the exam likes to
+check that you know it.
+
+83
+00:04:43,743 --> 00:04:47,663
+Its beginning and ending totals
+include restricted cash.
+
+84
+00:04:47,663 --> 00:04:51,251
+So the ending balance there is $88,000.
+
+85
+00:04:51,951 --> 00:04:54,830
+One last thing about
+that three-month test.
+
+86
+00:04:54,830 --> 00:04:57,550
+It's a limit, not an order.
+
+87
+00:04:57,710 --> 00:05:02,252
+Each company sets its own policy for
+which of these investments it calls
+
+88
+00:05:02,252 --> 00:05:06,430
+cash equivalents, and it tells
+its readers what the policy is.
+
+89
+00:05:06,430 --> 00:05:10,445
+Bear could decide to report every
+Treasury bill as a short-term
+
+90
+00:05:10,445 --> 00:05:12,430
+investment, even bill A.
+
+91
+00:05:12,430 --> 00:05:15,390
+That's allowed, because it
+makes the group smaller.
+
+92
+00:05:15,550 --> 00:05:18,590
+But no policy can bring in bill B.
+
+93
+00:05:18,590 --> 00:05:20,773
+And if Bear changes its policy later,
+
+94
+00:05:20,773 --> 00:05:23,550
+that's a change in accounting principle.
+
+95
+00:05:23,550 --> 00:05:27,437
+It has to be preferable, and
+it's applied retrospectively,
+
+96
+00:05:27,437 --> 00:05:31,262
+so the earlier years it
+shows are restated to match.
+
+97
+00:05:31,962 --> 00:05:33,622
+Here it is on one screen.
+
+98
+00:05:33,622 --> 00:05:37,382
+If the company can spend
+it today, it's cash.
+
+99
+00:05:37,382 --> 00:05:40,182
+If it was bought with three
+months or less to go,
+
+100
+00:05:40,182 --> 00:05:42,502
+it can be a cash equivalent.
+
+101
+00:05:42,502 --> 00:05:47,622
+A check that can't be cashed yet,
+or that came back, is a receivable.
+
+102
+00:05:47,622 --> 00:05:49,856
+Restricted cash is reported separately,
+
+103
+00:05:49,856 --> 00:05:53,542
+but it's part of the totals in
+the statement of cash flows.
+
+104
+00:05:53,542 --> 00:05:55,804
+And an overdraft is a liability,
+
+105
+00:05:55,804 --> 00:06:00,092
+unless there's another account at
+the same bank to net it against.
+
+106
+00:06:00,792 --> 00:06:03,032
+Now you try one from the book.
+
+107
+00:06:03,032 --> 00:06:06,433
+Bear Co. gives you three lines
+from its balance sheets,
+
+108
+00:06:06,433 --> 00:06:09,992
+and the question is about
+its statement of cash flows.
+
+109
+00:06:09,992 --> 00:06:13,752
+Decide which lines belong
+in that statement's totals.
+
+110
+00:06:13,752 --> 00:06:16,290
+Stop the video here, and work it out.
+
+111
+00:06:24,990 --> 00:06:27,917
+The balance sheet keeps
+restricted cash apart,
+
+112
+00:06:27,917 --> 00:06:31,185
+but the statement of cash
+flows puts it back in.
+
+113
+00:06:31,185 --> 00:06:33,585
+So two of the three lines count.
+
+114
+00:06:33,905 --> 00:06:40,065
+On January 1, Bear has $120,000
+of cash and cash equivalents,
+
+115
+00:06:40,065 --> 00:06:42,865
+and $40,000 that's restricted.
+
+116
+00:06:42,865 --> 00:06:45,825
+That's $160,000.
+
+117
+00:06:45,825 --> 00:06:52,625
+On December 31, it has $150,000,
+and $30,000 that's restricted.
+
+118
+00:06:52,625 --> 00:06:55,265
+That's $180,000.
+
+119
+00:06:55,505 --> 00:06:56,905
+Take one from the other,
+
+120
+00:06:56,905 --> 00:07:01,265
+and the statement has a
+$20,000 increase to explain.
+
+121
+00:07:01,265 --> 00:07:02,945
+Now the wrong answers.
+
+122
+00:07:03,185 --> 00:07:07,425
+$30,000 is the increase
+without the restricted cash.
+
+123
+00:07:07,425 --> 00:07:10,425
+That went down by $10,000.
+
+124
+00:07:10,425 --> 00:07:14,145
+$45,000 counts the equity securities, too.
+
+125
+00:07:14,145 --> 00:07:16,945
+But stock is never a cash equivalent.
+
+126
+00:07:16,945 --> 00:07:20,105
+Nobody can tell you today
+what it will sell for.
+
+127
+00:07:20,105 --> 00:07:24,263
+And $85,000 is net income,
+which is what Bear earned,
+
+128
+00:07:24,263 --> 00:07:26,973
+not how much more cash it has.
+
+129
+00:07:27,673 --> 00:07:29,673
+That's what counts as cash.
+
+130
+00:07:29,673 --> 00:07:32,474
+The full chapter is free on cpabear.com,
+
+131
+00:07:32,474 --> 00:07:37,392
+along with practice questions and a
+simulation with a whole schedule of
+
+132
+00:07:37,392 --> 00:07:38,793
+cash to sort out.
+
+133
+00:07:38,793 --> 00:07:41,257
+In the next video, we'll
+check that checking
+
+134
+00:07:41,257 --> 00:07:43,593
+account against the bank's own records.
+
+135
+00:07:43,593 --> 00:07:44,688
+See you there.

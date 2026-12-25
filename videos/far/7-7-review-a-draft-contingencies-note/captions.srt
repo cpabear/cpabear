@@ -1,0 +1,856 @@
+1
+00:00:00,600 --> 00:00:05,537
+Loxley Coatings makes industrial
+paint, and it had a rough year.
+
+2
+00:00:05,697 --> 00:00:08,497
+Here's what it recorded
+at the end of Year 2.
+
+3
+00:00:08,657 --> 00:00:11,857
+A customer is suing over
+a coating that failed.
+
+4
+00:00:11,857 --> 00:00:14,017
+The state is about to fine it.
+
+5
+00:00:14,017 --> 00:00:16,897
+A manager was fired, and sued.
+
+6
+00:00:16,897 --> 00:00:18,417
+There's good news, too.
+
+7
+00:00:18,417 --> 00:00:22,177
+A jury awarded Loxley $600,000.
+
+8
+00:00:22,177 --> 00:00:24,897
+And it guaranteed another company's loan.
+
+9
+00:00:25,377 --> 00:00:30,097
+Somebody put a number on each
+one, and every number is wrong.
+
+10
+00:00:30,097 --> 00:00:32,497
+Four of the five shouldn't
+be there at all.
+
+11
+00:00:32,497 --> 00:00:35,300
+In this video, we'll fix
+the note and the entries,
+
+12
+00:00:35,300 --> 00:00:37,719
+and you'll see how to
+sort one of these out
+
+13
+00:00:37,719 --> 00:00:39,933
+before the draft can mislead you.
+
+14
+00:00:40,633 --> 00:00:44,149
+This is the simulation, in
+our practice exam view.
+
+15
+00:00:44,149 --> 00:00:46,069
+It's linked below the video.
+
+16
+00:00:46,069 --> 00:00:47,989
+There are three exhibits.
+
+17
+00:00:47,989 --> 00:00:51,749
+The one to know best is this
+letter from Loxley's lawyers.
+
+18
+00:00:51,749 --> 00:00:55,909
+The others are a memo from management,
+and the entries you just saw.
+
+19
+00:00:56,149 --> 00:00:59,189
+In part 1, you correct the draft note.
+
+20
+00:00:59,189 --> 00:01:03,589
+The underlined passages are the
+ones to check, and there are eight.
+
+21
+00:01:03,589 --> 00:01:05,709
+Click one, and you get a list.
+
+22
+00:01:05,709 --> 00:01:09,829
+You can keep the original,
+delete it, or pick a better one.
+
+23
+00:01:09,829 --> 00:01:13,660
+Below the note, there's a part
+2, with two journal entries.
+
+24
+00:01:14,360 --> 00:01:16,900
+Read both parts before you start.
+
+25
+00:01:16,900 --> 00:01:19,246
+Part 1 asks what the note should say,
+
+26
+00:01:19,246 --> 00:01:23,060
+so it makes you decide what
+should have been recorded.
+
+27
+00:01:23,060 --> 00:01:25,380
+Part 2 corrects the books.
+
+28
+00:01:25,380 --> 00:01:28,260
+So part 1 does most of the work.
+
+29
+00:01:28,260 --> 00:01:30,500
+Now, don't start with the draft.
+
+30
+00:01:30,500 --> 00:01:33,940
+It sounds sure of itself,
+and it'll pull you along.
+
+31
+00:01:34,100 --> 00:01:37,380
+Start with the lawyers'
+letter, and make a list.
+
+32
+00:01:37,380 --> 00:01:41,700
+For each loss, ask the two
+questions: how likely is it,
+
+33
+00:01:41,700 --> 00:01:43,700
+and can you estimate it?
+
+34
+00:01:43,860 --> 00:01:46,740
+Kessock is probable, with a range.
+
+35
+00:01:46,740 --> 00:01:50,660
+The fines are probable, but the
+lawyers can't estimate them.
+
+36
+00:01:50,660 --> 00:01:54,500
+Ollinger is only reasonably
+possible, with a range.
+
+37
+00:01:54,660 --> 00:01:57,780
+Torrance is the company that
+the jury ruled against.
+
+38
+00:01:57,780 --> 00:02:00,660
+That's a gain, so it
+gets a different rule.
+
+39
+00:02:00,820 --> 00:02:03,780
+For the primer batch,
+nobody has made a claim,
+
+40
+00:02:03,780 --> 00:02:06,660
+and Marrow Lane is a guarantee.
+
+41
+00:02:06,660 --> 00:02:08,260
+One more thing to watch.
+
+42
+00:02:08,260 --> 00:02:11,540
+There are a lot of dollar
+amounts in these exhibits.
+
+43
+00:02:11,540 --> 00:02:14,591
+For each one, ask whose number it is.
+
+44
+00:02:15,291 --> 00:02:16,809
+Now it's your turn.
+
+45
+00:02:16,809 --> 00:02:19,289
+Open the simulation from the link below.
+
+46
+00:02:19,289 --> 00:02:21,289
+Give yourself about 20 minutes,
+
+47
+00:02:21,289 --> 00:02:25,449
+and finish both parts before you
+look at the correct answers.
+
+48
+00:02:25,449 --> 00:02:28,547
+Stop the video here, and
+come back when you're done.
+
+49
+00:02:37,247 --> 00:02:38,435
+Welcome back.
+
+50
+00:02:38,435 --> 00:02:40,195
+We'll start with Kessock.
+
+51
+00:02:40,195 --> 00:02:47,715
+The lawyers call a loss probable, and
+their range is $400,000 to $900,000.
+
+52
+00:02:47,715 --> 00:02:51,195
+No amount in there is a better
+estimate than any other.
+
+53
+00:02:51,195 --> 00:02:54,955
+So accrue the low end, $400,000.
+
+54
+00:02:54,955 --> 00:02:58,675
+The draft took the middle,
+and there's no rule for that.
+
+55
+00:02:58,675 --> 00:03:00,515
+That's your first correction.
+
+56
+00:03:00,515 --> 00:03:04,275
+And the $2,500,000 that Kessock wants?
+
+57
+00:03:04,275 --> 00:03:07,155
+That's Kessock's number, not the lawyers'.
+
+58
+00:03:07,475 --> 00:03:09,315
+Now read the next sentence.
+
+59
+00:03:09,315 --> 00:03:13,886
+It says that the loss could be
+more than the amount accrued,
+
+60
+00:03:13,886 --> 00:03:15,475
+by up to $500,000.
+
+61
+00:03:15,475 --> 00:03:16,552
+Is that right?
+
+62
+00:03:17,652 --> 00:03:19,455
+It is, now.
+
+63
+00:03:19,615 --> 00:03:25,935
+From $400,000 to $900,000 is $500,000.
+
+64
+00:03:26,175 --> 00:03:30,175
+Next to $650,000, it looked wrong.
+
+65
+00:03:30,415 --> 00:03:35,397
+So when you fix one sentence, read the
+next one again before you touch it.
+
+66
+00:03:36,097 --> 00:03:38,575
+Next, the state fines.
+
+67
+00:03:38,575 --> 00:03:41,455
+The lawyers say that fines are probable.
+
+68
+00:03:41,455 --> 00:03:45,535
+But they can't estimate the amount
+until the state finishes its review.
+
+69
+00:03:45,535 --> 00:03:50,175
+To accrue a loss, you need
+both, and Kessock had both.
+
+70
+00:03:50,175 --> 00:03:52,255
+Here you have only one.
+
+71
+00:03:52,255 --> 00:03:56,095
+So where did $250,000 come from?
+
+72
+00:03:56,095 --> 00:04:00,175
+It's what the state charged
+another company, in another year.
+
+73
+00:04:00,175 --> 00:04:03,135
+That's somebody else's
+number, so take it out.
+
+74
+00:04:03,135 --> 00:04:04,815
+Accrue nothing.
+
+75
+00:04:04,815 --> 00:04:06,495
+And the note says why.
+
+76
+00:04:06,495 --> 00:04:08,655
+But don't leave the matter out, either.
+
+77
+00:04:08,655 --> 00:04:10,966
+A probable loss always goes in the note,
+
+78
+00:04:10,966 --> 00:04:13,564
+even when you can't put a number on it.
+
+79
+00:04:14,264 --> 00:04:18,495
+The third one is Ollinger, the
+manager who was dismissed.
+
+80
+00:04:18,495 --> 00:04:20,735
+The lawsuit came in January.
+
+81
+00:04:20,895 --> 00:04:23,912
+One of the choices calls
+it a subsequent event,
+
+82
+00:04:23,912 --> 00:04:26,015
+and moves it to another note.
+
+83
+00:04:26,015 --> 00:04:29,695
+But the dismissal was in
+October, before year-end.
+
+84
+00:04:29,695 --> 00:04:33,295
+That's the event that counts,
+so it belongs in this note.
+
+85
+00:04:33,455 --> 00:04:34,735
+Is it accrued?
+
+86
+00:04:34,735 --> 00:04:38,895
+The draft used the low end of the
+range, just as you did for Kessock.
+
+87
+00:04:38,895 --> 00:04:41,855
+But that rule is only for
+a loss that's probable,
+
+88
+00:04:41,855 --> 00:04:45,215
+and the lawyers call this
+one reasonably possible.
+
+89
+00:04:45,215 --> 00:04:47,135
+So nothing is accrued.
+
+90
+00:04:47,135 --> 00:04:50,170
+Disclose it, with the
+range, and stop there.
+
+91
+00:04:50,870 --> 00:04:52,626
+Now the good news.
+
+92
+00:04:52,626 --> 00:04:58,066
+In February, a jury
+awarded Loxley $600,000.
+
+93
+00:04:58,066 --> 00:04:59,666
+Torrance appealed.
+
+94
+00:04:59,666 --> 00:05:02,486
+The lawyers think that
+the appeal will fail,
+
+95
+00:05:02,486 --> 00:05:05,186
+but nothing gets paid until it's over.
+
+96
+00:05:05,186 --> 00:05:08,626
+If this were a loss, you'd
+be ready to accrue it.
+
+97
+00:05:08,626 --> 00:05:12,289
+But it's a gain, so you
+wait until it's realized,
+
+98
+00:05:12,289 --> 00:05:15,186
+and a verdict under appeal isn't.
+
+99
+00:05:15,186 --> 00:05:18,786
+So the receivable comes
+out, and so does the gain.
+
+100
+00:05:18,786 --> 00:05:20,975
+The note can say that there was an award,
+
+101
+00:05:20,975 --> 00:05:24,226
+as long as it says that Torrance appealed.
+
+102
+00:05:24,226 --> 00:05:28,590
+Two of the other choices sound
+careful: defer the gain,
+
+103
+00:05:28,590 --> 00:05:30,386
+or record half of it.
+
+104
+00:05:30,386 --> 00:05:31,346
+Don't.
+
+105
+00:05:31,346 --> 00:05:33,704
+They both put a receivable
+on the books that
+
+106
+00:05:33,704 --> 00:05:35,676
+isn't Loxley's to collect yet.
+
+107
+00:05:36,376 --> 00:05:38,416
+This is the one people miss.
+
+108
+00:05:38,416 --> 00:05:43,043
+In December, Loxley found out that
+a batch of primer might not meet a
+
+109
+00:05:43,043 --> 00:05:45,016
+customer's specification.
+
+110
+00:05:45,016 --> 00:05:46,856
+Nobody has complained.
+
+111
+00:05:46,856 --> 00:05:49,496
+That's called an unasserted claim.
+
+112
+00:05:49,496 --> 00:05:53,656
+The event has happened, but no one
+has made a claim about it yet.
+
+113
+00:05:53,656 --> 00:05:56,456
+So before you ask whether
+Loxley would lose,
+
+114
+00:05:56,456 --> 00:05:58,936
+there's a question that comes first.
+
+115
+00:05:58,936 --> 00:06:02,216
+Is it probable that
+somebody will make a claim?
+
+116
+00:06:02,216 --> 00:06:05,096
+If it is, go on to the usual two.
+
+117
+00:06:05,096 --> 00:06:08,376
+How likely is a loss,
+and can you estimate it?
+
+118
+00:06:08,376 --> 00:06:10,696
+But if it isn't, stop.
+
+119
+00:06:10,696 --> 00:06:14,136
+There's nothing to record,
+and nothing to disclose.
+
+120
+00:06:14,136 --> 00:06:18,536
+Management says that a claim isn't
+probable, and the lawyers agree.
+
+121
+00:06:18,536 --> 00:06:21,176
+So delete the whole paragraph.
+
+122
+00:06:21,176 --> 00:06:23,576
+That might feel like hiding something.
+
+123
+00:06:23,576 --> 00:06:26,347
+But a note like that
+could invite the claim.
+
+124
+00:06:27,047 --> 00:06:29,367
+Last, the guarantee.
+
+125
+00:06:29,367 --> 00:06:35,207
+Loxley promised to pay Marrow Lane's
+$2,000,000 loan if Marrow Lane can't.
+
+126
+00:06:35,207 --> 00:06:39,573
+Usually, that's a liability from
+day one, at its fair value,
+
+127
+00:06:39,573 --> 00:06:42,407
+even if you'll probably never pay.
+
+128
+00:06:42,567 --> 00:06:44,167
+The draft did that.
+
+129
+00:06:44,167 --> 00:06:49,767
+A bank would have charged
+$40,000, so it recorded $40,000.
+
+130
+00:06:49,767 --> 00:06:52,407
+But look at who's behind these companies.
+
+131
+00:06:52,407 --> 00:06:57,127
+The same shareholder controls
+Loxley, and controls Marrow Lane.
+
+132
+00:06:57,127 --> 00:07:01,807
+A guarantee between two companies
+under common control is an exception.
+
+133
+00:07:01,807 --> 00:07:03,447
+You don't record it.
+
+134
+00:07:03,447 --> 00:07:08,047
+So take out the $40,000, and
+say why there's no liability.
+
+135
+00:07:08,047 --> 00:07:10,087
+You still have to disclose it.
+
+136
+00:07:10,087 --> 00:07:14,167
+And the note has to give the maximum
+that Loxley could have to pay.
+
+137
+00:07:14,167 --> 00:07:17,447
+That's the whole loan, $2,000,000.
+
+138
+00:07:17,447 --> 00:07:20,900
+Marrow Lane pledged
+equipment worth $600,000,
+
+139
+00:07:20,900 --> 00:07:23,607
+and it's tempting to take that off.
+
+140
+00:07:23,607 --> 00:07:24,407
+Don't.
+
+141
+00:07:24,407 --> 00:07:27,607
+Describe it, but leave the maximum alone.
+
+142
+00:07:27,607 --> 00:07:31,447
+Default is remote, and that
+doesn't get you out of it, either.
+
+143
+00:07:31,447 --> 00:07:35,647
+A guarantee of somebody else's
+debt is always disclosed.
+
+144
+00:07:35,647 --> 00:07:39,803
+The draft has the right maximum,
+so keep the original text.
+
+145
+00:07:40,503 --> 00:07:44,023
+Now part 2, and most of the work is done.
+
+146
+00:07:44,023 --> 00:07:47,143
+The first entry corrects the three losses.
+
+147
+00:07:47,143 --> 00:07:54,663
+For Kessock, Loxley recorded
+$650,000, and it should be $400,000.
+
+148
+00:07:54,663 --> 00:07:57,783
+Reverse $250,000.
+
+149
+00:07:57,783 --> 00:08:02,223
+The fines, $250,000, all of it.
+
+150
+00:08:02,223 --> 00:08:06,103
+Ollinger, $100,000, all of it.
+
+151
+00:08:06,103 --> 00:08:11,943
+In total, $1,000,000 was recorded,
+and $400,000 should stay.
+
+152
+00:08:11,943 --> 00:08:15,063
+So reverse $600,000.
+
+153
+00:08:15,063 --> 00:08:18,263
+Debit the liability,
+and credit the expense.
+
+154
+00:08:18,263 --> 00:08:20,823
+The second entry is the jury award.
+
+155
+00:08:20,823 --> 00:08:23,463
+Debit the gain, and credit the receivable.
+
+156
+00:08:23,463 --> 00:08:27,783
+That's $600,000 again, and
+it's only a coincidence.
+
+157
+00:08:27,783 --> 00:08:30,970
+They're different accounts,
+so enter them separately.
+
+158
+00:08:31,670 --> 00:08:33,190
+Now prove it.
+
+159
+00:08:33,190 --> 00:08:37,910
+The note and the books describe the
+same things, so put them side by side.
+
+160
+00:08:38,070 --> 00:08:42,813
+Kessock: the note says
+$400,000, and after your entry,
+
+161
+00:08:42,813 --> 00:08:45,110
+so does the liability.
+
+162
+00:08:45,270 --> 00:08:49,190
+For the fines and Ollinger,
+nothing in either one.
+
+163
+00:08:49,190 --> 00:08:51,270
+Torrance, nothing.
+
+164
+00:08:51,270 --> 00:08:52,950
+And Marrow Lane.
+
+165
+00:08:52,950 --> 00:08:55,470
+The note says that there's no liability,
+
+166
+00:08:55,470 --> 00:08:58,710
+but the $40,000 is still on the books.
+
+167
+00:08:58,710 --> 00:09:01,110
+Part 2 doesn't ask for that entry.
+
+168
+00:09:01,110 --> 00:09:04,070
+In real life, you'd have
+to reverse it, too.
+
+169
+00:09:04,070 --> 00:09:06,470
+This check is how you'd catch it.
+
+170
+00:09:06,470 --> 00:09:08,390
+And here's something else to see.
+
+171
+00:09:08,390 --> 00:09:12,070
+The draft had $600,000 too much expense,
+
+172
+00:09:12,070 --> 00:09:15,910
+and $600,000 of gain
+that it shouldn't have.
+
+173
+00:09:15,910 --> 00:09:19,030
+Then there's the guarantee's $40,000.
+
+174
+00:09:19,030 --> 00:09:23,670
+Add it all up, and the total
+is off by only $40,000.
+
+175
+00:09:23,670 --> 00:09:26,390
+Two big mistakes canceled out.
+
+176
+00:09:26,390 --> 00:09:30,464
+So don't trust a draft because
+its bottom line looks reasonable.
+
+177
+00:09:31,164 --> 00:09:32,839
+Here are the habits.
+
+178
+00:09:33,079 --> 00:09:37,639
+Read every part first, because
+one part often feeds another.
+
+179
+00:09:37,639 --> 00:09:40,914
+Answer the lawyers' letter
+before you read the draft,
+
+180
+00:09:40,914 --> 00:09:43,559
+so that the draft can't answer for you.
+
+181
+00:09:43,559 --> 00:09:45,399
+Ask whose number it is.
+
+182
+00:09:45,399 --> 00:09:48,422
+A plaintiff's demand,
+another company's fine,
+
+183
+00:09:48,422 --> 00:09:51,399
+and a bank's fee aren't Loxley's loss.
+
+184
+00:09:51,399 --> 00:09:54,919
+When you fix one sentence,
+read the next one again.
+
+185
+00:09:54,919 --> 00:09:56,759
+And prove the total.
+
+186
+00:09:56,759 --> 00:10:00,028
+The note and the books
+should tell the same story.
+
+187
+00:10:00,728 --> 00:10:04,728
+That's contingencies, from the
+lawyers' letter to the entries.
+
+188
+00:10:04,728 --> 00:10:09,900
+The simulation is free on cpabear.com,
+with another one on contingencies,
+
+189
+00:10:09,900 --> 00:10:11,608
+and the full chapter.
+
+190
+00:10:11,608 --> 00:10:15,593
+In the next video, we'll start
+on bonds and notes, and first,
+
+191
+00:10:15,593 --> 00:10:19,288
+the one tool that all of
+them need: present value.
+
+192
+00:10:19,288 --> 00:10:20,338
+See you there.

@@ -1,0 +1,713 @@
+1
+00:00:00,600 --> 00:00:03,440
+Grizzly and Panda own a business together.
+
+2
+00:00:03,440 --> 00:00:09,880
+It's called Den Partners, and
+this year, it earned $140,000.
+
+3
+00:00:09,880 --> 00:00:12,000
+Grizzly put in most of the money.
+
+4
+00:00:12,000 --> 00:00:15,520
+Panda put in less, but
+works there full time.
+
+5
+00:00:15,520 --> 00:00:19,240
+And nobody ever wrote down
+how to share the profit.
+
+6
+00:00:19,240 --> 00:00:21,160
+So who gets more of it?
+
+7
+00:00:21,160 --> 00:00:22,467
+Neither one.
+
+8
+00:00:22,467 --> 00:00:26,695
+When a partnership agreement is
+silent, the partners share equally,
+
+9
+00:00:26,695 --> 00:00:29,720
+no matter who put in more,
+or who worked harder.
+
+10
+00:00:29,720 --> 00:00:32,280
+That's why partners write things down.
+
+11
+00:00:32,280 --> 00:00:35,584
+In this video, you'll see
+how a partnership starts,
+
+12
+00:00:35,584 --> 00:00:38,843
+and how to divide its
+income, layer by layer.
+
+13
+00:00:39,543 --> 00:00:43,799
+A corporation's equity doesn't
+show what each stockholder has.
+
+14
+00:00:43,799 --> 00:00:49,239
+It's common stock, APIC, and retained
+earnings, for all of them together.
+
+15
+00:00:49,239 --> 00:00:51,239
+A partnership is different.
+
+16
+00:00:51,239 --> 00:00:54,279
+It has one capital
+account for each partner,
+
+17
+00:00:54,279 --> 00:00:57,079
+and Grizzly's stake goes
+in Grizzly's account.
+
+18
+00:00:57,079 --> 00:00:58,439
+The same for Panda.
+
+19
+00:00:58,599 --> 00:01:01,639
+What they put in and what
+they earn makes it go up.
+
+20
+00:01:01,639 --> 00:01:04,439
+What they take out makes it go down.
+
+21
+00:01:04,439 --> 00:01:06,359
+There's one more difference.
+
+22
+00:01:06,359 --> 00:01:09,719
+A partnership doesn't
+pay federal income tax.
+
+23
+00:01:09,719 --> 00:01:11,957
+The income passes through to the partners,
+
+24
+00:01:11,957 --> 00:01:14,519
+and they report it on their own returns.
+
+25
+00:01:14,519 --> 00:01:17,996
+So a partnership has
+no income tax expense.
+
+26
+00:01:18,696 --> 00:01:20,745
+So how do they start?
+
+27
+00:01:20,905 --> 00:01:22,905
+Grizzly's part is easy.
+
+28
+00:01:22,905 --> 00:01:25,665
+It's $200,000 of cash.
+
+29
+00:01:25,665 --> 00:01:27,665
+Panda puts in a building.
+
+30
+00:01:27,665 --> 00:01:31,125
+Record it at today's fair value, $220,000,
+
+31
+00:01:31,125 --> 00:01:34,905
+because that's what Panda
+is really giving up.
+
+32
+00:01:34,905 --> 00:01:38,132
+What Panda paid for it
+years ago doesn't matter.
+
+33
+00:01:38,132 --> 00:01:41,605
+The building still has
+a mortgage of $120,000,
+
+34
+00:01:41,605 --> 00:01:44,425
+and the partnership takes that over.
+
+35
+00:01:44,425 --> 00:01:49,225
+So Panda's capital is only
+the difference, $100,000.
+
+36
+00:01:49,225 --> 00:01:55,092
+That's $300,000 in all, and
+$200,000 of it is Grizzly's.
+
+37
+00:01:55,092 --> 00:01:58,085
+But maybe Panda brings
+years of experience,
+
+38
+00:01:58,085 --> 00:02:00,505
+and they agree to own equal shares.
+
+39
+00:02:00,505 --> 00:02:04,425
+Then each of them starts with $150,000.
+
+40
+00:02:04,425 --> 00:02:07,241
+The extra $50,000 is a bonus to Panda,
+
+41
+00:02:07,241 --> 00:02:10,025
+and it comes out of Grizzly's capital.
+
+42
+00:02:10,025 --> 00:02:11,532
+Under the bonus method,
+
+43
+00:02:11,532 --> 00:02:15,465
+the partnership doesn't record
+Panda's experience as an asset.
+
+44
+00:02:15,465 --> 00:02:18,825
+The total is still $300,000.
+
+45
+00:02:18,825 --> 00:02:22,816
+For the rest of this video, though,
+say that they keep what they put in.
+
+46
+00:02:23,516 --> 00:02:28,303
+Next, Grizzly and Panda write an
+agreement, and it's a common one.
+
+47
+00:02:28,303 --> 00:02:30,303
+It has three layers.
+
+48
+00:02:30,303 --> 00:02:35,399
+First, each partner gets a salary
+allowance: $20,000 for Grizzly,
+
+49
+00:02:35,399 --> 00:02:39,583
+and $60,000 for Panda, who
+does most of the work.
+
+50
+00:02:39,903 --> 00:02:43,343
+Second, each one gets interest on capital.
+
+51
+00:02:43,343 --> 00:02:45,369
+That's 10% of what they had in the
+
+52
+00:02:45,369 --> 00:02:47,823
+partnership at the beginning of the year.
+
+53
+00:02:47,823 --> 00:02:51,023
+And whatever's left is split 60:40.
+
+54
+00:02:51,023 --> 00:02:54,623
+The exam likes to leave
+something out of the agreement.
+
+55
+00:02:54,623 --> 00:02:58,303
+If it says nothing about
+profits, share them equally.
+
+56
+00:02:58,303 --> 00:03:01,722
+If it covers profits, but
+says nothing about losses,
+
+57
+00:03:01,722 --> 00:03:05,025
+share the losses the
+same way as the profits.
+
+58
+00:03:05,725 --> 00:03:09,002
+Let's divide the $140,000.
+
+59
+00:03:09,002 --> 00:03:11,202
+The first layer is salary.
+
+60
+00:03:11,202 --> 00:03:15,562
+$20,000 for Grizzly,
+and $60,000 for Panda.
+
+61
+00:03:15,722 --> 00:03:17,962
+The second layer is interest.
+
+62
+00:03:17,962 --> 00:03:22,601
+10% of Grizzly's $200,000 is $20,000,
+
+63
+00:03:22,601 --> 00:03:27,642
+and 10% of Panda's $100,000 is $10,000.
+
+64
+00:03:27,642 --> 00:03:30,282
+The last layer is whatever's left.
+
+65
+00:03:30,282 --> 00:03:34,362
+Grizzly gets 60% of it,
+and Panda gets 40%.
+
+66
+00:03:34,522 --> 00:03:37,322
+On the exam, set it up as a schedule.
+
+67
+00:03:37,482 --> 00:03:42,482
+Salaries take $80,000, and
+interest takes $30,000.
+
+68
+00:03:42,482 --> 00:03:45,562
+That's $110,000 so far.
+
+69
+00:03:45,562 --> 00:03:50,491
+So there's $30,000 left
+out of the $140,000,
+
+70
+00:03:50,491 --> 00:03:54,842
+and it splits into $18,000 and $12,000.
+
+71
+00:03:54,842 --> 00:04:00,202
+Grizzly gets $58,000,
+and Panda gets $82,000.
+
+72
+00:04:00,202 --> 00:04:03,322
+Add them up, and you should
+be back at net income.
+
+73
+00:04:03,322 --> 00:04:05,749
+If you aren't, you've missed a layer.
+
+74
+00:04:06,449 --> 00:04:08,849
+Now the exam's favorite version.
+
+75
+00:04:09,089 --> 00:04:13,089
+Say that Den Partners earns only $90,000.
+
+76
+00:04:13,089 --> 00:04:19,649
+The salaries and the interest add up
+to $110,000, so there isn't enough.
+
+77
+00:04:19,649 --> 00:04:20,769
+What do you do?
+
+78
+00:04:21,009 --> 00:04:24,209
+You give them out anyway, in full.
+
+79
+00:04:24,209 --> 00:04:27,009
+Then the last layer is negative.
+
+80
+00:04:27,009 --> 00:04:34,689
+It's $90,000, minus $110,000,
+so it's negative $20,000.
+
+81
+00:04:34,689 --> 00:04:38,049
+Split that 60:40, like
+any other remainder.
+
+82
+00:04:38,049 --> 00:04:43,169
+Grizzly loses $12,000,
+and Panda loses $8,000.
+
+83
+00:04:43,169 --> 00:04:50,049
+They end up with $28,000 and
+$62,000, and that's $90,000.
+
+84
+00:04:50,049 --> 00:04:53,889
+It feels wrong to hand out more
+than the partnership earned.
+
+85
+00:04:53,889 --> 00:04:56,529
+But don't cut the allowances down to fit.
+
+86
+00:04:56,529 --> 00:04:58,649
+The last layer fixes it.
+
+87
+00:04:59,349 --> 00:05:02,872
+We called it salary, and
+we called it interest,
+
+88
+00:05:02,872 --> 00:05:05,887
+but we never put either one in expenses.
+
+89
+00:05:05,887 --> 00:05:08,327
+That's because they aren't expenses.
+
+90
+00:05:08,327 --> 00:05:11,727
+They're only steps in
+dividing up net income.
+
+91
+00:05:11,727 --> 00:05:15,191
+So if a question gives
+you revenue and expenses,
+
+92
+00:05:15,191 --> 00:05:17,887
+don't subtract the salary allowances.
+
+93
+00:05:17,887 --> 00:05:19,887
+A loan is different.
+
+94
+00:05:19,887 --> 00:05:24,447
+Say that Panda lends the partnership
+some money, apart from any capital.
+
+95
+00:05:24,447 --> 00:05:28,607
+Now Panda is a lender, and
+the loan is a liability.
+
+96
+00:05:28,607 --> 00:05:30,986
+The interest on it is a real expense,
+
+97
+00:05:30,986 --> 00:05:34,640
+and it lowers net income
+before you divide anything.
+
+98
+00:05:35,340 --> 00:05:37,998
+An agreement can add a twist or two.
+
+99
+00:05:37,998 --> 00:05:39,278
+Here's the first.
+
+100
+00:05:39,438 --> 00:05:42,305
+The interest might be on average capital,
+
+101
+00:05:42,305 --> 00:05:44,638
+instead of the beginning balance.
+
+102
+00:05:44,638 --> 00:05:49,678
+Say that Grizzly has $200,000 in
+the partnership until July 1,
+
+103
+00:05:49,678 --> 00:05:52,838
+and then puts in another $40,000.
+
+104
+00:05:52,838 --> 00:05:59,518
+That's $200,000 for half of the year,
+and $240,000 for the other half.
+
+105
+00:05:59,518 --> 00:06:05,225
+Weight each one by its months,
+and the average is $220,000.
+
+106
+00:06:05,225 --> 00:06:09,998
+At 10%, Grizzly's interest is $22,000.
+
+107
+00:06:09,998 --> 00:06:14,078
+The second twist is a bonus for
+the partner who runs things.
+
+108
+00:06:14,078 --> 00:06:21,438
+Say it's 20% of net income after the
+bonus, and net income is $120,000.
+
+109
+00:06:21,438 --> 00:06:29,118
+20% of $120,000 is $24,000, but
+that's measured before the bonus.
+
+110
+00:06:29,118 --> 00:06:34,398
+Instead, multiply by
+0.20, and divide by 1.20.
+
+111
+00:06:34,398 --> 00:06:36,665
+That's $20,000.
+
+112
+00:06:36,665 --> 00:06:37,998
+And you can check it.
+
+113
+00:06:37,998 --> 00:06:44,272
+After the bonus, there's $100,000
+left, and 20% of that is $20,000.
+
+114
+00:06:44,972 --> 00:06:48,492
+Now go back to the good
+year, and close the books.
+
+115
+00:06:48,492 --> 00:06:52,372
+Debit income summary for the $140,000,
+
+116
+00:06:52,372 --> 00:06:55,852
+and credit each partner's
+capital for a share of it.
+
+117
+00:06:55,852 --> 00:06:58,972
+Partners also take money
+out during the year.
+
+118
+00:06:58,972 --> 00:07:03,772
+Those are called drawings, and each
+one is debited to a drawing account.
+
+119
+00:07:04,012 --> 00:07:07,132
+Say that Panda took out $40,000.
+
+120
+00:07:07,132 --> 00:07:09,972
+At the end of the year,
+debit Panda's capital,
+
+121
+00:07:09,972 --> 00:07:12,172
+and credit the drawing account.
+
+122
+00:07:12,172 --> 00:07:20,092
+So Panda started with $100,000,
+earned $82,000, and took out $40,000.
+
+123
+00:07:20,092 --> 00:07:23,532
+That leaves $142,000.
+
+124
+00:07:23,532 --> 00:07:26,292
+Remember that a drawing isn't an expense,
+
+125
+00:07:26,292 --> 00:07:29,010
+and it doesn't change how
+you divide the income.
+
+126
+00:07:29,710 --> 00:07:31,286
+Here's the whole thing.
+
+127
+00:07:31,286 --> 00:07:35,059
+When a partner puts something
+in, record its fair value,
+
+128
+00:07:35,059 --> 00:07:37,766
+less any debt that comes with it.
+
+129
+00:07:37,766 --> 00:07:42,006
+If the agreement says nothing
+about profits, share them equally.
+
+130
+00:07:42,006 --> 00:07:46,546
+If there are allowances for salary
+and interest, give them out in full,
+
+131
+00:07:46,546 --> 00:07:48,966
+and never call them an expense.
+
+132
+00:07:49,126 --> 00:07:53,846
+Then split the rest in the agreed
+ratio, even if it's negative.
+
+133
+00:07:53,846 --> 00:07:56,166
+And drawings come out of capital.
+
+134
+00:07:56,166 --> 00:07:59,119
+They have nothing to do
+with dividing the income.
+
+135
+00:07:59,819 --> 00:08:02,209
+Now you try one from the book.
+
+136
+00:08:02,209 --> 00:08:06,285
+Grizzly and Panda are starting
+another partnership, and this time,
+
+137
+00:08:06,285 --> 00:08:08,449
+Grizzly puts in the property.
+
+138
+00:08:08,689 --> 00:08:10,695
+Look at what comes along with it,
+
+139
+00:08:10,695 --> 00:08:13,729
+and at which of the
+numbers belong to Grizzly.
+
+140
+00:08:13,729 --> 00:08:16,088
+Stop the video here, and work it out.
+
+141
+00:08:24,788 --> 00:08:27,068
+It works like the building you saw.
+
+142
+00:08:27,068 --> 00:08:31,908
+Record the land at its fair
+value today, $250,000.
+
+143
+00:08:31,908 --> 00:08:37,028
+The $140,000 that Grizzly paid
+for it years ago doesn't matter.
+
+144
+00:08:37,028 --> 00:08:40,503
+The partnership takes over
+the $90,000 mortgage,
+
+145
+00:08:40,503 --> 00:08:43,535
+so that part isn't Grizzly's contribution.
+
+146
+00:08:43,535 --> 00:08:47,788
+The rest is, and it's $160,000.
+
+147
+00:08:47,788 --> 00:08:50,519
+You don't need Panda's cash and inventory,
+
+148
+00:08:50,519 --> 00:08:53,028
+because they go into Panda's capital.
+
+149
+00:08:53,028 --> 00:08:54,868
+Now the wrong answers.
+
+150
+00:08:54,868 --> 00:09:00,228
+$50,000 takes off the mortgage,
+but it starts from the old cost.
+
+151
+00:09:00,228 --> 00:09:05,428
+$140,000 is just the old
+cost, with nothing taken off.
+
+152
+00:09:05,428 --> 00:09:09,255
+And $250,000 has the
+right value for the land,
+
+153
+00:09:09,255 --> 00:09:14,296
+but it forgets that the
+partnership now owes the $90,000.
+
+154
+00:09:14,996 --> 00:09:17,554
+That's how partners divide their income.
+
+155
+00:09:17,554 --> 00:09:20,536
+The full chapter is free on cpabear.com,
+
+156
+00:09:20,536 --> 00:09:24,034
+along with practice
+questions and a simulation.
+
+157
+00:09:24,034 --> 00:09:28,128
+In the next video, a new partner
+joins, another one leaves,
+
+158
+00:09:28,128 --> 00:09:31,074
+and then the whole partnership shuts down.
+
+159
+00:09:31,074 --> 00:09:32,104
+See you there.

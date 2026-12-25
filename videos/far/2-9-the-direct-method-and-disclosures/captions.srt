@@ -1,0 +1,633 @@
+1
+00:00:00,600 --> 00:00:04,838
+The owner of a small eyeglass
+company asks a simple question.
+
+2
+00:00:04,998 --> 00:00:07,877
+How much cash did we pay
+our suppliers this year?
+
+3
+00:00:08,118 --> 00:00:12,838
+You have a perfectly good statement of
+cash flows, and it can't tell them.
+
+4
+00:00:12,838 --> 00:00:16,278
+It starts with net income,
+adds back depreciation,
+
+5
+00:00:16,278 --> 00:00:18,038
+and makes some adjustments.
+
+6
+00:00:18,038 --> 00:00:20,678
+Suppliers aren't in there anywhere.
+
+7
+00:00:20,918 --> 00:00:23,478
+The direct method answers the question.
+
+8
+00:00:23,478 --> 00:00:25,998
+It shows the cash that
+came in from customers,
+
+9
+00:00:25,998 --> 00:00:29,398
+and the cash that went out
+to suppliers, and so on.
+
+10
+00:00:29,398 --> 00:00:32,838
+Both end at the same $59,000.
+
+11
+00:00:32,998 --> 00:00:37,382
+In this video, you'll learn how to
+build the direct method one line at a
+
+12
+00:00:37,382 --> 00:00:41,745
+time, and what has to be disclosed
+no matter which method you use.
+
+13
+00:00:42,445 --> 00:00:47,288
+This is Spectacled Frame Co.
+Its income statement has sales,
+
+14
+00:00:47,288 --> 00:00:52,168
+cost of goods sold, operating
+expenses, interest, and taxes.
+
+15
+00:00:52,408 --> 00:00:57,928
+Those are accrual numbers, and the
+direct method turns each one into cash.
+
+16
+00:00:57,928 --> 00:01:00,555
+For each line, ask which balance sheet
+
+17
+00:01:00,555 --> 00:01:03,368
+accounts sit between it and the cash.
+
+18
+00:01:03,368 --> 00:01:07,048
+For sales, it's receivables
+and unearned revenue.
+
+19
+00:01:07,048 --> 00:01:11,048
+For cost of goods sold, it's
+inventory and payables.
+
+20
+00:01:11,048 --> 00:01:14,648
+Expenses have prepaid
+and accrued expenses.
+
+21
+00:01:14,648 --> 00:01:17,768
+And interest and taxes have
+payables of their own.
+
+22
+00:01:18,008 --> 00:01:21,345
+Then look at what those
+accounts did during the year.
+
+23
+00:01:22,045 --> 00:01:23,397
+Start with customers.
+
+24
+00:01:23,397 --> 00:01:26,597
+Sales were $500,000.
+
+25
+00:01:26,597 --> 00:01:28,778
+Receivables went up by $20,000,
+
+26
+00:01:28,778 --> 00:01:32,997
+so that much of the year's sales
+hasn't been collected yet.
+
+27
+00:01:32,997 --> 00:01:34,037
+Take it off.
+
+28
+00:01:34,197 --> 00:01:38,357
+But some customers paid a deposit
+on frames they haven't received.
+
+29
+00:01:38,357 --> 00:01:42,757
+That's unearned revenue,
+and it went up by $5,000.
+
+30
+00:01:42,757 --> 00:01:46,837
+The cash is here, even though
+the sale isn't, so add it.
+
+31
+00:01:46,837 --> 00:01:50,741
+The company collected $485,000.
+
+32
+00:01:51,441 --> 00:01:53,750
+Suppliers take two steps.
+
+33
+00:01:53,750 --> 00:01:56,790
+The first one is, how much did we buy?
+
+34
+00:01:56,790 --> 00:02:00,550
+The second is, how much
+of that did we pay for?
+
+35
+00:02:00,550 --> 00:02:06,337
+Inventory started at $60,000
+and ended at $90,000.
+
+36
+00:02:06,337 --> 00:02:12,910
+The company sold $300,000 of it, and
+still ended up with $30,000 more.
+
+37
+00:02:12,910 --> 00:02:16,870
+So it must have bought $330,000.
+
+38
+00:02:16,870 --> 00:02:18,790
+Now go to accounts payable.
+
+39
+00:02:18,790 --> 00:02:21,403
+It started at $40,000.
+
+40
+00:02:21,403 --> 00:02:27,910
+Purchases added $330,000, but
+it ended at only $50,000.
+
+41
+00:02:27,910 --> 00:02:31,910
+So the company paid $320,000.
+
+42
+00:02:31,910 --> 00:02:35,350
+Once you've seen why, you
+can do it in one line.
+
+43
+00:02:35,350 --> 00:02:39,630
+Start with cost of goods sold, and
+add the increase in inventory.
+
+44
+00:02:39,630 --> 00:02:42,230
+Then subtract the increase in payables.
+
+45
+00:02:42,230 --> 00:02:45,308
+It's the same $320,000.
+
+46
+00:02:46,008 --> 00:02:48,370
+Now operating expenses.
+
+47
+00:02:48,370 --> 00:02:52,610
+There's $90,000 for
+wages, rent, and so on.
+
+48
+00:02:52,610 --> 00:02:56,450
+There's also $40,000 of depreciation.
+
+49
+00:02:56,450 --> 00:02:59,410
+In the indirect method, you add it back.
+
+50
+00:02:59,410 --> 00:03:02,130
+In the direct method,
+you just leave it out.
+
+51
+00:03:02,130 --> 00:03:05,250
+Nobody was paid, so
+there's no line for it.
+
+52
+00:03:05,250 --> 00:03:08,370
+A gain on selling
+equipment stays out, too.
+
+53
+00:03:08,370 --> 00:03:11,250
+So start with the $90,000.
+
+54
+00:03:11,250 --> 00:03:14,850
+Prepaid expenses went down by $2,000.
+
+55
+00:03:14,850 --> 00:03:18,402
+The company used up something
+it had paid for last year,
+
+56
+00:03:18,402 --> 00:03:20,450
+so this year's cash is lower.
+
+57
+00:03:20,450 --> 00:03:24,130
+Accrued expenses went up by $3,000.
+
+58
+00:03:24,130 --> 00:03:28,050
+That's a cost it hasn't paid
+yet, so take that off, too.
+
+59
+00:03:28,050 --> 00:03:30,830
+It paid $85,000.
+
+60
+00:03:31,530 --> 00:03:36,043
+Interest and taxes work the
+same way, with one extra step.
+
+61
+00:03:36,203 --> 00:03:38,191
+Before you look at the payable,
+
+62
+00:03:38,191 --> 00:03:41,803
+take out any part of the
+expense that was never cash.
+
+63
+00:03:41,803 --> 00:03:44,843
+Interest expense was $12,000.
+
+64
+00:03:44,843 --> 00:03:48,269
+$2,000 of that was amortization
+of a bond discount,
+
+65
+00:03:48,269 --> 00:03:50,843
+and nobody gets a check for that.
+
+66
+00:03:51,003 --> 00:03:53,966
+Then interest payable went down by $1,000,
+
+67
+00:03:53,966 --> 00:03:58,923
+so the company paid this year's
+interest and some of last year's.
+
+68
+00:03:58,923 --> 00:03:59,723
+Add it.
+
+69
+00:03:59,723 --> 00:04:02,203
+It paid $11,000.
+
+70
+00:04:02,603 --> 00:04:03,883
+Now taxes.
+
+71
+00:04:03,883 --> 00:04:06,763
+The expense was $15,000.
+
+72
+00:04:06,763 --> 00:04:10,923
+The deferred tax liability
+went up by $4,000.
+
+73
+00:04:10,923 --> 00:04:15,243
+That's expense now, but no
+cash yet, so subtract it.
+
+74
+00:04:15,243 --> 00:04:20,123
+Taxes payable went up by
+$1,000, so subtract that, too.
+
+75
+00:04:20,123 --> 00:04:22,794
+The company paid $10,000.
+
+76
+00:04:23,494 --> 00:04:25,311
+Here's the finished section.
+
+77
+00:04:25,471 --> 00:04:29,151
+$485,000 in from customers.
+
+78
+00:04:29,311 --> 00:04:33,751
+Then the four payments:
+suppliers, operating expenses,
+
+79
+00:04:33,751 --> 00:04:35,391
+interest, and taxes.
+
+80
+00:04:35,391 --> 00:04:38,111
+That leaves $59,000.
+
+81
+00:04:38,351 --> 00:04:40,351
+Now, here's the catch.
+
+82
+00:04:40,351 --> 00:04:42,283
+If you use the direct method,
+
+83
+00:04:42,283 --> 00:04:44,923
+GAAP also wants a separate schedule that
+
+84
+00:04:44,923 --> 00:04:48,031
+reconciles net income to that same number.
+
+85
+00:04:48,031 --> 00:04:53,151
+Depreciation and amortization, gains,
+changes in the operating accounts.
+
+86
+00:04:53,311 --> 00:04:55,551
+That's the indirect method.
+
+87
+00:04:55,551 --> 00:04:59,951
+So a company that picks the
+direct method ends up doing both.
+
+88
+00:04:59,951 --> 00:05:02,276
+You'll rarely see it in practice.
+
+89
+00:05:02,976 --> 00:05:05,694
+So what has to come with the statement?
+
+90
+00:05:05,694 --> 00:05:08,894
+With the direct method,
+that reconciliation.
+
+91
+00:05:08,894 --> 00:05:12,922
+With the indirect method, it's
+the two numbers you can't see:
+
+92
+00:05:12,922 --> 00:05:16,974
+cash paid for interest, and
+cash paid for income taxes.
+
+93
+00:05:16,974 --> 00:05:19,534
+You just learned how to find both.
+
+94
+00:05:19,534 --> 00:05:22,739
+If a company added interest
+to the cost of a building,
+
+95
+00:05:22,739 --> 00:05:25,214
+that part stays out of interest paid.
+
+96
+00:05:25,214 --> 00:05:27,134
+It's an investing outflow.
+
+97
+00:05:27,134 --> 00:05:28,554
+And with either method,
+
+98
+00:05:28,554 --> 00:05:33,214
+you disclose the big investing and
+financing deals that didn't use cash.
+
+99
+00:05:33,214 --> 00:05:34,334
+Here are two.
+
+100
+00:05:34,334 --> 00:05:38,174
+Spectacled leases new lab
+equipment with a finance lease.
+
+101
+00:05:38,174 --> 00:05:42,574
+It has the equipment and it has
+the debt, but no cash moved.
+
+102
+00:05:42,574 --> 00:05:46,174
+And some of its bondholders
+trade their bonds for stock.
+
+103
+00:05:46,174 --> 00:05:50,288
+Leave them both off the statement,
+and put them in a schedule or a note.
+
+104
+00:05:50,988 --> 00:05:52,655
+Here it is on one screen.
+
+105
+00:05:52,655 --> 00:05:57,289
+Cash from customers is sales,
+minus the increase in receivables,
+
+106
+00:05:57,289 --> 00:05:59,855
+plus the increase in unearned revenue.
+
+107
+00:05:59,855 --> 00:06:05,341
+Cash to suppliers is cost of goods
+sold, plus the increase in inventory,
+
+108
+00:06:05,341 --> 00:06:07,567
+minus the increase in payables.
+
+109
+00:06:07,567 --> 00:06:11,180
+For operating expenses,
+leave out depreciation,
+
+110
+00:06:11,180 --> 00:06:15,722
+add the increase in prepaids, and
+subtract the increase in accruals.
+
+111
+00:06:15,722 --> 00:06:18,835
+If an account went down, flip the sign.
+
+112
+00:06:18,835 --> 00:06:23,247
+For interest and taxes, take
+out the noncash part first.
+
+113
+00:06:23,247 --> 00:06:28,633
+And noncash deals are disclosed,
+not reported on the statement.
+
+114
+00:06:29,333 --> 00:06:30,763
+Now you try one.
+
+115
+00:06:30,923 --> 00:06:32,923
+This question is from the book.
+
+116
+00:06:33,163 --> 00:06:37,723
+Panda Industries wants to know how
+much cash it paid to suppliers.
+
+117
+00:06:37,883 --> 00:06:41,483
+One of the numbers in the list
+is there to distract you.
+
+118
+00:06:41,483 --> 00:06:44,843
+And watch the direction that
+accounts payable moved.
+
+119
+00:06:44,843 --> 00:06:47,294
+Stop the video here, and work it out.
+
+120
+00:06:55,994 --> 00:06:57,001
+Two steps.
+
+121
+00:06:57,001 --> 00:07:00,761
+Cost of goods sold is $900,000.
+
+122
+00:07:00,761 --> 00:07:06,841
+Inventory went up by $40,000, so
+Panda bought more than it sold.
+
+123
+00:07:06,841 --> 00:07:10,281
+Purchases were $940,000.
+
+124
+00:07:10,281 --> 00:07:14,201
+Accounts payable went down by $15,000.
+
+125
+00:07:14,201 --> 00:07:16,404
+Panda paid for everything it bought,
+
+126
+00:07:16,404 --> 00:07:19,441
+and then paid off some of
+last year's bills, too.
+
+127
+00:07:19,441 --> 00:07:20,681
+So add it.
+
+128
+00:07:20,681 --> 00:07:23,961
+That's $955,000.
+
+129
+00:07:23,961 --> 00:07:28,521
+The $25,000 increase in
+receivables was the distraction.
+
+130
+00:07:28,521 --> 00:07:30,281
+It belongs with customers.
+
+131
+00:07:30,921 --> 00:07:32,761
+Now the wrong answers.
+
+132
+00:07:32,761 --> 00:07:38,441
+$875,000 subtracts the
+inventory instead of adding it.
+
+133
+00:07:38,441 --> 00:07:43,481
+$925,000 subtracts the
+decrease in payables.
+
+134
+00:07:43,481 --> 00:07:48,651
+And $940,000 is what Panda
+bought, not what it paid.
+
+135
+00:07:49,351 --> 00:07:50,855
+That's the direct method,
+
+136
+00:07:50,855 --> 00:07:53,987
+and the last piece of the
+statement of cash flows.
+
+137
+00:07:53,987 --> 00:07:56,917
+The full chapter is free on cpabear.com,
+
+138
+00:07:56,917 --> 00:08:01,987
+along with practice questions and
+a simulation on this exact skill.
+
+139
+00:08:01,987 --> 00:08:05,576
+In the next video, we'll turn to
+the notes: what they have to say,
+
+140
+00:08:05,576 --> 00:08:08,467
+and how to check them
+against the statements.
+
+141
+00:08:08,467 --> 00:08:09,486
+See you there.

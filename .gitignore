@@ -12,6 +12,11 @@ node_modules
 .ask-ai-batches
 /apps/web/content/illustration-styles/.batch.json
 /apps/web/content/illustration-styles/requests.jsonl
+# The videos' narration and renders (see videos/README.md)
+/.venv
+/videos/**/*.mp4
+/videos/build
+/videos/__pycache__
 
 # Compiled JavaScript copies of the TypeScript sources. Webpack resolves .js
 # before .tsx, so a stray copy silently overrides the real component.

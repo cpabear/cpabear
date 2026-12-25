@@ -1,0 +1,735 @@
+1
+00:00:00,600 --> 00:00:02,193
+"We've already done that."
+
+2
+00:00:02,193 --> 00:00:05,418
+It's your first day at Sun
+Bear Hotels, and that's Quinn,
+
+3
+00:00:05,418 --> 00:00:07,153
+who runs internal audit.
+
+4
+00:00:07,313 --> 00:00:10,753
+Quinn's team tested 500
+invoices this year.
+
+5
+00:00:10,753 --> 00:00:12,753
+It went to every hotel.
+
+6
+00:00:12,753 --> 00:00:15,633
+It found three problems,
+and they've been fixed.
+
+7
+00:00:15,633 --> 00:00:19,313
+It's all in these binders, and
+it would save you two weeks.
+
+8
+00:00:19,313 --> 00:00:20,433
+Do you take it?
+
+9
+00:00:20,593 --> 00:00:25,153
+If you say yes to all of it,
+your client is auditing itself.
+
+10
+00:00:25,153 --> 00:00:27,923
+If you say no, you'll do two weeks of work
+
+11
+00:00:27,923 --> 00:00:30,433
+that somebody's already done well.
+
+12
+00:00:30,433 --> 00:00:34,601
+In this video, you'll learn whose
+work you can use, how much of it,
+
+13
+00:00:34,601 --> 00:00:37,453
+and what you always have to do yourself.
+
+14
+00:00:38,153 --> 00:00:40,304
+Start with a yes or no.
+
+15
+00:00:40,304 --> 00:00:42,224
+You ask three questions.
+
+16
+00:00:42,224 --> 00:00:46,944
+First, can they say what they find,
+even if the boss won't like it?
+
+17
+00:00:46,944 --> 00:00:48,624
+That's objectivity.
+
+18
+00:00:48,784 --> 00:00:51,184
+Second, are they good at it?
+
+19
+00:00:51,184 --> 00:00:53,584
+Look at their training
+and their experience.
+
+20
+00:00:53,584 --> 00:00:55,184
+That's competence.
+
+21
+00:00:55,184 --> 00:00:58,289
+And third, do they plan
+the work, write it down,
+
+22
+00:00:58,289 --> 00:01:00,544
+and have somebody review it?
+
+23
+00:01:00,544 --> 00:01:04,704
+The standard calls that a systematic
+and disciplined approach.
+
+24
+00:01:04,704 --> 00:01:09,104
+If any one of them is a no, you
+don't use their work at all.
+
+25
+00:01:09,104 --> 00:01:11,744
+If you get three yeses, you can.
+
+26
+00:01:11,744 --> 00:01:13,744
+Quinn has all three.
+
+27
+00:01:13,904 --> 00:01:17,984
+Quinn reports to the audit committee,
+which sets Quinn's pay, too.
+
+28
+00:01:17,984 --> 00:01:20,944
+And the team doesn't run
+anything in the hotels.
+
+29
+00:01:21,424 --> 00:01:23,264
+Now change one thing.
+
+30
+00:01:23,264 --> 00:01:25,584
+Say that Quinn works for the CFO.
+
+31
+00:01:25,584 --> 00:01:27,664
+The CFO decides on the raise.
+
+32
+00:01:27,664 --> 00:01:30,464
+And the team helps to close
+the books every month.
+
+33
+00:01:30,464 --> 00:01:32,464
+They're the same smart people.
+
+34
+00:01:32,464 --> 00:01:34,704
+Can you still use their work?
+
+35
+00:01:34,704 --> 00:01:35,344
+No.
+
+36
+00:01:35,344 --> 00:01:37,649
+Quinn would be checking Quinn's own books,
+
+37
+00:01:37,649 --> 00:01:40,784
+and reporting it to the person
+whose numbers they are.
+
+38
+00:01:40,784 --> 00:01:42,887
+Being good at it doesn't fix that.
+
+39
+00:01:43,587 --> 00:01:45,425
+So the answer's yes.
+
+40
+00:01:45,425 --> 00:01:47,425
+How much can you use?
+
+41
+00:01:47,425 --> 00:01:49,665
+It depends on what's being tested.
+
+42
+00:01:49,825 --> 00:01:52,465
+Take the invoices for soap and towels.
+
+43
+00:01:52,465 --> 00:01:55,745
+Did somebody approve it,
+and does the amount match?
+
+44
+00:01:55,905 --> 00:01:59,345
+There isn't much to argue
+about, and the risk is low.
+
+45
+00:01:59,345 --> 00:02:01,825
+You can let their work carry most of that.
+
+46
+00:02:01,985 --> 00:02:06,865
+The bank account for the payroll has
+a bit more risk, so you do more.
+
+47
+00:02:07,105 --> 00:02:09,425
+And then there are bad debts.
+
+48
+00:02:09,585 --> 00:02:12,945
+How much of what customers
+owe will never come in?
+
+49
+00:02:13,105 --> 00:02:16,145
+That's an estimate, and it takes judgment.
+
+50
+00:02:16,305 --> 00:02:18,065
+So it's yours.
+
+51
+00:02:18,065 --> 00:02:22,625
+You make every big judgment in the
+audit, and you never hand one over.
+
+52
+00:02:22,865 --> 00:02:26,363
+So the scale tips toward you
+when there's more judgment,
+
+53
+00:02:26,363 --> 00:02:27,897
+when the risk is higher,
+
+54
+00:02:27,897 --> 00:02:31,857
+and when their objectivity or
+their skill isn't as strong.
+
+55
+00:02:32,557 --> 00:02:35,997
+Now, you've decided to use
+the work on the invoices.
+
+56
+00:02:35,997 --> 00:02:38,397
+There are 500 of them.
+
+57
+00:02:38,397 --> 00:02:41,037
+Do you just put the binder in your files?
+
+58
+00:02:41,037 --> 00:02:41,837
+No.
+
+59
+00:02:41,837 --> 00:02:46,637
+You pick some, 40 maybe, and you
+do the same steps over again.
+
+60
+00:02:46,797 --> 00:02:48,637
+Do you get what they got?
+
+61
+00:02:48,637 --> 00:02:52,157
+If you do, the rest of it
+is probably good, too.
+
+62
+00:02:52,157 --> 00:02:56,237
+If you don't, you've learned
+something about all 500.
+
+63
+00:02:56,237 --> 00:02:59,960
+Then you write down why you could
+use their work, what you used,
+
+64
+00:02:59,960 --> 00:03:02,022
+and what you did to check it.
+
+65
+00:03:02,722 --> 00:03:05,169
+There's another way that Quinn could help.
+
+66
+00:03:05,169 --> 00:03:09,671
+Instead of using what the team already
+did, you borrow two of its people,
+
+67
+00:03:09,671 --> 00:03:11,489
+and they work for you.
+
+68
+00:03:11,489 --> 00:03:14,049
+That's called direct assistance.
+
+69
+00:03:14,049 --> 00:03:16,617
+Before they start, you get
+a letter from Sun Bear,
+
+70
+00:03:16,617 --> 00:03:19,689
+which says that they're allowed
+to follow your instructions,
+
+71
+00:03:19,689 --> 00:03:22,129
+and that nobody will get in the way.
+
+72
+00:03:22,129 --> 00:03:24,369
+You also look at each person.
+
+73
+00:03:24,369 --> 00:03:25,724
+Are they skilled enough,
+
+74
+00:03:25,724 --> 00:03:29,729
+and is there anything that would
+make it hard for them to be honest?
+
+75
+00:03:29,729 --> 00:03:33,982
+Then you tell them what to do, you
+supervise it, and you review it,
+
+76
+00:03:33,982 --> 00:03:36,449
+like you would with anybody on your team.
+
+77
+00:03:36,449 --> 00:03:40,049
+The PCAOB allows this for
+public companies, too.
+
+78
+00:03:40,209 --> 00:03:42,171
+But Sun Bear isn't public,
+
+79
+00:03:42,171 --> 00:03:46,529
+and the AICPA has four things
+that you can't give them.
+
+80
+00:03:46,529 --> 00:03:49,249
+Anything that takes a big judgment.
+
+81
+00:03:49,249 --> 00:03:53,569
+Anything where the risk is high,
+unless it hardly takes any judgment.
+
+82
+00:03:53,569 --> 00:03:56,724
+Anything that they've already
+worked on and reported on,
+
+83
+00:03:56,724 --> 00:03:59,329
+because then they'd be grading themselves.
+
+84
+00:03:59,329 --> 00:04:03,329
+And any decision about how much
+you'll trust internal audit.
+
+85
+00:04:03,329 --> 00:04:05,040
+That one's yours.
+
+86
+00:04:05,740 --> 00:04:07,881
+Now a different kind of help.
+
+87
+00:04:08,041 --> 00:04:10,891
+Sun Bear had to write
+down one of its hotels,
+
+88
+00:04:10,891 --> 00:04:14,681
+and it hired an appraiser to
+say what the hotel's worth.
+
+89
+00:04:14,681 --> 00:04:19,161
+You don't value hotels for a living,
+so you hire an appraiser, too.
+
+90
+00:04:19,321 --> 00:04:22,281
+The standards call them both specialists.
+
+91
+00:04:22,281 --> 00:04:26,361
+That means experts in something
+other than accounting or auditing.
+
+92
+00:04:26,521 --> 00:04:30,681
+The first one works for Sun Bear,
+and the second one works for you.
+
+93
+00:04:30,841 --> 00:04:33,241
+Sun Bear's number goes into the books.
+
+94
+00:04:33,241 --> 00:04:35,641
+Yours is what you compare it with.
+
+95
+00:04:35,641 --> 00:04:38,548
+For both of them, you ask
+if they're good at it,
+
+96
+00:04:38,548 --> 00:04:41,001
+and if they've got any ties to Sun Bear.
+
+97
+00:04:41,001 --> 00:04:45,001
+With theirs, you look at the work,
+and decide if it's good evidence.
+
+98
+00:04:45,001 --> 00:04:49,960
+With yours, you also agree on the job
+before it starts: what it will do,
+
+99
+00:04:49,960 --> 00:04:52,746
+who does what, how you'll stay in touch,
+
+100
+00:04:52,746 --> 00:04:56,475
+and that it keeps Sun
+Bear's information private.
+
+101
+00:04:57,175 --> 00:04:59,486
+Here's what your appraiser sent you.
+
+102
+00:04:59,486 --> 00:05:04,385
+Sun Bear's books say that the
+hotel's worth $14 million,
+
+103
+00:05:04,385 --> 00:05:07,806
+and your appraiser got $14.2 million.
+
+104
+00:05:07,806 --> 00:05:09,646
+That's really close.
+
+105
+00:05:09,646 --> 00:05:11,166
+Would you sign off on it?
+
+106
+00:05:11,566 --> 00:05:13,646
+Look at what's on the right first.
+
+107
+00:05:13,646 --> 00:05:15,886
+Something's wrong with this estimate.
+
+108
+00:05:15,886 --> 00:05:17,006
+What is it?
+
+109
+00:05:17,006 --> 00:05:19,625
+Stop the video here, and work it out.
+
+110
+00:05:27,225 --> 00:05:30,603
+It assumes that 80% of the rooms are full.
+
+111
+00:05:30,603 --> 00:05:34,563
+But you were there in October,
+and the south wing had closed.
+
+112
+00:05:34,563 --> 00:05:36,283
+It's more like half.
+
+113
+00:05:36,283 --> 00:05:40,603
+So you don't throw the report out,
+and you don't just accept it.
+
+114
+00:05:40,603 --> 00:05:44,443
+You call your appraiser, and ask
+for the numbers to be run again.
+
+115
+00:05:44,443 --> 00:05:48,563
+The first answer was $14.2 million.
+
+116
+00:05:48,563 --> 00:05:54,603
+Without the south wing, it drops
+by $5.2 million, to $9 million.
+
+117
+00:05:54,603 --> 00:05:58,203
+And now the books look
+$5 million too high.
+
+118
+00:05:58,203 --> 00:06:02,923
+An expert can be very good, and
+still start with an old number.
+
+119
+00:06:02,923 --> 00:06:05,385
+So you always check what went in.
+
+120
+00:06:06,085 --> 00:06:08,885
+So do you put your appraiser
+in the audit report?
+
+121
+00:06:08,885 --> 00:06:11,285
+It feels like the honest thing to do.
+
+122
+00:06:11,285 --> 00:06:14,389
+But if your opinion is
+clean, you leave it out.
+
+123
+00:06:14,389 --> 00:06:16,959
+A reader might think
+that something's wrong,
+
+124
+00:06:16,959 --> 00:06:20,485
+or that the appraiser is responsible
+for part of the opinion.
+
+125
+00:06:20,485 --> 00:06:24,680
+If your opinion isn't clean,
+and it helps to explain why,
+
+126
+00:06:24,680 --> 00:06:26,439
+then you may mention it.
+
+127
+00:06:26,439 --> 00:06:28,205
+Otherwise, you don't.
+
+128
+00:06:28,205 --> 00:06:32,954
+And if you do, you have to say that it
+doesn't reduce your responsibility.
+
+129
+00:06:32,954 --> 00:06:34,357
+It never does.
+
+130
+00:06:34,357 --> 00:06:38,045
+Not with Quinn, and not
+with the appraiser.
+
+131
+00:06:38,045 --> 00:06:39,806
+The opinion's yours.
+
+132
+00:06:40,506 --> 00:06:43,466
+So, how much can you lean on them?
+
+133
+00:06:43,466 --> 00:06:47,386
+First, are they objective,
+skilled, and orderly?
+
+134
+00:06:47,546 --> 00:06:50,986
+If one of those is missing,
+you can't use the work.
+
+135
+00:06:50,986 --> 00:06:53,912
+If they're all there, you
+do more yourself when
+
+136
+00:06:53,912 --> 00:06:56,506
+there's more judgment, or more risk.
+
+137
+00:06:56,506 --> 00:07:00,826
+If they work for you, you direct
+them, and you review what they did.
+
+138
+00:07:00,826 --> 00:07:04,506
+And with an expert, you check
+what went into the answer.
+
+139
+00:07:04,506 --> 00:07:06,026
+You can share the work.
+
+140
+00:07:06,026 --> 00:07:08,139
+You can't share the opinion.
+
+141
+00:07:08,839 --> 00:07:10,352
+Here's one from the book.
+
+142
+00:07:10,592 --> 00:07:15,125
+Bear Co.'s internal auditors are
+going to work for the audit firm this
+
+143
+00:07:15,125 --> 00:07:17,632
+time, and the letter's already signed.
+
+144
+00:07:17,632 --> 00:07:21,472
+So think about the four things
+that you can't give them.
+
+145
+00:07:21,472 --> 00:07:23,841
+Stop the video here, and work it out.
+
+146
+00:07:32,541 --> 00:07:34,221
+They can vouch the disbursements.
+
+147
+00:07:34,221 --> 00:07:38,221
+They're routine, and the auditor
+picked which ones to test.
+
+148
+00:07:38,221 --> 00:07:39,901
+There's nothing to decide.
+
+149
+00:07:39,901 --> 00:07:42,701
+The payment matches an
+invoice, or it doesn't.
+
+150
+00:07:42,941 --> 00:07:44,541
+What about the others?
+
+151
+00:07:44,541 --> 00:07:48,141
+The assumptions behind a warranty
+reserve are an estimate,
+
+152
+00:07:48,141 --> 00:07:50,621
+so that takes a big judgment.
+
+153
+00:07:50,781 --> 00:07:53,184
+The purchasing controls
+would've been fine,
+
+154
+00:07:53,184 --> 00:07:56,861
+if internal audit hadn't already
+reported on them this year.
+
+155
+00:07:56,861 --> 00:07:58,861
+They can't check their own work.
+
+156
+00:07:58,861 --> 00:08:02,938
+And deciding which of their reports
+you can rely on is a decision that
+
+157
+00:08:02,938 --> 00:08:04,505
+only you can make.
+
+158
+00:08:05,205 --> 00:08:07,045
+So take the help.
+
+159
+00:08:07,045 --> 00:08:10,885
+Just know why you can trust it,
+and check it before you do.
+
+160
+00:08:10,885 --> 00:08:13,600
+The full chapter is free on cpabear.com,
+
+161
+00:08:13,600 --> 00:08:17,045
+along with practice
+questions and simulations.
+
+162
+00:08:17,205 --> 00:08:21,278
+In the next video, there's one
+company, three subsidiaries,
+
+163
+00:08:21,278 --> 00:08:24,165
+and a lot of auditors who've never met.
+
+164
+00:08:24,165 --> 00:08:26,485
+And one of them has to sign.
+
+165
+00:08:26,485 --> 00:08:27,546
+See you there.

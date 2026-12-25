@@ -1,0 +1,707 @@
+1
+00:00:00,600 --> 00:00:02,979
+Here's an ad you've probably seen.
+
+2
+00:00:02,979 --> 00:00:08,259
+Free phone, when you sign up for two
+years of service at $75 a month.
+
+3
+00:00:08,419 --> 00:00:12,179
+A customer signs up, and walks
+out of the store with the phone.
+
+4
+00:00:12,339 --> 00:00:15,219
+How much revenue does the
+company record that day?
+
+5
+00:00:15,779 --> 00:00:18,099
+Nothing, because the phone was free?
+
+6
+00:00:18,099 --> 00:00:20,899
+$75, for the first month?
+
+7
+00:00:20,899 --> 00:00:24,259
+Or $1,800, for the whole deal?
+
+8
+00:00:24,259 --> 00:00:25,779
+It's none of those.
+
+9
+00:00:25,779 --> 00:00:28,419
+It's $720.
+
+10
+00:00:28,419 --> 00:00:31,794
+In the next few minutes, you'll
+see where that number comes from,
+
+11
+00:00:31,794 --> 00:00:35,619
+and you'll be able to do the same
+with other contracts on the exam.
+
+12
+00:00:36,319 --> 00:00:41,400
+The rules are in ASC 606, and
+they come down to one idea.
+
+13
+00:00:41,400 --> 00:00:45,361
+Record revenue when the customer
+gets control of what you promised,
+
+14
+00:00:45,361 --> 00:00:48,920
+in the amount you expect to
+be entitled to in return.
+
+15
+00:00:49,160 --> 00:00:53,000
+To apply that idea, you
+take five steps, in order.
+
+16
+00:00:53,240 --> 00:00:55,160
+Identify the contract.
+
+17
+00:00:55,160 --> 00:00:57,450
+Identify the performance obligations,
+
+18
+00:00:57,450 --> 00:00:59,960
+which are just the separate promises.
+
+19
+00:00:59,960 --> 00:01:02,280
+Determine the transaction price.
+
+20
+00:01:02,280 --> 00:01:04,760
+Allocate that price to the promises.
+
+21
+00:01:04,760 --> 00:01:08,840
+And recognize revenue as
+you keep each promise.
+
+22
+00:01:08,840 --> 00:01:12,225
+We'll take all five with
+one company, Polar Co.,
+
+23
+00:01:12,225 --> 00:01:14,904
+and one contract: the phone deal.
+
+24
+00:01:15,604 --> 00:01:16,395
+Step one.
+
+25
+00:01:16,395 --> 00:01:18,075
+Is there a contract?
+
+26
+00:01:18,075 --> 00:01:20,635
+Not every agreement counts.
+
+27
+00:01:20,635 --> 00:01:23,195
+It has to pass five tests.
+
+28
+00:01:23,195 --> 00:01:26,715
+Both sides have approved it,
+and they're committed to it.
+
+29
+00:01:26,715 --> 00:01:30,315
+A signature works, but
+so does a verbal yes.
+
+30
+00:01:30,475 --> 00:01:33,195
+You can tell what each
+side has a right to.
+
+31
+00:01:33,195 --> 00:01:36,555
+You can tell how and when
+the customer will pay.
+
+32
+00:01:36,555 --> 00:01:38,795
+The deal has commercial substance,
+
+33
+00:01:38,795 --> 00:01:42,555
+which means it changes the
+company's future cash flows.
+
+34
+00:01:42,555 --> 00:01:46,692
+And it's probable that the company
+will collect substantially all of the
+
+35
+00:01:46,692 --> 00:01:48,395
+money it's entitled to.
+
+36
+00:01:48,555 --> 00:01:52,915
+Our customer signed, the terms are
+clear, and their credit is good.
+
+37
+00:01:52,915 --> 00:01:55,035
+So we have a contract.
+
+38
+00:01:55,035 --> 00:01:57,595
+Watch that last test on the exam.
+
+39
+00:01:57,595 --> 00:02:01,555
+If collection isn't probable,
+there's no contract yet.
+
+40
+00:02:01,555 --> 00:02:06,315
+Any cash that comes in is recorded
+as a liability, not revenue.
+
+41
+00:02:06,315 --> 00:02:09,186
+It stays there until the
+deal passes the tests,
+
+42
+00:02:09,186 --> 00:02:14,011
+or until the cash is nonrefundable and
+the company has nothing left to do.
+
+43
+00:02:14,711 --> 00:02:15,902
+Step two.
+
+44
+00:02:16,062 --> 00:02:18,062
+What did Polar promise?
+
+45
+00:02:18,302 --> 00:02:22,839
+It's one contract, but look
+at what's inside: a phone,
+
+46
+00:02:22,839 --> 00:02:25,182
+and two years of service.
+
+47
+00:02:25,182 --> 00:02:27,982
+Is that one promise, or two?
+
+48
+00:02:27,982 --> 00:02:33,462
+A promise stands on its own when it's
+distinct, and that takes two things.
+
+49
+00:02:33,462 --> 00:02:36,803
+First, the customer can
+benefit from it on its own,
+
+50
+00:02:36,803 --> 00:02:39,622
+or with other things that are easy to get.
+
+51
+00:02:39,622 --> 00:02:43,262
+This phone works on any network, so yes.
+
+52
+00:02:43,262 --> 00:02:48,542
+And the service works with a phone the
+customer already has, so yes again.
+
+53
+00:02:48,542 --> 00:02:51,782
+Second, it's separate
+within this contract.
+
+54
+00:02:51,782 --> 00:02:56,182
+Polar isn't combining the phone and
+the service into one new thing,
+
+55
+00:02:56,182 --> 00:02:58,462
+and neither one changes the other.
+
+56
+00:02:58,462 --> 00:03:04,222
+So Polar has two performance
+obligations: the phone, and the service.
+
+57
+00:03:04,222 --> 00:03:07,142
+What about the one-year
+warranty in the box?
+
+58
+00:03:07,142 --> 00:03:10,582
+It only promises that the
+phone works as described.
+
+59
+00:03:10,582 --> 00:03:12,502
+That isn't a separate promise.
+
+60
+00:03:12,502 --> 00:03:15,153
+It's a cost, and Polar accrues it.
+
+61
+00:03:15,853 --> 00:03:16,647
+Step three.
+
+62
+00:03:16,647 --> 00:03:18,487
+What's the price?
+
+63
+00:03:18,647 --> 00:03:23,207
+The customer will pay $75
+a month, for 24 months.
+
+64
+00:03:23,207 --> 00:03:29,047
+That's $1,800, and it's the transaction
+price for the whole contract.
+
+65
+00:03:29,047 --> 00:03:32,487
+Notice that the word
+"free" changes nothing.
+
+66
+00:03:32,487 --> 00:03:35,367
+The customer isn't paying
+zero for the phone.
+
+67
+00:03:35,367 --> 00:03:38,887
+They're paying $1,800 for everything.
+
+68
+00:03:38,887 --> 00:03:42,247
+If the bill also shows
+sales tax, leave it out.
+
+69
+00:03:42,247 --> 00:03:44,807
+Polar only collects it for the state.
+
+70
+00:03:44,807 --> 00:03:47,514
+And because the customer
+pays over two years,
+
+71
+00:03:47,514 --> 00:03:49,985
+we'll assume that any interest built into
+
+72
+00:03:49,985 --> 00:03:52,327
+the price is too small to matter.
+
+73
+00:03:52,887 --> 00:03:56,486
+Bonuses, rebates, and refunds
+can make this step harder,
+
+74
+00:03:56,486 --> 00:03:58,969
+so they get a video of their own.
+
+75
+00:03:59,669 --> 00:04:03,269
+Step four is where the free
+phone gets its number.
+
+76
+00:04:03,429 --> 00:04:06,869
+Ask what each promise
+would sell for on its own.
+
+77
+00:04:06,869 --> 00:04:09,589
+That's its standalone selling price.
+
+78
+00:04:09,589 --> 00:04:13,909
+Polar sells the same
+phone by itself for $800.
+
+79
+00:04:13,909 --> 00:04:20,149
+It sells the service by itself for
+$50 a month, or $1,200 for two years.
+
+80
+00:04:20,149 --> 00:04:23,429
+Bought separately, that's $2,000.
+
+81
+00:04:23,429 --> 00:04:26,869
+But this customer pays $1,800.
+
+82
+00:04:26,869 --> 00:04:32,469
+So there's a $200 discount, and the
+question is, which promise gets it?
+
+83
+00:04:32,629 --> 00:04:34,709
+Both do, in proportion.
+
+84
+00:04:34,709 --> 00:04:42,629
+$1,800 is 90% of $2,000, so each
+promise gets 90% of its own price.
+
+85
+00:04:42,629 --> 00:04:45,429
+The phone gets $720.
+
+86
+00:04:45,429 --> 00:04:48,549
+The service gets $1,080.
+
+87
+00:04:48,549 --> 00:04:52,189
+Add them up, and you're back to $1,800.
+
+88
+00:04:52,189 --> 00:04:53,589
+Always check that.
+
+89
+00:04:53,749 --> 00:04:55,429
+There's one exception.
+
+90
+00:04:55,429 --> 00:04:59,809
+If you have evidence that the whole
+discount belongs to only some of the
+
+91
+00:04:59,809 --> 00:05:01,629
+promises, give it to those.
+
+92
+00:05:01,629 --> 00:05:04,852
+Without that evidence, spread
+it across all of them.
+
+93
+00:05:05,552 --> 00:05:06,889
+Step five.
+
+94
+00:05:06,889 --> 00:05:08,969
+When does Polar record it?
+
+95
+00:05:08,969 --> 00:05:10,830
+Revenue follows control,
+
+96
+00:05:10,830 --> 00:05:15,129
+so ask when the customer gets
+control of each promise.
+
+97
+00:05:15,129 --> 00:05:17,285
+They get control of the phone all at once,
+
+98
+00:05:17,285 --> 00:05:19,369
+when they walk out of the store.
+
+99
+00:05:19,369 --> 00:05:25,449
+That's a point in time, so all
+$720 is revenue on day one.
+
+100
+00:05:25,449 --> 00:05:27,369
+The service is different.
+
+101
+00:05:27,369 --> 00:05:30,523
+The customer uses it up
+as Polar provides it,
+
+102
+00:05:30,523 --> 00:05:33,609
+so Polar keeps that promise over time.
+
+103
+00:05:33,609 --> 00:05:39,609
+$1,080 over 24 months is
+$45 of revenue every month.
+
+104
+00:05:39,609 --> 00:05:41,449
+Now put the two together.
+
+105
+00:05:41,449 --> 00:05:49,209
+$720 on day one, then $45 a month,
+until all $1,800 is recorded.
+
+106
+00:05:49,209 --> 00:05:54,329
+Compare that with the cash, which
+comes in evenly, at $75 a month.
+
+107
+00:05:54,329 --> 00:05:59,129
+Revenue and cash end in the same
+place, but they take different paths.
+
+108
+00:05:59,129 --> 00:06:03,157
+And that gap in the middle has to
+sit somewhere on the balance sheet.
+
+109
+00:06:03,857 --> 00:06:05,535
+So let's post it.
+
+110
+00:06:05,695 --> 00:06:12,375
+On day one, Polar has earned $720,
+but it can't bill for it yet.
+
+111
+00:06:12,375 --> 00:06:16,295
+It gets paid only if it goes
+on to provide the service.
+
+112
+00:06:16,295 --> 00:06:19,095
+So the debit isn't accounts receivable.
+
+113
+00:06:19,095 --> 00:06:22,975
+It's a contract asset, for $720.
+
+114
+00:06:22,975 --> 00:06:25,175
+And the credit is revenue.
+
+115
+00:06:25,175 --> 00:06:28,394
+As with any sale, the
+phone also moves from
+
+116
+00:06:28,394 --> 00:06:30,895
+inventory to cost of goods sold.
+
+117
+00:06:30,895 --> 00:06:32,655
+Then comes each month.
+
+118
+00:06:32,655 --> 00:06:35,415
+The customer pays $75.
+
+119
+00:06:35,415 --> 00:06:38,975
+$45 of that is this
+month's service revenue.
+
+120
+00:06:38,975 --> 00:06:42,575
+The other $30 brings
+down the contract asset.
+
+121
+00:06:42,575 --> 00:06:44,815
+Do that 24 times.
+
+122
+00:06:44,815 --> 00:06:51,630
+$30 a month for 24 months is $720,
+and the contract asset is gone.
+
+123
+00:06:52,330 --> 00:06:55,318
+Here's the whole thing on one screen.
+
+124
+00:06:55,318 --> 00:06:58,758
+One contract, which passed all five tests.
+
+125
+00:06:58,758 --> 00:07:00,158
+Two promises.
+
+126
+00:07:00,158 --> 00:07:02,718
+A price of $1,800.
+
+127
+00:07:02,718 --> 00:07:06,998
+Split $720 and $1,080.
+
+128
+00:07:06,998 --> 00:07:11,998
+And revenue on day one for the phone,
+and month by month for the service.
+
+129
+00:07:11,998 --> 00:07:14,798
+The steps stay the same on every question.
+
+130
+00:07:14,798 --> 00:07:16,524
+Only the facts change.
+
+131
+00:07:17,224 --> 00:07:18,801
+Now you try one.
+
+132
+00:07:18,801 --> 00:07:22,721
+This question is from the
+book, and it's about step one.
+
+133
+00:07:22,721 --> 00:07:26,401
+Panda Industries has an agreement
+to build some equipment.
+
+134
+00:07:26,401 --> 00:07:31,121
+Run each choice past the five
+tests, and find the one that fails.
+
+135
+00:07:31,281 --> 00:07:33,655
+Stop the video here, and work it out.
+
+136
+00:07:42,355 --> 00:07:45,559
+An agreement has to pass all five tests,
+
+137
+00:07:45,559 --> 00:07:48,770
+so failing any one of them is enough.
+
+138
+00:07:48,770 --> 00:07:51,010
+Both sides have to approve it.
+
+139
+00:07:51,170 --> 00:07:55,010
+The rights have to be clear,
+and so do the payment terms.
+
+140
+00:07:55,010 --> 00:07:57,490
+It needs commercial substance.
+
+141
+00:07:57,490 --> 00:08:00,370
+And collection has to be probable.
+
+142
+00:08:00,530 --> 00:08:05,650
+The last choice says that it isn't,
+so Panda has no contract yet.
+
+143
+00:08:05,650 --> 00:08:08,690
+If any cash comes in, it's a liability.
+
+144
+00:08:09,410 --> 00:08:11,330
+Now the wrong answers.
+
+145
+00:08:11,330 --> 00:08:13,730
+Paying after delivery is fine.
+
+146
+00:08:13,730 --> 00:08:16,691
+You can still tell when
+the customer will pay,
+
+147
+00:08:16,691 --> 00:08:18,850
+and that's all the test asks for.
+
+148
+00:08:18,850 --> 00:08:20,997
+A spoken agreement is fine, too,
+
+149
+00:08:20,997 --> 00:08:23,970
+as long as both sides are committed to it.
+
+150
+00:08:23,970 --> 00:08:27,682
+And a bonus for early delivery
+makes the price uncertain,
+
+151
+00:08:27,682 --> 00:08:30,210
+but you deal with that in step three.
+
+152
+00:08:30,210 --> 00:08:33,239
+It doesn't stop the agreement
+from being a contract.
+
+153
+00:08:33,939 --> 00:08:35,859
+That's the five-step model.
+
+154
+00:08:35,859 --> 00:08:38,762
+The full chapter is free on cpabear.com,
+
+155
+00:08:38,762 --> 00:08:42,499
+along with practice
+questions and simulations.
+
+156
+00:08:42,499 --> 00:08:46,594
+In the next video, we'll slow
+down on steps one and two:
+
+157
+00:08:46,594 --> 00:08:49,324
+what happens when a contract changes,
+
+158
+00:08:49,324 --> 00:08:53,299
+and how to tell when a bundle
+is really one promise.
+
+159
+00:08:53,299 --> 00:08:54,376
+See you there.

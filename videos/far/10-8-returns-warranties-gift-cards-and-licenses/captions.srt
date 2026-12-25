@@ -1,0 +1,620 @@
+1
+00:00:00,600 --> 00:00:04,342
+You know those gift cards that
+sit in a drawer for years?
+
+2
+00:00:04,342 --> 00:00:08,342
+Starbucks doesn't expect some
+of that money to ever be spent.
+
+3
+00:00:08,342 --> 00:00:13,142
+And in its 2025 fiscal year,
+it recorded revenue for it:
+
+4
+00:00:13,142 --> 00:00:16,862
+$200.4 million in its own stores,
+
+5
+00:00:16,862 --> 00:00:20,582
+and another $22 million
+in licensed stores.
+
+6
+00:00:20,582 --> 00:00:27,702
+That's $222.4 million, and it's
+in the company's annual report.
+
+7
+00:00:27,862 --> 00:00:32,462
+So how can you record a sale for
+coffee that nobody picked up?
+
+8
+00:00:32,462 --> 00:00:35,862
+And why wouldn't you do it on
+the day you sell the card?
+
+9
+00:00:35,862 --> 00:00:40,214
+In this video, we'll look at five
+deals where you've made the sale,
+
+10
+00:00:40,214 --> 00:00:42,342
+but you may still owe something.
+
+11
+00:00:42,342 --> 00:00:46,054
+Once you see what you owe, the
+revenue takes care of itself.
+
+12
+00:00:46,754 --> 00:00:48,314
+Start with returns.
+
+13
+00:00:48,314 --> 00:00:56,594
+Polar Co. sells 100 speakers for $200
+each, and they cost Polar $120 each.
+
+14
+00:00:56,594 --> 00:01:01,066
+Customers can send them back for a
+full refund, and from experience,
+
+15
+00:01:01,066 --> 00:01:03,394
+Polar expects 5 to come back.
+
+16
+00:01:03,394 --> 00:01:07,154
+It doesn't know which 5, but
+it knows about how many.
+
+17
+00:01:07,154 --> 00:01:10,274
+So the other 95 are the real sale.
+
+18
+00:01:10,274 --> 00:01:18,034
+At $200 each, that's $19,000 of
+revenue, and $11,400 of cost.
+
+19
+00:01:18,034 --> 00:01:19,314
+Now the 5.
+
+20
+00:01:19,314 --> 00:01:24,354
+Polar expects to give back $1,000,
+and that's a refund liability.
+
+21
+00:01:24,354 --> 00:01:29,514
+But it'll also get 5 speakers
+back, and they cost $600.
+
+22
+00:01:29,514 --> 00:01:30,834
+That's an asset.
+
+23
+00:01:30,834 --> 00:01:32,274
+Here are the entries.
+
+24
+00:01:32,434 --> 00:01:35,954
+Debit receivables for the full $20,000.
+
+25
+00:01:35,954 --> 00:01:42,114
+Credit revenue for $19,000, and
+the refund liability for $1,000.
+
+26
+00:01:42,114 --> 00:01:47,154
+On the cost side, $11,400
+is cost of goods sold,
+
+27
+00:01:47,154 --> 00:01:53,474
+$600 is the right of return asset,
+and all $12,000 leaves inventory.
+
+28
+00:01:53,714 --> 00:01:58,754
+The trap is to net the
+$600 against the $1,000.
+
+29
+00:01:58,754 --> 00:02:03,804
+One is money that Polar owes, and the
+other is speakers that it's owed,
+
+30
+00:02:03,804 --> 00:02:05,475
+so they stay apart.
+
+31
+00:02:06,175 --> 00:02:08,415
+Next, warranties.
+
+32
+00:02:08,415 --> 00:02:11,455
+Every speaker comes with
+a one-year warranty.
+
+33
+00:02:11,455 --> 00:02:13,855
+If it breaks, Polar fixes it.
+
+34
+00:02:14,015 --> 00:02:18,318
+That only promises that the
+customer gets what they paid for,
+
+35
+00:02:18,318 --> 00:02:20,015
+a speaker that works.
+
+36
+00:02:20,015 --> 00:02:25,775
+It's not a second promise, so all
+of the $200 is still revenue today.
+
+37
+00:02:25,935 --> 00:02:29,486
+What Polar records is the
+expected cost of the repairs,
+
+38
+00:02:29,486 --> 00:02:32,175
+as a liability on the day of the sale.
+
+39
+00:02:32,175 --> 00:02:34,575
+That's an assurance-type warranty.
+
+40
+00:02:34,735 --> 00:02:38,975
+Polar also sells an
+extended warranty for $48.
+
+41
+00:02:38,975 --> 00:02:43,695
+It lasts two years, and it covers
+you even if you drop the speaker.
+
+42
+00:02:43,695 --> 00:02:46,335
+That goes beyond a speaker that works.
+
+43
+00:02:46,335 --> 00:02:48,095
+It's a service-type warranty,
+
+44
+00:02:48,095 --> 00:02:51,215
+and it's a performance
+obligation of its own.
+
+45
+00:02:51,215 --> 00:02:53,855
+The revenue comes over the two years.
+
+46
+00:02:53,855 --> 00:02:59,935
+If 50 customers buy one, that's
+$2,400, or $100 a month.
+
+47
+00:02:59,935 --> 00:03:03,135
+And if the question doesn't
+tell you which kind it is?
+
+48
+00:03:03,135 --> 00:03:07,815
+A warranty is more likely to be a
+service if the law doesn't require it,
+
+49
+00:03:07,815 --> 00:03:12,694
+if it lasts a long time, or if
+it does more than fix defects.
+
+50
+00:03:13,394 --> 00:03:15,371
+Polar also gives points.
+
+51
+00:03:15,371 --> 00:03:20,731
+A customer pays $400 for speakers,
+and gets points for the next order.
+
+52
+00:03:20,891 --> 00:03:25,771
+After allowing for points that
+never get used, they're worth $100.
+
+53
+00:03:25,931 --> 00:03:28,739
+Nobody gets those points
+without buying first,
+
+54
+00:03:28,739 --> 00:03:30,891
+so they're a material right.
+
+55
+00:03:30,891 --> 00:03:36,331
+That makes them a second promise,
+and it needs a share of the $400.
+
+56
+00:03:36,331 --> 00:03:43,091
+Out of $500 of standalone value,
+the speakers get 80%, or $320,
+
+57
+00:03:43,091 --> 00:03:44,971
+and that's revenue today.
+
+58
+00:03:44,971 --> 00:03:48,538
+The points get $80, and
+that waits until the
+
+59
+00:03:48,538 --> 00:03:50,811
+customer uses them, or they expire.
+
+60
+00:03:50,811 --> 00:03:55,075
+If everybody gets the same discount
+anyway, it isn't a second promise,
+
+61
+00:03:55,075 --> 00:03:57,217
+and there's nothing to defer.
+
+62
+00:03:57,917 --> 00:04:00,237
+Now, back to the gift cards.
+
+63
+00:04:00,237 --> 00:04:03,517
+Polar sells $50,000 of them.
+
+64
+00:04:03,517 --> 00:04:06,836
+On that day it owes $50,000 of speakers,
+
+65
+00:04:06,836 --> 00:04:10,437
+so the whole amount is
+a contract liability.
+
+66
+00:04:10,437 --> 00:04:14,157
+It expects customers to use $45,000.
+
+67
+00:04:14,157 --> 00:04:17,277
+The other $5,000 will sit in a drawer.
+
+68
+00:04:17,277 --> 00:04:20,877
+That's called breakage, and
+Polar expects to keep it.
+
+69
+00:04:20,877 --> 00:04:23,357
+But it can't take it all on day one.
+
+70
+00:04:23,357 --> 00:04:26,837
+It earns the breakage as
+the other cards get used.
+
+71
+00:04:26,837 --> 00:04:30,597
+This year, customers spend $18,000.
+
+72
+00:04:30,597 --> 00:04:33,117
+Compare that with the $45,000 that Polar
+
+73
+00:04:33,117 --> 00:04:36,757
+expects them to use, and it's 40%.
+
+74
+00:04:36,757 --> 00:04:41,077
+The mistake here is to
+divide by the full $50,000.
+
+75
+00:04:41,077 --> 00:04:47,957
+So Polar records the $18,000, plus
+40% of the breakage, which is $2,000.
+
+76
+00:04:47,957 --> 00:04:53,757
+That's $20,000 of revenue, and
+$30,000 is still a liability.
+
+77
+00:04:53,757 --> 00:04:55,877
+Starbucks does it the same way.
+
+78
+00:04:55,877 --> 00:05:00,192
+Its report says that it records breakage
+in proportion to the cards that
+
+79
+00:05:00,192 --> 00:05:01,277
+customers redeem.
+
+80
+00:05:01,277 --> 00:05:02,637
+There's one limit.
+
+81
+00:05:02,637 --> 00:05:06,997
+If a state's unclaimed property law
+says that the unused money goes to
+
+82
+00:05:06,997 --> 00:05:08,797
+the state, it's a liability.
+
+83
+00:05:08,797 --> 00:05:10,479
+It's never revenue.
+
+84
+00:05:11,179 --> 00:05:12,967
+Last, licenses.
+
+85
+00:05:12,967 --> 00:05:16,167
+Sometimes you don't sell a thing.
+
+86
+00:05:16,167 --> 00:05:18,887
+You sell the right to use an idea.
+
+87
+00:05:19,047 --> 00:05:25,127
+Polar sells two of them, for $50,000
+each, and both last five years.
+
+88
+00:05:25,287 --> 00:05:28,247
+The first is a patent
+for its speaker design.
+
+89
+00:05:28,247 --> 00:05:29,367
+That's functional.
+
+90
+00:05:29,367 --> 00:05:32,785
+It works on its own, and
+Polar has nothing more to do,
+
+91
+00:05:32,785 --> 00:05:36,647
+so it's all revenue when the
+customer can start using it.
+
+92
+00:05:36,647 --> 00:05:40,887
+The second is Polar's name, for
+another company's headphones.
+
+93
+00:05:40,887 --> 00:05:42,407
+That's symbolic.
+
+94
+00:05:42,407 --> 00:05:46,978
+A name is valuable mainly because
+Polar keeps up its reputation,
+
+95
+00:05:46,978 --> 00:05:51,527
+so Polar records it over the
+five years, at $10,000 a year.
+
+96
+00:05:51,687 --> 00:05:55,767
+It also gets a royalty of
+5% of the headphone sales.
+
+97
+00:05:55,767 --> 00:05:57,047
+Don't estimate that.
+
+98
+00:05:57,047 --> 00:05:59,447
+Record it as the sales happen.
+
+99
+00:05:59,447 --> 00:06:04,087
+On $200,000 of sales, that's $10,000.
+
+100
+00:06:04,087 --> 00:06:07,127
+And here's a real one,
+from the same report.
+
+101
+00:06:07,127 --> 00:06:10,540
+Nestlé paid Starbucks
+about $7 billion up front,
+
+102
+00:06:10,540 --> 00:06:13,447
+for the rights to sell its products.
+
+103
+00:06:13,607 --> 00:06:16,887
+Starbucks is spreading that over 40 years.
+
+104
+00:06:16,887 --> 00:06:17,847
+Why?
+
+105
+00:06:17,847 --> 00:06:21,664
+Because it has to keep supporting
+the brand that whole time.
+
+106
+00:06:22,364 --> 00:06:24,119
+Here it is on one screen.
+
+107
+00:06:24,119 --> 00:06:28,519
+With returns, record only
+what you expect to keep.
+
+108
+00:06:28,519 --> 00:06:31,312
+For a warranty, ask if it's a service,
+
+109
+00:06:31,312 --> 00:06:34,279
+because a service gets its own revenue.
+
+110
+00:06:34,439 --> 00:06:37,959
+When you give points, some
+of the price has to wait.
+
+111
+00:06:37,959 --> 00:06:42,279
+For gift cards, record the breakage
+as the other cards are used.
+
+112
+00:06:42,279 --> 00:06:45,424
+And for licenses, a patent is revenue now,
+
+113
+00:06:45,424 --> 00:06:48,180
+and a brand is revenue over time.
+
+114
+00:06:48,880 --> 00:06:50,880
+Now you try one from the book.
+
+115
+00:06:51,200 --> 00:06:56,480
+Cub Entertainment sells gift cards,
+and some of them will never be used.
+
+116
+00:06:56,640 --> 00:07:00,960
+Before you do any math, find out
+who gets to keep that money.
+
+117
+00:07:01,440 --> 00:07:03,802
+Stop the video here, and work it out.
+
+118
+00:07:12,502 --> 00:07:18,388
+Customers used $45,000 of the
+cards, so that much is revenue.
+
+119
+00:07:18,388 --> 00:07:22,468
+The other $55,000 is still a liability.
+
+120
+00:07:22,948 --> 00:07:24,948
+Now, what about the breakage?
+
+121
+00:07:24,948 --> 00:07:28,894
+If Cub could keep it, it would
+record half of the $10,000,
+
+122
+00:07:28,894 --> 00:07:33,188
+because half of the cards it
+expects to be used have been used.
+
+123
+00:07:33,188 --> 00:07:37,188
+But here, the law sends the
+unused money to the state.
+
+124
+00:07:37,188 --> 00:07:41,748
+It was never going to be Cub's, so
+there's no breakage revenue at all.
+
+125
+00:07:41,748 --> 00:07:45,668
+The answer is just $45,000.
+
+126
+00:07:45,668 --> 00:07:47,508
+Now the wrong answers.
+
+127
+00:07:47,508 --> 00:07:53,068
+$50,000 adds that $5,000,
+as if Cub got to keep it.
+
+128
+00:07:53,068 --> 00:07:55,378
+$55,000 adds all $10,000,
+
+129
+00:07:55,378 --> 00:08:00,868
+and that's wrong even for a
+company that keeps its breakage.
+
+130
+00:08:00,868 --> 00:08:04,999
+And $100,000 records the cards
+on the day they're sold,
+
+131
+00:08:04,999 --> 00:08:08,202
+before Cub has given anybody anything.
+
+132
+00:08:08,902 --> 00:08:11,782
+That's what you still owe after a sale.
+
+133
+00:08:11,782 --> 00:08:14,628
+The full chapter is free on cpabear.com,
+
+134
+00:08:14,628 --> 00:08:18,102
+along with practice
+questions and simulations.
+
+135
+00:08:18,102 --> 00:08:21,866
+In the next video, we'll work
+through a full simulation,
+
+136
+00:08:21,866 --> 00:08:26,502
+with two long-term contracts, and
+one of them is going to lose money.
+
+137
+00:08:26,502 --> 00:08:27,536
+See you there.

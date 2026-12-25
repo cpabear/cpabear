@@ -1,0 +1,548 @@
+1
+00:00:00,600 --> 00:00:04,763
+Panda Industries had its
+deferred taxes all worked out.
+
+2
+00:00:04,763 --> 00:00:07,443
+Then things started to happen.
+
+3
+00:00:07,443 --> 00:00:09,803
+Congress passes a new tax rate.
+
+4
+00:00:09,803 --> 00:00:13,083
+Panda has a bad year, and loses money.
+
+5
+00:00:13,083 --> 00:00:16,563
+Business gets better, and
+some old doubts go away.
+
+6
+00:00:16,563 --> 00:00:19,758
+And one day, a date goes
+by on the calendar,
+
+7
+00:00:19,758 --> 00:00:22,323
+and nobody from the IRS has called.
+
+8
+00:00:22,323 --> 00:00:24,934
+Each of those changes a tax number,
+
+9
+00:00:24,934 --> 00:00:27,883
+and each one is a favorite on the exam.
+
+10
+00:00:27,883 --> 00:00:30,996
+Here are four short
+problems, one for each.
+
+11
+00:00:31,696 --> 00:00:33,033
+Problem 1.
+
+12
+00:00:33,273 --> 00:00:39,273
+Panda has $200,000 of warranty costs
+that it will deduct in later years.
+
+13
+00:00:39,273 --> 00:00:45,753
+The rate has been 21%, so its
+deferred tax asset is $42,000.
+
+14
+00:00:45,993 --> 00:00:49,353
+In November of Year 1,
+a new law is signed.
+
+15
+00:00:49,353 --> 00:00:53,113
+Starting in Year 2, the rate is 25%.
+
+16
+00:00:53,273 --> 00:00:57,513
+What does that do to Panda's
+tax expense, and in which year?
+
+17
+00:00:58,073 --> 00:01:00,208
+Stop the video here, and work it out.
+
+18
+00:01:08,908 --> 00:01:11,868
+Don't panic when you
+see a higher tax rate.
+
+19
+00:01:11,868 --> 00:01:13,548
+Ask what Panda has.
+
+20
+00:01:13,548 --> 00:01:16,428
+It has deductions that haven't been used.
+
+21
+00:01:16,428 --> 00:01:20,988
+At 21%, they were worth $42,000.
+
+22
+00:01:20,988 --> 00:01:26,108
+At 25%, the same deductions
+are worth $50,000.
+
+23
+00:01:26,108 --> 00:01:32,988
+So the asset grows by $8,000,
+and that's 4% of $200,000.
+
+24
+00:01:32,988 --> 00:01:36,788
+When an asset grows,
+tax expense goes down.
+
+25
+00:01:36,788 --> 00:01:40,773
+And it happens in Year 1, because
+that's when the law was signed,
+
+26
+00:01:40,773 --> 00:01:43,148
+even though the new rate starts later.
+
+27
+00:01:43,148 --> 00:01:44,828
+Now turn it around.
+
+28
+00:01:44,828 --> 00:01:49,988
+A higher rate makes an asset worth
+more, and that lowers the expense.
+
+29
+00:01:49,988 --> 00:01:54,452
+It makes a liability bigger,
+too, but that's more tax to pay,
+
+30
+00:01:54,452 --> 00:01:56,148
+so the expense goes up.
+
+31
+00:01:56,148 --> 00:02:00,188
+And if the law is only a
+proposal, nothing changes.
+
+32
+00:02:00,188 --> 00:02:02,033
+Wait until it's signed.
+
+33
+00:02:02,733 --> 00:02:03,896
+Problem 2.
+
+34
+00:02:03,896 --> 00:02:08,696
+In Year 2, Panda loses $300,000.
+
+35
+00:02:08,696 --> 00:02:12,769
+In Year 3, it's back,
+with $200,000 of taxable
+
+36
+00:02:12,769 --> 00:02:15,736
+income before it uses the loss.
+
+37
+00:02:15,736 --> 00:02:21,416
+The rate is 25%, and nobody doubts
+that Panda will use all of it.
+
+38
+00:02:21,416 --> 00:02:26,696
+So what deferred tax asset is left
+for this loss at the end of Year 3?
+
+39
+00:02:26,936 --> 00:02:29,295
+Stop the video here, and work it out.
+
+40
+00:02:37,995 --> 00:02:39,595
+Two bars will do it.
+
+41
+00:02:39,595 --> 00:02:46,635
+The loss can cover 80% of Year
+3's income, and that's $160,000.
+
+42
+00:02:46,635 --> 00:02:51,275
+The other $40,000 gets taxed,
+no matter how big the loss was.
+
+43
+00:02:51,515 --> 00:02:59,115
+So Panda uses $160,000 of its
+loss, and $140,000 is left.
+
+44
+00:02:59,115 --> 00:03:04,235
+Take 25% of that, and
+the asset is $35,000.
+
+45
+00:03:04,235 --> 00:03:09,595
+If you got $25,000, you let the
+loss wipe out all of the income.
+
+46
+00:03:09,595 --> 00:03:12,395
+The law stops at 80%.
+
+47
+00:03:12,395 --> 00:03:14,635
+And look at the expense for Year 3.
+
+48
+00:03:14,795 --> 00:03:21,195
+There's $10,000 of tax to pay now,
+and $40,000 of the asset is used up.
+
+49
+00:03:21,195 --> 00:03:27,995
+The total is $50,000, and
+that's just 25% of $200,000.
+
+50
+00:03:27,995 --> 00:03:32,043
+The loss was already counted
+as a benefit, back in Year 2.
+
+51
+00:03:32,743 --> 00:03:33,663
+Problem 3.
+
+52
+00:03:33,663 --> 00:03:40,143
+At the end of Year 4, Panda has
+a deferred tax asset of $60,000.
+
+53
+00:03:40,303 --> 00:03:43,580
+But it doubted that it
+would use all of it,
+
+54
+00:03:43,580 --> 00:03:47,103
+so it had a valuation
+allowance of $20,000.
+
+55
+00:03:47,103 --> 00:03:51,103
+A year later, the asset is $75,000.
+
+56
+00:03:51,103 --> 00:03:56,063
+Sales are strong, and Panda needs
+only $5,000 of the allowance.
+
+57
+00:03:56,063 --> 00:04:00,223
+What does all of that do
+to Year 5's tax expense?
+
+58
+00:04:00,223 --> 00:04:02,354
+Stop the video here, and work it out.
+
+59
+00:04:11,054 --> 00:04:14,647
+Take the allowance off
+the asset, in both years.
+
+60
+00:04:14,647 --> 00:04:19,567
+The asset goes from $60,000 to $75,000.
+
+61
+00:04:19,567 --> 00:04:24,687
+The allowance goes from
+$20,000 down to $5,000.
+
+62
+00:04:24,687 --> 00:04:29,130
+So Panda expected to
+use $40,000 a year ago,
+
+63
+00:04:29,130 --> 00:04:32,607
+and now it expects to use $70,000.
+
+64
+00:04:32,607 --> 00:04:36,047
+The asset grew by $15,000.
+
+65
+00:04:36,047 --> 00:04:42,367
+The allowance shrank by $15,000,
+and together, that's $30,000.
+
+66
+00:04:42,367 --> 00:04:47,687
+And that lowers Year 5's tax
+expense, by the whole $30,000.
+
+67
+00:04:47,687 --> 00:04:51,567
+If you stopped at $15,000,
+you did half of it.
+
+68
+00:04:51,567 --> 00:04:54,396
+An allowance that gets
+smaller is good news,
+
+69
+00:04:54,396 --> 00:04:57,247
+and the good news goes to expense, too.
+
+70
+00:04:57,947 --> 00:04:59,657
+And problem 4.
+
+71
+00:04:59,657 --> 00:05:05,177
+Back in Year 2, Panda took a deduction
+that the IRS might not like.
+
+72
+00:05:05,177 --> 00:05:08,937
+It saved $40,000 on the tax return.
+
+73
+00:05:08,937 --> 00:05:13,497
+In the books, Panda counted
+only $25,000 of that,
+
+74
+00:05:13,497 --> 00:05:17,657
+and it kept a liability
+for the other $15,000.
+
+75
+00:05:17,657 --> 00:05:20,057
+The IRS never looked at it.
+
+76
+00:05:20,057 --> 00:05:23,483
+In Year 6, the statute
+of limitations runs out,
+
+77
+00:05:23,483 --> 00:05:26,057
+so it can't look at it anymore.
+
+78
+00:05:26,057 --> 00:05:29,737
+What happens to Panda's
+tax expense in Year 6?
+
+79
+00:05:29,737 --> 00:05:32,098
+Stop the video here, and work it out.
+
+80
+00:05:40,798 --> 00:05:45,424
+In Year 2, Panda counted $25,000.
+
+81
+00:05:45,424 --> 00:05:49,904
+For the next few years, the IRS
+could still ask about the rest,
+
+82
+00:05:49,904 --> 00:05:51,984
+so the liability stayed.
+
+83
+00:05:52,224 --> 00:05:58,624
+In Year 6, time runs out, and nobody
+can take that $15,000 away anymore.
+
+84
+00:05:58,624 --> 00:05:59,904
+Here's the entry.
+
+85
+00:06:00,064 --> 00:06:07,504
+The liability goes away, and tax expense
+goes down by $15,000, in Year 6.
+
+86
+00:06:07,504 --> 00:06:09,904
+Don't go back and change Year 2.
+
+87
+00:06:09,904 --> 00:06:13,424
+Those statements were right, with
+what Panda knew at the time.
+
+88
+00:06:13,424 --> 00:06:16,749
+It would be the same if a
+court ruled Panda's way,
+
+89
+00:06:16,749 --> 00:06:18,784
+or if it settled with the IRS.
+
+90
+00:06:18,784 --> 00:06:22,017
+You record the change in
+the year that it happens.
+
+91
+00:06:22,717 --> 00:06:24,855
+Four events, and one idea.
+
+92
+00:06:24,855 --> 00:06:30,935
+When a new law is signed, remeasure
+what you have, in that same year.
+
+93
+00:06:30,935 --> 00:06:35,983
+When you use a loss, it can cover
+up to 80% of the year's income,
+
+94
+00:06:35,983 --> 00:06:37,975
+and the rest of it waits.
+
+95
+00:06:37,975 --> 00:06:41,206
+When there's less doubt,
+the allowance shrinks,
+
+96
+00:06:41,206 --> 00:06:43,575
+and tax expense goes down with it.
+
+97
+00:06:43,575 --> 00:06:48,111
+And when the IRS runs out of
+time, the liability goes away,
+
+98
+00:06:48,111 --> 00:06:50,535
+and expense falls by that much.
+
+99
+00:06:50,535 --> 00:06:53,624
+Every one of them goes through
+this year's tax expense,
+
+100
+00:06:53,624 --> 00:06:55,844
+and you never reopen an old year.
+
+101
+00:06:56,544 --> 00:06:59,441
+The last question is
+about the balance sheet.
+
+102
+00:06:59,601 --> 00:07:02,321
+Watch who each tax belongs to.
+
+103
+00:07:02,321 --> 00:07:04,856
+Stop the video here, and work it out.
+
+104
+00:07:13,556 --> 00:07:17,839
+Keep the federal amounts in one
+pile, and the state in another.
+
+105
+00:07:17,999 --> 00:07:22,199
+The federal liability is $150,000.
+
+106
+00:07:22,199 --> 00:07:28,386
+The federal asset is $60,000,
+but $20,000 of it is in doubt,
+
+107
+00:07:28,386 --> 00:07:31,119
+so only $40,000 counts.
+
+108
+00:07:31,279 --> 00:07:36,159
+Net them, and you get a
+liability of $110,000.
+
+109
+00:07:36,159 --> 00:07:39,599
+That's the answer, and
+it's all noncurrent.
+
+110
+00:07:39,599 --> 00:07:45,039
+The state asset is $10,000, and it
+can't be used to pay a federal tax.
+
+111
+00:07:45,039 --> 00:07:47,279
+So it goes on a line of its own.
+
+112
+00:07:47,439 --> 00:07:50,479
+$90,000 forgets the allowance.
+
+113
+00:07:50,479 --> 00:07:54,479
+$100,000 mixes the state
+in with the federal.
+
+114
+00:07:54,479 --> 00:07:58,366
+And $150,000 doesn't net anything.
+
+115
+00:07:59,066 --> 00:08:02,054
+New rates, losses, doubts, and audits,
+
+116
+00:08:02,054 --> 00:08:05,706
+and they all go through
+this year's expense.
+
+117
+00:08:05,706 --> 00:08:09,465
+The chapter, with practice
+questions and simulations,
+
+118
+00:08:09,465 --> 00:08:11,546
+is free on cpabear.com.
+
+119
+00:08:11,546 --> 00:08:15,525
+In the next video, we'll put the
+whole tax provision together,
+
+120
+00:08:15,525 --> 00:08:17,626
+in a simulation with a new rate.
+
+121
+00:08:17,626 --> 00:08:18,676
+See you there.

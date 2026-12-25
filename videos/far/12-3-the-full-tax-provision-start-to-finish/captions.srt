@@ -1,0 +1,605 @@
+1
+00:00:00,600 --> 00:00:07,379
+Bear Co. made $400,000 before
+tax, and the tax rate is 21%.
+
+2
+00:00:07,379 --> 00:00:09,539
+So what goes on this line?
+
+3
+00:00:09,699 --> 00:00:16,299
+You could take 21% of
+$400,000, and write $84,000.
+
+4
+00:00:16,299 --> 00:00:23,139
+Or you could look at the tax return,
+which says that Bear owes $74,550.
+
+5
+00:00:23,139 --> 00:00:29,379
+But the right answer is $79,800,
+and it isn't either one.
+
+6
+00:00:29,379 --> 00:00:32,899
+In this video, we'll build that
+number from the beginning.
+
+7
+00:00:32,899 --> 00:00:36,828
+It takes one worksheet, and it
+ends with one journal entry.
+
+8
+00:00:37,528 --> 00:00:39,768
+Start with this year's tax return.
+
+9
+00:00:39,768 --> 00:00:42,648
+Take the $400,000 from the books.
+
+10
+00:00:42,648 --> 00:00:45,981
+It has $20,000 of municipal bond interest,
+
+11
+00:00:45,981 --> 00:00:49,128
+which is never taxed, so take it out.
+
+12
+00:00:49,128 --> 00:00:53,688
+The return deducts $40,000 more
+depreciation than the books do.
+
+13
+00:00:53,688 --> 00:00:54,968
+Take that out, too.
+
+14
+00:00:55,128 --> 00:01:00,070
+And the books have a $15,000 warranty
+expense that Bear hasn't paid yet,
+
+15
+00:01:00,070 --> 00:01:02,488
+so the return doesn't allow it.
+
+16
+00:01:02,488 --> 00:01:03,608
+Add it back.
+
+17
+00:01:03,608 --> 00:01:08,088
+That's $355,000 of taxable income.
+
+18
+00:01:08,088 --> 00:01:13,048
+And 21% of that is $74,550.
+
+19
+00:01:13,048 --> 00:01:15,208
+This is called current tax.
+
+20
+00:01:15,208 --> 00:01:19,438
+It's the tax on this year's
+return, and it's the easy half.
+
+21
+00:01:20,138 --> 00:01:24,138
+Now give the worksheet a second
+column, for later years.
+
+22
+00:01:24,138 --> 00:01:27,898
+Go down the list again, and
+ask where each amount went.
+
+23
+00:01:28,058 --> 00:01:32,698
+The bond interest isn't taxed this
+year, and it won't be taxed later.
+
+24
+00:01:32,698 --> 00:01:35,658
+It's permanent, so nothing goes here.
+
+25
+00:01:35,658 --> 00:01:39,898
+The $40,000 of extra
+depreciation is different.
+
+26
+00:01:39,898 --> 00:01:43,650
+Bear has used up that
+deduction, so later on,
+
+27
+00:01:43,650 --> 00:01:46,458
+it'll be taxed on $40,000 more.
+
+28
+00:01:46,458 --> 00:01:49,018
+The warranty is the other way around.
+
+29
+00:01:49,018 --> 00:01:54,378
+Bear will get to deduct it later,
+so that takes $15,000 off.
+
+30
+00:01:54,378 --> 00:01:57,898
+The later column comes to $25,000.
+
+31
+00:01:57,898 --> 00:02:03,018
+And 21% of that is $5,250.
+
+32
+00:02:03,018 --> 00:02:05,258
+This is deferred tax.
+
+33
+00:02:05,418 --> 00:02:06,938
+Now put the two together.
+
+34
+00:02:06,938 --> 00:02:09,498
+The current part, and the deferred part.
+
+35
+00:02:09,498 --> 00:02:14,927
+That's $79,800, and it's the
+number we were looking for.
+
+36
+00:02:15,627 --> 00:02:17,419
+This is Bear's third year,
+
+37
+00:02:17,419 --> 00:02:21,547
+so it already had some deferred
+taxes when the year began.
+
+38
+00:02:21,547 --> 00:02:24,404
+An exam question might
+give you those balances,
+
+39
+00:02:24,404 --> 00:02:26,827
+instead of the year's differences.
+
+40
+00:02:26,827 --> 00:02:29,147
+So here's the depreciation.
+
+41
+00:02:29,147 --> 00:02:34,267
+The total gap went from
+$60,000 to $100,000.
+
+42
+00:02:34,267 --> 00:02:41,427
+At 21%, the liability went
+from $12,600 to $21,000.
+
+43
+00:02:41,427 --> 00:02:44,267
+That's up by $8,400.
+
+44
+00:02:44,427 --> 00:02:49,867
+The warranty liability went
+from $20,000 to $35,000,
+
+45
+00:02:49,867 --> 00:02:56,267
+and so the asset went
+from $4,200 to $7,350.
+
+46
+00:02:56,267 --> 00:02:59,867
+Up by $3,150.
+
+47
+00:02:59,867 --> 00:03:03,947
+Now be careful with the signs,
+because both of them went up.
+
+48
+00:03:03,947 --> 00:03:06,827
+A bigger liability adds to the expense.
+
+49
+00:03:06,827 --> 00:03:09,387
+A bigger asset takes away from it.
+
+50
+00:03:09,387 --> 00:03:18,987
+So it's $8,400 minus $3,150,
+and that's the same $5,250.
+
+51
+00:03:19,227 --> 00:03:22,907
+Use the change, and never
+the whole ending balance.
+
+52
+00:03:22,907 --> 00:03:25,759
+The rest of it was
+recorded in earlier years.
+
+53
+00:03:26,459 --> 00:03:27,819
+Now the entry.
+
+54
+00:03:27,979 --> 00:03:31,739
+The expense is on the top
+line, but fill it in last.
+
+55
+00:03:31,739 --> 00:03:33,659
+Start with the tax return.
+
+56
+00:03:33,659 --> 00:03:39,099
+Bear owes $74,550, so that's a payable.
+
+57
+00:03:39,259 --> 00:03:44,939
+The deferred tax liability went
+up by $8,400, so credit it.
+
+58
+00:03:44,939 --> 00:03:51,259
+The deferred tax asset went
+up by $3,150, so debit it.
+
+59
+00:03:51,259 --> 00:03:57,019
+And the tax expense is
+whatever's left, $79,800.
+
+60
+00:03:57,019 --> 00:03:59,819
+That's really how the
+rules think about it, too.
+
+61
+00:03:59,819 --> 00:04:03,877
+Get the balance sheet right
+first: what Bear owes now,
+
+62
+00:04:03,877 --> 00:04:06,539
+and what it will owe or save later.
+
+63
+00:04:06,539 --> 00:04:08,625
+The expense just follows.
+
+64
+00:04:09,325 --> 00:04:11,922
+One more thing about that payable.
+
+65
+00:04:11,922 --> 00:04:14,522
+Companies don't wait until
+the end of the year.
+
+66
+00:04:14,522 --> 00:04:17,482
+They send estimated payments as they go.
+
+67
+00:04:17,482 --> 00:04:21,269
+Say that Bear has already paid $60,000.
+
+68
+00:04:21,269 --> 00:04:27,082
+Then at year-end, it only
+owes the other $14,550.
+
+69
+00:04:27,082 --> 00:04:30,415
+That's the income taxes
+payable on the balance sheet.
+
+70
+00:04:30,415 --> 00:04:35,197
+If it had paid $80,000, it
+would've paid too much,
+
+71
+00:04:35,197 --> 00:04:39,162
+and it would have a receivable of $5,450.
+
+72
+00:04:39,162 --> 00:04:44,682
+None of this touches the
+expense, which is still $79,800.
+
+73
+00:04:44,682 --> 00:04:47,882
+So read the last line of
+a question carefully.
+
+74
+00:04:47,882 --> 00:04:51,588
+Does it want the expense,
+or what's still payable?
+
+75
+00:04:52,288 --> 00:04:55,479
+Here's a way to check your
+answer in ten seconds.
+
+76
+00:04:55,479 --> 00:04:59,799
+Take the book income, and adjust it
+for the permanent differences only.
+
+77
+00:04:59,799 --> 00:05:02,599
+That's $380,000.
+
+78
+00:05:02,599 --> 00:05:08,439
+Times 21%, and there it is, $79,800.
+
+79
+00:05:08,439 --> 00:05:13,079
+If a question wants only the total
+expense, this might be all you need.
+
+80
+00:05:13,079 --> 00:05:15,957
+It works because the
+temporary differences only
+
+81
+00:05:15,957 --> 00:05:18,519
+move tax from one year to another.
+
+82
+00:05:18,519 --> 00:05:21,399
+What they take out of one
+column, they put in the other.
+
+83
+00:05:21,559 --> 00:05:23,984
+That does need the tax
+rate to stay the same,
+
+84
+00:05:23,984 --> 00:05:26,493
+and we'll get to that in the next video.
+
+85
+00:05:27,193 --> 00:05:28,204
+Last thing.
+
+86
+00:05:28,364 --> 00:05:35,084
+That $79,800 is only the tax on
+Bear's continuing operations.
+
+87
+00:05:35,084 --> 00:05:37,292
+Suppose that in the same year,
+
+88
+00:05:37,292 --> 00:05:41,724
+it also lost $50,000 on a business
+that it's getting rid of.
+
+89
+00:05:41,724 --> 00:05:45,991
+That loss saves $10,500 of tax.
+
+90
+00:05:45,991 --> 00:05:47,804
+Where does the saving go?
+
+91
+00:05:47,804 --> 00:05:50,284
+Not up here, in tax expense.
+
+92
+00:05:50,284 --> 00:05:54,204
+Continuing operations
+carry only their own tax.
+
+93
+00:05:54,204 --> 00:05:56,294
+The saving goes with the loss,
+
+94
+00:05:56,294 --> 00:06:03,004
+so the discontinued operations
+show up as $39,500, net of tax.
+
+95
+00:06:03,004 --> 00:06:05,244
+Then you get to net income.
+
+96
+00:06:05,244 --> 00:06:08,044
+Other comprehensive income
+works that way, too.
+
+97
+00:06:08,044 --> 00:06:10,865
+Say that Bear has a $30,000 gain on some
+
+98
+00:06:10,865 --> 00:06:13,244
+bonds that are available for sale.
+
+99
+00:06:13,244 --> 00:06:17,404
+The $6,300 of deferred tax
+comes out of the gain,
+
+100
+00:06:17,404 --> 00:06:20,124
+and never touches income tax expense.
+
+101
+00:06:20,124 --> 00:06:23,804
+The name for this is
+intraperiod tax allocation.
+
+102
+00:06:23,804 --> 00:06:26,936
+It just means that the tax
+follows whatever caused it.
+
+103
+00:06:27,636 --> 00:06:29,776
+So here's the whole path.
+
+104
+00:06:29,936 --> 00:06:33,936
+Current tax is taxable
+income, times the rate.
+
+105
+00:06:33,936 --> 00:06:36,958
+Deferred tax is the
+change in the liability,
+
+106
+00:06:36,958 --> 00:06:39,216
+minus the change in the asset.
+
+107
+00:06:39,376 --> 00:06:42,096
+Total expense is the two together.
+
+108
+00:06:42,096 --> 00:06:44,926
+And what's still payable
+is the current tax,
+
+109
+00:06:44,926 --> 00:06:47,357
+minus what's already been paid.
+
+110
+00:06:48,057 --> 00:06:50,055
+Now you try one from the book.
+
+111
+00:06:50,375 --> 00:06:53,326
+Panda has been sending in
+its estimated payments,
+
+112
+00:06:53,326 --> 00:06:56,615
+and you need to know whether
+it gets anything back.
+
+113
+00:06:56,615 --> 00:06:59,415
+Think about which column that depends on.
+
+114
+00:06:59,415 --> 00:07:01,816
+Stop the video here, and work it out.
+
+115
+00:07:10,516 --> 00:07:13,850
+A refund depends only on
+this year's tax return,
+
+116
+00:07:13,850 --> 00:07:16,371
+so work down the first column.
+
+117
+00:07:16,371 --> 00:07:18,931
+Start with $400,000.
+
+118
+00:07:18,931 --> 00:07:20,611
+Take out the bond interest.
+
+119
+00:07:20,611 --> 00:07:23,011
+Take out the extra depreciation.
+
+120
+00:07:23,011 --> 00:07:30,291
+That's $280,000 of taxable
+income, and $58,800 of tax.
+
+121
+00:07:30,291 --> 00:07:34,411
+But Panda has already paid $75,000.
+
+122
+00:07:34,411 --> 00:07:40,531
+So it overpaid by $16,200,
+and that's a receivable.
+
+123
+00:07:41,171 --> 00:07:42,931
+Now the wrong ones.
+
+124
+00:07:42,931 --> 00:07:46,691
+$0 compares the payments
+with the total expense.
+
+125
+00:07:46,691 --> 00:07:52,211
+That includes $21,000 of deferred
+tax, which Panda doesn't owe yet.
+
+126
+00:07:52,211 --> 00:07:56,051
+$12,000 forgets to take
+out the bond interest.
+
+127
+00:07:56,051 --> 00:08:01,453
+And $58,800 is the tax for the
+year, before the payments.
+
+128
+00:08:02,153 --> 00:08:05,673
+One worksheet, two columns, and one entry.
+
+129
+00:08:05,673 --> 00:08:10,289
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+130
+00:08:10,289 --> 00:08:15,113
+and a simulation where you work through
+a whole year and record the entry.
+
+131
+00:08:15,113 --> 00:08:19,873
+It uses a loss carryforward, so watch
+the next video before you try it.
+
+132
+00:08:19,873 --> 00:08:24,173
+That's where we'll find out what
+happens when a deferred tax asset isn't
+
+133
+00:08:24,173 --> 00:08:27,433
+worth what it says, or when
+Congress changes the rate.
+
+134
+00:08:27,433 --> 00:08:28,469
+See you there.

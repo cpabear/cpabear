@@ -1,0 +1,710 @@
+1
+00:00:00,600 --> 00:00:05,561
+It's two years after the audit of
+Grizzly Inc. Somebody from outside the
+
+2
+00:00:05,561 --> 00:00:08,898
+firm opens the file, and
+pulls out this page.
+
+3
+00:00:08,898 --> 00:00:10,258
+"Looked at the big ones."
+
+4
+00:00:10,258 --> 00:00:11,298
+"All good."
+
+5
+00:00:11,298 --> 00:00:13,058
+And two initials.
+
+6
+00:00:13,058 --> 00:00:13,698
+T.C.
+
+7
+00:00:13,698 --> 00:00:15,458
+doesn't work there anymore.
+
+8
+00:00:15,698 --> 00:00:18,498
+So which ones were the big ones?
+
+9
+00:00:18,498 --> 00:00:19,458
+What did T.C.
+
+10
+00:00:19,458 --> 00:00:20,458
+look at?
+
+11
+00:00:20,458 --> 00:00:22,578
+And what does "good" mean?
+
+12
+00:00:22,738 --> 00:00:24,098
+Nobody can say.
+
+13
+00:00:24,338 --> 00:00:28,258
+It may have been careful work,
+but you can't tell from this.
+
+14
+00:00:28,258 --> 00:00:32,363
+In this video, we'll rebuild
+that page one line at a time,
+
+15
+00:00:32,363 --> 00:00:34,738
+until a stranger could follow it.
+
+16
+00:00:34,738 --> 00:00:38,018
+And when we do, something
+turns up that T.C.
+
+17
+00:00:38,018 --> 00:00:38,831
+missed.
+
+18
+00:00:39,531 --> 00:00:41,279
+Who's this page for?
+
+19
+00:00:41,279 --> 00:00:44,719
+It's not for you, and it's
+not for your manager.
+
+20
+00:00:44,879 --> 00:00:47,596
+The standards have a
+certain reader in mind:
+
+21
+00:00:47,596 --> 00:00:51,759
+an experienced auditor who had
+nothing to do with this audit.
+
+22
+00:00:51,759 --> 00:00:55,679
+They know auditing, and they know
+the business that Grizzly is in.
+
+23
+00:00:55,679 --> 00:00:57,199
+But they weren't there.
+
+24
+00:00:57,199 --> 00:01:00,479
+And they have to be able to
+understand three things.
+
+25
+00:01:00,479 --> 00:01:04,559
+What you did, when you did
+it, and how much of it.
+
+26
+00:01:04,559 --> 00:01:07,519
+What you found, and the evidence for it.
+
+27
+00:01:07,519 --> 00:01:11,519
+And on the hard calls,
+what you decided, and why.
+
+28
+00:01:11,679 --> 00:01:14,479
+Could you just explain it when they ask?
+
+29
+00:01:14,479 --> 00:01:15,279
+No.
+
+30
+00:01:15,279 --> 00:01:17,759
+You can explain what's in the file.
+
+31
+00:01:17,759 --> 00:01:19,919
+You can't make up for what isn't.
+
+32
+00:01:20,159 --> 00:01:21,732
+So let's give T.C.
+
+33
+00:01:21,732 --> 00:01:22,762
+another try.
+
+34
+00:01:23,462 --> 00:01:26,182
+Start with "looked at the big ones."
+
+35
+00:01:26,182 --> 00:01:28,262
+What does "looked at" mean?
+
+36
+00:01:28,262 --> 00:01:29,982
+It turns out that T.C.
+
+37
+00:01:29,982 --> 00:01:32,474
+compared each purchase with its invoice,
+
+38
+00:01:32,474 --> 00:01:36,262
+and with the paper that the
+warehouse signed when it arrived.
+
+39
+00:01:36,262 --> 00:01:41,022
+And "the big ones" means
+every purchase over $50,000.
+
+40
+00:01:41,022 --> 00:01:44,422
+That's one sentence, and
+now you know the test.
+
+41
+00:01:44,422 --> 00:01:46,502
+Then list the items.
+
+42
+00:01:46,502 --> 00:01:50,241
+There were four of them: a
+mold for canoes, a paint
+
+43
+00:01:50,241 --> 00:01:53,022
+booth, a drying oven, and a forklift.
+
+44
+00:01:53,022 --> 00:01:54,982
+And look at the second column.
+
+45
+00:01:54,982 --> 00:01:57,142
+Those are the invoice numbers.
+
+46
+00:01:57,142 --> 00:02:00,822
+The standards call these
+identifying characteristics.
+
+47
+00:02:00,822 --> 00:02:03,739
+They mean that somebody
+else can go and find
+
+48
+00:02:03,739 --> 00:02:06,022
+the same four invoices, and check.
+
+49
+00:02:06,022 --> 00:02:09,852
+If it were a test of journal entries,
+you'd list the entry numbers.
+
+50
+00:02:10,552 --> 00:02:12,392
+So was it all good?
+
+51
+00:02:12,552 --> 00:02:14,152
+Read down the dates.
+
+52
+00:02:14,152 --> 00:02:15,192
+March.
+
+53
+00:02:15,192 --> 00:02:16,152
+May.
+
+54
+00:02:16,152 --> 00:02:17,272
+August.
+
+55
+00:02:17,272 --> 00:02:21,432
+And then the forklift,
+on January 8 of Year 2.
+
+56
+00:02:21,432 --> 00:02:25,032
+Grizzly recorded it in
+Year 1, before it had it.
+
+57
+00:02:25,032 --> 00:02:25,672
+When T.C.
+
+58
+00:02:25,672 --> 00:02:28,632
+wrote "all good," nobody caught that.
+
+59
+00:02:28,632 --> 00:02:31,512
+When you have to write
+down the date, you do.
+
+60
+00:02:31,512 --> 00:02:34,130
+That's a good reason to do this properly,
+
+61
+00:02:34,130 --> 00:02:36,632
+even if nobody ever opens the file.
+
+62
+00:02:36,632 --> 00:02:40,552
+So the page says what you
+found, and what happened next.
+
+63
+00:02:40,552 --> 00:02:45,032
+Here, $55,000 has to come out of Year 1.
+
+64
+00:02:45,032 --> 00:02:48,500
+If you find something, and the
+file doesn't say how it ended,
+
+65
+00:02:48,500 --> 00:02:51,809
+the next person has to wonder
+if you just let it go.
+
+66
+00:02:52,509 --> 00:02:54,829
+There are only a few lines left.
+
+67
+00:02:54,829 --> 00:02:56,349
+What's the conclusion?
+
+68
+00:02:56,669 --> 00:03:01,469
+Once the forklift is taken out,
+these purchases are fairly stated.
+
+69
+00:03:01,469 --> 00:03:05,629
+A page full of testing with
+no conclusion isn't finished.
+
+70
+00:03:05,629 --> 00:03:09,349
+Then, who did the work,
+and when did they finish?
+
+71
+00:03:09,349 --> 00:03:13,709
+And who reviewed it, when, and
+how much of it did they look at?
+
+72
+00:03:13,709 --> 00:03:16,909
+Now put this next to
+"looked at the big ones."
+
+73
+00:03:16,909 --> 00:03:18,589
+It's still one page.
+
+74
+00:03:18,589 --> 00:03:22,491
+But a stranger can see what was
+done, find the same invoices,
+
+75
+00:03:22,491 --> 00:03:24,590
+and get to the same answer.
+
+76
+00:03:25,290 --> 00:03:27,201
+That was an easy page.
+
+77
+00:03:27,201 --> 00:03:30,441
+The most important ones
+are about judgment.
+
+78
+00:03:30,441 --> 00:03:32,001
+Take the canoe mold.
+
+79
+00:03:32,001 --> 00:03:35,121
+Grizzly says that it'll last 10 years.
+
+80
+00:03:35,121 --> 00:03:37,841
+But the maker's manual says 6.
+
+81
+00:03:37,841 --> 00:03:40,961
+Your evidence doesn't
+agree with your client.
+
+82
+00:03:40,961 --> 00:03:43,121
+So what do you do with that manual?
+
+83
+00:03:43,121 --> 00:03:47,121
+You may feel like leaving it out,
+since it only makes trouble.
+
+84
+00:03:47,121 --> 00:03:48,201
+Don't.
+
+85
+00:03:48,201 --> 00:03:52,253
+If something in the file goes against
+your conclusion on a significant
+
+86
+00:03:52,253 --> 00:03:54,988
+matter, you have to show
+how you dealt with it.
+
+87
+00:03:54,988 --> 00:03:57,388
+And here, it's easy to explain.
+
+88
+00:03:57,388 --> 00:04:01,361
+The manual is for a company
+that makes 1,000 canoes a year.
+
+89
+00:04:01,361 --> 00:04:03,681
+That's 6,000 canoes.
+
+90
+00:04:03,681 --> 00:04:08,641
+Grizzly makes 500 a year, so it
+would take 12 years to get there.
+
+91
+00:04:08,641 --> 00:04:13,308
+You also write down who you talked to
+about it, when, and what they said.
+
+92
+00:04:13,308 --> 00:04:15,201
+And then your conclusion.
+
+93
+00:04:15,201 --> 00:04:17,162
+10 years is reasonable.
+
+94
+00:04:17,862 --> 00:04:20,662
+So does everything stay in the file?
+
+95
+00:04:20,662 --> 00:04:21,542
+No.
+
+96
+00:04:21,542 --> 00:04:24,822
+While you're putting it together,
+you get to clean it up.
+
+97
+00:04:24,822 --> 00:04:27,302
+Here are four things on your desk.
+
+98
+00:04:27,302 --> 00:04:30,422
+The page from the manual
+that says 6 years.
+
+99
+00:04:30,422 --> 00:04:32,502
+The first draft of your memo.
+
+100
+00:04:32,502 --> 00:04:35,302
+A second copy of the forklift's receipt.
+
+101
+00:04:35,302 --> 00:04:38,502
+And your notes from the talk
+with Grizzly's controller.
+
+102
+00:04:38,662 --> 00:04:40,502
+Which ones can you throw out?
+
+103
+00:04:40,502 --> 00:04:42,882
+Stop the video here, and work it out.
+
+104
+00:04:50,482 --> 00:04:55,922
+You keep evidence, so the manual stays,
+even though it disagreed with you.
+
+105
+00:04:55,922 --> 00:04:58,002
+The notes of the talk stay, too.
+
+106
+00:04:58,162 --> 00:05:01,198
+What can go is anything
+that's been replaced,
+
+107
+00:05:01,198 --> 00:05:03,682
+or that says the same thing twice.
+
+108
+00:05:03,682 --> 00:05:07,442
+The first draft goes, and
+so does the extra copy.
+
+109
+00:05:07,442 --> 00:05:10,860
+The same is true of a copy with
+typos that you've corrected,
+
+110
+00:05:10,860 --> 00:05:14,287
+and of notes where you were
+still making up your mind.
+
+111
+00:05:14,987 --> 00:05:16,713
+And don't go too far the other way.
+
+112
+00:05:16,713 --> 00:05:20,478
+You don't need a checklist that
+says that you planned the audit,
+
+113
+00:05:20,478 --> 00:05:22,913
+when the plan is right there in the file.
+
+114
+00:05:22,913 --> 00:05:26,853
+You don't have to write down every
+little thing that crossed your mind.
+
+115
+00:05:26,853 --> 00:05:31,113
+And copies of a contract are
+fine, if they support your work.
+
+116
+00:05:31,113 --> 00:05:35,652
+But if Grizzly asks you to hold on to
+its ledger so that it can throw out
+
+117
+00:05:35,652 --> 00:05:36,686
+its own, say no.
+
+118
+00:05:36,686 --> 00:05:39,273
+The client keeps its own books.
+
+119
+00:05:39,273 --> 00:05:42,793
+For a small client, the
+file is usually thinner.
+
+120
+00:05:42,793 --> 00:05:46,340
+But the reader is the same stranger.
+
+121
+00:05:47,040 --> 00:05:50,497
+All of that was for
+Grizzly, which is private.
+
+122
+00:05:50,497 --> 00:05:54,577
+For a public company, you
+follow the PCAOB's standard.
+
+123
+00:05:54,577 --> 00:05:59,217
+The reader is the same, and just
+talking isn't enough there, either.
+
+124
+00:05:59,217 --> 00:06:03,537
+But it asks for more, and two
+of those things matter here.
+
+125
+00:06:03,537 --> 00:06:06,377
+If the file doesn't show
+that you did a test,
+
+126
+00:06:06,377 --> 00:06:11,697
+you have to prove it with other
+evidence, and it has to be persuasive.
+
+127
+00:06:11,697 --> 00:06:14,417
+"I remember doing it" doesn't count.
+
+128
+00:06:14,417 --> 00:06:18,297
+And all of the significant findings
+have to be listed together,
+
+129
+00:06:18,297 --> 00:06:20,813
+in one engagement completion document that
+
+130
+00:06:20,813 --> 00:06:23,260
+points to the work behind each one.
+
+131
+00:06:23,960 --> 00:06:29,294
+So before you put your name on a page,
+ask if a stranger could follow it.
+
+132
+00:06:29,294 --> 00:06:33,134
+Does it say what you did, and
+which items you did it to?
+
+133
+00:06:33,134 --> 00:06:36,254
+Does it say what you
+found, and how it ended?
+
+134
+00:06:36,254 --> 00:06:38,574
+Does it say who, and when?
+
+135
+00:06:38,734 --> 00:06:43,534
+If something disagreed with you, it
+stays, along with your explanation.
+
+136
+00:06:43,534 --> 00:06:46,306
+And the drafts and the duplicates can go.
+
+137
+00:06:47,006 --> 00:06:49,406
+Now try one from the practice set.
+
+138
+00:06:49,406 --> 00:06:53,806
+The client is Polar, and the senior
+is putting the file together.
+
+139
+00:06:53,966 --> 00:06:58,206
+She has four things in front of her,
+and she can throw out one of them.
+
+140
+00:06:58,366 --> 00:07:00,964
+Stop the video here, and work it out.
+
+141
+00:07:09,664 --> 00:07:11,730
+Ask what each one is.
+
+142
+00:07:11,730 --> 00:07:14,051
+The replies from customers are evidence,
+
+143
+00:07:14,051 --> 00:07:17,090
+and they support the
+conclusion on receivables.
+
+144
+00:07:17,090 --> 00:07:18,290
+They stay.
+
+145
+00:07:18,290 --> 00:07:20,991
+The memo explains how
+she dealt with evidence
+
+146
+00:07:20,991 --> 00:07:23,050
+that went against her conclusion.
+
+147
+00:07:23,050 --> 00:07:26,610
+That's the manual again, and
+the file has to have it.
+
+148
+00:07:26,610 --> 00:07:30,883
+The record of the meeting shows what
+was said about a significant matter,
+
+149
+00:07:30,883 --> 00:07:32,250
+when, and with whom.
+
+150
+00:07:32,250 --> 00:07:33,570
+That stays, too.
+
+151
+00:07:33,570 --> 00:07:37,090
+And that leaves the notes from when
+she was still thinking it over.
+
+152
+00:07:37,090 --> 00:07:40,776
+Once her final conclusion is written
+down, she can throw those out.
+
+153
+00:07:41,476 --> 00:07:45,156
+So write every page for
+somebody who wasn't there.
+
+154
+00:07:45,156 --> 00:07:48,009
+The full chapter is free on cpabear.com,
+
+155
+00:07:48,009 --> 00:07:52,116
+along with practice questions
+and a simulation on this.
+
+156
+00:07:52,116 --> 00:07:54,874
+In the next video, the
+file gets a deadline,
+
+157
+00:07:54,874 --> 00:07:58,981
+and we'll see what happened to a
+big firm where people changed the
+
+158
+00:07:58,981 --> 00:08:01,636
+workpapers after the reports had gone out.
+
+159
+00:08:01,636 --> 00:08:02,672
+See you there.

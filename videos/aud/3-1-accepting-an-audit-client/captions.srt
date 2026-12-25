@@ -1,0 +1,771 @@
+1
+00:00:00,600 --> 00:00:03,628
+The owner of Koala Inc. calls your firm.
+
+2
+00:00:03,628 --> 00:00:08,668
+The company makes tents, and its bank
+wants audited financial statements.
+
+3
+00:00:08,668 --> 00:00:11,468
+The fee is $90,000.
+
+4
+00:00:11,468 --> 00:00:16,108
+She's let the last auditor go,
+because they were slow and expensive.
+
+5
+00:00:16,108 --> 00:00:18,428
+And she'd like your answer by Friday.
+
+6
+00:00:18,428 --> 00:00:20,708
+You could really use the work.
+
+7
+00:00:20,708 --> 00:00:22,428
+So do you take it?
+
+8
+00:00:22,428 --> 00:00:24,691
+There are three questions to ask first,
+
+9
+00:00:24,691 --> 00:00:27,788
+and one of them is a phone
+call that you have to make.
+
+10
+00:00:27,788 --> 00:00:30,754
+In this video, we'll ask
+all three about Koala,
+
+11
+00:00:30,754 --> 00:00:33,873
+and we'll see where a
+firm should walk away.
+
+12
+00:00:34,573 --> 00:00:37,611
+The easiest way to stay
+out of a bad audit is
+
+13
+00:00:37,611 --> 00:00:40,059
+to stay away from a bad client.
+
+14
+00:00:40,219 --> 00:00:41,899
+So here's the plan.
+
+15
+00:00:41,899 --> 00:00:44,539
+First, are the preconditions there?
+
+16
+00:00:44,699 --> 00:00:48,379
+Those are the things that every
+audit needs before it can start.
+
+17
+00:00:48,379 --> 00:00:50,779
+If one is missing, you say no.
+
+18
+00:00:51,419 --> 00:00:56,299
+Second, are we the right firm for
+this, and do we trust these people?
+
+19
+00:00:56,299 --> 00:00:58,619
+If not, it's no again.
+
+20
+00:00:58,619 --> 00:01:02,139
+And third, what does the last auditor say?
+
+21
+00:01:02,139 --> 00:01:06,859
+Bad news there doesn't decide it
+for you, but it counts for a lot.
+
+22
+00:01:06,859 --> 00:01:09,408
+You only accept after all three.
+
+23
+00:01:10,108 --> 00:01:12,188
+There are two preconditions.
+
+24
+00:01:12,188 --> 00:01:16,108
+The first is an acceptable
+financial reporting framework.
+
+25
+00:01:16,108 --> 00:01:18,988
+Your opinion will say that
+the numbers are fair.
+
+26
+00:01:19,228 --> 00:01:21,228
+Fair by which rules?
+
+27
+00:01:21,228 --> 00:01:24,668
+Without good ones, you have
+nothing to measure against.
+
+28
+00:01:24,668 --> 00:01:30,188
+For a business, U.S. GAAP from
+the FASB is fine, and so is IFRS.
+
+29
+00:01:30,188 --> 00:01:32,828
+A county uses the GASB's rules.
+
+30
+00:01:32,828 --> 00:01:36,828
+Those are fine for a county, but
+they don't fit a tent maker.
+
+31
+00:01:36,828 --> 00:01:40,908
+And if the statements only go to the
+owners and a bank that accepts them,
+
+32
+00:01:40,908 --> 00:01:42,908
+even the tax basis can work.
+
+33
+00:01:43,068 --> 00:01:45,148
+Koala uses U.S. GAAP.
+
+34
+00:01:45,148 --> 00:01:46,875
+So far, so good.
+
+35
+00:01:47,575 --> 00:01:50,180
+The second one is about management.
+
+36
+00:01:50,180 --> 00:01:54,340
+It has to acknowledge and
+understand three responsibilities.
+
+37
+00:01:54,340 --> 00:01:58,300
+It prepares the financial statements,
+and presents them fairly.
+
+38
+00:01:58,300 --> 00:02:01,327
+It runs the internal control behind them.
+
+39
+00:02:01,327 --> 00:02:04,558
+And it gives you access,
+to all of the information,
+
+40
+00:02:04,558 --> 00:02:07,060
+and to anyone that you want to talk to.
+
+41
+00:02:07,060 --> 00:02:09,460
+So you put that in front of Koala's owner,
+
+42
+00:02:09,460 --> 00:02:11,780
+and she crosses out the second one.
+
+43
+00:02:11,780 --> 00:02:12,900
+"Controls?"
+
+44
+00:02:12,900 --> 00:02:13,860
+she says.
+
+45
+00:02:13,860 --> 00:02:15,860
+"That's what I'm paying you for."
+
+46
+00:02:15,860 --> 00:02:17,620
+Can you still take the job?
+
+47
+00:02:17,620 --> 00:02:18,420
+No.
+
+48
+00:02:18,420 --> 00:02:21,820
+A precondition is missing, so you decline,
+
+49
+00:02:21,820 --> 00:02:25,220
+unless a law or a regulation
+requires the audit.
+
+50
+00:02:25,220 --> 00:02:27,220
+Can't you just test more?
+
+51
+00:02:27,220 --> 00:02:27,940
+No.
+
+52
+00:02:27,940 --> 00:02:30,740
+And you can't explain it
+away in the report, either.
+
+53
+00:02:30,740 --> 00:02:35,515
+The whole audit rests on this: management
+is responsible for the numbers,
+
+54
+00:02:35,515 --> 00:02:37,140
+and you check them.
+
+55
+00:02:37,300 --> 00:02:40,728
+So you tell her that,
+and this time she signs.
+
+56
+00:02:41,428 --> 00:02:43,348
+Then she says one more thing.
+
+57
+00:02:43,348 --> 00:02:48,308
+"The warehouse is a mess, so please
+don't come to our inventory count."
+
+58
+00:02:48,308 --> 00:02:52,388
+The tents are 60% of
+everything that Koala owns.
+
+59
+00:02:52,388 --> 00:02:55,148
+So you already know how this ends.
+
+60
+00:02:55,148 --> 00:02:59,348
+You won't have enough evidence, and
+you'll have to disclaim an opinion.
+
+61
+00:02:59,348 --> 00:03:02,468
+That means telling the bank
+that you can't give one.
+
+62
+00:03:02,468 --> 00:03:06,815
+When you can see that coming,
+and it's management's own limit,
+
+63
+00:03:06,815 --> 00:03:08,188
+you don't accept.
+
+64
+00:03:08,188 --> 00:03:12,068
+Again, the exception is an
+audit that the law requires.
+
+65
+00:03:12,068 --> 00:03:16,114
+She thinks about it, and says
+that you can come and count.
+
+66
+00:03:16,814 --> 00:03:19,054
+So the preconditions are there.
+
+67
+00:03:19,054 --> 00:03:22,614
+You need them, but they aren't enough.
+
+68
+00:03:22,734 --> 00:03:25,134
+Next, you ask about integrity.
+
+69
+00:03:25,134 --> 00:03:28,094
+Has a regulator ever
+punished these people?
+
+70
+00:03:28,094 --> 00:03:32,814
+Is there a known fraud, or a
+reputation for pushing the accounting?
+
+71
+00:03:32,814 --> 00:03:36,174
+You look, and there's nothing public.
+
+72
+00:03:36,174 --> 00:03:38,214
+Then, can you do the work?
+
+73
+00:03:38,214 --> 00:03:41,934
+Do you have the people, the
+expertise, and the time?
+
+74
+00:03:41,934 --> 00:03:45,854
+You already audit two tent makers, so yes.
+
+75
+00:03:45,854 --> 00:03:48,014
+And are you independent?
+
+76
+00:03:48,014 --> 00:03:50,974
+Nobody at your firm has any ties to Koala.
+
+77
+00:03:50,974 --> 00:03:54,734
+But notice how little you know
+about the owner's honesty.
+
+78
+00:03:54,734 --> 00:03:58,414
+You only know that nobody
+has said anything in public.
+
+79
+00:03:58,414 --> 00:04:00,037
+So who would know?
+
+80
+00:04:00,737 --> 00:04:02,731
+The last auditor would.
+
+81
+00:04:02,731 --> 00:04:07,051
+The exam calls them the predecessor,
+and you're the successor.
+
+82
+00:04:07,051 --> 00:04:10,091
+And you have to make this
+call before you accept.
+
+83
+00:04:10,331 --> 00:04:13,291
+First, you ask Koala for permission.
+
+84
+00:04:13,291 --> 00:04:17,211
+The last auditor can't talk about
+a client's business without it.
+
+85
+00:04:17,211 --> 00:04:18,731
+Then you call.
+
+86
+00:04:18,731 --> 00:04:20,731
+It's your job to start this.
+
+87
+00:04:20,731 --> 00:04:22,331
+You don't wait for them.
+
+88
+00:04:22,331 --> 00:04:25,771
+And you write down what you
+asked, and what they said.
+
+89
+00:04:25,771 --> 00:04:30,331
+What if Koala won't allow it, or
+says to leave one subject out?
+
+90
+00:04:30,331 --> 00:04:34,011
+Then you ask why, and
+you weigh that heavily.
+
+91
+00:04:34,011 --> 00:04:36,411
+People don't often hide good news.
+
+92
+00:04:36,411 --> 00:04:40,339
+And what if the last auditor
+can't tell you everything, say,
+
+93
+00:04:40,339 --> 00:04:41,931
+because of a lawsuit?
+
+94
+00:04:41,931 --> 00:04:45,123
+Then they should say so,
+and you weigh that, too.
+
+95
+00:04:45,823 --> 00:04:49,161
+Koala agrees, and you make the call.
+
+96
+00:04:49,161 --> 00:04:51,561
+There are six things to ask about.
+
+97
+00:04:51,561 --> 00:04:53,401
+Management's integrity.
+
+98
+00:04:53,401 --> 00:04:54,841
+They have doubts.
+
+99
+00:04:54,841 --> 00:04:57,001
+Disagreements with management.
+
+100
+00:04:57,001 --> 00:05:02,521
+Inventory was too high by $400,000,
+and she wouldn't correct it.
+
+101
+00:05:02,521 --> 00:05:06,921
+Anything that they told the board about
+fraud, or about breaking the law.
+
+102
+00:05:06,921 --> 00:05:09,321
+They reported a suspected fraud.
+
+103
+00:05:09,481 --> 00:05:11,641
+Problems with internal control.
+
+104
+00:05:11,641 --> 00:05:13,401
+There were two big ones.
+
+105
+00:05:13,401 --> 00:05:16,761
+Related parties and unusual transactions.
+
+106
+00:05:16,761 --> 00:05:17,961
+Nothing there.
+
+107
+00:05:17,961 --> 00:05:22,121
+And last, why do they think
+that Koala changed auditors?
+
+108
+00:05:22,121 --> 00:05:25,001
+Put that beside what you
+heard on the first day.
+
+109
+00:05:25,001 --> 00:05:28,281
+The owner said that they
+were slow and expensive.
+
+110
+00:05:28,281 --> 00:05:31,641
+They say that it was about the $400,000.
+
+111
+00:05:31,641 --> 00:05:33,561
+You can't be sure who's right.
+
+112
+00:05:33,561 --> 00:05:37,794
+But a refused correction and a
+suspected fraud go straight to her
+
+113
+00:05:37,794 --> 00:05:40,881
+integrity, and she didn't
+mention either one.
+
+114
+00:05:40,881 --> 00:05:44,662
+So you say no, even at $90,000.
+
+115
+00:05:45,362 --> 00:05:49,362
+Let's say that the answers had
+been clean, and you took the job.
+
+116
+00:05:49,362 --> 00:05:52,882
+Now you'd like to see the
+last auditor's workpapers.
+
+117
+00:05:52,882 --> 00:05:55,762
+The exam likes to mix up these two steps.
+
+118
+00:05:55,762 --> 00:05:58,482
+The call comes before you accept.
+
+119
+00:05:58,482 --> 00:06:01,282
+The workpapers usually come after.
+
+120
+00:06:01,282 --> 00:06:03,202
+The call is required.
+
+121
+00:06:03,202 --> 00:06:05,442
+Looking at the workpapers isn't.
+
+122
+00:06:05,442 --> 00:06:08,002
+You need the client's permission for both.
+
+123
+00:06:08,002 --> 00:06:10,082
+The call helps you decide.
+
+124
+00:06:10,082 --> 00:06:12,652
+The workpapers help with opening balances,
+
+125
+00:06:12,652 --> 00:06:16,002
+and the last auditor
+chooses which ones you see.
+
+126
+00:06:16,002 --> 00:06:20,242
+And your report can't use their
+work as a reason to believe yours.
+
+127
+00:06:20,242 --> 00:06:22,402
+Koala is a private company.
+
+128
+00:06:22,402 --> 00:06:28,260
+For a public one, the PCAOB has you
+make the same call, before you accept.
+
+129
+00:06:28,960 --> 00:06:29,816
+Your turn.
+
+130
+00:06:29,816 --> 00:06:32,296
+Here are three more offers.
+
+131
+00:06:32,536 --> 00:06:37,176
+A toy factory uses the GASB's
+rules, and won't change.
+
+132
+00:06:37,176 --> 00:06:41,811
+A client says that you can ask the
+last auditor about anything but one
+
+133
+00:06:41,811 --> 00:06:43,256
+suspected fraud.
+
+134
+00:06:43,416 --> 00:06:46,059
+And a last auditor is suing the client,
+
+135
+00:06:46,059 --> 00:06:49,896
+and says that its answer is
+limited because of that.
+
+136
+00:06:50,056 --> 00:06:51,976
+What do you do about each one?
+
+137
+00:06:51,976 --> 00:06:54,442
+Stop the video here, and work it out.
+
+138
+00:07:02,042 --> 00:07:06,224
+The GASB writes rules for
+governments, not for factories.
+
+139
+00:07:06,224 --> 00:07:09,904
+A precondition is missing, so you decline.
+
+140
+00:07:09,904 --> 00:07:12,773
+In the second one, the
+client picked the subject
+
+141
+00:07:12,773 --> 00:07:14,784
+that you most need to hear about.
+
+142
+00:07:14,784 --> 00:07:18,224
+You ask why, and it weighs heavily.
+
+143
+00:07:18,224 --> 00:07:20,955
+In the third, a fight over fees doesn't
+
+144
+00:07:20,955 --> 00:07:23,504
+prove that the client is dishonest.
+
+145
+00:07:23,504 --> 00:07:26,159
+So you weigh it, and then you decide.
+
+146
+00:07:26,859 --> 00:07:32,184
+So before you say yes, look for the
+preconditions: a framework that fits,
+
+147
+00:07:32,184 --> 00:07:35,659
+and management that accepts
+its responsibilities.
+
+148
+00:07:35,659 --> 00:07:39,099
+Then ask if you trust them,
+if you can do the work,
+
+149
+00:07:39,099 --> 00:07:41,099
+and if you're independent.
+
+150
+00:07:41,099 --> 00:07:44,939
+Then call the last auditor,
+with the client's permission.
+
+151
+00:07:44,939 --> 00:07:47,347
+And leave the workpapers for later.
+
+152
+00:07:48,047 --> 00:07:49,609
+Here's one from the book.
+
+153
+00:07:49,849 --> 00:07:52,610
+Panda Industries wants to change auditors,
+
+154
+00:07:52,610 --> 00:07:55,449
+and it's already given its permission.
+
+155
+00:07:55,689 --> 00:07:59,209
+What does the new firm have
+to do before it accepts?
+
+156
+00:07:59,369 --> 00:08:01,978
+Stop the video here, and work it out.
+
+157
+00:08:10,678 --> 00:08:12,268
+Put the steps in order.
+
+158
+00:08:12,268 --> 00:08:14,388
+First comes permission.
+
+159
+00:08:14,388 --> 00:08:17,988
+It's Panda's to give, and the
+question says that it did.
+
+160
+00:08:18,148 --> 00:08:20,788
+The last auditor's consent doesn't matter.
+
+161
+00:08:20,788 --> 00:08:23,028
+Panda can hire anyone it likes.
+
+162
+00:08:23,348 --> 00:08:26,868
+Then there's the call, and
+the new auditor makes it.
+
+163
+00:08:26,868 --> 00:08:29,348
+So you don't wait for the phone to ring.
+
+164
+00:08:29,508 --> 00:08:33,748
+And on that call, you ask why
+Panda is changing auditors.
+
+165
+00:08:33,748 --> 00:08:36,148
+That's one of the things you have to ask,
+
+166
+00:08:36,148 --> 00:08:38,548
+and it has to be before you accept.
+
+167
+00:08:38,708 --> 00:08:42,665
+The workpapers would help, but you
+look at those after you accept,
+
+168
+00:08:42,665 --> 00:08:44,490
+and nobody requires it.
+
+169
+00:08:45,190 --> 00:08:50,210
+So the next time somebody offers you
+a good fee and wants an answer by
+
+170
+00:08:50,210 --> 00:08:52,470
+Friday, make the call first.
+
+171
+00:08:52,470 --> 00:08:55,120
+The full chapter is free on cpabear.com,
+
+172
+00:08:55,120 --> 00:08:58,310
+along with practice
+questions on all of this.
+
+173
+00:08:58,310 --> 00:09:01,318
+In the next video, we'll
+say yes to a client,
+
+174
+00:09:01,318 --> 00:09:06,070
+and we'll read the letter that both
+sides sign, one clause at a time.
+
+175
+00:09:06,070 --> 00:09:07,137
+See you there.

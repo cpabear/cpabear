@@ -1,0 +1,653 @@
+1
+00:00:00,600 --> 00:00:04,483
+New York City's annual
+report for June 30, 2025,
+
+2
+00:00:04,483 --> 00:00:09,080
+has two numbers in it that
+don't seem to belong together.
+
+3
+00:00:09,080 --> 00:00:15,120
+The city's governmental funds had
+fund balances of $5.9 billion.
+
+4
+00:00:15,120 --> 00:00:19,234
+And its governmental activities had a net
+
+5
+00:00:19,234 --> 00:00:22,840
+position of negative $196.1 billion.
+
+6
+00:00:22,840 --> 00:00:27,187
+It's the same city, on the
+same day, in the same report.
+
+7
+00:00:27,187 --> 00:00:33,000
+The two are about $202 billion
+apart, and nobody made a mistake.
+
+8
+00:00:33,000 --> 00:00:37,560
+In fact, the report has a page
+that explains every dollar of it.
+
+9
+00:00:37,560 --> 00:00:41,311
+In this video, we'll build
+that page for a smaller place,
+
+10
+00:00:41,311 --> 00:00:42,875
+one bar at a time.
+
+11
+00:00:43,575 --> 00:00:48,185
+In FAR, you saw that a government
+keeps two sets of statements.
+
+12
+00:00:48,185 --> 00:00:51,465
+The governmental funds show
+what it can spend soon.
+
+13
+00:00:51,465 --> 00:00:55,105
+So they count cash, taxes
+that are about to come in,
+
+14
+00:00:55,105 --> 00:00:56,945
+and bills that are due.
+
+15
+00:00:56,945 --> 00:01:00,265
+The government-wide
+statements show everything.
+
+16
+00:01:00,265 --> 00:01:03,065
+And that brings in a lot
+that the funds leave out,
+
+17
+00:01:03,065 --> 00:01:08,345
+like buildings and roads, bonds, and
+what's been promised to workers.
+
+18
+00:01:08,345 --> 00:01:11,385
+Most governments don't keep
+two sets of books, though.
+
+19
+00:01:11,385 --> 00:01:16,025
+They keep the funds all year, and then
+they convert the totals at the end.
+
+20
+00:01:16,025 --> 00:01:18,105
+So the whole job is this.
+
+21
+00:01:18,105 --> 00:01:21,945
+If the county owns something that
+the funds leave out, add it.
+
+22
+00:01:21,945 --> 00:01:25,247
+If it owes something that
+they leave out, subtract it.
+
+23
+00:01:25,947 --> 00:01:28,934
+Here's Grizzly County, on June 30.
+
+24
+00:01:28,934 --> 00:01:34,374
+Its governmental funds have
+$12.4 million of fund balance.
+
+25
+00:01:34,374 --> 00:01:37,974
+Now, what does the county
+own that isn't in there?
+
+26
+00:01:37,974 --> 00:01:41,294
+Its roads, its buildings, its trucks.
+
+27
+00:01:41,294 --> 00:01:44,987
+A fund counted those as
+expenditures when they were bought,
+
+28
+00:01:44,987 --> 00:01:47,774
+and after that, they're
+gone from its books.
+
+29
+00:01:47,774 --> 00:01:50,654
+You can't pay next month's
+bills with a road.
+
+30
+00:01:50,654 --> 00:01:52,894
+But the county still owns them.
+
+31
+00:01:52,894 --> 00:01:55,734
+They cost $85 million.
+
+32
+00:01:55,734 --> 00:02:02,694
+They've been depreciated by $32
+million, so what's left is $53 million.
+
+33
+00:02:02,694 --> 00:02:06,254
+Add that, and not the $85 million.
+
+34
+00:02:06,254 --> 00:02:10,211
+So far, we're at $65.4 million.
+
+35
+00:02:10,911 --> 00:02:13,446
+Next, what did it borrow?
+
+36
+00:02:13,606 --> 00:02:17,304
+When Grizzly sold its bonds,
+the funds took in the cash,
+
+37
+00:02:17,304 --> 00:02:19,206
+and fund balance went up.
+
+38
+00:02:19,206 --> 00:02:22,486
+But you won't find the debt
+anywhere in the funds.
+
+39
+00:02:22,486 --> 00:02:24,086
+So take it out here.
+
+40
+00:02:24,086 --> 00:02:26,833
+$28 million of bonds.
+
+41
+00:02:26,833 --> 00:02:30,184
+The bonds sold for more
+than their face amount,
+
+42
+00:02:30,184 --> 00:02:33,086
+and $1.2 million of that premium is left.
+
+43
+00:02:33,086 --> 00:02:36,326
+It's part of the debt,
+so it comes out, too.
+
+44
+00:02:36,326 --> 00:02:37,926
+Then there's interest.
+
+45
+00:02:37,926 --> 00:02:40,646
+A fund records interest when it's due.
+
+46
+00:02:40,646 --> 00:02:45,554
+But some of it has built up since
+the last payment, $540,000,
+
+47
+00:02:45,554 --> 00:02:48,326
+and the county owes that already.
+
+48
+00:02:48,326 --> 00:02:52,566
+Now we're down to $35.66 million.
+
+49
+00:02:52,566 --> 00:02:56,326
+And think about what happens when
+the county pays back some principal.
+
+50
+00:02:56,326 --> 00:03:00,166
+The fund spends cash, so
+fund balance goes down.
+
+51
+00:03:00,166 --> 00:03:03,290
+But the county has less
+cash and less debt,
+
+52
+00:03:03,290 --> 00:03:05,766
+so its net position doesn't move.
+
+53
+00:03:05,766 --> 00:03:06,690
+Remember that one.
+
+54
+00:03:07,390 --> 00:03:10,797
+The county also owes the
+people who work for it.
+
+55
+00:03:10,797 --> 00:03:14,437
+They've earned vacation and sick
+days that they haven't used.
+
+56
+00:03:14,437 --> 00:03:19,557
+That's $1.85 million of
+compensated absences.
+
+57
+00:03:19,557 --> 00:03:21,597
+And they've earned pensions.
+
+58
+00:03:21,597 --> 00:03:27,624
+The plan is short by $8.4 million,
+and that's the net pension liability.
+
+59
+00:03:27,624 --> 00:03:31,717
+The funds don't show either one,
+because nobody has to be paid yet.
+
+60
+00:03:31,717 --> 00:03:35,597
+Pensions come with two more
+lines, and people mix them up.
+
+61
+00:03:35,597 --> 00:03:39,437
+Deferred outflows, $2.1 million.
+
+62
+00:03:39,437 --> 00:03:42,717
+Those are pension costs that
+haven't reached expense yet.
+
+63
+00:03:42,717 --> 00:03:45,597
+They sit next to the assets, so add them.
+
+64
+00:03:45,597 --> 00:03:49,637
+Deferred inflows, $3.6 million.
+
+65
+00:03:49,637 --> 00:03:52,264
+Those are gains that
+haven't been counted yet.
+
+66
+00:03:52,264 --> 00:03:55,517
+They sit next to the
+liabilities, so subtract them.
+
+67
+00:03:55,517 --> 00:03:59,386
+That leaves $23.91 million.
+
+68
+00:04:00,086 --> 00:04:03,045
+Two more, and both of them add.
+
+69
+00:04:03,045 --> 00:04:05,925
+The first one is property taxes.
+
+70
+00:04:05,925 --> 00:04:10,005
+At year-end, some of this
+year's taxes haven't been paid.
+
+71
+00:04:10,005 --> 00:04:14,229
+The funds count them as revenue only
+if the money comes in soon enough to
+
+72
+00:04:14,229 --> 00:04:15,765
+pay this year's bills.
+
+73
+00:04:15,765 --> 00:04:20,245
+Grizzly has $860,000 that won't.
+
+74
+00:04:20,245 --> 00:04:23,845
+So the funds hold it back
+as a deferred inflow.
+
+75
+00:04:23,845 --> 00:04:27,365
+The government-wide statements
+don't care when the cash arrives.
+
+76
+00:04:27,365 --> 00:04:30,165
+The county earned it, so it's revenue.
+
+77
+00:04:30,165 --> 00:04:33,125
+Add $860,000.
+
+78
+00:04:33,125 --> 00:04:34,245
+But watch out.
+
+79
+00:04:34,245 --> 00:04:37,925
+That's one kind of deferred
+inflow, and there's another.
+
+80
+00:04:38,085 --> 00:04:41,525
+Say that some people pay
+next year's taxes early.
+
+81
+00:04:41,525 --> 00:04:44,325
+That isn't revenue yet in either set.
+
+82
+00:04:44,325 --> 00:04:48,085
+It's the same on both sides,
+so it doesn't get a line.
+
+83
+00:04:48,085 --> 00:04:53,109
+Before you add a deferred inflow,
+ask if the two sets really disagree.
+
+84
+00:04:53,809 --> 00:04:55,889
+The last one is easy to miss.
+
+85
+00:04:55,889 --> 00:05:00,609
+Say that Grizzly has a garage that
+fixes the trucks for every department,
+
+86
+00:05:00,609 --> 00:05:02,529
+and it sends them a bill.
+
+87
+00:05:02,529 --> 00:05:05,049
+That's an internal service fund.
+
+88
+00:05:05,049 --> 00:05:08,330
+Its statements are with
+the proprietary funds,
+
+89
+00:05:08,330 --> 00:05:12,529
+so none of it is in the $12.4
+million that we started with.
+
+90
+00:05:12,529 --> 00:05:14,529
+But who does it work for?
+
+91
+00:05:14,529 --> 00:05:17,489
+The police, the parks, the roads.
+
+92
+00:05:17,489 --> 00:05:21,489
+Those are governmental activities,
+so that's where it goes.
+
+93
+00:05:21,489 --> 00:05:23,489
+So let's finish the bridge.
+
+94
+00:05:23,489 --> 00:05:27,249
+We were at $23.91 million.
+
+95
+00:05:27,249 --> 00:05:31,369
+Add the late taxes, $860,000.
+
+96
+00:05:31,369 --> 00:05:37,049
+Then add the garage's whole
+net position, $1.23 million.
+
+97
+00:05:37,049 --> 00:05:38,209
+And we're there.
+
+98
+00:05:38,209 --> 00:05:42,406
+The county's net position is $26 million.
+
+99
+00:05:43,106 --> 00:05:44,294
+Here's the whole thing.
+
+100
+00:05:44,294 --> 00:05:46,694
+You start with fund balances.
+
+101
+00:05:46,694 --> 00:05:48,774
+You add what the county owns.
+
+102
+00:05:48,774 --> 00:05:52,974
+You take away what it borrowed,
+and what it owes its workers.
+
+103
+00:05:52,974 --> 00:05:55,654
+You add the late taxes and the garage.
+
+104
+00:05:55,654 --> 00:05:58,534
+And you end at net position.
+
+105
+00:05:58,534 --> 00:06:00,574
+Now you can read New York's page.
+
+106
+00:06:00,574 --> 00:06:03,894
+It starts at $5.9 billion.
+
+107
+00:06:03,894 --> 00:06:08,574
+The city adds $88.9
+billion of capital assets.
+
+108
+00:06:08,574 --> 00:06:13,334
+It takes away $121 billion
+of bonds and notes,
+
+109
+00:06:13,334 --> 00:06:20,574
+$96.4 billion for retiree health
+care, and $27.1 billion for pensions.
+
+110
+00:06:20,574 --> 00:06:22,414
+There are thirteen other lines,
+
+111
+00:06:22,414 --> 00:06:27,654
+and they bring it to
+negative $196.1 billion.
+
+112
+00:06:27,654 --> 00:06:29,894
+The funds weren't hiding any of this.
+
+113
+00:06:29,894 --> 00:06:32,103
+They were answering a different question.
+
+114
+00:06:32,803 --> 00:06:34,557
+Here's the list to keep.
+
+115
+00:06:34,557 --> 00:06:38,637
+Capital assets: add them,
+net of depreciation.
+
+116
+00:06:38,797 --> 00:06:43,117
+Bonds, any premium, and
+accrued interest: subtract.
+
+117
+00:06:43,277 --> 00:06:48,637
+Leave and pensions: subtract those
+too, but add the deferred outflows.
+
+118
+00:06:48,637 --> 00:06:52,157
+Taxes that are earned
+but come in late: add.
+
+119
+00:06:52,157 --> 00:06:55,875
+And internal service funds:
+add their net position.
+
+120
+00:06:56,575 --> 00:06:58,073
+Here's one from the book.
+
+121
+00:06:58,073 --> 00:07:01,913
+It's about the year, and not
+just the last day of it.
+
+122
+00:07:02,073 --> 00:07:04,793
+For each choice, ask two things.
+
+123
+00:07:04,953 --> 00:07:07,193
+What does it do to fund balance?
+
+124
+00:07:07,193 --> 00:07:10,073
+And what does it do to net position?
+
+125
+00:07:10,233 --> 00:07:12,672
+Stop the video here, and work it out.
+
+126
+00:07:21,372 --> 00:07:23,900
+You're looking for
+something that lowers fund
+
+127
+00:07:23,900 --> 00:07:26,468
+balance and leaves net position alone.
+
+128
+00:07:26,468 --> 00:07:30,302
+When the city repays principal,
+the fund spends cash,
+
+129
+00:07:30,302 --> 00:07:32,388
+so fund balance goes down.
+
+130
+00:07:32,388 --> 00:07:37,508
+But the debt goes down by the same
+amount, so net position doesn't change.
+
+131
+00:07:37,508 --> 00:07:38,868
+That's the answer.
+
+132
+00:07:39,188 --> 00:07:42,468
+Bond proceeds are the same idea, backward.
+
+133
+00:07:42,468 --> 00:07:44,388
+They raise fund balance.
+
+134
+00:07:44,548 --> 00:07:48,788
+Salaries are a cost in both
+sets, so they lower both.
+
+135
+00:07:48,788 --> 00:07:52,228
+And depreciation is the
+opposite of what we want.
+
+136
+00:07:52,228 --> 00:07:54,108
+The funds never record it,
+
+137
+00:07:54,108 --> 00:07:57,914
+so it lowers net position and
+leaves fund balance alone.
+
+138
+00:07:58,614 --> 00:08:01,973
+So the next time you see
+two numbers that far apart,
+
+139
+00:08:01,973 --> 00:08:04,211
+don't ask which one is right.
+
+140
+00:08:04,211 --> 00:08:07,091
+Ask what the first one left out.
+
+141
+00:08:07,091 --> 00:08:09,820
+The full chapter is free on cpabear.com,
+
+142
+00:08:09,820 --> 00:08:15,091
+along with practice questions and a
+simulation on a city's net position.
+
+143
+00:08:15,091 --> 00:08:18,279
+In the next video, we'll do
+the other reconciliation,
+
+144
+00:08:18,279 --> 00:08:21,651
+the one for the whole year,
+in a full simulation.
+
+145
+00:08:21,651 --> 00:08:22,661
+See you there.

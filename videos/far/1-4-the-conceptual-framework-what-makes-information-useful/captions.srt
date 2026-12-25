@@ -1,0 +1,713 @@
+1
+00:00:00,600 --> 00:00:05,784
+Bear Co. sells kayaks to shops,
+and some of those shops won't pay.
+
+2
+00:00:05,944 --> 00:00:11,064
+Bear's best estimate of what
+it won't collect is $40,000.
+
+3
+00:00:11,064 --> 00:00:14,784
+But its controller says, let's
+put more, just to be safe,
+
+4
+00:00:14,784 --> 00:00:17,464
+and records $60,000.
+
+5
+00:00:17,464 --> 00:00:19,064
+It sounds careful.
+
+6
+00:00:19,064 --> 00:00:20,904
+It even sounds honest.
+
+7
+00:00:20,904 --> 00:00:24,024
+So why does it make
+Bear's statements worse?
+
+8
+00:00:24,264 --> 00:00:28,638
+In this video, you'll learn what
+makes financial information useful,
+
+9
+00:00:28,638 --> 00:00:32,398
+and you'll see why padding
+a number makes it less so.
+
+10
+00:00:33,098 --> 00:00:37,680
+The FASB writes accounting rules,
+and it keeps them all in one place,
+
+11
+00:00:37,680 --> 00:00:39,652
+called the Codification.
+
+12
+00:00:39,892 --> 00:00:42,372
+But where do the rules come from?
+
+13
+00:00:42,372 --> 00:00:46,852
+Behind them is a set of ideas,
+the conceptual framework.
+
+14
+00:00:46,852 --> 00:00:50,452
+You could call it the constitution
+of financial reporting.
+
+15
+00:00:50,612 --> 00:00:52,771
+The FASB uses it to write new rules,
+
+16
+00:00:52,771 --> 00:00:55,972
+and to keep them pointing
+in the same direction.
+
+17
+00:00:56,612 --> 00:01:00,212
+Now, a favorite exam question: is it GAAP?
+
+18
+00:01:00,212 --> 00:01:01,972
+The Codification is.
+
+19
+00:01:01,972 --> 00:01:04,452
+The framework isn't.
+
+20
+00:01:04,452 --> 00:01:09,412
+So what does a company do with
+something new, that no rule covers?
+
+21
+00:01:09,412 --> 00:01:12,332
+First, it looks for a
+rule on that transaction.
+
+22
+00:01:12,332 --> 00:01:16,372
+If there isn't one, it looks for
+a rule on something similar.
+
+23
+00:01:16,372 --> 00:01:21,092
+Only then can it look elsewhere, and
+the framework is one of those places.
+
+24
+00:01:21,092 --> 00:01:23,012
+It can help you think.
+
+25
+00:01:23,012 --> 00:01:25,674
+But even then, it doesn't become GAAP.
+
+26
+00:01:26,374 --> 00:01:28,694
+The framework starts with a question.
+
+27
+00:01:28,854 --> 00:01:31,094
+Who is this information for?
+
+28
+00:01:31,254 --> 00:01:35,494
+It's for people who are deciding
+whether to put money into the company:
+
+29
+00:01:35,494 --> 00:01:38,312
+investors, lenders, and other creditors,
+
+30
+00:01:38,312 --> 00:01:42,454
+both the ones it has now and
+the ones it might have later.
+
+31
+00:01:42,454 --> 00:01:44,739
+Other people can read it too, such as
+
+32
+00:01:44,739 --> 00:01:47,574
+managers, regulators, and the public.
+
+33
+00:01:47,574 --> 00:01:49,539
+But it isn't written for them,
+
+34
+00:01:49,539 --> 00:01:52,854
+and they turn up as wrong
+answers on the exam.
+
+35
+00:01:53,334 --> 00:01:56,774
+There's also something that the
+statements don't try to do.
+
+36
+00:01:56,774 --> 00:01:59,814
+They don't tell you what
+the company is worth.
+
+37
+00:01:59,814 --> 00:02:03,734
+Bear's balance sheet might
+show equity of $2 million,
+
+38
+00:02:03,734 --> 00:02:07,814
+while investors would pay five
+million for all of its shares.
+
+39
+00:02:07,814 --> 00:02:09,974
+That gap isn't an error.
+
+40
+00:02:09,974 --> 00:02:13,014
+Many assets are recorded
+at what they cost,
+
+41
+00:02:13,014 --> 00:02:16,134
+and a good reputation
+isn't recorded at all.
+
+42
+00:02:16,134 --> 00:02:19,254
+The statements help people
+estimate the value.
+
+43
+00:02:19,254 --> 00:02:20,701
+They don't report it.
+
+44
+00:02:21,401 --> 00:02:24,969
+So what makes information
+useful to those people?
+
+45
+00:02:25,129 --> 00:02:27,734
+There are two qualities
+that it has to have,
+
+46
+00:02:27,734 --> 00:02:29,929
+and they're called fundamental.
+
+47
+00:02:30,169 --> 00:02:32,889
+First, it has to be relevant.
+
+48
+00:02:33,049 --> 00:02:36,089
+That means it could change
+somebody's decision.
+
+49
+00:02:36,089 --> 00:02:38,369
+It might help them
+predict what comes next,
+
+50
+00:02:38,369 --> 00:02:42,249
+or confirm whether their last
+prediction was right, or both.
+
+51
+00:02:42,489 --> 00:02:44,397
+And it has to be material,
+
+52
+00:02:44,397 --> 00:02:48,409
+which means big enough to
+matter for this company.
+
+53
+00:02:48,409 --> 00:02:50,249
+There's no set percentage.
+
+54
+00:02:50,249 --> 00:02:54,889
+What's huge for a small shop
+may be nothing for a giant one.
+
+55
+00:02:55,049 --> 00:02:58,489
+Second, it has to be a
+faithful representation.
+
+56
+00:02:58,489 --> 00:03:00,569
+It shows what's really there.
+
+57
+00:03:00,569 --> 00:03:04,169
+It's complete, so nothing
+important is left out.
+
+58
+00:03:04,169 --> 00:03:07,529
+It's neutral, so nobody has slanted it.
+
+59
+00:03:07,529 --> 00:03:09,609
+And it's free from error.
+
+60
+00:03:09,609 --> 00:03:11,529
+That doesn't mean exact.
+
+61
+00:03:11,529 --> 00:03:15,635
+An estimate can be free from error,
+as long as you call it an estimate,
+
+62
+00:03:15,635 --> 00:03:17,689
+and you work it out properly.
+
+63
+00:03:18,009 --> 00:03:19,689
+Information needs both.
+
+64
+00:03:19,689 --> 00:03:23,449
+You could report the cost of
+Bear's paper clips to the penny.
+
+65
+00:03:23,449 --> 00:03:26,409
+It's faithful, and nobody cares.
+
+66
+00:03:26,409 --> 00:03:30,409
+A slanted estimate of its losses
+is about something that matters,
+
+67
+00:03:30,409 --> 00:03:32,329
+but you can't trust it.
+
+68
+00:03:32,329 --> 00:03:37,224
+Bear's best estimate is relevant
+and faithful, so it's useful.
+
+69
+00:03:37,924 --> 00:03:43,194
+Now back to the controller, who
+wanted $60,000 in place of 40.
+
+70
+00:03:43,194 --> 00:03:47,434
+Say that Bear really
+earns $100,000 a year.
+
+71
+00:03:47,434 --> 00:03:53,514
+The extra $20,000 of expense
+pulls Year 1 down to $80,000.
+
+72
+00:03:53,514 --> 00:03:56,761
+Then the customers pay,
+just as Bear expected,
+
+73
+00:03:56,761 --> 00:03:59,674
+and the extra turns out not to be needed.
+
+74
+00:03:59,674 --> 00:04:05,674
+It comes back as income in Year
+2, which now shows $120,000.
+
+75
+00:04:05,674 --> 00:04:10,594
+Nothing changed at Bear, but it
+looks as if income grew by half.
+
+76
+00:04:10,594 --> 00:04:14,750
+The old name for this habit is
+conservatism: when in doubt,
+
+77
+00:04:14,750 --> 00:04:16,314
+pick the lower number.
+
+78
+00:04:16,314 --> 00:04:18,634
+You may still see it in older books.
+
+79
+00:04:18,634 --> 00:04:23,607
+But a slant toward bad news is
+still a slant, so it isn't neutral,
+
+80
+00:04:23,607 --> 00:04:25,914
+and it isn't in the framework.
+
+81
+00:04:25,914 --> 00:04:27,914
+Be careful with one thing, though.
+
+82
+00:04:27,914 --> 00:04:31,194
+A few single rules do lean that way.
+
+83
+00:04:31,194 --> 00:04:36,181
+Inventory gets written down below its
+cost, and never written up above it.
+
+84
+00:04:36,181 --> 00:04:39,612
+And a lawsuit that you'll
+probably lose gets recorded,
+
+85
+00:04:39,612 --> 00:04:41,483
+if you can estimate the loss,
+
+86
+00:04:41,483 --> 00:04:44,954
+while one that you'll probably
+win usually has to wait.
+
+87
+00:04:44,954 --> 00:04:47,594
+The FASB chose those one at a time.
+
+88
+00:04:47,594 --> 00:04:51,142
+They don't give a company
+permission to lean everywhere else.
+
+89
+00:04:51,842 --> 00:04:56,374
+Relevant and faithful are the
+two that information must have.
+
+90
+00:04:56,374 --> 00:05:01,014
+Four more make good information
+better, and they're called enhancing.
+
+91
+00:05:01,254 --> 00:05:06,134
+Comparable: you can set it beside
+another company, or another year.
+
+92
+00:05:06,294 --> 00:05:10,466
+Verifiable: experts who don't
+know each other could look at it,
+
+93
+00:05:10,466 --> 00:05:11,974
+and mostly agree.
+
+94
+00:05:12,134 --> 00:05:16,374
+Timely: it gets there while it
+can still change the decision.
+
+95
+00:05:16,374 --> 00:05:21,094
+And understandable: it's clear,
+and it doesn't waste words.
+
+96
+00:05:21,094 --> 00:05:25,654
+But none of these can rescue a number
+that isn't relevant and faithful.
+
+97
+00:05:25,814 --> 00:05:29,014
+Watch out for a word that
+sounds like comparable.
+
+98
+00:05:29,014 --> 00:05:30,534
+It's consistent.
+
+99
+00:05:30,534 --> 00:05:34,454
+Bear uses FIFO for its
+inventory every single year.
+
+100
+00:05:34,454 --> 00:05:35,814
+That's consistent.
+
+101
+00:05:35,814 --> 00:05:38,534
+Grizzly uses weighted average every year.
+
+102
+00:05:38,534 --> 00:05:40,134
+That's consistent, too.
+
+103
+00:05:40,134 --> 00:05:44,134
+But when you put the two side by
+side, they're harder to compare.
+
+104
+00:05:44,134 --> 00:05:46,134
+Comparability is the goal.
+
+105
+00:05:46,134 --> 00:05:49,014
+Consistency is one way
+to help you get there.
+
+106
+00:05:49,014 --> 00:05:53,014
+And one more thing sits
+on top of all this: cost.
+
+107
+00:05:53,014 --> 00:05:55,414
+The benefit of a piece
+of information should
+
+108
+00:05:55,414 --> 00:05:57,734
+justify what it takes to provide it.
+
+109
+00:05:57,734 --> 00:06:01,463
+That's a limit on reporting,
+and not one of the qualities.
+
+110
+00:06:02,163 --> 00:06:04,803
+Try to name the quality before I do.
+
+111
+00:06:04,803 --> 00:06:08,445
+A note to the statements
+leaves out a big lawsuit.
+
+112
+00:06:09,545 --> 00:06:13,417
+It isn't complete, so it isn't faithful.
+
+113
+00:06:13,417 --> 00:06:16,309
+Two outside experts each
+work out an estimate,
+
+114
+00:06:16,309 --> 00:06:18,923
+and they get nearly the same number.
+
+115
+00:06:19,523 --> 00:06:21,123
+It's verifiable.
+
+116
+00:06:21,123 --> 00:06:23,779
+The statements come out a year late.
+
+117
+00:06:24,379 --> 00:06:26,206
+They aren't timely.
+
+118
+00:06:26,206 --> 00:06:29,353
+And this year's actual
+losses show a lender
+
+119
+00:06:29,353 --> 00:06:32,257
+that its guess last year was close.
+
+120
+00:06:32,857 --> 00:06:37,066
+That's confirmatory value, which
+is part of being relevant.
+
+121
+00:06:37,766 --> 00:06:40,127
+Here's the framework on one screen.
+
+122
+00:06:40,127 --> 00:06:42,607
+It's for the people who fund the company.
+
+123
+00:06:42,607 --> 00:06:48,137
+The information has to be relevant,
+and it has to be faithful: complete,
+
+124
+00:06:48,137 --> 00:06:50,607
+neutral, and free from error.
+
+125
+00:06:50,607 --> 00:06:53,207
+Four more qualities make it better.
+
+126
+00:06:53,207 --> 00:06:55,967
+And it has to be worth its cost.
+
+127
+00:06:55,967 --> 00:06:59,649
+The framework guides the
+rules, but it isn't GAAP.
+
+128
+00:07:00,349 --> 00:07:02,589
+Now you try one from the book.
+
+129
+00:07:02,589 --> 00:07:03,549
+Kodiak Corp.
+
+130
+00:07:03,549 --> 00:07:06,489
+has several acceptable
+estimates to choose from,
+
+131
+00:07:06,489 --> 00:07:08,989
+and it has its own way of choosing.
+
+132
+00:07:08,989 --> 00:07:10,509
+What's wrong with that?
+
+133
+00:07:10,509 --> 00:07:12,928
+Be exact, because two of the answers come
+
+134
+00:07:12,928 --> 00:07:15,229
+from the same branch of the tree.
+
+135
+00:07:15,389 --> 00:07:17,953
+Stop the video here, and work it out.
+
+136
+00:07:26,653 --> 00:07:28,893
+Go through what could be wrong.
+
+137
+00:07:28,893 --> 00:07:32,173
+Does a warranty liability
+matter to investors?
+
+138
+00:07:32,173 --> 00:07:35,453
+It does, so relevance isn't the problem.
+
+139
+00:07:35,453 --> 00:07:38,173
+Is the estimate wrong, or mislabeled?
+
+140
+00:07:38,173 --> 00:07:38,973
+No.
+
+141
+00:07:38,973 --> 00:07:43,133
+Every one of them is acceptable, and
+the notes say that it's an estimate.
+
+142
+00:07:43,133 --> 00:07:45,613
+Could independent experts support it?
+
+143
+00:07:45,613 --> 00:07:47,133
+They probably could.
+
+144
+00:07:47,293 --> 00:07:49,613
+So look at how Kodiak picks.
+
+145
+00:07:49,613 --> 00:07:52,653
+It takes whichever one
+reaches the bonus target.
+
+146
+00:07:52,653 --> 00:07:57,133
+That's bias, and information
+with bias in it isn't neutral.
+
+147
+00:07:57,133 --> 00:08:00,493
+Predictive value is about
+the kind of information.
+
+148
+00:08:00,493 --> 00:08:02,893
+Freedom from error is the close one.
+
+149
+00:08:02,893 --> 00:08:06,173
+It's on the same branch,
+but there's no error here.
+
+150
+00:08:06,173 --> 00:08:07,453
+There's a slant.
+
+151
+00:08:07,453 --> 00:08:11,293
+And verifiability only makes
+good information better.
+
+152
+00:08:11,293 --> 00:08:14,321
+This fails one of the
+two that it has to have.
+
+153
+00:08:15,021 --> 00:08:17,568
+That's what makes information useful.
+
+154
+00:08:17,568 --> 00:08:22,289
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+155
+00:08:22,289 --> 00:08:26,048
+and it goes on to the
+elements and to measurement.
+
+156
+00:08:26,048 --> 00:08:29,908
+In the next video, we'll open
+two real income statements,
+
+157
+00:08:29,908 --> 00:08:34,048
+from Apple and from Costco,
+and read them side by side.
+
+158
+00:08:34,048 --> 00:08:35,079
+See you there.

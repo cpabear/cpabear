@@ -1,0 +1,638 @@
+1
+00:00:00,600 --> 00:00:04,470
+In 2015, the car rental
+company Hertz had to go
+
+2
+00:00:04,470 --> 00:00:07,131
+back and fix its old statements.
+
+3
+00:00:07,131 --> 00:00:13,651
+It restated its results for 2012,
+for 2013, and for the years before.
+
+4
+00:00:13,651 --> 00:00:16,814
+Counting some revisions from 2014,
+
+5
+00:00:16,814 --> 00:00:23,131
+that took $235 million off the pretax
+income it had already reported.
+
+6
+00:00:23,131 --> 00:00:28,491
+The SEC says that there were material
+errors in 17 different areas.
+
+7
+00:00:28,491 --> 00:00:32,011
+Now picture just one of
+those errors on your desk.
+
+8
+00:00:32,011 --> 00:00:36,491
+That year is closed, its statements
+are out, and you're in a new year.
+
+9
+00:00:36,491 --> 00:00:38,171
+Where does the fix go?
+
+10
+00:00:38,171 --> 00:00:40,711
+In this video, you'll learn where it goes,
+
+11
+00:00:40,711 --> 00:00:42,778
+and why some errors need an entry,
+
+12
+00:00:42,778 --> 00:00:45,718
+while others have already
+fixed themselves.
+
+13
+00:00:46,418 --> 00:00:49,277
+First, what counts as an error?
+
+14
+00:00:49,437 --> 00:00:51,197
+A math mistake does.
+
+15
+00:00:51,197 --> 00:00:53,677
+So does GAAP applied the wrong way.
+
+16
+00:00:53,677 --> 00:00:57,717
+And so does a fact that was
+there all along, and got missed.
+
+17
+00:00:57,717 --> 00:01:00,842
+An estimate that turns
+out wrong isn't an error,
+
+18
+00:01:00,842 --> 00:01:04,877
+as long as it used the best
+information there was at the time.
+
+19
+00:01:04,877 --> 00:01:10,077
+Now, a material error in an old
+year gets fixed in that old year.
+
+20
+00:01:10,077 --> 00:01:13,237
+If the year is in your report, restate it.
+
+21
+00:01:13,237 --> 00:01:17,239
+The effect on all the years
+before that goes on one line,
+
+22
+00:01:17,239 --> 00:01:19,597
+called a prior period adjustment.
+
+23
+00:01:19,597 --> 00:01:22,917
+It changes opening retained
+earnings, net of tax.
+
+24
+00:01:22,917 --> 00:01:25,957
+And it never goes through
+this year's income.
+
+25
+00:01:25,957 --> 00:01:28,121
+This year didn't make the mistake.
+
+26
+00:01:28,821 --> 00:01:31,467
+Our company is Panda Industries.
+
+27
+00:01:31,467 --> 00:01:34,929
+Early in Year 3, it finds out that it left
+
+28
+00:01:34,929 --> 00:01:38,267
+$40,000 of depreciation out of Year 1.
+
+29
+00:01:38,267 --> 00:01:40,667
+Follow the mistake through the statements.
+
+30
+00:01:40,667 --> 00:01:45,467
+Year 1's expense was too low,
+so its net income was too high.
+
+31
+00:01:45,627 --> 00:01:50,107
+Income closes into retained
+earnings, so that was too high, too.
+
+32
+00:01:50,267 --> 00:01:54,747
+Year 2 recorded its own depreciation,
+so its income is right.
+
+33
+00:01:54,747 --> 00:01:56,747
+But look at retained earnings.
+
+34
+00:01:56,747 --> 00:02:00,747
+It's still too high, because
+nothing ever took the mistake out.
+
+35
+00:02:00,747 --> 00:02:03,679
+And it'll stay that way
+until the equipment is gone,
+
+36
+00:02:03,679 --> 00:02:05,707
+unless somebody corrects it.
+
+37
+00:02:05,707 --> 00:02:07,307
+So correct it.
+
+38
+00:02:07,307 --> 00:02:09,067
+Take out the tax first.
+
+39
+00:02:09,067 --> 00:02:14,507
+At 25%, that's $10,000,
+and $30,000 is left.
+
+40
+00:02:14,507 --> 00:02:17,787
+Debit retained earnings for the $30,000.
+
+41
+00:02:17,787 --> 00:02:21,627
+Debit the deferred tax
+liability for the $10,000.
+
+42
+00:02:21,627 --> 00:02:24,336
+Panda's tax return had
+the depreciation right,
+
+43
+00:02:24,336 --> 00:02:28,907
+so only the books overstated the
+equipment, and the deferred tax on it.
+
+44
+00:02:28,907 --> 00:02:33,147
+If the return had missed it too,
+this would be a tax refund instead.
+
+45
+00:02:33,147 --> 00:02:38,027
+And credit accumulated
+depreciation for the full $40,000.
+
+46
+00:02:38,027 --> 00:02:41,147
+Here's what a reader of the
+Year 3 statements sees.
+
+47
+00:02:41,147 --> 00:02:44,547
+The balance that was reported
+before, the adjustment,
+
+48
+00:02:44,547 --> 00:02:46,667
+and the balance as restated.
+
+49
+00:02:46,667 --> 00:02:48,493
+Then the year goes on as usual,
+
+50
+00:02:48,493 --> 00:02:52,667
+with its own income and its own
+dividends, down to the ending balance.
+
+51
+00:02:52,667 --> 00:02:56,775
+The mistake never touches the $120,000.
+
+52
+00:02:57,475 --> 00:02:59,917
+Now a different kind of error.
+
+53
+00:02:59,917 --> 00:03:04,317
+Say that Panda counted its inventory
+wrong at the end of Year 1.
+
+54
+00:03:04,317 --> 00:03:07,877
+The count was $20,000 too high.
+
+55
+00:03:07,877 --> 00:03:13,117
+When ending inventory is too high,
+cost of goods sold is too low.
+
+56
+00:03:13,117 --> 00:03:16,797
+So income is too high, and
+so is retained earnings.
+
+57
+00:03:16,797 --> 00:03:18,397
+But here's the difference.
+
+58
+00:03:18,397 --> 00:03:22,237
+The end of Year 1 is the
+beginning of Year 2.
+
+59
+00:03:22,237 --> 00:03:26,317
+So Year 2 starts out
+with $20,000 too much.
+
+60
+00:03:26,317 --> 00:03:30,810
+That pushes its cost of goods
+sold up, and its income down,
+
+61
+00:03:30,810 --> 00:03:32,717
+by the same $20,000.
+
+62
+00:03:32,717 --> 00:03:35,312
+As long as Year 2's own count is right,
+
+63
+00:03:35,312 --> 00:03:38,077
+look at what happens to retained earnings.
+
+64
+00:03:38,077 --> 00:03:43,020
+Income was $20,000 too high,
+and then $20,000 too low,
+
+65
+00:03:43,020 --> 00:03:45,037
+so it comes out right.
+
+66
+00:03:45,037 --> 00:03:49,357
+That's called a counterbalancing
+error, and it takes two years.
+
+67
+00:03:49,357 --> 00:03:52,317
+So the entry depends on when you find it.
+
+68
+00:03:52,317 --> 00:03:54,157
+We'll leave out tax here.
+
+69
+00:03:54,157 --> 00:03:57,037
+Say it's still Year 2,
+and the books are open.
+
+70
+00:03:57,037 --> 00:03:59,437
+Retained earnings is still wrong.
+
+71
+00:03:59,437 --> 00:04:03,117
+Debit it for the $20,000,
+and credit inventory.
+
+72
+00:04:03,117 --> 00:04:06,797
+But once the Year 2 books
+close, the error is gone.
+
+73
+00:04:06,797 --> 00:04:09,357
+In Year 3, there's no entry to make.
+
+74
+00:04:09,357 --> 00:04:12,597
+The income of each year
+was still wrong, though.
+
+75
+00:04:12,597 --> 00:04:15,757
+So if those years are in
+the report, restate them.
+
+76
+00:04:15,757 --> 00:04:20,093
+And other errors work the same way,
+such as wages that nobody accrued,
+
+77
+00:04:20,093 --> 00:04:23,424
+or a prepaid item that
+went straight to expense.
+
+78
+00:04:24,124 --> 00:04:28,261
+Here's one the exam likes, because
+it works in both directions.
+
+79
+00:04:28,261 --> 00:04:32,782
+On the first day of Year 1,
+Panda bought a $50,000 machine,
+
+80
+00:04:32,782 --> 00:04:36,101
+with a five-year life
+and no salvage value.
+
+81
+00:04:36,101 --> 00:04:39,101
+Somebody charged it all
+to repairs expense.
+
+82
+00:04:39,101 --> 00:04:43,221
+It should've been $10,000
+of depreciation each year.
+
+83
+00:04:43,221 --> 00:04:47,168
+So Year 1's income was $40,000 too low.
+
+84
+00:04:47,168 --> 00:04:51,941
+And Year 2, which recorded
+nothing, was $10,000 too high.
+
+85
+00:04:51,941 --> 00:04:55,901
+Put the two together, and
+by the start of Year 3,
+
+86
+00:04:55,901 --> 00:05:00,021
+retained earnings is $30,000
+too low, before tax.
+
+87
+00:05:00,021 --> 00:05:01,701
+So bring the machine back.
+
+88
+00:05:01,701 --> 00:05:03,754
+Put it on the books at its cost.
+
+89
+00:05:03,754 --> 00:05:07,194
+Give it the two years of
+depreciation it should have by now.
+
+90
+00:05:07,194 --> 00:05:09,701
+And the difference goes
+to retained earnings.
+
+91
+00:05:09,701 --> 00:05:13,381
+That's the machine's book
+value, not its whole cost.
+
+92
+00:05:13,381 --> 00:05:17,551
+Then Year 3 records its own
+$10,000, as it normally would.
+
+93
+00:05:18,251 --> 00:05:22,036
+Put that together, and there's
+one thing to ask first.
+
+94
+00:05:22,036 --> 00:05:23,716
+When was it found?
+
+95
+00:05:23,716 --> 00:05:27,556
+If that year's books are still
+open, nothing has closed yet,
+
+96
+00:05:27,556 --> 00:05:29,396
+so just move the amount.
+
+97
+00:05:29,556 --> 00:05:34,676
+Say that a $5,000 repair went to
+equipment, and you catch it in December.
+
+98
+00:05:34,836 --> 00:05:37,956
+Debit repairs expense,
+and credit equipment.
+
+99
+00:05:37,956 --> 00:05:39,076
+That's all.
+
+100
+00:05:39,076 --> 00:05:43,556
+If the books are closed, ask whether
+the error has already reversed.
+
+101
+00:05:43,556 --> 00:05:45,796
+If it has, there's no entry.
+
+102
+00:05:45,796 --> 00:05:50,756
+If it hasn't, adjust opening
+retained earnings, net of tax.
+
+103
+00:05:50,756 --> 00:05:54,574
+And if a wrong year is in the report
+next to this one, restate it,
+
+104
+00:05:54,574 --> 00:05:56,798
+whether there's an entry or not.
+
+105
+00:05:57,498 --> 00:05:59,169
+Here it is on one screen.
+
+106
+00:05:59,169 --> 00:06:03,809
+Missing depreciation stays
+wrong until you correct it.
+
+107
+00:06:03,809 --> 00:06:09,169
+Inventory errors, missed accruals, and
+prepaids reverse in the next year.
+
+108
+00:06:09,169 --> 00:06:12,596
+For an asset that went to
+expense, put back the cost,
+
+109
+00:06:12,596 --> 00:06:14,929
+less the depreciation so far.
+
+110
+00:06:14,929 --> 00:06:19,009
+The adjustment goes to opening
+retained earnings, net of tax.
+
+111
+00:06:19,009 --> 00:06:21,965
+And this year's income is never touched.
+
+112
+00:06:22,665 --> 00:06:24,261
+Now you try one from the book.
+
+113
+00:06:24,261 --> 00:06:30,501
+Bear Co. misses some goods in its
+count, and nobody ever finds out.
+
+114
+00:06:30,501 --> 00:06:34,661
+Follow the mistake through both
+years, one line at a time.
+
+115
+00:06:34,661 --> 00:06:37,200
+Stop the video here, and work it out.
+
+116
+00:06:45,900 --> 00:06:50,220
+Bear left $15,000 of
+goods out of its count.
+
+117
+00:06:50,220 --> 00:06:54,220
+So ending inventory in Year 1 is too low.
+
+118
+00:06:54,220 --> 00:06:58,380
+The missing goods end up in cost
+of goods sold, which is too high,
+
+119
+00:06:58,380 --> 00:07:00,940
+and net income is too low.
+
+120
+00:07:00,940 --> 00:07:04,037
+Now Year 2 starts with that same count,
+
+121
+00:07:04,037 --> 00:07:07,260
+so its beginning inventory is too low.
+
+122
+00:07:07,260 --> 00:07:10,060
+The count at the end of Year 2 is right.
+
+123
+00:07:10,060 --> 00:07:15,011
+That makes cost of goods sold too
+low, and net income too high,
+
+124
+00:07:15,011 --> 00:07:17,340
+by the same $15,000.
+
+125
+00:07:17,340 --> 00:07:20,860
+So it's understated, and then overstated.
+
+126
+00:07:21,420 --> 00:07:23,180
+Now the wrong answers.
+
+127
+00:07:23,180 --> 00:07:25,100
+The first one is backward.
+
+128
+00:07:25,100 --> 00:07:28,140
+It's what you'd get from
+a count that's too high.
+
+129
+00:07:28,140 --> 00:07:33,221
+No effect in Year 2 forgets that one
+year's ending inventory is the next
+
+130
+00:07:33,221 --> 00:07:35,260
+year's beginning inventory.
+
+131
+00:07:35,260 --> 00:07:38,220
+And understated twice misses the turn.
+
+132
+00:07:38,220 --> 00:07:40,540
+The error reverses in Year 2.
+
+133
+00:07:40,540 --> 00:07:42,089
+It doesn't happen again.
+
+134
+00:07:42,789 --> 00:07:44,869
+That's how you correct an error.
+
+135
+00:07:44,869 --> 00:07:47,433
+The full chapter is free on cpabear.com,
+
+136
+00:07:47,433 --> 00:07:51,935
+along with practice questions and a
+simulation with the entries and the
+
+137
+00:07:51,935 --> 00:07:54,149
+restated balance to work out.
+
+138
+00:07:54,149 --> 00:07:58,743
+In the next video, the year is over,
+the statements aren't out yet,
+
+139
+00:07:58,743 --> 00:08:00,469
+and something happens.
+
+140
+00:08:00,469 --> 00:08:01,589
+Does it count?
+
+141
+00:08:01,749 --> 00:08:02,784
+See you there.

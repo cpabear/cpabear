@@ -111,6 +111,14 @@ cpabear/
 │   └── web/                  # The site and its Worker (@cpabear/web), below
 ├── packages/
 │   └── core/                 # TypeScript that the site, the Worker, and the apps share (@cpabear/core), below
+├── videos/                   # The video series: each video's script and captions, and the scripts that voice, build, check, and render them with HyperFrames (see its README, its WRITING.md for the brief, and its PROGRESS.md for what is left)
+│   ├── far/                  # A folder for each video, by its number in the series (10-1-five-steps-of-revenue), and list.json, the series in order
+│   ├── aud/                  # The AUD series, laid out the same way
+│   ├── reg/                  # The REG series, laid out the same way
+│   ├── bar/                  # The BAR series, laid out the same way
+│   ├── isc/                  # The ISC series, laid out the same way
+│   ├── tcp/                  # The TCP series, laid out the same way
+│   └── kit/                  # What every video shares: its look, motion, fonts, and pictures
 ├── reports/, research_notes/ # Reports for the project's owner, and the notes behind them
 ├── TODO.md                   # Work put off on purpose, with the steps to finish it
 ├── DESIGN.md                 # Design reference: the Glacier palette, logo and wordmark, typefaces
@@ -120,7 +128,7 @@ cpabear/
 └── wrangler.jsonc            # Cloudflare Workers config (production domain, previews, D1, Ask AI settings)
 ```
 
-**Paths.** A path in this file, in DESIGN.md or TODO.md, or in a comment in the site's code starts from the site's folder, `apps/web`: `docs/far/index.md` is `apps/web/docs/far/index.md`. The exceptions are paths that start with `apps/`, `packages/`, or `.github/`, and the files in the list above, which are at the root.
+**Paths.** A path in this file, in DESIGN.md or TODO.md, or in a comment in the site's code starts from the site's folder, `apps/web`: `docs/far/index.md` is `apps/web/docs/far/index.md`. The exceptions are paths that start with `apps/`, `packages/`, `videos/`, or `.github/`, and the files in the list above, which are at the root.
 
 **The Worker's config is at the root** so that Cloudflare's build and deploy commands, and every `npx wrangler` command here, run from the repository root. Its paths point into `apps/web`. The Worker's local secrets (`.dev.vars`) and local database (`.wrangler/`) are beside it, at the root too.
 

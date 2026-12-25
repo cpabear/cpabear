@@ -1,0 +1,636 @@
+1
+00:00:00,600 --> 00:00:04,792
+Every auditor signs a report
+knowing that it might be wrong.
+
+2
+00:00:04,792 --> 00:00:07,272
+Say you're auditing Polar's inventory.
+
+3
+00:00:07,272 --> 00:00:09,272
+You can't check everything.
+
+4
+00:00:09,272 --> 00:00:13,184
+So there's always some chance that
+there's a big mistake in there,
+
+5
+00:00:13,184 --> 00:00:16,072
+and your report says
+that everything's fine.
+
+6
+00:00:16,072 --> 00:00:20,232
+Let's say the most you'll
+accept is a 4% chance of that.
+
+7
+00:00:20,232 --> 00:00:22,072
+How much work does that take?
+
+8
+00:00:22,072 --> 00:00:24,632
+How many of these boxes do you open?
+
+9
+00:00:24,792 --> 00:00:26,472
+There's a formula for it.
+
+10
+00:00:26,472 --> 00:00:29,636
+In this video, we'll work
+it out with real numbers,
+
+11
+00:00:29,636 --> 00:00:33,870
+and then we'll do it again, after
+Polar's controls let us down.
+
+12
+00:00:34,570 --> 00:00:38,630
+For a wrong report to go out,
+three things have to go wrong,
+
+13
+00:00:38,630 --> 00:00:40,228
+one after another.
+
+14
+00:00:40,388 --> 00:00:45,188
+First, a big mistake has to get
+into Polar's inventory number.
+
+15
+00:00:45,188 --> 00:00:49,188
+How likely is that, before you
+even think about controls?
+
+16
+00:00:49,348 --> 00:00:52,148
+That's called inherent risk.
+
+17
+00:00:52,148 --> 00:00:55,428
+Next, Polar's own
+controls have to miss it.
+
+18
+00:00:55,428 --> 00:00:57,268
+That's control risk.
+
+19
+00:00:57,268 --> 00:00:59,988
+And then you have to miss it, too.
+
+20
+00:00:59,988 --> 00:01:01,908
+That's detection risk.
+
+21
+00:01:01,908 --> 00:01:04,812
+If all three happen, the wrong number goes
+
+22
+00:01:04,812 --> 00:01:07,188
+out with your report on top of it.
+
+23
+00:01:07,188 --> 00:01:09,908
+The chance of that is audit risk.
+
+24
+00:01:09,908 --> 00:01:13,328
+And since all three have to
+happen, you multiply them.
+
+25
+00:01:14,028 --> 00:01:18,391
+Percentages are hard to picture,
+so let's count something.
+
+26
+00:01:18,391 --> 00:01:22,311
+Imagine 100 companies that
+are all just like Polar.
+
+27
+00:01:22,311 --> 00:01:26,111
+You've decided that inherent risk is 80%.
+
+28
+00:01:26,111 --> 00:01:28,206
+So if nobody checked anything,
+
+29
+00:01:28,206 --> 00:01:32,071
+80 of them would end up with
+a big mistake in inventory.
+
+30
+00:01:32,071 --> 00:01:34,418
+Now their controls get to work.
+
+31
+00:01:34,418 --> 00:01:36,497
+You put control risk at 50%,
+
+32
+00:01:36,497 --> 00:01:39,793
+so the controls catch
+half of those mistakes,
+
+33
+00:01:39,793 --> 00:01:41,911
+and they miss the other half.
+
+34
+00:01:41,911 --> 00:01:46,551
+That leaves 40, and they're sitting
+there before you've opened one box.
+
+35
+00:01:46,551 --> 00:01:48,311
+Now it's your turn.
+
+36
+00:01:48,311 --> 00:01:51,911
+You catch 36 of them, and 4 get past you.
+
+37
+00:01:51,911 --> 00:01:56,785
+That's 4 out of 100, and it's
+the 4% that we said we'd accept.
+
+38
+00:01:57,485 --> 00:01:59,531
+Now look at whose risks these are.
+
+39
+00:01:59,531 --> 00:02:02,331
+Inherent risk is Polar's.
+
+40
+00:02:02,331 --> 00:02:03,931
+So is control risk.
+
+41
+00:02:03,931 --> 00:02:07,771
+They'd both be there if nobody
+ever audited the company.
+
+42
+00:02:07,771 --> 00:02:12,011
+Multiply those two, and you get
+the risk of material misstatement.
+
+43
+00:02:12,011 --> 00:02:15,851
+It's the chance that the number's
+wrong before you walk in the door.
+
+44
+00:02:15,851 --> 00:02:18,731
+For Polar, that's 40%.
+
+45
+00:02:18,731 --> 00:02:21,691
+And all you can do about it is assess it.
+
+46
+00:02:21,691 --> 00:02:24,988
+You look at each one on its
+own, first inherent risk,
+
+47
+00:02:24,988 --> 00:02:26,811
+and then control risk.
+
+48
+00:02:26,811 --> 00:02:29,451
+But detection risk is yours.
+
+49
+00:02:29,451 --> 00:02:31,791
+It's the only one that you get to set,
+
+50
+00:02:31,791 --> 00:02:34,571
+and you set it with the work that you do.
+
+51
+00:02:34,571 --> 00:02:37,779
+So if a choice on the exam
+says that the auditor
+
+52
+00:02:37,779 --> 00:02:40,340
+lowers inherent risk, it's wrong.
+
+53
+00:02:41,040 --> 00:02:45,595
+On the exam, detection risk is
+usually the one that's missing,
+
+54
+00:02:45,595 --> 00:02:47,450
+and you have to find it.
+
+55
+00:02:47,450 --> 00:02:50,370
+So go back to our 100 companies.
+
+56
+00:02:50,370 --> 00:02:54,490
+40 mistakes get to you, and you
+have to catch most of them.
+
+57
+00:02:54,490 --> 00:02:56,850
+But you can afford to miss 4.
+
+58
+00:02:56,850 --> 00:02:59,257
+So what's your detection risk?
+
+59
+00:03:00,357 --> 00:03:04,019
+It's 4 out of 40, or 10%.
+
+60
+00:03:04,019 --> 00:03:06,259
+And that's the whole formula.
+
+61
+00:03:06,259 --> 00:03:10,739
+Take audit risk, and divide it by
+the risk of material misstatement.
+
+62
+00:03:10,739 --> 00:03:18,579
+Here, that's 4%, divided by 80% times
+50%, and it comes to the same 10%.
+
+63
+00:03:18,739 --> 00:03:22,831
+If you ever forget which way it
+goes, just count the mistakes.
+
+64
+00:03:23,531 --> 00:03:26,874
+But that 50% was only a plan.
+
+65
+00:03:26,874 --> 00:03:32,634
+You can't put control risk below
+100% unless you test the controls.
+
+66
+00:03:32,634 --> 00:03:36,554
+At Polar, two people are
+supposed to count every shelf.
+
+67
+00:03:36,554 --> 00:03:38,474
+So you pull a count sheet.
+
+68
+00:03:38,474 --> 00:03:41,274
+Here's the first count,
+and here's who did it.
+
+69
+00:03:41,274 --> 00:03:42,794
+And the second count?
+
+70
+00:03:42,794 --> 00:03:44,154
+There isn't one.
+
+71
+00:03:44,154 --> 00:03:47,754
+You pull more sheets, and
+most of them look like this.
+
+72
+00:03:47,754 --> 00:03:51,994
+So the control was there on paper,
+and people weren't doing it.
+
+73
+00:03:51,994 --> 00:03:58,101
+Now you can't rely on it, and control
+risk goes to the maximum, 100%.
+
+74
+00:03:58,101 --> 00:04:01,221
+What does that do to the risk
+of material misstatement?
+
+75
+00:04:01,221 --> 00:04:04,581
+It goes from 40% to 80%.
+
+76
+00:04:04,581 --> 00:04:09,074
+When the controls can't help you,
+it's the same as inherent risk.
+
+77
+00:04:09,074 --> 00:04:11,475
+So what happens to detection risk?
+
+78
+00:04:12,175 --> 00:04:13,520
+Let's count again.
+
+79
+00:04:13,520 --> 00:04:15,520
+There are 80 mistakes.
+
+80
+00:04:15,520 --> 00:04:20,960
+The controls don't catch any of them,
+so this time, all 80 get to you.
+
+81
+00:04:20,960 --> 00:04:23,440
+And you still can't miss more than 4.
+
+82
+00:04:23,440 --> 00:04:25,440
+The 4% didn't move.
+
+83
+00:04:25,440 --> 00:04:28,120
+That's your limit, whatever Polar does.
+
+84
+00:04:28,120 --> 00:04:30,920
+So now you have to catch 76.
+
+85
+00:04:30,920 --> 00:04:32,602
+What's detection risk?
+
+86
+00:04:33,702 --> 00:04:37,461
+It's 4 out of 80, and that's 5%.
+
+87
+00:04:37,461 --> 00:04:40,031
+A minute ago, it was 10%.
+
+88
+00:04:40,731 --> 00:04:43,851
+This is what most questions
+are really about.
+
+89
+00:04:43,851 --> 00:04:47,232
+When the risk of material
+misstatement was 40%,
+
+90
+00:04:47,232 --> 00:04:50,411
+you could live with a
+detection risk of 10%.
+
+91
+00:04:50,411 --> 00:04:54,811
+When it doubled to 80%,
+yours had to be cut in half.
+
+92
+00:04:54,811 --> 00:04:58,051
+They always move in opposite directions.
+
+93
+00:04:58,051 --> 00:05:01,531
+And how do you get from 10% to 5%?
+
+94
+00:05:01,531 --> 00:05:06,051
+You do more work, and better
+work, closer to year-end.
+
+95
+00:05:06,051 --> 00:05:08,491
+Now, here's where people slip.
+
+96
+00:05:08,491 --> 00:05:10,869
+A question may leave out the numbers,
+
+97
+00:05:10,869 --> 00:05:13,531
+and just say that detection risk is low.
+
+98
+00:05:13,531 --> 00:05:15,291
+Low sounds easy.
+
+99
+00:05:15,291 --> 00:05:16,571
+It isn't.
+
+100
+00:05:16,571 --> 00:05:19,982
+Low detection risk means
+lots of detecting.
+
+101
+00:05:20,682 --> 00:05:21,771
+Try one yourself.
+
+102
+00:05:21,771 --> 00:05:24,491
+This is Polar's receivables.
+
+103
+00:05:24,491 --> 00:05:30,171
+You'll accept an audit risk of
+3%, and inherent risk is 60%.
+
+104
+00:05:30,331 --> 00:05:33,691
+You've walked through the process,
+and the controls look good.
+
+105
+00:05:33,691 --> 00:05:37,680
+But testing them would take longer
+than just doing more work on the
+
+106
+00:05:37,680 --> 00:05:39,371
+balance, so you won't.
+
+107
+00:05:39,611 --> 00:05:41,451
+What's detection risk?
+
+108
+00:05:41,451 --> 00:05:44,004
+Stop the video here, and work it out.
+
+109
+00:05:51,604 --> 00:05:56,796
+The question never gave you control
+risk, but it told you what you need.
+
+110
+00:05:56,796 --> 00:06:01,036
+You aren't testing the
+controls, so it's 100%.
+
+111
+00:06:01,036 --> 00:06:03,436
+It doesn't matter how good they look.
+
+112
+00:06:03,436 --> 00:06:09,356
+So the risk of material misstatement
+is the same as inherent risk, 60%.
+
+113
+00:06:09,356 --> 00:06:13,870
+And 3% divided by 60% is 5%.
+
+114
+00:06:14,570 --> 00:06:17,107
+So here's how to do any of these.
+
+115
+00:06:17,107 --> 00:06:19,427
+First, find their risk.
+
+116
+00:06:19,427 --> 00:06:22,707
+Multiply inherent risk by control risk.
+
+117
+00:06:22,707 --> 00:06:27,427
+Then divide audit risk by that,
+and you've got detection risk.
+
+118
+00:06:27,427 --> 00:06:32,688
+If you don't test the controls, or
+you test them and they don't work,
+
+119
+00:06:32,688 --> 00:06:34,547
+control risk is 100%.
+
+120
+00:06:34,547 --> 00:06:38,547
+When their risk goes up,
+detection risk has to go down.
+
+121
+00:06:38,547 --> 00:06:42,947
+And neither control risk nor
+detection risk is ever zero.
+
+122
+00:06:42,947 --> 00:06:46,952
+Even good controls miss things,
+and so do good auditors.
+
+123
+00:06:47,652 --> 00:06:49,164
+Here's one from the book.
+
+124
+00:06:49,164 --> 00:06:53,484
+It's inventory again, but
+this time it's Bear Co.'s.
+
+125
+00:06:53,484 --> 00:06:57,324
+There are five numbers in it,
+and you won't need all of them.
+
+126
+00:06:57,324 --> 00:06:59,891
+Stop the video here, and work it out.
+
+127
+00:07:08,591 --> 00:07:15,528
+Bear's risk of material misstatement
+is 50% times 40%, or 20%.
+
+128
+00:07:15,528 --> 00:07:20,608
+Then 5% divided by 20% is 25%.
+
+129
+00:07:20,608 --> 00:07:25,768
+So the auditor can miss 1 mistake in
+4, and still be inside the limit.
+
+130
+00:07:25,768 --> 00:07:30,128
+The inventory balance and performance
+materiality aren't in the formula.
+
+131
+00:07:30,128 --> 00:07:32,968
+They're only there to
+see if you'll use them.
+
+132
+00:07:32,968 --> 00:07:37,208
+If you got 1%, you
+multiplied all three risks.
+
+133
+00:07:37,208 --> 00:07:40,168
+10% divides by inherent risk alone,
+
+134
+00:07:40,168 --> 00:07:44,008
+and 12.5% divides by control risk alone.
+
+135
+00:07:44,008 --> 00:07:45,360
+You need both.
+
+136
+00:07:46,060 --> 00:07:49,740
+So the next time you see this
+formula, count the mistakes.
+
+137
+00:07:49,740 --> 00:07:53,260
+How many get to you, and
+how many can you miss?
+
+138
+00:07:53,260 --> 00:07:55,911
+The full chapter is free on cpabear.com,
+
+139
+00:07:55,911 --> 00:07:59,100
+along with practice
+questions on all of this.
+
+140
+00:07:59,100 --> 00:08:01,980
+We just took that 80% as given.
+
+141
+00:08:01,980 --> 00:08:06,137
+In the next video, we'll look at
+where a number like that comes from,
+
+142
+00:08:06,137 --> 00:08:09,820
+and we'll place five accounts
+on a scale from low to high.
+
+143
+00:08:09,820 --> 00:08:10,895
+See you there.

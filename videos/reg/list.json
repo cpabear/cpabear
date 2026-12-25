@@ -1,0 +1,1596 @@
+[
+  {
+    "number": "0.1",
+    "title": "How the REG exam works and how to use this series",
+    "folder": "0-1-how-the-reg-exam-works-and-how-to-use-this-series",
+    "type": "lesson",
+    "minutes": 6,
+    "visual": "One bar in five parts, one for each area and its weight",
+    "chapter": "Regulation",
+    "sources": [
+      "/reg#what-the-2027-blueprint-covers",
+      "/reg#assumptions-the-exam-states",
+      "/reg#study-guide"
+    ]
+  },
+  {
+    "number": "1.1",
+    "title": "Who may practice, and who is a preparer",
+    "folder": "1-1-who-may-practice-before-the-irs",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Decision tree: three people in one office, each traced to what they may do",
+    "question": "MCQ-REG-00904",
+    "chapter": "Ethics and Responsibilities in Tax Practice",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-may-practice",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#limited-practice-without-enrollment",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#signing-and-nonsigning-preparers"
+    ]
+  },
+  {
+    "number": "1.2",
+    "title": "A client's mistake: what Circular 230 makes you do",
+    "folder": "1-2-circular-230-and-a-clients-mistake",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Last year's return as a document, the error marked, then the letter to the client",
+    "question": "MCQ-REG-00003",
+    "simulation": "TBS-REG-00001",
+    "chapter": "Ethics and Responsibilities in Tax Practice",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#return-positions-and-written-advice",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising"
+    ]
+  },
+  {
+    "number": "1.3",
+    "title": "Preparer penalties, line by line",
+    "folder": "1-3-preparer-penalties",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Table filled in: the fee, half or three quarters of it, the flat amount, the larger one circled",
+    "question": "MCQ-REG-00028",
+    "simulation": "TBS-REG-00002",
+    "chapter": "Ethics and Responsibilities in Tax Practice",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#willful-or-reckless-conduct-6694b",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695",
+      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status"
+    ]
+  },
+  {
+    "number": "1.4",
+    "title": "State boards: the license, the permit, and discipline",
+    "folder": "1-4-state-boards-license-permit-and-discipline",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "State board, AICPA, and federal regulators in columns, with each power dropped into one",
+    "question": "MCQ-REG-00038",
+    "simulation": "TBS-REG-00051",
+    "chapter": "Licensing and Disciplinary Systems",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#role-and-authority",
+      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#firm-permits",
+      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#grounds-for-discipline",
+      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#practicing-in-other-states",
+      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators"
+    ]
+  },
+  {
+    "number": "1.5",
+    "title": "From audit to court",
+    "folder": "1-5-irs-audit-to-tax-court",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Hand-drawn road from the first letter to the courts, forking at pay first or petition",
+    "question": "MCQ-REG-00051",
+    "simulation": "TBS-REG-00004",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#types-of-audits",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appeals",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#trial-courts",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appellate-courts"
+    ]
+  },
+  {
+    "number": "1.6",
+    "title": "How long the IRS has: three years, six years, or forever",
+    "folder": "1-6-statute-of-limitations-on-assessment",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline from the filing date, stretched when the 25% test is met",
+    "question": "MCQ-REG-00053",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#measuring-an-omission-of-gross-income"
+    ]
+  },
+  {
+    "number": "2.1",
+    "title": "How sure do you have to be: return positions and disclosure",
+    "folder": "2-1-return-positions-and-disclosure",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Hand-drawn ladder of confidence levels, with a line where disclosure begins",
+    "question": "MCQ-REG-00057",
+    "simulation": "TBS-REG-00005",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position"
+    ]
+  },
+  {
+    "number": "2.2",
+    "title": "Proof and foreign accounts: records and the FBAR",
+    "folder": "2-2-substantiation-and-the-fbar",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Three account balances climbing on one chart until their total crosses $10,000",
+    "question": "MCQ-REG-00079",
+    "simulation": "TBS-REG-00052",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#substantiation",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reporting-foreign-accounts-fbar",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#financial-interest-and-signature-authority"
+    ]
+  },
+  {
+    "number": "2.3",
+    "title": "Filing late and paying late",
+    "folder": "2-3-filing-late-and-paying-late",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Timeline of months late, with a penalty block added for each month",
+    "question": "MCQ-REG-00062",
+    "simulation": "TBS-REG-00062",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#extensions-and-the-failure-to-pay-penalty"
+    ]
+  },
+  {
+    "number": "2.4",
+    "title": "Accuracy and fraud penalties",
+    "folder": "2-4-accuracy-and-fraud-penalties",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Bar of tax shown and tax omitted, with the 20% and 75% slices cut from it",
+    "question": "MCQ-REG-00930",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#fraud",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reasonable-cause-and-good-faith"
+    ]
+  },
+  {
+    "number": "2.5",
+    "title": "Simulation: penalties for three clients",
+    "folder": "2-5-penalties-for-three-clients",
+    "type": "simulation",
+    "minutes": 10,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-REG-00003",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662"
+    ]
+  },
+  {
+    "number": "2.6",
+    "title": "Which authority wins",
+    "folder": "2-6-hierarchy-of-tax-authority",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Hand-drawn staircase from the Code down, with a conflict settled on each step",
+    "question": "MCQ-REG-00078",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#authoritative-hierarchy",
+      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#weighing-tax-court-decisions"
+    ]
+  },
+  {
+    "number": "2.7",
+    "title": "When a client sues",
+    "folder": "2-7-when-a-client-sues-the-accountant",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Engagement letter as a document, with the broken promise marked, then four elements ticked off",
+    "question": "MCQ-REG-00094",
+    "simulation": "TBS-REG-00006",
+    "chapter": "Legal Duties and Responsibilities",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#breach-of-contract",
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence",
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#fraud-and-constructive-fraud",
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#defenses"
+    ]
+  },
+  {
+    "number": "2.8",
+    "title": "Who else can sue the accountant",
+    "folder": "2-8-third-parties-who-can-sue",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Hand-drawn rings around the client, one drawn wider under each approach",
+    "question": "MCQ-REG-00095",
+    "chapter": "Legal Duties and Responsibilities",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties"
+    ]
+  },
+  {
+    "number": "2.9",
+    "title": "What a client tells you: confidentiality and privilege",
+    "folder": "2-9-confidentiality-and-privilege",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Four requests at one filing cabinet, and a drawer that opens or stays shut",
+    "question": "MCQ-REG-00089",
+    "simulation": "TBS-REG-00007",
+    "chapter": "Legal Duties and Responsibilities",
+    "sources": [
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#duties-to-protect-client-information",
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications",
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privilege-through-the-clients-attorney",
+      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#irs-summonses-for-working-papers"
+    ]
+  },
+  {
+    "number": "3.1",
+    "title": "Actual, apparent, and ratified authority",
+    "folder": "3-1-actual-apparent-and-ratified-authority",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Triangle of principal, agent, and seller, with the line that binds drawn three ways",
+    "question": "MCQ-REG-00101",
+    "simulation": "TBS-REG-00011",
+    "chapter": "Agency",
+    "sources": [
+      "/reg/business-law/agency#actual-authority",
+      "/reg/business-law/agency#apparent-authority",
+      "/reg/business-law/agency#ratification",
+      "/reg/business-law/agency#timing-and-effect-of-ratification",
+      "/reg/business-law/agency#notice-to-third-parties",
+      "/reg/business-law/agency#formation-of-an-agency"
+    ]
+  },
+  {
+    "number": "3.2",
+    "title": "Who is liable: hidden principals, duties, and torts",
+    "folder": "3-2-undisclosed-principals-duties-and-torts",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "The delivery driver's route drawn as a map, with the detour and the frolic",
+    "question": "MCQ-REG-00105",
+    "simulation": "TBS-REG-00012",
+    "chapter": "Agency",
+    "sources": [
+      "/reg/business-law/agency#the-agents-duties",
+      "/reg/business-law/agency#contracts",
+      "/reg/business-law/agency#torts",
+      "/reg/business-law/agency#intentional-torts-and-misrepresentations"
+    ]
+  },
+  {
+    "number": "3.3",
+    "title": "Offer and acceptance, by mail",
+    "folder": "3-3-offer-and-acceptance-by-mail",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Timeline of letters crossing: each marked when sent and when received",
+    "question": "MCQ-REG-00121",
+    "simulation": "TBS-REG-00013",
+    "chapter": "Contracts",
+    "sources": [
+      "/reg/business-law/contracts#offer",
+      "/reg/business-law/contracts#acceptance"
+    ]
+  },
+  {
+    "number": "3.4",
+    "title": "Consideration: settling a debt for less",
+    "folder": "3-4-consideration-and-settling-a-debt",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "A balance scale: what each side gives up, for a debt in dispute and one that is not",
+    "question": "MCQ-REG-00123",
+    "chapter": "Contracts",
+    "sources": [
+      "/reg/business-law/contracts#consideration",
+      "/reg/business-law/contracts#settling-a-debt-for-less"
+    ]
+  },
+  {
+    "number": "3.5",
+    "title": "Void, voidable, or not in writing",
+    "folder": "3-5-void-voidable-or-not-in-writing",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "One contract document stamped void, voidable, or unenforceable as the facts change",
+    "question": "MCQ-REG-00119",
+    "chapter": "Contracts",
+    "sources": [
+      "/reg/business-law/contracts#capacity-and-legality",
+      "/reg/business-law/contracts#defenses-based-on-defective-assent",
+      "/reg/business-law/contracts#the-statute-of-frauds",
+      "/reg/business-law/contracts#exceptions-to-the-writing-requirement",
+      "/reg/business-law/contracts#types-of-contracts"
+    ]
+  },
+  {
+    "number": "3.6",
+    "title": "When a contract is finished: performance and discharge",
+    "folder": "3-6-contract-performance-and-discharge",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Questions in order, Yes or No, from full performance to impossibility",
+    "question": "MCQ-REG-00141",
+    "simulation": "TBS-REG-00015",
+    "chapter": "Contracts",
+    "sources": [
+      "/reg/business-law/contracts#conditions-and-the-standard-of-performance",
+      "/reg/business-law/contracts#ways-a-contract-is-discharged"
+    ]
+  },
+  {
+    "number": "3.7",
+    "title": "A builder walks away: breach and damages",
+    "folder": "3-7-breach-of-contract-and-damages",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Bridge from the contract price to the damages, one cost or saving at a time",
+    "question": "MCQ-REG-00136",
+    "simulation": "TBS-REG-00016",
+    "chapter": "Contracts",
+    "sources": [
+      "/reg/business-law/contracts#conditions-and-the-standard-of-performance",
+      "/reg/business-law/contracts#remedies-for-breach"
+    ]
+  },
+  {
+    "number": "3.8",
+    "title": "Goods change the rules: firm offers and the battle of the forms",
+    "folder": "3-8-ucc-firm-offers-and-the-battle-of-the-forms",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Purchase order and invoice side by side, with the terms that clash marked",
+    "question": "MCQ-REG-00228",
+    "simulation": "TBS-REG-00014",
+    "chapter": "Sales Article of the UCC",
+    "sources": [
+      "/reg/business-law/sales-article-of-the-ucc#overview",
+      "/reg/business-law/sales-article-of-the-ucc#merchants-firm-offer",
+      "/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms",
+      "/reg/business-law/sales-article-of-the-ucc#statute-of-frauds"
+    ]
+  },
+  {
+    "number": "3.9",
+    "title": "Who bears the loss when the goods burn",
+    "folder": "3-9-risk-of-loss-when-the-goods-burn",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "A truck on a road from seller to buyer, with the point where the risk passes",
+    "question": "MCQ-REG-00236",
+    "chapter": "Sales Article of the UCC",
+    "sources": [
+      "/reg/business-law/sales-article-of-the-ucc#delivery-terms",
+      "/reg/business-law/sales-article-of-the-ucc#risk-of-loss",
+      "/reg/business-law/sales-article-of-the-ucc#passage-of-title"
+    ]
+  },
+  {
+    "number": "3.10",
+    "title": "Warranties and remedies: covering the loss",
+    "folder": "3-10-ucc-warranties-and-cover-damages",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Bar in parts: contract price, cover price, and the gap the seller pays",
+    "question": "MCQ-REG-00261",
+    "simulation": "TBS-REG-00072",
+    "chapter": "Sales Article of the UCC",
+    "sources": [
+      "/reg/business-law/sales-article-of-the-ucc#express-warranties",
+      "/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-merchantability",
+      "/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-fitness-for-a-particular-purpose",
+      "/reg/business-law/sales-article-of-the-ucc#buyers-remedies"
+    ]
+  },
+  {
+    "number": "4.1",
+    "title": "Co-sureties: who pays how much",
+    "folder": "4-1-co-sureties",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "One debt as a bar, split among the co-sureties, then split again when one is released",
+    "question": "MCQ-REG-00146",
+    "simulation": "TBS-REG-00017",
+    "chapter": "Debtor-Creditor Relationships",
+    "sources": [
+      "/reg/business-law/debtor-creditor-relationships#the-suretys-rights",
+      "/reg/business-law/debtor-creditor-relationships#the-suretys-defenses",
+      "/reg/business-law/debtor-creditor-relationships#co-sureties",
+      "/reg/business-law/debtor-creditor-relationships#release-of-a-co-surety"
+    ]
+  },
+  {
+    "number": "4.2",
+    "title": "Attachment and perfection",
+    "folder": "4-2-attachment-and-perfection",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Step strip of value, rights, and agreement, with the lender's claim drawn in only at the third",
+    "question": "MCQ-REG-00973",
+    "simulation": "TBS-REG-00063",
+    "chapter": "Debtor-Creditor Relationships",
+    "sources": [
+      "/reg/business-law/debtor-creditor-relationships#key-terms",
+      "/reg/business-law/debtor-creditor-relationships#attachment",
+      "/reg/business-law/debtor-creditor-relationships#perfection"
+    ]
+  },
+  {
+    "number": "4.3",
+    "title": "Who gets the collateral: priority and default",
+    "folder": "4-3-priority-and-default",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two lenders on one timeline, then the sale proceeds poured down in order",
+    "question": "MCQ-REG-00975",
+    "simulation": "TBS-REG-00018",
+    "chapter": "Debtor-Creditor Relationships",
+    "sources": [
+      "/reg/business-law/debtor-creditor-relationships#priority",
+      "/reg/business-law/debtor-creditor-relationships#default"
+    ]
+  },
+  {
+    "number": "4.4",
+    "title": "Bankruptcy: which chapter, what is kept, what is discharged",
+    "folder": "4-4-bankruptcy-chapters-estate-and-discharge",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Buckets for the debtor's property and debts: in the estate or kept, discharged or still owed",
+    "question": "MCQ-REG-00161",
+    "simulation": "TBS-REG-00073",
+    "chapter": "Debtor-Creditor Relationships",
+    "sources": [
+      "/reg/business-law/debtor-creditor-relationships#starting-a-case",
+      "/reg/business-law/debtor-creditor-relationships#the-three-main-chapters",
+      "/reg/business-law/debtor-creditor-relationships#the-bankruptcy-estate",
+      "/reg/business-law/debtor-creditor-relationships#discharge"
+    ]
+  },
+  {
+    "number": "4.5",
+    "title": "Simulation: distribute a bankrupt company's assets",
+    "folder": "4-5-distribute-a-bankrupt-companys-assets",
+    "type": "simulation",
+    "minutes": 10,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-REG-00019",
+    "chapter": "Debtor-Creditor Relationships",
+    "sources": [
+      "/reg/business-law/debtor-creditor-relationships#distribution-of-the-debtors-property",
+      "/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers"
+    ]
+  },
+  {
+    "number": "5.1",
+    "title": "Employee or contractor, and who pays the payroll tax",
+    "folder": "5-1-employee-or-contractor-and-payroll-tax",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One $100 of pay as a bar, with each side's tax, drawn as employee and as contractor",
+    "question": "MCQ-REG-00179",
+    "simulation": "TBS-REG-00053",
+    "chapter": "Government Regulation of Business",
+    "sources": [
+      "/reg/business-law/government-regulation-of-business#fica",
+      "/reg/business-law/government-regulation-of-business#futa",
+      "/reg/business-law/government-regulation-of-business#the-common-law-control-test",
+      "/reg/business-law/government-regulation-of-business#why-it-matters"
+    ]
+  },
+  {
+    "number": "5.2",
+    "title": "Counting employees for the Affordable Care Act",
+    "folder": "5-2-counting-employees-for-the-aca",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Hours of part-time work stacked into full-time blocks until they reach 50",
+    "question": "MCQ-REG-00989",
+    "chapter": "Government Regulation of Business",
+    "sources": [
+      "/reg/business-law/government-regulation-of-business#the-employer-mandate",
+      "/reg/business-law/government-regulation-of-business#counting-full-time-equivalents"
+    ]
+  },
+  {
+    "number": "5.3",
+    "title": "Paying officials abroad: the FCPA",
+    "folder": "5-3-foreign-corrupt-practices-act",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "A payment traced from the company through an agent to an official, and how the books show it",
+    "question": "MCQ-REG-00189",
+    "chapter": "Government Regulation of Business",
+    "sources": [
+      "/reg/business-law/government-regulation-of-business#anti-bribery-provisions",
+      "/reg/business-law/government-regulation-of-business#who-is-a-foreign-official",
+      "/reg/business-law/government-regulation-of-business#accounting-provisions"
+    ]
+  },
+  {
+    "number": "5.4",
+    "title": "Partners: authority, liability, and winding up",
+    "folder": "5-4-general-partners-authority-liability-and-winding-up",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Table filled in: cash paid to creditors, then to the partners, down to zero",
+    "question": "MCQ-REG-00198",
+    "chapter": "Business Structures",
+    "sources": [
+      "/reg/business-law/business-structures#formation-and-operation",
+      "/reg/business-law/business-structures#partners-authority-to-bind-the-partnership",
+      "/reg/business-law/business-structures#liability",
+      "/reg/business-law/business-structures#dissociation-and-dissolution"
+    ]
+  },
+  {
+    "number": "5.5",
+    "title": "Who pays when the business fails: LP, LLC, LLP, or corporation",
+    "folder": "5-5-who-pays-when-the-business-fails",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "The same unpaid debt in four columns, with a wall in front of each owner who is protected",
+    "question": "MCQ-REG-00204",
+    "simulation": "TBS-REG-00020",
+    "chapter": "Business Structures",
+    "sources": [
+      "/reg/business-law/business-structures#limited-partnership",
+      "/reg/business-law/business-structures#llc",
+      "/reg/business-law/business-structures#llp",
+      "/reg/business-law/business-structures#formation",
+      "/reg/business-law/business-structures#comparison-of-business-structures"
+    ]
+  },
+  {
+    "number": "5.6",
+    "title": "Directors' duties, derivative suits, and piercing the veil",
+    "folder": "5-6-directors-duties-and-derivative-suits",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Hand-drawn chart of shareholders, directors, and officers, with the suit drawn around the board",
+    "question": "MCQ-REG-00210",
+    "simulation": "TBS-REG-00054",
+    "chapter": "Business Structures",
+    "sources": [
+      "/reg/business-law/business-structures#owners-and-managers",
+      "/reg/business-law/business-structures#derivative-suits",
+      "/reg/business-law/business-structures#limited-liability-and-piercing-the-veil",
+      "/reg/business-law/business-structures#fiduciary-duties-of-managers"
+    ]
+  },
+  {
+    "number": "6.1",
+    "title": "What it cost: cost basis and adjusted basis",
+    "folder": "6-1-cost-basis-and-adjusted-basis",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Bridge from the price paid to the adjusted basis",
+    "question": "MCQ-REG-00264",
+    "simulation": "TBS-REG-00074",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/reg/property-transactions/determination-of-basis#cost-basis",
+      "/reg/property-transactions/determination-of-basis#adjusted-basis",
+      "/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits",
+      "/reg/property-transactions/determination-of-basis#capitalize-or-expense"
+    ]
+  },
+  {
+    "number": "6.2",
+    "title": "Gifts and the dual basis rule",
+    "folder": "6-2-gifts-and-the-dual-basis-rule",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Number line with a gain zone, a loss zone, and nothing between, and three sales placed on it",
+    "question": "MCQ-REG-01030",
+    "simulation": "TBS-REG-00064",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/reg/property-transactions/determination-of-basis#when-fmv-is-at-least-the-donors-basis",
+      "/reg/property-transactions/determination-of-basis#when-fmv-is-below-the-donors-basis-the-dual-basis-rule",
+      "/reg/property-transactions/determination-of-basis#transfers-between-spouses"
+    ]
+  },
+  {
+    "number": "6.3",
+    "title": "Inherited property",
+    "folder": "6-3-inherited-property-basis",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Two bars for the same shares, given away in life or left at death, and the gain each leaves",
+    "question": "MCQ-REG-01033",
+    "simulation": "TBS-REG-00008",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/reg/property-transactions/determination-of-basis#basis-is-fmv-at-death",
+      "/reg/property-transactions/determination-of-basis#alternative-valuation-date",
+      "/reg/property-transactions/determination-of-basis#income-in-respect-of-a-decedent",
+      "/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses"
+    ]
+  },
+  {
+    "number": "6.4",
+    "title": "Wash sales and homes turned into rentals",
+    "folder": "6-4-wash-sales-and-converted-homes",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline with the 30 days before and after the sale shaded, and the loss carried into the new shares",
+    "question": "MCQ-REG-00277",
+    "simulation": "TBS-REG-00021",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale",
+      "/reg/property-transactions/determination-of-basis#property-converted-from-personal-to-business-use"
+    ]
+  },
+  {
+    "number": "6.5",
+    "title": "Start-up costs and buying a business",
+    "folder": "6-5-start-up-costs-and-buying-a-business",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One purchase price poured into buckets in order, goodwill last, then costs before opening day",
+    "question": "MCQ-REG-00281",
+    "simulation": "TBS-REG-00010",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business",
+      "/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs",
+      "/reg/property-transactions/determination-of-basis#loan-costs",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles"
+    ]
+  },
+  {
+    "number": "6.6",
+    "title": "Netting capital gains and losses",
+    "folder": "6-6-netting-capital-gains-and-losses",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two columns, short-term and long-term, whose totals cancel until one number is left",
+    "question": "MCQ-REG-00544",
+    "simulation": "TBS-REG-00024",
+    "chapter": "Gains and Losses",
+    "sources": [
+      "/reg/property-transactions/gains-and-losses#netting-gains-and-losses",
+      "/reg/property-transactions/gains-and-losses#the-3000-loss-limit-and-carryforwards",
+      "/reg/property-transactions/gains-and-losses#which-losses-carry-forward",
+      "/reg/property-transactions/gains-and-losses#rates",
+      "/reg/property-transactions/gains-and-losses#holding-period",
+      "/reg/property-transactions/gains-and-losses#assets-that-are-not-capital",
+      "/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward"
+    ]
+  },
+  {
+    "number": "6.7",
+    "title": "Selling a home",
+    "folder": "6-7-selling-a-home",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "The gain as a bar in parts: excluded, taxed at up to 25%, and taxed as capital gain",
+    "question": "MCQ-REG-01046",
+    "chapter": "Gains and Losses",
+    "sources": [
+      "/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121",
+      "/reg/property-transactions/gains-and-losses#depreciation-and-nonqualified-use"
+    ]
+  },
+  {
+    "number": "6.8",
+    "title": "Losses that never count: relatives, personal property, and hobbies",
+    "folder": "6-8-losses-that-never-count",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A sister's sale to her brother, then his sale, on one price line, with the lost loss shaded",
+    "question": "MCQ-REG-00305",
+    "simulation": "TBS-REG-00034",
+    "chapter": "Gains and Losses",
+    "sources": [
+      "/reg/property-transactions/gains-and-losses#related-party-losses-267",
+      "/reg/property-transactions/gains-and-losses#personal-use-property",
+      "/reg/taxation-of-individuals/loss-limitations#hobby-losses-183"
+    ]
+  },
+  {
+    "number": "7.1",
+    "title": "MACRS and its conventions",
+    "folder": "7-1-macrs-and-its-conventions",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A year of 12 months for each asset, with the months that count shaded under each convention",
+    "question": "MCQ-REG-00321",
+    "simulation": "TBS-REG-00022",
+    "chapter": "Cost Recovery, Depreciation, and Amortization",
+    "sources": [
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#methods",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#half-year-convention",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-month-convention"
+    ]
+  },
+  {
+    "number": "7.2",
+    "title": "Section 179, then bonus, then MACRS",
+    "folder": "7-2-section-179-bonus-and-macrs",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One machine's cost as a bar, cut in order by each deduction",
+    "question": "MCQ-REG-01058",
+    "chapter": "Cost Recovery, Depreciation, and Amortization",
+    "sources": [
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-rule",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#eligible-property",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-election",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-limits",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#combining-section-179-bonus-and-macrs"
+    ]
+  },
+  {
+    "number": "7.3",
+    "title": "A car used for work and for home",
+    "folder": "7-3-vehicles-business-use-and-recapture",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Chart of business use by year against the 50% line, with recapture where it falls below",
+    "question": "MCQ-REG-00328",
+    "simulation": "TBS-REG-00055",
+    "chapter": "Cost Recovery, Depreciation, and Amortization",
+    "sources": [
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles",
+      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture"
+    ]
+  },
+  {
+    "number": "7.4",
+    "title": "Simulation: review a depreciation schedule",
+    "folder": "7-4-review-a-depreciation-schedule",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-REG-00009",
+    "chapter": "How to Review a Depreciation Schedule",
+    "sources": [
+      "/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule",
+      "/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years",
+      "/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist"
+    ]
+  },
+  {
+    "number": "8.1",
+    "title": "Wages and fringe benefits",
+    "folder": "8-1-wages-and-fringe-benefits",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Benefits dropped into two buckets, taxable and not, with the total building on a Form W-2",
+    "question": "MCQ-REG-00388",
+    "simulation": "TBS-REG-00075",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#wages-salaries-bonuses-and-tips",
+      "/reg/taxation-of-individuals/gross-income#fringe-benefits",
+      "/reg/taxation-of-individuals/gross-income#group-term-life-insurance-above-50000",
+      "/reg/taxation-of-individuals/gross-income#qualified-employee-discounts"
+    ]
+  },
+  {
+    "number": "8.2",
+    "title": "Interest and dividends",
+    "folder": "8-2-interest-and-dividends",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Forms 1099 as documents, with each amount carried to its line of the return",
+    "question": "MCQ-REG-00392",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#interest",
+      "/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates",
+      "/reg/taxation-of-individuals/gross-income#dividends"
+    ]
+  },
+  {
+    "number": "8.3",
+    "title": "Pensions, annuities, and Social Security",
+    "folder": "8-3-pensions-annuities-and-social-security",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Each payment as a bar in parts, return of cost and income, then the Social Security steps filled in",
+    "question": "MCQ-REG-00398",
+    "simulation": "TBS-REG-00076",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security",
+      "/reg/taxation-of-individuals/gross-income#annuities-and-the-exclusion-ratio",
+      "/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax"
+    ]
+  },
+  {
+    "number": "8.4",
+    "title": "In or out: damages, gifts, and canceled debt",
+    "folder": "8-4-damages-gifts-and-canceled-debt",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "A lawsuit settlement split into parts, each sorted in or out of income",
+    "question": "MCQ-REG-00421",
+    "simulation": "TBS-REG-00023",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#other-common-inclusions",
+      "/reg/taxation-of-individuals/gross-income#major-exclusions",
+      "/reg/taxation-of-individuals/gross-income#capital-gains-gifts-and-inherited-property"
+    ]
+  },
+  {
+    "number": "8.5",
+    "title": "Digital assets",
+    "folder": "8-5-digital-assets",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "One coin's life drawn as steps: earned, held, swapped, and spent, with its basis under it",
+    "question": "MCQ-REG-00403",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#digital-assets",
+      "/reg/property-transactions/gains-and-losses#digital-assets"
+    ]
+  },
+  {
+    "number": "8.6",
+    "title": "Whose income, and when",
+    "folder": "8-6-whose-income-and-when",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "A tree with its fruit falling to one taxpayer, then a check on a timeline over New Year's Day",
+    "question": "MCQ-REG-00410",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#constructive-receipt",
+      "/reg/taxation-of-individuals/gross-income#assignment-of-income",
+      "/reg/taxation-of-individuals/gross-income#community-property",
+      "/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule"
+    ]
+  },
+  {
+    "number": "8.7",
+    "title": "The final return: income in the year of death",
+    "folder": "8-7-income-in-the-year-of-death",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Timeline cut at the date of death, with each receipt sent to the final return or the estate",
+    "question": "MCQ-REG-01106",
+    "simulation": "TBS-REG-00035",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death",
+      "/reg/taxation-of-individuals/filing-status#joint-returns-in-the-year-a-spouse-dies"
+    ]
+  },
+  {
+    "number": "8.8",
+    "title": "Which filing status",
+    "folder": "8-8-which-filing-status",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Questions in order, Yes or No, run for four families",
+    "question": "MCQ-REG-00428",
+    "simulation": "TBS-REG-00066",
+    "chapter": "Filing Status and Dependency",
+    "sources": [
+      "/reg/taxation-of-individuals/filing-status#determining-marital-status-the-december-31-rule",
+      "/reg/taxation-of-individuals/filing-status#2-qualifying-surviving-spouse-qss",
+      "/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh",
+      "/reg/taxation-of-individuals/filing-status#filing-status-selection-flowchart"
+    ]
+  },
+  {
+    "number": "8.9",
+    "title": "Who is a dependent",
+    "folder": "8-9-who-is-a-dependent",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "A hand-drawn family around one table, each tested against the two sets of rules",
+    "question": "MCQ-REG-01111",
+    "simulation": "TBS-REG-00030",
+    "chapter": "Filing Status and Dependency",
+    "sources": [
+      "/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test",
+      "/reg/taxation-of-individuals/filing-status#qualifying-relative",
+      "/reg/taxation-of-individuals/filing-status#the-gross-income-test",
+      "/reg/taxation-of-individuals/filing-status#what-counts-as-support"
+    ]
+  },
+  {
+    "number": "9.1",
+    "title": "Adjustments: from gross income to AGI",
+    "folder": "9-1-adjustments-from-gross-income-to-agi",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Bridge from gross income to AGI, one adjustment at a time",
+    "question": "MCQ-REG-00448",
+    "simulation": "TBS-REG-00026",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#educator-expenses",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#student-loan-interest",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#alimony",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments"
+    ]
+  },
+  {
+    "number": "9.2",
+    "title": "Putting money away: IRA and HSA contributions",
+    "folder": "9-2-ira-and-hsa-contributions",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Two jars filled to their limits, with the part over the limit spilling out",
+    "question": "MCQ-REG-01119",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#ira-contributions"
+    ]
+  },
+  {
+    "number": "9.3",
+    "title": "Standard or itemized: medical costs and state taxes",
+    "folder": "9-3-standard-or-itemized-medical-and-state-taxes",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Schedule A filled in line by line, beside the standard deduction it has to beat",
+    "question": "MCQ-REG-00495",
+    "simulation": "TBS-REG-00057",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#medical-and-dental-expenses",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#state-and-local-taxes-salt",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap"
+    ]
+  },
+  {
+    "number": "9.4",
+    "title": "Mortgage and investment interest",
+    "folder": "9-4-mortgage-and-investment-interest",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "The loan as a bar with a line at $750,000, and the interest cut in the same proportion",
+    "question": "MCQ-REG-00476",
+    "simulation": "TBS-REG-00027",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#points-on-a-home-mortgage",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#investment-interest"
+    ]
+  },
+  {
+    "number": "9.5",
+    "title": "Charitable gifts and casualty losses",
+    "folder": "9-5-charitable-gifts-and-casualty-losses",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Gifts in columns by type, each under its AGI limit, with the 0.5% floor taken off the bottom",
+    "question": "MCQ-REG-00472",
+    "simulation": "TBS-REG-00065",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/reg/taxation-of-individuals/adjustments-and-deductions#charitable-contributions",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated",
+      "/reg/taxation-of-individuals/adjustments-and-deductions#casualty-and-theft-losses"
+    ]
+  },
+  {
+    "number": "9.6",
+    "title": "The qualified business income deduction",
+    "folder": "9-6-qualified-business-income-deduction",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Chart of taxable income in three zones, with the same business worked in each",
+    "question": "MCQ-REG-00484",
+    "simulation": "TBS-REG-00028",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction"
+    ]
+  },
+  {
+    "number": "9.7",
+    "title": "A K-1 arrives: where each item goes",
+    "folder": "9-7-where-k-1-items-go",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Schedule K-1 as a document, with each box sent to a line of Form 1040",
+    "question": "MCQ-REG-00516",
+    "simulation": "TBS-REG-00025",
+    "chapter": "Pass-Through Entity Reporting for Individuals",
+    "sources": [
+      "/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated",
+      "/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040",
+      "/reg/taxation-of-individuals/pass-through-entity-reporting#guaranteed-payments"
+    ]
+  },
+  {
+    "number": "9.8",
+    "title": "Four hurdles for a loss",
+    "folder": "9-8-four-hurdles-for-a-loss",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A runner and four hurdles, with part of the loss left behind at each",
+    "question": "MCQ-REG-00706",
+    "simulation": "TBS-REG-00029",
+    "chapter": "Loss Limitations",
+    "sources": [
+      "/reg/taxation-of-individuals/loss-limitations#pass-through-losses-the-four-hurdles",
+      "/reg/taxation-of-individuals/loss-limitations#hurdle-1-basis",
+      "/reg/taxation-of-individuals/loss-limitations#hurdle-2-at-risk-465",
+      "/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l",
+      "/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses"
+    ]
+  },
+  {
+    "number": "9.9",
+    "title": "Passive losses and the $25,000 rental allowance",
+    "folder": "9-9-passive-losses-and-the-rental-allowance",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Chart of the allowance falling as modified AGI rises from $100,000 to $150,000",
+    "question": "MCQ-REG-00527",
+    "chapter": "Loss Limitations",
+    "sources": [
+      "/reg/taxation-of-individuals/loss-limitations#passive-active-and-portfolio-income",
+      "/reg/taxation-of-individuals/loss-limitations#material-participation",
+      "/reg/taxation-of-individuals/loss-limitations#the-25000-rental-real-estate-allowance",
+      "/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity"
+    ]
+  },
+  {
+    "number": "10.1",
+    "title": "How the tax is stacked",
+    "folder": "10-1-how-the-tax-is-stacked",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Taxable income as a bar in parts: ordinary income through its brackets, long-term gain on top",
+    "question": "MCQ-REG-00551",
+    "chapter": "Tax Computation and Credits",
+    "sources": [
+      "/reg/taxation-of-individuals/tax-computation-and-credits#ordinary-income-rates",
+      "/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends"
+    ]
+  },
+  {
+    "number": "10.2",
+    "title": "Child, education, and care credits",
+    "folder": "10-2-child-education-and-care-credits",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "The tax as a bar that credits push down to zero, where only refundable credits go below",
+    "question": "MCQ-REG-00571",
+    "simulation": "TBS-REG-00031",
+    "chapter": "Tax Computation and Credits",
+    "sources": [
+      "/reg/taxation-of-individuals/tax-computation-and-credits#refundable-and-nonrefundable-credits",
+      "/reg/taxation-of-individuals/tax-computation-and-credits#child-tax-credit-and-credit-for-other-dependents",
+      "/reg/taxation-of-individuals/tax-computation-and-credits#child-and-dependent-care-credit",
+      "/reg/taxation-of-individuals/tax-computation-and-credits#earned-income-credit-eic",
+      "/reg/taxation-of-individuals/tax-computation-and-credits#education-credits"
+    ]
+  },
+  {
+    "number": "10.3",
+    "title": "Schedule C and the self-employment tax",
+    "folder": "10-3-schedule-c-and-self-employment-tax",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Schedule C filled in line by line, with its profit carried onto Schedule SE",
+    "question": "MCQ-REG-00575",
+    "simulation": "TBS-REG-00036",
+    "chapter": "Sole Proprietorship",
+    "sources": [
+      "/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses",
+      "/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment",
+      "/reg/taxation-of-entities/sole-proprietorship#home-office-deduction",
+      "/reg/taxation-of-entities/sole-proprietorship#nondeductible-expenses",
+      "/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax",
+      "/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses"
+    ]
+  },
+  {
+    "number": "10.4",
+    "title": "Two surtaxes: 0.9% and 3.8%",
+    "folder": "10-4-additional-medicare-tax-and-niit",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One couple's wages and investment income as two bars, each crossing the same threshold line",
+    "question": "MCQ-REG-00589",
+    "simulation": "TBS-REG-00067",
+    "chapter": "Other Individual Taxes",
+    "sources": [
+      "/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax",
+      "/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit",
+      "/reg/taxation-of-individuals/other-individual-taxes#gain-on-the-sale-of-a-home"
+    ]
+  },
+  {
+    "number": "10.5",
+    "title": "Estimated tax safe harbors",
+    "folder": "10-5-estimated-tax-safe-harbors",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Three targets side by side, with four payments building toward the lowest",
+    "question": "MCQ-REG-00586",
+    "simulation": "TBS-REG-00032",
+    "chapter": "Other Individual Taxes",
+    "sources": [
+      "/reg/taxation-of-individuals/other-individual-taxes#estimated-tax-and-the-underpayment-penalty",
+      "/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies"
+    ]
+  },
+  {
+    "number": "10.6",
+    "title": "Simulation: review a draft Form 1040",
+    "folder": "10-6-review-a-draft-form-1040",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-REG-00077",
+    "chapter": "How to Review Form 1040",
+    "sources": [
+      "/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message",
+      "/reg/taxation-of-individuals/how-to-review-form-1040#where-items-go-on-the-2026-form-1040",
+      "/reg/taxation-of-individuals/reviewing-form-1040#review-checklist"
+    ]
+  },
+  {
+    "number": "11.1",
+    "title": "Permanent or temporary",
+    "folder": "11-1-permanent-or-temporary-book-tax-differences",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Book and tax as two lines on a chart: one gap that closes later, and one that never does",
+    "question": "MCQ-REG-00650",
+    "chapter": "Book-Tax Differences",
+    "sources": [
+      "/reg/taxation-of-entities/book-tax-differences#permanent-differences",
+      "/reg/taxation-of-entities/book-tax-differences#temporary-differences"
+    ]
+  },
+  {
+    "number": "11.2",
+    "title": "From book income to taxable income: Schedule M-1",
+    "folder": "11-2-book-income-to-taxable-income-schedule-m-1",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Bridge from net income per books to taxable income, one line of Schedule M-1 at a time",
+    "question": "MCQ-REG-00659",
+    "simulation": "TBS-REG-00068",
+    "chapter": "Book-Tax Differences",
+    "sources": [
+      "/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3",
+      "/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format",
+      "/reg/taxation-of-entities/book-tax-differences#walkthrough-example",
+      "/reg/taxation-of-entities/book-tax-differences#goodwill"
+    ]
+  },
+  {
+    "number": "11.3",
+    "title": "Simulation: review a draft Schedule M-1",
+    "folder": "11-3-review-a-draft-schedule-m-1",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-REG-00037",
+    "chapter": "Book-Tax Differences",
+    "sources": [
+      "/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format",
+      "/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences"
+    ]
+  },
+  {
+    "number": "11.4",
+    "title": "A corporation's gifts: the floor and the cap",
+    "folder": "11-4-corporate-charitable-contributions",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One gift as a bar between two lines, the 1% floor and the 10% cap",
+    "question": "MCQ-REG-01268",
+    "chapter": "C Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/c-corporation#charitable-contributions",
+      "/reg/taxation-of-entities/c-corporation#contributions-of-property"
+    ]
+  },
+  {
+    "number": "11.5",
+    "title": "The dividends-received deduction",
+    "folder": "11-5-dividends-received-deduction",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three corporations in a chain, with ownership on each link, then three cases in a table",
+    "question": "MCQ-REG-00751",
+    "simulation": "TBS-REG-00038",
+    "chapter": "C Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/c-corporation#dividends-received-deduction",
+      "/reg/taxation-of-entities/c-corporation#dividends-that-do-not-qualify"
+    ]
+  },
+  {
+    "number": "11.6",
+    "title": "NOLs, capital losses, and the order of the limits",
+    "folder": "11-6-nols-capital-losses-and-the-order-of-the-limits",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Step strip of the order, over a table that fills one deduction at a time",
+    "question": "MCQ-REG-01339",
+    "simulation": "TBS-REG-00040",
+    "chapter": "C Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/c-corporation#capital-gains-and-losses",
+      "/reg/taxation-of-entities/c-corporation#net-operating-losses",
+      "/reg/taxation-of-entities/c-corporation#putting-it-together"
+    ]
+  },
+  {
+    "number": "11.7",
+    "title": "Pay, bad debts, and the interest limit",
+    "folder": "11-7-corporate-pay-bad-debts-and-interest",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Income statement as a document, with three expenses marked and cut to what the tax law allows",
+    "question": "MCQ-REG-00766",
+    "chapter": "C Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/c-corporation#compensation",
+      "/reg/taxation-of-entities/c-corporation#bad-debts",
+      "/reg/taxation-of-entities/c-corporation#business-interest-expense-limitation"
+    ]
+  },
+  {
+    "number": "11.8",
+    "title": "The corporation's tax, credits, and payments",
+    "folder": "11-8-corporate-tax-credits-and-payments",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Bridge from the 21% tax through credits and four payments to the balance due",
+    "question": "MCQ-REG-00763",
+    "simulation": "TBS-REG-00078",
+    "chapter": "C Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/c-corporation#the-21-flat-rate",
+      "/reg/taxation-of-entities/c-corporation#tax-credits",
+      "/reg/taxation-of-entities/c-corporation#estimated-tax-payments"
+    ]
+  },
+  {
+    "number": "12.1",
+    "title": "Putting property into a partnership",
+    "folder": "12-1-contributing-property-to-a-partnership",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two T accounts, the partner's outside basis and the partnership's inside basis, fed by one deed",
+    "question": "MCQ-REG-00712",
+    "simulation": "TBS-REG-00041",
+    "chapter": "General Partnership",
+    "sources": [
+      "/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership",
+      "/reg/taxation-of-entities/general-partnership#outside-basis",
+      "/reg/taxation-of-entities/general-partnership#inside-basis"
+    ]
+  },
+  {
+    "number": "12.2",
+    "title": "Form 1065: page 1 or Schedule K",
+    "folder": "12-2-form-1065-page-1-or-schedule-k",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A trial balance dealt line by line into page 1 and Schedule K",
+    "question": "MCQ-REG-00808",
+    "simulation": "TBS-REG-00042",
+    "chapter": "General Partnership",
+    "sources": [
+      "/reg/taxation-of-entities/general-partnership#how-form-1065-works",
+      "/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items",
+      "/reg/taxation-of-entities/general-partnership#nondeductible-expenses",
+      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference"
+    ]
+  },
+  {
+    "number": "12.3",
+    "title": "Guaranteed payments and self-employment income",
+    "folder": "12-3-guaranteed-payments-and-self-employment-income",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "The year's profit as a bar: one partner's fixed slice comes off first, then the split",
+    "question": "MCQ-REG-00418",
+    "simulation": "TBS-REG-00044",
+    "chapter": "General Partnership",
+    "sources": [
+      "/reg/taxation-of-entities/general-partnership#guaranteed-payments",
+      "/reg/taxation-of-entities/general-partnership#guaranteed-payments-and-outside-basis",
+      "/reg/taxation-of-entities/general-partnership#self-employment-tax",
+      "/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income",
+      "/reg/taxation-of-individuals/gross-income#guaranteed-payments-from-a-partnership"
+    ]
+  },
+  {
+    "number": "12.4",
+    "title": "A partner's outside basis, year by year",
+    "folder": "12-4-partners-outside-basis-year-by-year",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Rollforward table over three years, with a line at zero that basis cannot cross",
+    "question": "MCQ-REG-00704",
+    "simulation": "TBS-REG-00043",
+    "chapter": "General Partnership",
+    "sources": [
+      "/reg/taxation-of-entities/general-partnership#the-base-mnemonic",
+      "/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses",
+      "/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions"
+    ]
+  },
+  {
+    "number": "12.5",
+    "title": "Limited partners: debt, risk, and passive losses",
+    "folder": "12-5-limited-partners-debt-risk-and-passive-losses",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Two partners side by side, with each loan drawn to the partner who carries it",
+    "question": "MCQ-REG-00721",
+    "simulation": "TBS-REG-00080",
+    "chapter": "Limited Partnership",
+    "sources": [
+      "/reg/taxation-of-entities/limited-partnership#basis-and-liabilities",
+      "/reg/taxation-of-entities/limited-partnership#amount-at-risk",
+      "/reg/taxation-of-entities/limited-partnership#passive-activity-treatment"
+    ]
+  },
+  {
+    "number": "12.6",
+    "title": "Simulation: review a draft Form 1065",
+    "folder": "12-6-review-a-draft-form-1065",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-REG-00070",
+    "chapter": "General Partnership",
+    "sources": [
+      "/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items",
+      "/reg/taxation-of-entities/general-partnership#guaranteed-payments",
+      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message"
+    ]
+  },
+  {
+    "number": "12.7",
+    "title": "How an LLC is taxed",
+    "folder": "12-7-how-an-llc-is-taxed",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Decision tree from the number of members to the return that gets filed",
+    "question": "MCQ-REG-00732",
+    "simulation": "TBS-REG-00059",
+    "chapter": "Limited Liability Company",
+    "sources": [
+      "/reg/taxation-of-entities/limited-liability-company#default-classification-rules",
+      "/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes",
+      "/reg/taxation-of-entities/limited-liability-company#elections",
+      "/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis"
+    ]
+  },
+  {
+    "number": "13.1",
+    "title": "Who can be an S corporation, and how to elect",
+    "folder": "13-1-s-corporation-eligibility-and-election",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Form 2553 as a document, with a shareholder list beside it, checked name by name",
+    "question": "MCQ-REG-00773",
+    "simulation": "TBS-REG-00047",
+    "chapter": "S Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/s-corporation#eligibility-requirements",
+      "/reg/taxation-of-entities/s-corporation#trusts-as-shareholders",
+      "/reg/taxation-of-entities/s-corporation#filing-form-2553",
+      "/reg/taxation-of-entities/s-corporation#shareholder-consent"
+    ]
+  },
+  {
+    "number": "13.2",
+    "title": "How the S election ends",
+    "folder": "13-2-how-the-s-election-ends",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "One year's calendar cut into an S part and a C part, at a different date for each cause",
+    "question": "MCQ-REG-00780",
+    "chapter": "S Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/s-corporation#1-voluntary-revocation",
+      "/reg/taxation-of-entities/s-corporation#2-ceasing-to-be-eligible",
+      "/reg/taxation-of-entities/s-corporation#3-excess-passive-investment-income-former-c-corporations-only",
+      "/reg/taxation-of-entities/s-corporation#short-years-and-the-5-year-wait"
+    ]
+  },
+  {
+    "number": "13.3",
+    "title": "Ordinary or separately stated on Form 1120-S",
+    "folder": "13-3-s-corporation-ordinary-or-separately-stated",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Income and expense items sorted into two columns, with only one total carried to page 1",
+    "question": "MCQ-REG-00782",
+    "simulation": "TBS-REG-00069",
+    "chapter": "S Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items"
+    ]
+  },
+  {
+    "number": "13.4",
+    "title": "Stock basis, in order",
+    "folder": "13-4-s-corporation-stock-basis-in-order",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Bridge from opening to closing stock basis, with the order numbered along the top",
+    "question": "MCQ-REG-00789",
+    "chapter": "S Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/s-corporation#stock-basis-ordering",
+      "/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists"
+    ]
+  },
+  {
+    "number": "13.5",
+    "title": "Lending to your own S corporation: debt basis",
+    "folder": "13-5-s-corporation-debt-basis",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two tanks, stock and debt, that a loss drains in order and income refills in reverse",
+    "question": "MCQ-REG-00803",
+    "simulation": "TBS-REG-00045",
+    "chapter": "S Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/s-corporation#debt-basis",
+      "/reg/taxation-of-entities/s-corporation#payments-on-a-guarantee-and-back-to-back-loans",
+      "/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis",
+      "/reg/taxation-of-entities/s-corporation#repayment-of-a-shareholder-loan-with-reduced-basis"
+    ]
+  },
+  {
+    "number": "13.6",
+    "title": "The accumulated adjustments account and distributions",
+    "folder": "13-6-accumulated-adjustments-account-and-distributions",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One distribution poured down through four layers, each with its own tax result",
+    "question": "MCQ-REG-00802",
+    "simulation": "TBS-REG-00046",
+    "chapter": "S Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year",
+      "/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists"
+    ]
+  },
+  {
+    "number": "13.7",
+    "title": "Salary, benefits, or distribution",
+    "folder": "13-7-s-corporation-salary-benefits-or-distribution",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "The same $100,000 paid to an owner two ways, as bars with the payroll tax marked",
+    "question": "MCQ-REG-00805",
+    "simulation": "TBS-REG-00079",
+    "chapter": "S Corporation",
+    "sources": [
+      "/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders",
+      "/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder",
+      "/reg/taxation-of-entities/s-corporation#compensation-issues"
+    ]
+  },
+  {
+    "number": "13.8",
+    "title": "Clear the messages on a draft Form 1120-S",
+    "folder": "13-8-clear-the-messages-on-a-draft-form-1120-s",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Draft return as a document, with each software message pinned to a line and cleared",
+    "question": "MCQ-REG-00844",
+    "simulation": "TBS-REG-00049",
+    "chapter": "Review Exercise: Forms 1120-S and 1065",
+    "sources": [
+      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message",
+      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#messages-raised-by-the-software",
+      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution",
+      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account"
+    ]
+  },
+  {
+    "number": "14.1",
+    "title": "Which exempt organization is it",
+    "folder": "14-1-types-of-exempt-organizations",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Six organizations sorted into columns by type, then by whether a gift is deductible",
+    "question": "MCQ-REG-00859",
+    "simulation": "TBS-REG-00060",
+    "chapter": "Tax-Exempt Organizations",
+    "sources": [
+      "/reg/taxation-of-entities/tax-exempt-organizations#exempt-purposes",
+      "/reg/taxation-of-entities/tax-exempt-organizations#key-characteristics",
+      "/reg/taxation-of-entities/tax-exempt-organizations#public-charities",
+      "/reg/taxation-of-entities/tax-exempt-organizations#private-foundations",
+      "/reg/taxation-of-entities/tax-exempt-organizations#other-section-501c-organizations",
+      "/reg/taxation-of-entities/tax-exempt-organizations#section-527-political-organizations"
+    ]
+  },
+  {
+    "number": "14.2",
+    "title": "Can the state tax you: nexus",
+    "folder": "14-2-state-tax-nexus",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Map of two states, with a salesperson, a repair truck, and a warehouse crossing the line",
+    "question": "MCQ-REG-00864",
+    "chapter": "State and Local Taxation",
+    "sources": [
+      "/reg/taxation-of-entities/state-and-local-taxation#nexus",
+      "/reg/taxation-of-entities/state-and-local-taxation#sales-and-use-taxes"
+    ]
+  },
+  {
+    "number": "14.3",
+    "title": "Business or nonbusiness income: apportion or allocate",
+    "folder": "14-3-allocate-or-apportion-state-income",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Each kind of income sent to one state whole or to a pot that every state shares",
+    "question": "MCQ-REG-00868",
+    "chapter": "State and Local Taxation",
+    "sources": [
+      "/reg/taxation-of-entities/state-and-local-taxation#allocation-vs-apportionment",
+      "/reg/taxation-of-entities/state-and-local-taxation#gains-on-business-property"
+    ]
+  },
+  {
+    "number": "14.4",
+    "title": "Apportionment: three factors or one",
+    "folder": "14-4-state-apportionment-factors",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three fractions filled in side by side, averaged, then reweighted",
+    "question": "MCQ-REG-00870",
+    "simulation": "TBS-REG-00058",
+    "chapter": "State and Local Taxation",
+    "sources": [
+      "/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula",
+      "/reg/taxation-of-entities/state-and-local-taxation#throwback-sales",
+      "/reg/taxation-of-entities/state-and-local-taxation#weighted-and-single-sales-factor-formulas",
+      "/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income"
+    ]
+  }
+]

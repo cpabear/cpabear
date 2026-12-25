@@ -1,0 +1,656 @@
+1
+00:00:00,600 --> 00:00:02,837
+Here's the end of an income statement,
+
+2
+00:00:02,837 --> 00:00:06,907
+for Grizzly Inc. and the company
+it controls, Cub Entertainment.
+
+3
+00:00:07,067 --> 00:00:10,907
+Together, they earned $200,000.
+
+4
+00:00:10,907 --> 00:00:15,067
+Then $15,000 goes to the
+noncontrolling interest.
+
+5
+00:00:15,067 --> 00:00:18,147
+That's whoever owns the other 20% of Cub.
+
+6
+00:00:18,147 --> 00:00:23,467
+And $185,000 is left for
+Grizzly's own stockholders.
+
+7
+00:00:23,467 --> 00:00:25,507
+But look at Cub's own books.
+
+8
+00:00:25,507 --> 00:00:32,507
+Cub reported net income of $90,000,
+and 20% of that is $18,000.
+
+9
+00:00:32,507 --> 00:00:35,667
+The statement says $15,000.
+
+10
+00:00:35,667 --> 00:00:38,587
+So where did the other $3,000 go?
+
+11
+00:00:38,587 --> 00:00:40,291
+In this video, you'll find it,
+
+12
+00:00:40,291 --> 00:00:44,759
+and you'll see everywhere else the
+other owners show up in the statements.
+
+13
+00:00:45,459 --> 00:00:48,339
+Start with why there's a split at all.
+
+14
+00:00:48,339 --> 00:00:51,553
+Grizzly controls Cub,
+so it brings in all of
+
+15
+00:00:51,553 --> 00:00:54,819
+Cub's revenues and all of its expenses.
+
+16
+00:00:54,819 --> 00:00:57,419
+It doesn't bring in 80%.
+
+17
+00:00:57,419 --> 00:01:03,779
+So of the $200,000, Grizzly
+earned $125,000 on its own,
+
+18
+00:01:03,779 --> 00:01:06,899
+and Cub earned $75,000.
+
+19
+00:01:06,899 --> 00:01:09,659
+But Grizzly doesn't own all of Cub.
+
+20
+00:01:09,659 --> 00:01:14,779
+So at the very bottom, the income gets
+divided between two sets of owners.
+
+21
+00:01:14,779 --> 00:01:21,539
+The other owners get 20% of Cub's
+$75,000, and that's $15,000.
+
+22
+00:01:21,539 --> 00:01:24,939
+Everything else belongs to
+Grizzly's stockholders.
+
+23
+00:01:24,939 --> 00:01:28,923
+The other owners don't get
+20% of the whole $200,000,
+
+24
+00:01:28,923 --> 00:01:33,456
+because they own a piece of
+Cub, not a piece of Grizzly.
+
+25
+00:01:34,156 --> 00:01:39,114
+So the whole job is to get one
+number right: Cub's income.
+
+26
+00:01:39,114 --> 00:01:44,954
+And it's $75,000 here, not the
+$90,000 that Cub reported.
+
+27
+00:01:45,194 --> 00:01:47,194
+There are two adjustments.
+
+28
+00:01:47,194 --> 00:01:49,514
+Start with the $90,000.
+
+29
+00:01:49,514 --> 00:01:53,034
+The first one comes from the
+day that Grizzly bought Cub.
+
+30
+00:01:53,034 --> 00:01:57,834
+Cub's equipment was worth $100,000
+more than its books said.
+
+31
+00:01:57,834 --> 00:01:59,354
+That's the step-up.
+
+32
+00:01:59,354 --> 00:02:01,074
+It has a 10-year life,
+
+33
+00:02:01,074 --> 00:02:04,100
+so the group has $10,000 of depreciation a
+
+34
+00:02:04,100 --> 00:02:07,114
+year that Cub's own books leave out.
+
+35
+00:02:07,114 --> 00:02:09,274
+Take it out of Cub's income.
+
+36
+00:02:09,274 --> 00:02:13,274
+The second one is profit that
+Cub made by selling to Grizzly.
+
+37
+00:02:13,274 --> 00:02:15,914
+Remember, that's an upstream sale.
+
+38
+00:02:15,914 --> 00:02:19,874
+This year, Cub sold Grizzly some
+goods, and at the end of the year,
+
+39
+00:02:19,874 --> 00:02:22,794
+some of them are still
+in Grizzly's warehouse.
+
+40
+00:02:22,794 --> 00:02:26,074
+There's $5,000 of Cub's profit in them.
+
+41
+00:02:26,074 --> 00:02:29,434
+The group hasn't earned that
+yet, so take it out, too.
+
+42
+00:02:29,674 --> 00:02:32,714
+That leaves $75,000.
+
+43
+00:02:32,714 --> 00:02:36,474
+And 20% of that is $15,000.
+
+44
+00:02:36,474 --> 00:02:39,194
+So there's the missing $3,000.
+
+45
+00:02:39,194 --> 00:02:43,347
+It's 20% of the $15,000 that we took out.
+
+46
+00:02:44,047 --> 00:02:47,047
+The exam will give you more
+numbers than you need.
+
+47
+00:02:47,047 --> 00:02:51,327
+So for each one, ask whether
+it's part of what Cub earned.
+
+48
+00:02:51,327 --> 00:02:54,047
+Depreciation on the step-up, yes.
+
+49
+00:02:54,047 --> 00:02:55,647
+It's on Cub's equipment.
+
+50
+00:02:55,807 --> 00:02:59,087
+Profit on what Cub sold to Grizzly, yes.
+
+51
+00:02:59,087 --> 00:03:01,087
+Cub recorded that profit.
+
+52
+00:03:01,087 --> 00:03:04,447
+What about profit on what
+Grizzly sold to Cub?
+
+53
+00:03:04,447 --> 00:03:06,047
+That's downstream.
+
+54
+00:03:06,047 --> 00:03:09,592
+Grizzly recorded it, so all of
+it comes out of Grizzly's share,
+
+55
+00:03:09,592 --> 00:03:12,127
+and the other owners don't feel a thing.
+
+56
+00:03:12,127 --> 00:03:13,647
+Cub's dividends?
+
+57
+00:03:13,647 --> 00:03:14,367
+No.
+
+58
+00:03:14,367 --> 00:03:16,447
+A dividend pays out income.
+
+59
+00:03:16,447 --> 00:03:18,847
+It doesn't change how much Cub earned.
+
+60
+00:03:18,847 --> 00:03:22,248
+And Grizzly's own income has
+nothing to do with them.
+
+61
+00:03:22,948 --> 00:03:25,936
+An upstream sale can be equipment, too.
+
+62
+00:03:25,936 --> 00:03:30,901
+Say that Cub sells Grizzly a
+machine, at a gain of $20,000,
+
+63
+00:03:30,901 --> 00:03:33,216
+and it has four years left.
+
+64
+00:03:33,216 --> 00:03:37,936
+In Year 1, take the $20,000
+gain out of Cub's income.
+
+65
+00:03:37,936 --> 00:03:40,416
+But part of it's earned right away.
+
+66
+00:03:40,416 --> 00:03:44,232
+The group takes out $5,000
+of extra depreciation,
+
+67
+00:03:44,232 --> 00:03:47,216
+and that goes back into Cub's income.
+
+68
+00:03:47,216 --> 00:03:51,936
+So in Year 1, the change is $15,000 down.
+
+69
+00:03:51,936 --> 00:03:53,536
+Now go to Year 2.
+
+70
+00:03:53,536 --> 00:03:55,376
+The gain was last year.
+
+71
+00:03:55,376 --> 00:04:00,896
+All that's left is this year's extra
+depreciation, so you add $5,000.
+
+72
+00:04:00,896 --> 00:04:05,216
+And you do it each year, until
+the whole gain has come back.
+
+73
+00:04:05,216 --> 00:04:08,964
+People remember the first year,
+and forget to add in the others.
+
+74
+00:04:09,664 --> 00:04:11,619
+That was the income statement.
+
+75
+00:04:11,619 --> 00:04:13,459
+Now the balance sheet.
+
+76
+00:04:13,459 --> 00:04:18,099
+The other owners have a balance, and
+it moves like any equity account.
+
+77
+00:04:18,099 --> 00:04:24,539
+When Grizzly bought Cub, the 20%
+had a fair value of $120,000.
+
+78
+00:04:24,539 --> 00:04:28,099
+Add their share of the income, $15,000.
+
+79
+00:04:28,099 --> 00:04:29,859
+Then come the dividends.
+
+80
+00:04:29,859 --> 00:04:32,979
+Cub paid $30,000 of them this year.
+
+81
+00:04:32,979 --> 00:04:38,739
+Grizzly got $24,000, but that never
+left the group, so it's eliminated.
+
+82
+00:04:38,739 --> 00:04:42,284
+The other 20%, $6,000,
+went to the other owners,
+
+83
+00:04:42,284 --> 00:04:45,379
+and that's what comes off their balance.
+
+84
+00:04:45,379 --> 00:04:47,699
+Not all $30,000.
+
+85
+00:04:47,699 --> 00:04:51,579
+They end the year at $129,000.
+
+86
+00:04:51,579 --> 00:04:55,270
+And if Cub has losses, they
+take 20% of those as well,
+
+87
+00:04:55,270 --> 00:04:58,421
+even if it pushes the balance below zero.
+
+88
+00:04:59,121 --> 00:05:03,211
+In the balance sheet, Grizzly's
+own equity comes first.
+
+89
+00:05:03,211 --> 00:05:07,771
+Then the noncontrolling interest gets
+its own line, still inside equity,
+
+90
+00:05:07,771 --> 00:05:09,731
+and still part of the total.
+
+91
+00:05:09,731 --> 00:05:11,731
+It isn't a liability.
+
+92
+00:05:11,731 --> 00:05:15,811
+Nobody owes these people their $129,000.
+
+93
+00:05:15,811 --> 00:05:17,331
+They're owners.
+
+94
+00:05:17,331 --> 00:05:21,302
+So the $6,000 of dividends they
+got is a financing outflow,
+
+95
+00:05:21,302 --> 00:05:25,011
+just like dividends to
+Grizzly's own stockholders.
+
+96
+00:05:25,251 --> 00:05:27,731
+And then there's earnings per share.
+
+97
+00:05:27,731 --> 00:05:30,291
+That's for Grizzly's common stockholders,
+
+98
+00:05:30,291 --> 00:05:34,691
+so start from the $185,000
+that belongs to them.
+
+99
+00:05:34,851 --> 00:05:41,971
+Grizzly has 100,000 shares and no
+preferred stock, so that's $1.85.
+
+100
+00:05:41,971 --> 00:05:46,218
+If you start from the whole
+$200,000, you get two dollars,
+
+101
+00:05:46,218 --> 00:05:47,920
+and that's too high.
+
+102
+00:05:48,620 --> 00:05:49,891
+One last thing.
+
+103
+00:05:50,131 --> 00:05:53,051
+What if Grizzly buys more of Cub?
+
+104
+00:05:53,051 --> 00:05:57,891
+Say that it pays $70,000 for half
+of the other owners' shares.
+
+105
+00:05:57,891 --> 00:06:02,931
+Grizzly already had control, so this
+isn't a new purchase of a company.
+
+106
+00:06:02,931 --> 00:06:05,331
+It's a deal between owners.
+
+107
+00:06:05,331 --> 00:06:12,771
+Their balance is $129,000,
+and half of that is $64,500.
+
+108
+00:06:12,771 --> 00:06:13,891
+Take it out.
+
+109
+00:06:13,891 --> 00:06:16,611
+Grizzly paid $70,000.
+
+110
+00:06:16,611 --> 00:06:21,251
+And the other $5,500 goes to
+additional paid-in capital.
+
+111
+00:06:21,251 --> 00:06:23,731
+There's no gain, and no loss.
+
+112
+00:06:23,731 --> 00:06:28,376
+The same goes for selling some shares,
+as long as Grizzly keeps control.
+
+113
+00:06:29,076 --> 00:06:31,030
+Here it is on one screen.
+
+114
+00:06:31,030 --> 00:06:35,701
+Their share of income is their
+percentage of the subsidiary's income,
+
+115
+00:06:35,701 --> 00:06:37,310
+after you adjust it.
+
+116
+00:06:37,310 --> 00:06:39,896
+Adjust it for depreciation on the step-up,
+
+117
+00:06:39,896 --> 00:06:42,350
+and for profit on upstream sales.
+
+118
+00:06:42,350 --> 00:06:45,150
+Leave out downstream
+profit, and dividends.
+
+119
+00:06:45,310 --> 00:06:48,043
+Their balance goes up with
+their share of income,
+
+120
+00:06:48,043 --> 00:06:50,590
+and down with the dividends they get.
+
+121
+00:06:50,590 --> 00:06:53,195
+And it goes in equity, on its own line.
+
+122
+00:06:53,895 --> 00:06:58,455
+Now you try one from the book, and
+there's nothing to add up this time.
+
+123
+00:06:58,695 --> 00:07:03,655
+Bear Co. controls Polar Co.,
+but it doesn't own all of it.
+
+124
+00:07:03,815 --> 00:07:08,535
+Decide how much of Polar comes in,
+and then where the other owners go.
+
+125
+00:07:08,695 --> 00:07:11,067
+Stop the video here, and work it out.
+
+126
+00:07:19,767 --> 00:07:21,662
+Take it in two steps.
+
+127
+00:07:21,662 --> 00:07:26,683
+Bear controls Polar, so it
+brings in all of Polar's assets,
+
+128
+00:07:26,683 --> 00:07:28,302
+not 70% of them.
+
+129
+00:07:28,302 --> 00:07:31,262
+It doesn't matter that
+Polar is a finance company.
+
+130
+00:07:31,502 --> 00:07:33,902
+Then ask who owns them.
+
+131
+00:07:33,902 --> 00:07:36,142
+Bear owns 70%.
+
+132
+00:07:36,142 --> 00:07:39,231
+The other 30% is the
+noncontrolling interest,
+
+133
+00:07:39,231 --> 00:07:42,062
+and it gets its own line in equity.
+
+134
+00:07:42,062 --> 00:07:43,822
+That's the first choice.
+
+135
+00:07:43,822 --> 00:07:45,662
+Now the wrong answers.
+
+136
+00:07:45,822 --> 00:07:48,511
+It isn't a liability,
+because Bear and Polar
+
+137
+00:07:48,511 --> 00:07:50,862
+don't owe these people that money.
+
+138
+00:07:50,862 --> 00:07:52,142
+They're owners.
+
+139
+00:07:52,382 --> 00:07:57,129
+70% of the assets is Bear's share,
+but control brings in everything,
+
+140
+00:07:57,129 --> 00:07:59,662
+and the split comes after that.
+
+141
+00:07:59,822 --> 00:08:03,262
+And one investment line
+is the equity method.
+
+142
+00:08:03,262 --> 00:08:06,968
+That's for a company you can
+influence, but don't control.
+
+143
+00:08:07,668 --> 00:08:11,166
+That's the last of the four
+videos on consolidation.
+
+144
+00:08:11,166 --> 00:08:14,069
+The full chapter is free on cpabear.com,
+
+145
+00:08:14,069 --> 00:08:17,366
+along with practice
+questions and simulations.
+
+146
+00:08:17,366 --> 00:08:21,772
+In the next video, a company buys
+something in another currency,
+
+147
+00:08:21,772 --> 00:08:24,766
+and the exchange rate
+moves before it pays.
+
+148
+00:08:24,766 --> 00:08:25,751
+See you there.

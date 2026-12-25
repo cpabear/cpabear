@@ -1,0 +1,689 @@
+1
+00:00:00,600 --> 00:00:02,912
+You're auditing Grizzly Inc. On Monday,
+
+2
+00:00:02,912 --> 00:00:06,837
+you ask the controller if customers
+can return what they buy.
+
+3
+00:00:06,837 --> 00:00:08,757
+The controller says no.
+
+4
+00:00:08,757 --> 00:00:10,837
+All sales are final.
+
+5
+00:00:10,837 --> 00:00:12,713
+On Tuesday, you're getting coffee,
+
+6
+00:00:12,713 --> 00:00:16,677
+and you start talking to a sales
+manager about how December went.
+
+7
+00:00:16,677 --> 00:00:20,877
+And the sales manager says that two
+big customers can send back anything
+
+8
+00:00:20,877 --> 00:00:22,277
+they don't sell.
+
+9
+00:00:22,277 --> 00:00:24,757
+They just said it, like it was nothing.
+
+10
+00:00:24,997 --> 00:00:26,757
+So who's right?
+
+11
+00:00:26,757 --> 00:00:28,357
+What do you ask next?
+
+12
+00:00:28,357 --> 00:00:31,397
+And how much of this can
+you use as evidence?
+
+13
+00:00:31,397 --> 00:00:35,231
+In this video, we'll go through
+that conversation line by line,
+
+14
+00:00:35,231 --> 00:00:37,848
+and then we'll do something about it.
+
+15
+00:00:38,548 --> 00:00:41,979
+First, why talk to a sales manager at all?
+
+16
+00:00:42,219 --> 00:00:44,619
+Think about how a sale happens.
+
+17
+00:00:44,619 --> 00:00:46,779
+Somebody in sales makes a deal.
+
+18
+00:00:46,779 --> 00:00:49,099
+A lawyer might look at the contract.
+
+19
+00:00:49,099 --> 00:00:51,259
+The warehouse ships the goods.
+
+20
+00:00:51,259 --> 00:00:55,499
+And after all of that, somebody
+in accounting makes an entry.
+
+21
+00:00:55,499 --> 00:01:00,459
+If you only talk to accounting,
+you only hear about the last step.
+
+22
+00:01:00,459 --> 00:01:04,939
+The people who came before it saw
+the deal while it was still a deal.
+
+23
+00:01:04,939 --> 00:01:09,286
+That's why some of the most useful
+answers in an audit come from people
+
+24
+00:01:09,286 --> 00:01:12,728
+outside the accounting
+department, like the sales staff,
+
+25
+00:01:12,728 --> 00:01:16,328
+a warehouse supervisor, or
+the company's own lawyers.
+
+26
+00:01:17,028 --> 00:01:19,301
+And how you ask matters.
+
+27
+00:01:19,301 --> 00:01:24,021
+If you ask, are all sales
+final, you'll get one word.
+
+28
+00:01:24,021 --> 00:01:28,221
+You gave them the answer, and all
+they had to do was agree with you.
+
+29
+00:01:28,221 --> 00:01:30,901
+So ask an open question instead.
+
+30
+00:01:31,061 --> 00:01:33,221
+How do you land a big sale?
+
+31
+00:01:33,221 --> 00:01:35,688
+Now they have to tell you a story,
+
+32
+00:01:35,688 --> 00:01:39,261
+and a story has details
+in it that you can check.
+
+33
+00:01:39,261 --> 00:01:42,981
+While they talk, you listen
+for three kinds of answers.
+
+34
+00:01:42,981 --> 00:01:44,581
+Some are vague.
+
+35
+00:01:44,581 --> 00:01:48,421
+You ask when, and they
+say, oh, a while ago.
+
+36
+00:01:48,421 --> 00:01:50,341
+Some are inconsistent.
+
+37
+00:01:50,341 --> 00:01:53,021
+They don't fit with what
+somebody else told you.
+
+38
+00:01:53,021 --> 00:01:57,064
+And some sound rehearsed, like a
+line that they've used before.
+
+39
+00:01:57,764 --> 00:01:59,831
+Let's listen to that conversation.
+
+40
+00:01:59,991 --> 00:02:02,311
+You say, how was the year?
+
+41
+00:02:02,311 --> 00:02:05,431
+And the sales manager
+says, we hit our target.
+
+42
+00:02:05,431 --> 00:02:06,791
+We always do.
+
+43
+00:02:06,791 --> 00:02:07,751
+Hear that?
+
+44
+00:02:07,751 --> 00:02:12,311
+It's a nice line, and they've
+probably said it a hundred times.
+
+45
+00:02:12,311 --> 00:02:14,071
+It sounds rehearsed.
+
+46
+00:02:14,071 --> 00:02:17,671
+So you ask about something
+that nobody rehearses.
+
+47
+00:02:17,671 --> 00:02:20,151
+How close was it on December 15?
+
+48
+00:02:20,151 --> 00:02:21,911
+Oh, we were getting there.
+
+49
+00:02:22,071 --> 00:02:23,511
+That's vague.
+
+50
+00:02:23,511 --> 00:02:25,351
+Getting there from where?
+
+51
+00:02:25,351 --> 00:02:28,231
+So you ask for something
+that you could look up.
+
+52
+00:02:28,231 --> 00:02:30,130
+Which customers got you there?
+
+53
+00:02:30,830 --> 00:02:32,892
+Cub and Sloth, they say.
+
+54
+00:02:32,892 --> 00:02:34,492
+They bought a lot.
+
+55
+00:02:34,492 --> 00:02:37,692
+And you ask, can they
+really sell that much?
+
+56
+00:02:37,692 --> 00:02:40,652
+Well, they can send back
+anything they don't sell.
+
+57
+00:02:40,812 --> 00:02:42,172
+And there it is.
+
+58
+00:02:42,172 --> 00:02:45,132
+It doesn't fit with what
+the controller told you.
+
+59
+00:02:45,132 --> 00:02:50,252
+If you'd asked, are all sales final,
+you might never have heard it.
+
+60
+00:02:50,252 --> 00:02:52,412
+Now, don't decide who's right yet.
+
+61
+00:02:52,412 --> 00:02:54,812
+Maybe the sales manager has it wrong.
+
+62
+00:02:54,812 --> 00:02:57,052
+Maybe the controller didn't know.
+
+63
+00:02:57,052 --> 00:02:59,612
+Or maybe the controller did know.
+
+64
+00:02:59,612 --> 00:03:01,452
+You can't tell from here.
+
+65
+00:03:01,452 --> 00:03:03,372
+So you keep asking.
+
+66
+00:03:03,372 --> 00:03:05,166
+Is that in the contract?
+
+67
+00:03:05,866 --> 00:03:07,861
+You ask three things.
+
+68
+00:03:07,861 --> 00:03:10,301
+Which customers have these terms?
+
+69
+00:03:10,301 --> 00:03:13,941
+Because it matters if it's
+two of them or all of them.
+
+70
+00:03:13,941 --> 00:03:16,461
+How often do the goods come back?
+
+71
+00:03:16,461 --> 00:03:18,381
+And who approved it?
+
+72
+00:03:18,381 --> 00:03:22,261
+And while you listen, think
+about where this person sits.
+
+73
+00:03:22,261 --> 00:03:25,381
+What do they see, and what do they want?
+
+74
+00:03:25,381 --> 00:03:30,341
+The sales manager sees customers
+all day, and gets a bonus on sales.
+
+75
+00:03:30,341 --> 00:03:33,941
+The controller sees entries,
+and has a deadline.
+
+76
+00:03:33,941 --> 00:03:37,861
+Neither one is lying to you just
+because they see it differently.
+
+77
+00:03:37,861 --> 00:03:41,507
+But it helps to know why somebody
+would say what they say.
+
+78
+00:03:42,207 --> 00:03:44,047
+So what have you got?
+
+79
+00:03:44,047 --> 00:03:46,127
+A sales manager's word.
+
+80
+00:03:46,287 --> 00:03:49,887
+And inquiry alone is
+rarely enough evidence.
+
+81
+00:03:49,887 --> 00:03:52,687
+It doesn't matter how honest they sounded.
+
+82
+00:03:52,687 --> 00:03:56,927
+But it told you where to
+look, and that's worth a lot.
+
+83
+00:03:56,927 --> 00:03:58,687
+So you go and look.
+
+84
+00:03:58,847 --> 00:04:01,327
+First, you read both contracts.
+
+85
+00:04:01,327 --> 00:04:02,927
+This one is Cub's.
+
+86
+00:04:02,927 --> 00:04:07,007
+Here's the order, here's
+the price, and there it is.
+
+87
+00:04:07,007 --> 00:04:10,687
+Cub has 90 days to return
+whatever it doesn't sell.
+
+88
+00:04:10,847 --> 00:04:13,087
+Sloth's contract says the same.
+
+89
+00:04:13,247 --> 00:04:16,367
+Then you check what came
+back after year-end.
+
+90
+00:04:16,367 --> 00:04:22,207
+In December, Grizzly recorded $500,000
+of sales to those two customers.
+
+91
+00:04:22,207 --> 00:04:27,807
+By the end of January, $150,000 of
+it was back in Grizzly's warehouse.
+
+92
+00:04:27,807 --> 00:04:30,687
+And the rest of it could still come back.
+
+93
+00:04:30,687 --> 00:04:33,327
+So now you have a real question.
+
+94
+00:04:33,327 --> 00:04:36,447
+Did Grizzly record this revenue too early?
+
+95
+00:04:36,447 --> 00:04:39,407
+And it's not based on a
+chat over coffee anymore.
+
+96
+00:04:39,407 --> 00:04:42,559
+You have the contracts,
+and you have the returns.
+
+97
+00:04:43,259 --> 00:04:47,537
+There's one more thing to
+do, and it's easy to forget.
+
+98
+00:04:47,537 --> 00:04:50,857
+The controller told you
+that all sales are final,
+
+99
+00:04:50,857 --> 00:04:53,697
+and two contracts say that they're not.
+
+100
+00:04:53,697 --> 00:04:56,657
+What else did the controller
+tell you on Monday?
+
+101
+00:04:56,657 --> 00:04:59,457
+That every December shipment was billed.
+
+102
+00:04:59,457 --> 00:05:02,257
+That no customer is disputing a bill.
+
+103
+00:05:02,257 --> 00:05:06,017
+If you wrote those down
+and moved on, go back.
+
+104
+00:05:06,017 --> 00:05:08,531
+When two pieces of evidence don't agree,
+
+105
+00:05:08,531 --> 00:05:10,799
+you do more work until you know why,
+
+106
+00:05:10,799 --> 00:05:14,497
+and you think about what it
+does to the rest of your audit.
+
+107
+00:05:14,497 --> 00:05:18,897
+It's tempting to stop as soon as you
+hear the answer that you expected.
+
+108
+00:05:18,897 --> 00:05:22,530
+But you have to weigh the evidence
+that goes against management, too,
+
+109
+00:05:22,530 --> 00:05:25,317
+and not only the evidence
+that agrees with it.
+
+110
+00:05:26,017 --> 00:05:26,887
+Now you try.
+
+111
+00:05:26,887 --> 00:05:30,167
+Here are three answers from three people.
+
+112
+00:05:30,327 --> 00:05:35,047
+The warehouse supervisor says,
+we count the stock every Friday.
+
+113
+00:05:35,047 --> 00:05:39,127
+The company's lawyer says,
+that lawsuit is settled.
+
+114
+00:05:39,127 --> 00:05:44,567
+And the sales manager says
+that Polar still owes $80,000.
+
+115
+00:05:44,567 --> 00:05:47,767
+For each one, what would
+you do to check it?
+
+116
+00:05:47,767 --> 00:05:50,135
+Stop the video here, and work it out.
+
+117
+00:05:57,735 --> 00:06:02,018
+For the first one, go there on
+Friday, and watch them count.
+
+118
+00:06:02,018 --> 00:06:03,778
+That's observation.
+
+119
+00:06:03,778 --> 00:06:07,938
+For the second, ask for the
+signed settlement, and read it.
+
+120
+00:06:07,938 --> 00:06:09,458
+That's inspection.
+
+121
+00:06:09,458 --> 00:06:13,698
+And for the third, write to Polar,
+and have it write back to you.
+
+122
+00:06:13,698 --> 00:06:15,378
+That's a confirmation.
+
+123
+00:06:15,538 --> 00:06:19,306
+In all three, the answer
+was only the beginning.
+
+124
+00:06:20,006 --> 00:06:22,550
+So here's how to handle an interview.
+
+125
+00:06:22,790 --> 00:06:24,907
+Talk to people outside accounting,
+
+126
+00:06:24,907 --> 00:06:28,230
+because they see the deal
+before it's an entry.
+
+127
+00:06:28,230 --> 00:06:31,830
+Ask open questions, and follow up.
+
+128
+00:06:31,830 --> 00:06:34,636
+Listen for answers that
+are vague, or rehearsed,
+
+129
+00:06:34,636 --> 00:06:37,750
+or that don't fit with
+something you've heard.
+
+130
+00:06:37,750 --> 00:06:41,114
+And whatever they tell
+you, check it another way.
+
+131
+00:06:41,814 --> 00:06:43,535
+Here's one from the chapter.
+
+132
+00:06:43,695 --> 00:06:45,608
+This time you're at Kodiak,
+
+133
+00:06:45,608 --> 00:06:50,655
+and it's the CFO who tells you that
+customers can't return anything.
+
+134
+00:06:50,975 --> 00:06:53,135
+Four things that you could do next.
+
+135
+00:06:53,375 --> 00:06:55,935
+Look for the one that
+gets you something new.
+
+136
+00:06:56,095 --> 00:06:58,609
+Stop the video here, and work it out.
+
+137
+00:07:07,309 --> 00:07:10,664
+You ask the sales staff,
+and you read the contracts.
+
+138
+00:07:10,664 --> 00:07:15,024
+The sales staff make the deals,
+and they don't work in accounting.
+
+139
+00:07:15,024 --> 00:07:19,704
+And the contracts show you the terms,
+whatever anybody says about them.
+
+140
+00:07:19,704 --> 00:07:23,384
+The representation letter is
+the one that sounds official.
+
+141
+00:07:23,384 --> 00:07:26,395
+But all it does is get
+the same person to say
+
+142
+00:07:26,395 --> 00:07:28,504
+the same thing again, on paper.
+
+143
+00:07:28,504 --> 00:07:30,821
+The controller works for the CFO,
+
+144
+00:07:30,821 --> 00:07:34,064
+so that's a second answer
+from the same office.
+
+145
+00:07:34,064 --> 00:07:38,410
+And if you just write it down and
+move on, all you have is inquiry,
+
+146
+00:07:38,410 --> 00:07:40,407
+and that's rarely enough.
+
+147
+00:07:41,107 --> 00:07:43,963
+So the next time somebody
+tells you something,
+
+148
+00:07:43,963 --> 00:07:46,387
+ask yourself how you'd check it.
+
+149
+00:07:46,387 --> 00:07:49,152
+The full chapter is free on cpabear.com,
+
+150
+00:07:49,152 --> 00:07:52,467
+along with practice
+questions on all of this.
+
+151
+00:07:52,467 --> 00:07:56,947
+In the next video, the client hands
+you a report that a computer made.
+
+152
+00:07:56,947 --> 00:07:58,686
+It's neat, and it adds up,
+
+153
+00:07:58,686 --> 00:08:02,627
+and we'll run four checks to
+see if you can rely on it.
+
+154
+00:08:02,627 --> 00:08:03,656
+See you there.

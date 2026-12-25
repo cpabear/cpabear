@@ -1,0 +1,671 @@
+1
+00:00:00,600 --> 00:00:05,586
+Cub is joining a partnership,
+and pays $90,000 to get in.
+
+2
+00:00:05,586 --> 00:00:08,746
+So what does Cub's capital
+account start with?
+
+3
+00:00:08,986 --> 00:00:10,986
+$60,000.
+
+4
+00:00:10,986 --> 00:00:14,586
+Cub hasn't been cheated,
+and nobody made a mistake.
+
+5
+00:00:14,586 --> 00:00:17,146
+The clue is in who got the money.
+
+6
+00:00:17,306 --> 00:00:21,886
+In this video, you'll follow the
+capital accounts as they rise and fall:
+
+7
+00:00:21,886 --> 00:00:24,709
+when a partner joins,
+when a partner leaves,
+
+8
+00:00:24,709 --> 00:00:27,744
+and when the whole partnership shuts down.
+
+9
+00:00:28,444 --> 00:00:30,524
+This is Den Partners.
+
+10
+00:00:30,524 --> 00:00:37,724
+Grizzly has $180,000 of capital,
+and Panda has $120,000.
+
+11
+00:00:37,724 --> 00:00:40,284
+They share profits 60:40.
+
+12
+00:00:40,284 --> 00:00:45,004
+Cub paid the $90,000 to Panda,
+for half of Panda's share.
+
+13
+00:00:45,164 --> 00:00:49,884
+That money went into Panda's own pocket,
+and the partnership never saw it.
+
+14
+00:00:50,044 --> 00:00:54,983
+So all that happens on the books
+is that half of Panda's capital,
+
+15
+00:00:54,983 --> 00:00:57,404
+$60,000, moves over to Cub.
+
+16
+00:00:57,564 --> 00:01:00,124
+Debit Panda, and credit Cub.
+
+17
+00:01:00,284 --> 00:01:06,044
+Total capital is still $300,000, and
+it would be the same at any price.
+
+18
+00:01:06,204 --> 00:01:10,581
+That's the first question to ask when
+someone joins: who got the money?
+
+19
+00:01:11,281 --> 00:01:16,716
+Now, say that Cub puts $100,000
+into the partnership itself,
+
+20
+00:01:16,716 --> 00:01:18,462
+for a 20% share.
+
+21
+00:01:18,462 --> 00:01:23,952
+Add Cub's $100,000 to the
+$300,000 that was there,
+
+22
+00:01:23,952 --> 00:01:27,222
+and total capital is $400,000.
+
+23
+00:01:27,222 --> 00:01:30,942
+Cub's 20% of that is $80,000.
+
+24
+00:01:30,942 --> 00:01:37,582
+But Cub paid $100,000, so that's
+$20,000 more than Cub gets.
+
+25
+00:01:37,582 --> 00:01:41,542
+Under the bonus method, it's
+a bonus to the old partners.
+
+26
+00:01:41,542 --> 00:01:45,582
+They built the business, and
+Cub is paying extra to get in.
+
+27
+00:01:45,582 --> 00:01:48,622
+Debit cash for $100,000.
+
+28
+00:01:48,622 --> 00:01:51,582
+Credit Cub for the $80,000.
+
+29
+00:01:51,582 --> 00:01:56,102
+And the bonus goes to Grizzly and
+Panda, in their profit-and-loss ratio.
+
+30
+00:01:56,102 --> 00:02:02,262
+That's 60% and 40%, so $12,000 and $8,000.
+
+31
+00:02:02,262 --> 00:02:06,135
+Always use that ratio, and
+not their capital balances.
+
+32
+00:02:06,835 --> 00:02:08,199
+It can go the other way, too.
+
+33
+00:02:08,199 --> 00:02:12,746
+Say that Cub has a skill the
+partnership really needs,
+
+34
+00:02:12,746 --> 00:02:18,018
+so the others let Cub in for
+$60,000, and give Cub a 25% share.
+
+35
+00:02:18,018 --> 00:02:26,253
+Total capital is $300,000 plus
+$60,000, and 25% of that is $90,000.
+
+36
+00:02:26,253 --> 00:02:32,084
+Cub paid only $60,000, so this time,
+the $30,000 bonus goes to Cub,
+
+37
+00:02:32,084 --> 00:02:35,156
+and it comes from the old partners.
+
+38
+00:02:35,156 --> 00:02:37,986
+Debit cash for $60,000.
+
+39
+00:02:37,986 --> 00:02:42,546
+Take 60% of the bonus from
+Grizzly, and 40% from Panda.
+
+40
+00:02:42,546 --> 00:02:46,246
+And credit Cub for the full $90,000.
+
+41
+00:02:46,246 --> 00:02:48,466
+The steps never change.
+
+42
+00:02:48,466 --> 00:02:51,956
+Find the new total, take the
+new partner's percentage,
+
+43
+00:02:51,956 --> 00:02:55,276
+and compare it with what
+the new partner paid.
+
+44
+00:02:55,976 --> 00:02:57,808
+There's a second method.
+
+45
+00:02:57,808 --> 00:03:02,368
+Go back to Cub paying $100,000 for 20%.
+
+46
+00:03:02,368 --> 00:03:05,808
+If 20% is worth $100,000,
+
+47
+00:03:05,808 --> 00:03:10,155
+then the whole partnership
+must be worth $500,000.
+
+48
+00:03:10,155 --> 00:03:13,808
+But the books only show $400,000.
+
+49
+00:03:13,808 --> 00:03:19,042
+The missing $100,000 is goodwill,
+and it belongs to the old partners,
+
+50
+00:03:19,042 --> 00:03:20,768
+because they built it.
+
+51
+00:03:20,768 --> 00:03:22,048
+Compare the two.
+
+52
+00:03:22,048 --> 00:03:26,768
+The goodwill goes 60% to
+Grizzly, and 40% to Panda.
+
+53
+00:03:26,768 --> 00:03:30,368
+And now Cub's capital
+is just what Cub paid.
+
+54
+00:03:30,368 --> 00:03:33,371
+The bonus method only
+moves capital around,
+
+55
+00:03:33,371 --> 00:03:36,155
+while the goodwill method adds an asset.
+
+56
+00:03:36,155 --> 00:03:38,976
+And if Cub pays less
+than the share is worth,
+
+57
+00:03:38,976 --> 00:03:41,115
+start from the old partners' side.
+
+58
+00:03:41,115 --> 00:03:46,547
+If Cub gets 25%, their
+$300,000 is the other 75%,
+
+59
+00:03:46,547 --> 00:03:50,608
+so the whole thing is worth $400,000.
+
+60
+00:03:50,608 --> 00:03:53,168
+This time, the goodwill goes to Cub.
+
+61
+00:03:53,168 --> 00:03:56,792
+On the exam, use the method
+that the question names.
+
+62
+00:03:57,492 --> 00:04:00,329
+Before anyone joins,
+look for assets that are
+
+63
+00:04:00,329 --> 00:04:02,579
+worth more than the books say.
+
+64
+00:04:02,819 --> 00:04:06,539
+Say that the building is worth $270,000,
+
+65
+00:04:06,539 --> 00:04:10,339
+and it's on the books at $220,000.
+
+66
+00:04:10,339 --> 00:04:14,014
+That $50,000 gain happened
+before Cub got there,
+
+67
+00:04:14,014 --> 00:04:16,739
+so Cub shouldn't get any of it.
+
+68
+00:04:16,979 --> 00:04:20,740
+Write the building up first, and
+give the gain to Grizzly and Panda,
+
+69
+00:04:20,740 --> 00:04:23,059
+in their profit-and-loss ratio.
+
+70
+00:04:23,219 --> 00:04:26,527
+Then bring Cub in, using the new balances.
+
+71
+00:04:27,227 --> 00:04:33,566
+A few years later, there are three
+partners, who share profits 50:30:20.
+
+72
+00:04:33,566 --> 00:04:35,646
+Now Cub wants to leave.
+
+73
+00:04:35,806 --> 00:04:42,646
+Cub's capital is $50,000, but the
+partnership agrees to pay $66,000.
+
+74
+00:04:42,646 --> 00:04:46,366
+Cub's $50,000 comes out, all of it.
+
+75
+00:04:46,366 --> 00:04:49,112
+The other $16,000 is a bonus to Cub,
+
+76
+00:04:49,112 --> 00:04:52,286
+so it comes from the partners who stay.
+
+77
+00:04:52,286 --> 00:04:59,246
+Without Cub's 20%, their ratio is 50
+to 30, and that's the same as 5 to 3.
+
+78
+00:04:59,406 --> 00:05:03,206
+Grizzly gives up five-eighths, or $10,000,
+
+79
+00:05:03,206 --> 00:05:07,366
+and Panda gives up
+three-eighths, or $6,000.
+
+80
+00:05:07,366 --> 00:05:09,559
+Under the goodwill method,
+
+81
+00:05:09,559 --> 00:05:15,446
+the extra $16,000 is Cub's 20% of
+goodwill that isn't on the books yet.
+
+82
+00:05:15,446 --> 00:05:18,526
+Divide, and that's $80,000.
+
+83
+00:05:18,526 --> 00:05:23,166
+Cub gets $16,000 of it, and the
+others get their shares, too.
+
+84
+00:05:23,166 --> 00:05:26,686
+Then Cub is paid $66,000.
+
+85
+00:05:26,686 --> 00:05:29,704
+And if Cub is willing to
+take less than $50,000,
+
+86
+00:05:29,704 --> 00:05:33,491
+the bonus goes the other way,
+to the partners who stay.
+
+87
+00:05:34,191 --> 00:05:39,623
+Now say that Cub stays, and all three
+decide to shut the partnership down.
+
+88
+00:05:39,623 --> 00:05:44,823
+That's a liquidation, and it has four
+steps, always in the same order.
+
+89
+00:05:45,383 --> 00:05:46,983
+Sell the assets.
+
+90
+00:05:46,983 --> 00:05:50,823
+Share the gain or loss, in
+the profit-and-loss ratio.
+
+91
+00:05:50,823 --> 00:05:52,263
+Pay the creditors.
+
+92
+00:05:52,263 --> 00:05:54,903
+And last, pay the partners.
+
+93
+00:05:54,903 --> 00:06:01,303
+Den Partners has $20,000 of
+cash, $460,000 of other assets,
+
+94
+00:06:01,303 --> 00:06:04,023
+and $100,000 of debts.
+
+95
+00:06:04,023 --> 00:06:07,943
+That leaves $380,000 of capital.
+
+96
+00:06:07,943 --> 00:06:12,183
+Say that the assets
+sell for only $260,000.
+
+97
+00:06:12,183 --> 00:06:14,423
+Here's where the capital accounts start.
+
+98
+00:06:14,423 --> 00:06:19,543
+The $200,000 loss is split 50:30:20.
+
+99
+00:06:19,543 --> 00:06:21,223
+Now count the cash.
+
+100
+00:06:21,223 --> 00:06:30,663
+$20,000, plus $260,000, minus $100,000
+for the creditors, is $180,000.
+
+101
+00:06:30,663 --> 00:06:33,618
+And that's what the capital
+balances add up to,
+
+102
+00:06:33,618 --> 00:06:37,783
+so each partner gets exactly what's
+left in that partner's account.
+
+103
+00:06:37,783 --> 00:06:45,143
+The exam's favorite mistake is to
+split the last $180,000 50:30:20, too.
+
+104
+00:06:45,143 --> 00:06:47,943
+But that ratio was only for the loss.
+
+105
+00:06:47,943 --> 00:06:50,936
+The cash follows the capital balances.
+
+106
+00:06:51,636 --> 00:06:54,427
+What if the sale goes really badly?
+
+107
+00:06:54,667 --> 00:07:02,587
+Say that the assets bring in only
+$170,000, so the loss is $290,000.
+
+108
+00:07:02,827 --> 00:07:09,147
+Grizzly's account drops to
+$55,000, and Panda's to $43,000.
+
+109
+00:07:09,387 --> 00:07:16,267
+But Cub's share of the loss is
+$58,000, and Cub had only $50,000.
+
+110
+00:07:16,267 --> 00:07:21,067
+So Cub's account goes
+below zero, by $8,000.
+
+111
+00:07:21,227 --> 00:07:23,071
+That's a capital deficiency,
+
+112
+00:07:23,071 --> 00:07:26,587
+and it means that Cub owes
+the partnership money.
+
+113
+00:07:26,827 --> 00:07:28,347
+Can Cub pay it?
+
+114
+00:07:28,347 --> 00:07:32,427
+If not, the others have to
+cover it, 5 to 3 again.
+
+115
+00:07:32,667 --> 00:07:37,547
+Grizzly takes $5,000 of it,
+and Panda takes $3,000.
+
+116
+00:07:37,707 --> 00:07:43,072
+The partnership has $90,000 left
+after it pays its creditors,
+
+117
+00:07:43,072 --> 00:07:47,627
+so Grizzly gets $50,000,
+and Panda gets $40,000.
+
+118
+00:07:47,787 --> 00:07:51,636
+And if Cub does pay, nobody
+has to cover anything.
+
+119
+00:07:52,336 --> 00:07:55,115
+Here's the whole video on one screen.
+
+120
+00:07:55,115 --> 00:07:58,822
+If someone buys in from a
+partner, move the capital over,
+
+121
+00:07:58,822 --> 00:08:00,475
+and ignore the price.
+
+122
+00:08:00,475 --> 00:08:04,327
+If the new partner pays the partnership
+more than the share is worth on
+
+123
+00:08:04,327 --> 00:08:06,715
+the books, the old partners gain.
+
+124
+00:08:06,715 --> 00:08:09,435
+If it's less, the new partner gains.
+
+125
+00:08:09,595 --> 00:08:14,715
+Every bonus, gain, and loss is
+split in the profit-and-loss ratio.
+
+126
+00:08:14,715 --> 00:08:19,114
+But the final cash in a liquidation
+goes by the capital balances.
+
+127
+00:08:19,814 --> 00:08:21,401
+Now you try one from the book.
+
+128
+00:08:21,401 --> 00:08:26,121
+Grizzly joins Bear and Polar,
+and they use the bonus method.
+
+129
+00:08:26,281 --> 00:08:29,961
+Work out who gets the bonus
+before you move any capital.
+
+130
+00:08:30,121 --> 00:08:32,486
+Stop the video here, and work it out.
+
+131
+00:08:41,186 --> 00:08:42,443
+Start with the total.
+
+132
+00:08:42,443 --> 00:08:49,731
+Bear and Polar have $150,000,
+and Grizzly adds $50,000,
+
+133
+00:08:49,731 --> 00:08:52,283
+so that's $200,000.
+
+134
+00:08:52,283 --> 00:08:59,323
+Grizzly's 30% is $60,000, but
+Grizzly put in only $50,000.
+
+135
+00:08:59,323 --> 00:09:05,083
+So Grizzly gets a $10,000 bonus,
+and it comes from Bear and Polar.
+
+136
+00:09:05,083 --> 00:09:11,003
+They share profits and losses
+equally, so each one gives up $5,000.
+
+137
+00:09:11,003 --> 00:09:18,043
+Bear had $90,000, minus $5,000,
+and that leaves $85,000.
+
+138
+00:09:18,523 --> 00:09:20,283
+Now the wrong answers.
+
+139
+00:09:20,523 --> 00:09:24,319
+$84,000 splits the bonus
+by their capital balances,
+
+140
+00:09:24,319 --> 00:09:26,763
+instead of the profit ratio.
+
+141
+00:09:27,243 --> 00:09:32,363
+$90,000 leaves Bear alone, as
+if there weren't any bonus.
+
+142
+00:09:32,363 --> 00:09:36,598
+And $95,000 sends the bonus the wrong way.
+
+143
+00:09:37,298 --> 00:09:41,858
+That's a partnership, from its
+first partner to its last dollar.
+
+144
+00:09:41,858 --> 00:09:46,686
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+145
+00:09:46,686 --> 00:09:51,058
+and a simulation where one partner
+leaves and another one joins.
+
+146
+00:09:51,058 --> 00:09:53,599
+In the next video, we'll start on revenue,
+
+147
+00:09:53,599 --> 00:09:57,698
+and the five steps that take every
+contract to the income statement.
+
+148
+00:09:57,698 --> 00:09:58,777
+See you there.

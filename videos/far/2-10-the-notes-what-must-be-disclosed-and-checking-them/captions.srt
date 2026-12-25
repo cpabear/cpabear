@@ -1,0 +1,656 @@
+1
+00:00:00,600 --> 00:00:02,776
+Bruin Co. makes rocking chairs,
+
+2
+00:00:02,776 --> 00:00:06,120
+and this is a draft of
+its financial statements.
+
+3
+00:00:06,120 --> 00:00:10,800
+The balance sheet says it
+has $400,000 of inventory.
+
+4
+00:00:10,800 --> 00:00:13,400
+Now turn to the note about inventory.
+
+5
+00:00:13,400 --> 00:00:16,600
+Raw materials, $90,000.
+
+6
+00:00:16,600 --> 00:00:20,440
+Work in process, $110,000.
+
+7
+00:00:20,440 --> 00:00:24,040
+Finished goods, $180,000.
+
+8
+00:00:24,040 --> 00:00:27,680
+The total is $380,000.
+
+9
+00:00:27,680 --> 00:00:32,240
+It's the same company, the same
+date, and the same inventory.
+
+10
+00:00:32,240 --> 00:00:34,360
+So one of these is wrong.
+
+11
+00:00:34,360 --> 00:00:37,767
+In this video, you'll learn what
+the main notes have to say,
+
+12
+00:00:37,767 --> 00:00:40,440
+and how to check them
+against the statements.
+
+13
+00:00:40,440 --> 00:00:43,858
+And we'll find out where
+that $20,000 went.
+
+14
+00:00:44,558 --> 00:00:46,760
+The notes aren't an appendix.
+
+15
+00:00:46,760 --> 00:00:49,013
+They're part of the financial statements,
+
+16
+00:00:49,013 --> 00:00:51,720
+and the auditor's opinion
+covers them, too.
+
+17
+00:00:51,880 --> 00:00:53,560
+They do three jobs.
+
+18
+00:00:53,560 --> 00:00:55,960
+They tell you how a number was measured.
+
+19
+00:00:55,960 --> 00:00:57,880
+They tell you what's inside it.
+
+20
+00:00:57,880 --> 00:01:02,280
+And they tell you about risks and
+events that a number can't show.
+
+21
+00:01:02,280 --> 00:01:05,000
+But there's one thing a note can't do.
+
+22
+00:01:05,000 --> 00:01:07,400
+It can't stand in for a number.
+
+23
+00:01:07,560 --> 00:01:10,520
+If GAAP says that something
+has to be recorded,
+
+24
+00:01:10,520 --> 00:01:14,280
+then writing about it in a note
+doesn't fix the statements.
+
+25
+00:01:14,280 --> 00:01:17,672
+Keep that in mind, because
+it matters for Bruin.
+
+26
+00:01:18,372 --> 00:01:22,009
+Most companies put their notes
+in about the same order.
+
+27
+00:01:22,009 --> 00:01:24,489
+The accounting policies come first.
+
+28
+00:01:24,489 --> 00:01:28,529
+Then the accounts, roughly in the
+order you see them on the statements.
+
+29
+00:01:28,529 --> 00:01:31,929
+Then commitments and
+contingencies, related parties,
+
+30
+00:01:31,929 --> 00:01:36,289
+and subsequent events, the things
+that happened after year-end.
+
+31
+00:01:36,289 --> 00:01:38,169
+Let's start with Note 1.
+
+32
+00:01:38,169 --> 00:01:42,449
+Its main job is to tell you which
+method the company picked when GAAP
+
+33
+00:01:42,449 --> 00:01:43,569
+allowed a choice.
+
+34
+00:01:43,569 --> 00:01:45,409
+Bruin uses FIFO.
+
+35
+00:01:45,409 --> 00:01:48,289
+It depreciates its machines straight-line.
+
+36
+00:01:48,289 --> 00:01:51,889
+It says which investments it
+counts as cash equivalents.
+
+37
+00:01:51,889 --> 00:01:55,329
+What Note 1 doesn't do is repeat amounts.
+
+38
+00:01:55,329 --> 00:01:59,947
+What's in inventory, and what the
+machines cost, go in their own notes.
+
+39
+00:02:00,647 --> 00:02:04,281
+After that, each big account
+gets a note of its own.
+
+40
+00:02:04,281 --> 00:02:08,280
+For inventory, show the raw
+materials, work in process,
+
+41
+00:02:08,280 --> 00:02:12,201
+and finished goods, the
+method, and any write-down.
+
+42
+00:02:12,201 --> 00:02:16,786
+For property and equipment, show
+each class, its depreciation,
+
+43
+00:02:16,786 --> 00:02:18,521
+and its useful life.
+
+44
+00:02:18,521 --> 00:02:22,352
+For debt, show the rates, when
+it's due, the collateral,
+
+45
+00:02:22,352 --> 00:02:23,961
+and the covenants.
+
+46
+00:02:24,121 --> 00:02:28,285
+For income taxes, show how much
+was paid, split into federal,
+
+47
+00:02:28,285 --> 00:02:29,961
+state, and foreign.
+
+48
+00:02:29,961 --> 00:02:32,691
+And for related parties, say who they are,
+
+49
+00:02:32,691 --> 00:02:36,121
+what the company did with
+them, and for how much.
+
+50
+00:02:36,121 --> 00:02:38,681
+The debt note has one more piece.
+
+51
+00:02:38,681 --> 00:02:42,201
+It lists what's due in each
+of the next five years.
+
+52
+00:02:42,361 --> 00:02:48,521
+Bruin owes $250,000, and pays
+$50,000 of it every year.
+
+53
+00:02:48,521 --> 00:02:52,361
+So its note shows $50,000 due next year.
+
+54
+00:02:52,361 --> 00:02:55,228
+And the current portion
+of debt on the balance
+
+55
+00:02:55,228 --> 00:02:57,281
+sheet should be the same $50,000.
+
+56
+00:02:57,281 --> 00:02:59,885
+You can always check
+one against the other.
+
+57
+00:03:00,585 --> 00:03:02,985
+Say Bruin is being sued.
+
+58
+00:03:02,985 --> 00:03:04,585
+What goes in the notes?
+
+59
+00:03:04,745 --> 00:03:07,465
+It depends on how likely the loss is.
+
+60
+00:03:07,465 --> 00:03:11,395
+If it's probable, and Bruin
+can reasonably estimate it,
+
+61
+00:03:11,395 --> 00:03:14,025
+it has to be recorded and disclosed.
+
+62
+00:03:14,025 --> 00:03:17,865
+If it's reasonably possible,
+it's only disclosed.
+
+63
+00:03:17,865 --> 00:03:21,627
+If it's remote, it usually
+isn't mentioned at all,
+
+64
+00:03:21,627 --> 00:03:23,545
+unless it's a guarantee.
+
+65
+00:03:23,545 --> 00:03:27,385
+Now flip it around, and say
+Bruin is the one suing.
+
+66
+00:03:27,385 --> 00:03:31,105
+A gain isn't recorded,
+even when it's probable.
+
+67
+00:03:31,105 --> 00:03:32,917
+The company may disclose it,
+
+68
+00:03:32,917 --> 00:03:36,185
+as long as it doesn't sound
+like money in the bank.
+
+69
+00:03:36,185 --> 00:03:38,869
+And a remote gain isn't disclosed.
+
+70
+00:03:39,569 --> 00:03:41,729
+Then there are the risks.
+
+71
+00:03:41,889 --> 00:03:45,969
+40% of Bruin's sales
+go to one hotel chain.
+
+72
+00:03:45,969 --> 00:03:48,209
+The income statement
+doesn't tell you that.
+
+73
+00:03:48,209 --> 00:03:50,609
+It just says sales.
+
+74
+00:03:50,609 --> 00:03:54,565
+Two disclosures are in every
+set of financial statements:
+
+75
+00:03:54,565 --> 00:03:59,009
+what the company does, and that
+the numbers depend on estimates.
+
+76
+00:03:59,009 --> 00:04:02,923
+If there's an estimate that could
+reasonably change within a year,
+
+77
+00:04:02,923 --> 00:04:06,689
+and the change would be material,
+the notes have to say so.
+
+78
+00:04:06,689 --> 00:04:11,671
+And if the company leans on one
+customer, one supplier, or one place,
+
+79
+00:04:11,671 --> 00:04:15,941
+so that losing it would hurt
+badly, that's a concentration,
+
+80
+00:04:15,941 --> 00:04:17,729
+and it's disclosed, too.
+
+81
+00:04:17,729 --> 00:04:21,729
+You don't get to say that the
+hotel chain would never leave.
+
+82
+00:04:21,729 --> 00:04:26,285
+GAAP always treats losing a customer
+as at least reasonably possible.
+
+83
+00:04:26,985 --> 00:04:29,130
+Now let's check Bruin's draft.
+
+84
+00:04:29,130 --> 00:04:33,210
+Put the statements on one side
+and the notes on the other.
+
+85
+00:04:33,210 --> 00:04:36,770
+Property and equipment is $800,000,
+
+86
+00:04:36,770 --> 00:04:40,730
+and the classes in the
+note add up to $800,000.
+
+87
+00:04:40,730 --> 00:04:45,090
+Depreciation expense is $60,000
+on the income statement,
+
+88
+00:04:45,090 --> 00:04:47,770
+and $60,000 in the note.
+
+89
+00:04:47,770 --> 00:04:50,930
+The current portion of debt is $50,000,
+
+90
+00:04:50,930 --> 00:04:53,690
+and that's what the debt
+note shows for next year.
+
+91
+00:04:53,690 --> 00:04:55,930
+And then there's inventory.
+
+92
+00:04:55,930 --> 00:05:00,530
+$400,000, and $380,000.
+
+93
+00:05:00,530 --> 00:05:03,290
+So let's read that note more closely.
+
+94
+00:05:03,290 --> 00:05:07,332
+Under the table, it says that
+finished goods were written down by
+
+95
+00:05:07,332 --> 00:05:10,890
+$20,000, because they can't
+be sold for what they cost.
+
+96
+00:05:10,890 --> 00:05:13,050
+There's our $20,000.
+
+97
+00:05:13,050 --> 00:05:17,210
+Somebody described the write-down,
+but nobody recorded it.
+
+98
+00:05:17,210 --> 00:05:20,090
+So the balance sheet is
+the one that's wrong.
+
+99
+00:05:20,090 --> 00:05:23,770
+Debit cost of goods sold,
+and credit inventory.
+
+100
+00:05:23,770 --> 00:05:27,530
+Now both say $380,000.
+
+101
+00:05:27,530 --> 00:05:30,111
+A note can't stand in for a number.
+
+102
+00:05:30,811 --> 00:05:33,317
+The numbers are only the first check.
+
+103
+00:05:33,597 --> 00:05:35,557
+Next, read the words.
+
+104
+00:05:35,557 --> 00:05:38,437
+Did the company follow its own policies?
+
+105
+00:05:38,437 --> 00:05:44,197
+Note 1 says FIFO, but Bruin's
+inventory schedule uses average cost.
+
+106
+00:05:44,197 --> 00:05:46,197
+One of them has to change.
+
+107
+00:05:46,197 --> 00:05:47,797
+Is anything missing?
+
+108
+00:05:47,797 --> 00:05:52,117
+The draft doesn't say a word
+about the hotel chain, so add it.
+
+109
+00:05:52,117 --> 00:05:54,597
+And do the words fit the balance sheet?
+
+110
+00:05:54,597 --> 00:05:56,087
+Bruin broke a covenant,
+
+111
+00:05:56,087 --> 00:05:59,397
+and the note says the bank
+can now demand its money.
+
+112
+00:05:59,397 --> 00:06:03,157
+But the balance sheet still
+shows that loan as noncurrent.
+
+113
+00:06:03,157 --> 00:06:05,864
+Unless the bank gave a
+waiver that qualifies,
+
+114
+00:06:05,864 --> 00:06:08,030
+those two can't both be right.
+
+115
+00:06:08,730 --> 00:06:10,410
+Here it is on one screen.
+
+116
+00:06:10,410 --> 00:06:13,930
+Note 1 gives methods, not amounts.
+
+117
+00:06:13,930 --> 00:06:17,370
+The totals in the account
+notes tie to the statements.
+
+118
+00:06:17,370 --> 00:06:21,130
+The debt due next year
+is the current portion.
+
+119
+00:06:21,130 --> 00:06:25,530
+A probable loss that you can
+estimate is recorded and disclosed.
+
+120
+00:06:25,530 --> 00:06:28,850
+Estimates and concentrations
+are easy to leave out,
+
+121
+00:06:28,850 --> 00:06:30,570
+so go looking for them.
+
+122
+00:06:30,570 --> 00:06:34,740
+And a note by itself never
+fixes a missing entry.
+
+123
+00:06:35,440 --> 00:06:36,843
+Now you try one.
+
+124
+00:06:37,003 --> 00:06:39,243
+This question is from the book.
+
+125
+00:06:39,243 --> 00:06:43,323
+You're reviewing Bear Co.'s draft
+notes against its statements.
+
+126
+00:06:43,323 --> 00:06:46,683
+Three of these are fine,
+even if they look strange.
+
+127
+00:06:46,683 --> 00:06:49,723
+One of them is a real inconsistency.
+
+128
+00:06:49,723 --> 00:06:50,843
+Which one?
+
+129
+00:06:50,843 --> 00:06:53,225
+Stop the video here, and work it out.
+
+130
+00:07:01,925 --> 00:07:03,011
+It's the last one.
+
+131
+00:07:03,011 --> 00:07:08,851
+The debt note says
+$150,000 is due in Year 3.
+
+132
+00:07:09,011 --> 00:07:13,651
+The balance sheet shows a
+current portion of $100,000.
+
+133
+00:07:13,651 --> 00:07:16,025
+Those should be the same number,
+
+134
+00:07:16,025 --> 00:07:21,171
+so $50,000 may be sitting in
+noncurrent debt when it shouldn't be.
+
+135
+00:07:21,331 --> 00:07:23,971
+That has to be traced and corrected.
+
+136
+00:07:24,211 --> 00:07:26,691
+The other three just follow the rules.
+
+137
+00:07:26,691 --> 00:07:31,011
+A reasonably possible loss is
+disclosed, and not accrued.
+
+138
+00:07:31,011 --> 00:07:34,931
+A probable gain isn't
+recorded until it's realized.
+
+139
+00:07:34,931 --> 00:07:38,555
+And a remote loss usually
+doesn't need a note at all.
+
+140
+00:07:39,255 --> 00:07:42,455
+That's what the main notes
+say, and how to check them.
+
+141
+00:07:42,455 --> 00:07:47,655
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+142
+00:07:47,655 --> 00:07:52,455
+It also covers what we left out,
+like going concern and fair value.
+
+143
+00:07:52,455 --> 00:07:56,806
+In the next video, we'll go back to
+cash flows and work through a whole
+
+144
+00:07:56,806 --> 00:08:01,095
+simulation: a draft statement, with
+somebody else's mistakes in it.
+
+145
+00:08:01,095 --> 00:08:02,174
+See you there.

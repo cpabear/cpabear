@@ -1,0 +1,680 @@
+1
+00:00:00,600 --> 00:00:04,589
+This is a draft Form
+4797, for Desmond Achebe,
+
+2
+00:00:04,589 --> 00:00:07,800
+and for a corporation that he owns.
+
+3
+00:00:07,800 --> 00:00:09,880
+Look at just one of the sales.
+
+4
+00:00:09,880 --> 00:00:14,440
+Desmond bought a 3D scanner for $95,000.
+
+5
+00:00:14,440 --> 00:00:19,240
+He deducted the whole thing in the
+first year, so his basis is zero.
+
+6
+00:00:19,240 --> 00:00:25,440
+Then he sold it for $70,000,
+and that's a gain of $70,000.
+
+7
+00:00:25,440 --> 00:00:29,320
+And the draft says that none
+of it is ordinary income.
+
+8
+00:00:29,320 --> 00:00:32,360
+After the last video,
+that should bother you.
+
+9
+00:00:32,360 --> 00:00:36,040
+He got the full deduction,
+and nothing comes back.
+
+10
+00:00:36,040 --> 00:00:37,840
+So you're the reviewer.
+
+11
+00:00:37,840 --> 00:00:40,535
+We'll work the whole
+simulation, and at the end,
+
+12
+00:00:40,535 --> 00:00:44,564
+there's a quick way to prove that
+you didn't lose any of the gain.
+
+13
+00:00:45,264 --> 00:00:48,704
+This is the simulation, in
+our practice exam view.
+
+14
+00:00:48,704 --> 00:00:50,544
+It's linked below the video.
+
+15
+00:00:50,544 --> 00:00:54,363
+Along the top are three exhibits:
+the fixed asset ledger,
+
+16
+00:00:54,363 --> 00:00:57,344
+the closing statements, and the draft.
+
+17
+00:00:57,344 --> 00:01:00,144
+Click one, and it opens beside the task.
+
+18
+00:01:00,304 --> 00:01:01,654
+Scroll down in the draft,
+
+19
+00:01:01,654 --> 00:01:04,248
+because the software
+messages and a note from the
+
+20
+00:01:04,248 --> 00:01:06,464
+staff accountant are at the bottom.
+
+21
+00:01:06,624 --> 00:01:10,224
+In the table, column B
+is what the draft says.
+
+22
+00:01:10,224 --> 00:01:12,384
+Column C is yours.
+
+23
+00:01:12,384 --> 00:01:16,270
+There are seven lines, and then
+two short questions below them.
+
+24
+00:01:16,970 --> 00:01:18,965
+Here's what each one is for.
+
+25
+00:01:18,965 --> 00:01:24,005
+The ledger gives you the cost, the
+depreciation, and the tax basis.
+
+26
+00:01:24,005 --> 00:01:26,210
+The closing statements give you the price,
+
+27
+00:01:26,210 --> 00:01:28,405
+and they tell you about the buyers.
+
+28
+00:01:28,405 --> 00:01:30,805
+And the draft is a claim.
+
+29
+00:01:30,805 --> 00:01:34,816
+The staff note explains why some
+of the lines look the way they do,
+
+30
+00:01:34,816 --> 00:01:37,045
+but a reason can be wrong, too.
+
+31
+00:01:37,445 --> 00:01:39,445
+One more thing before you start.
+
+32
+00:01:39,445 --> 00:01:41,525
+There are two sellers here.
+
+33
+00:01:41,525 --> 00:01:46,165
+Desmond is a person, and Achebe
+Metalworks is a C corporation.
+
+34
+00:01:46,165 --> 00:01:49,399
+The rules for a building are
+different for each of them,
+
+35
+00:01:49,399 --> 00:01:51,558
+so keep track of who sold what.
+
+36
+00:01:52,258 --> 00:01:53,931
+Now try it yourself.
+
+37
+00:01:53,931 --> 00:01:55,851
+Open it from the link below.
+
+38
+00:01:55,851 --> 00:01:57,851
+Give yourself about 20 minutes,
+
+39
+00:01:57,851 --> 00:02:01,851
+and fill in every cell before
+you look at the correct answers.
+
+40
+00:02:02,011 --> 00:02:05,145
+Stop the video here, and
+come back when you're done.
+
+41
+00:02:13,845 --> 00:02:15,113
+Welcome back.
+
+42
+00:02:15,113 --> 00:02:19,193
+Start with the five sales,
+and get the gain on each one.
+
+43
+00:02:19,193 --> 00:02:26,993
+The office building sold for
+$760,000, and the basis is $432,000.
+
+44
+00:02:26,993 --> 00:02:31,033
+So that's $328,000 of gain.
+
+45
+00:02:31,033 --> 00:02:34,073
+The land under it is $40,000.
+
+46
+00:02:34,073 --> 00:02:36,913
+The scanner is $70,000.
+
+47
+00:02:36,913 --> 00:02:44,473
+The corporation's factory is $320,000,
+and its machine is $110,000.
+
+48
+00:02:44,473 --> 00:02:48,473
+All together, it's $868,000.
+
+49
+00:02:48,473 --> 00:02:49,833
+Remember that one.
+
+50
+00:02:49,833 --> 00:02:53,433
+Now check those against the
+draft, and they all agree.
+
+51
+00:02:53,433 --> 00:02:55,273
+So the amounts are fine.
+
+52
+00:02:55,273 --> 00:02:57,993
+What's wrong is the kind of gain.
+
+53
+00:02:57,993 --> 00:03:01,273
+Before you sort that out,
+clear three questions.
+
+54
+00:03:01,433 --> 00:03:03,993
+Was everything held for more than a year?
+
+55
+00:03:03,993 --> 00:03:04,873
+Yes.
+
+56
+00:03:05,033 --> 00:03:07,753
+Is any buyer related to the seller?
+
+57
+00:03:07,753 --> 00:03:09,833
+The closing statements say no.
+
+58
+00:03:09,993 --> 00:03:14,313
+And are there old Section
+1231 losses to look back at?
+
+59
+00:03:14,313 --> 00:03:16,313
+The task says there aren't.
+
+60
+00:03:16,313 --> 00:03:19,662
+So the only thing left
+to work on is recapture.
+
+61
+00:03:20,362 --> 00:03:22,842
+Start with Desmond's office building.
+
+62
+00:03:22,842 --> 00:03:27,642
+The first line is ordinary
+income, and the draft says zero.
+
+63
+00:03:27,642 --> 00:03:29,002
+Check it anyway.
+
+64
+00:03:29,002 --> 00:03:33,522
+The ledger says straight-line, so
+there's nothing extra to take back,
+
+65
+00:03:33,522 --> 00:03:35,242
+and zero is right.
+
+66
+00:03:35,242 --> 00:03:40,762
+The next line is the gain that's
+taxed at up to 25%, and by the way,
+
+67
+00:03:40,762 --> 00:03:45,002
+25% is the answer to one of
+the two short questions.
+
+68
+00:03:45,002 --> 00:03:47,402
+The draft put the whole gain there.
+
+69
+00:03:47,402 --> 00:03:51,082
+The staff note says it's because
+the building was depreciated.
+
+70
+00:03:51,082 --> 00:03:52,842
+But that isn't enough.
+
+71
+00:03:52,842 --> 00:03:58,675
+The 25% is only for the part
+that came from the depreciation,
+
+72
+00:03:58,675 --> 00:04:01,162
+and Desmond took $192,000.
+
+73
+00:04:01,162 --> 00:04:07,482
+The other $136,000 is above what he
+paid for the building, so it's growth.
+
+74
+00:04:07,482 --> 00:04:11,509
+This line should be $192,000.
+
+75
+00:04:11,509 --> 00:04:13,402
+So where does the growth go?
+
+76
+00:04:13,402 --> 00:04:16,442
+It goes to the next line, with the land.
+
+77
+00:04:16,442 --> 00:04:21,910
+The land's $40,000 was already
+there, and nobody depreciates land,
+
+78
+00:04:21,910 --> 00:04:24,602
+so none of that is taxed at 25%.
+
+79
+00:04:24,602 --> 00:04:29,269
+Now add the growth on
+the building, $136,000.
+
+80
+00:04:29,269 --> 00:04:33,082
+And the total is $176,000.
+
+81
+00:04:33,082 --> 00:04:35,923
+The draft had most of
+that at the wrong rate.
+
+82
+00:04:36,623 --> 00:04:38,590
+Next is the scanner.
+
+83
+00:04:38,590 --> 00:04:41,510
+The draft has nothing as ordinary income,
+
+84
+00:04:41,510 --> 00:04:46,070
+and all $70,000 as Section 1231 gain.
+
+85
+00:04:46,070 --> 00:04:48,750
+So put your two numbers side by side.
+
+86
+00:04:48,750 --> 00:04:54,830
+The depreciation is $95,000,
+and the gain is $70,000.
+
+87
+00:04:54,830 --> 00:05:00,590
+The gain is smaller, so all $70,000
+comes back as ordinary income.
+
+88
+00:05:00,590 --> 00:05:06,470
+The other $25,000 doesn't, because the
+scanner really did lose that much.
+
+89
+00:05:06,470 --> 00:05:09,190
+So why did the draft say zero?
+
+90
+00:05:09,190 --> 00:05:14,390
+The staff note says that bonus
+depreciation isn't regular depreciation.
+
+91
+00:05:14,390 --> 00:05:17,070
+That's true, and it doesn't matter.
+
+92
+00:05:17,070 --> 00:05:20,430
+For equipment, all of
+the depreciation counts.
+
+93
+00:05:20,430 --> 00:05:26,870
+So ordinary income is $70,000, and
+the Section 1231 gain is zero.
+
+94
+00:05:26,870 --> 00:05:29,166
+That second one isn't a cell you fill in,
+
+95
+00:05:29,166 --> 00:05:31,699
+but you'd have to fix it on the return.
+
+96
+00:05:32,399 --> 00:05:33,679
+Now the corporation.
+
+97
+00:05:33,679 --> 00:05:38,231
+It sold a factory building, and
+that was depreciated straight-line,
+
+98
+00:05:38,231 --> 00:05:40,319
+just like Desmond's office.
+
+99
+00:05:40,319 --> 00:05:42,959
+So look at the two of them side by side.
+
+100
+00:05:42,959 --> 00:05:50,399
+The factory's depreciation is
+$420,000, and its gain is $320,000.
+
+101
+00:05:50,399 --> 00:05:54,159
+For Desmond, the depreciation
+was the smaller number.
+
+102
+00:05:54,159 --> 00:05:58,719
+Here, it's the gain, because the
+factory sold for less than it cost.
+
+103
+00:05:58,719 --> 00:06:00,639
+And the rule is different, too.
+
+104
+00:06:00,639 --> 00:06:04,159
+Desmond's part is taxed at up to 25%.
+
+105
+00:06:04,159 --> 00:06:06,879
+A C corporation uses Section 291,
+
+106
+00:06:06,879 --> 00:06:11,359
+and that makes 20% of the
+smaller number ordinary.
+
+107
+00:06:11,359 --> 00:06:17,759
+So take 20% of $320,000,
+and that's $64,000.
+
+108
+00:06:17,759 --> 00:06:23,359
+The other $256,000 is
+still Section 1231 gain.
+
+109
+00:06:23,359 --> 00:06:28,559
+The draft had zero on the first
+line, and it should be $64,000.
+
+110
+00:06:28,559 --> 00:06:32,839
+That brings the next
+line down to $256,000.
+
+111
+00:06:32,839 --> 00:06:35,519
+The last line is the
+corporation's machine.
+
+112
+00:06:35,519 --> 00:06:42,239
+It took $150,000 of depreciation,
+and the gain is $110,000.
+
+113
+00:06:42,239 --> 00:06:46,159
+The smaller one is the
+gain, so it's all ordinary.
+
+114
+00:06:46,159 --> 00:06:47,999
+And that's what the draft has.
+
+115
+00:06:47,999 --> 00:06:50,888
+When a line is right, leave it alone.
+
+116
+00:06:51,588 --> 00:06:54,948
+Now go back to the messages
+at the bottom of the draft.
+
+117
+00:06:54,948 --> 00:06:58,548
+The first one says to confirm
+recapture on the scanner.
+
+118
+00:06:58,548 --> 00:07:01,428
+You did, and the draft was wrong.
+
+119
+00:07:01,428 --> 00:07:04,704
+The second one says that
+a corporation sold a
+
+120
+00:07:04,704 --> 00:07:07,388
+building with no Section 291 amount.
+
+121
+00:07:07,388 --> 00:07:11,508
+That's the other short question under
+the table: how do you clear it?
+
+122
+00:07:11,508 --> 00:07:14,788
+You enter the 20% of ordinary income.
+
+123
+00:07:14,788 --> 00:07:16,655
+Then there's the staff note.
+
+124
+00:07:16,655 --> 00:07:19,988
+It gives two reasons,
+and neither one held up.
+
+125
+00:07:19,988 --> 00:07:22,348
+But look at what isn't here.
+
+126
+00:07:22,348 --> 00:07:27,855
+No message warned you about the
+$136,000 that was at the wrong rate.
+
+127
+00:07:27,855 --> 00:07:29,988
+The software didn't notice.
+
+128
+00:07:29,988 --> 00:07:33,736
+So when all the messages are
+gone, you're still not done.
+
+129
+00:07:34,436 --> 00:07:36,183
+Here's the way to prove it.
+
+130
+00:07:36,183 --> 00:07:39,037
+You moved gains from one line to another,
+
+131
+00:07:39,037 --> 00:07:42,023
+but you never changed a price or a basis.
+
+132
+00:07:42,023 --> 00:07:44,183
+So the total can't change.
+
+133
+00:07:44,503 --> 00:07:47,666
+Ordinary income was $110,000, and now,
+
+134
+00:07:47,666 --> 00:07:53,463
+with the scanner and the
+factory, it's $244,000.
+
+135
+00:07:53,463 --> 00:08:00,743
+The 25% part went from
+$328,000 down to $192,000.
+
+136
+00:08:00,743 --> 00:08:06,343
+And the rest of the Section
+1231 gain is $432,000.
+
+137
+00:08:06,343 --> 00:08:10,663
+Add up the draft, and you get $868,000.
+
+138
+00:08:10,663 --> 00:08:15,303
+Now add up yours, and it's $868,000 again.
+
+139
+00:08:15,463 --> 00:08:18,423
+That doesn't prove that
+every line is right.
+
+140
+00:08:18,423 --> 00:08:20,525
+But if the two totals were different,
+
+141
+00:08:20,525 --> 00:08:23,137
+you'd know that you'd dropped something.
+
+142
+00:08:23,837 --> 00:08:26,477
+So here's what to take to the next one.
+
+143
+00:08:26,477 --> 00:08:30,717
+Get the gains first, from
+the price and the tax basis.
+
+144
+00:08:30,717 --> 00:08:35,597
+Ask who the seller is, because a
+corporation's building has its own rule.
+
+145
+00:08:35,597 --> 00:08:39,437
+Count all of the depreciation,
+however fast it was.
+
+146
+00:08:39,437 --> 00:08:43,357
+Use the smaller number, the
+gain or the depreciation.
+
+147
+00:08:43,357 --> 00:08:46,773
+And work every message,
+but don't stop there.
+
+148
+00:08:47,473 --> 00:08:50,014
+That's one whole simulation.
+
+149
+00:08:50,014 --> 00:08:55,854
+It's free on cpabear.com, along with
+more like it, and the full chapter.
+
+150
+00:08:55,854 --> 00:08:59,473
+In the next video, the buyer
+pays over several years,
+
+151
+00:08:59,473 --> 00:09:03,534
+so we'll work out how much of
+the gain goes in each year.
+
+152
+00:09:03,534 --> 00:09:04,592
+See you there.

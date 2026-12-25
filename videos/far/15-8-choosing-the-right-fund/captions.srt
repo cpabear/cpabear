@@ -1,0 +1,734 @@
+1
+00:00:00,600 --> 00:00:03,787
+Here's a property tax
+bill from Grizzly County.
+
+2
+00:00:03,787 --> 00:00:09,267
+$1,200 is for the county, and
+$1,800 is for the school district.
+
+3
+00:00:09,267 --> 00:00:13,387
+The homeowner writes
+one check, for $3,000.
+
+4
+00:00:13,387 --> 00:00:16,427
+So which fund does the county put it in?
+
+5
+00:00:16,427 --> 00:00:17,787
+The general fund?
+
+6
+00:00:17,947 --> 00:00:20,667
+That's right for $1,200 of it.
+
+7
+00:00:20,667 --> 00:00:24,667
+The rest belongs in a completely
+different kind of fund.
+
+8
+00:00:24,667 --> 00:00:27,547
+There are eleven types of funds in all.
+
+9
+00:00:27,547 --> 00:00:29,897
+In this video, you'll
+learn three questions
+
+10
+00:00:29,897 --> 00:00:31,953
+that lead you to the right one.
+
+11
+00:00:32,653 --> 00:00:35,613
+Why does a county need so many funds?
+
+12
+00:00:35,613 --> 00:00:38,893
+Because its money comes
+with strings attached.
+
+13
+00:00:38,893 --> 00:00:40,973
+Taxes pay for the police.
+
+14
+00:00:40,973 --> 00:00:43,373
+Bonds pay for a new courthouse.
+
+15
+00:00:43,373 --> 00:00:46,333
+The county collects taxes
+for the school district,
+
+16
+00:00:46,333 --> 00:00:49,373
+and it looks after its
+employees' retirement plan.
+
+17
+00:00:49,533 --> 00:00:53,213
+A state gas tax can be
+spent only on roads.
+
+18
+00:00:53,213 --> 00:00:56,493
+The motor pool rents cars
+to the other departments.
+
+19
+00:00:56,493 --> 00:00:59,133
+A gift takes care of the cemetery.
+
+20
+00:00:59,133 --> 00:01:02,573
+And the water utility sends
+a bill to every home.
+
+21
+00:01:02,733 --> 00:01:06,282
+So each pool of money gets
+a set of books of its own,
+
+22
+00:01:06,282 --> 00:01:08,493
+that has to balance by itself.
+
+23
+00:01:08,493 --> 00:01:10,013
+That's a fund.
+
+24
+00:01:10,013 --> 00:01:13,900
+It's how the county shows that the
+money went where it was supposed to go.
+
+25
+00:01:14,600 --> 00:01:17,389
+The eleven types come in three groups.
+
+26
+00:01:17,389 --> 00:01:20,749
+Fiduciary funds hold
+money for somebody else.
+
+27
+00:01:20,749 --> 00:01:25,229
+Proprietary funds run like a
+business, and their customers pay.
+
+28
+00:01:25,229 --> 00:01:28,994
+And governmental funds do the
+government's general work,
+
+29
+00:01:28,994 --> 00:01:31,229
+mostly with taxes and grants.
+
+30
+00:01:31,229 --> 00:01:35,469
+The bold letters spell the usual
+memory aids, if you like those.
+
+31
+00:01:35,469 --> 00:01:40,349
+But the exam usually describes an
+activity, and asks you for its fund.
+
+32
+00:01:40,509 --> 00:01:45,015
+So let's take the groups in this
+order, with one question for each.
+
+33
+00:01:45,714 --> 00:01:46,594
+Question one.
+
+34
+00:01:46,594 --> 00:01:48,674
+Whose money is it?
+
+35
+00:01:48,674 --> 00:01:50,354
+Go back to that check.
+
+36
+00:01:50,354 --> 00:01:56,194
+$1,200 is the county's own tax money,
+and it goes in the general fund.
+
+37
+00:01:56,194 --> 00:01:59,778
+But the other $1,800 belongs
+to the school district,
+
+38
+00:01:59,778 --> 00:02:01,954
+which is a separate government.
+
+39
+00:02:01,954 --> 00:02:05,274
+The county only holds it
+until it sends it on.
+
+40
+00:02:05,274 --> 00:02:09,875
+That makes it fiduciary, and
+the fund is a custodial fund.
+
+41
+00:02:09,875 --> 00:02:13,954
+Notice that the $1,800 isn't
+revenue for the county.
+
+42
+00:02:13,954 --> 00:02:17,909
+And fiduciary funds are left out
+of the government-wide statements
+
+43
+00:02:17,909 --> 00:02:21,194
+altogether, because the money
+belongs to somebody else.
+
+44
+00:02:21,194 --> 00:02:25,182
+A custodial fund is for money
+that isn't held in a trust.
+
+45
+00:02:25,182 --> 00:02:27,982
+If there is a trust, ask who it's for.
+
+46
+00:02:27,982 --> 00:02:31,422
+For employees' pensions,
+it's a pension trust fund.
+
+47
+00:02:31,422 --> 00:02:35,954
+For the owners of unclaimed property,
+it's a private-purpose trust fund.
+
+48
+00:02:35,954 --> 00:02:38,838
+And for other governments that
+share an investment pool,
+
+49
+00:02:38,838 --> 00:02:40,756
+it's an investment trust fund.
+
+50
+00:02:41,456 --> 00:02:45,296
+If the money is the county's
+own, go to question two.
+
+51
+00:02:45,296 --> 00:02:47,216
+Do customers pay for it?
+
+52
+00:02:47,216 --> 00:02:50,758
+If they do, you're looking
+at a proprietary fund,
+
+53
+00:02:50,758 --> 00:02:54,496
+and all that's left is to
+ask who the customers are.
+
+54
+00:02:54,496 --> 00:02:57,616
+If they're the public,
+it's an enterprise fund.
+
+55
+00:02:57,616 --> 00:02:59,456
+The water utility is one.
+
+56
+00:02:59,456 --> 00:03:03,776
+If they're the county's other departments,
+it's an internal service fund.
+
+57
+00:03:03,776 --> 00:03:05,150
+That's the motor pool,
+
+58
+00:03:05,150 --> 00:03:08,576
+which charges them just
+enough to recover its costs.
+
+59
+00:03:08,576 --> 00:03:10,176
+What if it's both?
+
+60
+00:03:10,176 --> 00:03:14,256
+Say the county's printing office
+starts printing for the towns nearby.
+
+61
+00:03:14,256 --> 00:03:17,468
+As long as the county itself
+is the main customer,
+
+62
+00:03:17,468 --> 00:03:20,869
+which the standards call the
+predominant participant,
+
+63
+00:03:20,869 --> 00:03:23,256
+it's still an internal service fund.
+
+64
+00:03:23,256 --> 00:03:27,923
+But if the towns come to buy most of
+the work, it's an enterprise fund,
+
+65
+00:03:27,923 --> 00:03:30,376
+even if they only pay what it costs.
+
+66
+00:03:30,376 --> 00:03:32,736
+Here's another point the exam tests.
+
+67
+00:03:32,736 --> 00:03:35,158
+When an activity charges the public,
+
+68
+00:03:35,158 --> 00:03:37,856
+a government may use an enterprise fund.
+
+69
+00:03:37,856 --> 00:03:39,376
+When does it have to?
+
+70
+00:03:39,376 --> 00:03:42,296
+When any one of three things is true.
+
+71
+00:03:42,296 --> 00:03:46,816
+The activity's debt is secured
+only by its own net revenues.
+
+72
+00:03:46,816 --> 00:03:50,416
+The law says its fees have
+to recover its costs.
+
+73
+00:03:50,416 --> 00:03:54,576
+Or its own pricing policy
+sets the fees to do that.
+
+74
+00:03:54,576 --> 00:03:57,976
+And here, costs include capital costs.
+
+75
+00:03:57,976 --> 00:04:00,883
+So a golf course with
+fees that cover only its
+
+76
+00:04:00,883 --> 00:04:03,386
+operating costs can go either way.
+
+77
+00:04:04,086 --> 00:04:07,609
+If neither of those fits,
+it's a governmental fund,
+
+78
+00:04:07,609 --> 00:04:11,512
+and question three is what
+the money may be spent on.
+
+79
+00:04:11,512 --> 00:04:15,192
+Building or buying capital
+assets, like the courthouse?
+
+80
+00:04:15,192 --> 00:04:17,032
+Capital projects fund.
+
+81
+00:04:17,032 --> 00:04:20,392
+Principal and interest on
+general long-term debt?
+
+82
+00:04:20,392 --> 00:04:21,992
+Debt service fund.
+
+83
+00:04:21,992 --> 00:04:26,431
+A specific revenue that's restricted
+or committed to some other purpose,
+
+84
+00:04:26,431 --> 00:04:28,472
+like the gas tax for roads?
+
+85
+00:04:28,472 --> 00:04:30,392
+Special revenue fund.
+
+86
+00:04:30,392 --> 00:04:34,872
+And if nothing calls for a separate
+fund, it's the general fund.
+
+87
+00:04:34,872 --> 00:04:38,952
+That's the default, and every
+government has exactly one.
+
+88
+00:04:38,952 --> 00:04:42,872
+Watch out for the courthouse, though,
+because there are two answers.
+
+89
+00:04:42,872 --> 00:04:46,872
+The bond money that builds it
+goes in a capital projects fund.
+
+90
+00:04:46,872 --> 00:04:51,672
+The money set aside to pay the
+bondholders goes in a debt service fund.
+
+91
+00:04:51,672 --> 00:04:54,664
+So read whether the question
+is about building it,
+
+92
+00:04:54,664 --> 00:04:56,312
+or paying for the bonds.
+
+93
+00:04:56,312 --> 00:04:59,272
+And neither fund reports
+the building itself.
+
+94
+00:04:59,272 --> 00:05:02,072
+That's only in the
+government-wide statements.
+
+95
+00:05:02,312 --> 00:05:03,992
+Now one twist.
+
+96
+00:05:03,992 --> 00:05:07,686
+Some projects help a single
+neighborhood, like a new sidewalk,
+
+97
+00:05:07,686 --> 00:05:09,855
+so the owners there repay the bonds,
+
+98
+00:05:09,855 --> 00:05:12,952
+through special assessments
+on their property.
+
+99
+00:05:12,952 --> 00:05:17,192
+Building the sidewalk still goes
+in a capital projects fund.
+
+100
+00:05:17,192 --> 00:05:21,432
+For the bonds, ask whether the
+county is obligated in some manner.
+
+101
+00:05:21,432 --> 00:05:24,472
+Does it have to step in
+if the owners don't pay?
+
+102
+00:05:24,472 --> 00:05:26,392
+If it's not obligated at all,
+
+103
+00:05:26,392 --> 00:05:29,592
+it's only passing money
+along to the bondholders,
+
+104
+00:05:29,592 --> 00:05:31,432
+so it's a custodial fund.
+
+105
+00:05:31,432 --> 00:05:34,504
+If it is, it's a debt service fund.
+
+106
+00:05:35,204 --> 00:05:39,997
+That leaves the cemetery, and
+it's an easy one to get wrong.
+
+107
+00:05:39,997 --> 00:05:44,077
+Someone gives the county
+$500,000 of investments.
+
+108
+00:05:44,077 --> 00:05:46,557
+The principal has to stay intact.
+
+109
+00:05:46,557 --> 00:05:50,557
+Only the earnings can be spent,
+on looking after the cemetery.
+
+110
+00:05:50,797 --> 00:05:53,002
+When only the earnings may be spent,
+
+111
+00:05:53,002 --> 00:05:57,037
+on one of the government's own
+programs, it's a permanent fund.
+
+112
+00:05:57,037 --> 00:06:00,603
+If the county could spend the
+gift itself on the cemetery,
+
+113
+00:06:00,603 --> 00:06:02,957
+it'd be a special revenue fund.
+
+114
+00:06:02,957 --> 00:06:05,109
+Now, it sounds like a trust,
+
+115
+00:06:05,109 --> 00:06:08,797
+so a private-purpose trust
+fund looks tempting.
+
+116
+00:06:08,797 --> 00:06:10,797
+But go back to question one.
+
+117
+00:06:10,797 --> 00:06:15,757
+The county received a gift, so
+it's the county's own money.
+
+118
+00:06:15,757 --> 00:06:20,557
+Under GASB 84, a gift like
+this is never fiduciary.
+
+119
+00:06:20,557 --> 00:06:23,142
+Older books use a
+scholarship gift as their
+
+120
+00:06:23,142 --> 00:06:25,277
+example of a private-purpose trust.
+
+121
+00:06:25,277 --> 00:06:26,557
+Don't follow them.
+
+122
+00:06:26,557 --> 00:06:29,122
+It gets the same two answers you see here.
+
+123
+00:06:29,822 --> 00:06:31,416
+Here's the county again.
+
+124
+00:06:31,416 --> 00:06:33,976
+Try to name each fund before I do.
+
+125
+00:06:34,136 --> 00:06:35,496
+Whose money is it?
+
+126
+00:06:35,496 --> 00:06:38,296
+The school taxes: custodial.
+
+127
+00:06:38,296 --> 00:06:41,256
+The retirement plan: pension trust.
+
+128
+00:06:41,256 --> 00:06:43,016
+Do customers pay for it?
+
+129
+00:06:43,016 --> 00:06:45,816
+The water utility: enterprise.
+
+130
+00:06:45,816 --> 00:06:48,776
+The motor pool: internal service.
+
+131
+00:06:48,776 --> 00:06:50,536
+And what is it for?
+
+132
+00:06:50,536 --> 00:06:53,916
+The courthouse: capital
+projects while they build it,
+
+133
+00:06:53,916 --> 00:06:56,056
+and debt service for the bonds.
+
+134
+00:06:56,056 --> 00:06:59,336
+The gas tax for roads: special revenue.
+
+135
+00:06:59,336 --> 00:07:01,976
+The cemetery gift: permanent.
+
+136
+00:07:01,976 --> 00:07:04,466
+And the police: general.
+
+137
+00:07:05,166 --> 00:07:07,718
+Now you try one from the book.
+
+138
+00:07:07,718 --> 00:07:11,878
+Somebody gives Bear City
+$1,500,000 of investments,
+
+139
+00:07:11,878 --> 00:07:17,158
+and there's an agreement that
+says how the city can use them.
+
+140
+00:07:17,318 --> 00:07:19,718
+Which fund does the gift go in?
+
+141
+00:07:19,878 --> 00:07:22,349
+Stop the video here, and work it out.
+
+142
+00:07:31,049 --> 00:07:33,102
+Take the questions in order.
+
+143
+00:07:33,262 --> 00:07:34,702
+Whose money is it?
+
+144
+00:07:34,702 --> 00:07:38,542
+The city received a gift,
+so it's the city's own.
+
+145
+00:07:38,542 --> 00:07:41,502
+That rules out the
+private-purpose trust fund.
+
+146
+00:07:41,502 --> 00:07:43,422
+Do customers pay for it?
+
+147
+00:07:43,422 --> 00:07:44,302
+No.
+
+148
+00:07:44,302 --> 00:07:46,062
+So what is it for?
+
+149
+00:07:46,062 --> 00:07:48,142
+Books for the city's library.
+
+150
+00:07:48,142 --> 00:07:51,902
+And the city can't spend the
+principal, only the earnings.
+
+151
+00:07:51,902 --> 00:07:53,822
+That's a permanent fund.
+
+152
+00:07:53,822 --> 00:07:58,229
+A special revenue fund would be right
+if the city could spend the gift
+
+153
+00:07:58,229 --> 00:07:59,422
+itself on books.
+
+154
+00:07:59,422 --> 00:08:02,029
+And the general fund
+is only for money that
+
+155
+00:08:02,029 --> 00:08:04,302
+doesn't have to be in another fund.
+
+156
+00:08:04,302 --> 00:08:06,073
+This gift does.
+
+157
+00:08:06,774 --> 00:08:08,934
+That's how you find the right fund.
+
+158
+00:08:08,934 --> 00:08:11,684
+The full chapter is free on cpabear.com,
+
+159
+00:08:11,684 --> 00:08:16,380
+along with practice questions and a
+simulation with a whole county to
+
+160
+00:08:16,380 --> 00:08:17,734
+sort into funds.
+
+161
+00:08:17,734 --> 00:08:20,601
+In the next video, we'll
+leave governments behind,
+
+162
+00:08:20,601 --> 00:08:24,214
+and look at what public companies
+have to file with the SEC.
+
+163
+00:08:24,214 --> 00:08:25,307
+See you there.

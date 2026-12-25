@@ -1,0 +1,638 @@
+1
+00:00:00,600 --> 00:00:06,636
+On January 1, Bear City paid
+$200,000 for a new fire truck.
+
+2
+00:00:06,636 --> 00:00:08,756
+It should last ten years.
+
+3
+00:00:08,756 --> 00:00:11,996
+So what did that truck
+cost the city this year?
+
+4
+00:00:12,556 --> 00:00:16,396
+One set of its statements says $200,000.
+
+5
+00:00:16,396 --> 00:00:19,276
+Another set says $20,000.
+
+6
+00:00:19,276 --> 00:00:23,916
+It's the same city, the same
+year, and the same truck.
+
+7
+00:00:23,916 --> 00:00:26,156
+And both of them are right.
+
+8
+00:00:26,156 --> 00:00:30,331
+In this video, you'll learn why
+a government keeps two sets of
+
+9
+00:00:30,331 --> 00:00:34,638
+statements, how each one treats
+a truck, a loan, and a tax bill,
+
+10
+00:00:34,638 --> 00:00:37,358
+and which one goes with which fund.
+
+11
+00:00:38,058 --> 00:00:40,354
+Think about who reads these.
+
+12
+00:00:40,354 --> 00:00:43,794
+The city council has to
+plan next month's spending.
+
+13
+00:00:43,794 --> 00:00:46,914
+So it asks, What can we spend soon?
+
+14
+00:00:46,914 --> 00:00:51,954
+For that, you'd count the cash, and
+whatever will turn into cash in time,
+
+15
+00:00:51,954 --> 00:00:54,354
+and the bills that have
+to be paid with it.
+
+16
+00:00:54,354 --> 00:00:56,354
+You wouldn't count the fire truck.
+
+17
+00:00:56,354 --> 00:00:59,554
+You can't pay a police
+officer with a fire truck.
+
+18
+00:00:59,554 --> 00:01:05,074
+But a taxpayer might ask, What does
+this city own, and what does it owe?
+
+19
+00:01:05,074 --> 00:01:09,714
+For that, you'd count everything,
+trucks and bonds included.
+
+20
+00:01:09,714 --> 00:01:13,714
+And you'd want to know what this
+year's services really cost.
+
+21
+00:01:13,714 --> 00:01:15,474
+That's how a business thinks.
+
+22
+00:01:15,714 --> 00:01:19,080
+No single statement can
+answer both questions,
+
+23
+00:01:19,080 --> 00:01:21,628
+so the city prepares two sets.
+
+24
+00:01:22,328 --> 00:01:24,328
+Now put the official names on that.
+
+25
+00:01:24,328 --> 00:01:27,688
+The measurement focus is
+what you're measuring.
+
+26
+00:01:27,688 --> 00:01:30,464
+If it's the money that
+the city can spend soon,
+
+27
+00:01:30,464 --> 00:01:32,888
+that's current financial resources.
+
+28
+00:01:32,888 --> 00:01:36,488
+If it's everything, that's
+economic resources.
+
+29
+00:01:36,648 --> 00:01:39,928
+The basis of accounting is
+when you record things.
+
+30
+00:01:39,928 --> 00:01:42,728
+The near-term view uses modified accrual,
+
+31
+00:01:42,728 --> 00:01:46,408
+and the long-term view uses
+accrual, like a business.
+
+32
+00:01:46,408 --> 00:01:47,928
+They come in pairs.
+
+33
+00:01:47,928 --> 00:01:51,530
+Current financial resources
+goes with modified accrual,
+
+34
+00:01:51,530 --> 00:01:54,248
+and economic resources goes with accrual.
+
+35
+00:01:54,248 --> 00:01:57,339
+So on the exam, if an answer
+choice mixes them up,
+
+36
+00:01:57,339 --> 00:01:59,678
+you can cross it out right away.
+
+37
+00:02:00,378 --> 00:02:02,698
+So who uses which?
+
+38
+00:02:02,698 --> 00:02:05,787
+The governmental funds,
+like the General Fund,
+
+39
+00:02:05,787 --> 00:02:10,058
+or a fund for building a
+courthouse, use the near-term view.
+
+40
+00:02:10,218 --> 00:02:13,098
+Proprietary funds run like a business.
+
+41
+00:02:13,098 --> 00:02:16,298
+The water utility sends
+bills to its customers,
+
+42
+00:02:16,298 --> 00:02:18,858
+so it uses the long-term view.
+
+43
+00:02:18,858 --> 00:02:21,753
+Fiduciary funds hold
+money for somebody else,
+
+44
+00:02:21,753 --> 00:02:23,978
+like the employees' pensions.
+
+45
+00:02:23,978 --> 00:02:26,218
+They use the long-term view, too.
+
+46
+00:02:26,218 --> 00:02:28,420
+And so do the government-wide statements,
+
+47
+00:02:28,420 --> 00:02:31,178
+which put the city's own
+activities together.
+
+48
+00:02:31,338 --> 00:02:34,618
+So there's really only
+one thing to remember.
+
+49
+00:02:34,618 --> 00:02:37,417
+Governmental funds are the different ones.
+
+50
+00:02:38,117 --> 00:02:39,557
+Back to the truck.
+
+51
+00:02:39,717 --> 00:02:42,177
+The General Fund is a governmental fund,
+
+52
+00:02:42,177 --> 00:02:46,357
+and it just wants to know what
+happened to its spendable money.
+
+53
+00:02:46,517 --> 00:02:49,637
+$200,000 of it is gone.
+
+54
+00:02:49,877 --> 00:02:53,717
+So debit expenditures, and credit cash.
+
+55
+00:02:53,717 --> 00:02:56,437
+An expenditure isn't an expense.
+
+56
+00:02:56,437 --> 00:02:59,637
+It means that the fund
+used up spendable money.
+
+57
+00:02:59,797 --> 00:03:03,957
+The fund doesn't report a truck,
+so there's nothing to depreciate.
+
+58
+00:03:04,117 --> 00:03:09,637
+In the government-wide statements,
+the city still has $200,000 of value.
+
+59
+00:03:09,637 --> 00:03:12,597
+It just changed from cash to a truck.
+
+60
+00:03:12,597 --> 00:03:17,706
+So it's a capital asset, and each
+year, a tenth of it, $20,000,
+
+61
+00:03:17,706 --> 00:03:20,357
+goes to depreciation expense.
+
+62
+00:03:20,597 --> 00:03:22,997
+Now look at the years side by side.
+
+63
+00:03:22,997 --> 00:03:27,082
+The fund takes all of it in Year
+1, and after that, nothing,
+
+64
+00:03:27,082 --> 00:03:29,877
+even though the truck is still running.
+
+65
+00:03:29,877 --> 00:03:33,877
+The government-wide statements
+spread it over all ten years.
+
+66
+00:03:33,877 --> 00:03:38,019
+That's your $200,000, and your $20,000.
+
+67
+00:03:38,719 --> 00:03:41,880
+What if the city had
+borrowed some of that money?
+
+68
+00:03:41,880 --> 00:03:46,680
+Say that it's a long-term
+loan for $150,000.
+
+69
+00:03:46,680 --> 00:03:50,525
+When the cash comes in, the
+General Fund has more to spend,
+
+70
+00:03:50,525 --> 00:03:53,640
+so it reports an other financing source.
+
+71
+00:03:53,800 --> 00:03:58,520
+That isn't revenue, but it isn't
+a liability in the fund, either.
+
+72
+00:03:58,520 --> 00:04:00,680
+Nobody has to pay it back soon.
+
+73
+00:04:00,920 --> 00:04:05,640
+In the government-wide statements,
+it's a liability from the first day.
+
+74
+00:04:05,640 --> 00:04:07,960
+Then the interest builds up.
+
+75
+00:04:07,960 --> 00:04:11,120
+The fund generally records
+interest when it's due,
+
+76
+00:04:11,120 --> 00:04:14,920
+and the government-wide statements
+accrue it as time goes by.
+
+77
+00:04:14,920 --> 00:04:17,520
+And when the city pays
+back some principal,
+
+78
+00:04:17,520 --> 00:04:21,800
+that's an expenditure in the fund,
+because spendable money went out.
+
+79
+00:04:21,800 --> 00:04:25,396
+Government-wide, it only
+makes the liability smaller.
+
+80
+00:04:26,096 --> 00:04:27,936
+Now the revenue side.
+
+81
+00:04:28,096 --> 00:04:33,336
+Bear City sends out $1,000,000 of
+property tax bills for Year 1.
+
+82
+00:04:33,336 --> 00:04:38,096
+By December 31, it has collected $900,000.
+
+83
+00:04:38,096 --> 00:04:43,296
+Another $60,000 comes in within 60
+days after the end of the year,
+
+84
+00:04:43,296 --> 00:04:46,576
+and $30,000 comes in later than that.
+
+85
+00:04:46,576 --> 00:04:50,816
+The last $10,000 will never be collected.
+
+86
+00:04:51,056 --> 00:04:56,016
+Modified accrual says that revenue
+has to be measurable, and available.
+
+87
+00:04:56,176 --> 00:04:59,936
+Available means that it comes in soon
+enough to pay this year's bills.
+
+88
+00:04:59,936 --> 00:05:01,760
+And for property taxes,
+
+89
+00:05:01,760 --> 00:05:06,256
+soon enough is no more than
+60 days after the year ends.
+
+90
+00:05:06,256 --> 00:05:11,856
+So the General Fund counts the
+$900,000, and the $60,000.
+
+91
+00:05:11,856 --> 00:05:15,936
+The $30,000 is too late
+to be Year 1 revenue.
+
+92
+00:05:15,936 --> 00:05:18,921
+Until it's available,
+the fund reports it as
+
+93
+00:05:18,921 --> 00:05:21,136
+a deferred inflow of resources.
+
+94
+00:05:21,136 --> 00:05:24,816
+The government-wide statements
+don't have a 60-day test.
+
+95
+00:05:24,816 --> 00:05:28,496
+They count all of the taxes
+the city expects to collect.
+
+96
+00:05:28,496 --> 00:05:36,421
+So Year 1 revenue is $960,000 in the
+fund, and $990,000 government-wide.
+
+97
+00:05:37,121 --> 00:05:40,406
+There's one more place
+where the two views split,
+
+98
+00:05:40,406 --> 00:05:43,329
+and it's for bills that aren't due yet.
+
+99
+00:05:43,329 --> 00:05:47,434
+Suppose that Bear City
+loses a lawsuit in Year 1,
+
+100
+00:05:47,434 --> 00:05:52,729
+and agrees to pay $300,000, in
+three equal payments, one a year.
+
+101
+00:05:52,729 --> 00:05:55,129
+It makes the first one this December.
+
+102
+00:05:55,129 --> 00:05:59,136
+The General Fund reports an
+expenditure of $100,000,
+
+103
+00:05:59,136 --> 00:06:01,449
+because that's what came due.
+
+104
+00:06:01,449 --> 00:06:05,489
+It doesn't report the
+other $200,000 at all.
+
+105
+00:06:05,489 --> 00:06:11,084
+The government-wide statements report
+the whole $300,000 as an expense in
+
+106
+00:06:11,084 --> 00:06:15,849
+Year 1, and the $200,000
+that's left as a liability.
+
+107
+00:06:15,969 --> 00:06:18,293
+Unused vacation works the same way.
+
+108
+00:06:18,993 --> 00:06:21,227
+Here they are, side by side.
+
+109
+00:06:21,387 --> 00:06:27,147
+Governmental funds use current financial
+resources, and modified accrual.
+
+110
+00:06:27,147 --> 00:06:31,547
+Everything else uses economic
+resources, and accrual.
+
+111
+00:06:31,547 --> 00:06:36,347
+The truck is an expenditure in the
+fund, and an asset everywhere else.
+
+112
+00:06:36,347 --> 00:06:41,067
+A long-term loan is an other
+financing source, or a liability.
+
+113
+00:06:41,067 --> 00:06:44,467
+And property taxes have a
+60-day test in the fund,
+
+114
+00:06:44,467 --> 00:06:46,587
+and none in the other view.
+
+115
+00:06:46,587 --> 00:06:50,827
+If you get stuck, go back to the
+question that each one answers.
+
+116
+00:06:50,827 --> 00:06:52,747
+What can we spend soon?
+
+117
+00:06:52,747 --> 00:06:55,350
+Or, what do we own, and owe?
+
+118
+00:06:56,050 --> 00:06:58,044
+Now you try one from the book.
+
+119
+00:06:58,044 --> 00:07:03,164
+It's about a motor pool, so first
+decide what kind of fund that is.
+
+120
+00:07:03,164 --> 00:07:05,769
+Stop the video here, and work it out.
+
+121
+00:07:14,469 --> 00:07:18,632
+The motor pool charges the other
+departments for the cars they use,
+
+122
+00:07:18,632 --> 00:07:22,117
+so the county reports it in
+an internal service fund.
+
+123
+00:07:22,117 --> 00:07:24,277
+That's a proprietary fund.
+
+124
+00:07:24,277 --> 00:07:28,157
+It covers its costs with what
+it charges, like a business.
+
+125
+00:07:28,157 --> 00:07:31,797
+So it's economic resources, and accrual.
+
+126
+00:07:31,797 --> 00:07:36,637
+The motor pool reports its cars
+as assets, and depreciates them.
+
+127
+00:07:36,757 --> 00:07:38,677
+Now the wrong answers.
+
+128
+00:07:38,677 --> 00:07:42,877
+Current financial resources and
+modified accrual is the tempting one,
+
+129
+00:07:42,877 --> 00:07:46,837
+because the customers are the
+police and the parks department.
+
+130
+00:07:46,837 --> 00:07:49,237
+But selling to governmental departments
+
+131
+00:07:49,237 --> 00:07:51,477
+doesn't make it a governmental fund.
+
+132
+00:07:51,477 --> 00:07:53,266
+And the last two mix the pairs,
+
+133
+00:07:53,266 --> 00:07:57,188
+so you could cross them out before
+you even thought about cars.
+
+134
+00:07:57,888 --> 00:08:03,213
+So the fire truck cost
+$200,000 of spendable money,
+
+135
+00:08:03,213 --> 00:08:05,648
+and $20,000 of service.
+
+136
+00:08:05,648 --> 00:08:08,626
+The full chapter is free on cpabear.com,
+
+137
+00:08:08,626 --> 00:08:12,008
+along with practice
+questions and simulations.
+
+138
+00:08:12,008 --> 00:08:15,438
+In the next video, we'll start
+with a property tax bill,
+
+139
+00:08:15,438 --> 00:08:19,248
+and find out which of eleven
+kinds of funds the money goes in.
+
+140
+00:08:19,248 --> 00:08:20,305
+See you there.

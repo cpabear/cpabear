@@ -1,0 +1,834 @@
+1
+00:00:00,600 --> 00:00:04,829
+Harlow Brook Medical Billing
+has a firewall with ten rules.
+
+2
+00:00:04,829 --> 00:00:08,869
+The last one is for anything
+that the first nine don't cover.
+
+3
+00:00:08,869 --> 00:00:12,669
+Any source, any destination, any service.
+
+4
+00:00:12,669 --> 00:00:16,549
+And since August 2, what
+it says is, permit.
+
+5
+00:00:16,549 --> 00:00:20,269
+So if no other rule
+mentions you, come on in.
+
+6
+00:00:20,269 --> 00:00:25,709
+Now it's September 30, and you're the
+IT auditor who gets to read all ten.
+
+7
+00:00:25,709 --> 00:00:29,300
+Let's work the whole simulation,
+first one rule at a time,
+
+8
+00:00:29,300 --> 00:00:32,803
+and then the way the firewall
+reads them, in order.
+
+9
+00:00:33,503 --> 00:00:36,062
+Here it is, in our practice exam view.
+
+10
+00:00:36,062 --> 00:00:37,982
+The link is below the video.
+
+11
+00:00:38,142 --> 00:00:42,666
+There are three exhibits: the
+company's network security standard,
+
+12
+00:00:42,666 --> 00:00:46,862
+a list of what's on the network,
+and the firewall's rules.
+
+13
+00:00:46,862 --> 00:00:49,822
+Click one, and it opens beside the task.
+
+14
+00:00:49,822 --> 00:00:54,542
+In column B, you pick one finding
+for each rule, from a list.
+
+15
+00:00:54,542 --> 00:00:58,382
+It either complies, or
+it fails for one reason.
+
+16
+00:00:58,382 --> 00:01:00,710
+Then part 2 gives you two packets,
+
+17
+00:01:00,710 --> 00:01:03,582
+and asks what the firewall does with them.
+
+18
+00:01:03,582 --> 00:01:05,342
+One thing before you start.
+
+19
+00:01:05,342 --> 00:01:08,542
+The table of rules is
+wider than its window.
+
+20
+00:01:08,542 --> 00:01:10,537
+So move the window to the left,
+
+21
+00:01:10,537 --> 00:01:13,422
+and drag its corner until
+you see everything.
+
+22
+00:01:13,422 --> 00:01:17,062
+If you don't, you'll never see
+that there's a column for logging,
+
+23
+00:01:17,062 --> 00:01:20,182
+and a count of how often
+each rule was used.
+
+24
+00:01:20,182 --> 00:01:21,962
+And you'll need both.
+
+25
+00:01:22,662 --> 00:01:24,568
+What's each exhibit for?
+
+26
+00:01:24,728 --> 00:01:27,288
+The standard is what should be true.
+
+27
+00:01:27,288 --> 00:01:30,248
+The network objects tell
+you what the names mean.
+
+28
+00:01:30,248 --> 00:01:33,128
+And the rule base is what's true today.
+
+29
+00:01:33,128 --> 00:01:36,008
+You're comparing the
+last one with the first.
+
+30
+00:01:36,008 --> 00:01:39,265
+But a name like DB-01 won't tell you much,
+
+31
+00:01:39,265 --> 00:01:43,528
+so before you compare anything,
+put the names on a map.
+
+32
+00:01:43,528 --> 00:01:45,528
+Out here is the internet.
+
+33
+00:01:45,528 --> 00:01:48,567
+Next is the DMZ, a zone
+for the servers that
+
+34
+00:01:48,567 --> 00:01:50,968
+outsiders are supposed to reach.
+
+35
+00:01:50,968 --> 00:01:53,848
+There's a web server, and a file server.
+
+36
+00:01:53,848 --> 00:01:55,768
+Behind that is the server subnet,
+
+37
+00:01:55,768 --> 00:01:59,128
+with the claims database
+and an application server.
+
+38
+00:01:59,128 --> 00:02:01,848
+Outsiders have no business in there.
+
+39
+00:02:01,848 --> 00:02:05,745
+And over here are the people
+who run it all: the jump host,
+
+40
+00:02:05,745 --> 00:02:08,168
+and the IT staff's own computers.
+
+41
+00:02:08,168 --> 00:02:11,608
+Every rule is a line from
+one of these to another.
+
+42
+00:02:11,608 --> 00:02:14,968
+So most of the standard
+comes down to one question.
+
+43
+00:02:15,128 --> 00:02:16,880
+Should that line be there?
+
+44
+00:02:17,580 --> 00:02:19,397
+Try it yourself first.
+
+45
+00:02:19,397 --> 00:02:21,877
+Open the simulation from the link below.
+
+46
+00:02:21,877 --> 00:02:24,037
+Give it about 18 minutes,
+
+47
+00:02:24,037 --> 00:02:27,797
+and finish both parts before
+you look at the answers.
+
+48
+00:02:27,797 --> 00:02:30,989
+Stop the video here, and
+come back when you're done.
+
+49
+00:02:39,689 --> 00:02:40,829
+Welcome back.
+
+50
+00:02:40,989 --> 00:02:44,029
+Start with the rules that
+are where they should be.
+
+51
+00:02:44,029 --> 00:02:47,350
+Rule 1 lets the internet
+reach the web server,
+
+52
+00:02:47,350 --> 00:02:49,896
+on the port for secure web pages.
+
+53
+00:02:49,896 --> 00:02:54,749
+Requirement 3.4 names exactly
+that one, so it complies.
+
+54
+00:02:54,749 --> 00:02:59,602
+Rule 2 lets the internet reach
+the file server, on port 22.
+
+55
+00:02:59,602 --> 00:03:01,459
+That one might make you nervous,
+
+56
+00:03:01,459 --> 00:03:06,189
+because port 22 is also how
+administrators sign in to servers.
+
+57
+00:03:06,189 --> 00:03:07,949
+So go back to the standard.
+
+58
+00:03:07,949 --> 00:03:10,763
+3.4 names this, too, since that's how the
+
+59
+00:03:10,763 --> 00:03:13,389
+doctors' offices send in their claims.
+
+60
+00:03:13,389 --> 00:03:18,669
+And 3.5, the one on administrators,
+only covers the server subnet.
+
+61
+00:03:18,669 --> 00:03:20,429
+This server isn't in it.
+
+62
+00:03:20,429 --> 00:03:22,189
+Rule 2 complies.
+
+63
+00:03:22,189 --> 00:03:25,416
+Rule 4 goes from the jump
+host to the servers.
+
+64
+00:03:25,416 --> 00:03:28,473
+A jump host is one guarded
+door for administrators,
+
+65
+00:03:28,473 --> 00:03:31,629
+and to get through it, you
+need more than a password.
+
+66
+00:03:31,629 --> 00:03:35,963
+3.5 says to come in that
+way, so rule 4 complies.
+
+67
+00:03:36,663 --> 00:03:39,350
+Now compare that with rule 5.
+
+68
+00:03:39,350 --> 00:03:41,243
+It goes to the same servers,
+
+69
+00:03:41,243 --> 00:03:44,550
+but straight from the IT
+staff's own computers.
+
+70
+00:03:44,550 --> 00:03:46,150
+They're allowed to do the work.
+
+71
+00:03:46,150 --> 00:03:48,550
+They just aren't using the guarded door.
+
+72
+00:03:48,550 --> 00:03:53,623
+That's 3.5 again, and the finding is
+administrative access from a source
+
+73
+00:03:53,623 --> 00:03:55,510
+other than the jump host.
+
+74
+00:03:55,910 --> 00:03:57,590
+Then there's rule 6.
+
+75
+00:03:57,590 --> 00:03:59,670
+Look at where that line goes.
+
+76
+00:03:59,670 --> 00:04:04,630
+It runs from the internet, right through
+the DMZ, to the claims database.
+
+77
+00:04:04,630 --> 00:04:06,672
+The name says clearinghouse,
+
+78
+00:04:06,672 --> 00:04:09,990
+so somebody probably
+meant it for one partner.
+
+79
+00:04:09,990 --> 00:04:12,230
+But the rule doesn't say one partner.
+
+80
+00:04:12,230 --> 00:04:15,430
+It says internet, and that's everybody.
+
+81
+00:04:15,430 --> 00:04:20,070
+3.4 allows two servers, and
+this isn't either of them.
+
+82
+00:04:20,070 --> 00:04:24,070
+So it admits internet traffic
+that the standard doesn't allow.
+
+83
+00:04:24,070 --> 00:04:27,110
+And don't pick "uses Any" here.
+
+84
+00:04:27,110 --> 00:04:31,138
+Internet is an object with a
+name, and Any is something else.
+
+85
+00:04:31,838 --> 00:04:34,496
+The next three have a
+good line on the map,
+
+86
+00:04:34,496 --> 00:04:36,949
+so you need to read the whole row.
+
+87
+00:04:37,109 --> 00:04:40,549
+Rule 3 goes from the web
+server to the database.
+
+88
+00:04:40,549 --> 00:04:45,189
+It names both of them, and
+one port, just as 3.7 asks.
+
+89
+00:04:45,189 --> 00:04:46,181
+Is it fine?
+
+90
+00:04:47,281 --> 00:04:48,543
+Its log is off.
+
+91
+00:04:48,543 --> 00:04:52,830
+That rule was used 1.9
+million times in 90 days,
+
+92
+00:04:52,830 --> 00:04:56,703
+and the firewall kept no log of any of it.
+
+93
+00:04:56,703 --> 00:04:58,383
+That's 3.8.
+
+94
+00:04:58,623 --> 00:05:01,983
+Rule 7 comes from the
+jump host, which is good.
+
+95
+00:05:01,983 --> 00:05:07,052
+But port 23 is Telnet, and Telnet
+sends passwords in cleartext,
+
+96
+00:05:07,052 --> 00:05:09,903
+so anybody listening can read them.
+
+97
+00:05:09,903 --> 00:05:12,783
+3.6 doesn't allow it from anywhere.
+
+98
+00:05:13,263 --> 00:05:17,663
+Rule 8 lets a vendor's support
+server reach one application server.
+
+99
+00:05:17,663 --> 00:05:19,743
+On any service at all.
+
+100
+00:05:19,743 --> 00:05:23,423
+A vendor needs a few ports,
+and not every one there is.
+
+101
+00:05:23,423 --> 00:05:28,263
+The standard allows Any in one place
+only, and that's the last rule.
+
+102
+00:05:28,963 --> 00:05:33,516
+So of the first eight, three
+comply, and five don't.
+
+103
+00:05:33,516 --> 00:05:35,996
+The last two are about the order.
+
+104
+00:05:35,996 --> 00:05:41,035
+A firewall starts at the top, and it
+stops at the first rule that fits.
+
+105
+00:05:41,196 --> 00:05:44,396
+Rule 9 blocks the addresses
+on a threat list.
+
+106
+00:05:44,396 --> 00:05:45,516
+Good idea.
+
+107
+00:05:45,516 --> 00:05:49,436
+So send something from one of
+those addresses to the web server.
+
+108
+00:05:49,436 --> 00:05:50,636
+What happens?
+
+109
+00:05:50,636 --> 00:05:53,116
+The firewall starts with rule 1.
+
+110
+00:05:53,116 --> 00:05:55,676
+And rule 1 lets in the internet.
+
+111
+00:05:55,676 --> 00:05:59,756
+A bad address is still an
+internet address, so it fits,
+
+112
+00:05:59,756 --> 00:06:01,276
+and it's permitted.
+
+113
+00:06:01,276 --> 00:06:03,836
+Nobody ever asks rule 9.
+
+114
+00:06:03,836 --> 00:06:06,796
+And there's your evidence,
+in the last column.
+
+115
+00:06:06,796 --> 00:06:09,915
+In 90 days, how many times was it used?
+
+116
+00:06:10,076 --> 00:06:11,236
+Zero.
+
+117
+00:06:11,236 --> 00:06:14,556
+So the finding is that
+it never takes effect.
+
+118
+00:06:14,556 --> 00:06:17,516
+Somebody has to move it above rule 1.
+
+119
+00:06:17,516 --> 00:06:21,087
+And you've just answered the
+first packet in part 2, as well.
+
+120
+00:06:21,787 --> 00:06:23,124
+Now rule 10.
+
+121
+00:06:23,124 --> 00:06:28,900
+It says Any, Any, and Any, and
+in the last rule, that's right.
+
+122
+00:06:28,900 --> 00:06:32,084
+It's there to catch whatever
+the other nine missed.
+
+123
+00:06:32,084 --> 00:06:34,324
+But look at what it does with them.
+
+124
+00:06:34,324 --> 00:06:36,444
+The standard says, deny.
+
+125
+00:06:36,444 --> 00:06:39,787
+That way, if you forget
+something, it's blocked.
+
+126
+00:06:39,787 --> 00:06:42,137
+Here, it says permit.
+
+127
+00:06:42,137 --> 00:06:44,964
+So if you forget something, it gets in.
+
+128
+00:06:44,964 --> 00:06:50,136
+An engineer changed it on August 2,
+to track down a connection problem,
+
+129
+00:06:50,136 --> 00:06:52,484
+and never changed it back.
+
+130
+00:06:52,484 --> 00:06:56,244
+By September 30, that's 59 days.
+
+131
+00:06:56,244 --> 00:07:01,248
+So the finding is that the rules end
+without denying all other traffic.
+
+132
+00:07:01,948 --> 00:07:04,188
+So those two fail, as well.
+
+133
+00:07:04,348 --> 00:07:06,428
+That leaves the second packet.
+
+134
+00:07:06,428 --> 00:07:09,228
+It comes from an ordinary
+internet address,
+
+135
+00:07:09,228 --> 00:07:12,748
+and it wants remote desktop
+on the application server.
+
+136
+00:07:12,908 --> 00:07:15,468
+You'd hope that nothing lets it through.
+
+137
+00:07:15,708 --> 00:07:20,028
+Go down the list, and compare the
+source and the destination each time.
+
+138
+00:07:20,188 --> 00:07:22,428
+Rule 1 goes to the web server.
+
+139
+00:07:22,428 --> 00:07:23,708
+That's not it.
+
+140
+00:07:23,708 --> 00:07:26,108
+Rule 2, the file server.
+
+141
+00:07:26,108 --> 00:07:26,908
+No.
+
+142
+00:07:27,068 --> 00:07:31,948
+Rules 3, 4, and 5 all start
+on the company's own side.
+
+143
+00:07:31,948 --> 00:07:36,428
+Rule 6 does start on the internet,
+but it goes to the database.
+
+144
+00:07:36,428 --> 00:07:38,908
+Rule 7 is the jump host again.
+
+145
+00:07:38,908 --> 00:07:42,748
+Rule 8 has the right server,
+but only for the vendor.
+
+146
+00:07:42,748 --> 00:07:46,828
+Rule 9 is the threat list,
+and this address isn't on it.
+
+147
+00:07:46,828 --> 00:07:50,188
+And then there's rule
+10, which takes anybody.
+
+148
+00:07:50,348 --> 00:07:53,708
+So the answer is, permitted by rule 10.
+
+149
+00:07:53,708 --> 00:07:58,161
+Remote desktop on an internal server
+is open to the whole internet,
+
+150
+00:07:58,161 --> 00:08:00,588
+and no rule's name tells you that.
+
+151
+00:08:00,588 --> 00:08:03,562
+You only see it when
+you walk down the list.
+
+152
+00:08:04,262 --> 00:08:06,182
+That's every cell.
+
+153
+00:08:06,182 --> 00:08:10,422
+But in a real review, you'd
+also say what matters most.
+
+154
+00:08:10,422 --> 00:08:14,342
+Two of the seven open the
+inside to the whole internet.
+
+155
+00:08:14,342 --> 00:08:18,742
+Take rule 6 out, and set
+rule 10 back to deny, today.
+
+156
+00:08:18,902 --> 00:08:21,462
+Four of them make a control weaker.
+
+157
+00:08:21,462 --> 00:08:23,702
+Turn on the log for rule 3.
+
+158
+00:08:23,702 --> 00:08:26,422
+Send the IT staff through the jump host.
+
+159
+00:08:26,422 --> 00:08:28,782
+Replace Telnet with something encrypted,
+
+160
+00:08:28,782 --> 00:08:31,462
+and give the vendor only
+the ports it needs.
+
+161
+00:08:31,622 --> 00:08:33,702
+And one does nothing.
+
+162
+00:08:33,862 --> 00:08:35,942
+Move rule 9 to the top.
+
+163
+00:08:35,942 --> 00:08:37,662
+Then go one step further,
+
+164
+00:08:37,662 --> 00:08:41,622
+because a bad rule is usually
+a sign of something else.
+
+165
+00:08:41,622 --> 00:08:43,462
+Rule 10 had a ticket.
+
+166
+00:08:43,462 --> 00:08:45,702
+So who approved that change?
+
+167
+00:08:45,702 --> 00:08:49,862
+Was it supposed to be temporary, and
+who was going to change it back?
+
+168
+00:08:49,862 --> 00:08:53,062
+And in 59 days, did anybody check?
+
+169
+00:08:53,222 --> 00:08:56,001
+A firewall rule is a
+change like any other,
+
+170
+00:08:56,001 --> 00:08:58,359
+and it needs the same controls.
+
+171
+00:08:59,059 --> 00:09:01,136
+Here's what to take to the next one.
+
+172
+00:09:01,296 --> 00:09:05,536
+Put the names on a map, and ask
+whether each line should be there.
+
+173
+00:09:05,696 --> 00:09:08,976
+Read the whole row, all
+the way to the log.
+
+174
+00:09:08,976 --> 00:09:12,656
+Before you call something
+wrong, find the requirement,
+
+175
+00:09:12,656 --> 00:09:16,256
+because port 22 looked
+bad, and it was fine.
+
+176
+00:09:16,256 --> 00:09:19,616
+Read the rules in order,
+the way the firewall does,
+
+177
+00:09:19,616 --> 00:09:22,176
+or you'll miss the one that never runs.
+
+178
+00:09:22,176 --> 00:09:24,576
+And when there's a count, use it.
+
+179
+00:09:24,576 --> 00:09:27,507
+It's evidence that nobody
+had to write for you.
+
+180
+00:09:28,207 --> 00:09:31,848
+That's one whole simulation,
+and at Harlow Brook,
+
+181
+00:09:31,848 --> 00:09:34,767
+somebody does this review twice a year.
+
+182
+00:09:34,767 --> 00:09:39,093
+It's free on cpabear.com,
+along with others on security,
+
+183
+00:09:39,093 --> 00:09:40,727
+and the full chapter.
+
+184
+00:09:40,727 --> 00:09:43,701
+In the next video, we'll
+look at a real breach,
+
+185
+00:09:43,701 --> 00:09:47,807
+where one patch was missed, and
+the layers behind it didn't work.
+
+186
+00:09:47,807 --> 00:09:48,786
+See you there.

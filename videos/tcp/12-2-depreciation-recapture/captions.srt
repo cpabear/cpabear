@@ -1,0 +1,579 @@
+1
+00:00:00,600 --> 00:00:04,172
+Malik has a bakery, and he's
+selling one of the ovens.
+
+2
+00:00:04,172 --> 00:00:07,332
+He bought it for $100,000.
+
+3
+00:00:07,332 --> 00:00:11,692
+Over the years, he's deducted
+$60,000 of depreciation,
+
+4
+00:00:11,692 --> 00:00:15,212
+so his basis is down to $40,000.
+
+5
+00:00:15,212 --> 00:00:16,972
+Now he has a buyer.
+
+6
+00:00:16,972 --> 00:00:20,453
+If he sells it for $70,000, he has a gain,
+
+7
+00:00:20,453 --> 00:00:23,932
+and every dollar of it is ordinary income.
+
+8
+00:00:23,932 --> 00:00:26,706
+But if he sells it for $120,000,
+
+9
+00:00:26,706 --> 00:00:30,652
+part of the gain can be
+taxed at a lower rate.
+
+10
+00:00:30,652 --> 00:00:35,852
+It's the same oven, so how does the
+price change the kind of gain he has?
+
+11
+00:00:35,852 --> 00:00:40,423
+In this video, we'll draw one line,
+from his basis up to the price,
+
+12
+00:00:40,423 --> 00:00:42,412
+and mark what he paid for it.
+
+13
+00:00:42,412 --> 00:00:46,521
+Once you can see where the price lands
+on that line, you know the answer.
+
+14
+00:00:47,221 --> 00:00:48,486
+Here's the line.
+
+15
+00:00:48,486 --> 00:00:51,926
+It's just prices, with the
+low ones at the bottom.
+
+16
+00:00:52,086 --> 00:00:56,766
+Malik started here, at the
+$100,000 that he paid.
+
+17
+00:00:56,766 --> 00:00:59,870
+Then every year he took some depreciation,
+
+18
+00:00:59,870 --> 00:01:05,966
+and every dollar of it moved him
+down, until his basis got to $40,000.
+
+19
+00:01:05,966 --> 00:01:09,006
+Now think about what those
+deductions did for him.
+
+20
+00:01:09,006 --> 00:01:11,526
+They lowered his ordinary income.
+
+21
+00:01:11,526 --> 00:01:13,138
+The tax law gave him that,
+
+22
+00:01:13,138 --> 00:01:16,166
+because the oven was
+supposed to be wearing out.
+
+23
+00:01:16,166 --> 00:01:19,708
+So if it turns out that the
+oven didn't lose that much,
+
+24
+00:01:19,708 --> 00:01:21,726
+the law wants some of it back.
+
+25
+00:01:21,726 --> 00:01:24,086
+That's all recapture is.
+
+26
+00:01:24,086 --> 00:01:26,766
+Anything above the cost is different.
+
+27
+00:01:26,766 --> 00:01:28,726
+He never deducted that part.
+
+28
+00:01:28,726 --> 00:01:31,393
+The oven really did go up in value.
+
+29
+00:01:32,093 --> 00:01:33,519
+Now let's sell it.
+
+30
+00:01:33,519 --> 00:01:37,079
+The first price is $70,000.
+
+31
+00:01:37,079 --> 00:01:41,839
+That's $30,000 above his
+basis, so that's his gain.
+
+32
+00:01:41,839 --> 00:01:43,839
+And where is it on the line?
+
+33
+00:01:43,839 --> 00:01:46,079
+All of it is below the cost.
+
+34
+00:01:46,079 --> 00:01:48,799
+It's just money that
+he'd already deducted.
+
+35
+00:01:48,799 --> 00:01:53,199
+So the whole $30,000 is ordinary income.
+
+36
+00:01:53,199 --> 00:01:57,359
+Now try the second price, $120,000.
+
+37
+00:01:57,359 --> 00:02:00,399
+The gain is $80,000 this time.
+
+38
+00:02:00,399 --> 00:02:04,447
+The part that gets him back
+up to his cost is $60,000,
+
+39
+00:02:04,447 --> 00:02:06,079
+and that's ordinary.
+
+40
+00:02:06,079 --> 00:02:11,999
+The other $20,000 is above the
+cost, so that's Section 1231 gain.
+
+41
+00:02:11,999 --> 00:02:14,726
+It goes into the netting
+from the last video,
+
+42
+00:02:14,726 --> 00:02:17,119
+and it can end up with long-term rates.
+
+43
+00:02:17,119 --> 00:02:19,439
+You don't have to draw this every time.
+
+44
+00:02:19,439 --> 00:02:22,079
+Just put two numbers side by side.
+
+45
+00:02:22,079 --> 00:02:26,319
+One is the gain, and the other is
+all the depreciation that he took.
+
+46
+00:02:26,319 --> 00:02:29,199
+The smaller one is the ordinary income.
+
+47
+00:02:29,199 --> 00:02:32,239
+At $70,000, the gain is smaller.
+
+48
+00:02:32,239 --> 00:02:35,999
+At $120,000, the depreciation is.
+
+49
+00:02:35,999 --> 00:02:39,977
+And if he sold it for less than
+$40,000, he'd have a loss,
+
+50
+00:02:39,977 --> 00:02:41,996
+and no recapture at all.
+
+51
+00:02:42,696 --> 00:02:46,136
+This rule is called Section 1245.
+
+52
+00:02:46,136 --> 00:02:50,598
+It covers the things that a business
+uses up: machines, vehicles,
+
+53
+00:02:50,598 --> 00:02:53,437
+furniture, computers, and even a customer
+
+54
+00:02:53,437 --> 00:02:55,776
+list that it bought from somebody.
+
+55
+00:02:55,776 --> 00:02:59,216
+And it doesn't matter how the
+depreciation was figured.
+
+56
+00:02:59,216 --> 00:03:00,656
+All of it counts.
+
+57
+00:03:00,656 --> 00:03:05,176
+That includes bonus
+depreciation, and Section 179.
+
+58
+00:03:05,176 --> 00:03:09,736
+So say that Malik bought
+the same oven for $100,000,
+
+59
+00:03:09,736 --> 00:03:12,776
+and deducted the whole
+thing in the first year.
+
+60
+00:03:12,776 --> 00:03:14,936
+His basis is zero.
+
+61
+00:03:14,936 --> 00:03:21,736
+When he sells it for $70,000, the
+entire $70,000 is ordinary income.
+
+62
+00:03:21,736 --> 00:03:24,576
+A fast deduction is still worth having.
+
+63
+00:03:24,576 --> 00:03:28,025
+But when you see one in a
+question, look for the sale.
+
+64
+00:03:28,725 --> 00:03:31,805
+Now let's sell the building
+that the bakery was in.
+
+65
+00:03:31,805 --> 00:03:35,525
+We'll leave out the land,
+because land isn't depreciated.
+
+66
+00:03:35,525 --> 00:03:38,685
+The building cost $400,000.
+
+67
+00:03:38,685 --> 00:03:43,791
+Malik took $100,000 of
+depreciation, straight-line,
+
+68
+00:03:43,791 --> 00:03:46,325
+so his basis is $300,000.
+
+69
+00:03:46,325 --> 00:03:50,005
+And he sells it for $450,000.
+
+70
+00:03:50,005 --> 00:03:53,525
+That's a gain of $150,000.
+
+71
+00:03:53,525 --> 00:03:58,365
+If this were an oven, the first
+$100,000 would be ordinary.
+
+72
+00:03:58,365 --> 00:04:03,125
+But a building goes by Section
+1250, and that one's easier on him.
+
+73
+00:04:03,125 --> 00:04:05,855
+It only takes back the
+part of the depreciation
+
+74
+00:04:05,855 --> 00:04:07,965
+that was faster than straight-line.
+
+75
+00:04:07,965 --> 00:04:13,085
+Any building that went into service
+after 1986 has to use straight-line.
+
+76
+00:04:13,085 --> 00:04:16,245
+So the ordinary income is usually zero.
+
+77
+00:04:16,245 --> 00:04:18,405
+He doesn't get off completely, though.
+
+78
+00:04:18,405 --> 00:04:24,885
+The $100,000 that came from depreciation
+is taxed at a rate of up to 25%.
+
+79
+00:04:24,885 --> 00:04:30,085
+It has a terrible name:
+unrecaptured Section 1250 gain.
+
+80
+00:04:30,085 --> 00:04:35,365
+Only the $50,000 above his cost
+gets the usual long-term rates.
+
+81
+00:04:35,365 --> 00:04:36,458
+One warning.
+
+82
+00:04:36,458 --> 00:04:40,326
+If he'd fixed up the inside and
+taken bonus depreciation on that,
+
+83
+00:04:40,326 --> 00:04:44,711
+it's faster than straight-line, so
+the extra part would be ordinary.
+
+84
+00:04:45,411 --> 00:04:49,068
+Let's keep the same building,
+and change who owns it.
+
+85
+00:04:49,068 --> 00:04:52,188
+Say that it belongs to a C corporation.
+
+86
+00:04:52,188 --> 00:04:56,317
+A corporation doesn't get lower
+rates on long-term gains,
+
+87
+00:04:56,317 --> 00:04:59,788
+so a 25% rate doesn't mean anything to it.
+
+88
+00:04:59,788 --> 00:05:03,988
+It has its own rule,
+and that's Section 291.
+
+89
+00:05:03,988 --> 00:05:08,788
+It goes back to the depreciation
+part, and it takes 20% of that.
+
+90
+00:05:08,788 --> 00:05:15,468
+20% of $100,000 is $20,000,
+and that's ordinary income.
+
+91
+00:05:15,468 --> 00:05:22,268
+Everything else is Section 1231
+gain, and that's $130,000.
+
+92
+00:05:22,268 --> 00:05:26,588
+The usual mistake is to
+take 20% of the whole gain.
+
+93
+00:05:26,588 --> 00:05:27,548
+Don't.
+
+94
+00:05:27,548 --> 00:05:31,708
+Take it from the depreciation, or
+from the gain if that's smaller.
+
+95
+00:05:31,708 --> 00:05:34,108
+It's the same two numbers as before.
+
+96
+00:05:34,808 --> 00:05:37,368
+So here's how to do any of these.
+
+97
+00:05:37,528 --> 00:05:41,368
+Find the original cost, and
+split the gain right there.
+
+98
+00:05:41,368 --> 00:05:45,288
+For equipment, everything
+up to the cost is ordinary.
+
+99
+00:05:45,288 --> 00:05:50,888
+For a building that a person owns,
+that part is taxed at 25% or less.
+
+100
+00:05:50,888 --> 00:05:55,768
+For a building that a C corporation
+owns, 20% of it is ordinary.
+
+101
+00:05:55,768 --> 00:06:00,808
+And whatever's above the cost is
+Section 1231 gain, every time.
+
+102
+00:06:00,808 --> 00:06:03,673
+If the price never gets
+back up to the cost,
+
+103
+00:06:03,673 --> 00:06:07,130
+the gain is the smaller
+number, so use the gain.
+
+104
+00:06:07,830 --> 00:06:09,670
+Now one from the chapter.
+
+105
+00:06:09,910 --> 00:06:14,932
+Before you work out anything, look
+for three things: what's being sold,
+
+106
+00:06:14,932 --> 00:06:18,470
+who's selling it, and
+how it was depreciated.
+
+107
+00:06:18,710 --> 00:06:20,831
+And read the last line slowly,
+
+108
+00:06:20,831 --> 00:06:24,230
+because it doesn't ask
+for the ordinary part.
+
+109
+00:06:24,230 --> 00:06:26,675
+Stop the video here, and work it out.
+
+110
+00:06:35,375 --> 00:06:40,672
+It's a building, the seller is a C
+corporation, and it's straight-line.
+
+111
+00:06:40,672 --> 00:06:43,472
+So this is Section 291.
+
+112
+00:06:43,472 --> 00:06:50,672
+The basis is $600,000 less
+$200,000, which is $400,000.
+
+113
+00:06:50,672 --> 00:06:54,192
+So the gain is $300,000.
+
+114
+00:06:54,192 --> 00:06:56,672
+Now put your two numbers side by side.
+
+115
+00:06:56,672 --> 00:07:03,472
+The gain is 300, and the depreciation
+is 200, so you use the depreciation.
+
+116
+00:07:03,472 --> 00:07:09,872
+20% of $200,000 is $40,000,
+and that's the ordinary part.
+
+117
+00:07:09,872 --> 00:07:16,112
+The rest is Section 1231
+gain, and that's $260,000.
+
+118
+00:07:16,112 --> 00:07:18,032
+Now the wrong answers.
+
+119
+00:07:18,032 --> 00:07:21,404
+$100,000 takes back all
+of the depreciation,
+
+120
+00:07:21,404 --> 00:07:24,112
+and that's the rule for equipment.
+
+121
+00:07:24,112 --> 00:07:28,912
+$240,000 takes 20% of the whole gain.
+
+122
+00:07:28,912 --> 00:07:34,601
+And $300,000 is right for a person,
+but Grizzly is a corporation.
+
+123
+00:07:35,301 --> 00:07:40,741
+So the next time you see a price, ask
+if it's above the cost or below it.
+
+124
+00:07:40,741 --> 00:07:46,021
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+125
+00:07:46,021 --> 00:07:49,723
+In the next video, somebody else
+has already filled in the form,
+
+126
+00:07:49,723 --> 00:07:52,981
+and the software has a couple
+of complaints about it.
+
+127
+00:07:52,981 --> 00:07:58,261
+We'll work through a full simulation,
+and review a draft Form 4797.
+
+128
+00:07:58,261 --> 00:07:59,293
+See you there.

@@ -1,0 +1,586 @@
+1
+00:00:00,600 --> 00:00:04,520
+Grizzly Inc. owns 80%
+of Cub Entertainment.
+
+2
+00:00:04,520 --> 00:00:09,480
+This year, Grizzly sells some
+goods to Cub for $100,000.
+
+3
+00:00:09,480 --> 00:00:12,600
+They cost Grizzly $60,000.
+
+4
+00:00:12,600 --> 00:00:16,360
+So Grizzly books a $40,000 profit.
+
+5
+00:00:16,360 --> 00:00:18,280
+And it did nothing wrong.
+
+6
+00:00:18,280 --> 00:00:21,160
+That entry belongs in its own books.
+
+7
+00:00:21,160 --> 00:00:24,038
+But now draw a circle
+around the two of them,
+
+8
+00:00:24,038 --> 00:00:26,440
+and look at them as one company.
+
+9
+00:00:26,600 --> 00:00:31,160
+All that happened is that some goods
+moved from one shelf to another.
+
+10
+00:00:31,160 --> 00:00:33,720
+So how much has the group earned?
+
+11
+00:00:33,960 --> 00:00:34,920
+Nothing.
+
+12
+00:00:34,920 --> 00:00:38,120
+Not until somebody outside
+the circle buys them.
+
+13
+00:00:38,360 --> 00:00:41,734
+In this video, you'll learn
+how to take that sale out,
+
+14
+00:00:41,734 --> 00:00:45,938
+how much of the profit has to
+wait, and who pays for the wait.
+
+15
+00:00:46,638 --> 00:00:49,988
+By the end of the year,
+some of the goods are gone.
+
+16
+00:00:49,988 --> 00:00:56,708
+Cub has sold 75% of them to
+its customers, for $120,000.
+
+17
+00:00:56,708 --> 00:01:00,228
+The other 25% are still
+in Cub's warehouse.
+
+18
+00:01:00,468 --> 00:01:04,788
+Before you make any entries, work
+out what the group really did.
+
+19
+00:01:04,788 --> 00:01:07,668
+It's a good way to check
+yourself at the end.
+
+20
+00:01:07,668 --> 00:01:12,388
+It sold goods to outsiders for $120,000.
+
+21
+00:01:12,388 --> 00:01:19,908
+Those goods cost the group 75%
+of $60,000, and that's $45,000.
+
+22
+00:01:19,908 --> 00:01:21,588
+Not what Cub paid.
+
+23
+00:01:21,588 --> 00:01:25,588
+What Grizzly paid, when the goods
+first came into the circle.
+
+24
+00:01:25,588 --> 00:01:29,268
+So the group earned $75,000.
+
+25
+00:01:29,268 --> 00:01:31,420
+That's the number we have to land on.
+
+26
+00:01:32,120 --> 00:01:34,676
+Here's what the two companies recorded.
+
+27
+00:01:34,676 --> 00:01:40,596
+Grizzly has sales of $100,000,
+and a cost of $60,000.
+
+28
+00:01:40,596 --> 00:01:44,396
+Cub has sales of $120,000.
+
+29
+00:01:44,396 --> 00:01:50,516
+Its cost is 75% of what it
+paid Grizzly, so $75,000.
+
+30
+00:01:50,516 --> 00:01:55,036
+Add them together, and you'd
+get $85,000 of profit.
+
+31
+00:01:55,036 --> 00:01:57,716
+That's $10,000 too much.
+
+32
+00:01:58,196 --> 00:02:01,236
+Step 1: take out the sale between them.
+
+33
+00:02:01,236 --> 00:02:02,516
+All of it.
+
+34
+00:02:02,516 --> 00:02:07,636
+Sales go down by $100,000, and
+so does cost of goods sold.
+
+35
+00:02:07,636 --> 00:02:09,716
+Profit doesn't change yet.
+
+36
+00:02:09,716 --> 00:02:14,436
+Step 2: take out the profit on the
+goods that are still in the circle.
+
+37
+00:02:14,436 --> 00:02:18,596
+That's $10,000, and I'll show you
+where it comes from in a second.
+
+38
+00:02:18,596 --> 00:02:23,316
+It goes into cost of goods
+sold, so the profit goes down.
+
+39
+00:02:23,316 --> 00:02:25,156
+Now add across.
+
+40
+00:02:25,156 --> 00:02:33,049
+Sales of $120,000, a cost of
+$45,000, and a profit of $75,000.
+
+41
+00:02:33,049 --> 00:02:34,081
+That's what we said.
+
+42
+00:02:34,781 --> 00:02:37,901
+So where did the $10,000 come from?
+
+43
+00:02:38,061 --> 00:02:39,421
+Look at the shelf.
+
+44
+00:02:39,421 --> 00:02:42,309
+Cub has 25% of the goods left,
+
+45
+00:02:42,309 --> 00:02:46,781
+and it carries them at
+what it paid: $25,000.
+
+46
+00:02:46,781 --> 00:02:50,221
+But they cost the group only $15,000.
+
+47
+00:02:50,221 --> 00:02:53,025
+The other $10,000 is Grizzly's profit,
+
+48
+00:02:53,025 --> 00:02:56,381
+and it's sitting inside Cub's inventory.
+
+49
+00:02:56,381 --> 00:03:00,620
+The short way is to take the
+whole $40,000 of profit,
+
+50
+00:03:00,620 --> 00:03:02,861
+times the 25% that's left.
+
+51
+00:03:02,861 --> 00:03:07,581
+And all $10,000 has to
+wait, never just 80% of it.
+
+52
+00:03:07,581 --> 00:03:10,861
+The ownership percentage has
+nothing to do with this.
+
+53
+00:03:10,861 --> 00:03:12,621
+Here are the two entries.
+
+54
+00:03:12,621 --> 00:03:18,541
+Debit sales, and credit cost of
+goods sold, for the full $100,000.
+
+55
+00:03:18,541 --> 00:03:24,461
+Then debit cost of goods sold, and
+credit inventory, for the $10,000.
+
+56
+00:03:24,461 --> 00:03:27,421
+That second entry fixes both statements.
+
+57
+00:03:27,421 --> 00:03:30,386
+It lowers the profit, and it takes the
+
+58
+00:03:30,386 --> 00:03:33,903
+inventory down to $15,000, its real cost.
+
+59
+00:03:34,603 --> 00:03:37,323
+That $10,000 isn't gone.
+
+60
+00:03:37,323 --> 00:03:39,083
+It only has to wait.
+
+61
+00:03:39,083 --> 00:03:42,720
+In Year 2, Cub sells those
+goods to its customers,
+
+62
+00:03:42,720 --> 00:03:45,403
+and now the group has earned it.
+
+63
+00:03:45,563 --> 00:03:48,043
+So the adjustment turns around.
+
+64
+00:03:48,043 --> 00:03:51,466
+In Year 1, the profit in ending inventory
+
+65
+00:03:51,466 --> 00:03:54,763
+raised cost of goods sold by $10,000.
+
+66
+00:03:54,763 --> 00:03:59,346
+In Year 2, those same goods
+are the beginning inventory,
+
+67
+00:03:59,346 --> 00:04:02,923
+so the $10,000 lowers cost of goods sold.
+
+68
+00:04:02,923 --> 00:04:08,282
+And if there's new profit on the shelf
+at the end of Year 2, say $14,000,
+
+69
+00:04:08,282 --> 00:04:10,043
+that raises it again.
+
+70
+00:04:10,043 --> 00:04:12,923
+The net change is $4,000.
+
+71
+00:04:13,083 --> 00:04:14,763
+Here's how to remember it.
+
+72
+00:04:14,763 --> 00:04:17,963
+Profit in ending inventory: add.
+
+73
+00:04:17,963 --> 00:04:21,445
+Profit in beginning inventory: subtract.
+
+74
+00:04:22,145 --> 00:04:25,345
+Now, who gives up the $10,000?
+
+75
+00:04:25,345 --> 00:04:27,025
+Ask who recorded it.
+
+76
+00:04:27,185 --> 00:04:30,385
+Here, the parent sold to the subsidiary.
+
+77
+00:04:30,385 --> 00:04:32,865
+That's called a downstream sale.
+
+78
+00:04:32,865 --> 00:04:35,204
+The profit was in Grizzly's books,
+
+79
+00:04:35,204 --> 00:04:38,545
+so all $10,000 comes
+out of Grizzly's share.
+
+80
+00:04:38,785 --> 00:04:42,225
+Turn it around, and say
+that Cub sold to Grizzly.
+
+81
+00:04:42,225 --> 00:04:43,665
+That's upstream.
+
+82
+00:04:43,825 --> 00:04:48,465
+Now the profit was in Cub's income,
+and Cub has two sets of owners.
+
+83
+00:04:48,625 --> 00:04:52,265
+Grizzly gives up 80%, or $8,000,
+
+84
+00:04:52,265 --> 00:04:57,145
+and the noncontrolling interest
+gives up 20%, or $2,000.
+
+85
+00:04:57,145 --> 00:05:00,425
+The group's net income is
+the same in both cases.
+
+86
+00:05:00,425 --> 00:05:03,203
+The direction only
+decides how you split it.
+
+87
+00:05:03,903 --> 00:05:04,920
+One more trap.
+
+88
+00:05:04,920 --> 00:05:08,760
+Sometimes, a question
+doesn't give you the cost.
+
+89
+00:05:08,760 --> 00:05:10,760
+It gives you a percentage.
+
+90
+00:05:11,000 --> 00:05:16,120
+Cub still holds $60,000 of goods,
+at the price it paid Grizzly.
+
+91
+00:05:16,120 --> 00:05:17,960
+How much of that is profit?
+
+92
+00:05:18,280 --> 00:05:22,200
+Say that Grizzly adds a
+markup of 20% on cost.
+
+93
+00:05:22,200 --> 00:05:27,120
+Then a cost of $50,000
+gets $10,000 on top.
+
+94
+00:05:27,120 --> 00:05:32,600
+So the profit is 20 out of every
+120 dollars that Cub paid.
+
+95
+00:05:32,600 --> 00:05:36,840
+But if Grizzly earns a gross
+margin of 20% on its sales,
+
+96
+00:05:36,840 --> 00:05:44,040
+the cost is $48,000, and the
+profit is $12,000, a straight 20%.
+
+97
+00:05:44,040 --> 00:05:47,280
+Same percentage, and
+two different answers.
+
+98
+00:05:47,280 --> 00:05:49,788
+So read what it's a percentage of.
+
+99
+00:05:50,488 --> 00:05:52,244
+Here it is on one screen.
+
+100
+00:05:52,244 --> 00:05:56,084
+The sale inside the group
+comes out, all of it.
+
+101
+00:05:56,084 --> 00:06:00,724
+Profit that's still in ending
+inventory adds to cost of goods sold.
+
+102
+00:06:00,724 --> 00:06:05,364
+Profit in beginning inventory lowers
+it, because now it's been earned.
+
+103
+00:06:05,524 --> 00:06:09,524
+When the parent sold, the parent
+gives up all of the profit.
+
+104
+00:06:09,524 --> 00:06:13,166
+When the subsidiary sold,
+the other owners share it.
+
+105
+00:06:13,866 --> 00:06:15,915
+Now you try one from the book.
+
+106
+00:06:16,155 --> 00:06:19,486
+Polar Co. sells goods to
+its parent, Bear Co.,
+
+107
+00:06:19,486 --> 00:06:22,155
+and Bear still has some of them.
+
+108
+00:06:22,395 --> 00:06:25,355
+You want what those goods cost the group.
+
+109
+00:06:25,355 --> 00:06:27,713
+Check what the 20% is a percentage of,
+
+110
+00:06:27,713 --> 00:06:30,955
+and don't use a number
+just because it's there.
+
+111
+00:06:31,195 --> 00:06:33,550
+Stop the video here, and work it out.
+
+112
+00:06:42,250 --> 00:06:47,410
+Bear carries the goods at
+what it paid Polar, $90,000.
+
+113
+00:06:47,410 --> 00:06:51,530
+Polar earns a gross margin
+of 20% on its sales.
+
+114
+00:06:51,530 --> 00:06:57,250
+That's a percentage of the price,
+so take 20% of the $90,000.
+
+115
+00:06:57,250 --> 00:07:01,370
+$18,000 is profit that the
+group hasn't earned yet.
+
+116
+00:07:01,370 --> 00:07:06,170
+Take it out, and the goods
+cost the group $72,000.
+
+117
+00:07:06,170 --> 00:07:08,090
+Now the wrong answers.
+
+118
+00:07:08,090 --> 00:07:15,450
+$75,000 divides by 1.2, and that's
+for a markup of 20% on cost.
+
+119
+00:07:15,450 --> 00:07:23,690
+$77,400 takes out only 70% of the
+profit, because Bear owns 70% of Polar.
+
+120
+00:07:23,690 --> 00:07:25,770
+But all of it has to come out.
+
+121
+00:07:25,770 --> 00:07:28,730
+The percentage only
+decides who gives it up.
+
+122
+00:07:28,730 --> 00:07:33,050
+And $90,000 leaves Polar's
+profit in the inventory.
+
+123
+00:07:33,050 --> 00:07:35,930
+The $300,000 of sales for the year?
+
+124
+00:07:35,930 --> 00:07:37,204
+You didn't need it.
+
+125
+00:07:37,904 --> 00:07:40,304
+That's intercompany inventory.
+
+126
+00:07:40,304 --> 00:07:43,187
+The full chapter is free on cpabear.com,
+
+127
+00:07:43,187 --> 00:07:46,492
+along with practice
+questions and a simulation
+
+128
+00:07:46,492 --> 00:07:49,264
+with sales going in both directions.
+
+129
+00:07:49,264 --> 00:07:53,206
+In the next video, the thing they
+sell each other is a machine,
+
+130
+00:07:53,206 --> 00:07:55,664
+and it stays in the group for years.
+
+131
+00:07:55,664 --> 00:07:56,727
+See you there.
