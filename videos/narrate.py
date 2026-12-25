@@ -38,6 +38,7 @@ MODEL = "eleven_v4_turbo"
 SETTINGS = {"stability": 0.5, "similarity_boost": 0.75}
 FORMAT = "mp3_44100_192"
 AT_ONCE = 4  # requests at a time; the Creator plan allows 5
+COST = 0.5  # credits a character at the model's listed rate; about 0.22 was charged in December 2026
 PACE = 0.07  # seconds a character, for a draft: what this voice takes, with its pauses
 
 LEAD_IN = 0.6  # silence before the first word
@@ -247,10 +248,25 @@ class Voice:
         np.savez(part, audio=audio, starts=times["character_start_times_seconds"], ends=times["character_end_times_seconds"])
         part.replace(self.file(text))
 
+    def left(self) -> int:
+        """The credits the account has left."""
+        request = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]})
+        try:
+            with urllib.request.urlopen(request, timeout=60) as answer:
+                plan = json.load(answer)
+            return plan["character_limit"] - plan["character_count"]
+        except (OSError, ValueError, KeyError) as error:
+            raise SystemExit(f"nothing was voiced: ElevenLabs did not say how many credits are left ({error})")
+
     def prepare(self, wanted: list[list[str]]):
-        """Voices every passage that is not kept from before, a few at a time."""
+        """Voices every passage that is not kept from before, a few at a time, if
+        the account has the credits for all of them."""
         missing = [text for text in dict.fromkeys(" ".join(map(say, texts)) for texts in wanted) if not self.file(text).exists()]
         if missing and not self.draft:
+            need, left = int(sum(map(len, missing)) * COST) + 1, self.left()
+            if need > left:
+                raise SystemExit(f"nothing was voiced: not enough credits, since this may take {need:,} and {left:,} are left")
+            print(f"credits: this may take up to {need:,}, and {left:,} are left")
             with ThreadPoolExecutor(AT_ONCE) as pool:
                 list(pool.map(self.ask, missing))
 
