@@ -47,13 +47,13 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 4.1 | Which gifts count: the exclusion, splitting, and tuition |  |  |  |
-| 4.2 | The gift tax: adding up a lifetime |  |  |  |
-| 4.3 | Which property to give away |  |  |  |
-| 4.4 | Traditional or Roth: two paths to retirement |  |  |  |
-| 4.5 | What an investment pays after tax |  |  |  |
-| 4.6 | Paying for college: which dollar pays which bill |  |  |  |
-| 4.7 | Insurance, titles, and beneficiary forms |  |  |  |
+| 4.1 | Which gifts count: the exclusion, splitting, and tuition | Yes | Yes | Yes |
+| 4.2 | The gift tax: adding up a lifetime | Yes | Yes | Yes |
+| 4.3 | Which property to give away | Yes | Yes | Yes |
+| 4.4 | Traditional or Roth: two paths to retirement | Yes | Yes | Yes |
+| 4.5 | What an investment pays after tax | Yes | Yes | Yes |
+| 4.6 | Paying for college: which dollar pays which bill | Yes | Yes | Yes |
+| 4.7 | Insurance, titles, and beneficiary forms | Yes | Yes | Yes |
 
 ## 5. C corporations and their shareholders
 
@@ -161,3 +161,6 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **6.6, chapter:** MCQ-TCP-00250 (`docs/tcp/entity-tax-compliance/c-corporations.md:913`) calls the income of a branch in Country Y "general category". Under Section 904(d), foreign branch income has a category of its own. The answer does not change. Line 849 lists the categories with "such as" and leaves that one out. The video avoids the point: its job in Japan has no office there.
 - **6.5 and 6.6** leave out Japan's real tax, or use made-up amounts for Japan and Peru, and say so. 6.5 takes the Moores' $508,000 share of profits from the Supreme Court's opinion.
 - **Kit:** a `<road>` cannot wait out of sight (`data-at="cue!"` does nothing on it).
+- **4.1, chapter:** `docs/tcp/gift-taxation/gift-taxation.md:25` says a return is due whenever gifts to one donee pass the annual exclusion, and excepts only a citizen spouse. A gift that goes entirely to a charity, in a year with no other gift to report, also needs no Form 709 (Section 6019(3)). No video rests on it.
+- **4.7** leaves out the transfer-for-value rule for life insurance. It is in the chapter, but not in the sections that `list.json` gives this video.
+- **4.1 and 4.7** use *Crummey* and *Connelly*. The writer and the checker each opened the opinions, and the figures on screen are the courts' own.
