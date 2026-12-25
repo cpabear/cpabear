@@ -3,7 +3,7 @@ import Layout from "@theme/Layout";
 import type { FlashcardCatalog } from "@site/plugins/flashcards";
 import { chaptersOf, plural } from "@site/src/components/ChapterPicker/picks";
 import { examSection } from "@site/src/components/sections";
-import { SectionCard } from "./SampleCard";
+import { SectionCard } from "./SectionCard";
 import { countCards } from "./session";
 import styles from "./index.module.css";
 

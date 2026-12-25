@@ -8,7 +8,8 @@ import styles from "./clipboard.module.css";
 // section's bear in front of it. The sheet has bubbles for multiple-choice
 // questions, some of them filled in, and two boxes for a simulation's
 // responses. Under the mouse, or while it has the keyboard's focus or a finger
-// on it, the sheet is marked from the top down.
+// on it, the sheet lifts a little under the clip, as the textbook's covers do on
+// their spines, with another sheet under it, and is marked from the top down.
 
 /** Which bubble is filled in for each question. */
 const ANSWERS: Record<ExamSectionId, number[]> = {
@@ -86,6 +87,8 @@ function Sheet({ exam }: { exam: ExamSectionId }) {
 export default function Clipboard({ exam }: { exam: ExamSection }): React.JSX.Element {
   return (
     <span className={styles.board}>
+      {/* From the board up: a blank sheet, and the answer sheet over it. */}
+      <span className={styles.blank} />
       <span className={styles.paper}>
         <span className={clsx("cpab-code", styles.code)}>{exam.code}</span>{" "}
         <span className={styles.name}>{exam.name}</span>
@@ -96,7 +99,7 @@ export default function Clipboard({ exam }: { exam: ExamSection }): React.JSX.El
       </svg>
       <img
         className={styles.bear}
-        src={useBaseUrl(`/img/home/sections/bear-${exam.id}.webp`)}
+        src={useBaseUrl(`/img/practice/bear-${exam.id}.webp`)}
         alt=""
         width={112}
         height={112}

@@ -1,13 +1,13 @@
 import React, { useEffect, useMemo, useState } from "react";
-import clsx from "clsx";
 import Layout from "@theme/Layout";
-import Link from "@docusaurus/Link";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
+import { Play } from "lucide-react";
 import ChapterPicker, {
   Dock,
   PageHead,
   SectionTabs,
+  StartButton,
   pickerStyles as picker,
 } from "@site/src/components/ChapterPicker";
 import {
@@ -107,6 +107,7 @@ export default function PracticeSectionPage({
     >
       <main className={picker.page}>
         <PageHead
+          bears="practice"
           section={sectionId}
           title={`Practice ${code}`}
           lead="Tick any chapters, whole parts, or the entire section. You can mix exam sections too."
@@ -138,15 +139,9 @@ export default function PracticeSectionPage({
           }
           onClear={() => history.replace(pageUrl(sectionId, ""))}
         >
-          {all > 0 && !stuck ? (
-            <Link to={start(from)} className={clsx(picker.button, picker.start)}>
-              Start
-            </Link>
-          ) : (
-            <span className={clsx(picker.button, picker.start)} aria-disabled="true">
-              Start
-            </span>
-          )}
+          <StartButton to={all > 0 && !stuck ? start(from) : null} icon={Play}>
+            Start
+          </StartButton>
         </Dock>
       </main>
     </Layout>
