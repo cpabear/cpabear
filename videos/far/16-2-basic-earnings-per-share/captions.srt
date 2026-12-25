@@ -1,0 +1,665 @@
+1
+00:00:00,600 --> 00:00:02,714
+In Year 1, Kodiak Corp.
+
+2
+00:00:02,714 --> 00:00:08,674
+earned $600,000, or $5.50
+for each common share.
+
+3
+00:00:08,674 --> 00:00:12,954
+A year later, its next annual
+report shows Year 1 again.
+
+4
+00:00:12,954 --> 00:00:16,234
+Net income is still $600,000.
+
+5
+00:00:16,234 --> 00:00:20,634
+But now it comes to $2.75 a share.
+
+6
+00:00:20,794 --> 00:00:24,394
+Nobody made a mistake, and
+no money left the company.
+
+7
+00:00:24,394 --> 00:00:26,234
+Both numbers are right.
+
+8
+00:00:26,234 --> 00:00:27,994
+So what happened?
+
+9
+00:00:28,154 --> 00:00:32,757
+In this video, you'll build basic
+earnings per share one half at a time,
+
+10
+00:00:32,757 --> 00:00:35,784
+and you'll meet the event
+that reaches back and
+
+11
+00:00:35,784 --> 00:00:38,391
+changes a year that's already over.
+
+12
+00:00:39,091 --> 00:00:42,998
+Put that aside for a few
+minutes, and start with Year 2.
+
+13
+00:00:42,998 --> 00:00:48,332
+Kodiak's net income is
+$800,000, and on December 31,
+
+14
+00:00:48,332 --> 00:00:52,718
+it has 120,000 common shares outstanding.
+
+15
+00:00:52,718 --> 00:00:58,198
+So divide one by the
+other, and you get $6.67.
+
+16
+00:00:58,198 --> 00:01:01,158
+That's wrong, and it's wrong twice.
+
+17
+00:01:01,158 --> 00:01:05,478
+Basic EPS asks how much
+each common share earned.
+
+18
+00:01:05,478 --> 00:01:06,678
+Look at the top.
+
+19
+00:01:06,678 --> 00:01:08,855
+Kodiak also has preferred stock,
+
+20
+00:01:08,855 --> 00:01:13,158
+so part of that income isn't for
+the common shareholders at all.
+
+21
+00:01:13,158 --> 00:01:14,438
+Now the bottom.
+
+22
+00:01:14,438 --> 00:01:17,878
+120,000 is the count on the last day.
+
+23
+00:01:17,878 --> 00:01:21,796
+Kodiak issued some shares during
+the year and bought some back,
+
+24
+00:01:21,796 --> 00:01:23,918
+so that wasn't the count all year.
+
+25
+00:01:23,918 --> 00:01:25,809
+We'll fix the top first.
+
+26
+00:01:26,509 --> 00:01:33,352
+Kodiak has 10,000 shares of 5% preferred
+stock, with a par value of $100.
+
+27
+00:01:33,352 --> 00:01:36,392
+That's a dividend of $50,000 a year.
+
+28
+00:01:36,552 --> 00:01:41,192
+Take it off net income,
+and $750,000 is left.
+
+29
+00:01:41,192 --> 00:01:44,712
+That's called income available
+to common shareholders.
+
+30
+00:01:44,952 --> 00:01:47,832
+Now, which dividends do you subtract?
+
+31
+00:01:47,832 --> 00:01:50,552
+It depends on the kind of preferred stock.
+
+32
+00:01:50,552 --> 00:01:54,801
+If it's cumulative, like Kodiak's,
+subtract this year's dividend,
+
+33
+00:01:54,801 --> 00:01:57,192
+whether or not the board declared it.
+
+34
+00:01:57,192 --> 00:01:59,921
+A dividend that the board
+skips is still owed,
+
+35
+00:01:59,921 --> 00:02:04,152
+and it has to be paid before the
+common shareholders get anything.
+
+36
+00:02:04,312 --> 00:02:08,752
+If it's noncumulative, a skipped
+dividend is lost for good.
+
+37
+00:02:08,752 --> 00:02:11,752
+So subtract it only if it was declared.
+
+38
+00:02:11,752 --> 00:02:14,312
+Here's how the exam makes that harder.
+
+39
+00:02:14,312 --> 00:02:17,912
+Say that Kodiak skipped the
+dividend in both years.
+
+40
+00:02:17,912 --> 00:02:21,072
+Now it's $100,000 behind.
+
+41
+00:02:21,072 --> 00:02:23,432
+So how much comes off in Year 2?
+
+42
+00:02:23,752 --> 00:02:26,232
+Still just $50,000.
+
+43
+00:02:26,232 --> 00:02:30,152
+The Year 1 dividend already
+came off Year 1's EPS.
+
+44
+00:02:30,152 --> 00:02:32,952
+Only the Year 2 dividend comes off now.
+
+45
+00:02:33,112 --> 00:02:39,992
+$800,000 minus $50,000, the
+same $750,000 as before.
+
+46
+00:02:39,992 --> 00:02:43,226
+Paid or skipped, the
+answer doesn't change.
+
+47
+00:02:43,926 --> 00:02:44,806
+Now the bottom.
+
+48
+00:02:44,806 --> 00:02:49,686
+Kodiak began the year with
+100,000 common shares.
+
+49
+00:02:49,686 --> 00:02:55,726
+On April 1, it issued 40,000
+more, which makes 140,000.
+
+50
+00:02:55,726 --> 00:03:00,486
+And on October 1, it bought
+back 20,000 as treasury stock.
+
+51
+00:03:00,486 --> 00:03:05,606
+That leaves 120,000, but only
+for the last three months.
+
+52
+00:03:05,606 --> 00:03:07,526
+So what do you divide by?
+
+53
+00:03:07,526 --> 00:03:10,006
+The average over the whole year.
+
+54
+00:03:10,166 --> 00:03:12,371
+Shares count for the part of the year that
+
+55
+00:03:12,371 --> 00:03:14,566
+they were outstanding, and no more.
+
+56
+00:03:14,726 --> 00:03:18,726
+Take each change, and count from
+its date to the end of the year.
+
+57
+00:03:18,726 --> 00:03:24,166
+The first 100,000 were there for all
+twelve months, so they count in full.
+
+58
+00:03:24,166 --> 00:03:27,446
+The April shares were there
+from April through December.
+
+59
+00:03:27,446 --> 00:03:30,566
+That's nine months, so 30,000.
+
+60
+00:03:30,566 --> 00:03:33,766
+The treasury shares were gone
+for the last three months.
+
+61
+00:03:33,766 --> 00:03:35,606
+Take off 5,000.
+
+62
+00:03:35,606 --> 00:03:39,748
+The weighted average is 125,000 shares.
+
+63
+00:03:40,448 --> 00:03:42,048
+Both halves are ready.
+
+64
+00:03:42,288 --> 00:03:49,728
+$750,000, divided by
+125,000 shares, is $6.
+
+65
+00:03:49,728 --> 00:03:53,888
+A public company shows EPS on the
+face of its income statement,
+
+66
+00:03:53,888 --> 00:03:58,208
+for net income, and for income
+from continuing operations.
+
+67
+00:03:58,208 --> 00:04:03,288
+Those two are the same number unless
+there are discontinued operations.
+
+68
+00:04:03,288 --> 00:04:08,608
+So suppose there are, and the
+$800,000 came in two pieces.
+
+69
+00:04:08,608 --> 00:04:12,328
+A $200,000 loss from
+continuing operations,
+
+70
+00:04:12,328 --> 00:04:16,848
+and a gain of $1,000,000 from
+discontinued operations.
+
+71
+00:04:16,848 --> 00:04:19,168
+Where does the preferred dividend go?
+
+72
+00:04:19,168 --> 00:04:24,208
+It comes off continuing operations,
+and look at what that does to a loss.
+
+73
+00:04:24,208 --> 00:04:26,368
+The loss gets bigger.
+
+74
+00:04:26,368 --> 00:04:31,008
+The common shareholders bear the
+loss, and the dividend on top of it.
+
+75
+00:04:31,008 --> 00:04:36,488
+That's $250,000, or a loss of $2 a share.
+
+76
+00:04:36,488 --> 00:04:39,408
+The discontinued line takes no dividend.
+
+77
+00:04:39,408 --> 00:04:42,128
+Just divide, and you get $8.
+
+78
+00:04:42,128 --> 00:04:46,448
+Net income does take the
+dividend, so it's still $6.
+
+79
+00:04:46,448 --> 00:04:48,368
+And the lines add up.
+
+80
+00:04:48,368 --> 00:04:52,496
+Minus $2, plus $8, is $6.
+
+81
+00:04:53,196 --> 00:04:55,916
+So far, I've left something out.
+
+82
+00:04:56,076 --> 00:05:01,676
+On December 1 of Year 2, Kodiak
+also split its stock 2-for-1.
+
+83
+00:05:01,676 --> 00:05:04,756
+Every count up to now was in old shares.
+
+84
+00:05:04,756 --> 00:05:08,836
+In the split, everyone who
+had one share got two.
+
+85
+00:05:08,836 --> 00:05:11,476
+But nobody paid for the new ones.
+
+86
+00:05:11,476 --> 00:05:14,945
+Kodiak has the same business
+and the same income,
+
+87
+00:05:14,945 --> 00:05:17,036
+just cut into smaller slices.
+
+88
+00:05:17,036 --> 00:05:21,676
+So do the new shares count for one
+month, because they came in December?
+
+89
+00:05:21,676 --> 00:05:22,476
+No.
+
+90
+00:05:22,476 --> 00:05:25,316
+Treat them as if they had
+been there from the start.
+
+91
+00:05:25,316 --> 00:05:29,396
+Here's the share count the way it
+happened, with the jump in December.
+
+92
+00:05:29,396 --> 00:05:31,596
+And here it is restated.
+
+93
+00:05:31,596 --> 00:05:34,695
+Every share from before
+the split is doubled,
+
+94
+00:05:34,695 --> 00:05:36,796
+all the way back to January 1.
+
+95
+00:05:36,796 --> 00:05:43,396
+So the weighted average doubles
+too, from 125,000 to 250,000.
+
+96
+00:05:43,396 --> 00:05:49,747
+$750,000 divided by 250,000 shares is $3.
+
+97
+00:05:50,447 --> 00:05:55,765
+But the report shows Year 1 beside
+Year 2, and that's a problem.
+
+98
+00:05:55,765 --> 00:05:58,961
+Put the old $5.50 next to $3,
+
+99
+00:05:58,961 --> 00:06:02,725
+and it looks like Kodiak
+had a terrible year.
+
+100
+00:06:02,725 --> 00:06:03,765
+It didn't.
+
+101
+00:06:03,765 --> 00:06:05,205
+It earned more.
+
+102
+00:06:05,205 --> 00:06:08,725
+The two numbers just count
+different-sized shares.
+
+103
+00:06:08,725 --> 00:06:11,765
+So go back and restate Year 1 too.
+
+104
+00:06:11,765 --> 00:06:16,245
+After the preferred
+dividend, it had $550,000.
+
+105
+00:06:16,245 --> 00:06:22,965
+Its 100,000 shares become
+200,000, and that makes $2.75.
+
+106
+00:06:22,965 --> 00:06:24,725
+Now you can see the truth.
+
+107
+00:06:24,725 --> 00:06:26,485
+EPS went up.
+
+108
+00:06:26,485 --> 00:06:28,979
+That's why the rule reaches
+back to the beginning
+
+109
+00:06:28,979 --> 00:06:31,205
+of the earliest year in the report.
+
+110
+00:06:31,205 --> 00:06:34,005
+The exam has a few ways to ask about this.
+
+111
+00:06:34,165 --> 00:06:36,725
+A stock dividend works like a split.
+
+112
+00:06:36,725 --> 00:06:41,045
+For 10%, multiply the
+earlier shares by 1.1.
+
+113
+00:06:41,205 --> 00:06:44,109
+If the split comes after
+year-end, but before the
+
+114
+00:06:44,109 --> 00:06:47,045
+statements are issued, restate anyway.
+
+115
+00:06:47,045 --> 00:06:51,445
+And if shares are issued or bought back
+after the split, leave them alone.
+
+116
+00:06:51,445 --> 00:06:53,931
+They're already counted in new shares.
+
+117
+00:06:54,631 --> 00:06:56,311
+Here it is on one screen.
+
+118
+00:06:56,311 --> 00:07:00,391
+The top is net income,
+minus preferred dividends.
+
+119
+00:07:00,391 --> 00:07:04,951
+For cumulative stock, that's this
+year's dividend, declared or not.
+
+120
+00:07:04,951 --> 00:07:09,031
+For noncumulative stock,
+it's only what was declared.
+
+121
+00:07:09,031 --> 00:07:14,391
+The bottom is common shares, weighted
+by the months they were outstanding.
+
+122
+00:07:14,391 --> 00:07:18,311
+And a split or a stock dividend
+isn't weighted at all.
+
+123
+00:07:18,311 --> 00:07:21,052
+Restate every year in the report.
+
+124
+00:07:21,752 --> 00:07:23,992
+Now you try one from the book.
+
+125
+00:07:23,992 --> 00:07:27,585
+Panda Industries has two
+kinds of preferred stock,
+
+126
+00:07:27,585 --> 00:07:32,232
+and it hasn't declared a dividend
+on either one for two years.
+
+127
+00:07:32,232 --> 00:07:36,072
+The weighted average is given, so
+all of the work is on the top.
+
+128
+00:07:36,072 --> 00:07:38,544
+Stop the video here, and work it out.
+
+129
+00:07:47,244 --> 00:07:48,604
+Let's work it.
+
+130
+00:07:48,604 --> 00:07:52,124
+Start with net income of $500,000.
+
+131
+00:07:52,124 --> 00:07:55,739
+The cumulative stock
+takes $60,000 for Year 2,
+
+132
+00:07:55,739 --> 00:07:58,164
+even though nobody declared it.
+
+133
+00:07:58,164 --> 00:08:04,244
+The $60,000 from Year 1 already came
+off Year 1's EPS, so leave it out.
+
+134
+00:08:04,244 --> 00:08:09,244
+And the noncumulative dividend was
+never declared, so leave that out too.
+
+135
+00:08:09,244 --> 00:08:13,644
+That leaves $440,000 for
+the common shareholders.
+
+136
+00:08:13,644 --> 00:08:18,364
+Divide by 100,000 shares,
+and you get $4.40.
+
+137
+00:08:18,684 --> 00:08:23,004
+Each wrong answer handles one of
+those dividends the wrong way.
+
+138
+00:08:23,004 --> 00:08:27,324
+$3.80 subtracts both years in arrears.
+
+139
+00:08:27,324 --> 00:08:31,004
+$4.00 subtracts the
+noncumulative dividend too.
+
+140
+00:08:31,004 --> 00:08:35,324
+And $5.00 subtracts nothing,
+because nothing was declared.
+
+141
+00:08:35,324 --> 00:08:38,031
+For cumulative stock, that doesn't matter.
+
+142
+00:08:38,731 --> 00:08:41,051
+That's basic earnings per share.
+
+143
+00:08:41,051 --> 00:08:43,806
+The full chapter is free on cpabear.com,
+
+144
+00:08:43,806 --> 00:08:46,331
+along with its practice questions.
+
+145
+00:08:46,331 --> 00:08:50,981
+In the next video, we'll ask what
+happens to EPS if stock options and
+
+146
+00:08:50,981 --> 00:08:54,011
+convertible bonds turn into common shares.
+
+147
+00:08:54,011 --> 00:08:56,411
+That's diluted earnings per share.
+
+148
+00:08:56,411 --> 00:08:57,452
+See you there.
